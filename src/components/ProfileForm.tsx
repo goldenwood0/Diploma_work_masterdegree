@@ -43,33 +43,37 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
     <fieldset disabled={busy} className="space-y-5 disabled:opacity-60">
       <label className="block font-medium">{t('Имя')}<input required maxLength={80} autoComplete="name" value={form.name} onChange={e => update('name', e.target.value)} className={field} /></label>
       <div className="grid sm:grid-cols-2 gap-5">
-        <label className="block font-medium">{t('Язык интерфейса')}<select className={field} value={form.uiLanguage} onChange={e => { const value = e.target.value; if (isLanguage(value)) { update('uiLanguage', value); setLanguage(value); } }}>
+        <label className="block font-medium">{t('Язык интерфейса')}<select className={field} value={form.uiLanguage} onChange={e => { const value = e.target.value; if (isLanguage(value)) { update('uiLanguage', value); if (onboarding) update('explanationLanguage', value); setLanguage(value); } }}>
           <option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option>
         </select></label>
-        <label className="block font-medium">{t('Язык объяснений')}<select className={field} value={form.explanationLanguage} onChange={e => { if (isLanguage(e.target.value)) update('explanationLanguage', e.target.value); }}>
+        {!onboarding && <label className="block font-medium">{t('Язык объяснений')}<select className={field} value={form.explanationLanguage} onChange={e => { if (isLanguage(e.target.value)) update('explanationLanguage', e.target.value); }}>
           <option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option>
-        </select></label>
+        </select></label>}
       </div>
-      <p className="text-sm text-muted-foreground">{t('Язык меню и язык объяснений можно выбрать независимо.')}</p>
+      {!onboarding && <p className="text-sm text-muted-foreground">{t('Язык меню и язык объяснений можно выбрать независимо.')}</p>}
       <label className="block font-medium">{t('Опыт изучения')}<select className={field} value={form.experience} onChange={e => update('experience', e.target.value as ProfileInput['experience'])}>
         <option value="beginner">{t('Начинаю с нуля')}</option><option value="some">{t('Знаю основы')}</option><option value="experienced">{t('Уже изучаю китайский')}</option>
       </select></label>
       <label className="block font-medium">{t('Цель обучения')}<select className={field} value={form.goal} onChange={e => update('goal', e.target.value as ProfileInput['goal'])}>
         <option value="communication">{t('Общение')}</option><option value="study">{t('Учёба')}</option><option value="work">{t('Работа')}</option><option value="exam">{t('Экзамен HSK')}</option>
       </select></label>
+      {!onboarding && <>
       <label className="block font-medium">{t('Стартовый уровень')}<select className={field} value={form.startLevel} onChange={e => update('startLevel', Number(e.target.value))}>
         {[1, 2, 3, 4, 5, 6].map(level => <option key={level} value={level}>HSK {level}</option>)}
       </select></label>
       <p className="text-sm text-muted-foreground">{t('Уровень сохранится в профиле. Доступность уроков зависит от опубликованной программы.')}</p>
+      </>}
       <label className="block font-medium">{t('Дневная норма (мин)')}: <output>{form.dailyGoalMinutes}</output>
         <input type="range" min={5} max={60} step={5} value={form.dailyGoalMinutes} onChange={e => update('dailyGoalMinutes', Number(e.target.value))} className="mt-3 block h-11 w-full accent-primary" />
       </label>
+      {onboarding ? <p className="text-sm text-muted-foreground">{t('Язык объяснений, уровень, часовой пояс и напоминания можно настроить позже в профиле.')}</p> : <>
       <label className="block font-medium">{t('Часовой пояс')}<select required value={form.timezone} onChange={e => update('timezone', e.target.value)} className={field}>{timezones.map(zone => <option key={zone} value={zone}>{zone.replace(/_/g, ' ')}</option>)}</select></label>
       <label className="flex min-h-11 cursor-pointer gap-3 items-center font-medium"><input type="checkbox" checked={form.remindersEnabled} onChange={e => update('remindersEnabled', e.target.checked)} className="size-5 accent-primary" />{t('Напоминать о ежедневной цели')}</label>
       <label className="block font-medium">{t('Время напоминания')}<input required type="time" value={form.reminderTime} onChange={e => update('reminderTime', e.target.value)} className={field} /></label>
       <p className="text-sm text-muted-foreground">{t('Письмо на подтверждённый email, на языке интерфейса и по часовому поясу профиля. Если дневная цель выполнена, напоминание не отправляется.')}</p>
       <p className="text-sm text-muted-foreground">{t('Отправка возможна в течение часа после выбранного времени в тот же день. После смены часового пояса между письмами остаётся не менее 20 часов.')}</p>
       <ReminderStatus />
+      </>}
       <button className="w-full rounded-xl bg-primary text-primary-foreground font-bold p-4">{t(busy ? 'Сохранение…' : onboarding ? 'Начать обучение' : 'Сохранить настройки')}</button>
     </fieldset>
   </form>;

@@ -26,7 +26,8 @@
     "test:strokes": "node scripts/test-strokes.cjs",
     "test:stroke-matching": "node scripts/test-stroke-matching.cjs",
     "test:csv": "node scripts/test-vocabulary-csv.cjs",
-    "test:i18n": "node scripts/check-i18n.cjs"
+    "test:i18n": "node scripts/check-i18n.cjs",
+    "test:pinyin": "node scripts/test-pinyin-helper.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.2.3",

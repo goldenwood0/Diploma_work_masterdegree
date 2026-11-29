@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import type { Answer, Question } from '../api/quiz';
 import { useLanguage } from '../i18n/LanguageProvider';
+import PinyinHelper from './PinyinHelper';
 
 export default function QuizQuestion({ question: q, value, onChange, disabled, number }: { question: Question; value: Answer | undefined; onChange: (value: Answer) => void; disabled: boolean; number: number }) {
   const { t, explanationLanguage: lang } = useLanguage();
@@ -15,6 +16,7 @@ export default function QuizQuestion({ question: q, value, onChange, disabled, n
     {q.kind === 'dictation' && <div className="space-y-2"><audio ref={audio} controls preload="none" src={q.audioUrl} aria-label={t('Запись для диктанта')} className="w-full" onError={() => setAudioError(true)} onLoadedMetadata={() => setAudioError(false)} />
       {audioError && <p role="alert">{t('Аудио недоступно. Проверьте соединение и повторите.')} <button type="button" className="underline" onClick={() => audio.current?.load()}>{t('Повторить')}</button></p>}
       <p className="text-xs text-foreground/60"><a className="underline" href={q.sourceUrl} target="_blank" rel="noreferrer">{q.author} · Wikimedia Commons</a> · <a className="underline" href={q.licenseUrl} target="_blank" rel="noreferrer">{q.license}</a> · {t('Запись без изменений')}</p></div>}
-    {['gap', 'input', 'dictation'].includes(q.kind) && <label className="block space-y-2"><span>{t('Ваш ответ')}</span><input maxLength={500} autoComplete="off" spellCheck={false} className="w-full rounded-lg border border-border bg-background p-3 text-xl" value={typeof value === 'string' ? value : ''} onChange={e => onChange(e.target.value)} /></label>}
+    {['gap', 'input', 'dictation'].includes(q.kind) && <label className="block space-y-2"><span>{t('Ваш ответ')}</span><input maxLength={500} autoComplete="off" spellCheck={false} lang="zh" className="w-full rounded-lg border border-border bg-background p-3 text-xl" value={typeof value === 'string' ? value : ''} onChange={e => onChange(e.target.value)} /></label>}
+    {['gap', 'input', 'dictation'].includes(q.kind) && !disabled && <PinyinHelper disabled={disabled} onPick={hanzi => onChange(`${typeof value === 'string' ? value : ''}${hanzi}`.slice(0, 500))} onErase={() => onChange([...(typeof value === 'string' ? value : '')].slice(0, -1).join(''))} />}
   </fieldset>;
 }

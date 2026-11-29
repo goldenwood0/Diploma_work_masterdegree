@@ -12,7 +12,7 @@ import { TutorController } from './tutor.controller.js';
 import { TutorService, redact } from './tutor.service.js';
 import { QuizChecks } from './quiz-checks.js';
 import { gradeOne, questionsSchema } from './quiz.js';
-import { TUTOR_PROVIDER, chatInstructions, missingHanzi, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
 
 const localized = { ru: 'Приветствие', kk: 'Сәлемдесу', en: 'Greeting' };
 function fixture(provider?: TutorProvider) {
@@ -238,5 +238,9 @@ test('chat asks once more when the model drops the characters, and keeps the ans
   assert.equal((await g.service.ask('alice', tutorInput.parse({ mode: 'chat', text: 'thanks?' }), signal()))?.text, 'Say "" (xièxie).'); assert.equal(calls, 2);
   calls = 0; await g.service.ask('alice', input(), signal()); assert.equal(calls, 1);
   for (const bad of ['is (zǎoshang hǎo)', 'Рахмет (xièxiè)', 'we say "" (wǒ ài)', '(nǐ hǎo) means hello']) assert.equal(missingHanzi(bad), true, bad);
+  assert.equal(stripInsufficientOpening('Недостаточно информации о предыдущих занятиях. Вы выбрали 您好, но правильно 你好: это обычное приветствие.'), 'Вы выбрали 您好, но правильно 你好: это обычное приветствие.');
+  assert.equal(stripInsufficientOpening('There is not enough information about previous lessons.\nYour answer 再见 means goodbye, but the task asked for thank you: 谢谢.'), 'Your answer 再见 means goodbye, but the task asked for thank you: 谢谢.');
+  assert.equal(stripInsufficientOpening('Недостаточно информации.'), 'Недостаточно информации.');
+  assert.equal(stripInsufficientOpening('Ответ 你好 верный, а 您好 вежливее.'), 'Ответ 你好 верный, а 您好 вежливее.');
   for (const good of ['谢谢 (xièxie) — thank you', '我爱你（wǒ ài nǐ）', 'No Chinese here (just English).', '你好 (nǐ hǎo), 早上好 (zǎoshang hǎo)', '«中国» (Zhōngguó)', '"中国" (Zhōngguó)']) assert.equal(missingHanzi(good), false, good);
 });

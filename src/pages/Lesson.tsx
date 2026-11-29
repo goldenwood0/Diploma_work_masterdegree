@@ -1,7 +1,7 @@
 import HskBadge from '../components/HskBadge';
 import { useEffect, useRef, useState } from "react"
 import { ArrowLeft, CheckCircle2 } from "lucide-react"
-import { completeBlock, getLesson, type LessonData } from "../api/learning"
+import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/learning"
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
@@ -30,6 +30,24 @@ export default function Lesson({
   const [attempt, setAttempt] = useState(0)
   const lifetime = useRef<AbortController | null>(null)
   const pending = useRef(false)
+  // Expert review П4: after a passed test offer the next lesson directly instead of the catalog.
+  const [nextLesson, setNextLesson] = useState<{ slug: string; title: LessonData["title"] } | null>(null)
+  const completedAt = lesson?.progress.completedAt ?? null
+  useEffect(() => {
+    setNextLesson(null)
+    if (!completedAt) return
+    const controller = new AbortController()
+    getCatalog(controller.signal)
+      .then((catalog) => {
+        if (controller.signal.aborted) return
+        const ordered = catalog.curricula.flatMap((c) => c.levels.flatMap((l) => l.units.flatMap((u) => u.lessons)))
+        const position = ordered.findIndex((item) => item.slug === slug)
+        const next = position === -1 ? undefined : ordered.slice(position + 1).find((item) => !item.progress.completedAt)
+        if (next && !next.locked) setNextLesson({ slug: next.slug, title: next.title })
+      })
+      .catch(() => { /* The catalog button below stays available. */ })
+    return () => controller.abort()
+  }, [slug, completedAt])
   useEffect(() => {
     const controller = new AbortController()
     lifetime.current = controller
@@ -213,7 +231,7 @@ export default function Lesson({
             {block.kind === "audio" && <LessonAudio content={block.content} />}
             {block.kind === "vocabulary" && <CharacterPractice text={block.content.words.map((word) => word.hanzi).join("")} />}
           </article>
-          {lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length && index === lesson.blocks.length - 1 && <QuizPanel key={`${lesson.id}-${lesson.revision}`} slug={slug} userId={userId} onReviewMistakes={onReviewMistakes} onPassed={at => setLesson(current => current ? { ...current, progress: { ...current.progress, completedAt: current.progress.completedAt ?? at } } : current)} />}
+          {lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length && index === lesson.blocks.length - 1 && <QuizPanel key={`${lesson.id}-${lesson.revision}`} slug={slug} userId={userId} next={nextLesson ? { href: `#/lessons/${encodeURIComponent(nextLesson.slug)}`, title: nextLesson.title[language] } : undefined} onReviewMistakes={onReviewMistakes} onPassed={at => setLesson(current => current ? { ...current, progress: { ...current.progress, completedAt: current.progress.completedAt ?? at } } : current)} />}
           <div className="flex justify-between gap-3">
             <button
               disabled={index === 0 || saving}

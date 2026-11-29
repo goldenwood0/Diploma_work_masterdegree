@@ -23,6 +23,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [message, setMessage] = useState('');
+  const [sentTo, setSentTo] = useState('');
   const [title, button, endpoint] = modes[mode];
   const needsEmail = !['verifyEmail', 'resetPassword'].includes(mode);
   const needsPassword = ['login', 'register', 'resetPassword'].includes(mode);
@@ -43,6 +44,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
       if (mode === 'login') { await onSignedIn(); onNavigate('dashboard'); }
       else {
         setMessage(z.object({ message: z.string() }).parse(result).message);
+        if (mode === 'register') setSentTo(body.email);
         if (mode === 'resetPassword' || mode === 'verifyEmail') window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#/${endpoint}`);
       }
     } catch (err) { setError(err instanceof Error ? err.message : 'Не удалось выполнить действие.'); }
@@ -56,22 +58,39 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
         <LanguageSelect />
         <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский язык — шаг за шагом.")}</p></div>
         {error && <p role="alert" className="rounded-xl bg-coral/10 p-3 text-dark-green">{t(error)}</p>}
-        {message ? <p role="status" className="rounded-xl bg-sage p-4">{t(message)}</p> : (
+        {message && mode === 'register' ? (
+          <div role="status" className="space-y-3 rounded-xl bg-sage p-4">
+            <p className="font-bold text-dark-green">{t("Почти готово! Осталось подтвердить email.")}</p>
+            <p>{t("Мы отправили письмо со ссылкой на адрес:")} <strong className="break-all">{sentTo}</strong></p>
+            <ol className="list-decimal space-y-1 pl-5">
+              <li>{t("Откройте письмо от ZhPath.")}</li>
+              <li>{t("Нажмите ссылку подтверждения.")}</li>
+              <li>{t("Вернитесь сюда и войдите с этим email и паролем.")}</li>
+            </ol>
+            <p className="text-sm text-muted-foreground">{t("Письма нет через пару минут? Проверьте папку «Спам» или отправьте письмо повторно.")}</p>
+          </div>
+        ) : message ? <p role="status" className="rounded-xl bg-sage p-4">{t(message)}</p> : (
           <form onSubmit={submit} className="space-y-4">
             <fieldset disabled={busy} className="space-y-4 disabled:opacity-60">
               {mode === 'register' && <label className="block font-medium">{t("Имя")}<input name="name" autoComplete="name" required maxLength={80} className="mt-2 w-full rounded-xl border p-3" /></label>}
               {needsEmail && <label className="block font-medium">Email<input name="email" type="email" autoComplete="email" required maxLength={254} className="mt-2 w-full rounded-xl border p-3" /></label>}
-              {needsPassword && <label className="block font-medium">{t(mode === 'resetPassword' ? 'Новый пароль' : 'Пароль')}<input name="password" type="password" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} required minLength={12} maxLength={128} className="mt-2 w-full rounded-xl border p-3" /><span className="text-sm text-muted-foreground">{t("От 12 до 128 символов")}</span></label>}
+              {needsPassword && <label className="block font-medium">{t(mode === 'resetPassword' ? 'Новый пароль' : 'Пароль')}<input name="password" type="password" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} required minLength={12} maxLength={128} className="mt-2 w-full rounded-xl border p-3" />{mode !== 'login' && <span className="text-sm text-muted-foreground">{t("От 12 до 128 символов")}</span>}</label>}
               {mode === 'verifyEmail' && <p>{t("Нажмите кнопку, чтобы подтвердить адрес из письма.")}</p>}
               <button className="w-full bg-primary text-primary-foreground rounded-xl p-3 font-bold" type="submit">{t(busy ? 'Подождите…' : button)}</button>
             </fieldset>
           </form>
         )}
-        <nav aria-label={t("Доступ к аккаунту")} className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-primary">
-          {mode !== 'login' && <a href="#/login" className="hover:underline">{t("Войти")}</a>}
-          {mode !== 'register' && <a href="#/register" className="hover:underline">{t("Создать аккаунт")}</a>}
-          <a href="#/forgot-password" className="hover:underline">{t("Забыли пароль?")}</a>
-          <a href="#/resend-verification" className="hover:underline">{t("Повторить письмо подтверждения")}</a>
+        {message && (mode === 'verifyEmail' || mode === 'resetPassword') && (
+          <a href="#/login" className="flex min-h-12 w-full items-center justify-center rounded-xl bg-primary p-3 font-bold text-primary-foreground">{t("Войти")}</a>
+        )}
+        {message && mode === 'register' && (
+          <a href="#/login" className="flex min-h-12 w-full items-center justify-center rounded-xl bg-primary p-3 font-bold text-primary-foreground">{t("Перейти ко входу")}</a>
+        )}
+        <nav aria-label={t("Доступ к аккаунту")} className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-primary">
+          {mode !== 'login' && !(message && ['register', 'verifyEmail', 'resetPassword'].includes(mode)) && <a href="#/login" className="inline-flex min-h-11 items-center hover:underline">{t("Войти")}</a>}
+          {mode !== 'register' && <a href="#/register" className="inline-flex min-h-11 items-center hover:underline">{t("Создать аккаунт")}</a>}
+          <a href="#/forgot-password" className="inline-flex min-h-11 items-center hover:underline">{t("Забыли пароль?")}</a>
+          <a href="#/resend-verification" className="inline-flex min-h-11 items-center hover:underline">{t("Повторить письмо подтверждения")}</a>
         </nav>
       </section>
     </main>
