@@ -4,7 +4,7 @@ import { Database } from './database.js';
 import { searchableContent } from './content-search.js';
 import { TutorBudgetError } from './tutor-budget.js';
 import { QuizChecks } from './quiz-checks.js';
-import { TUTOR_PROVIDER, chatInstructions, missingHanzi, stripInsufficientOpening, tutorInstructions, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, missingHanzi, stripInsufficientOpening, tutorInstructions, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
 
 const errorSummary = z.object({ items: z.array(z.object({ correct: z.boolean(), question: z.object({
   kind: z.enum(['choice', 'match', 'order', 'gap', 'input', 'dictation']),
@@ -94,6 +94,19 @@ export class TutorService {
     return { level: settings?.startLevel ?? 1, language, ...(mistakes ? { mistakes } : {}),
       mode: input.mode, material, errors, text: redact(input.text), history: input.history.map(m => ({ role: m.role, text: redact(m.text) })) };
   }
+  // Chinese words of a published lesson with their pinyin: vocabulary, readings and audio phrases.
+  private async lessonWords(slug: string) {
+    const lesson = await this.db.lesson.findFirst({ where: { slug, published: true }, select: { blocks: { select: { content: true } } } });
+    const words: Array<{ hanzi: string; pinyin: string }> = [];
+    const pair = z.object({ hanzi: z.string(), pinyin: z.string() });
+    for (const { content } of lesson?.blocks ?? []) {
+      const parsed = z.object({ words: z.array(pair).optional(), hanzi: z.string().optional(), pinyin: z.string().optional() }).safeParse(content);
+      if (!parsed.success) continue;
+      words.push(...(parsed.data.words ?? []));
+      if (parsed.data.hanzi && parsed.data.pinyin) words.push({ hanzi: parsed.data.hanzi, pinyin: parsed.data.pinyin });
+    }
+    return words;
+  }
   async ask(userId: string, input: TutorInput, signal: AbortSignal, timeoutMs = this.provider.timeoutMs ?? 20000) {
     const now = Date.now();
     for (const [id, b] of this.buckets) if (b.until <= now) this.buckets.delete(id);
@@ -133,6 +146,7 @@ export class TutorService {
       if (missingHanzi(result.text)) {
         const second = await generate();
         if (!missingHanzi(second.text)) result = second;
+        else if (input.lessonSlug) result.text = fillMissingHanzi(result.text, await this.lessonWords(input.lessonSlug));
       }
       if (input.mode === 'mistakes') result.text = stripInsufficientOpening(result.text);
       result.text = redact(result.text);

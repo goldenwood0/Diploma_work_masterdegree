@@ -12,7 +12,7 @@ import { TutorController } from './tutor.controller.js';
 import { TutorService, redact } from './tutor.service.js';
 import { QuizChecks } from './quiz-checks.js';
 import { gradeOne, questionsSchema } from './quiz.js';
-import { TUTOR_PROVIDER, chatInstructions, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
 
 const localized = { ru: 'Приветствие', kk: 'Сәлемдесу', en: 'Greeting' };
 function fixture(provider?: TutorProvider) {
@@ -240,6 +240,13 @@ test('tutor asks once more when the model drops the characters, and keeps the an
   calls = 0; const good = fixture({ kind: 'test', async generate() { calls++; return { text: '你好 (nǐ hǎo) — hello.' }; } });
   await good.service.ask('alice', input(), signal()); assert.equal(calls, 1);
   for (const bad of ['is (zǎoshang hǎo)', 'Рахмет (xièxiè)', 'we say "" (wǒ ài)', '(nǐ hǎo) means hello']) assert.equal(missingHanzi(bad), true, bad);
+  const words = [{ hanzi: '你好', pinyin: 'nǐ hǎo' }, { hanzi: '您好', pinyin: 'nín hǎo' }, { hanzi: '你好！', pinyin: 'Nǐ hǎo!' }, { hanzi: '妈', pinyin: 'mā' }, { hanzi: '马', pinyin: 'mǎ' }];
+  assert.equal(fillMissingHanzi('The Chinese phrase "" (nǐ hǎo) means hello.', words), 'The Chinese phrase 你好 (nǐ hǎo) means hello.');
+  assert.equal(fillMissingHanzi('Я: "" (Nǐ hǎo) - здравствуй, «» (nín hǎo) вежливо', words), 'Я: 你好 (Nǐ hǎo) - здравствуй, 您好 (nín hǎo) вежливо');
+  assert.equal(fillMissingHanzi('Say "" (ni hao).', words), 'Say 你好 (ni hao).');
+  assert.equal(fillMissingHanzi('Tone: "" (ma) is ambiguous', words), 'Tone: "" (ma) is ambiguous');
+  assert.equal(fillMissingHanzi('"" (zàijiàn) is unknown here', words), '"" (zàijiàn) is unknown here');
+  assert.equal(missingHanzi(fillMissingHanzi('Say "" (nǐ hǎo).', words)), false);
   assert.equal(stripInsufficientOpening('Недостаточно информации о предыдущих занятиях. Вы выбрали 您好, но правильно 你好: это обычное приветствие.'), 'Вы выбрали 您好, но правильно 你好: это обычное приветствие.');
   assert.equal(stripInsufficientOpening('There is not enough information about previous lessons.\nYour answer 再见 means goodbye, but the task asked for thank you: 谢谢.'), 'Your answer 再见 means goodbye, but the task asked for thank you: 谢谢.');
   assert.equal(stripInsufficientOpening('Недостаточно информации.'), 'Недостаточно информации.');
