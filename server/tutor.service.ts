@@ -121,9 +121,16 @@ export class TutorService {
       if (JSON.stringify(data).length > 16000) fail('TUTOR_CONTEXT_LIMIT', 413);
       const envelope = { system: input.mode === 'chat' ? chatInstructions : tutorInstructions, data, maxOutputTokens: 1200 };
       const generate = async () => tutorOutput.parse(await Promise.race([this.provider.generate(envelope, controller.signal), aborted]));
-      result = await generate();
-      // Small local models sometimes leave only pinyin in chat; ask once more and keep the better answer.
-      if (input.mode === 'chat' && missingHanzi(result.text)) {
+      // A small local model sometimes runs into the token limit (a looping answer, seen in Kazakh):
+      // one more attempt before reporting a provider error. Budget errors and cancellation are final.
+      try { result = await generate(); }
+      catch (error) {
+        if (error instanceof TutorBudgetError || controller.signal.aborted) throw error;
+        result = await generate();
+      }
+      // Small local models sometimes drop the Chinese characters and leave only pinyin or empty quotes,
+      // in every mode (checked 01.12.2026); ask once more and keep the better answer.
+      if (missingHanzi(result.text)) {
         const second = await generate();
         if (!missingHanzi(second.text)) result = second;
       }

@@ -227,20 +227,31 @@ test('chat mode: free conversation about Chinese without any lesson data, own se
     assert.equal(tutorInput.safeParse(bad).success, false, JSON.stringify(bad));
   await rejectsStatus(fixture(unconfiguredProvider).service.ask('alice', chat(), signal()), 503);
 });
-test('chat asks once more when the model drops the characters, and keeps the answer with them', async () => {
+test('tutor asks once more when the model drops the characters, and keeps the answer with them', async () => {
   const replies = ['Say (xièxie) to thank someone.', '谢谢 (xièxie) — thank you.'];
   const f = fixture({ kind: 'test', async generate() { return { text: replies.shift() ?? 'unused' }; } });
   const r = await f.service.ask('alice', tutorInput.parse({ mode: 'chat', text: 'How do I say thank you?' }), signal());
   assert.equal(r?.text, '谢谢 (xièxie) — thank you.'); assert.equal(replies.length, 0);
-  // A second bad answer is still returned rather than failing; lesson modes never retry.
+  // A second bad answer is still returned rather than failing; lesson modes retry the same way.
   let calls = 0;
   const g = fixture({ kind: 'test', async generate() { calls++; return { text: 'Say "" (xièxie).' }; } });
   assert.equal((await g.service.ask('alice', tutorInput.parse({ mode: 'chat', text: 'thanks?' }), signal()))?.text, 'Say "" (xièxie).'); assert.equal(calls, 2);
-  calls = 0; await g.service.ask('alice', input(), signal()); assert.equal(calls, 1);
+  calls = 0; await g.service.ask('alice', input(), signal()); assert.equal(calls, 2);
+  calls = 0; const good = fixture({ kind: 'test', async generate() { calls++; return { text: '你好 (nǐ hǎo) — hello.' }; } });
+  await good.service.ask('alice', input(), signal()); assert.equal(calls, 1);
   for (const bad of ['is (zǎoshang hǎo)', 'Рахмет (xièxiè)', 'we say "" (wǒ ài)', '(nǐ hǎo) means hello']) assert.equal(missingHanzi(bad), true, bad);
   assert.equal(stripInsufficientOpening('Недостаточно информации о предыдущих занятиях. Вы выбрали 您好, но правильно 你好: это обычное приветствие.'), 'Вы выбрали 您好, но правильно 你好: это обычное приветствие.');
   assert.equal(stripInsufficientOpening('There is not enough information about previous lessons.\nYour answer 再见 means goodbye, but the task asked for thank you: 谢谢.'), 'Your answer 再见 means goodbye, but the task asked for thank you: 谢谢.');
   assert.equal(stripInsufficientOpening('Недостаточно информации.'), 'Недостаточно информации.');
   assert.equal(stripInsufficientOpening('Ответ 你好 верный, а 您好 вежливее.'), 'Ответ 你好 верный, а 您好 вежливее.');
   for (const good of ['谢谢 (xièxie) — thank you', '我爱你（wǒ ài nǐ）', 'No Chinese here (just English).', '你好 (nǐ hǎo), 早上好 (zǎoshang hǎo)', '«中国» (Zhōngguó)', '"中国" (Zhōngguó)']) assert.equal(missingHanzi(good), false, good);
+});
+
+test('a failed provider call is retried once, a second failure is a provider error', async () => {
+  let calls = 0;
+  const flaky = fixture({ kind: 'test', async generate() { if (++calls === 1) throw new Error('length'); return { text: '你好 (nǐ hǎo).' }; } });
+  assert.equal((await flaky.service.ask('alice', input(), signal()))?.text, '你好 (nǐ hǎo).'); assert.equal(calls, 2);
+  calls = 0;
+  const broken = fixture({ kind: 'test', async generate() { calls++; throw new Error('length'); } });
+  await assert.rejects(broken.service.ask('alice', input(), signal()), (e: any) => e.getStatus() === 502); assert.equal(calls, 2);
 });
