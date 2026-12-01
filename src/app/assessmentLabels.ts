@@ -10,6 +10,13 @@ export const topicLabels = {
   food: "Еда и напитки",
   shopping: "Покупки",
   places: "Места",
+  time: "Время",
+  study: "Учёба и друзья",
+  hobbies: "Увлечения",
+  weather: "Погода",
+  transport: "Транспорт и звонки",
+  home: "Дом и вещи",
+  people: "Работа и вежливость",
 } as const
 export const skillLabels = {
   vocabulary: "Лексика",

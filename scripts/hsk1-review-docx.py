@@ -9,7 +9,8 @@ from xml.sax.saxutils import escape
 
 FILES = [
     ('Модуль 1 (уроки 1–4 и тест): черновики поверх опубликованных уроков', 'docs/hsk1-audit/proposed-content.json'),
-    ('Модуль 2 (уроки 5–12 и тест): новые неопубликованные уроки', 'docs/hsk1-content/module2.json'),
+    ('Модуль 2 (уроки 5–12 и тест): опубликованы 24.11.2026 без проверки', 'docs/hsk1-content/module2.json'),
+    ('Модуль 3 (уроки 13–19 и тест): новые черновики, остальные 79 слов HSK 1', 'docs/hsk1-content/module3.json'),
 ]
 OUT = 'docs/hsk1-content/REVIEW_SHEET.docx'
 KINDS = {'choice': 'выбор', 'match': 'сопоставление', 'order': 'порядок', 'gap': 'пропуск', 'input': 'ввод', 'dictation': 'диктант'}

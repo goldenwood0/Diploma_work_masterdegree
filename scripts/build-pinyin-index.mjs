@@ -3,7 +3,7 @@
 // Run: node scripts/build-pinyin-index.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const sources = ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json'];
+const sources = ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json'];
 const onlyHanzi = /^\p{Script=Han}+$/u;
 export const pinyinKey = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ü/g, 'u').replace(/v/g, 'u').replace(/[^a-z]/g, '');
 

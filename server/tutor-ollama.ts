@@ -41,7 +41,8 @@ export class OllamaTutorProvider implements TutorProvider {
       model: this.model, stream: false, keep_alive: '30m',
       messages: [{ role: 'system', content: `${input.system}
 ${languageReminder(input.data.language)}` }, { role: 'user', content: JSON.stringify(input.data) }],
-      options: { num_predict: input.maxOutputTokens, temperature: 0.3 },
+      // repeat_penalty: in Kazakh llama3.1:8b sometimes loops until the token limit (expert check 01.12.2026).
+      options: { num_predict: input.maxOutputTokens, temperature: 0.3, repeat_penalty: 1.15 },
     });
     if (Buffer.byteLength(body, 'utf8') > 70000 || signal.aborted) throw new Error('Input unavailable');
     const response = await this.transport(`${this.baseUrl}/api/chat`, {
