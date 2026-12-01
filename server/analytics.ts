@@ -1,6 +1,6 @@
 import { z } from "zod"
 
-export const topics = ["greetings", "introductions", "courtesy", "numbers", "countries", "age", "family", "dates", "food", "shopping", "places"] as const
+export const topics = ["greetings", "introductions", "courtesy", "numbers", "countries", "age", "family", "dates", "food", "shopping", "places", "time", "study", "hobbies", "weather", "transport", "home", "people"] as const
 export const skills = ["vocabulary", "grammar", "reading", "listening", "writing"] as const
 
 export function accuracySummary(results: unknown[]) {
