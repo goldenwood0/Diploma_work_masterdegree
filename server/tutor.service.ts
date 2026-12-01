@@ -4,7 +4,7 @@ import { Database } from './database.js';
 import { searchableContent } from './content-search.js';
 import { TutorBudgetError } from './tutor-budget.js';
 import { QuizChecks } from './quiz-checks.js';
-import { TUTOR_PROVIDER, chatInstructions, missingHanzi, tutorInstructions, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, missingHanzi, stripInsufficientOpening, tutorInstructions, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
 
 const errorSummary = z.object({ items: z.array(z.object({ correct: z.boolean(), question: z.object({
   kind: z.enum(['choice', 'match', 'order', 'gap', 'input', 'dictation']),
@@ -127,6 +127,7 @@ export class TutorService {
         const second = await generate();
         if (!missingHanzi(second.text)) result = second;
       }
+      if (input.mode === 'mistakes') result.text = stripInsufficientOpening(result.text);
       result.text = redact(result.text);
       status = 'ok';
       return { ...result, provider: this.provider.kind };

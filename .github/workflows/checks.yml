@@ -39,6 +39,7 @@ jobs:
       - run: pnpm db:deploy
       - run: pnpm typecheck
       - run: pnpm test:i18n
+      - run: pnpm test:pinyin
       - run: pnpm test:csv
       - run: pnpm test:excel
       - run: pnpm test:voice

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Check, CircleCheck, CircleX, Sparkles } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, CircleCheck, CircleX, Sparkles } from 'lucide-react';
 import { checkAnswer, getQuiz, submitQuiz, type Answer, type Attempt, type Checked, type QuizData, type Question } from '../api/quiz';
 import { ApiError } from '../api/client';
 import { useLanguage } from '../i18n/LanguageProvider';
@@ -40,11 +40,11 @@ function Feedback({ attempt }: { attempt: Attempt }) {
 const answered = (q: Question, value: Answer | undefined) =>
   q.kind === 'match' || q.kind === 'order' ? Array.isArray(value) && value.length === (q.kind === 'match' ? q.left.length : q.options.length) && value.every(Boolean) : typeof value === 'string' && !!value.trim();
 
-type Props = { slug: string; userId: string; onPassed: (at: string) => void; onReviewMistakes?: (questionId?: string) => void };
+type Props = { slug: string; userId: string; onPassed: (at: string) => void; onReviewMistakes?: (questionId?: string) => void; next?: { href: string; title: string } };
 export default function QuizPanel(props: Props) {
   return <QuizSession key={`${props.userId}:${props.slug}`} {...props} />;
 }
-function QuizSession({ slug, userId, onPassed, onReviewMistakes }: Props) {
+function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) {
   const { t, language } = useLanguage();
   const [quiz, setQuiz] = useState<QuizData | null>(null);
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
@@ -158,12 +158,12 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes }: Props) {
   }
   return <section className="space-y-5 border-t border-border pt-6">
     <h2 className="text-2xl font-bold">{t(quiz?.kind === 'module' ? 'Тест модуля' : 'Тест урока')}</h2>
-    {draftStatus && <p role="status" aria-live="polite" className="text-sm text-foreground/70">{t(draftStatus)}</p>}
+    {draftStatus && draftStatus !== 'Ответы автоматически сохраняются в этом браузере.' && <p role="status" aria-live="polite" className="text-sm text-foreground/70">{t(draftStatus)}</p>}
     {retrying && !busy && !result && <p role="status">{t('Отправка не подтверждена. Повторите отправку; ответы сохранены и временно недоступны для изменения.')}</p>}
     {error && <div role="alert"><p>{t(error)}</p><button disabled={busy || accountChanged} className="underline" onClick={() => setReload(n => n + 1)}>{t('Обновить тест')}</button></div>}
     {!quiz && !error && <p role="status">{t('Загрузка…')}</p>}
     {quiz && <><p>{t('Порог прохождения')}: {quiz.passPercent}% · {t('Нужно верных ответов')}: {Math.ceil(quiz.questions.length * quiz.passPercent / 100)}/{quiz.questions.length}</p>
-      {result ? <><Feedback attempt={result} />{onReviewMistakes && result.id === quiz.attempts[0]?.id && result.result.items.some(item => !item.correct) && <button type="button" className="bg-primary text-primary-foreground rounded-xl px-5 py-3 mr-3" onClick={() => onReviewMistakes()}>{t('Разобрать ошибки с ИИ')}</button>}<button type="button" className="border border-border rounded-xl px-5 py-3" onClick={() => { setResult(null); setAnswers({}); setChecks({}); setCurrent(0); setRetrying(false); persist(makeDraft(userId, quiz, {})); setError(''); }}>{t('Пройти заново')}</button></> : <form className="space-y-5" onSubmit={e => { e.preventDefault(); const q = quiz.questions[current]; if (!checks[q.id] && !retrying) void check(); else if (current < quiz.questions.length - 1) goTo(current + 1); else void submit(); }}>
+      {result ? <><Feedback attempt={result} />{result.result.passed && next && <a href={next.href} className="mb-3 flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-primary px-6 text-center text-lg font-bold text-primary-foreground tablet:w-auto tablet:inline-flex tablet:mr-3">{t('Следующий урок')}: {next.title}<ArrowRight size={22} aria-hidden="true" /></a>}{onReviewMistakes && result.id === quiz.attempts[0]?.id && result.result.items.some(item => !item.correct) && <button type="button" className="bg-primary text-primary-foreground rounded-xl px-5 py-3 mr-3" onClick={() => onReviewMistakes()}>{t('Разобрать ошибки с ИИ')}</button>}<button type="button" className="border border-border rounded-xl px-5 py-3" onClick={() => { setResult(null); setAnswers({}); setChecks({}); setCurrent(0); setRetrying(false); persist(makeDraft(userId, quiz, {})); setError(''); }}>{t('Пройти заново')}</button></> : <form className="space-y-5" onSubmit={e => { e.preventDefault(); const q = quiz.questions[current]; if (!checks[q.id] && !retrying) void check(); else if (current < quiz.questions.length - 1) goTo(current + 1); else void submit(); }}>
         <div ref={questionTop} className="space-y-3 scroll-mt-24">
           <div className="flex items-center gap-2">
             {current > 0 && <button type="button" onClick={() => goTo(current - 1)} aria-label={t('Предыдущий вопрос')} title={t('Предыдущий вопрос')} className="-ml-2 flex size-11 shrink-0 items-center justify-center rounded-full hover:bg-secondary"><ArrowLeft size={22} aria-hidden="true" /></button>}

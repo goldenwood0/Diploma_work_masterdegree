@@ -154,7 +154,8 @@ export default function Dashboard({
                 <RefreshCw className="text-primary" aria-hidden="true" />
                 <h3 className="text-xl font-bold text-dark-green">{t("Повторение")}</h3>
                 <p className="text-muted-foreground">{t("Карточек доступно сейчас")}: {data.reviews.ready}</p>
-                <button type="button" onClick={() => onNavigate("reviews")} className="mt-auto min-h-12 rounded-xl border border-border font-bold text-dark-green hover:bg-secondary">
+                {data.reviews.ready === 0 && <p className="text-sm text-muted-foreground">{t("Сейчас повторять нечего. Новые карточки появятся после уроков и по расписанию повторений.")}</p>}
+                <button type="button" disabled={data.reviews.ready === 0} onClick={() => onNavigate("reviews")} className="mt-auto min-h-12 rounded-xl border border-border font-bold text-dark-green hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent">
                   {t("Повторить слова")}
                 </button>
               </article>

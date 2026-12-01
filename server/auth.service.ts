@@ -30,7 +30,7 @@ export class AuthService {
       if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') return genericMessage;
       throw error;
     }
-    await this.issueToken(user.id, user.email, 'VERIFY_EMAIL');
+    await this.issueToken(user.id, user.email, 'VERIFY_EMAIL', input.uiLanguage);
     return genericMessage;
   }
 
@@ -61,18 +61,18 @@ export class AuthService {
   async logoutAll(userId: string) { await this.db.session.deleteMany({ where: { userId } }); }
 
   async requestToken(email: string, purpose: TokenPurpose) {
-    const user = await this.db.user.findUnique({ where: { email } });
-    if (user && (purpose !== 'VERIFY_EMAIL' || !user.emailVerifiedAt)) await this.issueToken(user.id, email, purpose);
+    const user = await this.db.user.findUnique({ where: { email }, include: { settings: { select: { uiLanguage: true } } } });
+    if (user && (purpose !== 'VERIFY_EMAIL' || !user.emailVerifiedAt)) await this.issueToken(user.id, email, purpose, user.settings?.uiLanguage);
     return genericMessage;
   }
 
-  private async issueToken(userId: string, email: string, purpose: TokenPurpose) {
+  private async issueToken(userId: string, email: string, purpose: TokenPurpose, language?: string) {
     const raw = newToken();
     const record = await this.db.accountToken.create({ data: {
       userId, purpose, tokenHash: digest(raw),
       expiresAt: new Date(Date.now() + (purpose === 'RESET_PASSWORD' ? 30 : 24 * 60) * 60 * 1000),
     } });
-    try { await this.mail.send(email, purpose, raw); }
+    try { await this.mail.send(email, purpose, raw, language); }
     catch {
       await this.db.accountToken.delete({ where: { id: record.id } });
       throw new ServiceUnavailableException('Почта временно недоступна. Запросите письмо повторно позже.');
