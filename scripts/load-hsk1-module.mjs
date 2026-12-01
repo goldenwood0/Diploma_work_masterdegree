@@ -6,10 +6,14 @@
 //   $env:ZHPATH_ADMIN_EMAIL='admin@…'; $env:ZHPATH_ADMIN_PASSWORD='…'
 //   node --env-file=.env scripts/load-hsk1-module.mjs docs/hsk1-content/module3.json [--publish]
 // Without --publish the lessons stay drafts: send them to review and publish them in the admin UI.
+// --update also replaces existing published lessons with the file's version (e.g. module 1 with 6 tasks
+// per lesson: docs/hsk1-audit/proposed-content.json). It goes through a working copy, like the admin UI;
+// with --publish the new version is published and learners' progress on that lesson starts again.
 import { readFileSync } from 'node:fs';
 
 const [file = 'docs/hsk1-content/module3.json', ...flags] = process.argv.slice(2);
 const publish = flags.includes('--publish');
+const update = flags.includes('--update');
 const origin = process.env.APP_ORIGIN ?? 'http://127.0.0.1:8443';
 const api = `http://127.0.0.1:${process.env.API_PORT ?? 3001}/api`;
 const { ZHPATH_ADMIN_EMAIL: email, ZHPATH_ADMIN_PASSWORD: password } = process.env;
@@ -31,7 +35,20 @@ const { lessons: existing } = await call('GET', '/content/lessons');
 const anchor = existing.find(lesson => lesson.slug === 'hsk1-greetings');
 if (!anchor) throw new Error('Lesson hsk1-greetings not found: run the seed first.');
 for (const { slug, draft } of module.lessons) {
-  if (existing.some(lesson => lesson.slug === slug)) { console.log(`${slug}: already exists, skipped`); continue; }
+  const found = existing.find(lesson => lesson.slug === slug);
+  if (found && !update) { console.log(`${slug}: already exists, skipped`); continue; }
+  if (found) {
+    const detail = await call('GET', `/content/lessons/${found.id}`);
+    let version = detail.editVersion;
+    if (detail.published && !detail.hasDraft) ({ version } = await call('POST', `/content/lessons/${found.id}/draft`, { version }));
+    ({ version } = await call('PATCH', `/content/lessons/${found.id}`, { version, title: draft.title, minutes: draft.minutes, blocks: draft.blocks, ...(draft.quiz ? { quiz: draft.quiz } : {}) }));
+    if (publish) {
+      ({ version } = await call('POST', `/content/lessons/${found.id}/state`, { version, state: 'REVIEW' }));
+      await call('POST', `/content/lessons/${found.id}/state`, { version, state: 'PUBLISHED' });
+    }
+    console.log(`${slug}: updated${publish ? ' and published' : ' as a working copy'}`);
+    continue;
+  }
   const { id } = await call('POST', '/content/lessons', { unitId: anchor.unitId, slug, title: draft.title, minutes: draft.minutes });
   let { version } = await call('PATCH', `/content/lessons/${id}`, { version: 0, title: draft.title, minutes: draft.minutes, blocks: draft.blocks, ...(draft.quiz ? { quiz: draft.quiz } : {}) });
   if (publish) {
