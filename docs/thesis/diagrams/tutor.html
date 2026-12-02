@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>.st{display:flex;align-items:center;gap:12px}.n{width:34px;height:34px;border:2px solid #000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold}.st .box{flex:1;text-align:left}.dn{text-align:center;font-size:22px;line-height:18px}.side{font-size:16px;width:270px;border-left:2px solid #000;padding-left:10px}</style>
+<div class="wrap" style="width:1000px"><div class="col" style="gap:4px">
+<div class="st"><div class="n">1</div><div class="box">Запрос ученика: режим, урок, текст, история (до 6 реплик)</div><div class="side">ошибка схемы → 400</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">2</div><div class="box">Лимиты: 10 запросов в минуту, 1 одновременный на ученика, 20 всего</div><div class="side">превышение → 429</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">3</div><div class="box">Контекст: опубликованный и открытый урок, достигнутые блоки на языке ученика; для разбора ошибок — вопрос, ответ, правильный ответ, объяснение</div><div class="side">урок закрыт → 403</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">4</div><div class="box">Маскирование e-mail, ключей, токенов; ограничение 16 000 символов</div><div class="side">слишком длинно → 413</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">5</div><div class="box">Системная инструкция + данные (JSON, помечены как недоверенные) → поставщик LLM; тайм-аут 20 / 90 с</div><div class="side">сбой → 1 повтор; тайм-аут → 504</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">6</div><div class="box">Проверка ответа: схема; missingHanzi → повторный запрос → fillMissingHanzi по словам урока; stripInsufficientOpening; маскирование</div><div class="side">ответ без иероглифов исправляется</div></div><div class="dn">↓</div>
+<div class="st"><div class="n">7</div><div class="box">Ответ ученику + запись в журнал: статус, поставщик, токены (без текста)</div><div class="side"></div></div>
+</div></div>

@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>.e{border:2px solid #000;font-size:16px;width:220px;background:#fff;position:absolute}.e b{display:block;background:#ddd;border-bottom:2px solid #000;padding:4px;text-align:center;font-size:18px}.e div{padding:1px 6px}
+#c{position:relative;width:1070px;height:800px}svg{position:absolute;left:0;top:0}</style>
+<div class="wrap"><div id="c"><svg id="s" width="1070" height="800"></svg>
+<div class="e" id="UserSettings" style="left:20px;top:20px"><b>UserSettings</b><div>userId (PK, FK)</div><div>языки, уровень, цель</div><div>часовой пояс</div></div>
+<div class="e" id="Curriculum" style="left:290px;top:20px"><b>Curriculum</b><div>id (PK)</div><div>title (JSON)</div></div>
+<div class="e" id="CourseLevel" style="left:560px;top:20px"><b>CourseLevel</b><div>id (PK)</div><div>curriculumId (FK)</div><div>number</div></div>
+<div class="e" id="CourseUnit" style="left:830px;top:20px"><b>CourseUnit</b><div>id (PK)</div><div>levelId (FK)</div><div>position, title</div></div>
+<div class="e" id="User" style="left:20px;top:210px"><b>User</b><div>id (PK)</div><div>email (UK)</div><div>name, passwordHash</div><div>role</div><div>emailVerifiedAt</div></div>
+<div class="e" id="LessonProgress" style="left:290px;top:230px"><b>LessonProgress</b><div>userId, lessonId (PK, FK)</div><div>nextBlock, revision</div><div>completedAt</div></div>
+<div class="e" id="Lesson" style="left:560px;top:210px"><b>Lesson</b><div>id (PK), slug (UK)</div><div>unitId (FK)</div><div>prerequisiteId (FK)</div><div>published, revision</div><div>editorialState, draft</div></div>
+<div class="e" id="LessonBlock" style="left:830px;top:230px"><b>LessonBlock</b><div>id (PK), lessonId (FK)</div><div>position, kind</div><div>content (JSON)</div></div>
+<div class="e" id="Session" style="left:20px;top:440px"><b>Session</b><div>id (PK), userId (FK)</div><div>tokenHash</div><div>expiresAt</div></div>
+<div class="e" id="ReviewCard" style="left:290px;top:440px"><b>ReviewCard</b><div>id (PK), userId (FK)</div><div>wordKey, content</div><div>dueAt, interval</div><div>repetitions, version</div></div>
+<div class="e" id="Quiz" style="left:560px;top:440px"><b>Quiz</b><div>id (PK)</div><div>lessonId (FK, UK)</div><div>revision, passPercent</div><div>questions (JSON)</div></div>
+<div class="e" id="LessonChange" style="left:830px;top:440px"><b>LessonChange</b><div>id (PK), lessonId (FK)</div><div>actorId, action</div><div>snapshot (JSON)</div></div>
+<div class="e" id="ReviewEvent" style="left:290px;top:640px"><b>ReviewEvent</b><div>id (PK), cardId (FK)</div><div>rating, createdAt</div></div>
+<div class="e" id="QuizAttempt" style="left:560px;top:620px"><b>QuizAttempt</b><div>id (PK), userId, quizId (FK)</div><div>requestId, revisions</div><div>answers, result</div><div>score, passed</div></div>
+</div></div>
+<script>
+const s=document.getElementById('s'),R=id=>{const e=document.getElementById(id);return{x:e.offsetLeft,y:e.offsetTop,w:e.offsetWidth,h:e.offsetHeight}};
+const c=r=>[r.x+r.w/2,r.y+r.h/2];
+function line(pts,a,b){const p=document.createElementNS('http://www.w3.org/2000/svg','polyline');p.setAttribute('points',pts.map(q=>q.join(',')).join(' '));p.setAttribute('fill','none');p.setAttribute('stroke','#000');p.setAttribute('stroke-width','2');s.appendChild(p);
+ const lab=(t,q)=>{if(!t)return;const x=document.createElementNS('http://www.w3.org/2000/svg','text');x.textContent=t;x.setAttribute('x',q[0]+5);x.setAttribute('y',q[1]-5);x.setAttribute('font-size','17');x.setAttribute('font-family','Liberation Serif');s.appendChild(x)};lab(a,pts[1]?mid(pts[0],pts[1],0.25):pts[0]);lab(b,mid(pts[pts.length-2],pts[pts.length-1],0.75));}
+const mid=(p,q,t)=>[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t];
+// прямые связи между центрами (концы скрыты под прямоугольниками)
+const rel=[['User','UserSettings','1','1'],['User','Session','1','N'],['User','LessonProgress','1','N'],['LessonProgress','Lesson','N','1'],['Lesson','LessonBlock','1','N'],['Lesson','Quiz','1','1'],['Lesson','LessonChange','1','N'],['Curriculum','CourseLevel','1','N'],['CourseLevel','CourseUnit','1','N'],['CourseUnit','Lesson','1','N'],['ReviewCard','ReviewEvent','1','N'],['Quiz','QuizAttempt','1','N']];
+for(const [a,b,x,y] of rel){const A=R(a),B=R(b);const pa=c(A),pb=c(B);
+ // точки на границах
+ const edge=(r,p,q)=>{const dx=q[0]-p[0],dy=q[1]-p[1];const t=Math.min(Math.abs((r.w/2)/(dx||1e-9)),Math.abs((r.h/2)/(dy||1e-9)));return[p[0]+dx*t,p[1]+dy*t]};
+ line([edge(A,pa,pb),edge(B,pb,pa)],x,y);}
+// User–ReviewCard и User–QuizAttempt по коридору между столбцами
+const U=R('User');line([[U.x+U.w,U.y+U.h-30],[270,U.y+U.h-30],[270,505],[290,505]],'1','N');
+line([[U.x+U.w,U.y+U.h-12],[255,U.y+U.h-12],[255,780],[620,780],[620,R('QuizAttempt').y+R('QuizAttempt').h]],'1','N');
+// Lesson.prerequisiteId → Lesson
+const L=R('Lesson');line([[L.x+L.w-40,L.y],[L.x+L.w-40,L.y-25],[L.x+L.w+20,L.y-25],[L.x+L.w+20,L.y+20],[L.x+L.w,L.y+20]],'','');
+</script>

@@ -6,6 +6,9 @@
 > Загрузка через работающий API под администратором:
 > `node --env-file=.env scripts/load-hsk1-module.mjs docs/hsk1-content/module3.json`
 > (без `--publish` уроки остаются черновиками; с `--publish` сразу публикуются, как модуль 2).
+> На новой базе после seed весь курс загружается тремя командами по порядку:
+> `proposed-content.json --update --publish` (уроки 1–4 и тест в версии с 6 и 10 заданиями),
+> `module2.json --publish`, `module3.json --publish`.
 > Лист проверки [REVIEW_SHEET.md](REVIEW_SHEET.md) дополнен модулем 3. Казахский писал не носитель
 > языка; аудио для уроков 13–19 нет.
 >
