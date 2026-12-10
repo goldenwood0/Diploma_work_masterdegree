@@ -251,7 +251,7 @@ test('tutor asks once more when the model drops the characters, and keeps the an
   assert.equal(stripInsufficientOpening('There is not enough information about previous lessons.\nYour answer 再见 means goodbye, but the task asked for thank you: 谢谢.'), 'Your answer 再见 means goodbye, but the task asked for thank you: 谢谢.');
   assert.equal(stripInsufficientOpening('Недостаточно информации.'), 'Недостаточно информации.');
   assert.equal(stripInsufficientOpening('Ответ 你好 верный, а 您好 вежливее.'), 'Ответ 你好 верный, а 您好 вежливее.');
-  for (const good of ['谢谢 (xièxie) — thank you', '我爱你（wǒ ài nǐ）', 'No Chinese here (just English).', '你好 (nǐ hǎo), 早上好 (zǎoshang hǎo)', '«中国» (Zhōngguó)', '"中国" (Zhōngguó)']) assert.equal(missingHanzi(good), false, good);
+  for (const good of ['谢谢 (xièxie) — thank you', '我爱你（wǒ ài nǐ）', 'No Chinese here (just English).', '你好 (nǐ hǎo), 早上好 (zǎoshang hǎo)', '«中国» (Zhōngguó)', '"中国" (Zhōngguó)', '你好! (Nǐ hǎo!)', '我不去。(Wǒ bú qù.)', '你叫什么名字?(nǐ jiào shénme míngzi?)']) assert.equal(missingHanzi(good), false, good);
 });
 
 test('a failed provider call is retried once, a second failure is a provider error', async () => {
