@@ -60,8 +60,10 @@ export function fillMissingHanzi(text: string, words: Array<{ hanzi: string; pin
     return hanzi ? `${hanzi} (${pinyin.trim()})` : whole;
   });
 }
+// Punctuation between the characters and the brackets is fine: 你好! (Nǐ hǎo!), 我不去。(Wǒ bú qù.)
+// Claude writes it this way; without this every such answer was generated twice (live check 10.12.2026).
 export function missingHanzi(text: string) {
-  return /(^|[^一-鿿\s"'«»“”「」])\s*\((?=[^)]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])[^)]{1,60}\)|""|«»|“”/.test(text);
+  return /(?<![一-鿿][\s"'«»“”「」。！？，、；：!?.,;:]*)\((?=[^)]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])[^)]{1,60}\)|""|«»|“”/.test(text);
 }
 export interface TutorEnvelope {
   system: string;

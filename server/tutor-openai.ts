@@ -2,6 +2,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { TutorBudget } from './tutor-budget.js';
+import { CLAUDE_MODEL, CLAUDE_RESERVE_CENTS, ClaudeTutorProvider } from './tutor-claude.js';
 import { DEFAULT_OLLAMA_MODEL, OllamaTutorProvider, localOllamaUrl } from './tutor-ollama.js';
 import { unconfiguredProvider, type TutorEnvelope, type TutorProvider } from './tutor-provider.js';
 
@@ -62,6 +63,10 @@ export function createTutorProvider(): TutorProvider {
   if (choice === 'ollama') {
     try { return new OllamaTutorProvider(localOllamaUrl(process.env.ZHPATH_OLLAMA_URL), process.env.ZHPATH_OLLAMA_MODEL || DEFAULT_OLLAMA_MODEL); }
     catch (error) { console.error(`AI tutor disabled: ${(error as Error).message}`); return unconfiguredProvider; }
+  }
+  if (choice === 'claude') {
+    if (!process.env.ANTHROPIC_API_KEY) return unconfiguredProvider;
+    return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget-claude.json', import.meta.url))), { model: CLAUDE_MODEL, reserveCents: CLAUDE_RESERVE_CENTS }));
   }
   if (choice !== 'openai' || !process.env.OPENAI_API_KEY) return unconfiguredProvider;
   return new OpenAiTutorProvider(process.env.OPENAI_API_KEY, new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget.json', import.meta.url)))));
