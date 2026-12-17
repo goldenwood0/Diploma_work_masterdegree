@@ -1,6 +1,6 @@
 """Собирает диссертацию в .docx по требованиям КарУ им. Е.А. Букетова.
 
-Источник: docs/thesis/meta.json, docs/thesis/*.md (по порядку имён), docs/thesis/references.txt.
+Источник: docs/thesis/meta.json (+ meta.local.json с личными данными, вне git), docs/thesis/*.md (по порядку имён), docs/thesis/references.txt.
 Запуск: python scripts/build-thesis.py [выходной.docx]
 
 Разметка глав (.md):
@@ -347,6 +347,9 @@ class Builder:
 
 def load():
     meta = json.loads((SRC / 'meta.json').read_text(encoding='utf-8'))
+    # Личные данные автора хранятся только локально, вне git
+    local = SRC / 'meta.local.json'
+    if local.exists(): meta.update(json.loads(local.read_text(encoding='utf-8')))
     refs = {}
     for line in (SRC / 'references.txt').read_text(encoding='utf-8').splitlines():
         if line.strip() and not line.startswith('#'):
