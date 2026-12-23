@@ -1,7 +1,10 @@
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
+import { getConfig } from './config.js';
+import type { Database } from './database.js';
 import { TutorBudget } from './tutor-budget.js';
+import { DatabaseTutorBudget } from './tutor-ledger.js';
 import { CLAUDE_MODEL, CLAUDE_RESERVE_CENTS, ClaudeTutorProvider } from './tutor-claude.js';
 import { DEFAULT_OLLAMA_MODEL, OllamaTutorProvider, localOllamaUrl } from './tutor-ollama.js';
 import { unconfiguredProvider, type TutorEnvelope, type TutorProvider } from './tutor-provider.js';
@@ -56,7 +59,7 @@ export class OpenAiTutorProvider implements TutorProvider {
     return { text, ...(parsed.usage ? { usage: { inputTokens: parsed.usage.input_tokens, outputTokens: parsed.usage.output_tokens } } : {}) };
   }
 }
-export function createTutorProvider(): TutorProvider {
+export function createTutorProvider(db?: Database): TutorProvider {
   // Fail closed until server-side activation is explicitly configured. Never VITE_*.
   if (process.env.ZHPATH_TUTOR_ENABLED !== 'true') return unconfiguredProvider;
   const choice = process.env.ZHPATH_TUTOR_PROVIDER || 'openai';
@@ -66,6 +69,10 @@ export function createTutorProvider(): TutorProvider {
   }
   if (choice === 'claude') {
     if (!process.env.ANTHROPIC_API_KEY) return unconfiguredProvider;
+    if (process.env.ZHPATH_HOSTED === 'true') {
+      if (!db) return unconfiguredProvider;
+      return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new DatabaseTutorBudget(db, { id: 'claude', reserveCents: CLAUDE_RESERVE_CENTS, limitCents: getConfig().ZHPATH_TUTOR_BUDGET_CENTS }));
+    }
     return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget-claude.json', import.meta.url))), { model: CLAUDE_MODEL, reserveCents: CLAUDE_RESERVE_CENTS }));
   }
   if (choice !== 'openai' || !process.env.OPENAI_API_KEY) return unconfiguredProvider;

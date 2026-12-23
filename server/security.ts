@@ -33,6 +33,15 @@ export class OriginGuard implements CanActivate {
   }
 }
 
+// The hosted demo has no mail service, and open accounts could spend the AI budget.
+@Injectable()
+export class OpenRegistrationGuard implements CanActivate {
+  canActivate() {
+    if (getConfig().ZHPATH_HOSTED === 'true') throw new ForbiddenException('На демонстрационном сайте регистрация закрыта. Войдите с выданным аккаунтом.');
+    return true;
+  }
+}
+
 // Single-instance MVP limiter. Move to a shared store before adding API replicas.
 @Injectable()
 export class AuthRateGuard implements CanActivate {

@@ -597,6 +597,10 @@ export const messages: Record<string, { en: string; kk: string }> = {
     "en": "Too many requests. Please try later.",
     "kk": "Сұрау тым көп. Кейінірек көріңіз."
   },
+  "На демонстрационном сайте регистрация закрыта. Войдите с выданным аккаунтом.": {
+    "en": "Registration is closed on the demo site. Sign in with the account you were given.",
+    "kk": "Демонстрациялық сайтта тіркелу жабық. Берілген аккаунтпен кіріңіз."
+  },
   "Слишком много попыток. Попробуйте через 15 минут.": {
     "en": "Too many attempts. Try again in 15 minutes.",
     "kk": "Әрекет тым көп. 15 минуттан кейін қайталаңыз."
