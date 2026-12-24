@@ -1,6 +1,8 @@
 import { ChevronDown, Search, Sparkles } from 'lucide-react';
 import { forwardRef, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import AccessibilityLink from './AccessibilityLink';
+import ReadAloud from './ReadAloud';
 import AppearanceMenu from './AppearanceMenu';
 import { useCourse } from '../app/course';
 import type { Account } from '../api/auth';
@@ -49,9 +51,9 @@ const AppHeader = forwardRef<HTMLElement, {
   return (
     <header ref={ref} className="app-header sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur-md">
       <div className="page-container flex h-16 items-center gap-3 tablet:h-[72px] desktop:gap-6">
-        <button type="button" aria-label={`ZhPath — ${t('Главная')}`} className="flex min-h-11 shrink-0 items-center gap-2 rounded-lg" onClick={() => onNavigate('dashboard')}>
+        <button type="button" className="flex min-h-11 shrink-0 items-center gap-2 rounded-lg" onClick={() => onNavigate('dashboard')}>
           <span aria-hidden="true" lang={course.lang} className="sc-text flex size-9 items-center justify-center rounded-lg bg-primary text-xl font-bold text-primary-foreground">{course.glyph}</span>
-          <span className="text-xl font-bold tracking-tight text-dark-green max-[24rem]:hidden">ZhPath</span>
+          <span className="text-xl font-bold tracking-tight text-dark-green max-[24rem]:hidden">ZhPath</span><span className="sr-only">{t('Главная')}</span>
         </button>
 
         <nav aria-label={t('Основная навигация')} className="hidden items-center gap-1 tablet:flex">
@@ -63,7 +65,7 @@ const AppHeader = forwardRef<HTMLElement, {
           </div>
         </nav>
 
-        <form role="search" onSubmit={search} className="ml-auto hidden min-w-0 flex-1 lg:flex desktop:max-w-xl">
+        <form role="search" onSubmit={search} className="header-search ml-auto hidden min-w-0 flex-1 lg:flex desktop:max-w-xl">
           <label className="search-field flex min-h-11 w-full min-w-0 items-center gap-2 rounded-xl border border-border bg-background px-3 focus-within:border-primary">
             <Search size={20} aria-hidden="true" className="shrink-0 text-muted-foreground" />
             <span className="sr-only">{t('Поиск уроков')}</span>
@@ -72,12 +74,13 @@ const AppHeader = forwardRef<HTMLElement, {
           </label>
         </form>
 
-        <div className="ml-auto flex shrink-0 items-center gap-1 tablet:gap-2 lg:ml-0">
+        <div className="header-tools flex shrink-0 items-center gap-1 tablet:gap-2">
           <CourseSwitch onSwitched={onSwitched} />
           <button type="button" aria-label={t('Поиск уроков')} onClick={() => { window.location.hash = '/courses?focus=search'; }}
-            className="flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary lg:hidden">
+            className="header-search flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary lg:hidden">
             <Search size={24} aria-hidden="true" />
           </button>
+          <AccessibilityLink icon current={current === 'accessibility'} />
           <AppearanceMenu />
           <button type="button" aria-label={t('Открыть ИИ-помощника')} title={t('Открыть ИИ-помощника')} aria-haspopup="dialog" aria-expanded={aiOpen} onClick={onOpenAi}
             className="flex size-11 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors hover:bg-accent/85">
@@ -89,6 +92,7 @@ const AppHeader = forwardRef<HTMLElement, {
           </button>
         </div>
       </div>
+      <ReadAloud />
     </header>
   );
 });

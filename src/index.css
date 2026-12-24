@@ -1,6 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif:wght@600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 @import "./themes.css";
+@import "./accessibility.css";
 
 @theme {
   /* ПР6 breakpoints: phone < 768, tablet 768–1199, desktop ≥ 1200. */
@@ -8,7 +9,7 @@
   --breakpoint-desktop: 75rem;
 
   /* Names of the tokens Tailwind makes utilities for. The values per style are in themes.css. */
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Manrope', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
@@ -95,6 +96,9 @@ body {
 /* Many characters share a code point but are drawn differently in Japanese (直, 今, 语/語). */
 :lang(ja) {
   font-family: var(--font-ja);
+}
+:lang(zh):not(:lang(zh-Latn)) {
+  font-family: var(--font-sc);
 }
 
 /* Measured navigation height includes wrapped labels and the device safe area. */

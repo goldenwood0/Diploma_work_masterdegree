@@ -1,6 +1,7 @@
 import { Palette } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import AccessibilityLink from './AccessibilityLink';
 import AppearancePicker from './AppearancePicker';
 
 /** Header button with the style picker, so the look can be changed from any screen. */
@@ -33,6 +34,7 @@ export default function AppearanceMenu() {
     </button>
     {open && <div role="group" aria-label={t('Оформление')}
       className="absolute inset-x-4 top-full z-50 mt-2 max-h-[calc(100dvh-var(--app-header-height,0px)-var(--mobile-nav-height,0px)-1rem)] overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-lg tablet:left-auto tablet:right-0 tablet:w-96">
+      <div className="mb-4" onClick={() => setOpen(false)}><AccessibilityLink /></div>
       <AppearancePicker compact />
     </div>}
   </div>;

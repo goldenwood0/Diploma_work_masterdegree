@@ -194,7 +194,7 @@ export default function PronunciationCheck({
               </p>
             )}
             {lang === "ja-JP" && result.verdict === "wrong" && (
-              <p className="text-sm text-foreground/65">
+              <p className="text-sm text-muted-foreground">
                 {t(
                   "Если услышано слово с тем же чтением, но другими кандзи, произношение верное.",
                 )}

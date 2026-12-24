@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useSimple } from '../../app/appearance';
+import { readingLang } from '../../app/course';
 import { choicesFor, type Front } from '../../app/studySession';
 import { languageTag, speak } from '../../app/speech';
 import type { Card, Rating } from '../../api/reviews';
 import type { Memory } from '../../content/memory';
 import { useLanguage } from '../../i18n/LanguageProvider';
+import CourseText from '../CourseText';
 import CharacterPractice from '../CharacterPractice';
 import Cognate from '../Cognate';
 import HskBadge from '../HskBadge';
@@ -18,6 +21,7 @@ const styles: Record<Rating, string> = {
   good: 'border-primary bg-secondary text-primary',
   easy: 'border-primary bg-primary text-primary-foreground',
 };
+const simpleRatings: [Rating, string][] = [['again', 'Не помню'], ['good', 'Помню']];
 function Writing({ text }: { text: string }) {
   const { t } = useLanguage();
   const [open, setOpen] = useState(false);
@@ -33,6 +37,8 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
   const [revealed, setRevealed] = useState(false);
   const [clue, setClue] = useState(false);
   const [chosen, setChosen] = useState<string | null>(null);
+  const simple = useSimple();
+  const ratings = simple ? simpleRatings : Object.entries(ratingLabels) as [Rating, string][];
   const answer = useRef<HTMLDivElement>(null);
   const { hanzi, pinyin, translation } = card.content;
   // Options must not move while the card is open, even when the list of cards is updated.
@@ -54,18 +60,19 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
       if (!revealed) {
         if (options[index]) reveal(options[index].id);
         else if (event.key === ' ' && !options.length && !event.target.closest('button, a, summary')) { event.preventDefault(); reveal(); }
-      } else if (index >= 0 && index < 4 && !busy) onRate((Object.keys(ratingLabels) as Rating[])[index]);
+      } else if (index >= 0 && index < ratings.length && !busy) onRate(ratings[index][0]);
     }
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
   });
+  const reading = readingLang(card.language, pinyin);
   const word = <p lang={languageTag(card.language)} className="sc-text text-6xl leading-tight font-medium wrap-anywhere">{hanzi}</p>;
   const interval = (rating: Rating) => { const days = card.next?.[rating]; return days === undefined ? '' : days ? `${days} ${t('дн.')}` : `10 ${t('мин.')}`; };
   return <article className="space-y-5 rounded-3xl border border-border bg-card p-5 text-center shadow-sm sm:p-8">
     {!revealed ? <div className="flex min-h-72 flex-col items-center justify-center gap-6">
-      {front === 'audio' ? <ListenButton text={hanzi} language={card.language} large /> : front === 'meaning' ? <><WordPicture memory={memory} /><p className="text-3xl">{translation[lang]}</p></> : front === 'reading' ? <p className="text-4xl">{pinyin}</p> : word}
+      {front === 'audio' ? <ListenButton text={hanzi} language={card.language} large /> : front === 'meaning' ? <><WordPicture memory={memory} /><p className="text-3xl"><CourseText text={translation[lang]} /></p></> : front === 'reading' ? <p lang={reading} className="text-4xl">{pinyin}</p> : word}
       {clue && front !== 'meaning' && <WordPicture memory={memory} />}
-      {options.length > 0 ? <><p className="text-muted-foreground">{t('Что значит это слово?')}</p><div className="grid w-full gap-3 sm:grid-cols-2">{options.map((option, index) => <button type="button" key={option.id} onClick={() => reveal(option.id)} className="min-h-14 rounded-xl border border-border px-4 py-3 text-left hover:bg-secondary"><span className="mr-2 text-muted-foreground" aria-hidden="true">{index + 1}</span>{option.content.translation[lang]}</button>)}</div></>
+      {options.length > 0 ? <><p className="text-muted-foreground">{t('Что значит это слово?')}</p><div className="grid w-full gap-3 sm:grid-cols-2">{options.map((option, index) => <button type="button" key={option.id} onClick={() => reveal(option.id)} className="min-h-14 rounded-xl border border-border px-4 py-3 text-left hover:bg-secondary"><span className="mr-2 text-muted-foreground" aria-hidden="true">{index + 1}</span><CourseText text={option.content.translation[lang]} /></button>)}</div></>
         : <><p className="text-muted-foreground">{t(front === 'meaning' ? 'Вспомните слово и как оно читается.' : 'Вспомните значение, затем откройте ответ.')}</p>
           <div className="flex flex-wrap justify-center gap-3">
             {memory?.image && !clue && front !== 'meaning' && <button type="button" onClick={() => setClue(true)} className="min-h-12 rounded-xl border border-border px-5">{t('Подсказка-картинка')}</button>}
@@ -73,14 +80,14 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
           </div></>}
     </div> : <div ref={answer} tabIndex={-1} className="study-answer space-y-5">
       {chosen !== null && <p role="status" className={`font-semibold ${chosen === card.id ? 'text-primary' : 'text-danger'}`}>{chosen === card.id ? `✓ ${t('Верно')}` : `✕ ${t('Вы выбрали')}: ${cards.find(option => option.id === chosen)?.content.translation[lang]}`}</p>}
-      <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"><WordPicture memory={memory} size="medium" /><div className="flex flex-col items-center gap-2">{word}<p className="text-xl text-primary">{pinyin}</p><p className="text-xl">{translation[lang]}</p>
+      <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"><WordPicture memory={memory} size="medium" /><div className="flex flex-col items-center gap-2">{word}<p lang={reading} className="text-xl text-primary">{pinyin}</p><p className="text-xl"><CourseText text={translation[lang]} /></p>
         <div className="flex flex-wrap items-center justify-center gap-3"><HskBadge word={hanzi} /><ListenButton text={hanzi} language={card.language} /></div></div></div>
-      <Cognate word={card.content} />
+      {!simple && <><Cognate word={card.content} />
       <MemoryHint card={card} memory={memory} onNote={onNote} />
-      <Writing text={hanzi} />
+      <Writing text={hanzi} /></>}
       <div role="group" aria-label={t('Насколько хорошо вы знаете слово?')} className="study-ratings sticky -mx-2 space-y-2 rounded-2xl bg-card p-2">
         <p className="font-medium max-sm:text-sm">{t('Насколько хорошо вы знаете слово?')}</p>
-        <div className="grid grid-cols-4 gap-2">{(Object.entries(ratingLabels) as [Rating, string][]).map(([rating, label], index) => <button type="button" key={rating} disabled={busy} aria-keyshortcuts={String(index + 1)} onClick={() => onRate(rating)} className={`flex min-h-16 flex-col items-center justify-center rounded-xl border-2 px-1 py-2 disabled:opacity-40 ${styles[rating]} ${suggested === rating ? 'ring-4 ring-ring' : ''}`}><span className="text-sm leading-tight font-bold sm:text-base">{t(label)}</span><span className="text-xs">{interval(rating)}</span></button>)}</div>
+        <div className={`grid gap-2 ${simple ? 'grid-cols-2' : 'grid-cols-4'}`}>{ratings.map(([rating, label], index) => <button type="button" key={rating} disabled={busy} aria-keyshortcuts={String(index + 1)} onClick={() => onRate(rating)} className={`flex min-h-16 flex-col items-center justify-center rounded-xl border-2 px-1 py-2 disabled:opacity-40 ${styles[rating]} ${suggested === rating ? 'ring-4 ring-ring' : ''}`}><span className="text-sm leading-tight font-bold sm:text-base">{t(label)}</span>{!simple && <span className="text-xs">{interval(rating)}</span>}</button>)}</div>
       </div>
     </div>}
   </article>;

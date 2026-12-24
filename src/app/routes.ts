@@ -7,6 +7,7 @@ export const routes = {
   card: "/card",
   dictionary: "/dictionary",
   rules: "/rules",
+  accessibility: "/accessibility",
   reviews: "/reviews",
   content: "/content",
   users: "/users",

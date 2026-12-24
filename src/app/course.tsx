@@ -27,6 +27,10 @@ export function levelLabel(language: CourseLanguage, number: number) {
   return number === 0 ? 'Кана' : `JLPT N${6 - number}`;
 }
 
+/** `lang` of a reading: kana is Japanese text, pinyin and romaji are Latin transcription. */
+export const readingLang = (language: string, reading: string) =>
+  language === 'zh' ? 'zh-Latn' : /[ぁ-ヺ]/.test(reading) ? 'ja-JP' : 'ja-Latn';
+
 const Context = createContext<Course>(courses.zh);
 /** The learner's current course; a lesson page provides the language of the opened lesson. */
 export function CourseProvider({ language, children }: { language: CourseLanguage; children: ReactNode }) {

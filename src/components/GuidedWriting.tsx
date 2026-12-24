@@ -80,6 +80,6 @@ export default function GuidedWriting({ character }: { character: string }) {
       <button disabled={!step} className="border border-border rounded-xl px-4 py-3 disabled:opacity-40" onClick={()=>{cancel();setStep(n=>n-1);setFeedback("")}}>{t("Отменить черту")}</button>
       <button className="border border-border rounded-xl px-4 py-3" onClick={()=>{cancel();setStep(0);setFeedback("")}}>{t("Сначала")}</button>
     </div>
-    <p className="text-sm text-foreground/65">{t("Подсказки приблизительные. Принятая черта заменяется образцом. Это упражнение не оценивает качество почерка; результат не сохраняется в аккаунте.")}</p>
+    <p className="text-sm text-muted-foreground">{t("Подсказки приблизительные. Принятая черта заменяется образцом. Это упражнение не оценивает качество почерка; результат не сохраняется в аккаунте.")}</p>
   </section>
 }

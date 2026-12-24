@@ -90,7 +90,7 @@ export default function LanguageIntro({ onNavigate }: { onNavigate: (screen: Scr
 
     <Section id="intro-history" title={t('Краткая история')}>
       <ol className={`${card} divide-y divide-border`}>
-        {intro.history.map(item => <li key={item.when.ru} className="grid gap-x-6 gap-y-1 py-4 first:pt-0 last:pb-0 tablet:grid-cols-[11rem_minmax(0,1fr)]">
+        {intro.history.map(item => <li key={item.when.ru} className="grid grid-cols-[minmax(0,1fr)] gap-x-6 gap-y-1 py-4 first:pt-0 last:pb-0 tablet:grid-cols-[11rem_minmax(0,1fr)]">
           <h3 className="font-bold text-primary">{item.when[language]}</h3>
           <div><p>{item.text[language]}</p>{sources(item.sources)}</div>
         </li>)}

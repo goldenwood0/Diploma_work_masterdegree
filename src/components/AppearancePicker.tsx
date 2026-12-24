@@ -1,13 +1,16 @@
-import { useId } from 'react';
-import { styles, themes, useAppearance } from '../app/appearance';
+import { useEffect, useId } from 'react';
+import { fonts, hanziFonts, sizes, styles, themes, useResolvedTheme, useSetting } from '../app/appearance';
 import { useLanguage } from '../i18n/LanguageProvider';
+import ChoiceGroup from './ChoiceGroup';
 
 const focus = 'has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary';
 
-/** Style and brightness choice. Each preview is drawn with the real tokens of its style. */
+/** Style, brightness, fonts and text size. Each preview is drawn with the real tokens of its choice. */
 export default function AppearancePicker({ compact = false }: { compact?: boolean }) {
   const { t } = useLanguage();
-  const { style, theme, resolvedTheme, setStyle, setTheme } = useAppearance();
+  const [style, setStyle] = useSetting('style');
+  const [theme, setTheme] = useSetting('theme');
+  const resolvedTheme = useResolvedTheme();
   const id = useId();
   return <div className="space-y-5">
     <fieldset>
@@ -26,16 +29,29 @@ export default function AppearancePicker({ compact = false }: { compact?: boolea
         </label>)}
       </div>
     </fieldset>
-    <fieldset>
-      <legend className="mb-2 font-medium">{t('Яркость')}</legend>
-      <div className="flex flex-wrap gap-2">
-        {themes.map(item => <label key={item.id}
-          className={`flex min-h-11 cursor-pointer items-center rounded-xl border px-3 text-sm ${focus} ${theme === item.id ? 'border-primary bg-primary font-bold text-primary-foreground' : 'border-border font-medium hover:bg-secondary'}`}>
-          <input type="radio" name={`${id}-theme`} value={item.id} checked={theme === item.id} onChange={() => setTheme(item.id)} className="sr-only" />
-          {t(item.label)}
-        </label>)}
-      </div>
-    </fieldset>
+    <ChoiceGroup legend="Яркость" items={themes} value={theme} onChange={setTheme} />
+    <TextSettings />
     <p className="text-sm text-muted-foreground">{t('Оформление применяется сразу и запоминается в этом браузере.')}</p>
   </div>;
+}
+
+/** Fonts and text size; also part of the accessibility page. */
+export function TextSettings() {
+  const { t } = useLanguage();
+  const [style] = useSetting('style');
+  const [font, setFont] = useSetting('font');
+  const [hanzi, setHanzi] = useSetting('hanzi');
+  const [size, setSize] = useSetting('size');
+  useEffect(() => { window.dispatchEvent(new Event('zhpath-fonts-preview')); }, []);
+  // "As in the style" shows the font of the style, whatever is chosen now.
+  const own = (item: { id: string }) => item.id === 'style' ? { 'data-style': style } : {};
+  return <>
+    <ChoiceGroup legend="Размер текста" items={sizes} value={size} onChange={setSize}
+      sample={item => <span aria-hidden="true" className="font-bold" style={{ fontSize: `${Number(item.id) / 100}em` }}>А</span>} />
+    <ChoiceGroup legend="Шрифт текста" items={fonts} value={font} onChange={setFont}
+      sample={item => <span aria-hidden="true" lang="kk" data-font={item.id} {...own(item)} className="font-sans text-lg">Аәғқ</span>} />
+    <ChoiceGroup legend="Шрифт иероглифов и каны" items={hanziFonts} value={hanzi} onChange={setHanzi}
+      sample={item => <span aria-hidden="true" data-hanzi={item.id} {...own(item)} className="text-xl"><span lang="zh-CN" className="sc-text">汉</span><span lang="ja-JP">あ</span></span>} />
+    <p className="rounded-xl bg-secondary p-3">{t('Так выглядит текст.')} <span lang="zh-CN" className="sc-text">你好</span> <span lang="zh-Latn">nǐ hǎo</span> · <span lang="ja-JP">こんにちは</span></p>
+  </>;
 }

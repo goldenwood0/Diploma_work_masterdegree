@@ -11,7 +11,7 @@ export default function AccuracyStats({ data }: { data: LearningStats }) {
   ]
   return <section className="bg-card border border-border rounded-2xl p-6 space-y-6" aria-labelledby="accuracy-title">
     <h2 id="accuracy-title" className="text-xl font-semibold">{t("Точность по темам и навыкам")}</h2>
-    <p className="text-sm text-foreground/65">{t("Последняя попытка каждого актуального опубликованного теста за 30 дней. Пересдача заменяет прежний результат.")}</p>
+    <p className="text-sm text-muted-foreground">{t("Последняя попытка каждого актуального опубликованного теста за 30 дней. Пересдача заменяет прежний результат.")}</p>
     {tables.map(table => <div key={table.title} className="space-y-3">
       <table className="w-full text-sm">
         <caption className="text-left text-lg font-semibold mb-3">{table.title}</caption>
@@ -24,7 +24,7 @@ export default function AccuracyStats({ data }: { data: LearningStats }) {
       </table>
       {table.unclassified > 0 && <p className="text-sm">{t("Ответов без разметки")}: {table.unclassified}</p>}
     </div>)}
-    <p className="text-sm text-foreground/65">{t("Один ответ — одно задание. Темы и навыки задаёт редактор; старые ответы без разметки не распределяются автоматически. Это ориентир по выполненным заданиям, а не оценка уровня языка.")}</p>
-    <p className="text-sm text-foreground/65">{t("Письменная речь не оценивает почерк. Голосовая самопроверка и SRS в эти проценты не входят.")}</p>
+    <p className="text-sm text-muted-foreground">{t("Один ответ — одно задание. Темы и навыки задаёт редактор; старые ответы без разметки не распределяются автоматически. Это ориентир по выполненным заданиям, а не оценка уровня языка.")}</p>
+    <p className="text-sm text-muted-foreground">{t("Письменная речь не оценивает почерк. Голосовая самопроверка и SRS в эти проценты не входят.")}</p>
   </section>
 }

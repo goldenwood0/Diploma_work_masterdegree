@@ -3,6 +3,8 @@ import { ArrowLeft, ArrowRight, Check, CircleCheck, CircleX, Sparkles } from 'lu
 import { checkAnswer, getQuiz, submitQuiz, type Answer, type Attempt, type Checked, type QuizData, type Question } from '../api/quiz';
 import { ApiError } from '../api/client';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { useSimple } from '../app/appearance';
+import CourseText from './CourseText';
 import QuizQuestion from './QuizQuestion';
 import { readDraft, writeDraft, clearDraft, makeDraft, type QuizDraft } from '../api/quizDraft';
 
@@ -17,8 +19,8 @@ function CheckResult({ checked, onExplain }: { checked: Checked; onExplain?: () 
     <p className={`flex items-center gap-2 text-lg font-bold ${checked.correct ? 'text-primary' : 'text-danger'}`}>
       {checked.correct ? <CircleCheck size={24} aria-hidden="true" /> : <CircleX size={24} aria-hidden="true" />}{t(checked.correct ? 'Верно!' : 'Неверно')}
     </p>
-    {!checked.correct && <p><span className="font-semibold">{t('Правильный ответ')}:</span> {expectedText(checked.expected, lang)}</p>}
-    <p className="whitespace-pre-line text-foreground/80">{checked.explanation[lang]}</p>
+    {!checked.correct && <p><span className="font-semibold">{t('Правильный ответ')}:</span> <CourseText text={expectedText(checked.expected, lang)} /></p>}
+    <p className="whitespace-pre-line text-foreground/80"><CourseText text={checked.explanation[lang]} /></p>
     {!checked.correct && onExplain && <button type="button" onClick={onExplain} className="flex min-h-11 items-center gap-2 rounded-xl bg-accent px-4 font-bold text-accent-foreground hover:bg-accent/85">
       <Sparkles size={20} aria-hidden="true" />{t('Объясни ошибку')}</button>}
   </div>;
@@ -33,7 +35,7 @@ function Feedback({ attempt }: { attempt: Attempt }) {
       const show = (id: string) => choices.find(o => o.id === id)?.text[lang] ?? id;
       const given = Array.isArray(item.value) ? item.value.map(show).join(' · ') : show(item.value);
       const expected = typeof item.expected === 'string' ? item.expected : Array.isArray(item.expected) ? item.expected.map(v => v[lang]).join(' · ') : item.expected[lang];
-      return <div key={q.id} className="border border-border rounded-xl p-4 space-y-2"><p className="font-semibold">{i + 1}. {q.prompt[lang]}</p><p>{t(item.correct ? 'Верно' : 'Неверно')}</p><p>{t('Ваш ответ')}: {given}</p><p>{t('Правильный ответ')}: {expected}</p><p className="text-foreground/70">{item.explanation[lang]}</p></div>;
+      return <div key={q.id} className="border border-border rounded-xl p-4 space-y-2"><p className="font-semibold">{i + 1}. <CourseText text={q.prompt[lang]} /></p><p>{t(item.correct ? 'Верно' : 'Неверно')}</p><p>{t('Ваш ответ')}: <CourseText text={given} /></p><p>{t('Правильный ответ')}: <CourseText text={expected} /></p><p className="text-muted-foreground"><CourseText text={item.explanation[lang]} /></p></div>;
     })}</div>;
 }
 
@@ -52,6 +54,7 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) 
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [reload, setReload] = useState(0);
+  const simple = useSimple();
   const lifetime = useRef<AbortController | null>(null);
   const pending = useRef(false);
   const draft = useRef<QuizDraft | null>(null);
@@ -66,7 +69,8 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) 
   const questionTop = useRef<HTMLDivElement>(null);
   function goTo(index: number) {
     setCurrent(index);
-    requestAnimationFrame(() => questionTop.current?.scrollIntoView({ block: 'nearest' }));
+    // Focus moves to the number of the question, so a screen reader continues with the new one.
+    requestAnimationFrame(() => { questionTop.current?.focus({ preventScroll: true }); questionTop.current?.scrollIntoView({ block: 'nearest' }); });
   }
   function persist(value: QuizDraft) {
     draft.current = value;
@@ -158,16 +162,16 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) 
   }
   return <section className="space-y-5 border-t border-border pt-6">
     <h2 className="text-2xl font-bold">{t(quiz?.kind === 'module' ? 'Тест модуля' : 'Тест урока')}</h2>
-    {draftStatus && draftStatus !== 'Ответы автоматически сохраняются в этом браузере.' && <p role="status" aria-live="polite" className="text-sm text-foreground/70">{t(draftStatus)}</p>}
+    {draftStatus && draftStatus !== 'Ответы автоматически сохраняются в этом браузере.' && <p role="status" aria-live="polite" className="text-sm text-muted-foreground">{t(draftStatus)}</p>}
     {retrying && !busy && !result && <p role="status">{t('Отправка не подтверждена. Повторите отправку; ответы сохранены и временно недоступны для изменения.')}</p>}
     {error && <div role="alert"><p>{t(error)}</p><button disabled={busy || accountChanged} className="underline" onClick={() => setReload(n => n + 1)}>{t('Обновить тест')}</button></div>}
     {!quiz && !error && <p role="status">{t('Загрузка…')}</p>}
-    {quiz && <><p>{t('Порог прохождения')}: {quiz.passPercent}% · {t('Нужно верных ответов')}: {Math.ceil(quiz.questions.length * quiz.passPercent / 100)}/{quiz.questions.length}</p>
+    {quiz && <>{!simple && <p>{t('Порог прохождения')}: {quiz.passPercent}% · {t('Нужно верных ответов')}: {Math.ceil(quiz.questions.length * quiz.passPercent / 100)}/{quiz.questions.length}</p>}
       {result ? <><Feedback attempt={result} />{result.result.passed && next && <a href={next.href} className="mb-3 flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-primary px-6 text-center text-lg font-bold text-primary-foreground tablet:w-auto tablet:inline-flex tablet:mr-3">{t('Следующий урок')}: {next.title}<ArrowRight size={22} aria-hidden="true" /></a>}{onReviewMistakes && result.id === quiz.attempts[0]?.id && result.result.items.some(item => !item.correct) && <button type="button" className="bg-primary text-primary-foreground rounded-xl px-5 py-3 mr-3" onClick={() => onReviewMistakes()}>{t('Разобрать ошибки с ИИ')}</button>}<button type="button" className="border border-border rounded-xl px-5 py-3" onClick={() => { setResult(null); setAnswers({}); setChecks({}); setCurrent(0); setRetrying(false); persist(makeDraft(userId, quiz, {})); setError(''); }}>{t('Пройти заново')}</button></> : <form className="space-y-5" onSubmit={e => { e.preventDefault(); const q = quiz.questions[current]; if (!checks[q.id] && !retrying) void check(); else if (current < quiz.questions.length - 1) goTo(current + 1); else void submit(); }}>
-        <div ref={questionTop} className="space-y-3 scroll-mt-24">
+        <div ref={questionTop} tabIndex={-1} className="space-y-3 scroll-mt-24">
           <div className="flex items-center gap-2">
             {current > 0 && <button type="button" onClick={() => goTo(current - 1)} aria-label={t('Предыдущий вопрос')} title={t('Предыдущий вопрос')} className="-ml-2 flex size-11 shrink-0 items-center justify-center rounded-full hover:bg-secondary"><ArrowLeft size={22} aria-hidden="true" /></button>}
-            <p className="font-bold text-muted-foreground" aria-live="polite">{t('Вопрос')} {current + 1} / {quiz.questions.length}</p>
+            <p className="font-bold text-muted-foreground" >{t('Вопрос')} {current + 1} / {quiz.questions.length}</p>
             {Object.keys(checks).length > 0 && <p className="ml-auto font-bold text-primary">{t('Верно')}: {correctCount}/{Object.keys(checks).length}</p>}
           </div>
           <div aria-hidden="true" className="flex gap-1.5">{quiz.questions.map((q, i) => <span key={q.id} className={`h-2 flex-1 rounded-full ${checks[q.id] ? (checks[q.id].correct ? 'bg-primary' : 'bg-danger') : i === current ? 'bg-primary/50' : 'bg-secondary'}`} />)}</div>
@@ -177,7 +181,7 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) 
           ? <CheckResult checked={checks[quiz.questions[current].id]} onExplain={onReviewMistakes ? () => onReviewMistakes(quiz.questions[current].id) : undefined} />
           : answered(quiz.questions[current], answers[quiz.questions[current].id])
           ? <p className="flex items-center gap-2 font-bold text-primary"><Check size={20} aria-hidden="true" />{t('Ответ сохранён в этом браузере.')}</p>
-          : <p className="text-sm text-muted-foreground">{t('Ответы автоматически сохраняются в этом браузере.')}</p>}
+          : !simple && <p className="text-sm text-muted-foreground">{t('Ответы автоматически сохраняются в этом браузере.')}</p>}
         <div className="quiz-actions sticky z-30 -mx-4 space-y-1 border-t border-border bg-card px-4 py-3 tablet:static tablet:mx-0 tablet:flex tablet:flex-row-reverse tablet:items-center tablet:justify-start tablet:gap-3 tablet:space-y-0 tablet:border-0 tablet:bg-transparent tablet:p-0">
           {!checks[quiz.questions[current].id] && !retrying
             ? <button type="submit" disabled={!answered(quiz.questions[current], answers[quiz.questions[current].id]) || checking || accountChanged} className="min-h-14 w-full rounded-xl bg-primary px-6 text-lg font-bold text-primary-foreground disabled:opacity-40 tablet:w-auto">{t(checking ? 'Проверка…' : 'Проверить')}</button>
@@ -187,7 +191,7 @@ function QuizSession({ slug, userId, onPassed, onReviewMistakes, next }: Props) 
           <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="flex min-h-11 w-full items-center justify-center gap-2 rounded-xl font-bold text-dark-green hover:bg-secondary tablet:w-auto tablet:px-4"><ArrowLeft size={20} aria-hidden="true" />{t('К материалу')}</button>
         </div>
       </form>}
-      {quiz.attempts.length > 0 && <details className="border border-border rounded-xl p-4"><summary className="cursor-pointer font-semibold">{t('Последние 10 попыток')}</summary><div className="space-y-3 mt-4">{quiz.attempts.map(a => <details key={a.id} className="border border-border rounded-lg p-3"><summary className="cursor-pointer">{new Date(a.createdAt).toLocaleString(language === 'kk' ? 'kk-KZ' : language)} · {a.result.score}/{a.result.total} · {t('Версия')} {a.quizRevision} · {t(a.result.passed ? 'Тест пройден' : 'Не пройден')}</summary><div className="mt-4"><Feedback attempt={a} /></div></details>)}</div></details>}
+      {!simple && quiz.attempts.length > 0 && <details className="border border-border rounded-xl p-4"><summary className="cursor-pointer font-semibold">{t('Последние 10 попыток')}</summary><div className="space-y-3 mt-4">{quiz.attempts.map(a => <details key={a.id} className="border border-border rounded-lg p-3"><summary className="cursor-pointer">{new Date(a.createdAt).toLocaleString(language === 'kk' ? 'kk-KZ' : language)} · {a.result.score}/{a.result.total} · {t('Версия')} {a.quizRevision} · {t(a.result.passed ? 'Тест пройден' : 'Не пройден')}</summary><div className="mt-4"><Feedback attempt={a} /></div></details>)}</div></details>}
     </>}
   </section>;
 }
