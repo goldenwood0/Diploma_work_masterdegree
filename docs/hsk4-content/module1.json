@@ -1,0 +1,2856 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk4-main",
+  "lessons": [
+    {
+      "slug": "hsk4-rent",
+      "draft": {
+        "title": {
+          "ru": "Снять квартиру",
+          "kk": "Пәтер жалдау",
+          "en": "Renting a flat"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: осмотреть квартиру, описать комнаты и договориться с хозяином.",
+                "kk": "Мақсат: пәтерді қарап шығу, бөлмелерді сипаттау және иесімен келісу.",
+                "en": "Goal: view a flat, describe the rooms and agree terms with the landlord."
+              },
+              "hanzi": "我想租一个合适的房子。",
+              "pinyin": "Wǒ xiǎng zū yí ge héshì de fángzi.",
+              "translation": {
+                "ru": "Я хочу снять подходящее жильё.",
+                "kk": "Маған лайықты үй жалдағым келеді.",
+                "en": "I want to rent a suitable place."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "租",
+                  "pinyin": "zū",
+                  "translation": {
+                    "ru": "снимать, сдавать в аренду",
+                    "kk": "жалдау, жалға беру",
+                    "en": "to rent"
+                  }
+                },
+                {
+                  "hanzi": "房东",
+                  "pinyin": "fángdōng",
+                  "translation": {
+                    "ru": "хозяин жилья",
+                    "kk": "пәтер иесі",
+                    "en": "landlord"
+                  }
+                },
+                {
+                  "hanzi": "客厅",
+                  "pinyin": "kètīng",
+                  "translation": {
+                    "ru": "гостиная",
+                    "kk": "қонақ бөлмесі",
+                    "en": "living room"
+                  }
+                },
+                {
+                  "hanzi": "厨房",
+                  "pinyin": "chúfáng",
+                  "translation": {
+                    "ru": "кухня",
+                    "kk": "ас үй",
+                    "en": "kitchen"
+                  }
+                },
+                {
+                  "hanzi": "卫生间",
+                  "pinyin": "wèishēngjiān",
+                  "translation": {
+                    "ru": "санузел, ванная",
+                    "kk": "жуынатын бөлме",
+                    "en": "bathroom"
+                  }
+                },
+                {
+                  "hanzi": "家具",
+                  "pinyin": "jiājù",
+                  "translation": {
+                    "ru": "мебель",
+                    "kk": "жиһаз",
+                    "en": "furniture"
+                  }
+                },
+                {
+                  "hanzi": "沙发",
+                  "pinyin": "shāfā",
+                  "translation": {
+                    "ru": "диван",
+                    "kk": "диван",
+                    "en": "sofa"
+                  }
+                },
+                {
+                  "hanzi": "台",
+                  "pinyin": "tái",
+                  "translation": {
+                    "ru": "счётное слово для техники",
+                    "kk": "техникаға арналған есептік сөз",
+                    "en": "measure word for machines"
+                  }
+                },
+                {
+                  "hanzi": "窗户",
+                  "pinyin": "chuānghu",
+                  "translation": {
+                    "ru": "окно",
+                    "kk": "терезе",
+                    "en": "window"
+                  }
+                },
+                {
+                  "hanzi": "厕所",
+                  "pinyin": "cèsuǒ",
+                  "translation": {
+                    "ru": "туалет",
+                    "kk": "дәретхана",
+                    "en": "toilet"
+                  }
+                },
+                {
+                  "hanzi": "满",
+                  "pinyin": "mǎn",
+                  "translation": {
+                    "ru": "полный; достичь срока",
+                    "kk": "толы; мерзімі толу",
+                    "en": "full; to reach (a period)"
+                  }
+                },
+                {
+                  "hanzi": "合适",
+                  "pinyin": "héshì",
+                  "translation": {
+                    "ru": "подходящий",
+                    "kk": "лайықты, қолайлы",
+                    "en": "suitable"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "满 + срок и счётное слово 台",
+                "kk": "满 + мерзім және 台 есептік сөзі",
+                "en": "满 + a period and the measure word 台"
+              },
+              "text": {
+                "ru": "住满一年 — прожить полный год: 满 после глагола показывает, что срок выполнен целиком. То же слово значит «полный»: 房间里坐满了人 — комната полна людей. Технику считают словом 台: 一台冰箱, 两台电脑. 合适 — признак, дополнение после него не ставят: 这个房子对我很合适.",
+                "kk": "住满一年 — толық бір жыл тұру: етістіктен кейінгі 满 мерзімнің түгел өткенін білдіреді. Бұл сөз «толы» деген мағынада да айтылады: 房间里坐满了人 — бөлме адамға толы. Техниканы 台 сөзімен санайды: 一台冰箱, 两台电脑. 合适 — сын есім, одан кейін толықтауыш қойылмайды: 这个房子对我很合适.",
+                "en": "住满一年 is to live somewhere for a full year: 满 after a verb shows the period is complete. It also means full: 房间里坐满了人, the room is full of people. Machines are counted with 台: 一台冰箱, 两台电脑. 合适 is an adjective and takes no object: 这个房子对我很合适."
+              },
+              "hanzi": "这个房子合适吗？　很合适，厨房里还有一台新冰箱。",
+              "pinyin": "Zhège fángzi héshì ma?　Hěn héshì, chúfáng li hái yǒu yì tái xīn bīngxiāng.",
+              "translation": {
+                "ru": "Эта квартира подходит?　Очень, на кухне даже есть новый холодильник.",
+                "kk": "Бұл пәтер қолайлы ма?　Өте қолайлы, ас үйде жаңа тоңазытқыш та бар.",
+                "en": "Is this flat suitable?　Very, there is even a new fridge in the kitchen."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你好！我想租房子，能看看吗？\nB：欢迎！我是房东。这是客厅，沙发和其他家具都是新的。\nA：窗户很大，真好。厨房在哪儿？\nB：在右边，里面有一台冰箱。卫生间在左边。\nA：厕所也在卫生间里吗？\nB：对。这个房子很安静，离地铁站也近。\nA：我觉得很合适。一个月多少钱？\nB：三千五百元。住满一年，可以便宜一点儿。",
+              "pinyin": "A: Nǐ hǎo! Wǒ xiǎng zū fángzi, néng kànkan ma?\nB: Huānyíng! Wǒ shì fángdōng. Zhè shì kètīng, shāfā hé qítā jiājù dōu shì xīn de.\nA: Chuānghu hěn dà, zhēn hǎo. Chúfáng zài nǎr?\nB: Zài yòubian, lǐmiàn yǒu yì tái bīngxiāng. Wèishēngjiān zài zuǒbian.\nA: Cèsuǒ yě zài wèishēngjiān li ma?\nB: Duì. Zhège fángzi hěn ānjìng, lí dìtiězhàn yě jìn.\nA: Wǒ juéde hěn héshì. Yí ge yuè duōshao qián?\nB: Sānqiān wǔbǎi yuán. Zhùmǎn yì nián, kěyǐ piányi yìdiǎnr.",
+              "translation": {
+                "ru": "A: Здравствуйте! Я хочу снять квартиру, можно посмотреть?\nB: Добро пожаловать! Я хозяин. Это гостиная, диван и остальная мебель новые.\nA: Окно большое, отлично. Где кухня?\nB: Справа, там есть холодильник. Санузел слева.\nA: Туалет тоже в санузле?\nB: Да. Квартира тихая, и метро близко.\nA: По-моему, мне подходит. Сколько в месяц?\nB: Три с половиной тысячи юаней. Если проживёте полный год, можно немного дешевле.",
+                "kk": "A: Сәлеметсіз бе! Пәтер жалдағым келеді, көруге бола ма?\nB: Қош келдіңіз! Мен пәтер иесімін. Бұл қонақ бөлмесі, диван мен қалған жиһаздың бәрі жаңа.\nA: Терезесі үлкен екен, тамаша. Ас үй қайда?\nB: Оң жақта, ішінде тоңазытқыш бар. Жуынатын бөлме сол жақта.\nA: Дәретхана да жуынатын бөлмеде ме?\nB: Иә. Бұл пәтер тыныш, метроға да жақын.\nA: Меніңше, маған қолайлы. Айына қанша?\nB: Үш мың бес жүз юань. Толық бір жыл тұрсаңыз, сәл арзандатуға болады.",
+                "en": "A: Hello! I’d like to rent a flat, may I look around?\nB: Welcome! I’m the landlord. This is the living room, the sofa and the other furniture are new.\nA: The window is big, great. Where is the kitchen?\nB: On the right, there is a fridge in it. The bathroom is on the left.\nA: Is the toilet in the bathroom too?\nB: Yes. The flat is quiet and close to the metro.\nA: I think it suits me. How much is it a month?\nB: Three thousand five hundred yuan. If you stay a full year, it can be a little cheaper."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "rent-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "客厅 — гостиная; 厨房 — кухня; 家具 — мебель; 窗户 — окно.",
+                "kk": "客厅 — қонақ бөлмесі; 厨房 — ас үй; 家具 — жиһаз; 窗户 — терезе.",
+                "en": "客厅 — living room; 厨房 — kitchen; 家具 — furniture; 窗户 — window."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "客厅",
+                    "kk": "客厅",
+                    "en": "客厅"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "厨房",
+                    "kk": "厨房",
+                    "en": "厨房"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "家具",
+                    "kk": "家具",
+                    "en": "家具"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "窗户",
+                    "kk": "窗户",
+                    "en": "窗户"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "кухня",
+                    "kk": "ас үй",
+                    "en": "kitchen"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мебель",
+                    "kk": "жиһаз",
+                    "en": "furniture"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "окно",
+                    "kk": "терезе",
+                    "en": "window"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "гостиная",
+                    "kk": "қонақ бөлмесі",
+                    "en": "living room"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "rent-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово нужно: 一___电脑?",
+                "kk": "Қай есептік сөз керек: 一___电脑?",
+                "en": "Which measure word is needed: 一___电脑?"
+              },
+              "explanation": {
+                "ru": "Технику считают словом 台.",
+                "kk": "Техника 台 сөзімен саналады.",
+                "en": "Machines are counted with 台."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "条",
+                    "kk": "条",
+                    "en": "条"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "台",
+                    "kk": "台",
+                    "en": "台"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "张",
+                    "kk": "张",
+                    "en": "张"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "rent-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эта квартира мне очень подходит».",
+                "kk": "«Бұл пәтер маған өте қолайлы» сөйлемін құрастырыңыз.",
+                "en": "Build “This flat suits me very well”."
+              },
+              "explanation": {
+                "ru": "对 + кому + 很合适.",
+                "kk": "对 + кімге + 很合适.",
+                "en": "对 + person + 很合适."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "合适",
+                    "kk": "合适",
+                    "en": "合适"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "对我",
+                    "kk": "对我",
+                    "en": "对我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这个房子",
+                    "kk": "这个房子",
+                    "en": "这个房子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "rent-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Прожить полных два года»: 住___两年。",
+                "kk": "«Толық екі жыл тұру»: 住___两年。",
+                "en": "“To live for a full two years”: 住___两年。"
+              },
+              "explanation": {
+                "ru": "Глагол + 满 + срок.",
+                "kk": "Етістік + 满 + мерзім.",
+                "en": "Verb + 满 + period."
+              },
+              "kind": "gap",
+              "accepted": [
+                "满"
+              ]
+            },
+            {
+              "id": "rent-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «хозяин жилья».",
+                "kk": "Иероглифпен жазыңыз: «пәтер иесі».",
+                "en": "Write in Chinese characters: “landlord”."
+              },
+              "explanation": {
+                "ru": "房东 (fángdōng) — хозяин жилья.",
+                "kk": "房东 (fángdōng) — пәтер иесі.",
+                "en": "房东 (fángdōng) — landlord."
+              },
+              "kind": "input",
+              "accepted": [
+                "房东"
+              ]
+            },
+            {
+              "id": "rent-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 客厅很大，但是没有沙发；厨房很新，可是没有窗户。 Чего нет в гостиной?",
+                "kk": "A: 客厅很大，但是没有沙发；厨房很新，可是没有窗户。 Қонақ бөлмесінде не жоқ?",
+                "en": "A: 客厅很大，但是没有沙发；厨房很新，可是没有窗户。 What is missing in the living room?"
+              },
+              "explanation": {
+                "ru": "客厅…没有沙发 — в гостиной нет дивана.",
+                "kk": "客厅…没有沙发 — қонақ бөлмесінде диван жоқ.",
+                "en": "客厅…没有沙发: there is no sofa in the living room."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Окна",
+                    "kk": "Терезе",
+                    "en": "A window"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Холодильника",
+                    "kk": "Тоңазытқыш",
+                    "en": "A fridge"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Дивана",
+                    "kk": "Диван",
+                    "en": "A sofa"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-tidy",
+      "draft": {
+        "title": {
+          "ru": "Генеральная уборка",
+          "kk": "Үй жинау",
+          "en": "Tidying up"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: распределить дела по дому и сказать, какой должен быть результат.",
+                "kk": "Мақсат: үй шаруасын бөлісу және нәтижесі қандай болу керегін айту.",
+                "en": "Goal: share out the housework and say what the result should be."
+              },
+              "hanzi": "房间太乱了，我们一起收拾吧。",
+              "pinyin": "Fángjiān tài luàn le, wǒmen yìqǐ shōushi ba.",
+              "translation": {
+                "ru": "В комнате беспорядок, давай вместе уберём.",
+                "kk": "Бөлме тым шашылып жатыр, бірге жинайық.",
+                "en": "The room is a mess, let’s tidy it together."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "收拾",
+                  "pinyin": "shōushi",
+                  "translation": {
+                    "ru": "убирать, собирать",
+                    "kk": "жинастыру",
+                    "en": "to tidy up"
+                  }
+                },
+                {
+                  "hanzi": "整理",
+                  "pinyin": "zhěnglǐ",
+                  "translation": {
+                    "ru": "приводить в порядок",
+                    "kk": "ретке келтіру",
+                    "en": "to put in order"
+                  }
+                },
+                {
+                  "hanzi": "脏",
+                  "pinyin": "zāng",
+                  "translation": {
+                    "ru": "грязный",
+                    "kk": "кір, лас",
+                    "en": "dirty"
+                  }
+                },
+                {
+                  "hanzi": "乱",
+                  "pinyin": "luàn",
+                  "translation": {
+                    "ru": "в беспорядке",
+                    "kk": "шашылған, ретсіз",
+                    "en": "messy"
+                  }
+                },
+                {
+                  "hanzi": "垃圾桶",
+                  "pinyin": "lājītǒng",
+                  "translation": {
+                    "ru": "мусорное ведро",
+                    "kk": "қоқыс шелегі",
+                    "en": "rubbish bin"
+                  }
+                },
+                {
+                  "hanzi": "扔",
+                  "pinyin": "rēng",
+                  "translation": {
+                    "ru": "бросать, выбрасывать",
+                    "kk": "лақтыру, тастау",
+                    "en": "to throw (away)"
+                  }
+                },
+                {
+                  "hanzi": "擦",
+                  "pinyin": "cā",
+                  "translation": {
+                    "ru": "вытирать, протирать",
+                    "kk": "сүрту",
+                    "en": "to wipe"
+                  }
+                },
+                {
+                  "hanzi": "毛巾",
+                  "pinyin": "máojīn",
+                  "translation": {
+                    "ru": "полотенце",
+                    "kk": "сүлгі",
+                    "en": "towel"
+                  }
+                },
+                {
+                  "hanzi": "镜子",
+                  "pinyin": "jìngzi",
+                  "translation": {
+                    "ru": "зеркало",
+                    "kk": "айна",
+                    "en": "mirror"
+                  }
+                },
+                {
+                  "hanzi": "盒子",
+                  "pinyin": "hézi",
+                  "translation": {
+                    "ru": "коробка",
+                    "kk": "қорап",
+                    "en": "box"
+                  }
+                },
+                {
+                  "hanzi": "抬",
+                  "pinyin": "tái",
+                  "translation": {
+                    "ru": "поднимать (вдвоём или рукой)",
+                    "kk": "көтеру",
+                    "en": "to lift"
+                  }
+                },
+                {
+                  "hanzi": "挂",
+                  "pinyin": "guà",
+                  "translation": {
+                    "ru": "вешать",
+                    "kk": "ілу",
+                    "en": "to hang"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把 и результат действия",
+                "kk": "把 және әрекеттің нәтижесі",
+                "en": "把 and the result of an action"
+              },
+              "text": {
+                "ru": "После 把 глагол не стоит один, нужен результат: 把镜子擦干净 — протереть дочиста, 把房间收拾好 — убрать как следует. Место тоже подходит: 把盒子扔到垃圾桶里, 把衣服挂在这儿. Отрицание стоит перед 把: 别把这个盒子扔了.",
+                "kk": "把 сөзінен кейін етістік жалғыз тұрмайды, нәтиже керек: 把镜子擦干净 — айнаны тазалап сүрту, 把房间收拾好 — бөлмені дұрыстап жинау. Орын да жарайды: 把盒子扔到垃圾桶里, 把衣服挂在这儿. Болымсыздық 把 алдында тұрады: 别把这个盒子扔了.",
+                "en": "After 把 the verb is not left alone, it needs a result: 把镜子擦干净, wipe the mirror clean, 把房间收拾好, tidy the room properly. A place also works: 把盒子扔到垃圾桶里, 把衣服挂在这儿. The negative goes before 把: 别把这个盒子扔了."
+              },
+              "hanzi": "镜子脏了，怎么办？　用毛巾把它擦干净。",
+              "pinyin": "Jìngzi zāng le, zěnme bàn?　Yòng máojīn bǎ tā cā gānjìng.",
+              "translation": {
+                "ru": "Зеркало грязное, что делать?　Протри его полотенцем.",
+                "kk": "Айна кірлеп қалыпты, не істейміз?　Оны сүлгімен тазалап сүрт.",
+                "en": "The mirror is dirty, what do we do?　Wipe it clean with a towel."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：客人马上就到了，房间怎么这么乱？\nB：别着急，我们一起收拾吧。我先整理桌子。\nA：这些旧盒子还要吗？\nB：不要了，把它们扔到垃圾桶里吧。\nA：镜子太脏了，我用毛巾擦一擦。\nB：衣服我来挂。请帮我把沙发抬起来，下面也要打扫。\nA：终于收拾好了！",
+              "pinyin": "A: Kèrén mǎshàng jiù dào le, fángjiān zěnme zhème luàn?\nB: Bié zháojí, wǒmen yìqǐ shōushi ba. Wǒ xiān zhěnglǐ zhuōzi.\nA: Zhèxiē jiù hézi hái yào ma?\nB: Bú yào le, bǎ tāmen rēngdào lājītǒng li ba.\nA: Jìngzi tài zāng le, wǒ yòng máojīn cā yi cā.\nB: Yīfu wǒ lái guà. Qǐng bāng wǒ bǎ shāfā tái qǐlai, xiàmiàn yě yào dǎsǎo.\nA: Zhōngyú shōushi hǎo le!",
+              "translation": {
+                "ru": "A: Гости вот-вот придут, почему в комнате такой беспорядок?\nB: Не волнуйся, давай вместе уберём. Я сначала разберу стол.\nA: Эти старые коробки ещё нужны?\nB: Нет, выбрось их в мусорное ведро.\nA: Зеркало очень грязное, протру его полотенцем.\nB: Одежду повешу я. Помоги мне поднять диван, под ним тоже надо убрать.\nA: Наконец-то всё убрано!",
+                "kk": "A: Қонақтар қазір келеді, бөлме неге мұнша шашылып жатыр?\nB: Абыржыма, бірге жинайық. Мен алдымен үстелді ретке келтірейін.\nA: Мына ескі қораптар әлі керек пе?\nB: Керек емес, қоқыс шелегіне таста.\nA: Айна өте кір екен, сүлгімен сүртейін.\nB: Киімді мен ілемін. Диванды көтеруге көмектесші, астын да сыпыру керек.\nA: Ақыры жинап болдық!",
+                "en": "A: The guests will be here any minute, why is the room such a mess?\nB: Don’t worry, let’s tidy up together. I’ll sort out the table first.\nA: Do we still need these old boxes?\nB: No, throw them in the bin.\nA: The mirror is so dirty, I’ll wipe it with a towel.\nB: I’ll hang up the clothes. Please help me lift the sofa, we need to clean under it too.\nA: Finally, everything is tidy!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "tidy-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "垃圾桶 — мусорное ведро; 毛巾 — полотенце; 镜子 — зеркало; 盒子 — коробка.",
+                "kk": "垃圾桶 — қоқыс шелегі; 毛巾 — сүлгі; 镜子 — айна; 盒子 — қорап.",
+                "en": "垃圾桶 — rubbish bin; 毛巾 — towel; 镜子 — mirror; 盒子 — box."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "垃圾桶",
+                    "kk": "垃圾桶",
+                    "en": "垃圾桶"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "毛巾",
+                    "kk": "毛巾",
+                    "en": "毛巾"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "镜子",
+                    "kk": "镜子",
+                    "en": "镜子"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "盒子",
+                    "kk": "盒子",
+                    "en": "盒子"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "полотенце",
+                    "kk": "сүлгі",
+                    "en": "towel"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "зеркало",
+                    "kk": "айна",
+                    "en": "mirror"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "коробка",
+                    "kk": "қорап",
+                    "en": "box"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мусорное ведро",
+                    "kk": "қоқыс шелегі",
+                    "en": "rubbish bin"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "tidy-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое предложение верно?",
+                "kk": "Қай сөйлем дұрыс?",
+                "en": "Which sentence is correct?"
+              },
+              "explanation": {
+                "ru": "После 把 нужен глагол с результатом.",
+                "kk": "把 сөзінен кейін нәтижесі бар етістік керек.",
+                "en": "把 needs a verb with a result."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我把镜子擦。",
+                    "kk": "我把镜子擦。",
+                    "en": "我把镜子擦。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我把镜子擦干净了。",
+                    "kk": "我把镜子擦干净了。",
+                    "en": "我把镜子擦干净了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我擦干净把镜子了。",
+                    "kk": "我擦干净把镜子了。",
+                    "en": "我擦干净把镜子了。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "tidy-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Повесь одежду здесь».",
+                "kk": "«Киімді осында іл» сөйлемін құрастырыңыз.",
+                "en": "Build “Hang the clothes here”."
+              },
+              "explanation": {
+                "ru": "把 + предмет + глагол + 在 + место.",
+                "kk": "把 + зат + етістік + 在 + орын.",
+                "en": "把 + object + verb + 在 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "在这儿",
+                    "kk": "在这儿",
+                    "en": "在这儿"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "挂",
+                    "kk": "挂",
+                    "en": "挂"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "衣服",
+                    "kk": "衣服",
+                    "en": "衣服"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "把",
+                    "kk": "把",
+                    "en": "把"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "tidy-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не выбрасывай эту книгу»: 别___这本书扔了。",
+                "kk": "«Бұл кітапты тастама»: 别___这本书扔了。",
+                "en": "“Don’t throw this book away”: 别___这本书扔了。"
+              },
+              "explanation": {
+                "ru": "Отрицание стоит перед 把.",
+                "kk": "Болымсыздық 把 алдында тұрады.",
+                "en": "The negative goes before 把."
+              },
+              "kind": "gap",
+              "accepted": [
+                "把"
+              ]
+            },
+            {
+              "id": "tidy-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «убирать, собирать».",
+                "kk": "Иероглифпен жазыңыз: «жинастыру».",
+                "en": "Write in Chinese characters: “to tidy up”."
+              },
+              "explanation": {
+                "ru": "收拾 (shōushi) — убирать, собирать.",
+                "kk": "收拾 (shōushi) — жинастыру.",
+                "en": "收拾 (shōushi) — to tidy up."
+              },
+              "kind": "input",
+              "accepted": [
+                "收拾"
+              ]
+            },
+            {
+              "id": "tidy-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 Что осталось сделать?",
+                "kk": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 Не істеу қалды?",
+                "en": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 What is left to do?"
+              },
+              "explanation": {
+                "ru": "垃圾还没扔 — мусор ещё не выброшен.",
+                "kk": "垃圾还没扔 — қоқыс әлі тасталмаған.",
+                "en": "垃圾还没扔: the rubbish has not been thrown out yet."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Выбросить мусор",
+                    "kk": "Қоқысты тастау",
+                    "en": "Take out the rubbish"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Протереть стол",
+                    "kk": "Үстелді сүрту",
+                    "en": "Wipe the table"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Повесить одежду",
+                    "kk": "Киімді ілу",
+                    "en": "Hang up the clothes"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-cooking",
+      "draft": {
+        "title": {
+          "ru": "Готовим вместе",
+          "kk": "Бірге тамақ пісіреміз",
+          "en": "Cooking together"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить вкус блюда и сказать, чего в нём слишком много.",
+                "kk": "Мақсат: тағамның дәмін талқылау және ненің артық екенін айту.",
+                "en": "Goal: discuss how a dish tastes and say what there is too much of."
+              },
+              "hanzi": "你尝尝，味道怎么样？",
+              "pinyin": "Nǐ chángchang, wèidào zěnmeyàng?",
+              "translation": {
+                "ru": "Попробуй, как на вкус?",
+                "kk": "Дәмін көрші, қалай екен?",
+                "en": "Try it, how does it taste?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "盐",
+                  "pinyin": "yán",
+                  "translation": {
+                    "ru": "соль",
+                    "kk": "тұз",
+                    "en": "salt"
+                  }
+                },
+                {
+                  "hanzi": "糖",
+                  "pinyin": "táng",
+                  "translation": {
+                    "ru": "сахар, конфета",
+                    "kk": "қант, кәмпит",
+                    "en": "sugar, sweet"
+                  }
+                },
+                {
+                  "hanzi": "汤",
+                  "pinyin": "tāng",
+                  "translation": {
+                    "ru": "суп",
+                    "kk": "сорпа, көже",
+                    "en": "soup"
+                  }
+                },
+                {
+                  "hanzi": "酸",
+                  "pinyin": "suān",
+                  "translation": {
+                    "ru": "кислый",
+                    "kk": "қышқыл",
+                    "en": "sour"
+                  }
+                },
+                {
+                  "hanzi": "辣",
+                  "pinyin": "là",
+                  "translation": {
+                    "ru": "острый",
+                    "kk": "ащы (бұрыштай)",
+                    "en": "spicy"
+                  }
+                },
+                {
+                  "hanzi": "苦",
+                  "pinyin": "kǔ",
+                  "translation": {
+                    "ru": "горький",
+                    "kk": "ащы (дәрідей)",
+                    "en": "bitter"
+                  }
+                },
+                {
+                  "hanzi": "咸",
+                  "pinyin": "xián",
+                  "translation": {
+                    "ru": "солёный",
+                    "kk": "тұзды",
+                    "en": "salty"
+                  }
+                },
+                {
+                  "hanzi": "香",
+                  "pinyin": "xiāng",
+                  "translation": {
+                    "ru": "ароматный, вкусно пахнет",
+                    "kk": "хош иісті",
+                    "en": "fragrant"
+                  }
+                },
+                {
+                  "hanzi": "味道",
+                  "pinyin": "wèidào",
+                  "translation": {
+                    "ru": "вкус",
+                    "kk": "дәм",
+                    "en": "taste"
+                  }
+                },
+                {
+                  "hanzi": "西红柿",
+                  "pinyin": "xīhóngshì",
+                  "translation": {
+                    "ru": "помидор",
+                    "kk": "қызанақ",
+                    "en": "tomato"
+                  }
+                },
+                {
+                  "hanzi": "勺子",
+                  "pinyin": "sháozi",
+                  "translation": {
+                    "ru": "ложка",
+                    "kk": "қасық",
+                    "en": "spoon"
+                  }
+                },
+                {
+                  "hanzi": "刀",
+                  "pinyin": "dāo",
+                  "translation": {
+                    "ru": "нож",
+                    "kk": "пышақ",
+                    "en": "knife"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "有点儿 и глагол + 多了",
+                "kk": "有点儿 және етістік + 多了",
+                "en": "有点儿 and verb + 多了"
+              },
+              "text": {
+                "ru": "有点儿 + признак — «немного», обычно о том, что не нравится: 有点儿咸 — немного пересолено. 一点儿 стоит после признака или глагола: 放一点儿糖, 辣一点儿. Глагол + 多了 — сделали слишком много: 盐放多了 — соли слишком много. Наоборот — 少了: 糖放少了.",
+                "kk": "有点儿 + сын — «аздап», көбіне ұнамаған нәрсе туралы: 有点儿咸 — тұзы сәл көп. 一点儿 сыннан не етістіктен кейін тұрады: 放一点儿糖, 辣一点儿. Етістік + 多了 — артық жасалған: 盐放多了 — тұз көп салынып кетті. Керісінше — 少了: 糖放少了.",
+                "en": "有点儿 + adjective is “a bit”, usually about something you don’t like: 有点儿咸, a bit salty. 一点儿 follows the adjective or verb: 放一点儿糖, 辣一点儿. Verb + 多了 means too much was done: 盐放多了, too much salt was added. The opposite is 少了: 糖放少了."
+              },
+              "hanzi": "汤有点儿咸，盐放多了吧？　对，那再放一点儿水。",
+              "pinyin": "Tāng yǒudiǎnr xián, yán fàng duō le ba?　Duì, nà zài fàng yìdiǎnr shuǐ.",
+              "translation": {
+                "ru": "Суп солоноват, наверное, соли переложили?　Да, тогда добавим ещё воды.",
+                "kk": "Көженің тұзы көптеу, тұзды артық салған боларсың?　Иә, онда тағы сәл су құяйық.",
+                "en": "The soup is a bit salty, too much salt?　Yes, let’s add a little more water."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：好香啊！你在做什么？\nB：西红柿鸡蛋汤。给你勺子，尝尝味道怎么样。\nA：有点儿酸，也有点儿咸。\nB：可能盐放多了。再放一点儿糖吧。\nA：我来做鱼。刀在哪儿？\nB：在盘子旁边。别做得太辣，奶奶不能吃辣的。\nA：没问题！饭后喝咖啡还是喝茶？\nB：喝茶吧，咖啡太苦了。",
+              "pinyin": "A: Hǎo xiāng a! Nǐ zài zuò shénme?\nB: Xīhóngshì jīdàn tāng. Gěi nǐ sháozi, chángchang wèidào zěnmeyàng.\nA: Yǒudiǎnr suān, yě yǒudiǎnr xián.\nB: Kěnéng yán fàng duō le. Zài fàng yìdiǎnr táng ba.\nA: Wǒ lái zuò yú. Dāo zài nǎr?\nB: Zài pánzi pángbiān. Bié zuò de tài là, nǎinai bù néng chī là de.\nA: Méi wèntí! Fàn hòu hē kāfēi háishi hē chá?\nB: Hē chá ba, kāfēi tài kǔ le.",
+              "translation": {
+                "ru": "A: Как вкусно пахнет! Что ты готовишь?\nB: Суп с помидорами и яйцом. Вот ложка, попробуй, как на вкус.\nA: Немного кисло и немного солоно.\nB: Наверное, соли многовато. Добавлю немного сахара.\nA: Я приготовлю рыбу. Где нож?\nB: Рядом с тарелкой. Не делай слишком остро, бабушке острое нельзя.\nA: Без проблем! После еды будем кофе или чай?\nB: Давай чай, кофе слишком горький.",
+                "kk": "A: Қандай хош иіс! Не пісіріп жатырсың?\nB: Қызанақ пен жұмыртқа қосылған көже. Міне қасық, дәмін көрші.\nA: Сәл қышқыл, тұзы да көптеу.\nB: Тұзды көп салып жіберген шығармын. Аздап қант қосайын.\nA: Мен балық пісірейін. Пышақ қайда?\nB: Тәрелкенің жанында. Тым ащы қылма, әжеме ащы жеуге болмайды.\nA: Жарайды! Тамақтан кейін кофе ішеміз бе, шай ма?\nB: Шай ішейік, кофе тым ащы.",
+                "en": "A: That smells good! What are you making?\nB: Tomato and egg soup. Here’s a spoon, see how it tastes.\nA: A bit sour and a bit salty.\nB: I probably added too much salt. Let me add a little sugar.\nA: I’ll cook the fish. Where’s the knife?\nB: Next to the plate. Don’t make it too spicy, Grandma can’t eat spicy food.\nA: No problem! Coffee or tea after the meal?\nB: Tea, coffee is too bitter."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "cooking-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "酸 — кислый; 辣 — острый; 苦 — горький; 咸 — солёный.",
+                "kk": "酸 — қышқыл; 辣 — ащы (бұрыштай); 苦 — ащы (дәрідей); 咸 — тұзды.",
+                "en": "酸 — sour; 辣 — spicy; 苦 — bitter; 咸 — salty."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "酸",
+                    "kk": "酸",
+                    "en": "酸"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "辣",
+                    "kk": "辣",
+                    "en": "辣"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "苦",
+                    "kk": "苦",
+                    "en": "苦"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "咸",
+                    "kk": "咸",
+                    "en": "咸"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "острый",
+                    "kk": "ащы (бұрыштай)",
+                    "en": "spicy"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "горький",
+                    "kk": "ащы (дәрідей)",
+                    "en": "bitter"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "солёный",
+                    "kk": "тұзды",
+                    "en": "salty"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "кислый",
+                    "kk": "қышқыл",
+                    "en": "sour"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "cooking-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Суп немного солёный»?",
+                "kk": "«Көженің тұзы сәл көп» қалай айтылады?",
+                "en": "How do you say “The soup is a bit salty”?"
+              },
+              "explanation": {
+                "ru": "有点儿 стоит перед признаком.",
+                "kk": "有点儿 сынның алдында тұрады.",
+                "en": "有点儿 goes before the adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "汤一点儿咸。",
+                    "kk": "汤一点儿咸。",
+                    "en": "汤一点儿咸。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "汤咸有点儿。",
+                    "kk": "汤咸有点儿。",
+                    "en": "汤咸有点儿。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "汤有点儿咸。",
+                    "kk": "汤有点儿咸。",
+                    "en": "汤有点儿咸。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "cooking-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Добавь ещё немного сахара».",
+                "kk": "«Тағы сәл қант сал» сөйлемін құрастырыңыз.",
+                "en": "Build “Add a little more sugar”."
+              },
+              "explanation": {
+                "ru": "再 + глагол + 一点儿 + предмет.",
+                "kk": "再 + етістік + 一点儿 + зат.",
+                "en": "再 + verb + 一点儿 + noun."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "糖",
+                    "kk": "糖",
+                    "en": "糖"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一点儿",
+                    "kk": "一点儿",
+                    "en": "一点儿"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "放",
+                    "kk": "放",
+                    "en": "放"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "cooking-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Соли положили слишком много»: 盐放___了。",
+                "kk": "«Тұз көп салынды»: 盐放___了。",
+                "en": "“Too much salt was added”: 盐放___了。"
+              },
+              "explanation": {
+                "ru": "Глагол + 多了 — больше, чем нужно.",
+                "kk": "Етістік + 多了 — керегінен артық.",
+                "en": "Verb + 多了 means more than needed."
+              },
+              "kind": "gap",
+              "accepted": [
+                "多",
+                "太多",
+                "得太多"
+              ]
+            },
+            {
+              "id": "cooking-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вкус».",
+                "kk": "Иероглифпен жазыңыз: «дәм».",
+                "en": "Write in Chinese characters: “taste”."
+              },
+              "explanation": {
+                "ru": "味道 (wèidào) — вкус.",
+                "kk": "味道 (wèidào) — дәм.",
+                "en": "味道 (wèidào) — taste."
+              },
+              "kind": "input",
+              "accepted": [
+                "味道"
+              ]
+            },
+            {
+              "id": "cooking-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个汤不酸也不辣，就是盐放少了。 Чего не хватает супу?",
+                "kk": "A: 这个汤不酸也不辣，就是盐放少了。 Көжеге не жетпейді?",
+                "en": "A: 这个汤不酸也不辣，就是盐放少了。 What does the soup need?"
+              },
+              "explanation": {
+                "ru": "盐放少了 — соли положили мало.",
+                "kk": "盐放少了 — тұз аз салынған.",
+                "en": "盐放少了: too little salt was added."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сахара",
+                    "kk": "Қант",
+                    "en": "Sugar"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Соли",
+                    "kk": "Тұз",
+                    "en": "Salt"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Помидоров",
+                    "kk": "Қызанақ",
+                    "en": "Tomatoes"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-eatingout",
+      "draft": {
+        "title": {
+          "ru": "Обед в городе",
+          "kk": "Қаладағы түскі ас",
+          "en": "Eating out"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: заказать блюда и напитки порциями и договориться, что взять с собой.",
+                "kk": "Мақсат: тағам мен сусынға порциялап тапсырыс беру және өзімен не алып кетуді келісу.",
+                "en": "Goal: order dishes and drinks by the portion and decide what to take away."
+              },
+              "hanzi": "我们要一份饺子。",
+              "pinyin": "Wǒmen yào yí fèn jiǎozi.",
+              "translation": {
+                "ru": "Нам одну порцию пельменей.",
+                "kk": "Бізге бір порция тұшпара.",
+                "en": "We’ll have one portion of dumplings."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "餐厅",
+                  "pinyin": "cāntīng",
+                  "translation": {
+                    "ru": "ресторан, столовая",
+                    "kk": "мейрамхана, асхана",
+                    "en": "restaurant"
+                  }
+                },
+                {
+                  "hanzi": "饺子",
+                  "pinyin": "jiǎozi",
+                  "translation": {
+                    "ru": "пельмени",
+                    "kk": "тұшпара",
+                    "en": "dumplings"
+                  }
+                },
+                {
+                  "hanzi": "包子",
+                  "pinyin": "bāozi",
+                  "translation": {
+                    "ru": "паровой пирожок",
+                    "kk": "буға піскен бәліш",
+                    "en": "steamed bun"
+                  }
+                },
+                {
+                  "hanzi": "烤鸭",
+                  "pinyin": "kǎoyā",
+                  "translation": {
+                    "ru": "утка по-пекински",
+                    "kk": "қуырылған үйрек",
+                    "en": "roast duck"
+                  }
+                },
+                {
+                  "hanzi": "小吃",
+                  "pinyin": "xiǎochī",
+                  "translation": {
+                    "ru": "закуски, уличная еда",
+                    "kk": "жеңіл тағам",
+                    "en": "snacks, street food"
+                  }
+                },
+                {
+                  "hanzi": "果汁",
+                  "pinyin": "guǒzhī",
+                  "translation": {
+                    "ru": "сок",
+                    "kk": "шырын",
+                    "en": "juice"
+                  }
+                },
+                {
+                  "hanzi": "矿泉水",
+                  "pinyin": "kuàngquánshuǐ",
+                  "translation": {
+                    "ru": "минеральная вода",
+                    "kk": "минералды су",
+                    "en": "mineral water"
+                  }
+                },
+                {
+                  "hanzi": "葡萄",
+                  "pinyin": "pútao",
+                  "translation": {
+                    "ru": "виноград",
+                    "kk": "жүзім",
+                    "en": "grape"
+                  }
+                },
+                {
+                  "hanzi": "饼干",
+                  "pinyin": "bǐnggān",
+                  "translation": {
+                    "ru": "печенье",
+                    "kk": "печенье",
+                    "en": "biscuit"
+                  }
+                },
+                {
+                  "hanzi": "巧克力",
+                  "pinyin": "qiǎokèlì",
+                  "translation": {
+                    "ru": "шоколад",
+                    "kk": "шоколад",
+                    "en": "chocolate"
+                  }
+                },
+                {
+                  "hanzi": "干杯",
+                  "pinyin": "gān bēi",
+                  "translation": {
+                    "ru": "пить до дна, «за нас!»",
+                    "kk": "тост көтеру, «алып қояйық!»",
+                    "en": "cheers, to drink a toast"
+                  }
+                },
+                {
+                  "hanzi": "份",
+                  "pinyin": "fèn",
+                  "translation": {
+                    "ru": "порция, экземпляр",
+                    "kk": "порция, дана",
+                    "en": "portion, copy"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "份 и глагол + 不完",
+                "kk": "份 және етістік + 不完",
+                "en": "份 and verb + 不完"
+              },
+              "text": {
+                "ru": "Порции считают словом 份: 一份饺子, 两份烤鸭. Им же считают документы и подарки: 一份礼物. Глагол + 不完 — «не осилить до конца»: 吃不完 — не съесть всё, 喝不完 — не выпить всё. Обратное — с 得: 吃得完 — можно съесть всё.",
+                "kk": "Порцияны 份 сөзімен санайды: 一份饺子, 两份烤鸭. Құжат пен сыйлық та осылай саналады: 一份礼物. Етістік + 不完 — «тауыса алмау»: 吃不完 — жеп тауыса алмау, 喝不完 — ішіп тауыса алмау. Керісінше — 得 сөзімен: 吃得完 — тауысуға болады.",
+                "en": "Portions are counted with 份: 一份饺子, 两份烤鸭. Documents and presents use it too: 一份礼物. Verb + 不完 is “can’t finish”: 吃不完, can’t eat it all, 喝不完, can’t drink it all. The opposite takes 得: 吃得完, can finish it."
+              },
+              "hanzi": "两份包子吃得完吗？　吃不完，要一份就可以了。",
+              "pinyin": "Liǎng fèn bāozi chī de wán ma?　Chī bu wán, yào yí fèn jiù kěyǐ le.",
+              "translation": {
+                "ru": "Мы съедим две порции пирожков?　Нет, хватит одной.",
+                "kk": "Екі порция бәлішті жеп тауысамыз ба?　Жоқ, бір порция жетеді.",
+                "en": "Can we finish two portions of buns?　No, one will do."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这家餐厅很有名，你想吃什么？\nB：来北京一定要吃烤鸭！我们要一份吧。\nA：好，再来一份饺子。包子要吗？\nB：不要了，吃不完。你喝什么？\nA：我要葡萄汁。你也喝果汁吗？\nB：我喝矿泉水。吃完饭我们去买小吃吧，我想给孩子带巧克力和饼干。\nA：没问题！来，干杯！",
+              "pinyin": "A: Zhè jiā cāntīng hěn yǒumíng, nǐ xiǎng chī shénme?\nB: Lái Běijīng yídìng yào chī kǎoyā! Wǒmen yào yí fèn ba.\nA: Hǎo, zài lái yí fèn jiǎozi. Bāozi yào ma?\nB: Bú yào le, chī bu wán. Nǐ hē shénme?\nA: Wǒ yào pútao zhī. Nǐ yě hē guǒzhī ma?\nB: Wǒ hē kuàngquánshuǐ. Chīwán fàn wǒmen qù mǎi xiǎochī ba, wǒ xiǎng gěi háizi dài qiǎokèlì hé bǐnggān.\nA: Méi wèntí! Lái, gān bēi!",
+              "translation": {
+                "ru": "A: Это известный ресторан. Что ты хочешь съесть?\nB: В Пекине обязательно надо попробовать утку! Возьмём одну порцию.\nA: Хорошо, и порцию пельменей. Пирожки берём?\nB: Нет, не съедим. Что будешь пить?\nA: Виноградный сок. Ты тоже будешь сок?\nB: Мне минеральную воду. После еды пойдём купим сладостей, хочу привезти детям шоколад и печенье.\nA: Конечно! Ну, за нас!",
+                "kk": "A: Бұл мейрамхана өте әйгілі, не жегің келеді?\nB: Пекинге келгенде міндетті түрде қуырылған үйрек жеу керек! Бір порция алайық.\nA: Жақсы, тағы бір порция тұшпара. Бәліш аламыз ба?\nB: Жоқ, жеп тауыса алмаймыз. Не ішесің?\nA: Жүзім шырынын. Сен де шырын ішесің бе?\nB: Мен минералды су ішемін. Тамақтан кейін жеңіл тағам алуға барайық, балаларға шоколад пен печенье апарғым келеді.\nA: Әрине! Кәне, алып қояйық!",
+                "en": "A: This restaurant is famous, what would you like?\nB: In Beijing you have to eat roast duck! Let’s get one portion.\nA: OK, and a portion of dumplings. Do we want steamed buns?\nB: No, we won’t finish them. What will you drink?\nA: Grape juice. Are you having juice too?\nB: I’ll have mineral water. After the meal let’s go and buy snacks, I want to take some chocolate and biscuits to the children.\nA: No problem! Cheers!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "eatingout-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "饺子 — пельмени; 果汁 — сок; 葡萄 — виноград; 饼干 — печенье.",
+                "kk": "饺子 — тұшпара; 果汁 — шырын; 葡萄 — жүзім; 饼干 — печенье.",
+                "en": "饺子 — dumplings; 果汁 — juice; 葡萄 — grape; 饼干 — biscuit."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "饺子",
+                    "kk": "饺子",
+                    "en": "饺子"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "果汁",
+                    "kk": "果汁",
+                    "en": "果汁"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "葡萄",
+                    "kk": "葡萄",
+                    "en": "葡萄"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "饼干",
+                    "kk": "饼干",
+                    "en": "饼干"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сок",
+                    "kk": "шырын",
+                    "en": "juice"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "виноград",
+                    "kk": "жүзім",
+                    "en": "grape"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "печенье",
+                    "kk": "печенье",
+                    "en": "biscuit"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пельмени",
+                    "kk": "тұшпара",
+                    "en": "dumplings"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "eatingout-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не смогу всё съесть»?",
+                "kk": "«Мен жеп тауыса алмаймын» қалай айтылады?",
+                "en": "How do you say “I can’t finish eating it”?"
+              },
+              "explanation": {
+                "ru": "Невозможность: глагол + 不 + результат.",
+                "kk": "Мүмкін еместік: етістік + 不 + нәтиже.",
+                "en": "Impossibility: verb + 不 + result."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我吃不完。",
+                    "kk": "我吃不完。",
+                    "en": "我吃不完。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我不吃完。",
+                    "kk": "我不吃完。",
+                    "en": "我不吃完。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我完不吃。",
+                    "kk": "我完不吃。",
+                    "en": "我完不吃。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "eatingout-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ещё одну порцию утки, пожалуйста».",
+                "kk": "«Тағы бір порция үйрек әкеліңіз» сөйлемін құрастырыңыз.",
+                "en": "Build “Another portion of roast duck, please”."
+              },
+              "explanation": {
+                "ru": "再来 + число + 份 + блюдо.",
+                "kk": "再来 + сан + 份 + тағам.",
+                "en": "再来 + number + 份 + dish."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "烤鸭",
+                    "kk": "烤鸭",
+                    "en": "烤鸭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一份",
+                    "kk": "一份",
+                    "en": "一份"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "再来",
+                    "kk": "再来",
+                    "en": "再来"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请",
+                    "kk": "请",
+                    "en": "请"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "eatingout-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Счётное слово: «две порции пельменей» — 两___饺子。",
+                "kk": "Есептік сөз: «екі порция тұшпара» — 两___饺子。",
+                "en": "Measure word: “two portions of dumplings”: 两___饺子。"
+              },
+              "explanation": {
+                "ru": "Порция — 份.",
+                "kk": "Порция — 份.",
+                "en": "A portion is 份."
+              },
+              "kind": "gap",
+              "accepted": [
+                "份"
+              ]
+            },
+            {
+              "id": "eatingout-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «ресторан, столовая».",
+                "kk": "Иероглифпен жазыңыз: «мейрамхана, асхана».",
+                "en": "Write in Chinese characters: “restaurant”."
+              },
+              "explanation": {
+                "ru": "餐厅 (cāntīng) — ресторан, столовая.",
+                "kk": "餐厅 (cāntīng) — мейрамхана, асхана.",
+                "en": "餐厅 (cāntīng) — restaurant."
+              },
+              "kind": "input",
+              "accepted": [
+                "餐厅"
+              ]
+            },
+            {
+              "id": "eatingout-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 烤鸭太多了，我们吃不完，带回家吧。 Что предлагает A?",
+                "kk": "A: 烤鸭太多了，我们吃不完，带回家吧。 A не ұсынады?",
+                "en": "A: 烤鸭太多了，我们吃不完，带回家吧。 What does A suggest?"
+              },
+              "explanation": {
+                "ru": "带回家吧 — давай заберём домой.",
+                "kk": "带回家吧 — үйге алып кетейік.",
+                "en": "带回家吧: let’s take it home."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Заказать ещё",
+                    "kk": "Тағы тапсырыс беру",
+                    "en": "Order more"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Забрать утку домой",
+                    "kk": "Үйректі үйге алып кету",
+                    "en": "Take the duck home"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Пойти в другой ресторан",
+                    "kk": "Басқа мейрамханаға бару",
+                    "en": "Go to another restaurant"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-packing",
+      "draft": {
+        "title": {
+          "ru": "Сборы в дорогу",
+          "kk": "Жолға жиналу",
+          "en": "Getting ready to go"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: договориться о времени выезда и сказать, что успеваете.",
+                "kk": "Мақсат: шығатын уақытты келісу және үлгеретініңізді айту.",
+                "en": "Goal: agree when to leave and say whether you will make it in time."
+              },
+              "hanzi": "别着急，还来得及。",
+              "pinyin": "Bié zháojí, hái láidejí.",
+              "translation": {
+                "ru": "Не волнуйся, ещё успеем.",
+                "kk": "Абыржыма, әлі үлгереміз.",
+                "en": "Don’t worry, there is still time."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "出发",
+                  "pinyin": "chūfā",
+                  "translation": {
+                    "ru": "отправляться",
+                    "kk": "жолға шығу",
+                    "en": "to set off"
+                  }
+                },
+                {
+                  "hanzi": "安排",
+                  "pinyin": "ānpái",
+                  "translation": {
+                    "ru": "планировать, организовать",
+                    "kk": "жоспарлау, ұйымдастыру",
+                    "en": "to arrange"
+                  }
+                },
+                {
+                  "hanzi": "赶",
+                  "pinyin": "gǎn",
+                  "translation": {
+                    "ru": "спешить, успевать на",
+                    "kk": "асығу, үлгеру",
+                    "en": "to hurry, to catch"
+                  }
+                },
+                {
+                  "hanzi": "来得及",
+                  "pinyin": "láidejí",
+                  "translation": {
+                    "ru": "успеть, есть время",
+                    "kk": "үлгеру",
+                    "en": "to have enough time"
+                  }
+                },
+                {
+                  "hanzi": "顺便",
+                  "pinyin": "shùnbiàn",
+                  "translation": {
+                    "ru": "заодно, по пути",
+                    "kk": "жол-жөнекей",
+                    "en": "on the way, while at it"
+                  }
+                },
+                {
+                  "hanzi": "留",
+                  "pinyin": "liú",
+                  "translation": {
+                    "ru": "оставлять, оставаться",
+                    "kk": "қалдыру, қалу",
+                    "en": "to leave, to stay"
+                  }
+                },
+                {
+                  "hanzi": "剩",
+                  "pinyin": "shèng",
+                  "translation": {
+                    "ru": "оставаться (в остатке)",
+                    "kk": "артылып қалу",
+                    "en": "to be left over"
+                  }
+                },
+                {
+                  "hanzi": "空",
+                  "pinyin": "kōng",
+                  "translation": {
+                    "ru": "пустой",
+                    "kk": "бос",
+                    "en": "empty"
+                  }
+                },
+                {
+                  "hanzi": "存",
+                  "pinyin": "cún",
+                  "translation": {
+                    "ru": "хранить, сдавать на хранение",
+                    "kk": "сақтау, сақтауға тапсыру",
+                    "en": "to store, to deposit"
+                  }
+                },
+                {
+                  "hanzi": "要是",
+                  "pinyin": "yàoshi",
+                  "translation": {
+                    "ru": "если (разговорное)",
+                    "kk": "егер (ауызекі)",
+                    "en": "if (colloquial)"
+                  }
+                },
+                {
+                  "hanzi": "行",
+                  "pinyin": "xíng",
+                  "translation": {
+                    "ru": "хорошо, можно",
+                    "kk": "жарайды, болады",
+                    "en": "OK, all right"
+                  }
+                },
+                {
+                  "hanzi": "最好",
+                  "pinyin": "zuìhǎo",
+                  "translation": {
+                    "ru": "лучше всего",
+                    "kk": "дұрысы, ең дұрысы",
+                    "en": "had better"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "要是…就… и 最好",
+                "kk": "要是…就… және 最好",
+                "en": "要是…就… and 最好"
+              },
+              "text": {
+                "ru": "要是 — разговорное «если», во второй части стоит 就: 要是下雨，我们就不去了 — если будет дождь, не поедем. 最好 даёт совет и стоит перед глаголом: 你最好早点儿出发 — тебе лучше выехать пораньше. 来得及 — успеваем: 现在出发还来得及. 顺便 — заодно с главным делом.",
+                "kk": "要是 — ауызекі «егер», екінші бөлікте 就 тұрады: 要是下雨，我们就不去了 — жаңбыр жауса, бармаймыз. 最好 кеңес береді, етістіктің алдында тұрады: 你最好早点儿出发 — ертерек шыққаның дұрыс. 来得及 — үлгереміз: 现在出发还来得及. 顺便 — негізгі іспен қоса, жол-жөнекей.",
+                "en": "要是 is a colloquial “if”, with 就 in the second part: 要是下雨，我们就不去了, if it rains we won’t go. 最好 gives advice and goes before the verb: 你最好早点儿出发, you’d better set off early. 来得及 means there is time: 现在出发还来得及. 顺便 is doing something along with the main task."
+              },
+              "hanzi": "现在出发来得及吗？　要是坐地铁就来得及。",
+              "pinyin": "Xiànzài chūfā láidejí ma?　Yàoshi zuò dìtiě jiù láidejí.",
+              "translation": {
+                "ru": "Если выехать сейчас, успеем?　Если на метро, то успеем.",
+                "kk": "Қазір шықсақ, үлгереміз бе?　Метромен барсақ, үлгереміз.",
+                "en": "Is there time if we leave now?　Yes, if we take the metro."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：明天几点出发？\nB：火车八点开，我们最好七点就到火车站。\nA：来得及吗？\nB：要是坐地铁就来得及。\nA：行。我的行李箱还空着，现在就去准备。\nB：别带太多东西，剩下的可以存在我姐姐家。\nA：你安排得真好！明天早上我顺便买几个包子。\nB：好，给我留一个。快睡吧，明天还要赶火车呢！",
+              "pinyin": "A: Míngtiān jǐ diǎn chūfā?\nB: Huǒchē bā diǎn kāi, wǒmen zuìhǎo qī diǎn jiù dào huǒchēzhàn.\nA: Láidejí ma?\nB: Yàoshi zuò dìtiě jiù láidejí.\nA: Xíng. Wǒ de xínglixiāng hái kōng zhe, xiànzài jiù qù zhǔnbèi.\nB: Bié dài tài duō dōngxi, shèngxià de kěyǐ cún zài wǒ jiějie jiā.\nA: Nǐ ānpái de zhēn hǎo! Míngtiān zǎoshang wǒ shùnbiàn mǎi jǐ ge bāozi.\nB: Hǎo, gěi wǒ liú yí ge. Kuài shuì ba, míngtiān hái yào gǎn huǒchē ne!",
+              "translation": {
+                "ru": "A: Во сколько завтра выезжаем?\nB: Поезд в восемь, лучше быть на вокзале уже в семь.\nA: Успеем?\nB: На метро успеем.\nA: Хорошо. Мой чемодан ещё пустой, пойду собираться.\nB: Не бери слишком много, остальное можно оставить на хранение у моей сестры.\nA: Как ты всё хорошо продумал! Завтра утром я заодно куплю пирожков.\nB: Хорошо, оставь мне один. Ложись спать, завтра ещё на поезд спешить!",
+                "kk": "A: Ертең сағат нешеде шығамыз?\nB: Пойыз сегізде жүреді, вокзалға жетіде барғанымыз дұрыс.\nA: Үлгереміз бе?\nB: Метромен барсақ, үлгереміз.\nA: Жарайды. Чемоданым әлі бос, қазір барып жиналайын.\nB: Тым көп зат алма, қалғанын әпкемнің үйінде сақтауға болады.\nA: Бәрін жақсы жоспарлапсың! Ертең таңертең жол-жөнекей бірнеше бәліш аламын.\nB: Жақсы, маған біреуін қалдыр. Тезірек ұйықта, ертең пойызға асығамыз!",
+                "en": "A: What time do we set off tomorrow?\nB: The train leaves at eight, we’d better be at the station by seven.\nA: Will we make it?\nB: If we take the metro, yes.\nA: OK. My suitcase is still empty, I’ll go and pack now.\nB: Don’t take too much, what’s left can be stored at my sister’s.\nA: You’ve arranged it all so well! Tomorrow morning I’ll buy some buns on the way.\nB: Good, leave one for me. Go to sleep, we have a train to catch tomorrow!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "packing-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "出发 — отправляться; 安排 — планировать, организовать; 留 — оставлять, оставаться; 空 — пустой.",
+                "kk": "出发 — жолға шығу; 安排 — жоспарлау, ұйымдастыру; 留 — қалдыру, қалу; 空 — бос.",
+                "en": "出发 — to set off; 安排 — to arrange; 留 — to leave, to stay; 空 — empty."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "出发",
+                    "kk": "出发",
+                    "en": "出发"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "安排",
+                    "kk": "安排",
+                    "en": "安排"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "留",
+                    "kk": "留",
+                    "en": "留"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "空",
+                    "kk": "空",
+                    "en": "空"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "планировать, организовать",
+                    "kk": "жоспарлау, ұйымдастыру",
+                    "en": "to arrange"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "оставлять, оставаться",
+                    "kk": "қалдыру, қалу",
+                    "en": "to leave, to stay"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "пустой",
+                    "kk": "бос",
+                    "en": "empty"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "отправляться",
+                    "kk": "жолға шығу",
+                    "en": "to set off"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "packing-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 要是明天下雨，我们___不去爬山了。",
+                "kk": "Толықтырыңыз: 要是明天下雨，我们___不去爬山了。",
+                "en": "Complete: 要是明天下雨，我们___不去爬山了。"
+              },
+              "explanation": {
+                "ru": "要是…就… — если…, то….",
+                "kk": "要是…就… — егер…, онда….",
+                "en": "要是…就… means if…, then…."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "才",
+                    "kk": "才",
+                    "en": "才"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "就",
+                    "kk": "就",
+                    "en": "就"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "还是",
+                    "kk": "还是",
+                    "en": "还是"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "packing-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Тебе лучше выехать пораньше».",
+                "kk": "«Ертерек шыққаның дұрыс» сөйлемін құрастырыңыз.",
+                "en": "Build “You’d better set off a bit earlier”."
+              },
+              "explanation": {
+                "ru": "最好 стоит перед глаголом и его обстоятельством.",
+                "kk": "最好 етістік пен оның пысықтауышының алдында тұрады.",
+                "en": "最好 goes before the verb and its adverbial."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "出发",
+                    "kk": "出发",
+                    "en": "出发"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "早点儿",
+                    "kk": "早点儿",
+                    "en": "早点儿"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "最好",
+                    "kk": "最好",
+                    "en": "最好"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "你",
+                    "kk": "你",
+                    "en": "你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "packing-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не спеши, ещё успеем»: 别着急，还___。",
+                "kk": "«Асықпа, әлі үлгереміз»: 别着急，还___。",
+                "en": "“Don’t rush, there is still time”: 别着急，还___。"
+              },
+              "explanation": {
+                "ru": "来得及 — успеваем.",
+                "kk": "来得及 — үлгереміз.",
+                "en": "来得及: there is enough time."
+              },
+              "kind": "gap",
+              "accepted": [
+                "来得及"
+              ]
+            },
+            {
+              "id": "packing-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «заодно, по пути».",
+                "kk": "Иероглифпен жазыңыз: «жол-жөнекей».",
+                "en": "Write in Chinese characters: “on the way, while at it”."
+              },
+              "explanation": {
+                "ru": "顺便 (shùnbiàn) — заодно, по пути.",
+                "kk": "顺便 (shùnbiàn) — жол-жөнекей.",
+                "en": "顺便 (shùnbiàn) — on the way, while at it."
+              },
+              "kind": "input",
+              "accepted": [
+                "顺便"
+              ]
+            },
+            {
+              "id": "packing-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我去超市买水果，顺便给你买瓶水。 Зачем B прежде всего идёт в магазин?",
+                "kk": "B: 我去超市买水果，顺便给你买瓶水。 B супермаркетке ең алдымен не үшін барады?",
+                "en": "B: 我去超市买水果，顺便给你买瓶水。 What is B mainly going to the supermarket for?"
+              },
+              "explanation": {
+                "ru": "Главное дело — 买水果, 顺便 — заодно.",
+                "kk": "Негізгі іс — 买水果, 顺便 — қоса жасалатыны.",
+                "en": "The main task is 买水果, 顺便 marks the extra one."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "За водой",
+                    "kk": "Су үшін",
+                    "en": "Water"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "За хлебом",
+                    "kk": "Нан үшін",
+                    "en": "Bread"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "За фруктами",
+                    "kk": "Жеміс үшін",
+                    "en": "Fruit"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-module1-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 4, модуль 1",
+          "kk": "Қорытынды тест: HSK 4, 1-модуль",
+          "en": "Final quiz: HSK 4, module 1"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 1–5 раздела HSK 4: квартира, уборка, кухня, обед и сборы в дорогу. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 4.",
+                "kk": "Тестте HSK 4 бөлімінің 1–5 сабақтары бойынша 10 тапсырма бар: пәтер, үй жинау, ас үй, түскі ас және жолға жиналу. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 4 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 1–5 of the HSK 4 section: renting, tidying, cooking, eating out and packing. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 4 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "rent-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово нужно: 一___电脑?",
+                "kk": "Қай есептік сөз керек: 一___电脑?",
+                "en": "Which measure word is needed: 一___电脑?"
+              },
+              "explanation": {
+                "ru": "Технику считают словом 台.",
+                "kk": "Техника 台 сөзімен саналады.",
+                "en": "Machines are counted with 台."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "条",
+                    "kk": "条",
+                    "en": "条"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "台",
+                    "kk": "台",
+                    "en": "台"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "张",
+                    "kk": "张",
+                    "en": "张"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "rent-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эта квартира мне очень подходит».",
+                "kk": "«Бұл пәтер маған өте қолайлы» сөйлемін құрастырыңыз.",
+                "en": "Build “This flat suits me very well”."
+              },
+              "explanation": {
+                "ru": "对 + кому + 很合适.",
+                "kk": "对 + кімге + 很合适.",
+                "en": "对 + person + 很合适."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "合适",
+                    "kk": "合适",
+                    "en": "合适"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "对我",
+                    "kk": "对我",
+                    "en": "对我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这个房子",
+                    "kk": "这个房子",
+                    "en": "这个房子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "tidy-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не выбрасывай эту книгу»: 别___这本书扔了。",
+                "kk": "«Бұл кітапты тастама»: 别___这本书扔了。",
+                "en": "“Don’t throw this book away”: 别___这本书扔了。"
+              },
+              "explanation": {
+                "ru": "Отрицание стоит перед 把.",
+                "kk": "Болымсыздық 把 алдында тұрады.",
+                "en": "The negative goes before 把."
+              },
+              "kind": "gap",
+              "accepted": [
+                "把"
+              ]
+            },
+            {
+              "id": "tidy-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 Что осталось сделать?",
+                "kk": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 Не істеу қалды?",
+                "en": "A: 桌子我擦了，衣服也挂好了，可是垃圾还没扔。 What is left to do?"
+              },
+              "explanation": {
+                "ru": "垃圾还没扔 — мусор ещё не выброшен.",
+                "kk": "垃圾还没扔 — қоқыс әлі тасталмаған.",
+                "en": "垃圾还没扔: the rubbish has not been thrown out yet."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Выбросить мусор",
+                    "kk": "Қоқысты тастау",
+                    "en": "Take out the rubbish"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Протереть стол",
+                    "kk": "Үстелді сүрту",
+                    "en": "Wipe the table"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Повесить одежду",
+                    "kk": "Киімді ілу",
+                    "en": "Hang up the clothes"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "cooking-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "酸 — кислый; 辣 — острый; 苦 — горький; 咸 — солёный.",
+                "kk": "酸 — қышқыл; 辣 — ащы (бұрыштай); 苦 — ащы (дәрідей); 咸 — тұзды.",
+                "en": "酸 — sour; 辣 — spicy; 苦 — bitter; 咸 — salty."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "酸",
+                    "kk": "酸",
+                    "en": "酸"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "辣",
+                    "kk": "辣",
+                    "en": "辣"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "苦",
+                    "kk": "苦",
+                    "en": "苦"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "咸",
+                    "kk": "咸",
+                    "en": "咸"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "острый",
+                    "kk": "ащы (бұрыштай)",
+                    "en": "spicy"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "горький",
+                    "kk": "ащы (дәрідей)",
+                    "en": "bitter"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "солёный",
+                    "kk": "тұзды",
+                    "en": "salty"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "кислый",
+                    "kk": "қышқыл",
+                    "en": "sour"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "cooking-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Суп немного солёный»?",
+                "kk": "«Көженің тұзы сәл көп» қалай айтылады?",
+                "en": "How do you say “The soup is a bit salty”?"
+              },
+              "explanation": {
+                "ru": "有点儿 стоит перед признаком.",
+                "kk": "有点儿 сынның алдында тұрады.",
+                "en": "有点儿 goes before the adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "汤一点儿咸。",
+                    "kk": "汤一点儿咸。",
+                    "en": "汤一点儿咸。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "汤咸有点儿。",
+                    "kk": "汤咸有点儿。",
+                    "en": "汤咸有点儿。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "汤有点儿咸。",
+                    "kk": "汤有点儿咸。",
+                    "en": "汤有点儿咸。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "eatingout-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ещё одну порцию утки, пожалуйста».",
+                "kk": "«Тағы бір порция үйрек әкеліңіз» сөйлемін құрастырыңыз.",
+                "en": "Build “Another portion of roast duck, please”."
+              },
+              "explanation": {
+                "ru": "再来 + число + 份 + блюдо.",
+                "kk": "再来 + сан + 份 + тағам.",
+                "en": "再来 + number + 份 + dish."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "烤鸭",
+                    "kk": "烤鸭",
+                    "en": "烤鸭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一份",
+                    "kk": "一份",
+                    "en": "一份"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "再来",
+                    "kk": "再来",
+                    "en": "再来"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请",
+                    "kk": "请",
+                    "en": "请"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "eatingout-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Счётное слово: «две порции пельменей» — 两___饺子。",
+                "kk": "Есептік сөз: «екі порция тұшпара» — 两___饺子。",
+                "en": "Measure word: “two portions of dumplings”: 两___饺子。"
+              },
+              "explanation": {
+                "ru": "Порция — 份.",
+                "kk": "Порция — 份.",
+                "en": "A portion is 份."
+              },
+              "kind": "gap",
+              "accepted": [
+                "份"
+              ]
+            },
+            {
+              "id": "packing-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我去超市买水果，顺便给你买瓶水。 Зачем B прежде всего идёт в магазин?",
+                "kk": "B: 我去超市买水果，顺便给你买瓶水。 B супермаркетке ең алдымен не үшін барады?",
+                "en": "B: 我去超市买水果，顺便给你买瓶水。 What is B mainly going to the supermarket for?"
+              },
+              "explanation": {
+                "ru": "Главное дело — 买水果, 顺便 — заодно.",
+                "kk": "Негізгі іс — 买水果, 顺便 — қоса жасалатыны.",
+                "en": "The main task is 买水果, 顺便 marks the extra one."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "За водой",
+                    "kk": "Су үшін",
+                    "en": "Water"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "За хлебом",
+                    "kk": "Нан үшін",
+                    "en": "Bread"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "За фруктами",
+                    "kk": "Жеміс үшін",
+                    "en": "Fruit"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "packing-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «заодно, по пути».",
+                "kk": "Иероглифпен жазыңыз: «жол-жөнекей».",
+                "en": "Write in Chinese characters: “on the way, while at it”."
+              },
+              "explanation": {
+                "ru": "顺便 (shùnbiàn) — заодно, по пути.",
+                "kk": "顺便 (shùnbiàn) — жол-жөнекей.",
+                "en": "顺便 (shùnbiàn) — on the way, while at it."
+              },
+              "kind": "input",
+              "accepted": [
+                "顺便"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

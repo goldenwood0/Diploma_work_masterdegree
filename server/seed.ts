@@ -220,6 +220,7 @@ try {
     const units = [
       { number: 2, title: l("Повседневная жизнь", "Күнделікті өмір", "Everyday life") },
       { number: 3, title: l("Город, учёба и люди", "Қала, оқу және адамдар", "City, study and people") },
+      { number: 4, title: l("Жизнь, работа и мир вокруг", "Өмір, жұмыс және айнала", "Life, work and the world") },
     ]
     for (const { number, title } of units)
       await tx.courseUnit.upsert({
