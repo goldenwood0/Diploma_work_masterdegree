@@ -4,7 +4,8 @@ import { Database } from './database.js';
 import { searchableContent } from './content-search.js';
 import { TutorBudgetError } from './tutor-budget.js';
 import { QuizChecks } from './quiz-checks.js';
-import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, missingHanzi, stripInsufficientOpening, tutorInstructions, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
+import { levelName, toCourseLanguage, type CourseLanguage } from './course-language.js';
+import { TUTOR_PROVIDER, fillMissingHanzi, instructionsFor, missingHanzi, stripInsufficientOpening, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
 
 const errorSummary = z.object({ items: z.array(z.object({ correct: z.boolean(), question: z.object({
   kind: z.enum(['choice', 'match', 'order', 'gap', 'input', 'dictation']),
@@ -32,6 +33,9 @@ export function describeMistakes(result: unknown, language: Language) {
       expected: short(expected), explanation: short(item.explanation[language]) };
   });
 }
+// startLevel is an HSK level: other courses describe the level of the lesson instead.
+const levelData = (target: CourseLanguage, startLevel = 1, number = 1) =>
+  target === 'zh' ? { level: startLevel } : { level: 1, course: levelName(target, number) };
 const fail = (code: string, status: number): never => { throw new HttpException({ message: code }, status); };
 export function redact(value: string) {
   return value.replace(/\b[\w.+-]+@[\w.-]+\.[a-z]{2,}\b/gi, '[redacted]')
@@ -48,11 +52,12 @@ export class TutorService {
   status() { return { provider: this.provider.kind }; }
   async context(userId: string, input: TutorInput) {
     if (input.mode === 'chat') {
-      // Free chat about Chinese: no lesson, material or quiz data, only the learner's own level and language.
-      const settings = await this.db.userSettings.findUnique({ where: { userId }, select: { startLevel: true, explanationLanguage: true } });
+      // Free chat about the language being learned: no lesson, material or quiz data, only the learner's own level and language.
+      const settings = await this.db.userSettings.findUnique({ where: { userId }, select: { startLevel: true, explanationLanguage: true, learningLanguage: true } });
+      const target = toCourseLanguage(settings?.learningLanguage);
       const language = (['ru', 'kk', 'en'].includes(settings?.explanationLanguage ?? '') ? settings!.explanationLanguage : 'ru') as Language;
-      return { level: settings?.startLevel ?? 1, language, mode: input.mode, material: '', errors: [],
-        text: redact(input.text), history: input.history.map(m => ({ role: m.role, text: redact(m.text) })) };
+      return { target, data: { ...levelData(target, settings?.startLevel, 1), language, mode: input.mode, material: '', errors: [],
+        text: redact(input.text), history: input.history.map(m => ({ role: m.role, text: redact(m.text) })) } };
     }
     // An undefined slug would drop the filter and match any published lesson.
     if (!input.lessonSlug) throw new NotFoundException('TUTOR_LESSON_UNAVAILABLE');
@@ -60,7 +65,8 @@ export class TutorService {
       where: { slug: input.lessonSlug, published: true, blocks: { some: {} } },
       select: { id: true, revision: true, prerequisiteId: true, prerequisite: { select: { revision: true } },
         blocks: { orderBy: { position: 'asc' }, select: { kind: true, content: true } },
-        quiz: { select: { id: true, revision: true } } },
+        quiz: { select: { id: true, revision: true } },
+        unit: { select: { level: { select: { number: true, curriculum: { select: { language: true } } } } } } },
     });
     if (!lesson) throw new NotFoundException('TUTOR_LESSON_UNAVAILABLE');
     if (lesson.prerequisiteId) {
@@ -91,8 +97,9 @@ export class TutorService {
       : input.questionId ? (checked && !checked.result.correct ? describeMistakes({ items: [checked.result] }, language) : [])
       : describeMistakes(attempts[0]?.result, language);
     if (mistakes && !mistakes.length) fail('TUTOR_NO_MISTAKES', 409);
-    return { level: settings?.startLevel ?? 1, language, ...(mistakes ? { mistakes } : {}),
-      mode: input.mode, material, errors, text: redact(input.text), history: input.history.map(m => ({ role: m.role, text: redact(m.text) })) };
+    const target = toCourseLanguage(lesson.unit?.level.curriculum.language);
+    return { target, data: { ...levelData(target, settings?.startLevel, lesson.unit?.level.number), language, ...(mistakes ? { mistakes } : {}),
+      mode: input.mode, material, errors, text: redact(input.text), history: input.history.map(m => ({ role: m.role, text: redact(m.text) })) } };
   }
   // Chinese words of a published lesson with their pinyin: vocabulary, readings and audio phrases.
   private async lessonWords(slug: string) {
@@ -129,10 +136,10 @@ export class TutorService {
         onAbort = () => reject(new Error('aborted'));
         controller.signal.addEventListener('abort', onAbort, { once: true });
       });
-      const data = await Promise.race([this.context(userId, input), aborted]);
+      const { target, data } = await Promise.race([this.context(userId, input), aborted]);
       if (this.provider.kind === 'unconfigured') fail('TUTOR_NOT_CONFIGURED', 503);
       if (JSON.stringify(data).length > 16000) fail('TUTOR_CONTEXT_LIMIT', 413);
-      const envelope = { system: input.mode === 'chat' ? chatInstructions : tutorInstructions, data, maxOutputTokens: 1200 };
+      const envelope = { system: instructionsFor(target, input.mode), data, maxOutputTokens: 1200 };
       const generate = async () => tutorOutput.parse(await Promise.race([this.provider.generate(envelope, controller.signal), aborted]));
       // A small local model sometimes runs into the token limit (a looping answer, seen in Kazakh):
       // one more attempt before reporting a provider error. Budget errors and cancellation are final.
@@ -143,7 +150,8 @@ export class TutorService {
       }
       // Small local models sometimes drop the Chinese characters and leave only pinyin or empty quotes,
       // in every mode (checked 01.12.2026); ask once more and keep the better answer.
-      if (missingHanzi(result.text)) {
+      // The check looks for pinyin, so it applies to the Chinese course only.
+      if (target === 'zh' && missingHanzi(result.text)) {
         const second = await generate();
         if (!missingHanzi(second.text)) result = second;
         else if (input.lessonSlug) result.text = fillMissingHanzi(result.text, await this.lessonWords(input.lessonSlug));

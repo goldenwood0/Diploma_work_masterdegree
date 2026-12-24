@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useCourse } from '../../app/course';
 import { choicesFor, frontOf, type StudyMode } from '../../app/studySession';
 import { useVoice } from '../../app/speech';
 import type { Card, Rating, ReviewData } from '../../api/reviews';
@@ -16,7 +17,7 @@ export default function StudySession({ data, answers, busy, date, onRate, onNote
   const [mode, setMode] = useState<StudyMode>('mixed');
   const [game, setGame] = useState(false);
   const card = data.cards.find(item => item.id === data.queue[0]);
-  const language = card?.language ?? data.cards[0]?.language ?? 'zh';
+  const { language } = useCourse();
   const memories = useMemory(language);
   const voice = useVoice(language);
   const seen = data.cards.filter(item => answers.some(answer => answer.cardId === item.id));

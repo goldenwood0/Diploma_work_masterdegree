@@ -24,12 +24,14 @@ const shared = {
   '../content/memory': { useMemory: () => ({}) },
   '../components/CharacterPractice': { __esModule: true, default: ({ text }) => React.createElement('div', { 'data-writing': text }, text) },
   '../components/HskBadge': empty,
+  '../components/Cognate': empty,
+  '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN' }) },
   '../components/StudyTimeTracker': empty,
   '../api/reviews': { loadReviews: async () => ({ cards, queue: ['0', '1'], history: [], reviewedToday: 0, remainingNew: 10, newLimit: 10, timezone: 'Asia/Qyzylorda' }), editCard: async () => {}, rateCard: async (id, { rating, version }) => { rated.push([id, rating]); return { version: version + 1, interval: rating === 'again' ? 0 : 2, repetitions: 0, dueAt: '2026-10-25T12:00:00Z' }; } },
 };
 const ratings = load('src/components/study/ratings.ts', {});
 const inner = Object.fromEntries(Object.entries(shared).map(([key, value]) => [`../${key}`, value]));
-const study = { ...inner, '../CharacterPractice': shared['../components/CharacterPractice'], '../HskBadge': empty, './ListenButton': empty, './MemoryHint': empty, './WordPicture': empty, './MatchGame': empty, './ratings': ratings };
+const study = { ...inner, '../CharacterPractice': shared['../components/CharacterPractice'], '../HskBadge': empty, '../Cognate': empty, './ListenButton': empty, './MemoryHint': empty, './WordPicture': empty, './MatchGame': empty, './ratings': ratings };
 const StudyCard = load('src/components/study/StudyCard.tsx', study);
 const StudySession = load('src/components/study/StudySession.tsx', { ...study, './StudyCard': StudyCard });
 const Reviews = load('src/pages/Reviews.tsx', { ...shared, '../components/study/StudySession': StudySession, '../components/study/WordPicture': empty, '../components/study/PictureCredits': empty, '../components/study/ratings': ratings }).default;

@@ -1,9 +1,11 @@
 export const routes = {
   dashboard: "/",
   catalog: "/courses",
+  intro: "/intro",
   lesson: "/lessons/hsk1-greetings",
   profile: "/profile",
   dictionary: "/dictionary",
+  rules: "/rules",
   reviews: "/reviews",
   content: "/content",
   users: "/users",

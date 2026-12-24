@@ -3,6 +3,8 @@ import type { Screen } from "../app/routes"
 import useStudyDashboard from "../app/useStudyDashboard"
 import studyRecommendation from "../app/studyRecommendation"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 
 export default function Dashboard({
   name,
@@ -14,6 +16,7 @@ export default function Dashboard({
   onNavigate: (screen: Screen, slug?: string) => void
 }) {
   const { t, language } = useLanguage()
+  const course = useCourse()
   const { data, error, retry } = useStudyDashboard()
   const lessons =
     data?.catalog.curricula.flatMap((c) =>
@@ -50,7 +53,7 @@ export default function Dashboard({
           {t("Здравствуйте")}, {name}!
         </h1>
         <p className="mt-3 text-muted-foreground tablet:text-lg">
-          {t("Продолжайте изучать китайский шаг за шагом.")}
+          {t(course.language === "zh" ? "Продолжайте изучать китайский шаг за шагом." : "Продолжайте изучать японский шаг за шагом.")}
         </p>
       </header>
       {error ? (
@@ -139,6 +142,7 @@ export default function Dashboard({
             </div>}
           </section>
           </div>
+          {completed === 0 && <LanguageIntroLink />}
           <section aria-labelledby="next-step-title" className="space-y-4">
             <h2 id="next-step-title" className="text-2xl font-bold text-dark-green">{t("Выберите следующий шаг")}</h2>
             <div className="grid gap-4 tablet:grid-cols-2 tablet:gap-5 desktop:gap-6">

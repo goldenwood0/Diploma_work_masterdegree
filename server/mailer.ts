@@ -29,17 +29,17 @@ export class Mailer {
 
 const accountTexts = {
   ru: {
-    VERIFY_EMAIL: { subject: 'Подтвердите email — ZhPath', intro: 'ZhPath — платформа для изучения китайского языка шаг за шагом: уроки HSK, повторение слов и ИИ-помощник.', action: 'Чтобы начать учиться, подтвердите адрес — откройте ссылку:', after: 'После подтверждения войдите в аккаунт с email и паролем, которые вы указали. Ссылка действует 24 часа.' },
+    VERIFY_EMAIL: { subject: 'Подтвердите email — ZhPath', intro: 'ZhPath — платформа для изучения китайского и японского языков шаг за шагом: уроки, повторение слов и ИИ-помощник.', action: 'Чтобы начать учиться, подтвердите адрес — откройте ссылку:', after: 'После подтверждения войдите в аккаунт с email и паролем, которые вы указали. Ссылка действует 24 часа.' },
     RESET_PASSWORD: { subject: 'Восстановление пароля — ZhPath', intro: 'Вы запросили восстановление доступа к ZhPath.', action: 'Чтобы задать новый пароль, откройте ссылку:', after: 'Ссылка действует 30 минут.' },
     hello: 'Здравствуйте!', ignore: 'Ссылка одноразовая. Если вы не запрашивали это письмо, просто проигнорируйте его.', team: 'Команда ZhPath',
   },
   kk: {
-    VERIFY_EMAIL: { subject: 'Email-ді растаңыз — ZhPath', intro: 'ZhPath — қытай тілін қадам-қадаммен үйренуге арналған платформа: HSK сабақтары, сөздерді қайталау және ЖИ-көмекші.', action: 'Оқуды бастау үшін мекенжайды растаңыз — сілтемені ашыңыз:', after: 'Растағаннан кейін көрсеткен email және құпиясөзбен аккаунтқа кіріңіз. Сілтеме 24 сағат жарамды.' },
+    VERIFY_EMAIL: { subject: 'Email-ді растаңыз — ZhPath', intro: 'ZhPath — қытай және жапон тілдерін қадам-қадаммен үйренуге арналған платформа: сабақтар, сөздерді қайталау және ЖИ-көмекші.', action: 'Оқуды бастау үшін мекенжайды растаңыз — сілтемені ашыңыз:', after: 'Растағаннан кейін көрсеткен email және құпиясөзбен аккаунтқа кіріңіз. Сілтеме 24 сағат жарамды.' },
     RESET_PASSWORD: { subject: 'Құпиясөзді қалпына келтіру — ZhPath', intro: 'Сіз ZhPath аккаунтына қолжетімділікті қалпына келтіруді сұрадыңыз.', action: 'Жаңа құпиясөз орнату үшін сілтемені ашыңыз:', after: 'Сілтеме 30 минут жарамды.' },
     hello: 'Сәлеметсіз бе!', ignore: 'Сілтеме бір рет қана жарамды. Егер бұл хатты сұрамаған болсаңыз, оны елемеңіз.', team: 'ZhPath командасы',
   },
   en: {
-    VERIFY_EMAIL: { subject: 'Confirm your email — ZhPath', intro: 'ZhPath is a platform for learning Chinese step by step: HSK lessons, word review and an AI tutor.', action: 'To start learning, confirm your address by opening this link:', after: 'After confirming, sign in with the email and password you chose. The link is valid for 24 hours.' },
+    VERIFY_EMAIL: { subject: 'Confirm your email — ZhPath', intro: 'ZhPath is a platform for learning Chinese and Japanese step by step: lessons, word review and an AI tutor.', action: 'To start learning, confirm your address by opening this link:', after: 'After confirming, sign in with the email and password you chose. The link is valid for 24 hours.' },
     RESET_PASSWORD: { subject: 'Reset your password — ZhPath', intro: 'You asked to restore access to ZhPath.', action: 'To set a new password, open this link:', after: 'The link is valid for 30 minutes.' },
     hello: 'Hello!', ignore: 'The link works once. If you did not request this email, just ignore it.', team: 'The ZhPath team',
   },

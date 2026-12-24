@@ -5,6 +5,7 @@ import type { Card, Rating } from '../../api/reviews';
 import type { Memory } from '../../content/memory';
 import { useLanguage } from '../../i18n/LanguageProvider';
 import CharacterPractice from '../CharacterPractice';
+import Cognate from '../Cognate';
 import HskBadge from '../HskBadge';
 import ListenButton from './ListenButton';
 import MemoryHint from './MemoryHint';
@@ -73,7 +74,8 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
     </div> : <div ref={answer} tabIndex={-1} className="study-answer space-y-5">
       {chosen !== null && <p role="status" className={`font-semibold ${chosen === card.id ? 'text-primary' : 'text-danger'}`}>{chosen === card.id ? `✓ ${t('Верно')}` : `✕ ${t('Вы выбрали')}: ${cards.find(option => option.id === chosen)?.content.translation[lang]}`}</p>}
       <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"><WordPicture memory={memory} size="medium" /><div className="flex flex-col items-center gap-2">{word}<p className="text-xl text-primary">{pinyin}</p><p className="text-xl">{translation[lang]}</p>
-        <div className="flex flex-wrap items-center justify-center gap-3">{card.language === 'zh' && <HskBadge word={hanzi} />}<ListenButton text={hanzi} language={card.language} /></div></div></div>
+        <div className="flex flex-wrap items-center justify-center gap-3"><HskBadge word={hanzi} /><ListenButton text={hanzi} language={card.language} /></div></div></div>
+      <Cognate word={card.content} />
       <MemoryHint card={card} memory={memory} onNote={onNote} />
       <Writing text={hanzi} />
       <div role="group" aria-label={t('Насколько хорошо вы знаете слово?')} className="study-ratings sticky -mx-2 space-y-2 rounded-2xl bg-card p-2">

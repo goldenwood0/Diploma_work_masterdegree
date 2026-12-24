@@ -24,7 +24,7 @@ export default function AccuracyStats({ data }: { data: LearningStats }) {
       </table>
       {table.unclassified > 0 && <p className="text-sm">{t("Ответов без разметки")}: {table.unclassified}</p>}
     </div>)}
-    <p className="text-sm text-foreground/65">{t("Один ответ — одно задание. Темы и навыки задаёт редактор; старые ответы без разметки не распределяются автоматически. Это ориентир по выполненным заданиям, а не оценка уровня HSK.")}</p>
+    <p className="text-sm text-foreground/65">{t("Один ответ — одно задание. Темы и навыки задаёт редактор; старые ответы без разметки не распределяются автоматически. Это ориентир по выполненным заданиям, а не оценка уровня языка.")}</p>
     <p className="text-sm text-foreground/65">{t("Письменная речь не оценивает почерк. Голосовая самопроверка и SRS в эти проценты не входят.")}</p>
   </section>
 }
