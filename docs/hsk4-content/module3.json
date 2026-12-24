@@ -1,0 +1,2869 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk4-main",
+  "lessons": [
+    {
+      "slug": "hsk4-character",
+      "draft": {
+        "title": {
+          "ru": "Характер",
+          "kk": "Мінез",
+          "en": "Character"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать характер человека двумя чертами и сказать, как вы к нему относитесь.",
+                "kk": "Мақсат: адам мінезін екі қасиетімен сипаттау және оған қалай қарайтыныңызды айту.",
+                "en": "Goal: describe someone’s character with two traits and say how you treat them."
+              },
+              "hanzi": "他又活泼又幽默。",
+              "pinyin": "Tā yòu huópō yòu yōumò.",
+              "translation": {
+                "ru": "Он и живой, и с чувством юмора.",
+                "kk": "Ол әрі ширақ, әрі әзілқой.",
+                "en": "He is both lively and funny."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "性格",
+                  "pinyin": "xìnggé",
+                  "translation": {
+                    "ru": "характер",
+                    "kk": "мінез",
+                    "en": "character"
+                  }
+                },
+                {
+                  "hanzi": "活泼",
+                  "pinyin": "huópō",
+                  "translation": {
+                    "ru": "живой, активный",
+                    "kk": "ширақ, сергек",
+                    "en": "lively"
+                  }
+                },
+                {
+                  "hanzi": "幽默",
+                  "pinyin": "yōumò",
+                  "translation": {
+                    "ru": "с чувством юмора",
+                    "kk": "әзілқой",
+                    "en": "humorous"
+                  }
+                },
+                {
+                  "hanzi": "害羞",
+                  "pinyin": "hàixiū",
+                  "translation": {
+                    "ru": "застенчивый",
+                    "kk": "ұялшақ",
+                    "en": "shy"
+                  }
+                },
+                {
+                  "hanzi": "勇敢",
+                  "pinyin": "yǒnggǎn",
+                  "translation": {
+                    "ru": "смелый",
+                    "kk": "батыл",
+                    "en": "brave"
+                  }
+                },
+                {
+                  "hanzi": "诚实",
+                  "pinyin": "chéngshí",
+                  "translation": {
+                    "ru": "честный",
+                    "kk": "адал, шыншыл",
+                    "en": "honest"
+                  }
+                },
+                {
+                  "hanzi": "粗心",
+                  "pinyin": "cūxīn",
+                  "translation": {
+                    "ru": "невнимательный",
+                    "kk": "ұқыпсыз",
+                    "en": "careless"
+                  }
+                },
+                {
+                  "hanzi": "马虎",
+                  "pinyin": "mǎhu",
+                  "translation": {
+                    "ru": "небрежный",
+                    "kk": "салақ",
+                    "en": "sloppy"
+                  }
+                },
+                {
+                  "hanzi": "笨",
+                  "pinyin": "bèn",
+                  "translation": {
+                    "ru": "глупый, неуклюжий",
+                    "kk": "ақымақ, икемсіз",
+                    "en": "stupid, clumsy"
+                  }
+                },
+                {
+                  "hanzi": "骄傲",
+                  "pinyin": "jiāo’ào",
+                  "translation": {
+                    "ru": "гордиться; высокомерный",
+                    "kk": "мақтан тұту; тәкаппар",
+                    "en": "proud; arrogant"
+                  }
+                },
+                {
+                  "hanzi": "耐心",
+                  "pinyin": "nàixīn",
+                  "translation": {
+                    "ru": "терпение, терпеливый",
+                    "kk": "шыдам, шыдамды",
+                    "en": "patience, patient"
+                  }
+                },
+                {
+                  "hanzi": "脾气",
+                  "pinyin": "píqi",
+                  "translation": {
+                    "ru": "нрав, темперамент",
+                    "kk": "қызбалық, мінез",
+                    "en": "temper"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "又…又…, 对…有耐心, 为…骄傲",
+                "kk": "又…又…, 对…有耐心, 为…骄傲",
+                "en": "又…又…, 对…有耐心, 为…骄傲"
+              },
+              "text": {
+                "ru": "Две черты сразу: 又活泼又幽默 — и живой, и весёлый. Обе должны быть хорошими или обе плохими. Терпеливо относиться к кому-то: 对孩子有耐心. Гордиться кем-то: 我为你骄傲. Без 为 слово 骄傲 часто значит «зазнаваться»: 他赢了，可是不骄傲. Вспыльчивый — 脾气不好.",
+                "kk": "Екі қасиетті бірге айту: 又活泼又幽默 — әрі ширақ, әрі әзілқой. Екеуі де жақсы немесе екеуі де жаман болуы керек. Біреуге шыдамды болу: 对孩子有耐心. Біреуді мақтан тұту: 我为你骄傲. 为 болмаса, 骄傲 көбіне «тәкаппар» дегенді білдіреді: 他赢了，可是不骄傲. Ашушаң — 脾气不好.",
+                "en": "Two traits at once: 又活泼又幽默, both lively and funny. Both should be good or both bad. To be patient with someone: 对孩子有耐心. To be proud of someone: 我为你骄傲. Without 为, 骄傲 often means conceited: 他赢了，可是不骄傲. Bad-tempered is 脾气不好."
+              },
+              "hanzi": "你们老师性格怎么样？　又幽默又有耐心。",
+              "pinyin": "Nǐmen lǎoshī xìnggé zěnmeyàng?　Yòu yōumò yòu yǒu nàixīn.",
+              "translation": {
+                "ru": "Какой характер у вашего учителя?　И с юмором, и терпеливый.",
+                "kk": "Мұғалімдеріңнің мінезі қандай?　Әрі әзілқой, әрі шыдамды.",
+                "en": "What is your teacher like?　Both funny and patient."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的两个孩子性格一样吗？\nB：不一样。哥哥又活泼又幽默，弟弟很害羞。\nA：弟弟学习怎么样？\nB：他不笨，就是有点儿马虎，作业总是写错。\nA：我小时候也很粗心。你会生气吗？\nB：以前我脾气不好，现在对他们很有耐心。昨天哥哥把盘子打坏了，马上就告诉了我。\nA：他真诚实，也很勇敢！\nB：对，我为他骄傲。",
+              "pinyin": "A: Nǐ de liǎng ge háizi xìnggé yíyàng ma?\nB: Bù yíyàng. Gēge yòu huópō yòu yōumò, dìdi hěn hàixiū.\nA: Dìdi xuéxí zěnmeyàng?\nB: Tā bú bèn, jiùshì yǒudiǎnr mǎhu, zuòyè zǒngshì xiě cuò.\nA: Wǒ xiǎoshíhou yě hěn cūxīn. Nǐ huì shēng qì ma?\nB: Yǐqián wǒ píqi bù hǎo, xiànzài duì tāmen hěn yǒu nàixīn. Zuótiān gēge bǎ pánzi dǎ huài le, mǎshàng jiù gàosu le wǒ.\nA: Tā zhēn chéngshí, yě hěn yǒnggǎn!\nB: Duì, wǒ wèi tā jiāo’ào.",
+              "translation": {
+                "ru": "A: У двух твоих детей одинаковый характер?\nB: Нет. Старший живой и весёлый, а младший очень застенчивый.\nA: Как младший учится?\nB: Он не глупый, просто немного небрежный, вечно ошибается в домашней работе.\nA: Я в детстве тоже был невнимательным. Ты сердишься?\nB: Раньше я был вспыльчивым, а теперь с ними очень терпелив. Вчера старший разбил тарелку и сразу мне рассказал.\nA: Какой честный и смелый!\nB: Да, я им горжусь.",
+                "kk": "A: Екі балаңның мінезі бірдей ме?\nB: Жоқ. Үлкені әрі ширақ, әрі әзілқой, кішісі өте ұялшақ.\nA: Кішісінің оқуы қалай?\nB: Ол ақымақ емес, тек сәл салақ, үй тапсырмасын үнемі қате жазады.\nA: Мен де бала кезімде ұқыпсыз болғанмын. Ашуланасың ба?\nB: Бұрын ашушаң едім, қазір оларға өте шыдамдымын. Кеше үлкенім тәрелкені сындырып алып, бірден маған айтты.\nA: Қандай адал әрі батыл!\nB: Иә, мен оны мақтан тұтамын.",
+                "en": "A: Are your two children alike in character?\nB: No. The older one is lively and funny, the younger one is very shy.\nA: How is the younger one doing at school?\nB: He isn’t stupid, just a bit sloppy, he always makes mistakes in his homework.\nA: I was careless as a child too. Do you get angry?\nB: I used to have a bad temper, now I’m very patient with them. Yesterday the older one broke a plate and told me straight away.\nA: How honest, and brave too!\nB: Yes, I’m proud of him."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "character-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "害羞 — застенчивый; 勇敢 — смелый; 诚实 — честный; 马虎 — небрежный.",
+                "kk": "害羞 — ұялшақ; 勇敢 — батыл; 诚实 — адал, шыншыл; 马虎 — салақ.",
+                "en": "害羞 — shy; 勇敢 — brave; 诚实 — honest; 马虎 — sloppy."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "害羞",
+                    "kk": "害羞",
+                    "en": "害羞"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "勇敢",
+                    "kk": "勇敢",
+                    "en": "勇敢"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "诚实",
+                    "kk": "诚实",
+                    "en": "诚实"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "马虎",
+                    "kk": "马虎",
+                    "en": "马虎"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "смелый",
+                    "kk": "батыл",
+                    "en": "brave"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "честный",
+                    "kk": "адал, шыншыл",
+                    "en": "honest"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "небрежный",
+                    "kk": "салақ",
+                    "en": "sloppy"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "застенчивый",
+                    "kk": "ұялшақ",
+                    "en": "shy"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "character-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я горжусь тобой»?",
+                "kk": "«Мен сені мақтан тұтамын» қалай айтылады?",
+                "en": "How do you say “I am proud of you”?"
+              },
+              "explanation": {
+                "ru": "为 + кто + 骄傲.",
+                "kk": "为 + кім + 骄傲.",
+                "en": "为 + person + 骄傲."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我为你骄傲。",
+                    "kk": "我为你骄傲。",
+                    "en": "我为你骄傲。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我骄傲为你。",
+                    "kk": "我骄傲为你。",
+                    "en": "我骄傲为你。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "你为我骄傲。",
+                    "kk": "你为我骄傲。",
+                    "en": "你为我骄傲。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "character-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учитель очень терпелив с нами».",
+                "kk": "«Мұғалім бізге өте шыдамды» сөйлемін құрастырыңыз.",
+                "en": "Build “The teacher is very patient with us”."
+              },
+              "explanation": {
+                "ru": "对 + кому + 有耐心.",
+                "kk": "对 + кімге + 有耐心.",
+                "en": "对 + person + 有耐心."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "耐心",
+                    "kk": "耐心",
+                    "en": "耐心"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很有",
+                    "kk": "很有",
+                    "en": "很有"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "对我们",
+                    "kk": "对我们",
+                    "en": "对我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "character-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он и умный, и честный»: 他又聪明___诚实。",
+                "kk": "«Ол әрі ақылды, әрі адал»: 他又聪明___诚实。",
+                "en": "“He is both clever and honest”: 他又聪明___诚实。"
+              },
+              "explanation": {
+                "ru": "又 повторяют перед каждым признаком.",
+                "kk": "又 әр сынның алдында қайталанады.",
+                "en": "Repeat 又 before each adjective."
+              },
+              "kind": "gap",
+              "accepted": [
+                "又"
+              ]
+            },
+            {
+              "id": "character-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «характер».",
+                "kk": "Иероглифпен жазыңыз: «мінез».",
+                "en": "Write in Chinese characters: “character”."
+              },
+              "explanation": {
+                "ru": "性格 (xìnggé) — характер.",
+                "kk": "性格 (xìnggé) — мінез.",
+                "en": "性格 (xìnggé) — character."
+              },
+              "kind": "input",
+              "accepted": [
+                "性格"
+              ]
+            },
+            {
+              "id": "character-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我弟弟很聪明，就是太粗心，考试总是写错字。 Какой недостаток у брата?",
+                "kk": "A: 我弟弟很聪明，就是太粗心，考试总是写错字。 Інісінің кемшілігі қандай?",
+                "en": "A: 我弟弟很聪明，就是太粗心，考试总是写错字。 What is the brother’s weak point?"
+              },
+              "explanation": {
+                "ru": "就是太粗心 — только слишком невнимателен.",
+                "kk": "就是太粗心 — тек тым ұқыпсыз.",
+                "en": "就是太粗心: only too careless."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он ленивый",
+                    "kk": "Ол жалқау",
+                    "en": "He is lazy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он застенчивый",
+                    "kk": "Ол ұялшақ",
+                    "en": "He is shy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он невнимательный",
+                    "kk": "Ол ұқыпсыз",
+                    "en": "He is careless"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-mood",
+      "draft": {
+        "title": {
+          "ru": "Настроение",
+          "kk": "Көңіл күй",
+          "en": "Mood"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, что вы чувствовали, и сказать, что вызвало это чувство.",
+                "kk": "Мақсат: не сезінгеніңізді айту және оны не тудырғанын білдіру.",
+                "en": "Goal: say how you felt and what made you feel that way."
+              },
+              "hanzi": "这件事真让人吃惊！",
+              "pinyin": "Zhè jiàn shì zhēn ràng rén chījīng!",
+              "translation": {
+                "ru": "Это просто поразительно!",
+                "kk": "Бұл адамды таң қалдырады!",
+                "en": "This is really surprising!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "开心",
+                  "pinyin": "kāixīn",
+                  "translation": {
+                    "ru": "радостный",
+                    "kk": "көңілді",
+                    "en": "happy"
+                  }
+                },
+                {
+                  "hanzi": "伤心",
+                  "pinyin": "shāngxīn",
+                  "translation": {
+                    "ru": "грустный, убитый горем",
+                    "kk": "қайғылы",
+                    "en": "heartbroken, sad"
+                  }
+                },
+                {
+                  "hanzi": "激动",
+                  "pinyin": "jīdòng",
+                  "translation": {
+                    "ru": "взволнованный",
+                    "kk": "толқыған",
+                    "en": "moved, stirred"
+                  }
+                },
+                {
+                  "hanzi": "兴奋",
+                  "pinyin": "xīngfèn",
+                  "translation": {
+                    "ru": "возбуждённый, в восторге",
+                    "kk": "елеңдеген, шаттанған",
+                    "en": "excited"
+                  }
+                },
+                {
+                  "hanzi": "紧张",
+                  "pinyin": "jǐnzhāng",
+                  "translation": {
+                    "ru": "нервничать, напряжённый",
+                    "kk": "абыржу, толқу",
+                    "en": "nervous"
+                  }
+                },
+                {
+                  "hanzi": "烦恼",
+                  "pinyin": "fánnǎo",
+                  "translation": {
+                    "ru": "забота, переживание",
+                    "kk": "уайым",
+                    "en": "worry"
+                  }
+                },
+                {
+                  "hanzi": "失望",
+                  "pinyin": "shīwàng",
+                  "translation": {
+                    "ru": "разочароваться",
+                    "kk": "көңілі қалу",
+                    "en": "disappointed"
+                  }
+                },
+                {
+                  "hanzi": "吃惊",
+                  "pinyin": "chījīng",
+                  "translation": {
+                    "ru": "удивиться, поразиться",
+                    "kk": "таң қалу",
+                    "en": "to be amazed"
+                  }
+                },
+                {
+                  "hanzi": "感觉",
+                  "pinyin": "gǎnjué",
+                  "translation": {
+                    "ru": "чувствовать, ощущение",
+                    "kk": "сезіну, сезім",
+                    "en": "to feel, feeling"
+                  }
+                },
+                {
+                  "hanzi": "心情",
+                  "pinyin": "xīnqíng",
+                  "translation": {
+                    "ru": "настроение",
+                    "kk": "көңіл күй",
+                    "en": "mood"
+                  }
+                },
+                {
+                  "hanzi": "愉快",
+                  "pinyin": "yúkuài",
+                  "translation": {
+                    "ru": "приятный, весёлый",
+                    "kk": "жағымды, көңілді",
+                    "en": "pleasant, cheerful"
+                  }
+                },
+                {
+                  "hanzi": "冷静",
+                  "pinyin": "lěngjìng",
+                  "translation": {
+                    "ru": "спокойный, хладнокровный",
+                    "kk": "салқынқанды",
+                    "en": "calm"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "让 + человек + чувство, признак + 多了",
+                "kk": "让 + адам + сезім, сын + 多了",
+                "en": "让 + person + feeling, adjective + 多了"
+              },
+              "text": {
+                "ru": "Причина + 让 + человек + чувство: 比赛让我很激动 — матч меня взволновал. 让人吃惊 — «поражает». Признак + 多了 — намного больше, чем раньше: 心情好多了 — настроение гораздо лучше. 看起来 — «на вид»: 你看起来很开心 — ты выглядишь радостным.",
+                "kk": "Себеп + 让 + адам + сезім: 比赛让我很激动 — ойын мені толқытты. 让人吃惊 — «таң қалдырады». Сын + 多了 — бұрынғыдан әлдеқайда артық: 心情好多了 — көңіл күй әлдеқайда жақсы. 看起来 — «түріне қарағанда»: 你看起来很开心 — сен көңілді көрінесің.",
+                "en": "Cause + 让 + person + feeling: 比赛让我很激动, the match stirred me. 让人吃惊 is “amazing”. Adjective + 多了 means much more than before: 心情好多了, my mood is much better. 看起来 is “to look”: 你看起来很开心, you look happy."
+              },
+              "hanzi": "你现在感觉怎么样？　冷静多了，不紧张了。",
+              "pinyin": "Nǐ xiànzài gǎnjué zěnmeyàng?　Lěngjìng duō le, bù jǐnzhāng le.",
+              "translation": {
+                "ru": "Как ты себя чувствуешь?　Намного спокойнее, уже не нервничаю.",
+                "kk": "Қазір өзіңді қалай сезінесің?　Әлдеқайда сабырлымын, абыржымаймын.",
+                "en": "How do you feel now?　Much calmer, I’m not nervous any more."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你今天看起来很开心！\nB：是啊，我第一次参加比赛就赢了！朋友们都很激动，我现在还很兴奋。\nA：真让人吃惊！比赛前你紧张吗？\nB：非常紧张。后来我对自己说：“冷静，别怕输。”\nA：要是输了，你会伤心吗？\nB：可能会有点儿失望，可是不会伤心很久。\nA：你说得对。我最近烦恼很多，听了你的话，心情愉快多了。\nB：感觉好就行！走，我请你吃饭。",
+              "pinyin": "A: Nǐ jīntiān kàn qǐlai hěn kāixīn!\nB: Shì a, wǒ dì-yī cì cānjiā bǐsài jiù yíng le! Péngyoumen dōu hěn jīdòng, wǒ xiànzài hái hěn xīngfèn.\nA: Zhēn ràng rén chījīng! Bǐsài qián nǐ jǐnzhāng ma?\nB: Fēicháng jǐnzhāng. Hòulái wǒ duì zìjǐ shuō: “Lěngjìng, bié pà shū.”\nA: Yàoshi shū le, nǐ huì shāngxīn ma?\nB: Kěnéng huì yǒudiǎnr shīwàng, kěshì bú huì shāngxīn hěn jiǔ.\nA: Nǐ shuō de duì. Wǒ zuìjìn fánnǎo hěn duō, tīngle nǐ de huà, xīnqíng yúkuài duō le.\nB: Gǎnjué hǎo jiù xíng! Zǒu, wǒ qǐng nǐ chī fàn.",
+              "translation": {
+                "ru": "A: Ты сегодня такой радостный!\nB: Ещё бы, я впервые участвовал в соревнованиях и сразу выиграл! Друзья были так взволнованы, а я до сих пор в восторге.\nA: Поразительно! Ты нервничал перед стартом?\nB: Очень. Потом сказал себе: «Спокойно, не бойся проиграть».\nA: А если бы проиграл, грустил бы?\nB: Наверное, немного разочаровался бы, но долго не грустил бы.\nA: Ты прав. У меня в последнее время много забот, но после твоих слов настроение намного лучше.\nB: Вот и хорошо! Пойдём, угощу тебя обедом.",
+                "kk": "A: Бүгін өте көңілді көрінесің!\nB: Иә, жарысқа алғаш рет қатысып, бірден жеңдім! Достарымның бәрі толқыды, мен әлі де шаттанып жүрмін.\nA: Таңғаларлық! Жарыс алдында абыржыдың ба?\nB: Өте қатты. Кейін өзіме: «Сабыр, ұтылудан қорықпа», — дедім.\nA: Ұтылсаң, қайғырар ма едің?\nB: Сәл көңілім қалар еді, бірақ ұзақ қайғырмас едім.\nA: Дұрыс айтасың. Соңғы кезде уайымым көп еді, сөзіңді тыңдап, көңілім әлдеқайда көтерілді.\nB: Өзіңді жақсы сезінсең болды! Жүр, тамақ алып беремін.",
+                "en": "A: You look very happy today!\nB: Yes, I entered a competition for the first time and won! My friends were thrilled, and I’m still excited.\nA: That’s amazing! Were you nervous beforehand?\nB: Very. Then I told myself: “Stay calm, don’t be afraid of losing.”\nA: If you had lost, would you have been sad?\nB: Maybe a bit disappointed, but not sad for long.\nA: You’re right. I’ve had a lot of worries recently, but after what you said I’m in a much better mood.\nB: As long as you feel good! Come on, lunch is on me."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "mood-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "伤心 — грустный, убитый горем; 紧张 — нервничать, напряжённый; 失望 — разочароваться; 冷静 — спокойный, хладнокровный.",
+                "kk": "伤心 — қайғылы; 紧张 — абыржу, толқу; 失望 — көңілі қалу; 冷静 — салқынқанды.",
+                "en": "伤心 — heartbroken, sad; 紧张 — nervous; 失望 — disappointed; 冷静 — calm."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "伤心",
+                    "kk": "伤心",
+                    "en": "伤心"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "紧张",
+                    "kk": "紧张",
+                    "en": "紧张"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "失望",
+                    "kk": "失望",
+                    "en": "失望"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "冷静",
+                    "kk": "冷静",
+                    "en": "冷静"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "нервничать, напряжённый",
+                    "kk": "абыржу, толқу",
+                    "en": "nervous"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "разочароваться",
+                    "kk": "көңілі қалу",
+                    "en": "disappointed"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "спокойный, хладнокровный",
+                    "kk": "салқынқанды",
+                    "en": "calm"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "грустный, убитый горем",
+                    "kk": "қайғылы",
+                    "en": "heartbroken, sad"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "mood-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Этот фильм меня взволновал»?",
+                "kk": "«Бұл фильм мені толқытты» қалай айтылады?",
+                "en": "How do you say “This film moved me”?"
+              },
+              "explanation": {
+                "ru": "Причина + 让 + человек + чувство.",
+                "kk": "Себеп + 让 + адам + сезім.",
+                "en": "Cause + 让 + person + feeling."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我让这个电影很激动。",
+                    "kk": "我让这个电影很激动。",
+                    "en": "我让这个电影很激动。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "这个电影让我很激动。",
+                    "kk": "这个电影让我很激动。",
+                    "en": "这个电影让我很激动。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这个电影很激动让我。",
+                    "kk": "这个电影很激动让我。",
+                    "en": "这个电影很激动让我。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "mood-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Она на вид очень взволнована».",
+                "kk": "«Ол өте толқып тұрған сияқты көрінеді» сөйлемін құрастырыңыз.",
+                "en": "Build “She looks very excited”."
+              },
+              "explanation": {
+                "ru": "看起来 стоит перед признаком.",
+                "kk": "看起来 сынның алдында тұрады.",
+                "en": "看起来 goes before the adjective."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "激动",
+                    "kk": "激动",
+                    "en": "激动"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "非常",
+                    "kk": "非常",
+                    "en": "非常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "看起来",
+                    "kk": "看起来",
+                    "en": "看起来"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "她",
+                    "kk": "她",
+                    "en": "她"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "mood-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Настроение намного лучше»: 心情好___了。",
+                "kk": "«Көңіл күй әлдеқайда жақсы»: 心情好___了。",
+                "en": "“My mood is much better”: 心情好___了。"
+              },
+              "explanation": {
+                "ru": "Признак + 多了 — намного.",
+                "kk": "Сын + 多了 — әлдеқайда.",
+                "en": "Adjective + 多了: much more."
+              },
+              "kind": "gap",
+              "accepted": [
+                "多"
+              ]
+            },
+            {
+              "id": "mood-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «настроение».",
+                "kk": "Иероглифпен жазыңыз: «көңіл күй».",
+                "en": "Write in Chinese characters: “mood”."
+              },
+              "explanation": {
+                "ru": "心情 (xīnqíng) — настроение.",
+                "kk": "心情 (xīnqíng) — көңіл күй.",
+                "en": "心情 (xīnqíng) — mood."
+              },
+              "kind": "input",
+              "accepted": [
+                "心情"
+              ]
+            },
+            {
+              "id": "mood-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 Каким был результат?",
+                "kk": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 Нәтижесі қандай болды?",
+                "en": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 What was the result like?"
+              },
+              "explanation": {
+                "ru": "又吃惊又开心 — и удивился, и обрадовался.",
+                "kk": "又吃惊又开心 — әрі таң қалды, әрі қуанды.",
+                "en": "又吃惊又开心: both amazed and happy."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лучше, чем ожидалось",
+                    "kk": "Күткеннен жақсы",
+                    "en": "Better than expected"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Плохой",
+                    "kk": "Нашар",
+                    "en": "Bad"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ещё неизвестен",
+                    "kk": "Әлі белгісіз",
+                    "en": "Not known yet"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-friendship",
+      "draft": {
+        "title": {
+          "ru": "Дружба",
+          "kk": "Достық",
+          "en": "Friendship"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить ссору, извиниться и помириться.",
+                "kk": "Мақсат: ренішті түсіндіру, кешірім сұрау және татуласу.",
+                "en": "Goal: explain a quarrel, apologise and make up."
+              },
+              "hanzi": "真抱歉，是我不对。",
+              "pinyin": "Zhēn bàoqiàn, shì wǒ bú duì.",
+              "translation": {
+                "ru": "Прости, я был неправ.",
+                "kk": "Кешір, кінә менен.",
+                "en": "I’m really sorry, I was wrong."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "友谊",
+                  "pinyin": "yǒuyì",
+                  "translation": {
+                    "ru": "дружба",
+                    "kk": "достық",
+                    "en": "friendship"
+                  }
+                },
+                {
+                  "hanzi": "友好",
+                  "pinyin": "yǒuhǎo",
+                  "translation": {
+                    "ru": "дружелюбный",
+                    "kk": "достық пейілді",
+                    "en": "friendly"
+                  }
+                },
+                {
+                  "hanzi": "互相",
+                  "pinyin": "hùxiāng",
+                  "translation": {
+                    "ru": "друг друга, взаимно",
+                    "kk": "бір-бірін, өзара",
+                    "en": "each other"
+                  }
+                },
+                {
+                  "hanzi": "尊重",
+                  "pinyin": "zūnzhòng",
+                  "translation": {
+                    "ru": "уважать",
+                    "kk": "құрметтеу",
+                    "en": "to respect"
+                  }
+                },
+                {
+                  "hanzi": "理解",
+                  "pinyin": "lǐjiě",
+                  "translation": {
+                    "ru": "понимать",
+                    "kk": "түсіну",
+                    "en": "to understand"
+                  }
+                },
+                {
+                  "hanzi": "原谅",
+                  "pinyin": "yuánliàng",
+                  "translation": {
+                    "ru": "прощать",
+                    "kk": "кешіру",
+                    "en": "to forgive"
+                  }
+                },
+                {
+                  "hanzi": "误会",
+                  "pinyin": "wùhuì",
+                  "translation": {
+                    "ru": "недоразумение, неверно понять",
+                    "kk": "түсініспеушілік, қате түсіну",
+                    "en": "misunderstanding"
+                  }
+                },
+                {
+                  "hanzi": "道歉",
+                  "pinyin": "dào qiàn",
+                  "translation": {
+                    "ru": "извиняться",
+                    "kk": "кешірім сұрау",
+                    "en": "to apologise"
+                  }
+                },
+                {
+                  "hanzi": "抱歉",
+                  "pinyin": "bàoqiàn",
+                  "translation": {
+                    "ru": "сожалеть, извините",
+                    "kk": "өкіну, кешіріңіз",
+                    "en": "sorry"
+                  }
+                },
+                {
+                  "hanzi": "联系",
+                  "pinyin": "liánxì",
+                  "translation": {
+                    "ru": "связываться, связь",
+                    "kk": "хабарласу, байланыс",
+                    "en": "to contact, contact"
+                  }
+                },
+                {
+                  "hanzi": "交流",
+                  "pinyin": "jiāoliú",
+                  "translation": {
+                    "ru": "общаться, обмениваться",
+                    "kk": "пікір алмасу",
+                    "en": "to communicate"
+                  }
+                },
+                {
+                  "hanzi": "陪",
+                  "pinyin": "péi",
+                  "translation": {
+                    "ru": "сопровождать, быть рядом",
+                    "kk": "бірге болу, серік болу",
+                    "en": "to keep company"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "互相 и 向…道歉",
+                "kk": "互相 және 向…道歉",
+                "en": "互相 and 向…道歉"
+              },
+              "text": {
+                "ru": "互相 стоит перед глаголом: 互相帮助 — помогать друг другу, 互相理解. Извиниться перед кем-то — 向 + человек + 道歉: 我向他道歉 (не 道歉他). 抱歉 — само чувство и слова: 真抱歉! Дружелюбно относиться: 对人很友好. 陪 + человек + глагол — делать вместе за компанию: 陪妈妈散步.",
+                "kk": "互相 етістіктің алдында тұрады: 互相帮助 — бір-біріне көмектесу, 互相理解. Біреуден кешірім сұрау — 向 + адам + 道歉: 我向他道歉 (道歉他 емес). 抱歉 — сезімнің өзі және сөзі: 真抱歉! Достық пейіл таныту: 对人很友好. 陪 + адам + етістік — серік болып бірге істеу: 陪妈妈散步.",
+                "en": "互相 goes before the verb: 互相帮助, help each other, 互相理解. To apologise to someone is 向 + person + 道歉: 我向他道歉 (not 道歉他). 抱歉 is the feeling and what you say: 真抱歉! To be friendly to people: 对人很友好. 陪 + person + verb is to keep someone company: 陪妈妈散步."
+              },
+              "hanzi": "你向他道歉了吗？　道歉了，他也原谅我了。",
+              "pinyin": "Nǐ xiàng tā dào qiàn le ma?　Dào qiàn le, tā yě yuánliàng wǒ le.",
+              "translation": {
+                "ru": "Ты извинился перед ним?　Да, и он меня простил.",
+                "kk": "Одан кешірім сұрадың ба?　Сұрадым, ол мені кешірді.",
+                "en": "Did you apologise to him?　Yes, and he forgave me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你和小李最近怎么不联系了？\nB：我们有点儿误会。上个星期我过生日，他没来，我很生气。\nA：你问过他为什么吗？他对大家一直很友好。\nB：后来我才知道，那天他妈妈病了，他在医院陪她。\nA：朋友应该多交流，互相理解。你要向他道歉。\nB：昨天我给他打了电话，我说：“真抱歉，是我不对。”\nA：他原谅你了吗？\nB：原谅了。他说，友谊最重要，朋友要互相尊重。",
+              "pinyin": "A: Nǐ hé Xiǎo Lǐ zuìjìn zěnme bù liánxì le?\nB: Wǒmen yǒudiǎnr wùhuì. Shàng ge xīngqī wǒ guò shēngrì, tā méi lái, wǒ hěn shēng qì.\nA: Nǐ wèn guo tā wèishénme ma? Tā duì dàjiā yìzhí hěn yǒuhǎo.\nB: Hòulái wǒ cái zhīdào, nà tiān tā māma bìng le, tā zài yīyuàn péi tā.\nA: Péngyou yīnggāi duō jiāoliú, hùxiāng lǐjiě. Nǐ yào xiàng tā dào qiàn.\nB: Zuótiān wǒ gěi tā dǎle diànhuà, wǒ shuō: “Zhēn bàoqiàn, shì wǒ bú duì.”\nA: Tā yuánliàng nǐ le ma?\nB: Yuánliàng le. Tā shuō, yǒuyì zuì zhòngyào, péngyou yào hùxiāng zūnzhòng.",
+              "translation": {
+                "ru": "A: Почему вы с Сяо Ли в последнее время не общаетесь?\nB: У нас недоразумение. На прошлой неделе у меня был день рождения, он не пришёл, и я обиделся.\nA: Ты спросил его почему? Он ко всем относится дружелюбно.\nB: Потом я узнал, что в тот день его мама заболела и он был с ней в больнице.\nA: Друзьям надо больше разговаривать и понимать друг друга. Извинись перед ним.\nB: Вчера я ему позвонил и сказал: «Прости, я был неправ».\nA: Он простил тебя?\nB: Да. Он сказал, что дружба важнее всего и друзья должны уважать друг друга.",
+                "kk": "A: Сяо Ли екеуің соңғы кезде неге хабарласпайсыңдар?\nB: Арамызда түсініспеушілік болды. Өткен аптада туған күнім еді, ол келмеді, мен ренжідім.\nA: Себебін сұрадың ба? Ол бәріне үнемі достық пейілді ғой.\nB: Кейін білдім, сол күні анасы ауырып, ауруханада қасында болыпты.\nA: Достар көбірек сөйлесіп, бірін-бірі түсінуі керек. Одан кешірім сұра.\nB: Кеше оған қоңырау шалып: «Кешір, кінә менен», — дедім.\nA: Ол сені кешірді ме?\nB: Кешірді. Достық бәрінен маңызды, достар бірін-бірі құрметтеуі керек деді.",
+                "en": "A: Why haven’t you and Xiao Li been in touch recently?\nB: We had a misunderstanding. It was my birthday last week, he didn’t come and I was angry.\nA: Did you ask him why? He has always been friendly to everyone.\nB: I only found out later that his mum was ill that day and he was with her in hospital.\nA: Friends should talk more and understand each other. You need to apologise to him.\nB: I phoned him yesterday and said: “I’m really sorry, I was wrong.”\nA: Did he forgive you?\nB: Yes. He said friendship matters most and friends should respect each other."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "friendship-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "友谊 — дружба; 尊重 — уважать; 原谅 — прощать; 误会 — недоразумение, неверно понять.",
+                "kk": "友谊 — достық; 尊重 — құрметтеу; 原谅 — кешіру; 误会 — түсініспеушілік, қате түсіну.",
+                "en": "友谊 — friendship; 尊重 — to respect; 原谅 — to forgive; 误会 — misunderstanding."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "友谊",
+                    "kk": "友谊",
+                    "en": "友谊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "尊重",
+                    "kk": "尊重",
+                    "en": "尊重"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "原谅",
+                    "kk": "原谅",
+                    "en": "原谅"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "误会",
+                    "kk": "误会",
+                    "en": "误会"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "уважать",
+                    "kk": "құрметтеу",
+                    "en": "to respect"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прощать",
+                    "kk": "кешіру",
+                    "en": "to forgive"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "недоразумение, неверно понять",
+                    "kk": "түсініспеушілік, қате түсіну",
+                    "en": "misunderstanding"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "дружба",
+                    "kk": "достық",
+                    "en": "friendship"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "friendship-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я извинился перед ней»?",
+                "kk": "«Мен одан кешірім сұрадым» қалай айтылады?",
+                "en": "How do you say “I apologised to her”?"
+              },
+              "explanation": {
+                "ru": "向 + кому + 道歉.",
+                "kk": "向 + кімге + 道歉.",
+                "en": "向 + person + 道歉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我道歉她了。",
+                    "kk": "我道歉她了。",
+                    "en": "我道歉她了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我向她道歉了。",
+                    "kk": "我向她道歉了。",
+                    "en": "我向她道歉了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我对她抱歉道了。",
+                    "kk": "我对她抱歉道了。",
+                    "en": "我对她抱歉道了。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "friendship-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Друзья должны помогать друг другу».",
+                "kk": "«Достар бір-біріне көмектесуі керек» сөйлемін құрастырыңыз.",
+                "en": "Build “Friends should help each other”."
+              },
+              "explanation": {
+                "ru": "互相 стоит перед глаголом.",
+                "kk": "互相 етістіктің алдында тұрады.",
+                "en": "互相 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "帮助",
+                    "kk": "帮助",
+                    "en": "帮助"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "互相",
+                    "kk": "互相",
+                    "en": "互相"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "应该",
+                    "kk": "应该",
+                    "en": "应该"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "朋友",
+                    "kk": "朋友",
+                    "en": "朋友"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "friendship-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я пойду с тобой за компанию к врачу»: 我___你去看大夫。",
+                "kk": "«Мен сенімен бірге дәрігерге барамын»: 我___你去看大夫。",
+                "en": "“I’ll go to the doctor with you”: 我___你去看大夫。"
+              },
+              "explanation": {
+                "ru": "陪 — составить компанию, поддержать.",
+                "kk": "陪 — серік болу, қолдау.",
+                "en": "陪: to keep someone company."
+              },
+              "kind": "gap",
+              "accepted": [
+                "陪",
+                "跟",
+                "和"
+              ]
+            },
+            {
+              "id": "friendship-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «связываться, связь».",
+                "kk": "Иероглифпен жазыңыз: «хабарласу, байланыс».",
+                "en": "Write in Chinese characters: “to contact, contact”."
+              },
+              "explanation": {
+                "ru": "联系 (liánxì) — связываться, связь.",
+                "kk": "联系 (liánxì) — хабарласу, байланыс.",
+                "en": "联系 (liánxì) — to contact, contact."
+              },
+              "kind": "input",
+              "accepted": [
+                "联系"
+              ]
+            },
+            {
+              "id": "friendship-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我没生他的气，他只是误会了我的话。 Что произошло?",
+                "kk": "A: 我没生他的气，他只是误会了我的话。 Не болды?",
+                "en": "A: 我没生他的气，他只是误会了我的话。 What happened?"
+              },
+              "explanation": {
+                "ru": "误会了我的话 — неверно понял мои слова.",
+                "kk": "误会了我的话 — сөзімді қате түсінді.",
+                "en": "误会了我的话: misunderstood my words."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "A на него сердится",
+                    "kk": "A оған ашулы",
+                    "en": "A is angry with him"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он забыл позвонить",
+                    "kk": "Ол қоңырау шалуды ұмытты",
+                    "en": "He forgot to call"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он неправильно понял A",
+                    "kk": "Ол A-ны қате түсінді",
+                    "en": "He misunderstood A"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-party",
+      "draft": {
+        "title": {
+          "ru": "Вечеринка",
+          "kk": "Отырыс",
+          "en": "A party"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: встретить гостя, вежливо попросить об услуге и пошутить.",
+                "kk": "Мақсат: қонақты қарсы алу, сыпайы өтініш айту және әзілдесу.",
+                "en": "Goal: welcome a guest, ask a favour politely and make a joke."
+              },
+              "hanzi": "谢谢你的邀请！",
+              "pinyin": "Xièxie nǐ de yāoqǐng!",
+              "translation": {
+                "ru": "Спасибо за приглашение!",
+                "kk": "Шақырғаныңа рақмет!",
+                "en": "Thank you for the invitation!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "聚会",
+                  "pinyin": "jùhuì",
+                  "translation": {
+                    "ru": "вечеринка, собираться",
+                    "kk": "отырыс, бас қосу",
+                    "en": "party, to get together"
+                  }
+                },
+                {
+                  "hanzi": "邀请",
+                  "pinyin": "yāoqǐng",
+                  "translation": {
+                    "ru": "приглашать, приглашение",
+                    "kk": "шақыру",
+                    "en": "to invite, invitation"
+                  }
+                },
+                {
+                  "hanzi": "打招呼",
+                  "pinyin": "dǎ zhāohu",
+                  "translation": {
+                    "ru": "здороваться",
+                    "kk": "амандасу",
+                    "en": "to greet"
+                  }
+                },
+                {
+                  "hanzi": "礼貌",
+                  "pinyin": "lǐmào",
+                  "translation": {
+                    "ru": "вежливость, вежливый",
+                    "kk": "сыпайылық, әдеп",
+                    "en": "politeness, polite"
+                  }
+                },
+                {
+                  "hanzi": "热闹",
+                  "pinyin": "rènao",
+                  "translation": {
+                    "ru": "оживлённый, шумный",
+                    "kk": "қызу, көңілді",
+                    "en": "lively"
+                  }
+                },
+                {
+                  "hanzi": "敲",
+                  "pinyin": "qiāo",
+                  "translation": {
+                    "ru": "стучать",
+                    "kk": "қағу, тықылдату",
+                    "en": "to knock"
+                  }
+                },
+                {
+                  "hanzi": "准时",
+                  "pinyin": "zhǔnshí",
+                  "translation": {
+                    "ru": "точно в срок",
+                    "kk": "дәл уақытында",
+                    "en": "punctual"
+                  }
+                },
+                {
+                  "hanzi": "打扰",
+                  "pinyin": "dǎrǎo",
+                  "translation": {
+                    "ru": "беспокоить, мешать",
+                    "kk": "мазалау",
+                    "en": "to disturb"
+                  }
+                },
+                {
+                  "hanzi": "麻烦",
+                  "pinyin": "máfan",
+                  "translation": {
+                    "ru": "утруждать; хлопотный",
+                    "kk": "әуреге салу; әуре",
+                    "en": "to trouble; troublesome"
+                  }
+                },
+                {
+                  "hanzi": "随便",
+                  "pinyin": "suíbiàn",
+                  "translation": {
+                    "ru": "как угодно, свободно",
+                    "kk": "қалағанынша, еркін",
+                    "en": "as you like, freely"
+                  }
+                },
+                {
+                  "hanzi": "咱们",
+                  "pinyin": "zánmen",
+                  "translation": {
+                    "ru": "мы с вами",
+                    "kk": "біз (сендермен бірге)",
+                    "en": "we (including you)"
+                  }
+                },
+                {
+                  "hanzi": "开玩笑",
+                  "pinyin": "kāi wánxiào",
+                  "translation": {
+                    "ru": "шутить",
+                    "kk": "қалжыңдау",
+                    "en": "to joke"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "咱们 и 我们, 麻烦你…",
+                "kk": "咱们 және 我们, 麻烦你…",
+                "en": "咱们 and 我们, 麻烦你…"
+              },
+              "text": {
+                "ru": "咱们 всегда включает собеседника: 咱们走吧 — пойдём (ты и я). 我们 может его не включать: 我们先走了，你慢慢吃. Вежливая просьба: 麻烦你 + глагол: 麻烦你关一下门. 随便 + глагол — «сколько и как хочешь»: 随便吃, 随便坐. С кем здороваются — через 跟: 跟客人打招呼.",
+                "kk": "咱们 әңгімелесушіні үнемі қамтиды: 咱们走吧 — жүр, кетейік (сен екеуміз). 我们 оны қамтымауы да мүмкін: 我们先走了，你慢慢吃. Сыпайы өтініш: 麻烦你 + етістік: 麻烦你关一下门. 随便 + етістік — «қалағаныңша»: 随便吃, 随便坐. Кіммен амандасу 跟 арқылы айтылады: 跟客人打招呼.",
+                "en": "咱们 always includes the listener: 咱们走吧, let’s go (you and me). 我们 may leave the listener out: 我们先走了，你慢慢吃. A polite request is 麻烦你 + verb: 麻烦你关一下门. 随便 + verb means as you like: 随便吃, 随便坐. The person you greet takes 跟: 跟客人打招呼."
+              },
+              "hanzi": "麻烦你帮我拿一下伞。　不麻烦，咱们一起走吧。",
+              "pinyin": "Máfan nǐ bāng wǒ ná yíxià sǎn.　Bù máfan, zánmen yìqǐ zǒu ba.",
+              "translation": {
+                "ru": "Подай мне, пожалуйста, зонт.　Не за что, пойдём вместе.",
+                "kk": "Маған қолшатырды әперіп жіберші.　Әуре емес, бірге жүрейік.",
+                "en": "Could you please pass me the umbrella?　No trouble, let’s go together."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：请进！欢迎来参加我的聚会。你真准时！\nB：谢谢你的邀请！我敲了半天门，你没听见吗？\nA：对不起，里面太热闹了。麻烦你帮我拿一下果汁。\nB：没问题。我先去跟你爸爸妈妈打个招呼吧，这样更有礼貌。\nA：好。别客气，东西随便吃。\nB：音乐声音这么大，不会打扰邻居吗？\nA：邻居也在里面跳舞呢！\nB：你别开玩笑！\nA：是真的！走，咱们也去跳舞吧。",
+              "pinyin": "A: Qǐng jìn! Huānyíng lái cānjiā wǒ de jùhuì. Nǐ zhēn zhǔnshí!\nB: Xièxie nǐ de yāoqǐng! Wǒ qiāole bàntiān mén, nǐ méi tīngjiàn ma?\nA: Duìbuqǐ, lǐmiàn tài rènao le. Máfan nǐ bāng wǒ ná yíxià guǒzhī.\nB: Méi wèntí. Wǒ xiān qù gēn nǐ bàba māma dǎ ge zhāohu ba, zhèyàng gèng yǒu lǐmào.\nA: Hǎo. Bié kèqi, dōngxi suíbiàn chī.\nB: Yīnyuè shēngyīn zhème dà, bú huì dǎrǎo línjū ma?\nA: Línjū yě zài lǐmiàn tiào wǔ ne!\nB: Nǐ bié kāi wánxiào!\nA: Shì zhēn de! Zǒu, zánmen yě qù tiào wǔ ba.",
+              "translation": {
+                "ru": "A: Заходи! Добро пожаловать на мою вечеринку. Ты точно вовремя!\nB: Спасибо за приглашение! Я долго стучал, ты не слышал?\nA: Извини, внутри очень шумно. Помоги мне, пожалуйста, принести сок.\nB: Конечно. Сначала пойду поздороваюсь с твоими родителями, так вежливее.\nA: Хорошо. Не стесняйся, ешь что хочешь.\nB: Музыка такая громкая, соседям не мешает?\nA: А соседи тоже там танцуют!\nB: Да ты шутишь!\nA: Правда! Пойдём тоже потанцуем.",
+                "kk": "A: Кір! Отырысыма қош келдің. Дәл уақытында келдің!\nB: Шақырғаныңа рақмет! Есікті көп қақтым, естімедің бе?\nA: Кешір, іші өте шулы. Маған шырын әкелуге көмектесіп жіберші.\nB: Әрине. Алдымен ата-анаңмен амандасып алайын, солай сыпайырақ.\nA: Жарайды. Тартынба, қалағаныңды же.\nB: Музыка қатты екен, көршілерді мазаламай ма?\nA: Көршілер де іште билеп жүр!\nB: Қалжыңдама!\nA: Шын айтамын! Жүр, біз де билейік.",
+                "en": "A: Come in! Welcome to my party. You’re right on time!\nB: Thanks for the invitation! I knocked for ages, didn’t you hear?\nA: Sorry, it’s so lively in there. Could you help me bring some juice?\nB: Sure. I’ll go and say hello to your parents first, that’s more polite.\nA: Good. Make yourself at home, eat whatever you like.\nB: The music is so loud, won’t it disturb the neighbours?\nA: The neighbours are in there dancing too!\nB: You’re joking!\nA: It’s true! Come on, let’s go and dance too."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "party-match",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "聚会 — вечеринка, собираться; 热闹 — оживлённый, шумный; 敲 — стучать; 打扰 — беспокоить, мешать.",
+                "kk": "聚会 — отырыс, бас қосу; 热闹 — қызу, көңілді; 敲 — қағу, тықылдату; 打扰 — мазалау.",
+                "en": "聚会 — party, to get together; 热闹 — lively; 敲 — to knock; 打扰 — to disturb."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "聚会",
+                    "kk": "聚会",
+                    "en": "聚会"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "热闹",
+                    "kk": "热闹",
+                    "en": "热闹"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "敲",
+                    "kk": "敲",
+                    "en": "敲"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "打扰",
+                    "kk": "打扰",
+                    "en": "打扰"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "оживлённый, шумный",
+                    "kk": "қызу, көңілді",
+                    "en": "lively"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "стучать",
+                    "kk": "қағу, тықылдату",
+                    "en": "to knock"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "беспокоить, мешать",
+                    "kk": "мазалау",
+                    "en": "to disturb"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вечеринка, собираться",
+                    "kk": "отырыс, бас қосу",
+                    "en": "party, to get together"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "party-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Вы зовёте друга пойти вместе с вами. Что сказать?",
+                "kk": "Досыңызды өзіңізбен бірге шақырып тұрсыз. Не айтасыз?",
+                "en": "You ask a friend to go along with you. What do you say?"
+              },
+              "explanation": {
+                "ru": "咱们 включает собеседника.",
+                "kk": "咱们 әңгімелесушіні қамтиды.",
+                "en": "咱们 includes the listener."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他们走吧！",
+                    "kk": "他们走吧！",
+                    "en": "他们走吧！"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "你们走吧！",
+                    "kk": "你们走吧！",
+                    "en": "你们走吧！"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "咱们走吧！",
+                    "kk": "咱们走吧！",
+                    "en": "咱们走吧！"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "party-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Пожалуйста, закрой окно».",
+                "kk": "«Терезені жауып жіберші» сөйлемін құрастырыңыз.",
+                "en": "Build “Could you please close the window”."
+              },
+              "explanation": {
+                "ru": "麻烦你 + глагол + 一下.",
+                "kk": "麻烦你 + етістік + 一下.",
+                "en": "麻烦你 + verb + 一下."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "窗户",
+                    "kk": "窗户",
+                    "en": "窗户"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一下",
+                    "kk": "一下",
+                    "en": "一下"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "关",
+                    "kk": "关",
+                    "en": "关"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "麻烦你",
+                    "kk": "麻烦你",
+                    "en": "麻烦你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "party-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он поздоровался со мной»: 他___我打招呼。",
+                "kk": "«Ол менімен амандасты»: 他___我打招呼。",
+                "en": "“He greeted me”: 他___我打招呼。"
+              },
+              "explanation": {
+                "ru": "跟 / 和 / 向 + кто + 打招呼.",
+                "kk": "跟 / 和 / 向 + кім + 打招呼.",
+                "en": "跟 / 和 / 向 + person + 打招呼."
+              },
+              "kind": "gap",
+              "accepted": [
+                "跟",
+                "和",
+                "向"
+              ]
+            },
+            {
+              "id": "party-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «приглашать, приглашение».",
+                "kk": "Иероглифпен жазыңыз: «шақыру».",
+                "en": "Write in Chinese characters: “to invite, invitation”."
+              },
+              "explanation": {
+                "ru": "邀请 (yāoqǐng) — приглашать, приглашение.",
+                "kk": "邀请 (yāoqǐng) — шақыру.",
+                "en": "邀请 (yāoqǐng) — to invite, invitation."
+              },
+              "kind": "input",
+              "accepted": [
+                "邀请"
+              ]
+            },
+            {
+              "id": "party-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他从来不迟到，每次都准时来。 Какой он?",
+                "kk": "A: 他从来不迟到，每次都准时来。 Ол қандай?",
+                "en": "A: 他从来不迟到，每次都准时来。 What is he like?"
+              },
+              "explanation": {
+                "ru": "每次都准时来 — всегда приходит вовремя.",
+                "kk": "每次都准时来 — үнемі дәл уақытында келеді.",
+                "en": "每次都准时来: always comes on time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Пунктуальный",
+                    "kk": "Ұқыпты, уақытында келеді",
+                    "en": "Punctual"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Застенчивый",
+                    "kk": "Ұялшақ",
+                    "en": "Shy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ленивый",
+                    "kk": "Жалқау",
+                    "en": "Lazy"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-newcomer",
+      "draft": {
+        "title": {
+          "ru": "Новый однокурсник",
+          "kk": "Жаңа курстас",
+          "en": "The new student"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, откуда люди приехали, и поделиться первым впечатлением.",
+                "kk": "Мақсат: адамдардың қайдан келгенін айту және алғашқы әсермен бөлісу.",
+                "en": "Goal: say where people come from and share a first impression."
+              },
+              "hanzi": "我们来自世界各国。",
+              "pinyin": "Wǒmen láizì shìjiè gè guó.",
+              "translation": {
+                "ru": "Мы из разных стран мира.",
+                "kk": "Біз әлемнің түрлі елдерінен келдік.",
+                "en": "We come from all over the world."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "来自",
+                  "pinyin": "láizì",
+                  "translation": {
+                    "ru": "быть родом из",
+                    "kk": "…дан келу",
+                    "en": "to come from"
+                  }
+                },
+                {
+                  "hanzi": "国籍",
+                  "pinyin": "guójí",
+                  "translation": {
+                    "ru": "гражданство",
+                    "kk": "азаматтық",
+                    "en": "nationality"
+                  }
+                },
+                {
+                  "hanzi": "亚洲",
+                  "pinyin": "Yàzhōu",
+                  "translation": {
+                    "ru": "Азия",
+                    "kk": "Азия",
+                    "en": "Asia"
+                  }
+                },
+                {
+                  "hanzi": "印象",
+                  "pinyin": "yìnxiàng",
+                  "translation": {
+                    "ru": "впечатление",
+                    "kk": "әсер",
+                    "en": "impression"
+                  }
+                },
+                {
+                  "hanzi": "交",
+                  "pinyin": "jiāo",
+                  "translation": {
+                    "ru": "заводить (друзей); сдавать",
+                    "kk": "(дос) табу; тапсыру",
+                    "en": "to make (friends); to hand in"
+                  }
+                },
+                {
+                  "hanzi": "专门",
+                  "pinyin": "zhuānmén",
+                  "translation": {
+                    "ru": "специально",
+                    "kk": "арнайы",
+                    "en": "specially"
+                  }
+                },
+                {
+                  "hanzi": "熟悉",
+                  "pinyin": "shúxi",
+                  "translation": {
+                    "ru": "хорошо знать, знакомый",
+                    "kk": "жақсы білу, таныс",
+                    "en": "to know well, familiar"
+                  }
+                },
+                {
+                  "hanzi": "感谢",
+                  "pinyin": "gǎnxiè",
+                  "translation": {
+                    "ru": "благодарить",
+                    "kk": "алғыс айту",
+                    "en": "to thank"
+                  }
+                },
+                {
+                  "hanzi": "够",
+                  "pinyin": "gòu",
+                  "translation": {
+                    "ru": "достаточно",
+                    "kk": "жеткілікті",
+                    "en": "enough"
+                  }
+                },
+                {
+                  "hanzi": "各",
+                  "pinyin": "gè",
+                  "translation": {
+                    "ru": "каждый, разные",
+                    "kk": "әр, түрлі",
+                    "en": "each, various"
+                  }
+                },
+                {
+                  "hanzi": "得意",
+                  "pinyin": "déyì",
+                  "translation": {
+                    "ru": "довольный собой",
+                    "kk": "өзіне риза",
+                    "en": "pleased with oneself"
+                  }
+                },
+                {
+                  "hanzi": "周围",
+                  "pinyin": "zhōuwéi",
+                  "translation": {
+                    "ru": "вокруг, окрестности",
+                    "kk": "айнала, маңай",
+                    "en": "surroundings"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "来自 и 给…留下印象",
+                "kk": "来自 және 给…留下印象",
+                "en": "来自 and 给…留下印象"
+              },
+              "text": {
+                "ru": "来自 + место — книжное «приехал из»: 他来自美国. В разговоре чаще 从…来的. Впечатление: A 给我的印象很好 или 给我留下了很深的印象 — произвёл глубокое впечатление. Хорошо знать — 对…很熟悉: 我对这儿不熟悉. 再…也… — «сколько ни…»: 朋友再多也不够.",
+                "kk": "来自 + орын — кітаби «…дан келген»: 他来自美国. Ауызекі тілде көбіне 从…来的. Әсер: A 给我的印象很好 немесе 给我留下了很深的印象 — терең әсер қалдырды. Жақсы білу — 对…很熟悉: 我对这儿不熟悉. 再…也… — «қанша …са да»: 朋友再多也不够.",
+                "en": "来自 + place is a more formal “come from”: 他来自美国. In speech 从…来的 is more common. Impressions: A 给我的印象很好, or 给我留下了很深的印象, left a deep impression. To know well is 对…很熟悉: 我对这儿不熟悉. 再…也… means “however…”: 朋友再多也不够."
+              },
+              "hanzi": "这个城市给你的印象怎么样？　很好，可是我对周围还不熟悉。",
+              "pinyin": "Zhège chéngshì gěi nǐ de yìnxiàng zěnmeyàng?　Hěn hǎo, kěshì wǒ duì zhōuwéi hái bù shúxi.",
+              "translation": {
+                "ru": "Какое впечатление у тебя от города?　Хорошее, но я ещё плохо знаю окрестности.",
+                "kk": "Бұл қаладан қандай әсер алдың?　Жақсы, бірақ айналаны әлі жақсы білмеймін.",
+                "en": "What is your impression of the city?　Very good, but I don’t know the area yet."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你好！你是新来的吧？来自哪个国家？\nB：我来自美国。你们班的学生都是什么国籍？\nA：我们来自世界各国，亚洲的学生最多。\nB：我刚到，对周围还不熟悉。\nA：没关系，我今天专门陪你去看看。那是图书馆，这是餐厅。\nB：非常感谢！学校给我的印象很好。\nA：我来了一年，交了很多朋友，每个班都有！\nB：看你得意的样子！\nA：朋友再多也不够啊！",
+              "pinyin": "A: Nǐ hǎo! Nǐ shì xīn lái de ba? Láizì nǎge guójiā?\nB: Wǒ láizì Měiguó. Nǐmen bān de xuésheng dōu shì shénme guójí?\nA: Wǒmen láizì shìjiè gè guó, Yàzhōu de xuésheng zuì duō.\nB: Wǒ gāng dào, duì zhōuwéi hái bù shúxi.\nA: Méi guānxi, wǒ jīntiān zhuānmén péi nǐ qù kànkan. Nà shì túshūguǎn, zhè shì cāntīng.\nB: Fēicháng gǎnxiè! Xuéxiào gěi wǒ de yìnxiàng hěn hǎo.\nA: Wǒ láile yì nián, jiāole hěn duō péngyou, měi ge bān dōu yǒu!\nB: Kàn nǐ déyì de yàngzi!\nA: Péngyou zài duō yě bú gòu a!",
+              "translation": {
+                "ru": "A: Привет! Ты новенький? Из какой страны?\nB: Из США. А какого гражданства студенты в вашей группе?\nA: Мы из разных стран мира, больше всего студентов из Азии.\nB: Я только приехал и пока плохо знаю окрестности.\nA: Ничего, сегодня я специально пройдусь с тобой. Вон библиотека, а это столовая.\nB: Большое спасибо! Университет производит хорошее впечатление.\nA: Я здесь год и завёл много друзей, в каждой группе есть!\nB: Какой у тебя довольный вид!\nA: Друзей много не бывает!",
+                "kk": "A: Сәлем! Жаңадан келдің бе? Қай елденсің?\nB: АҚШ-тан. Тобыңдағы студенттер қай елдің азаматтары?\nA: Біз әлемнің түрлі елдерінен келдік, Азиядан келген студенттер ең көп.\nB: Мен жаңа ғана келдім, айналаны әлі жақсы білмеймін.\nA: Оқасы жоқ, бүгін сені арнайы аралатамын. Анау — кітапхана, мынау — асхана.\nB: Көп рақмет! Университет маған жақсы әсер қалдырды.\nA: Келгеніме бір жыл болды, көп дос таптым, әр топта бар!\nB: Өзіңе риза екенің көрініп тұр!\nA: Дос қанша көп болса да аз ғой!",
+                "en": "A: Hello! You’re new here, aren’t you? Which country are you from?\nB: The USA. What nationalities are the students in your class?\nA: We come from all over the world, most students are from Asia.\nB: I’ve only just arrived, I don’t know the area yet.\nA: Don’t worry, I’ll take you round today specially. That’s the library, this is the canteen.\nB: Thank you very much! The university has made a good impression on me.\nA: I’ve been here a year and made lots of friends, in every class!\nB: Look how pleased with yourself you are!\nA: You can never have enough friends!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "newcomer-match",
+              "topic": "introductions",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "印象 — впечатление; 周围 — вокруг, окрестности; 国籍 — гражданство; 够 — достаточно.",
+                "kk": "印象 — әсер; 周围 — айнала, маңай; 国籍 — азаматтық; 够 — жеткілікті.",
+                "en": "印象 — impression; 周围 — surroundings; 国籍 — nationality; 够 — enough."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "印象",
+                    "kk": "印象",
+                    "en": "印象"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "周围",
+                    "kk": "周围",
+                    "en": "周围"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "国籍",
+                    "kk": "国籍",
+                    "en": "国籍"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "够",
+                    "kk": "够",
+                    "en": "够"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вокруг, окрестности",
+                    "kk": "айнала, маңай",
+                    "en": "surroundings"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "гражданство",
+                    "kk": "азаматтық",
+                    "en": "nationality"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "достаточно",
+                    "kk": "жеткілікті",
+                    "en": "enough"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "впечатление",
+                    "kk": "әсер",
+                    "en": "impression"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "newcomer-grammar",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я плохо знаю этот район»?",
+                "kk": "«Мен бұл жерді жақсы білмеймін» қалай айтылады?",
+                "en": "How do you say “I don’t know this place well”?"
+              },
+              "explanation": {
+                "ru": "对 + место + 不熟悉.",
+                "kk": "对 + орын + 不熟悉.",
+                "en": "对 + place + 不熟悉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不熟悉对这儿。",
+                    "kk": "我不熟悉对这儿。",
+                    "en": "我不熟悉对这儿。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我对这儿不熟悉。",
+                    "kk": "我对这儿不熟悉。",
+                    "en": "我对这儿不熟悉。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这儿对我熟悉不。",
+                    "kk": "这儿对我熟悉不。",
+                    "en": "这儿对我熟悉不。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "newcomer-order",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он произвёл на меня глубокое впечатление».",
+                "kk": "«Ол маған терең әсер қалдырды» сөйлемін құрастырыңыз.",
+                "en": "Build “He left a deep impression on me”."
+              },
+              "explanation": {
+                "ru": "给 + кому + 留下 + 印象.",
+                "kk": "给 + кімге + 留下 + 印象.",
+                "en": "给 + person + 留下 + 印象."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "印象",
+                    "kk": "印象",
+                    "en": "印象"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "很深的",
+                    "kk": "很深的",
+                    "en": "很深的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "留下了",
+                    "kk": "留下了",
+                    "en": "留下了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "给我",
+                    "kk": "给我",
+                    "en": "给我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "newcomer-gap",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мы из разных стран»: 我们来自___国。",
+                "kk": "«Біз түрлі елдерден келдік»: 我们来自___国。",
+                "en": "“We come from various countries”: 我们来自___国。"
+              },
+              "explanation": {
+                "ru": "各 + существительное — разные, каждый.",
+                "kk": "各 + зат есім — түрлі, әр.",
+                "en": "各 + noun: various, each."
+              },
+              "kind": "gap",
+              "accepted": [
+                "各"
+              ]
+            },
+            {
+              "id": "newcomer-input",
+              "topic": "introductions",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «благодарить».",
+                "kk": "Иероглифпен жазыңыз: «алғыс айту».",
+                "en": "Write in Chinese characters: “to thank”."
+              },
+              "explanation": {
+                "ru": "感谢 (gǎnxiè) — благодарить.",
+                "kk": "感谢 (gǎnxiè) — алғыс айту.",
+                "en": "感谢 (gǎnxiè) — to thank."
+              },
+              "kind": "input",
+              "accepted": [
+                "感谢"
+              ]
+            },
+            {
+              "id": "newcomer-reading",
+              "topic": "introductions",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 Чего хочет A?",
+                "kk": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 A не қалайды?",
+                "en": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 What would A like?"
+              },
+              "explanation": {
+                "ru": "中国朋友还不够多 — китайских друзей пока мало.",
+                "kk": "中国朋友还不够多 — қытай достары әлі аз.",
+                "en": "中国朋友还不够多: not enough Chinese friends yet."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лучше узнать район",
+                    "kk": "Маңайды жақсырақ білу",
+                    "en": "To know the area better"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Уехать из Пекина",
+                    "kk": "Пекиннен кету",
+                    "en": "To leave Beijing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Больше китайских друзей",
+                    "kk": "Қытай достарын көбейту",
+                    "en": "More Chinese friends"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-module3-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 4, модуль 3",
+          "kk": "Қорытынды тест: HSK 4, 3-модуль",
+          "en": "Final quiz: HSK 4, module 3"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 11–15 раздела HSK 4: характер, чувства, дружба, вечеринка и знакомство. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 4.",
+                "kk": "Тестте HSK 4 бөлімінің 11–15 сабақтары бойынша 10 тапсырма бар: мінез, сезімдер, достық, отырыс және танысу. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 4 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 11–15 of the HSK 4 section: character, feelings, friendship, parties and meeting people. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 4 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "character-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я горжусь тобой»?",
+                "kk": "«Мен сені мақтан тұтамын» қалай айтылады?",
+                "en": "How do you say “I am proud of you”?"
+              },
+              "explanation": {
+                "ru": "为 + кто + 骄傲.",
+                "kk": "为 + кім + 骄傲.",
+                "en": "为 + person + 骄傲."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我为你骄傲。",
+                    "kk": "我为你骄傲。",
+                    "en": "我为你骄傲。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我骄傲为你。",
+                    "kk": "我骄傲为你。",
+                    "en": "我骄傲为你。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "你为我骄傲。",
+                    "kk": "你为我骄傲。",
+                    "en": "你为我骄傲。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "character-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учитель очень терпелив с нами».",
+                "kk": "«Мұғалім бізге өте шыдамды» сөйлемін құрастырыңыз.",
+                "en": "Build “The teacher is very patient with us”."
+              },
+              "explanation": {
+                "ru": "对 + кому + 有耐心.",
+                "kk": "对 + кімге + 有耐心.",
+                "en": "对 + person + 有耐心."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "耐心",
+                    "kk": "耐心",
+                    "en": "耐心"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很有",
+                    "kk": "很有",
+                    "en": "很有"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "对我们",
+                    "kk": "对我们",
+                    "en": "对我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "mood-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Настроение намного лучше»: 心情好___了。",
+                "kk": "«Көңіл күй әлдеқайда жақсы»: 心情好___了。",
+                "en": "“My mood is much better”: 心情好___了。"
+              },
+              "explanation": {
+                "ru": "Признак + 多了 — намного.",
+                "kk": "Сын + 多了 — әлдеқайда.",
+                "en": "Adjective + 多了: much more."
+              },
+              "kind": "gap",
+              "accepted": [
+                "多"
+              ]
+            },
+            {
+              "id": "mood-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 Каким был результат?",
+                "kk": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 Нәтижесі қандай болды?",
+                "en": "A: 考试前我很紧张，看到成绩后，我又吃惊又开心。 What was the result like?"
+              },
+              "explanation": {
+                "ru": "又吃惊又开心 — и удивился, и обрадовался.",
+                "kk": "又吃惊又开心 — әрі таң қалды, әрі қуанды.",
+                "en": "又吃惊又开心: both amazed and happy."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лучше, чем ожидалось",
+                    "kk": "Күткеннен жақсы",
+                    "en": "Better than expected"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Плохой",
+                    "kk": "Нашар",
+                    "en": "Bad"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ещё неизвестен",
+                    "kk": "Әлі белгісіз",
+                    "en": "Not known yet"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "friendship-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "友谊 — дружба; 尊重 — уважать; 原谅 — прощать; 误会 — недоразумение, неверно понять.",
+                "kk": "友谊 — достық; 尊重 — құрметтеу; 原谅 — кешіру; 误会 — түсініспеушілік, қате түсіну.",
+                "en": "友谊 — friendship; 尊重 — to respect; 原谅 — to forgive; 误会 — misunderstanding."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "友谊",
+                    "kk": "友谊",
+                    "en": "友谊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "尊重",
+                    "kk": "尊重",
+                    "en": "尊重"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "原谅",
+                    "kk": "原谅",
+                    "en": "原谅"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "误会",
+                    "kk": "误会",
+                    "en": "误会"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "уважать",
+                    "kk": "құрметтеу",
+                    "en": "to respect"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прощать",
+                    "kk": "кешіру",
+                    "en": "to forgive"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "недоразумение, неверно понять",
+                    "kk": "түсініспеушілік, қате түсіну",
+                    "en": "misunderstanding"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "дружба",
+                    "kk": "достық",
+                    "en": "friendship"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "friendship-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я извинился перед ней»?",
+                "kk": "«Мен одан кешірім сұрадым» қалай айтылады?",
+                "en": "How do you say “I apologised to her”?"
+              },
+              "explanation": {
+                "ru": "向 + кому + 道歉.",
+                "kk": "向 + кімге + 道歉.",
+                "en": "向 + person + 道歉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我道歉她了。",
+                    "kk": "我道歉她了。",
+                    "en": "我道歉她了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我向她道歉了。",
+                    "kk": "我向她道歉了。",
+                    "en": "我向她道歉了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我对她抱歉道了。",
+                    "kk": "我对她抱歉道了。",
+                    "en": "我对她抱歉道了。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "party-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Пожалуйста, закрой окно».",
+                "kk": "«Терезені жауып жіберші» сөйлемін құрастырыңыз.",
+                "en": "Build “Could you please close the window”."
+              },
+              "explanation": {
+                "ru": "麻烦你 + глагол + 一下.",
+                "kk": "麻烦你 + етістік + 一下.",
+                "en": "麻烦你 + verb + 一下."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "窗户",
+                    "kk": "窗户",
+                    "en": "窗户"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一下",
+                    "kk": "一下",
+                    "en": "一下"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "关",
+                    "kk": "关",
+                    "en": "关"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "麻烦你",
+                    "kk": "麻烦你",
+                    "en": "麻烦你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "party-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он поздоровался со мной»: 他___我打招呼。",
+                "kk": "«Ол менімен амандасты»: 他___我打招呼。",
+                "en": "“He greeted me”: 他___我打招呼。"
+              },
+              "explanation": {
+                "ru": "跟 / 和 / 向 + кто + 打招呼.",
+                "kk": "跟 / 和 / 向 + кім + 打招呼.",
+                "en": "跟 / 和 / 向 + person + 打招呼."
+              },
+              "kind": "gap",
+              "accepted": [
+                "跟",
+                "和",
+                "向"
+              ]
+            },
+            {
+              "id": "newcomer-reading",
+              "topic": "introductions",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 Чего хочет A?",
+                "kk": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 A не қалайды?",
+                "en": "A: 我来北京三年了，对周围很熟悉，可是中国朋友还不够多。 What would A like?"
+              },
+              "explanation": {
+                "ru": "中国朋友还不够多 — китайских друзей пока мало.",
+                "kk": "中国朋友还不够多 — қытай достары әлі аз.",
+                "en": "中国朋友还不够多: not enough Chinese friends yet."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лучше узнать район",
+                    "kk": "Маңайды жақсырақ білу",
+                    "en": "To know the area better"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Уехать из Пекина",
+                    "kk": "Пекиннен кету",
+                    "en": "To leave Beijing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Больше китайских друзей",
+                    "kk": "Қытай достарын көбейту",
+                    "en": "More Chinese friends"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "newcomer-input",
+              "topic": "introductions",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «благодарить».",
+                "kk": "Иероглифпен жазыңыз: «алғыс айту».",
+                "en": "Write in Chinese characters: “to thank”."
+              },
+              "explanation": {
+                "ru": "感谢 (gǎnxiè) — благодарить.",
+                "kk": "感谢 (gǎnxiè) — алғыс айту.",
+                "en": "感谢 (gǎnxiè) — to thank."
+              },
+              "kind": "input",
+              "accepted": [
+                "感谢"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
