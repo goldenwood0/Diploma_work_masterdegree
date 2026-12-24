@@ -55,7 +55,7 @@ export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat'
     if (!autoSend || autoSent.current || !provider || provider === 'unconfigured') return;
     autoSent.current = true; void send();
   }, [provider]);
-  return <div className="fixed inset-0 z-50 bg-dark-green/20 flex justify-end" onClick={onClose}>
+  return <div className="fixed inset-0 z-50 bg-black/30 flex justify-end" onClick={onClose}>
     <section role="dialog" aria-modal="true" aria-labelledby="tutor-title" className="tutor-panel w-full max-w-sm h-dvh bg-background shadow-xl flex flex-col min-w-0" onClick={e => e.stopPropagation()} onKeyDown={e => {
       if (e.key === 'Escape') onClose();
       if (e.key === 'Tab') {

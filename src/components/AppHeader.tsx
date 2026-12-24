@@ -1,6 +1,7 @@
 import { ChevronDown, Search, Sparkles } from 'lucide-react';
 import { forwardRef, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import AppearanceMenu from './AppearanceMenu';
 import { useCourse } from '../app/course';
 import type { Account } from '../api/auth';
 import CourseSwitch from './CourseSwitch';
@@ -16,7 +17,7 @@ const pages: { screen: Page; label: string }[] = [
 ];
 
 // Header from the ПР6 "Navigation / Header" component: 4 links + search on desktop (≥1200),
-// 2 links + "More" + search on tablet (768–1199), logo + search icon on phones.
+// 2 links + "More" on tablet (768–1199), logo on phones. Below 1024 search is an icon that opens the course list.
 const AppHeader = forwardRef<HTMLElement, {
   name: string;
   current: Screen | 'not-found';
@@ -50,7 +51,7 @@ const AppHeader = forwardRef<HTMLElement, {
       <div className="page-container flex h-16 items-center gap-3 tablet:h-[72px] desktop:gap-6">
         <button type="button" aria-label={`ZhPath — ${t('Главная')}`} className="flex min-h-11 shrink-0 items-center gap-2 rounded-lg" onClick={() => onNavigate('dashboard')}>
           <span aria-hidden="true" lang={course.lang} className="sc-text flex size-9 items-center justify-center rounded-lg bg-primary text-xl font-bold text-primary-foreground">{course.glyph}</span>
-          <span className="text-xl font-bold tracking-tight text-dark-green">ZhPath</span>
+          <span className="text-xl font-bold tracking-tight text-dark-green max-[24rem]:hidden">ZhPath</span>
         </button>
 
         <nav aria-label={t('Основная навигация')} className="hidden items-center gap-1 tablet:flex">
@@ -62,7 +63,7 @@ const AppHeader = forwardRef<HTMLElement, {
           </div>
         </nav>
 
-        <form role="search" onSubmit={search} className="ml-auto hidden min-w-0 flex-1 tablet:flex desktop:max-w-xl">
+        <form role="search" onSubmit={search} className="ml-auto hidden min-w-0 flex-1 lg:flex desktop:max-w-xl">
           <label className="search-field flex min-h-11 w-full min-w-0 items-center gap-2 rounded-xl border border-border bg-background px-3 focus-within:border-primary">
             <Search size={20} aria-hidden="true" className="shrink-0 text-muted-foreground" />
             <span className="sr-only">{t('Поиск уроков')}</span>
@@ -71,14 +72,15 @@ const AppHeader = forwardRef<HTMLElement, {
           </label>
         </form>
 
-        <div className="ml-auto flex shrink-0 items-center gap-2 tablet:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-1 tablet:gap-2 lg:ml-0">
           <CourseSwitch onSwitched={onSwitched} />
           <button type="button" aria-label={t('Поиск уроков')} onClick={() => { window.location.hash = '/courses?focus=search'; }}
-            className="flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary tablet:hidden">
+            className="flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary lg:hidden">
             <Search size={24} aria-hidden="true" />
           </button>
+          <AppearanceMenu />
           <button type="button" aria-label={t('Открыть ИИ-помощника')} title={t('Открыть ИИ-помощника')} aria-haspopup="dialog" aria-expanded={aiOpen} onClick={onOpenAi}
-            className="flex size-11 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors hover:bg-secondary">
+            className="flex size-11 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors hover:bg-accent/85">
             <Sparkles size={22} aria-hidden="true" />
           </button>
           <button type="button" aria-label={t('Профиль')} title={t('Профиль')} aria-current={current === 'profile' ? 'page' : undefined} onClick={() => onNavigate('profile')}
