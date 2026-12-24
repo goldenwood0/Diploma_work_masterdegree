@@ -216,6 +216,19 @@ try {
         title: l("Первое знакомство", "Алғашқы танысу", "First introductions"),
       },
     })
+    // Lessons above HSK 1 are loaded from docs/hskN-content; the seed only creates their units.
+    const units = [
+      { number: 2, title: l("Повседневная жизнь", "Күнделікті өмір", "Everyday life") },
+      { number: 3, title: l("Город, учёба и люди", "Қала, оқу және адамдар", "City, study and people") },
+      { number: 4, title: l("Жизнь, работа и мир вокруг", "Өмір, жұмыс және айнала", "Life, work and the world") },
+      { number: 5, title: l("Мир, работа и мысли", "Әлем, жұмыс және ойлар", "World, work and ideas") },
+    ]
+    for (const { number, title } of units)
+      await tx.courseUnit.upsert({
+        where: { id: `hsk${number}-main` },
+        update: {},
+        create: { id: `hsk${number}-main`, levelId: `hsk-${number}`, position: 0, title },
+      })
     let prerequisiteId: string | null = null
     for (const [position, lesson] of lessons.entries()) {
       const stored: { id: string } = await tx.lesson.upsert({

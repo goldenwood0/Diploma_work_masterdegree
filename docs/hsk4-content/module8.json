@@ -1,0 +1,2877 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk4-main",
+  "lessons": [
+    {
+      "slug": "hsk4-internet",
+      "draft": {
+        "title": {
+          "ru": "Связь и интернет",
+          "kk": "Байланыс және интернет",
+          "en": "Phones and the internet"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: решить проблему со связью и объяснить шаги по порядку.",
+                "kk": "Мақсат: байланыс мәселесін шешу және қадамдарды ретімен түсіндіру.",
+                "en": "Goal: solve a connection problem and explain the steps in order."
+              },
+              "hanzi": "你的电话一直占线。",
+              "pinyin": "Nǐ de diànhuà yìzhí zhànxiàn.",
+              "translation": {
+                "ru": "Твой телефон всё время занят.",
+                "kk": "Телефоның үнемі бос емес.",
+                "en": "Your line is always busy."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "号码",
+                  "pinyin": "hàomǎ",
+                  "translation": {
+                    "ru": "номер",
+                    "kk": "нөмір",
+                    "en": "number"
+                  }
+                },
+                {
+                  "hanzi": "占线",
+                  "pinyin": "zhànxiàn",
+                  "translation": {
+                    "ru": "линия занята",
+                    "kk": "желі бос емес",
+                    "en": "the line is busy"
+                  }
+                },
+                {
+                  "hanzi": "短信",
+                  "pinyin": "duǎnxìn",
+                  "translation": {
+                    "ru": "СМС, сообщение",
+                    "kk": "СМС, хабарлама",
+                    "en": "text message"
+                  }
+                },
+                {
+                  "hanzi": "信息",
+                  "pinyin": "xìnxī",
+                  "translation": {
+                    "ru": "информация, сообщение",
+                    "kk": "ақпарат, хабар",
+                    "en": "information, message"
+                  }
+                },
+                {
+                  "hanzi": "互联网",
+                  "pinyin": "hùliánwǎng",
+                  "translation": {
+                    "ru": "интернет",
+                    "kk": "интернет",
+                    "en": "internet"
+                  }
+                },
+                {
+                  "hanzi": "网站",
+                  "pinyin": "wǎngzhàn",
+                  "translation": {
+                    "ru": "сайт",
+                    "kk": "сайт",
+                    "en": "website"
+                  }
+                },
+                {
+                  "hanzi": "密码",
+                  "pinyin": "mìmǎ",
+                  "translation": {
+                    "ru": "пароль",
+                    "kk": "құпиясөз",
+                    "en": "password"
+                  }
+                },
+                {
+                  "hanzi": "响",
+                  "pinyin": "xiǎng",
+                  "translation": {
+                    "ru": "звонить, звучать",
+                    "kk": "шырылдау, дыбыс шығару",
+                    "en": "to ring, to sound"
+                  }
+                },
+                {
+                  "hanzi": "技术",
+                  "pinyin": "jìshù",
+                  "translation": {
+                    "ru": "технология, техника",
+                    "kk": "технология, техника",
+                    "en": "technology, skill"
+                  }
+                },
+                {
+                  "hanzi": "秒",
+                  "pinyin": "miǎo",
+                  "translation": {
+                    "ru": "секунда",
+                    "kk": "секунд",
+                    "en": "second"
+                  }
+                },
+                {
+                  "hanzi": "接着",
+                  "pinyin": "jiēzhe",
+                  "translation": {
+                    "ru": "затем, следом",
+                    "kk": "содан соң, іле",
+                    "en": "then, right after"
+                  }
+                },
+                {
+                  "hanzi": "暂时",
+                  "pinyin": "zànshí",
+                  "translation": {
+                    "ru": "временно, пока",
+                    "kk": "уақытша, әзірге",
+                    "en": "temporarily"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "先…接着… и глагол + 不了",
+                "kk": "先…接着… және етістік + 不了",
+                "en": "先…接着… and verb + 不了"
+              },
+              "text": {
+                "ru": "Шаги по порядку: 先关电脑，接着重新打开 — сначала выключи, следом включи снова. Глагол + 不了 — не получается: 上不了网 — нет выхода в интернет, 打不了电话 — не позвонить. 暂时 стоит перед глаголом: 暂时用手机. Номер телефона — 电话号码, а размер одежды — 号.",
+                "kk": "Қадамдар ретімен: 先关电脑，接着重新打开 — алдымен өшір, іле қайта қос. Етістік + 不了 — мүмкін болмай тұр: 上不了网 — интернетке кіре алмау, 打不了电话 — қоңырау шала алмау. 暂时 етістіктің алдында тұрады: 暂时用手机. Телефон нөмірі — 电话号码, ал киім өлшемі — 号.",
+                "en": "Steps in order: 先关电脑，接着重新打开, first switch it off, then on again. Verb + 不了 means it can’t be done: 上不了网, can’t get online, 打不了电话, can’t make calls. 暂时 goes before the verb: 暂时用手机. A phone number is 电话号码, a clothes size is 号."
+              },
+              "hanzi": "你怎么不上网？　暂时上不了，我忘了密码。",
+              "pinyin": "Nǐ zěnme bú shàng wǎng?　Zànshí shàng bu liǎo, wǒ wàng le mìmǎ.",
+              "translation": {
+                "ru": "Почему ты не в сети?　Пока не могу, забыл пароль.",
+                "kk": "Неге интернетке кірмейсің?　Әзірге кіре алмаймын, құпиясөзді ұмыттым.",
+                "en": "Why aren’t you online?　I can’t for now, I forgot the password."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：喂，我给你打了三次电话，都占线！\nB：抱歉，刚才我在打电话。你给我发短信也行。\nA：我换号码了，新号码已经发给你了。\nB：好，我存一下。你找我有事吗？\nA：我的电脑上不了网，暂时只能用手机。你懂技术，能帮帮我吗？\nB：先把电脑关了，等三十秒，接着重新打开。\nA：行了！可是这个网站要密码，我忘了。\nB：写上你的手机号码，网站就会给你发信息。\nA：手机响了，信息来了！互联网真方便！",
+              "pinyin": "A: Wéi, wǒ gěi nǐ dǎle sān cì diànhuà, dōu zhànxiàn!\nB: Bàoqiàn, gāngcái wǒ zài dǎ diànhuà. Nǐ gěi wǒ fā duǎnxìn yě xíng.\nA: Wǒ huàn hàomǎ le, xīn hàomǎ yǐjīng fā gěi nǐ le.\nB: Hǎo, wǒ cún yíxià. Nǐ zhǎo wǒ yǒu shì ma?\nA: Wǒ de diànnǎo shàng bu liǎo wǎng, zànshí zhǐ néng yòng shǒujī. Nǐ dǒng jìshù, néng bāngbang wǒ ma?\nB: Xiān bǎ diànnǎo guān le, děng sānshí miǎo, jiēzhe chóngxīn dǎkāi.\nA: Xíng le! Kěshì zhège wǎngzhàn yào mìmǎ, wǒ wàng le.\nB: Xiěshàng nǐ de shǒujī hàomǎ, wǎngzhàn jiù huì gěi nǐ fā xìnxī.\nA: Shǒujī xiǎng le, xìnxī lái le! Hùliánwǎng zhēn fāngbiàn!",
+              "translation": {
+                "ru": "A: Алло, я три раза тебе звонил, всё время занято!\nB: Прости, я как раз говорил по телефону. Можешь и сообщение прислать.\nA: Я сменил номер, новый тебе уже отправил.\nB: Хорошо, сохраню. Ты по делу?\nA: Мой компьютер не выходит в интернет, пока только телефон работает. Ты разбираешься в технике, поможешь?\nB: Сначала выключи компьютер, подожди тридцать секунд и включи снова.\nA: Заработало! Но этот сайт просит пароль, а я забыл.\nB: Введи номер телефона, и сайт пришлёт сообщение.\nA: Телефон пикнул, пришло! Какой удобный интернет!",
+                "kk": "A: Алло, саған үш рет қоңырау шалдым, үнемі бос емес!\nB: Кешір, жаңа телефонмен сөйлесіп жатқанмын. Маған хабарлама жазсаң да болады.\nA: Нөмірімді ауыстырдым, жаңасын саған жібердім.\nB: Жақсы, сақтап қояйын. Шаруаң бар ма еді?\nA: Компьютерім интернетке кірмейді, әзірге тек телефонды қолданып жүрмін. Техниканы білесің ғой, көмектесесің бе?\nB: Алдымен компьютерді өшір, отыз секунд күт, іле қайта қос.\nA: Болды! Бірақ мына сайт құпиясөз сұрап тұр, мен ұмыттым.\nB: Телефон нөміріңді жаз, сайт саған хабарлама жібереді.\nA: Телефон шырылдады, хабар келді! Интернет қандай ыңғайлы!",
+                "en": "A: Hello, I’ve called you three times and the line was always busy!\nB: Sorry, I was on the phone. You can text me too.\nA: I’ve changed my number, I’ve already sent you the new one.\nB: OK, I’ll save it. Did you need something?\nA: My computer can’t get online, for now I can only use my phone. You know about technology, can you help?\nB: First switch the computer off, wait thirty seconds, then switch it on again.\nA: It works! But this website wants a password and I’ve forgotten it.\nB: Enter your mobile number and the website will send you a message.\nA: My phone just rang, the message is here! The internet is so handy!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "internet-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "短信 — СМС, сообщение; 网站 — сайт; 技术 — технология, техника; 秒 — секунда.",
+                "kk": "短信 — СМС, хабарлама; 网站 — сайт; 技术 — технология, техника; 秒 — секунд.",
+                "en": "短信 — text message; 网站 — website; 技术 — technology, skill; 秒 — second."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "短信",
+                    "kk": "短信",
+                    "en": "短信"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "网站",
+                    "kk": "网站",
+                    "en": "网站"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "技术",
+                    "kk": "技术",
+                    "en": "技术"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "秒",
+                    "kk": "秒",
+                    "en": "秒"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сайт",
+                    "kk": "сайт",
+                    "en": "website"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "технология, техника",
+                    "kk": "технология, техника",
+                    "en": "technology, skill"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "секунда",
+                    "kk": "секунд",
+                    "en": "second"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "СМС, сообщение",
+                    "kk": "СМС, хабарлама",
+                    "en": "text message"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "internet-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не могу позвонить: телефон сломан»?",
+                "kk": "«Қоңырау шала алмаймын, телефон бұзылды» қалай айтылады?",
+                "en": "How do you say “I can’t make calls, the phone is broken”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 不了 + дополнение.",
+                "kk": "Етістік + 不了 + толықтауыш.",
+                "en": "Verb + 不了 + object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不了打电话，手机坏了。",
+                    "kk": "我不了打电话，手机坏了。",
+                    "en": "我不了打电话，手机坏了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我打不了电话，手机坏了。",
+                    "kk": "我打不了电话，手机坏了。",
+                    "en": "我打不了电话，手机坏了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我打电话不了，手机坏了。",
+                    "kk": "我打电话不了，手机坏了。",
+                    "en": "我打电话不了，手机坏了。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "internet-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Телефон снова зазвонил».",
+                "kk": "«Телефон тағы шырылдады» сөйлемін құрастырыңыз.",
+                "en": "Build “The phone rang again”."
+              },
+              "explanation": {
+                "ru": "又 стоит перед глаголом: уже случилось.",
+                "kk": "又 етістіктің алдында: болып қойды.",
+                "en": "又 goes before the verb: it already happened."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "响",
+                    "kk": "响",
+                    "en": "响"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "又",
+                    "kk": "又",
+                    "en": "又"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "手机",
+                    "kk": "手机",
+                    "en": "手机"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "internet-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я пока живу у друга»: 我___住在朋友家。",
+                "kk": "«Мен әзірге досымның үйінде тұрамын»: 我___住在朋友家。",
+                "en": "“I’m staying at a friend’s for now”: 我___住在朋友家。"
+              },
+              "explanation": {
+                "ru": "暂时 — на время, пока.",
+                "kk": "暂时 — уақытша, әзірге.",
+                "en": "暂时: for the time being."
+              },
+              "kind": "gap",
+              "accepted": [
+                "暂时"
+              ]
+            },
+            {
+              "id": "internet-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пароль».",
+                "kk": "Иероглифпен жазыңыз: «құпиясөз».",
+                "en": "Write in Chinese characters: “password”."
+              },
+              "explanation": {
+                "ru": "密码 (mìmǎ) — пароль.",
+                "kk": "密码 (mìmǎ) — құпиясөз.",
+                "en": "密码 (mìmǎ) — password."
+              },
+              "kind": "input",
+              "accepted": [
+                "密码"
+              ]
+            },
+            {
+              "id": "internet-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我给他打电话，他的手机响了，可是没有人接。 Что случилось?",
+                "kk": "A: 我给他打电话，他的手机响了，可是没有人接。 Не болды?",
+                "en": "A: 我给他打电话，他的手机响了，可是没有人接。 What happened?"
+              },
+              "explanation": {
+                "ru": "没有人接 — никто не ответил.",
+                "kk": "没有人接 — ешкім көтермеді.",
+                "en": "没有人接: nobody answered."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Линия была занята",
+                    "kk": "Желі бос емес еді",
+                    "en": "The line was busy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Номер неверный",
+                    "kk": "Нөмір қате",
+                    "en": "The number was wrong"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он не взял трубку",
+                    "kk": "Ол телефонды көтермеді",
+                    "en": "He did not answer"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-post",
+      "draft": {
+        "title": {
+          "ru": "На почте",
+          "kk": "Поштада",
+          "en": "At the post office"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: отправить посылку, узнать срок и вес.",
+                "kk": "Мақсат: сәлемдеме жіберу, мерзімі мен салмағын білу.",
+                "en": "Goal: send a parcel and ask about delivery time and weight."
+              },
+              "hanzi": "我想寄一箱书。",
+              "pinyin": "Wǒ xiǎng jì yì xiāng shū.",
+              "translation": {
+                "ru": "Я хочу отправить коробку книг.",
+                "kk": "Бір қорап кітап жібергім келеді.",
+                "en": "I’d like to post a box of books."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "邮局",
+                  "pinyin": "yóujú",
+                  "translation": {
+                    "ru": "почта",
+                    "kk": "пошта",
+                    "en": "post office"
+                  }
+                },
+                {
+                  "hanzi": "寄",
+                  "pinyin": "jì",
+                  "translation": {
+                    "ru": "отправлять почтой",
+                    "kk": "поштамен жіберу",
+                    "en": "to post"
+                  }
+                },
+                {
+                  "hanzi": "信封",
+                  "pinyin": "xìnfēng",
+                  "translation": {
+                    "ru": "конверт",
+                    "kk": "конверт",
+                    "en": "envelope"
+                  }
+                },
+                {
+                  "hanzi": "地址",
+                  "pinyin": "dìzhǐ",
+                  "translation": {
+                    "ru": "адрес",
+                    "kk": "мекенжай",
+                    "en": "address"
+                  }
+                },
+                {
+                  "hanzi": "取",
+                  "pinyin": "qǔ",
+                  "translation": {
+                    "ru": "забирать, доставать",
+                    "kk": "алып кету, шығарып алу",
+                    "en": "to collect, to take out"
+                  }
+                },
+                {
+                  "hanzi": "收",
+                  "pinyin": "shōu",
+                  "translation": {
+                    "ru": "получать, принимать",
+                    "kk": "алу, қабылдау",
+                    "en": "to receive"
+                  }
+                },
+                {
+                  "hanzi": "重",
+                  "pinyin": "zhòng",
+                  "translation": {
+                    "ru": "тяжёлый",
+                    "kk": "ауыр",
+                    "en": "heavy"
+                  }
+                },
+                {
+                  "hanzi": "轻",
+                  "pinyin": "qīng",
+                  "translation": {
+                    "ru": "лёгкий (по весу)",
+                    "kk": "жеңіл",
+                    "en": "light (in weight)"
+                  }
+                },
+                {
+                  "hanzi": "大约",
+                  "pinyin": "dàyuē",
+                  "translation": {
+                    "ru": "приблизительно",
+                    "kk": "шамамен",
+                    "en": "approximately"
+                  }
+                },
+                {
+                  "hanzi": "左右",
+                  "pinyin": "zuǒyòu",
+                  "translation": {
+                    "ru": "около (после числа)",
+                    "kk": "шамасында (саннан кейін)",
+                    "en": "or so (after a number)"
+                  }
+                },
+                {
+                  "hanzi": "详细",
+                  "pinyin": "xiángxì",
+                  "translation": {
+                    "ru": "подробный",
+                    "kk": "толық, егжей-тегжейлі",
+                    "en": "detailed"
+                  }
+                },
+                {
+                  "hanzi": "只好",
+                  "pinyin": "zhǐhǎo",
+                  "translation": {
+                    "ru": "остаётся только, пришлось",
+                    "kk": "амалсыз, …дан басқа амал жоқ",
+                    "en": "to have no choice but to"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "大约, 左右 и 只好",
+                "kk": "大约, 左右 және 只好",
+                "en": "大约, 左右 and 只好"
+              },
+              "text": {
+                "ru": "大约 стоит перед числом, 左右 — после: 大约五天 = 五天左右. Вместе их обычно не ставят. 只好 — другого выхода нет, выбираю неохотно: 没有车，只好走路. 收到 — получить (результат): 我收到了你的信. 取 — забрать то, что лежит и ждёт: 去邮局取东西, 取钱.",
+                "kk": "大约 саннан бұрын, 左右 саннан кейін тұрады: 大约五天 = 五天左右. Екеуі әдетте бірге қойылмайды. 只好 — басқа амал жоқ, амалсыз таңдау: 没有车，只好走路. 收到 — қолға алу (нәтиже): 我收到了你的信. 取 — күтіп тұрған затты алып кету: 去邮局取东西, 取钱.",
+                "en": "大约 goes before a number, 左右 after it: 大约五天 = 五天左右. They are not usually used together. 只好 means there is no other choice: 没有车，只好走路. 收到 is to receive (result): 我收到了你的信. 取 is to collect something waiting for you: 去邮局取东西, 取钱."
+              },
+              "hanzi": "信几天能收到？　三天左右。",
+              "pinyin": "Xìn jǐ tiān néng shōudào?　Sān tiān zuǒyòu.",
+              "translation": {
+                "ru": "За сколько дней дойдёт письмо?　Дня за три.",
+                "kk": "Хат неше күнде жетеді?　Үш күн шамасында.",
+                "en": "How many days will the letter take?　Three days or so."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我想寄一箱书。\nB：请在这儿写上详细的地址。\nA：写好了。大约几天能收到？\nB：五天左右。这个箱子挺重的，十二公斤，超过十公斤要多付钱。\nA：那我取出来几本吧……现在轻多了！\nB：行，九公斤。您还要别的吗？\nA：再要一个信封。我想给爷爷写信，他不上网，我只好寄给他。\nB：他收到以后肯定很高兴。\nA：请问，邮局几点关门？\nB：下午六点。",
+              "pinyin": "A: Nín hǎo, wǒ xiǎng jì yì xiāng shū.\nB: Qǐng zài zhèr xiěshàng xiángxì de dìzhǐ.\nA: Xiěhǎo le. Dàyuē jǐ tiān néng shōudào?\nB: Wǔ tiān zuǒyòu. Zhège xiāngzi tǐng zhòng de, shí’èr gōngjīn, chāoguò shí gōngjīn yào duō fù qián.\nA: Nà wǒ qǔ chūlai jǐ běn ba…… Xiànzài qīng duō le!\nB: Xíng, jiǔ gōngjīn. Nín hái yào bié de ma?\nA: Zài yào yí ge xìnfēng. Wǒ xiǎng gěi yéye xiě xìn, tā bú shàng wǎng, wǒ zhǐhǎo jì gěi tā.\nB: Tā shōudào yǐhòu kěndìng hěn gāoxìng.\nA: Qǐngwèn, yóujú jǐ diǎn guān mén?\nB: Xiàwǔ liù diǎn.",
+              "translation": {
+                "ru": "A: Здравствуйте, я хочу отправить коробку книг.\nB: Напишите, пожалуйста, здесь подробный адрес.\nA: Готово. Примерно за сколько дней дойдёт?\nB: Дней за пять. Коробка довольно тяжёлая, двенадцать килограммов, а свыше десяти доплата.\nA: Тогда достану несколько книг… Теперь намного легче!\nB: Хорошо, девять килограммов. Что-нибудь ещё?\nA: Ещё конверт. Хочу написать дедушке, он не пользуется интернетом, остаётся только почта.\nB: Он точно обрадуется, когда получит.\nA: Скажите, до скольких работает почта?\nB: До шести вечера.",
+                "kk": "A: Сәлеметсіз бе, бір қорап кітап жібергім келеді.\nB: Мына жерге толық мекенжайды жазыңыз.\nA: Жаздым. Шамамен неше күнде жетеді?\nB: Бес күн шамасында. Қорап едәуір ауыр екен, он екі келі, он келіден асса, қосымша төлейсіз.\nA: Онда бірнеше кітабын шығарып алайын… Енді әлдеқайда жеңіл!\nB: Жарайды, тоғыз келі. Тағы бірдеңе керек пе?\nA: Тағы бір конверт. Атама хат жазғым келеді, ол интернетке кірмейді, амалсыз поштамен жіберемін.\nB: Алғанда сөзсіз қуанады.\nA: Айтыңызшы, пошта сағат нешеде жабылады?\nB: Кешкі алтыда.",
+                "en": "A: Hello, I’d like to post a box of books.\nB: Please write the detailed address here.\nA: Done. Roughly how many days will it take?\nB: Five days or so. This box is quite heavy, twelve kilos, over ten kilos costs extra.\nA: Then I’ll take a few out… Now it’s much lighter!\nB: Good, nine kilos. Anything else?\nA: An envelope too. I want to write to my grandpa, he doesn’t go online, so I have to post it.\nB: He’ll certainly be happy when he gets it.\nA: Excuse me, what time does the post office close?\nB: Six in the afternoon."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "post-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "信封 — конверт; 地址 — адрес; 重 — тяжёлый; 轻 — лёгкий (по весу).",
+                "kk": "信封 — конверт; 地址 — мекенжай; 重 — ауыр; 轻 — жеңіл.",
+                "en": "信封 — envelope; 地址 — address; 重 — heavy; 轻 — light (in weight)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "信封",
+                    "kk": "信封",
+                    "en": "信封"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "地址",
+                    "kk": "地址",
+                    "en": "地址"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "重",
+                    "kk": "重",
+                    "en": "重"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "轻",
+                    "kk": "轻",
+                    "en": "轻"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "адрес",
+                    "kk": "мекенжай",
+                    "en": "address"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "тяжёлый",
+                    "kk": "ауыр",
+                    "en": "heavy"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "лёгкий (по весу)",
+                    "kk": "жеңіл",
+                    "en": "light (in weight)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "конверт",
+                    "kk": "конверт",
+                    "en": "envelope"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "post-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «около десяти человек»?",
+                "kk": "«он адам шамасында» қалай айтылады?",
+                "en": "How do you say “ten people or so”?"
+              },
+              "explanation": {
+                "ru": "左右 стоит после числа со счётным словом.",
+                "kk": "左右 сан мен есептік сөзден кейін тұрады.",
+                "en": "左右 goes after the number and measure word."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "左右十个人",
+                    "kk": "左右十个人",
+                    "en": "左右十个人"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "十左右个人",
+                    "kk": "十左右个人",
+                    "en": "十左右个人"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "十个人左右",
+                    "kk": "十个人左右",
+                    "en": "十个人左右"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "post-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я получил твоё письмо».",
+                "kk": "«Мен сенің хатыңды алдым» сөйлемін құрастырыңыз.",
+                "en": "Build “I received your letter”."
+              },
+              "explanation": {
+                "ru": "收到 + предмет.",
+                "kk": "收到 + зат.",
+                "en": "收到 + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "信",
+                    "kk": "信",
+                    "en": "信"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "你的",
+                    "kk": "你的",
+                    "en": "你的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "收到了",
+                    "kk": "收到了",
+                    "en": "收到了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "post-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Автобуса нет, остаётся идти пешком»: 没有车，我们___走路。",
+                "kk": "«Көлік жоқ, амалсыз жаяу жүреміз»: 没有车，我们___走路。",
+                "en": "“There is no bus, we have to walk”: 没有车，我们___走路。"
+              },
+              "explanation": {
+                "ru": "只好 — другого выхода нет.",
+                "kk": "只好 — басқа амал жоқ.",
+                "en": "只好: no other choice."
+              },
+              "kind": "gap",
+              "accepted": [
+                "只好",
+                "只能",
+                "不得不"
+              ]
+            },
+            {
+              "id": "post-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «почта».",
+                "kk": "Иероглифпен жазыңыз: «пошта».",
+                "en": "Write in Chinese characters: “post office”."
+              },
+              "explanation": {
+                "ru": "邮局 (yóujú) — почта.",
+                "kk": "邮局 (yóujú) — пошта.",
+                "en": "邮局 (yóujú) — post office."
+              },
+              "kind": "input",
+              "accepted": [
+                "邮局"
+              ]
+            },
+            {
+              "id": "post-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 Что сделал A?",
+                "kk": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 A не істеді?",
+                "en": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 What did A do?"
+              },
+              "explanation": {
+                "ru": "取出来两本书 — достал две книги.",
+                "kk": "取出来两本书 — екі кітап шығарып алды.",
+                "en": "取出来两本书: took out two books."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Достал две книги",
+                    "kk": "Екі кітапты шығарып алды",
+                    "en": "Took out two books"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Добавил две книги",
+                    "kk": "Екі кітап қосты",
+                    "en": "Added two books"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Купил новую коробку",
+                    "kk": "Жаңа қорап алды",
+                    "en": "Bought a new box"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-news",
+      "draft": {
+        "title": {
+          "ru": "Новости",
+          "kk": "Жаңалықтар",
+          "en": "The news"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: пересказать новость, назвать причину и последствия.",
+                "kk": "Мақсат: жаңалықты баяндау, себебі мен салдарын айту.",
+                "en": "Goal: retell a news item with its cause and consequences."
+              },
+              "hanzi": "发生了什么事？",
+              "pinyin": "Fāshēng le shénme shì?",
+              "translation": {
+                "ru": "Что случилось?",
+                "kk": "Не болды?",
+                "en": "What happened?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "消息",
+                  "pinyin": "xiāoxi",
+                  "translation": {
+                    "ru": "новость, известие",
+                    "kk": "хабар",
+                    "en": "news, message"
+                  }
+                },
+                {
+                  "hanzi": "广播",
+                  "pinyin": "guǎngbō",
+                  "translation": {
+                    "ru": "радио, вещание",
+                    "kk": "радио, хабар тарату",
+                    "en": "broadcast, radio"
+                  }
+                },
+                {
+                  "hanzi": "法律",
+                  "pinyin": "fǎlǜ",
+                  "translation": {
+                    "ru": "закон",
+                    "kk": "заң",
+                    "en": "law"
+                  }
+                },
+                {
+                  "hanzi": "社会",
+                  "pinyin": "shèhuì",
+                  "translation": {
+                    "ru": "общество",
+                    "kk": "қоғам",
+                    "en": "society"
+                  }
+                },
+                {
+                  "hanzi": "发生",
+                  "pinyin": "fāshēng",
+                  "translation": {
+                    "ru": "происходить",
+                    "kk": "болу, орын алу",
+                    "en": "to happen"
+                  }
+                },
+                {
+                  "hanzi": "调查",
+                  "pinyin": "diàochá",
+                  "translation": {
+                    "ru": "расследовать, обследование",
+                    "kk": "тексеру, зерттеу",
+                    "en": "to investigate, survey"
+                  }
+                },
+                {
+                  "hanzi": "研究",
+                  "pinyin": "yánjiū",
+                  "translation": {
+                    "ru": "исследовать, исследование",
+                    "kk": "зерттеу",
+                    "en": "to research, research"
+                  }
+                },
+                {
+                  "hanzi": "证明",
+                  "pinyin": "zhèngmíng",
+                  "translation": {
+                    "ru": "доказывать",
+                    "kk": "дәлелдеу",
+                    "en": "to prove"
+                  }
+                },
+                {
+                  "hanzi": "原因",
+                  "pinyin": "yuányīn",
+                  "translation": {
+                    "ru": "причина",
+                    "kk": "себеп",
+                    "en": "reason, cause"
+                  }
+                },
+                {
+                  "hanzi": "引起",
+                  "pinyin": "yǐnqǐ",
+                  "translation": {
+                    "ru": "вызывать (последствие)",
+                    "kk": "тудыру (салдар)",
+                    "en": "to give rise to"
+                  }
+                },
+                {
+                  "hanzi": "因此",
+                  "pinyin": "yīncǐ",
+                  "translation": {
+                    "ru": "поэтому",
+                    "kk": "сондықтан",
+                    "en": "therefore"
+                  }
+                },
+                {
+                  "hanzi": "受到",
+                  "pinyin": "shòudào",
+                  "translation": {
+                    "ru": "подвергнуться, получить",
+                    "kk": "…ға ұшырау, алу",
+                    "en": "to receive, to be subjected to"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "因此, 受到 и 引起",
+                "kk": "因此, 受到 және 引起",
+                "en": "因此, 受到 and 引起"
+              },
+              "text": {
+                "ru": "因此 — книжное «поэтому», стоит в начале второй части: 他迟到了，因此没听到通知. 受到 + действие или чувство — получить от других: 受到批评, 受到欢迎, 受到影响. 引起 + последствие: 引起大家的注意. 发生 обычно идёт без человека: 发生了一件事.",
+                "kk": "因此 — кітаби «сондықтан», екінші бөліктің басында тұрады: 他迟到了，因此没听到通知. 受到 + әрекет не сезім — басқалардан алу: 受到批评, 受到欢迎, 受到影响. 引起 + салдар: 引起大家的注意. 发生 әдетте адамсыз айтылады: 发生了一件事.",
+                "en": "因此 is a formal “therefore” at the start of the second part: 他迟到了，因此没听到通知. 受到 + action or feeling is to receive from others: 受到批评, 受到欢迎, 受到影响. 引起 + result: 引起大家的注意. 发生 usually has no person as subject: 发生了一件事."
+              },
+              "hanzi": "这本书为什么这么有名？　因为内容好，因此受到大家的欢迎。",
+              "pinyin": "Zhè běn shū wèishénme zhème yǒumíng?　Yīnwèi nèiróng hǎo, yīncǐ shòudào dàjiā de huānyíng.",
+              "translation": {
+                "ru": "Почему эта книга так известна?　Она хорошо написана, поэтому всем нравится.",
+                "kk": "Бұл кітап неге соншалықты белгілі?　Мазмұны жақсы, сондықтан бәріне ұнайды.",
+                "en": "Why is this book so well known?　The content is good, so everyone likes it."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你听广播了吗？昨天高速公路上发生了一件大事。\nB：什么消息？\nA：三辆车坏在路上，堵了四个小时。\nB：原因调查清楚了吗？\nA：清楚了。一个司机一边开车一边发短信，没看见前面的车。\nB：研究证明，开车时看手机很容易出事。\nA：是啊，因此法律规定，开车时不能用手机。\nB：那个司机肯定会受到批评吧？\nA：当然！这件事引起了全社会的关注。",
+              "pinyin": "A: Nǐ tīng guǎngbō le ma? Zuótiān gāosù gōnglù shang fāshēng le yí jiàn dà shì.\nB: Shénme xiāoxi?\nA: Sān liàng chē huài zài lù shang, dǔle sì ge xiǎoshí.\nB: Yuányīn diàochá qīngchu le ma?\nA: Qīngchu le. Yí ge sījī yìbiān kāi chē yìbiān fā duǎnxìn, méi kànjiàn qiánmiàn de chē.\nB: Yánjiū zhèngmíng, kāi chē shí kàn shǒujī hěn róngyì chū shì.\nA: Shì a, yīncǐ fǎlǜ guīdìng, kāi chē shí bù néng yòng shǒujī.\nB: Nàge sījī kěndìng huì shòudào pīpíng ba?\nA: Dāngrán! Zhè jiàn shì yǐnqǐ le quán shèhuì de guānzhù.",
+              "translation": {
+                "ru": "A: Слушал радио? Вчера на шоссе случилось серьёзное происшествие.\nB: Что за новость?\nA: Три разбитые машины стояли на дороге, пробка была четыре часа.\nB: Причину выяснили?\nA: Да. Водитель писал сообщение за рулём и не заметил машину впереди.\nB: Исследования доказывают: телефон за рулём легко приводит к аварии.\nA: Да, поэтому закон запрещает пользоваться телефоном за рулём.\nB: Этого водителя наверняка осудят?\nA: Конечно! Случай привлёк внимание всего общества.",
+                "kk": "A: Радио тыңдадың ба? Кеше тас жолда үлкен оқиға болды.\nB: Қандай хабар?\nA: Үш көлік жолда бұзылып қалып, төрт сағат кептеліс болды.\nB: Себебі анықталды ма?\nA: Анықталды. Бір жүргізуші рөлде отырып хабарлама жазып, алдыңғы көлікті көрмей қалған.\nB: Зерттеулер дәлелдегендей, рөлде телефонға қарау апатқа оңай апарады.\nA: Иә, сондықтан заң бойынша көлік жүргізгенде телефон қолдануға болмайды.\nB: Ол жүргізуші сөзсіз сынға ұшырайтын шығар?\nA: Әрине! Бұл оқиға бүкіл қоғамның назарын аударды.",
+                "en": "A: Did you hear the radio? Something serious happened on the motorway yesterday.\nB: What’s the news?\nA: Three damaged cars were stuck on the road and the jam lasted four hours.\nB: Has the cause been established?\nA: Yes. A driver was texting at the wheel and didn’t see the car in front.\nB: Research proves that looking at your phone while driving easily leads to accidents.\nA: Yes, so the law says you can’t use a phone while driving.\nB: That driver will surely be criticised?\nA: Of course! It has drawn the attention of the whole of society."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "news-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "法律 — закон; 社会 — общество; 原因 — причина; 消息 — новость, известие.",
+                "kk": "法律 — заң; 社会 — қоғам; 原因 — себеп; 消息 — хабар.",
+                "en": "法律 — law; 社会 — society; 原因 — reason, cause; 消息 — news, message."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "法律",
+                    "kk": "法律",
+                    "en": "法律"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "社会",
+                    "kk": "社会",
+                    "en": "社会"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "原因",
+                    "kk": "原因",
+                    "en": "原因"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "消息",
+                    "kk": "消息",
+                    "en": "消息"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "общество",
+                    "kk": "қоғам",
+                    "en": "society"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "причина",
+                    "kk": "себеп",
+                    "en": "reason, cause"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "новость, известие",
+                    "kk": "хабар",
+                    "en": "news, message"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "закон",
+                    "kk": "заң",
+                    "en": "law"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "news-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 这个节目___年轻人的欢迎。",
+                "kk": "Толықтырыңыз: 这个节目___年轻人的欢迎。",
+                "en": "Complete: 这个节目___年轻人的欢迎。"
+              },
+              "explanation": {
+                "ru": "受到欢迎 — пользоваться успехом.",
+                "kk": "受到欢迎 — жақсы қабылдану.",
+                "en": "受到欢迎: to be popular."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "受到",
+                    "kk": "受到",
+                    "en": "受到"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "发生",
+                    "kk": "发生",
+                    "en": "发生"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "证明",
+                    "kk": "证明",
+                    "en": "证明"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "news-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы расследуем причину этого случая».",
+                "kk": "«Біз бұл оқиғаның себебін тексеріп жатырмыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We are investigating the cause of this incident”."
+              },
+              "explanation": {
+                "ru": "正在 + глагол + дополнение.",
+                "kk": "正在 + етістік + толықтауыш.",
+                "en": "正在 + verb + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "原因",
+                    "kk": "原因",
+                    "en": "原因"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这件事的",
+                    "kk": "这件事的",
+                    "en": "这件事的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "调查",
+                    "kk": "调查",
+                    "en": "调查"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "news-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он заболел, поэтому не пришёл»: 他病了，___没来。",
+                "kk": "«Ол ауырып қалды, сондықтан келмеді»: 他病了，___没来。",
+                "en": "“He fell ill, therefore he didn’t come”: 他病了，___没来。"
+              },
+              "explanation": {
+                "ru": "因此 = 所以, но более книжное.",
+                "kk": "因此 = 所以, бірақ кітабилау.",
+                "en": "因此 = 所以, but more formal."
+              },
+              "kind": "gap",
+              "accepted": [
+                "因此",
+                "所以"
+              ]
+            },
+            {
+              "id": "news-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «происходить».",
+                "kk": "Иероглифпен жазыңыз: «болу, орын алу».",
+                "en": "Write in Chinese characters: “to happen”."
+              },
+              "explanation": {
+                "ru": "发生 (fāshēng) — происходить.",
+                "kk": "发生 (fāshēng) — болу, орын алу.",
+                "en": "发生 (fāshēng) — to happen."
+              },
+              "kind": "input",
+              "accepted": [
+                "发生"
+              ]
+            },
+            {
+              "id": "news-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 调查证明，很多学生睡得太晚，因此上课时总是很困。 Почему ученики сонные?",
+                "kk": "A: 调查证明，很多学生睡得太晚，因此上课时总是很困。 Оқушылардың ұйқысы неге келеді?",
+                "en": "A: 调查证明，很多学生睡得太晚，因此上课时总是很困。 Why are the students sleepy?"
+              },
+              "explanation": {
+                "ru": "睡得太晚 — слишком поздно ложатся.",
+                "kk": "睡得太晚 — тым кеш жатады.",
+                "en": "睡得太晚: they go to bed too late."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Уроки скучные",
+                    "kk": "Сабақ қызықсыз",
+                    "en": "Lessons are boring"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Поздно ложатся",
+                    "kk": "Кеш жатады",
+                    "en": "They go to bed late"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Рано встают",
+                    "kk": "Ерте тұрады",
+                    "en": "They get up early"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-safety",
+      "draft": {
+        "title": {
+          "ru": "Правила безопасности",
+          "kk": "Қауіпсіздік ережелері",
+          "en": "Safety rules"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить, что можно и чего нельзя, и предупредить о последствиях.",
+                "kk": "Мақсат: неге болатынын, неге болмайтынын түсіндіру және салдарын ескерту.",
+                "en": "Goal: explain what is and isn’t allowed and warn of the consequences."
+              },
+              "hanzi": "千万别打开车窗！",
+              "pinyin": "Qiānwàn bié dǎkāi chēchuāng!",
+              "translation": {
+                "ru": "Ни в коем случае не открывайте окно машины!",
+                "kk": "Көлік терезесін ешқашан ашпаңыздар!",
+                "en": "Whatever you do, don’t open the car window!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "允许",
+                  "pinyin": "yǔnxǔ",
+                  "translation": {
+                    "ru": "разрешать",
+                    "kk": "рұқсат ету",
+                    "en": "to allow"
+                  }
+                },
+                {
+                  "hanzi": "禁止",
+                  "pinyin": "jìnzhǐ",
+                  "translation": {
+                    "ru": "запрещать",
+                    "kk": "тыйым салу",
+                    "en": "to forbid"
+                  }
+                },
+                {
+                  "hanzi": "安全",
+                  "pinyin": "ānquán",
+                  "translation": {
+                    "ru": "безопасный, безопасность",
+                    "kk": "қауіпсіз, қауіпсіздік",
+                    "en": "safe, safety"
+                  }
+                },
+                {
+                  "hanzi": "危险",
+                  "pinyin": "wēixiǎn",
+                  "translation": {
+                    "ru": "опасный, опасность",
+                    "kk": "қауіпті, қауіп",
+                    "en": "dangerous, danger"
+                  }
+                },
+                {
+                  "hanzi": "得",
+                  "pinyin": "děi",
+                  "translation": {
+                    "ru": "нужно, приходится",
+                    "kk": "керек, тиіс",
+                    "en": "must, have to"
+                  }
+                },
+                {
+                  "hanzi": "拒绝",
+                  "pinyin": "jùjué",
+                  "translation": {
+                    "ru": "отказывать(ся)",
+                    "kk": "бас тарту",
+                    "en": "to refuse"
+                  }
+                },
+                {
+                  "hanzi": "保证",
+                  "pinyin": "bǎozhèng",
+                  "translation": {
+                    "ru": "гарантировать, обещать",
+                    "kk": "кепілдік беру, уәде беру",
+                    "en": "to guarantee, to promise"
+                  }
+                },
+                {
+                  "hanzi": "不管",
+                  "pinyin": "bùguǎn",
+                  "translation": {
+                    "ru": "неважно, какой бы ни",
+                    "kk": "қандай болса да",
+                    "en": "no matter"
+                  }
+                },
+                {
+                  "hanzi": "千万",
+                  "pinyin": "qiānwàn",
+                  "translation": {
+                    "ru": "ни в коем случае, обязательно",
+                    "kk": "ешқашан; міндетті түрде",
+                    "en": "be sure to, whatever you do"
+                  }
+                },
+                {
+                  "hanzi": "否则",
+                  "pinyin": "fǒuzé",
+                  "translation": {
+                    "ru": "иначе",
+                    "kk": "әйтпесе",
+                    "en": "otherwise"
+                  }
+                },
+                {
+                  "hanzi": "无论",
+                  "pinyin": "wúlùn",
+                  "translation": {
+                    "ru": "независимо от, что бы ни",
+                    "kk": "қандай болмасын",
+                    "en": "regardless of"
+                  }
+                },
+                {
+                  "hanzi": "指",
+                  "pinyin": "zhǐ",
+                  "translation": {
+                    "ru": "указывать, иметь в виду",
+                    "kk": "көрсету, меңзеу",
+                    "en": "to point at, to mean"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "无论 / 不管…都… и 否则",
+                "kk": "无论 / 不管…都… және 否则",
+                "en": "无论 / 不管…都… and 否则"
+              },
+              "text": {
+                "ru": "После 无论 и 不管 нужен вопрос или выбор, во второй части 都: 无论发生什么事，都别下车; 不管你去不去，我都去. 无论 книжнее. 否则 — «иначе»: 快走吧，否则来不及了. 千万 усиливает совет: 千万别忘了, 千万要小心. 得 в значении «нужно» читается děi: 我得走了; отрицание — 不用.",
+                "kk": "无论 мен 不管 сөздерінен кейін сұрақ не таңдау керек, екінші бөлікте 都: 无论发生什么事，都别下车; 不管你去不去，我都去. 无论 кітабилау. 否则 — «әйтпесе»: 快走吧，否则来不及了. 千万 кеңесті күшейтеді: 千万别忘了, 千万要小心. «Керек» мағынасындағы 得 děi деп оқылады: 我得走了; болымсызы — 不用.",
+                "en": "无论 and 不管 need a question or a choice, with 都 in the second part: 无论发生什么事，都别下车; 不管你去不去，我都去. 无论 is more formal. 否则 is “otherwise”: 快走吧，否则来不及了. 千万 strengthens advice: 千万别忘了, 千万要小心. 得 meaning “must” is read děi: 我得走了; the negative is 不用."
+              },
+              "hanzi": "我得带护照吗？　千万要带，否则上不了飞机。",
+              "pinyin": "Wǒ děi dài hùzhào ma?　Qiānwàn yào dài, fǒuzé shàng bu liǎo fēijī.",
+              "translation": {
+                "ru": "Мне нужно взять паспорт?　Обязательно, иначе не сядешь в самолёт.",
+                "kk": "Төлқұжат алуым керек пе?　Міндетті түрде, әйтпесе ұшаққа отыра алмайсың.",
+                "en": "Do I have to bring my passport?　Definitely, otherwise you can’t board."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：大家请注意！为了安全，无论发生什么事，都千万别打开车窗。\nB：为什么？天气这么热！\nA：因为这儿的熊很危险。\nB：能给它们吃的吗？\nA：禁止！不管它们多么可爱，都不允许。\nB：您指的是门口写的那些规定吗？\nA：对。大家得按照规定做，否则我只好拒绝开车。\nB：放心吧，我们保证不开窗！",
+              "pinyin": "A: Dàjiā qǐng zhùyì! Wèile ānquán, wúlùn fāshēng shénme shì, dōu qiānwàn bié dǎkāi chēchuāng.\nB: Wèishénme? Tiānqì zhème rè!\nA: Yīnwèi zhèr de xióng hěn wēixiǎn.\nB: Néng gěi tāmen chī de ma?\nA: Jìnzhǐ! Bùguǎn tāmen duōme kě’ài, dōu bù yǔnxǔ.\nB: Nín zhǐ de shì ménkǒu xiě de nàxiē guīdìng ma?\nA: Duì. Dàjiā děi ànzhào guīdìng zuò, fǒuzé wǒ zhǐhǎo jùjué kāi chē.\nB: Fàng xīn ba, wǒmen bǎozhèng bù kāi chuāng!",
+              "translation": {
+                "ru": "A: Внимание! Ради безопасности, что бы ни случилось, ни в коем случае не открывайте окна машины.\nB: Почему? Так жарко!\nA: Потому что здешние медведи опасны.\nB: Можно их покормить?\nA: Запрещено! Какими бы милыми они ни были, нельзя.\nB: Вы о правилах, которые написаны у входа?\nA: Да. Все должны их соблюдать, иначе мне придётся отказаться вести машину.\nB: Не волнуйтесь, обещаем не открывать!",
+                "kk": "A: Назар аударыңыздар! Қауіпсіздік үшін не болса да, көлік терезесін ешқашан ашпаңыздар.\nB: Неге? Күн сондай ыстық қой!\nA: Өйткені мұндағы аюлар қауіпті.\nB: Оларға тамақ беруге бола ма?\nA: Тыйым салынған! Қандай сүйкімді болса да, рұқсат жоқ.\nB: Кіреберісте жазылған ережелерді айтып тұрсыз ба?\nA: Иә. Бәрі ережені сақтауы керек, әйтпесе көлік жүргізуден бас тартуға мәжбүр боламын.\nB: Алаңдамаңыз, терезені ашпаймыз деп уәде береміз!",
+                "en": "A: Attention, everyone! For your safety, whatever happens, do not open the car windows.\nB: Why? It’s so hot!\nA: Because the bears here are dangerous.\nB: Can we feed them?\nA: It’s forbidden! No matter how cute they are, it isn’t allowed.\nB: Do you mean the rules written at the entrance?\nA: Yes. Everyone has to follow the rules, otherwise I’ll have to refuse to drive.\nB: Don’t worry, we promise not to open the windows!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "safety-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "允许 — разрешать; 禁止 — запрещать; 安全 — безопасный, безопасность; 拒绝 — отказывать(ся).",
+                "kk": "允许 — рұқсат ету; 禁止 — тыйым салу; 安全 — қауіпсіз, қауіпсіздік; 拒绝 — бас тарту.",
+                "en": "允许 — to allow; 禁止 — to forbid; 安全 — safe, safety; 拒绝 — to refuse."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "允许",
+                    "kk": "允许",
+                    "en": "允许"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "禁止",
+                    "kk": "禁止",
+                    "en": "禁止"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "安全",
+                    "kk": "安全",
+                    "en": "安全"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "拒绝",
+                    "kk": "拒绝",
+                    "en": "拒绝"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "запрещать",
+                    "kk": "тыйым салу",
+                    "en": "to forbid"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "безопасный, безопасность",
+                    "kk": "қауіпсіз, қауіпсіздік",
+                    "en": "safe, safety"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "отказывать(ся)",
+                    "kk": "бас тарту",
+                    "en": "to refuse"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "разрешать",
+                    "kk": "рұқсат ету",
+                    "en": "to allow"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "safety-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 无论天气好不好，他___去跑步。",
+                "kk": "Толықтырыңыз: 无论天气好不好，他___去跑步。",
+                "en": "Complete: 无论天气好不好，他___去跑步。"
+              },
+              "explanation": {
+                "ru": "无论…都… — в любом случае.",
+                "kk": "无论…都… — қандай жағдайда да.",
+                "en": "无论…都…: in any case."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "才",
+                    "kk": "才",
+                    "en": "才"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "都",
+                    "kk": "都",
+                    "en": "都"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "又",
+                    "kk": "又",
+                    "en": "又"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "safety-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ни в коем случае не забудь пароль».",
+                "kk": "«Құпиясөзді ешқашан ұмытпа» сөйлемін құрастырыңыз.",
+                "en": "Build “Whatever you do, don’t forget the password”."
+              },
+              "explanation": {
+                "ru": "千万别 + глагол.",
+                "kk": "千万别 + етістік.",
+                "en": "千万别 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "密码",
+                    "kk": "密码",
+                    "en": "密码"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "忘了",
+                    "kk": "忘了",
+                    "en": "忘了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "别",
+                    "kk": "别",
+                    "en": "别"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "千万",
+                    "kk": "千万",
+                    "en": "千万"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "safety-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Поторопись, иначе опоздаешь»: 快点儿，___会迟到。",
+                "kk": "«Тезірек, әйтпесе кешігесің»: 快点儿，___会迟到。",
+                "en": "“Hurry up, otherwise you’ll be late”: 快点儿，___会迟到。"
+              },
+              "explanation": {
+                "ru": "否则 — иначе.",
+                "kk": "否则 — әйтпесе.",
+                "en": "否则: otherwise."
+              },
+              "kind": "gap",
+              "accepted": [
+                "否则"
+              ]
+            },
+            {
+              "id": "safety-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «опасный, опасность».",
+                "kk": "Иероглифпен жазыңыз: «қауіпті, қауіп».",
+                "en": "Write in Chinese characters: “dangerous, danger”."
+              },
+              "explanation": {
+                "ru": "危险 (wēixiǎn) — опасный, опасность.",
+                "kk": "危险 (wēixiǎn) — қауіпті, қауіп.",
+                "en": "危险 (wēixiǎn) — dangerous, danger."
+              },
+              "kind": "input",
+              "accepted": [
+                "危险"
+              ]
+            },
+            {
+              "id": "safety-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 图书馆里禁止打电话，可是允许用电脑。 Что можно делать в библиотеке?",
+                "kk": "A: 图书馆里禁止打电话，可是允许用电脑。 Кітапханада не істеуге болады?",
+                "en": "A: 图书馆里禁止打电话，可是允许用电脑。 What is allowed in the library?"
+              },
+              "explanation": {
+                "ru": "允许用电脑 — разрешено пользоваться компьютером.",
+                "kk": "允许用电脑 — компьютер қолдануға рұқсат.",
+                "en": "允许用电脑: using a computer is allowed."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Говорить по телефону",
+                    "kk": "Телефонмен сөйлесу",
+                    "en": "Making calls"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Есть",
+                    "kk": "Тамақ ішу",
+                    "en": "Eating"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Работать на компьютере",
+                    "kk": "Компьютер қолдану",
+                    "en": "Using a computer"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-debate",
+      "draft": {
+        "title": {
+          "ru": "За и против",
+          "kk": "Жақтау және қарсы болу",
+          "en": "For and against"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: привести доводы, усилить их и согласиться частично.",
+                "kk": "Мақсат: дәлел келтіру, оны күшейту және ішінара келісу.",
+                "en": "Goal: give arguments, strengthen them and partly agree."
+              },
+              "hanzi": "关键是怎么用。",
+              "pinyin": "Guānjiàn shì zěnme yòng.",
+              "translation": {
+                "ru": "Главное — как этим пользоваться.",
+                "kk": "Ең бастысы — қалай қолдану.",
+                "en": "The key is how you use it."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "好处",
+                  "pinyin": "hǎochù",
+                  "translation": {
+                    "ru": "польза, выгода",
+                    "kk": "пайда",
+                    "en": "benefit"
+                  }
+                },
+                {
+                  "hanzi": "不仅",
+                  "pinyin": "bùjǐn",
+                  "translation": {
+                    "ru": "не только",
+                    "kk": "… ғана емес",
+                    "en": "not only"
+                  }
+                },
+                {
+                  "hanzi": "并且",
+                  "pinyin": "bìngqiě",
+                  "translation": {
+                    "ru": "и к тому же",
+                    "kk": "және де",
+                    "en": "and also"
+                  }
+                },
+                {
+                  "hanzi": "甚至",
+                  "pinyin": "shènzhì",
+                  "translation": {
+                    "ru": "даже, вплоть до",
+                    "kk": "тіпті",
+                    "en": "even"
+                  }
+                },
+                {
+                  "hanzi": "连",
+                  "pinyin": "lián",
+                  "translation": {
+                    "ru": "даже (连…都…)",
+                    "kk": "тіпті (连…都…)",
+                    "en": "even (连…都…)"
+                  }
+                },
+                {
+                  "hanzi": "即使",
+                  "pinyin": "jíshǐ",
+                  "translation": {
+                    "ru": "даже если",
+                    "kk": "…са да",
+                    "en": "even if"
+                  }
+                },
+                {
+                  "hanzi": "对于",
+                  "pinyin": "duìyú",
+                  "translation": {
+                    "ru": "что касается, для",
+                    "kk": "үшін, қатысты",
+                    "en": "as for, for"
+                  }
+                },
+                {
+                  "hanzi": "然而",
+                  "pinyin": "rán’ér",
+                  "translation": {
+                    "ru": "однако",
+                    "kk": "алайда",
+                    "en": "however"
+                  }
+                },
+                {
+                  "hanzi": "关键",
+                  "pinyin": "guānjiàn",
+                  "translation": {
+                    "ru": "ключевой момент",
+                    "kk": "шешуші нәрсе",
+                    "en": "key point"
+                  }
+                },
+                {
+                  "hanzi": "目的",
+                  "pinyin": "mùdì",
+                  "translation": {
+                    "ru": "цель",
+                    "kk": "мақсат",
+                    "en": "aim"
+                  }
+                },
+                {
+                  "hanzi": "积极",
+                  "pinyin": "jījí",
+                  "translation": {
+                    "ru": "активный, увлечённый",
+                    "kk": "белсенді",
+                    "en": "active, keen"
+                  }
+                },
+                {
+                  "hanzi": "举",
+                  "pinyin": "jǔ",
+                  "translation": {
+                    "ru": "поднимать; приводить (пример)",
+                    "kk": "көтеру; келтіру (мысал)",
+                    "en": "to raise; to give (an example)"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "不仅…并且…, 连…都…, 即使…也…",
+                "kk": "不仅…并且…, 连…都…, 即使…也…",
+                "en": "不仅…并且…, 连…都…, 即使…也…"
+              },
+              "text": {
+                "ru": "不仅 A，并且 B — не только A, но и B. 连 + самое неожиданное + 都: 他连作业都忘了 — забыл даже домашнее задание; перед 连 часто ставят 甚至. 即使 — предположение, «даже если», с 也: 即使下雨，我也去; а 尽管 — о том, что есть на самом деле. 对于 вводит, кого или чего касается мысль.",
+                "kk": "不仅 A，并且 B — A ғана емес, B да. 连 + ең күтпеген нәрсе + 都: 他连作业都忘了 — тіпті үй тапсырмасын да ұмытты; 连 алдында жиі 甚至 тұрады. 即使 — болжам, «…са да», 也 сөзімен: 即使下雨，我也去; ал 尽管 — шын бар нәрсе туралы. 对于 ойдың кімге не неге қатысты екенін енгізеді.",
+                "en": "不仅 A，并且 B: not only A but also B. 连 + the most surprising thing + 都: 他连作业都忘了, he even forgot his homework; 甚至 often comes before 连. 即使 is a supposition, “even if”, with 也: 即使下雨，我也去; 尽管 is about what is really so. 对于 introduces who or what the idea concerns."
+              },
+              "hanzi": "明天下雨你也去吗？　即使下雪，我也去。",
+              "pinyin": "Míngtiān xià yǔ nǐ yě qù ma?　Jíshǐ xià xuě, wǒ yě qù.",
+              "translation": {
+                "ru": "Ты пойдёшь, даже если завтра дождь?　Даже если снег пойдёт.",
+                "kk": "Ертең жаңбыр жауса да барасың ба?　Қар жауса да барамын.",
+                "en": "Will you go even if it rains tomorrow?　Even if it snows, I’ll go."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天的题目是：孩子应该有手机吗？\nB：我觉得有很多好处。手机不仅能联系爸爸妈妈，并且能帮助学习。\nA：然而很多孩子只玩游戏，甚至连作业都忘了做。\nB：关键是怎么用。即使没有手机，不想学习的人也不会学习。\nA：你能举个例子吗？\nB：我弟弟用手机学中文，目的很清楚，学得很积极。\nA：对于大一点儿的孩子，也许可以，可是小孩子不行。\nB：这一点我同意。",
+              "pinyin": "A: Jīntiān de tímù shì: háizi yīnggāi yǒu shǒujī ma?\nB: Wǒ juéde yǒu hěn duō hǎochù. Shǒujī bùjǐn néng liánxì bàba māma, bìngqiě néng bāngzhù xuéxí.\nA: Rán’ér hěn duō háizi zhǐ wán yóuxì, shènzhì lián zuòyè dōu wàng le zuò.\nB: Guānjiàn shì zěnme yòng. Jíshǐ méiyǒu shǒujī, bù xiǎng xuéxí de rén yě bú huì xuéxí.\nA: Nǐ néng jǔ ge lìzi ma?\nB: Wǒ dìdi yòng shǒujī xué Zhōngwén, mùdì hěn qīngchu, xué de hěn jījí.\nA: Duìyú dà yìdiǎnr de háizi, yěxǔ kěyǐ, kěshì xiǎo háizi bù xíng.\nB: Zhè yì diǎn wǒ tóngyì.",
+              "translation": {
+                "ru": "A: Сегодня тема: нужен ли детям телефон?\nB: По-моему, пользы много. Телефон не только помогает связаться с родителями, но и помогает в учёбе.\nA: Однако многие дети только играют и забывают даже об уроках.\nB: Главное — как им пользоваться. Даже без телефона тот, кто не хочет учиться, не будет.\nA: Можешь привести пример?\nB: Мой младший брат учит с телефоном китайский: цель ясная, занимается с увлечением.\nA: Для детей постарше, возможно, и да, а маленьким нельзя.\nB: С этим я согласен.",
+                "kk": "A: Бүгінгі тақырып: балаға телефон керек пе?\nB: Меніңше, пайдасы көп. Телефон ата-анамен хабарласуға ғана емес, оқуға да көмектеседі.\nA: Алайда көп бала тек ойын ойнайды, тіпті үй тапсырмасын да ұмытып кетеді.\nB: Ең бастысы — қалай қолдану. Телефон болмаса да, оқығысы келмейтін адам оқымайды.\nA: Мысал келтіре аласың ба?\nB: Інім телефонмен қытай тілін үйренеді: мақсаты айқын, белсенді оқиды.\nA: Ересектеу балаларға, мүмкін, болатын шығар, ал кішкентайларға болмайды.\nB: Бұл жағымен келісемін.",
+                "en": "A: Today’s topic: should children have mobile phones?\nB: I think there are many benefits. A phone not only lets them contact their parents, it also helps them study.\nA: However, many children just play games and even forget to do their homework.\nB: The key is how you use it. Even without a phone, someone who doesn’t want to study won’t.\nA: Can you give an example?\nB: My younger brother learns Chinese on his phone, his aim is clear and he’s very keen.\nA: For older children perhaps it’s fine, but not for little ones.\nB: On that point I agree."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "debate-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "好处 — польза, выгода; 目的 — цель; 关键 — ключевой момент; 积极 — активный, увлечённый.",
+                "kk": "好处 — пайда; 目的 — мақсат; 关键 — шешуші нәрсе; 积极 — белсенді.",
+                "en": "好处 — benefit; 目的 — aim; 关键 — key point; 积极 — active, keen."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "好处",
+                    "kk": "好处",
+                    "en": "好处"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "目的",
+                    "kk": "目的",
+                    "en": "目的"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "关键",
+                    "kk": "关键",
+                    "en": "关键"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "积极",
+                    "kk": "积极",
+                    "en": "积极"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "цель",
+                    "kk": "мақсат",
+                    "en": "aim"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ключевой момент",
+                    "kk": "шешуші нәрсе",
+                    "en": "key point"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "активный, увлечённый",
+                    "kk": "белсенді",
+                    "en": "active, keen"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "польза, выгода",
+                    "kk": "пайда",
+                    "en": "benefit"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "debate-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он даже своё имя не умеет написать»?",
+                "kk": "«Ол тіпті өз атын да жаза алмайды» қалай айтылады?",
+                "en": "How do you say “He can’t even write his own name”?"
+              },
+              "explanation": {
+                "ru": "连 + предмет + 都 + глагол.",
+                "kk": "连 + зат + 都 + етістік.",
+                "en": "连 + object + 都 + verb."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他连自己的名字都不会写。",
+                    "kk": "他连自己的名字都不会写。",
+                    "en": "他连自己的名字都不会写。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他都自己的名字连不会写。",
+                    "kk": "他都自己的名字连不会写。",
+                    "en": "他都自己的名字连不会写。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "连他不会写自己的名字都。",
+                    "kk": "连他不会写自己的名字都。",
+                    "en": "连他不会写自己的名字都。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "debate-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он даже не завтракал».",
+                "kk": "«Ол тіпті таңғы ас та ішпеді» сөйлемін құрастырыңыз.",
+                "en": "Build “He didn’t even have breakfast”."
+              },
+              "explanation": {
+                "ru": "连 + предмет + 都 + глагол.",
+                "kk": "连 + зат + 都 + етістік.",
+                "en": "连 + object + 都 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "没吃",
+                    "kk": "没吃",
+                    "en": "没吃"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "都",
+                    "kk": "都",
+                    "en": "都"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "早饭",
+                    "kk": "早饭",
+                    "en": "早饭"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "连",
+                    "kk": "连",
+                    "en": "连"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "debate-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Даже если устану, я продолжу»: 即使很累，我___继续。",
+                "kk": "«Шаршасам да, жалғастырамын»: 即使很累，我___继续。",
+                "en": "“Even if I’m tired, I’ll go on”: 即使很累，我___继续。"
+              },
+              "explanation": {
+                "ru": "即使…也… — даже если….",
+                "kk": "即使…也… — …са да.",
+                "en": "即使…也…: even if…."
+              },
+              "kind": "gap",
+              "accepted": [
+                "也"
+              ]
+            },
+            {
+              "id": "debate-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «однако».",
+                "kk": "Иероглифпен жазыңыз: «алайда».",
+                "en": "Write in Chinese characters: “however”."
+              },
+              "explanation": {
+                "ru": "然而 (rán’ér) — однако.",
+                "kk": "然而 (rán’ér) — алайда.",
+                "en": "然而 (rán’ér) — however."
+              },
+              "kind": "input",
+              "accepted": [
+                "然而"
+              ]
+            },
+            {
+              "id": "debate-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 В чём минус велосипеда?",
+                "kk": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 Велосипедтің кемшілігі не?",
+                "en": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 What is the drawback of cycling?"
+              },
+              "explanation": {
+                "ru": "下雨时不太方便 — в дождь не очень удобно.",
+                "kk": "下雨时不太方便 — жаңбырда онша ыңғайлы емес.",
+                "en": "下雨时不太方便: not very convenient in the rain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дорого",
+                    "kk": "Қымбат",
+                    "en": "It is expensive"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Неудобно в дождь",
+                    "kk": "Жаңбырда ыңғайсыз",
+                    "en": "Inconvenient in the rain"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вредно для здоровья",
+                    "kk": "Денсаулыққа зиян",
+                    "en": "Bad for your health"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-module8-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 4, модуль 8",
+          "kk": "Қорытынды тест: HSK 4, 8-модуль",
+          "en": "Final quiz: HSK 4, module 8"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 36–40 раздела HSK 4: связь, почта, новости, правила и споры. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 4.",
+                "kk": "Тестте HSK 4 бөлімінің 36–40 сабақтары бойынша 10 тапсырма бар: байланыс, пошта, жаңалықтар, ережелер және пікірталас. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 4 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 36–40 of the HSK 4 section: phones, the post office, news, rules and debate. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 4 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "internet-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не могу позвонить: телефон сломан»?",
+                "kk": "«Қоңырау шала алмаймын, телефон бұзылды» қалай айтылады?",
+                "en": "How do you say “I can’t make calls, the phone is broken”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 不了 + дополнение.",
+                "kk": "Етістік + 不了 + толықтауыш.",
+                "en": "Verb + 不了 + object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不了打电话，手机坏了。",
+                    "kk": "我不了打电话，手机坏了。",
+                    "en": "我不了打电话，手机坏了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我打不了电话，手机坏了。",
+                    "kk": "我打不了电话，手机坏了。",
+                    "en": "我打不了电话，手机坏了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我打电话不了，手机坏了。",
+                    "kk": "我打电话不了，手机坏了。",
+                    "en": "我打电话不了，手机坏了。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "internet-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Телефон снова зазвонил».",
+                "kk": "«Телефон тағы шырылдады» сөйлемін құрастырыңыз.",
+                "en": "Build “The phone rang again”."
+              },
+              "explanation": {
+                "ru": "又 стоит перед глаголом: уже случилось.",
+                "kk": "又 етістіктің алдында: болып қойды.",
+                "en": "又 goes before the verb: it already happened."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "响",
+                    "kk": "响",
+                    "en": "响"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "又",
+                    "kk": "又",
+                    "en": "又"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "手机",
+                    "kk": "手机",
+                    "en": "手机"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "post-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Автобуса нет, остаётся идти пешком»: 没有车，我们___走路。",
+                "kk": "«Көлік жоқ, амалсыз жаяу жүреміз»: 没有车，我们___走路。",
+                "en": "“There is no bus, we have to walk”: 没有车，我们___走路。"
+              },
+              "explanation": {
+                "ru": "只好 — другого выхода нет.",
+                "kk": "只好 — басқа амал жоқ.",
+                "en": "只好: no other choice."
+              },
+              "kind": "gap",
+              "accepted": [
+                "只好",
+                "只能",
+                "不得不"
+              ]
+            },
+            {
+              "id": "post-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 Что сделал A?",
+                "kk": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 A не істеді?",
+                "en": "A: 箱子太重了，我取出来两本书，现在正好十公斤。 What did A do?"
+              },
+              "explanation": {
+                "ru": "取出来两本书 — достал две книги.",
+                "kk": "取出来两本书 — екі кітап шығарып алды.",
+                "en": "取出来两本书: took out two books."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Достал две книги",
+                    "kk": "Екі кітапты шығарып алды",
+                    "en": "Took out two books"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Добавил две книги",
+                    "kk": "Екі кітап қосты",
+                    "en": "Added two books"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Купил новую коробку",
+                    "kk": "Жаңа қорап алды",
+                    "en": "Bought a new box"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "news-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "法律 — закон; 社会 — общество; 原因 — причина; 消息 — новость, известие.",
+                "kk": "法律 — заң; 社会 — қоғам; 原因 — себеп; 消息 — хабар.",
+                "en": "法律 — law; 社会 — society; 原因 — reason, cause; 消息 — news, message."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "法律",
+                    "kk": "法律",
+                    "en": "法律"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "社会",
+                    "kk": "社会",
+                    "en": "社会"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "原因",
+                    "kk": "原因",
+                    "en": "原因"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "消息",
+                    "kk": "消息",
+                    "en": "消息"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "общество",
+                    "kk": "қоғам",
+                    "en": "society"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "причина",
+                    "kk": "себеп",
+                    "en": "reason, cause"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "новость, известие",
+                    "kk": "хабар",
+                    "en": "news, message"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "закон",
+                    "kk": "заң",
+                    "en": "law"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "news-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 这个节目___年轻人的欢迎。",
+                "kk": "Толықтырыңыз: 这个节目___年轻人的欢迎。",
+                "en": "Complete: 这个节目___年轻人的欢迎。"
+              },
+              "explanation": {
+                "ru": "受到欢迎 — пользоваться успехом.",
+                "kk": "受到欢迎 — жақсы қабылдану.",
+                "en": "受到欢迎: to be popular."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "受到",
+                    "kk": "受到",
+                    "en": "受到"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "发生",
+                    "kk": "发生",
+                    "en": "发生"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "证明",
+                    "kk": "证明",
+                    "en": "证明"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "safety-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ни в коем случае не забудь пароль».",
+                "kk": "«Құпиясөзді ешқашан ұмытпа» сөйлемін құрастырыңыз.",
+                "en": "Build “Whatever you do, don’t forget the password”."
+              },
+              "explanation": {
+                "ru": "千万别 + глагол.",
+                "kk": "千万别 + етістік.",
+                "en": "千万别 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "密码",
+                    "kk": "密码",
+                    "en": "密码"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "忘了",
+                    "kk": "忘了",
+                    "en": "忘了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "别",
+                    "kk": "别",
+                    "en": "别"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "千万",
+                    "kk": "千万",
+                    "en": "千万"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "safety-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Поторопись, иначе опоздаешь»: 快点儿，___会迟到。",
+                "kk": "«Тезірек, әйтпесе кешігесің»: 快点儿，___会迟到。",
+                "en": "“Hurry up, otherwise you’ll be late”: 快点儿，___会迟到。"
+              },
+              "explanation": {
+                "ru": "否则 — иначе.",
+                "kk": "否则 — әйтпесе.",
+                "en": "否则: otherwise."
+              },
+              "kind": "gap",
+              "accepted": [
+                "否则"
+              ]
+            },
+            {
+              "id": "debate-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 В чём минус велосипеда?",
+                "kk": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 Велосипедтің кемшілігі не?",
+                "en": "A: 骑车不仅便宜，并且对身体有好处，然而下雨时不太方便。 What is the drawback of cycling?"
+              },
+              "explanation": {
+                "ru": "下雨时不太方便 — в дождь не очень удобно.",
+                "kk": "下雨时不太方便 — жаңбырда онша ыңғайлы емес.",
+                "en": "下雨时不太方便: not very convenient in the rain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дорого",
+                    "kk": "Қымбат",
+                    "en": "It is expensive"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Неудобно в дождь",
+                    "kk": "Жаңбырда ыңғайсыз",
+                    "en": "Inconvenient in the rain"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вредно для здоровья",
+                    "kk": "Денсаулыққа зиян",
+                    "en": "Bad for your health"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "debate-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «однако».",
+                "kk": "Иероглифпен жазыңыз: «алайда».",
+                "en": "Write in Chinese characters: “however”."
+              },
+              "explanation": {
+                "ru": "然而 (rán’ér) — однако.",
+                "kk": "然而 (rán’ér) — алайда.",
+                "en": "然而 (rán’ér) — however."
+              },
+              "kind": "input",
+              "accepted": [
+                "然而"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

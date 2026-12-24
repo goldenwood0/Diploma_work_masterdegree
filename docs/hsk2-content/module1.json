@@ -1,0 +1,2809 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk2-main",
+  "lessons": [
+    {
+      "slug": "hsk2-day",
+      "draft": {
+        "title": {
+          "ru": "Мой день",
+          "kk": "Менің күнім",
+          "en": "My day"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о своём дне и сказать, с какого и до какого часа вы заняты. Пригодится тема «Который час?» из HSK 1.",
+                "kk": "Мақсат: өз күніңіз туралы айту және қай сағаттан қай сағатқа дейін бос емес екеніңізді білдіру. HSK 1 деңгейіндегі «Сағат неше?» тақырыбы қажет болады.",
+                "en": "Goal: describe your day and say from when until when you are busy. The HSK 1 topic “What time is it?” will help."
+              },
+              "hanzi": "你每天几点起床？",
+              "pinyin": "Nǐ měi tiān jǐ diǎn qǐ chuáng?",
+              "translation": {
+                "ru": "Во сколько ты встаёшь каждый день?",
+                "kk": "Сен күн сайын сағат нешеде тұрасың?",
+                "en": "What time do you get up every day?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "起床",
+                  "pinyin": "qǐ chuáng",
+                  "translation": {
+                    "ru": "вставать с постели",
+                    "kk": "төсектен тұру",
+                    "en": "to get up"
+                  }
+                },
+                {
+                  "hanzi": "早上",
+                  "pinyin": "zǎoshang",
+                  "translation": {
+                    "ru": "утро, утром",
+                    "kk": "таң, таңертең",
+                    "en": "morning"
+                  }
+                },
+                {
+                  "hanzi": "晚上",
+                  "pinyin": "wǎnshang",
+                  "translation": {
+                    "ru": "вечер, вечером",
+                    "kk": "кеш, кешке",
+                    "en": "evening"
+                  }
+                },
+                {
+                  "hanzi": "每",
+                  "pinyin": "měi",
+                  "translation": {
+                    "ru": "каждый",
+                    "kk": "әр, сайын",
+                    "en": "every"
+                  }
+                },
+                {
+                  "hanzi": "从",
+                  "pinyin": "cóng",
+                  "translation": {
+                    "ru": "от, с",
+                    "kk": "-дан/-ден бастап",
+                    "en": "from"
+                  }
+                },
+                {
+                  "hanzi": "到",
+                  "pinyin": "dào",
+                  "translation": {
+                    "ru": "до; прибывать",
+                    "kk": "-ға/-ге дейін; жету",
+                    "en": "to, until; to arrive"
+                  }
+                },
+                {
+                  "hanzi": "上班",
+                  "pinyin": "shàng bān",
+                  "translation": {
+                    "ru": "идти на работу, быть на работе",
+                    "kk": "жұмысқа бару, жұмыста болу",
+                    "en": "to go to work, to be at work"
+                  }
+                },
+                {
+                  "hanzi": "小时",
+                  "pinyin": "xiǎoshí",
+                  "translation": {
+                    "ru": "час (длительность)",
+                    "kk": "сағат (ұзақтық)",
+                    "en": "hour (duration)"
+                  }
+                },
+                {
+                  "hanzi": "时间",
+                  "pinyin": "shíjiān",
+                  "translation": {
+                    "ru": "время",
+                    "kk": "уақыт",
+                    "en": "time"
+                  }
+                },
+                {
+                  "hanzi": "手表",
+                  "pinyin": "shǒubiǎo",
+                  "translation": {
+                    "ru": "наручные часы",
+                    "kk": "қол сағаты",
+                    "en": "wristwatch"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "从…到…, 点 и 小时",
+                "kk": "从…到…, 点 және 小时",
+                "en": "从…到…, 点 and 小时"
+              },
+              "text": {
+                "ru": "从 A 到 B — «от A до B»: 从九点到五点 — с девяти до пяти. Отрезок времени стоит перед глаголом. 点 называет время на часах: 八点 — восемь часов (ровно). 小时 называет длительность: 八个小时 — восемь часов (подряд); оно стоит после глагола. 每天 — каждый день.",
+                "kk": "从 A 到 B — «A-дан B-ға дейін»: 从九点到五点 — тоғыздан беске дейін. Бұл тіркес етістіктің алдында тұрады. 点 сағат тіліндегі уақытты айтады: 八点 — сағат сегіз. 小时 ұзақтықты айтады: 八个小时 — сегіз сағат бойы; ол етістіктен кейін тұрады. 每天 — күн сайын.",
+                "en": "从 A 到 B means “from A to B”: 从九点到五点 is from nine to five. It goes before the verb. 点 is clock time: 八点 is eight o’clock. 小时 is duration: 八个小时 is eight hours; it goes after the verb. 每天 means every day."
+              },
+              "hanzi": "我从九点到五点工作。　我每天工作八个小时。",
+              "pinyin": "Wǒ cóng jiǔ diǎn dào wǔ diǎn gōngzuò.　Wǒ měi tiān gōngzuò bā ge xiǎoshí.",
+              "translation": {
+                "ru": "Я работаю с девяти до пяти.　Я каждый день работаю восемь часов.",
+                "kk": "Мен тоғыздан беске дейін жұмыс істеймін.　Мен күн сайын сегіз сағат жұмыс істеймін.",
+                "en": "I work from nine to five.　I work eight hours every day."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你每天早上几点起床？\nB：我六点起床，八点去上班。\nA：你每天工作几个小时？\nB：从九点到下午五点，八个小时。\nA：晚上你做什么？\nB：晚上我有时间，我看书。",
+              "pinyin": "A: Nǐ měi tiān zǎoshang jǐ diǎn qǐ chuáng?\nB: Wǒ liù diǎn qǐ chuáng, bā diǎn qù shàng bān.\nA: Nǐ měi tiān gōngzuò jǐ ge xiǎoshí?\nB: Cóng jiǔ diǎn dào xiàwǔ wǔ diǎn, bā ge xiǎoshí.\nA: Wǎnshang nǐ zuò shénme?\nB: Wǎnshang wǒ yǒu shíjiān, wǒ kàn shū.",
+              "translation": {
+                "ru": "A: Во сколько ты встаёшь по утрам?\nB: Я встаю в шесть, в восемь иду на работу.\nA: Сколько часов в день ты работаешь?\nB: С девяти до пяти вечера, восемь часов.\nA: Что ты делаешь вечером?\nB: Вечером у меня есть время, я читаю.",
+                "kk": "A: Күн сайын таңертең сағат нешеде тұрасың?\nB: Алтыда тұрамын, сегізде жұмысқа барамын.\nA: Күніне неше сағат жұмыс істейсің?\nB: Тоғыздан кешкі беске дейін, сегіз сағат.\nA: Кешке не істейсің?\nB: Кешке уақытым бар, кітап оқимын.",
+                "en": "A: What time do you get up every morning?\nB: I get up at six and go to work at eight.\nA: How many hours a day do you work?\nB: From nine to five in the afternoon, eight hours.\nA: What do you do in the evening?\nB: In the evening I have time, so I read."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "day-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "起床 — вставать, 上班 — идти на работу, 时间 — время, 手表 — наручные часы.",
+                "kk": "起床 — төсектен тұру, 上班 — жұмысқа бару, 时间 — уақыт, 手表 — қол сағаты.",
+                "en": "起床 is to get up, 上班 is to go to work, 时间 is time, 手表 is a wristwatch."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "起床",
+                    "kk": "起床",
+                    "en": "起床"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "上班",
+                    "kk": "上班",
+                    "en": "上班"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "时间",
+                    "kk": "时间",
+                    "en": "时间"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "手表",
+                    "kk": "手表",
+                    "en": "手表"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "идти на работу",
+                    "kk": "жұмысқа бару",
+                    "en": "to go to work"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "время",
+                    "kk": "уақыт",
+                    "en": "time"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "наручные часы",
+                    "kk": "қол сағаты",
+                    "en": "wristwatch"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вставать с постели",
+                    "kk": "төсектен тұру",
+                    "en": "to get up"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hour-choice",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я каждый день сплю восемь часов»: 我每天睡八个___。",
+                "kk": "«Мен күн сайын сегіз сағат ұйықтаймын»: 我每天睡八个___。",
+                "en": "“I sleep eight hours every day”: 我每天睡八个___。"
+              },
+              "explanation": {
+                "ru": "Длительность — 小时: 八个小时. 点 называет время на часах.",
+                "kk": "Ұзақтық — 小时: 八个小时. 点 сағат тіліндегі уақытты айтады.",
+                "en": "Duration is 小时: 八个小时. 点 is for clock time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "dian",
+                  "text": {
+                    "ru": "点",
+                    "kk": "点",
+                    "en": "点"
+                  }
+                },
+                {
+                  "id": "xiaoshi",
+                  "text": {
+                    "ru": "小时",
+                    "kk": "小时",
+                    "en": "小时"
+                  }
+                },
+                {
+                  "id": "shihou",
+                  "text": {
+                    "ru": "时候",
+                    "kk": "时候",
+                    "en": "时候"
+                  }
+                }
+              ],
+              "correct": "xiaoshi"
+            },
+            {
+              "id": "from-to-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я работаю с девяти до пяти».",
+                "kk": "«Мен тоғыздан беске дейін жұмыс істеймін» сөйлемін құрастырыңыз.",
+                "en": "Build “I work from nine to five”."
+              },
+              "explanation": {
+                "ru": "从…到… стоит перед глаголом: 我 + 从九点到五点 + 工作.",
+                "kk": "从…到… етістіктің алдында тұрады: 我 + 从九点到五点 + 工作.",
+                "en": "从…到… goes before the verb: 我 + 从九点到五点 + 工作."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "工作",
+                    "kk": "工作",
+                    "en": "工作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "到五点",
+                    "kk": "到五点",
+                    "en": "到五点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "从九点",
+                    "kk": "从九点",
+                    "en": "从九点"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "every-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я каждый день встаю в шесть»: 我___天六点起床。",
+                "kk": "«Мен күн сайын алтыда тұрамын»: 我___天六点起床。",
+                "en": "“I get up at six every day”: 我___天六点起床。"
+              },
+              "explanation": {
+                "ru": "每天 (měi tiān) — каждый день.",
+                "kk": "每天 (měi tiān) — күн сайын.",
+                "en": "每天 (měi tiān) means every day."
+              },
+              "kind": "gap",
+              "accepted": [
+                "每"
+              ]
+            },
+            {
+              "id": "evening-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «вечер».",
+                "kk": "«Кеш» сөзін иероглифпен жазыңыз.",
+                "en": "Write “evening” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "晚上 (wǎnshang) — вечер; 早上 (zǎoshang) — утро.",
+                "kk": "晚上 (wǎnshang) — кеш; 早上 (zǎoshang) — таң.",
+                "en": "晚上 (wǎnshang) is evening; 早上 (zǎoshang) is morning."
+              },
+              "kind": "input",
+              "accepted": [
+                "晚上"
+              ]
+            },
+            {
+              "id": "day-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我从九点到下午五点上班。 Когда B заканчивает работу?",
+                "kk": "B: 我从九点到下午五点上班。 B жұмысын қашан аяқтайды?",
+                "en": "B: 我从九点到下午五点上班。 When does B finish work?"
+              },
+              "explanation": {
+                "ru": "到下午五点 — до пяти часов вечера.",
+                "kk": "到下午五点 — кешкі беске дейін.",
+                "en": "到下午五点 means until 5 p.m."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "nine",
+                  "text": {
+                    "ru": "В девять утра",
+                    "kk": "Таңғы тоғызда",
+                    "en": "At 9 a.m."
+                  }
+                },
+                {
+                  "id": "eight",
+                  "text": {
+                    "ru": "В восемь вечера",
+                    "kk": "Кешкі сегізде",
+                    "en": "At 8 p.m."
+                  }
+                },
+                {
+                  "id": "five",
+                  "text": {
+                    "ru": "В пять вечера",
+                    "kk": "Кешкі бесте",
+                    "en": "At 5 p.m."
+                  }
+                }
+              ],
+              "correct": "five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-sport",
+      "draft": {
+        "title": {
+          "ru": "Спорт",
+          "kk": "Спорт",
+          "en": "Sport"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, каким спортом вы занимаетесь и насколько хорошо, и позвать друга с собой.",
+                "kk": "Мақсат: қандай спортпен айналысатыныңызды және оны қаншалықты жақсы істейтініңізді айту, досыңызды бірге шақыру.",
+                "en": "Goal: say what sport you do and how well, and invite a friend to join."
+              },
+              "hanzi": "你跑得快吗？",
+              "pinyin": "Nǐ pǎo de kuài ma?",
+              "translation": {
+                "ru": "Ты быстро бегаешь?",
+                "kk": "Сен жылдам жүгіресің бе?",
+                "en": "Do you run fast?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "运动",
+                  "pinyin": "yùndòng",
+                  "translation": {
+                    "ru": "спорт, заниматься спортом",
+                    "kk": "спорт, спортпен айналысу",
+                    "en": "sport, to exercise"
+                  }
+                },
+                {
+                  "hanzi": "跑步",
+                  "pinyin": "pǎo bù",
+                  "translation": {
+                    "ru": "бегать",
+                    "kk": "жүгіру",
+                    "en": "to run, to jog"
+                  }
+                },
+                {
+                  "hanzi": "踢足球",
+                  "pinyin": "tī zúqiú",
+                  "translation": {
+                    "ru": "играть в футбол",
+                    "kk": "футбол ойнау",
+                    "en": "to play football"
+                  }
+                },
+                {
+                  "hanzi": "打篮球",
+                  "pinyin": "dǎ lánqiú",
+                  "translation": {
+                    "ru": "играть в баскетбол",
+                    "kk": "баскетбол ойнау",
+                    "en": "to play basketball"
+                  }
+                },
+                {
+                  "hanzi": "游泳",
+                  "pinyin": "yóu yǒng",
+                  "translation": {
+                    "ru": "плавать",
+                    "kk": "жүзу",
+                    "en": "to swim"
+                  }
+                },
+                {
+                  "hanzi": "得",
+                  "pinyin": "de",
+                  "translation": {
+                    "ru": "частица между глаголом и его оценкой",
+                    "kk": "етістік пен оның бағасын байланыстыратын көмекші сөз",
+                    "en": "particle linking a verb and how it is done"
+                  }
+                },
+                {
+                  "hanzi": "快",
+                  "pinyin": "kuài",
+                  "translation": {
+                    "ru": "быстрый, быстро",
+                    "kk": "жылдам, тез",
+                    "en": "fast"
+                  }
+                },
+                {
+                  "hanzi": "慢",
+                  "pinyin": "màn",
+                  "translation": {
+                    "ru": "медленный, медленно",
+                    "kk": "баяу",
+                    "en": "slow"
+                  }
+                },
+                {
+                  "hanzi": "一起",
+                  "pinyin": "yìqǐ",
+                  "translation": {
+                    "ru": "вместе",
+                    "kk": "бірге",
+                    "en": "together"
+                  }
+                },
+                {
+                  "hanzi": "非常",
+                  "pinyin": "fēicháng",
+                  "translation": {
+                    "ru": "очень, чрезвычайно",
+                    "kk": "өте, аса",
+                    "en": "very, extremely"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Как вы это делаете: глагол + 得",
+                "kk": "Мұны қалай істейсіз: етістік + 得",
+                "en": "How you do it: verb + 得"
+              },
+              "text": {
+                "ru": "Оценка действия ставится после глагола и 得: 他跑得很快 — он бегает быстро. Отрицание — перед оценкой: 我跑得不快. Если у глагола есть дополнение, глагол повторяют: 他踢足球踢得很好 — он хорошо играет в футбол. 一起 стоит перед глаголом: 我们一起去 — пойдём вместе.",
+                "kk": "Әрекеттің бағасы етістік пен 得 сөзінен кейін тұрады: 他跑得很快 — ол жылдам жүгіреді. Болымсыздық бағаның алдында тұрады: 我跑得不快. Етістіктің толықтауышы болса, етістік қайталанады: 他踢足球踢得很好 — ол футболды жақсы ойнайды. 一起 етістіктің алдында тұрады: 我们一起去 — бірге барайық.",
+                "en": "How well something is done comes after the verb and 得: 他跑得很快 means he runs fast. The negative goes before the description: 我跑得不快. If the verb has an object, repeat the verb: 他踢足球踢得很好 means he plays football well. 一起 goes before the verb: 我们一起去, let’s go together."
+              },
+              "hanzi": "他跑得快吗？　他跑得非常快。",
+              "pinyin": "Tā pǎo de kuài ma?　Tā pǎo de fēicháng kuài.",
+              "translation": {
+                "ru": "Он быстро бегает?　Он бегает очень быстро.",
+                "kk": "Ол жылдам жүгіре ме?　Ол өте жылдам жүгіреді.",
+                "en": "Does he run fast?　He runs extremely fast."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你喜欢什么运动？\nB：我喜欢打篮球和游泳。你呢？\nA：我喜欢跑步，我每天早上跑步。\nB：你跑得快吗？\nA：我跑得很慢。明天我们一起去跑步，好吗？\nB：好！",
+              "pinyin": "A: Nǐ xǐhuan shénme yùndòng?\nB: Wǒ xǐhuan dǎ lánqiú hé yóu yǒng. Nǐ ne?\nA: Wǒ xǐhuan pǎo bù, wǒ měi tiān zǎoshang pǎo bù.\nB: Nǐ pǎo de kuài ma?\nA: Wǒ pǎo de hěn màn. Míngtiān wǒmen yìqǐ qù pǎo bù, hǎo ma?\nB: Hǎo!",
+              "translation": {
+                "ru": "A: Какой спорт ты любишь?\nB: Я люблю баскетбол и плавание. А ты?\nA: Я люблю бегать, бегаю каждое утро.\nB: Ты быстро бегаешь?\nA: Я бегаю медленно. Пойдём завтра бегать вместе, хорошо?\nB: Хорошо!",
+                "kk": "A: Сен қандай спортты жақсы көресің?\nB: Мен баскетбол ойнауды және жүзуді жақсы көремін. Ал сен?\nA: Мен жүгіруді жақсы көремін, күн сайын таңертең жүгіремін.\nB: Сен жылдам жүгіресің бе?\nA: Мен баяу жүгіремін. Ертең бірге жүгірейік, жарай ма?\nB: Жарайды!",
+                "en": "A: What sport do you like?\nB: I like basketball and swimming. And you?\nA: I like running, I run every morning.\nB: Do you run fast?\nA: I run slowly. Shall we go running together tomorrow?\nB: OK!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "sport-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "В футбол бьют ногой — 踢, в баскетбол играют руками — 打.",
+                "kk": "Футболда допты аяқпен тебеді — 踢, баскетболда қолмен ойнайды — 打.",
+                "en": "Football is kicked, 踢; basketball is played with the hands, 打."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "跑步",
+                    "kk": "跑步",
+                    "en": "跑步"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "游泳",
+                    "kk": "游泳",
+                    "en": "游泳"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "踢足球",
+                    "kk": "踢足球",
+                    "en": "踢足球"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "打篮球",
+                    "kk": "打篮球",
+                    "en": "打篮球"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "плавать",
+                    "kk": "жүзу",
+                    "en": "to swim"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "играть в футбол",
+                    "kk": "футбол ойнау",
+                    "en": "to play football"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "играть в баскетбол",
+                    "kk": "баскетбол ойнау",
+                    "en": "to play basketball"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бегать",
+                    "kk": "жүгіру",
+                    "en": "to run"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "de-choice",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он бегает очень быстро»?",
+                "kk": "«Ол өте жылдам жүгіреді» қалай айтылады?",
+                "en": "How do you say “He runs extremely fast”?"
+              },
+              "explanation": {
+                "ru": "Порядок: глагол + 得 + оценка: 跑 + 得 + 非常快.",
+                "kk": "Реті: етістік + 得 + баға: 跑 + 得 + 非常快.",
+                "en": "The order is verb + 得 + description: 跑 + 得 + 非常快."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "他非常快得跑。",
+                    "kk": "他非常快得跑。",
+                    "en": "他非常快得跑。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "他跑非常得快。",
+                    "kk": "他跑非常得快。",
+                    "en": "他跑非常得快。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "他跑得非常快。",
+                    "kk": "他跑得非常快。",
+                    "en": "他跑得非常快。"
+                  }
+                }
+              ],
+              "correct": "c"
+            },
+            {
+              "id": "together-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы вместе идём плавать».",
+                "kk": "«Біз бірге жүзуге барамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We go swimming together”."
+              },
+              "explanation": {
+                "ru": "一起 стоит перед глаголом: 我们 + 一起 + 去游泳.",
+                "kk": "一起 етістіктің алдында тұрады: 我们 + 一起 + 去游泳.",
+                "en": "一起 goes before the verb: 我们 + 一起 + 去游泳."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "游泳",
+                    "kk": "游泳",
+                    "en": "游泳"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "去",
+                    "kk": "去",
+                    "en": "去"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "一起",
+                    "kk": "一起",
+                    "en": "一起"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "de-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он хорошо играет в футбол»: 他踢足球踢___很好。",
+                "kk": "«Ол футболды жақсы ойнайды»: 他踢足球踢___很好。",
+                "en": "“He plays football well”: 他踢足球踢___很好。"
+              },
+              "explanation": {
+                "ru": "После повторённого глагола ставится 得: 踢得很好.",
+                "kk": "Қайталанған етістіктен кейін 得 қойылады: 踢得很好.",
+                "en": "得 follows the repeated verb: 踢得很好."
+              },
+              "kind": "gap",
+              "accepted": [
+                "得"
+              ]
+            },
+            {
+              "id": "slow-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифом «медленно».",
+                "kk": "«Баяу» сөзін иероглифпен жазыңыз.",
+                "en": "Write “slow” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "慢 (màn) — медленно; 快 (kuài) — быстро.",
+                "kk": "慢 (màn) — баяу; 快 (kuài) — жылдам.",
+                "en": "慢 (màn) is slow; 快 (kuài) is fast."
+              },
+              "kind": "input",
+              "accepted": [
+                "慢"
+              ]
+            },
+            {
+              "id": "sport-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我喜欢游泳，我每天晚上去游泳。 Когда A плавает?",
+                "kk": "A: 我喜欢游泳，我每天晚上去游泳。 A қашан жүзеді?",
+                "en": "A: 我喜欢游泳，我每天晚上去游泳。 When does A swim?"
+              },
+              "explanation": {
+                "ru": "每天晚上 — каждый вечер.",
+                "kk": "每天晚上 — күн сайын кешке.",
+                "en": "每天晚上 means every evening."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "evening",
+                  "text": {
+                    "ru": "Каждый вечер",
+                    "kk": "Күн сайын кешке",
+                    "en": "Every evening"
+                  }
+                },
+                {
+                  "id": "morning",
+                  "text": {
+                    "ru": "Каждое утро",
+                    "kk": "Күн сайын таңертең",
+                    "en": "Every morning"
+                  }
+                },
+                {
+                  "id": "tomorrow",
+                  "text": {
+                    "ru": "Завтра",
+                    "kk": "Ертең",
+                    "en": "Tomorrow"
+                  }
+                }
+              ],
+              "correct": "evening"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-family",
+      "draft": {
+        "title": {
+          "ru": "Братья и сёстры",
+          "kk": "Аға-іні, апа-қарындас",
+          "en": "Brothers and sisters"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о братьях, сёстрах и супругах и сравнить людей по возрасту и росту.",
+                "kk": "Мақсат: аға-іні, апа-қарындас және жұбайлар туралы айту, адамдарды жасы мен бойы бойынша салыстыру.",
+                "en": "Goal: talk about siblings and spouses and compare people by age and height."
+              },
+              "hanzi": "你哥哥比你高吗？",
+              "pinyin": "Nǐ gēge bǐ nǐ gāo ma?",
+              "translation": {
+                "ru": "Твой старший брат выше тебя?",
+                "kk": "Ағаңның бойы сенен ұзын ба?",
+                "en": "Is your older brother taller than you?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "哥哥",
+                  "pinyin": "gēge",
+                  "translation": {
+                    "ru": "старший брат",
+                    "kk": "аға",
+                    "en": "older brother"
+                  }
+                },
+                {
+                  "hanzi": "姐姐",
+                  "pinyin": "jiějie",
+                  "translation": {
+                    "ru": "старшая сестра",
+                    "kk": "әпке",
+                    "en": "older sister"
+                  }
+                },
+                {
+                  "hanzi": "弟弟",
+                  "pinyin": "dìdi",
+                  "translation": {
+                    "ru": "младший брат",
+                    "kk": "іні",
+                    "en": "younger brother"
+                  }
+                },
+                {
+                  "hanzi": "妹妹",
+                  "pinyin": "mèimei",
+                  "translation": {
+                    "ru": "младшая сестра",
+                    "kk": "қарындас, сіңлі",
+                    "en": "younger sister"
+                  }
+                },
+                {
+                  "hanzi": "丈夫",
+                  "pinyin": "zhàngfu",
+                  "translation": {
+                    "ru": "муж",
+                    "kk": "күйеу",
+                    "en": "husband"
+                  }
+                },
+                {
+                  "hanzi": "妻子",
+                  "pinyin": "qīzi",
+                  "translation": {
+                    "ru": "жена",
+                    "kk": "әйел (жұбай)",
+                    "en": "wife"
+                  }
+                },
+                {
+                  "hanzi": "孩子",
+                  "pinyin": "háizi",
+                  "translation": {
+                    "ru": "ребёнок",
+                    "kk": "бала",
+                    "en": "child"
+                  }
+                },
+                {
+                  "hanzi": "男",
+                  "pinyin": "nán",
+                  "translation": {
+                    "ru": "мужской",
+                    "kk": "ер",
+                    "en": "male"
+                  }
+                },
+                {
+                  "hanzi": "女",
+                  "pinyin": "nǚ",
+                  "translation": {
+                    "ru": "женский",
+                    "kk": "әйел (жыныс)",
+                    "en": "female"
+                  }
+                },
+                {
+                  "hanzi": "比",
+                  "pinyin": "bǐ",
+                  "translation": {
+                    "ru": "по сравнению с, чем",
+                    "kk": "-дан/-ден, салыстырғанда",
+                    "en": "than, compared with"
+                  }
+                },
+                {
+                  "hanzi": "高",
+                  "pinyin": "gāo",
+                  "translation": {
+                    "ru": "высокий",
+                    "kk": "биік, бойы ұзын",
+                    "en": "tall, high"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Сравнение с 比",
+                "kk": "比 арқылы салыстыру",
+                "en": "Comparing with 比"
+              },
+              "text": {
+                "ru": "A 比 B + признак: 哥哥比我高 — брат выше меня. Слова 很 и 非常 в таком предложении не ставят. Разницу называют в конце: 哥哥比我大三岁 — брат старше меня на три года. «Не такой…, как» — A 没有 B + признак: 我没有哥哥高 — я не такой высокий, как брат. О людях: 男孩子 — мальчик, 女孩子 — девочка.",
+                "kk": "A 比 B + сын: 哥哥比我高 — ағамның бойы менен ұзын. Мұндай сөйлемде 很 мен 非常 қойылмайды. Айырма соңында айтылады: 哥哥比我大三岁 — ағам менен үш жас үлкен. «…дай емес» — A 没有 B + сын: 我没有哥哥高 — менің бойым ағамдай ұзын емес. Адамдар туралы: 男孩子 — ұл бала, 女孩子 — қыз бала.",
+                "en": "A 比 B + adjective: 哥哥比我高 means my brother is taller than me. Do not add 很 or 非常. The difference goes at the end: 哥哥比我大三岁, he is three years older than me. “Not as … as” is A 没有 B + adjective: 我没有哥哥高, I am not as tall as my brother. For people: 男孩子 is a boy, 女孩子 is a girl."
+              },
+              "hanzi": "我比妹妹大三岁。　妹妹没有我高。",
+              "pinyin": "Wǒ bǐ mèimei dà sān suì.　Mèimei méiyǒu wǒ gāo.",
+              "translation": {
+                "ru": "Я старше младшей сестры на три года.　Она не такая высокая, как я.",
+                "kk": "Мен қарындасымнан үш жас үлкенмін.　Оның бойы мендей ұзын емес.",
+                "en": "I am three years older than my younger sister.　She is not as tall as me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你家有几个孩子？\nB：三个。我有一个哥哥和一个妹妹。\nA：你哥哥比你大几岁？\nB：他比我大四岁。他很高，我没有他高。\nA：他有妻子吗？\nB：有，他妻子是老师。他们有一个女孩子。",
+              "pinyin": "A: Nǐ jiā yǒu jǐ ge háizi?\nB: Sān ge. Wǒ yǒu yí ge gēge hé yí ge mèimei.\nA: Nǐ gēge bǐ nǐ dà jǐ suì?\nB: Tā bǐ wǒ dà sì suì. Tā hěn gāo, wǒ méiyǒu tā gāo.\nA: Tā yǒu qīzi ma?\nB: Yǒu, tā qīzi shì lǎoshī. Tāmen yǒu yí ge nǚ háizi.",
+              "translation": {
+                "ru": "A: Сколько детей в вашей семье?\nB: Трое. У меня есть старший брат и младшая сестра.\nA: На сколько лет брат старше тебя?\nB: На четыре года. Он высокий, я не такой высокий, как он.\nA: У него есть жена?\nB: Да, его жена учительница. У них есть девочка.",
+                "kk": "A: Сендердің отбасыларыңда неше бала бар?\nB: Үшеу. Менің бір ағам және бір қарындасым бар.\nA: Ағаң сенен неше жас үлкен?\nB: Төрт жас үлкен. Оның бойы ұзын, менің бойым ондай ұзын емес.\nA: Оның әйелі бар ма?\nB: Бар, әйелі мұғалім. Олардың бір қызы бар.",
+                "en": "A: How many children are there in your family?\nB: Three. I have an older brother and a younger sister.\nA: How many years older than you is your brother?\nB: Four years. He is tall, I am not as tall as him.\nA: Does he have a wife?\nB: Yes, his wife is a teacher. They have a little girl."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "siblings-match",
+              "topic": "family",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "В китайском, как и в казахском, старшие и младшие называются разными словами.",
+                "kk": "Қытай тілінде де, қазақ тіліндегідей, үлкені мен кішісі бөлек сөздермен аталады.",
+                "en": "Chinese uses different words for older and younger siblings."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "哥哥",
+                    "kk": "哥哥",
+                    "en": "哥哥"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "姐姐",
+                    "kk": "姐姐",
+                    "en": "姐姐"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "弟弟",
+                    "kk": "弟弟",
+                    "en": "弟弟"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "妹妹",
+                    "kk": "妹妹",
+                    "en": "妹妹"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "старшая сестра",
+                    "kk": "әпке",
+                    "en": "older sister"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "младший брат",
+                    "kk": "іні",
+                    "en": "younger brother"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "младшая сестра",
+                    "kk": "қарындас, сіңлі",
+                    "en": "younger sister"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "старший брат",
+                    "kk": "аға",
+                    "en": "older brother"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "bi-choice",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Младший брат выше меня»?",
+                "kk": "«Інімнің бойы менен ұзын» қалай айтылады?",
+                "en": "How do you say “My younger brother is taller than me”?"
+              },
+              "explanation": {
+                "ru": "A 比 B + признак, без 很: 弟弟比我高.",
+                "kk": "A 比 B + сын, 很 қойылмайды: 弟弟比我高.",
+                "en": "A 比 B + adjective, without 很: 弟弟比我高."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "弟弟比我高。",
+                    "kk": "弟弟比我高。",
+                    "en": "弟弟比我高。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "弟弟比我很高。",
+                    "kk": "弟弟比我很高。",
+                    "en": "弟弟比我很高。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "弟弟高比我。",
+                    "kk": "弟弟高比我。",
+                    "en": "弟弟高比我。"
+                  }
+                }
+              ],
+              "correct": "a"
+            },
+            {
+              "id": "older-order",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я старше младшей сестры на три года».",
+                "kk": "«Мен қарындасымнан үш жас үлкенмін» сөйлемін құрастырыңыз.",
+                "en": "Build “I am three years older than my younger sister”."
+              },
+              "explanation": {
+                "ru": "Разница стоит в конце: 我比妹妹大 + 三岁.",
+                "kk": "Айырма соңында тұрады: 我比妹妹大 + 三岁.",
+                "en": "The difference goes at the end: 我比妹妹大 + 三岁."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "三岁",
+                    "kk": "三岁",
+                    "en": "三岁"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "大",
+                    "kk": "大",
+                    "en": "大"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "妹妹",
+                    "kk": "妹妹",
+                    "en": "妹妹"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "比",
+                    "kk": "比",
+                    "en": "比"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "bi-gap",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Старшая сестра выше меня»: 姐姐___我高。",
+                "kk": "«Әпкемнің бойы менен ұзын»: 姐姐___我高。",
+                "en": "“My older sister is taller than me”: 姐姐___我高。"
+              },
+              "explanation": {
+                "ru": "Сравнение строится с 比: 姐姐比我高.",
+                "kk": "Салыстыру 比 арқылы жасалады: 姐姐比我高.",
+                "en": "Comparison uses 比: 姐姐比我高."
+              },
+              "kind": "gap",
+              "accepted": [
+                "比"
+              ]
+            },
+            {
+              "id": "husband-input",
+              "topic": "family",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «муж».",
+                "kk": "«Күйеу» (жұбай) сөзін иероглифпен жазыңыз.",
+                "en": "Write “husband” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "丈夫 (zhàngfu) — муж; 妻子 (qīzi) — жена.",
+                "kk": "丈夫 (zhàngfu) — күйеу; 妻子 (qīzi) — әйел.",
+                "en": "丈夫 (zhàngfu) is husband; 妻子 (qīzi) is wife."
+              },
+              "kind": "input",
+              "accepted": [
+                "丈夫"
+              ]
+            },
+            {
+              "id": "age-reading",
+              "topic": "family",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我二十岁，我哥哥比我大四岁。 Сколько лет брату?",
+                "kk": "B: 我二十岁，我哥哥比我大四岁。 Ағасы неше жаста?",
+                "en": "B: 我二十岁，我哥哥比我大四岁。 How old is the brother?"
+              },
+              "explanation": {
+                "ru": "比我大四岁 — старше меня на четыре года: 20 + 4 = 24.",
+                "kk": "比我大四岁 — менен төрт жас үлкен: 20 + 4 = 24.",
+                "en": "比我大四岁 means four years older than me: 20 + 4 = 24."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "16",
+                  "text": {
+                    "ru": "16",
+                    "kk": "16",
+                    "en": "16"
+                  }
+                },
+                {
+                  "id": "24",
+                  "text": {
+                    "ru": "24",
+                    "kk": "24",
+                    "en": "24"
+                  }
+                },
+                {
+                  "id": "20",
+                  "text": {
+                    "ru": "20",
+                    "kk": "20",
+                    "en": "20"
+                  }
+                }
+              ],
+              "correct": "24"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-health",
+      "draft": {
+        "title": {
+          "ru": "Я заболел",
+          "kk": "Мен ауырып қалдым",
+          "en": "I am ill"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, что вы заболели, объяснить причину и дать простой совет.",
+                "kk": "Мақсат: ауырып қалғаныңызды айту, себебін түсіндіру және қарапайым кеңес беру.",
+                "en": "Goal: say that you are ill, explain why something happened and give simple advice."
+              },
+              "hanzi": "你为什么没来？",
+              "pinyin": "Nǐ wèi shénme méi lái?",
+              "translation": {
+                "ru": "Почему ты не пришёл?",
+                "kk": "Сен неге келмедің?",
+                "en": "Why didn’t you come?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "身体",
+                  "pinyin": "shēntǐ",
+                  "translation": {
+                    "ru": "тело, здоровье",
+                    "kk": "дене, денсаулық",
+                    "en": "body, health"
+                  }
+                },
+                {
+                  "hanzi": "生病",
+                  "pinyin": "shēng bìng",
+                  "translation": {
+                    "ru": "заболеть",
+                    "kk": "ауырып қалу",
+                    "en": "to fall ill"
+                  }
+                },
+                {
+                  "hanzi": "眼睛",
+                  "pinyin": "yǎnjing",
+                  "translation": {
+                    "ru": "глаза",
+                    "kk": "көз",
+                    "en": "eyes"
+                  }
+                },
+                {
+                  "hanzi": "药",
+                  "pinyin": "yào",
+                  "translation": {
+                    "ru": "лекарство",
+                    "kk": "дәрі",
+                    "en": "medicine"
+                  }
+                },
+                {
+                  "hanzi": "累",
+                  "pinyin": "lèi",
+                  "translation": {
+                    "ru": "усталый, устать",
+                    "kk": "шаршаған, шаршау",
+                    "en": "tired"
+                  }
+                },
+                {
+                  "hanzi": "休息",
+                  "pinyin": "xiūxi",
+                  "translation": {
+                    "ru": "отдыхать",
+                    "kk": "демалу",
+                    "en": "to rest"
+                  }
+                },
+                {
+                  "hanzi": "因为",
+                  "pinyin": "yīnwèi",
+                  "translation": {
+                    "ru": "потому что, так как",
+                    "kk": "өйткені, себебі",
+                    "en": "because"
+                  }
+                },
+                {
+                  "hanzi": "所以",
+                  "pinyin": "suǒyǐ",
+                  "translation": {
+                    "ru": "поэтому",
+                    "kk": "сондықтан",
+                    "en": "so, therefore"
+                  }
+                },
+                {
+                  "hanzi": "为什么",
+                  "pinyin": "wèi shénme",
+                  "translation": {
+                    "ru": "почему",
+                    "kk": "неге, не үшін",
+                    "en": "why"
+                  }
+                },
+                {
+                  "hanzi": "要",
+                  "pinyin": "yào",
+                  "translation": {
+                    "ru": "нужно; хотеть",
+                    "kk": "керек; қалау",
+                    "en": "need to; to want"
+                  }
+                },
+                {
+                  "hanzi": "已经",
+                  "pinyin": "yǐjīng",
+                  "translation": {
+                    "ru": "уже",
+                    "kk": "қазірдің өзінде",
+                    "en": "already"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Причина и следствие: 因为…所以…",
+                "kk": "Себеп пен салдар: 因为…所以…",
+                "en": "Cause and effect: 因为…所以…"
+              },
+              "text": {
+                "ru": "因为 вводит причину, 所以 — следствие: 因为我生病了，所以没来 — я заболел, поэтому не пришёл. Обычно ставят оба слова. 为什么 стоит перед глаголом или 不/没: 你为什么没来？ 已经…了 — «уже»: 我已经吃药了 — я уже принял лекарство. 要 + глагол — «нужно»: 你要休息.",
+                "kk": "因为 себепті, 所以 салдарды білдіреді: 因为我生病了，所以没来 — ауырып қалдым, сондықтан келмедім. Әдетте екі сөз де қойылады. 为什么 етістіктің немесе 不/没 сөзінің алдында тұрады: 你为什么没来？ 已经…了 — әрекет болып қойған: 我已经吃药了 — мен дәріні ішіп қойдым. 要 + етістік — «керек»: 你要休息.",
+                "en": "因为 gives the cause and 所以 the result: 因为我生病了，所以没来, I was ill, so I didn’t come. Both words are normally used. 为什么 goes before the verb or 不/没: 你为什么没来？ 已经…了 means already: 我已经吃药了, I have already taken medicine. 要 + verb means need to: 你要休息."
+              },
+              "hanzi": "你为什么不去跑步？　因为我很累，所以不去。",
+              "pinyin": "Nǐ wèi shénme bú qù pǎo bù?　Yīnwèi wǒ hěn lèi, suǒyǐ bú qù.",
+              "translation": {
+                "ru": "Почему ты не идёшь бегать?　Я устал, поэтому не иду.",
+                "kk": "Неге жүгіруге бармайсың?　Шаршадым, сондықтан бармаймын.",
+                "en": "Why aren’t you going running?　I am tired, so I’m not going."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你昨天为什么没来上班？\nB：因为我生病了，所以在家休息。\nA：现在身体怎么样？\nB：我吃了药，已经好了。\nA：你工作太累了，要多休息。\nB：谢谢你！",
+              "pinyin": "A: Nǐ zuótiān wèi shénme méi lái shàng bān?\nB: Yīnwèi wǒ shēng bìng le, suǒyǐ zài jiā xiūxi.\nA: Xiànzài shēntǐ zěnmeyàng?\nB: Wǒ chīle yào, yǐjīng hǎo le.\nA: Nǐ gōngzuò tài lèi le, yào duō xiūxi.\nB: Xièxie nǐ!",
+              "translation": {
+                "ru": "A: Почему ты вчера не пришёл на работу?\nB: Я заболел, поэтому отдыхал дома.\nA: Как сейчас здоровье?\nB: Я принял лекарство, уже всё хорошо.\nA: Ты очень устаёшь на работе, нужно больше отдыхать.\nB: Спасибо тебе!",
+                "kk": "A: Кеше неге жұмысқа келмедің?\nB: Ауырып қалдым, сондықтан үйде демалдым.\nA: Қазір денсаулығың қалай?\nB: Дәрі іштім, жазылып кеттім.\nA: Жұмыста қатты шаршайсың, көбірек демалу керек.\nB: Рақмет саған!",
+                "en": "A: Why didn’t you come to work yesterday?\nB: I fell ill, so I rested at home.\nA: How are you feeling now?\nB: I took some medicine and I’m already better.\nA: You get too tired at work, you need to rest more.\nB: Thank you!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "health-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "身体 — тело и здоровье, 眼睛 — глаза, 药 — лекарство, 累 — усталый.",
+                "kk": "身体 — дене мен денсаулық, 眼睛 — көз, 药 — дәрі, 累 — шаршаған.",
+                "en": "身体 is body and health, 眼睛 is eyes, 药 is medicine, 累 is tired."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "身体",
+                    "kk": "身体",
+                    "en": "身体"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "眼睛",
+                    "kk": "眼睛",
+                    "en": "眼睛"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "药",
+                    "kk": "药",
+                    "en": "药"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "累",
+                    "kk": "累",
+                    "en": "累"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "глаза",
+                    "kk": "көз",
+                    "en": "eyes"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лекарство",
+                    "kk": "дәрі",
+                    "en": "medicine"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "усталый",
+                    "kk": "шаршаған",
+                    "en": "tired"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "тело, здоровье",
+                    "kk": "дене, денсаулық",
+                    "en": "body, health"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "why-choice",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "你为什么不去？ Выберите ответ.",
+                "kk": "你为什么不去？ Жауапты таңдаңыз.",
+                "en": "你为什么不去？ Choose the answer."
+              },
+              "explanation": {
+                "ru": "На 为什么 отвечают причиной с 因为.",
+                "kk": "为什么 сұрағына 因为 арқылы себеп айтып жауап береді.",
+                "en": "Answer 为什么 with a reason introduced by 因为."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "所以我很累。",
+                    "kk": "所以我很累。",
+                    "en": "所以我很累。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "因为我很累。",
+                    "kk": "因为我很累。",
+                    "en": "因为我很累。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "已经我很累。",
+                    "kk": "已经我很累。",
+                    "en": "已经我很累。"
+                  }
+                }
+              ],
+              "correct": "b"
+            },
+            {
+              "id": "because-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Так как он заболел, он не пришёл».",
+                "kk": "«Ол ауырып қалғандықтан, келмеді» сөйлемін құрастырыңыз.",
+                "en": "Build “Because he fell ill, he didn’t come”."
+              },
+              "explanation": {
+                "ru": "Сначала причина с 因为, затем следствие с 所以.",
+                "kk": "Алдымен 因为 арқылы себеп, содан кейін 所以 арқылы салдар айтылады.",
+                "en": "First the cause with 因为, then the result with 所以."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "他没来",
+                    "kk": "他没来",
+                    "en": "他没来"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "所以",
+                    "kk": "所以",
+                    "en": "所以"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "他生病了",
+                    "kk": "他生病了",
+                    "en": "他生病了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "因为",
+                    "kk": "因为",
+                    "en": "因为"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "already-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я уже принял лекарство»: 我___吃药了。",
+                "kk": "«Мен дәріні ішіп қойдым»: 我___吃药了。",
+                "en": "“I have already taken medicine”: 我___吃药了。"
+              },
+              "explanation": {
+                "ru": "已经…了 — действие уже произошло.",
+                "kk": "已经…了 — әрекет болып қойған.",
+                "en": "已经…了 shows that something has already happened."
+              },
+              "kind": "gap",
+              "accepted": [
+                "已经"
+              ]
+            },
+            {
+              "id": "rest-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «отдыхать».",
+                "kk": "«Демалу» сөзін иероглифпен жазыңыз.",
+                "en": "Write “to rest” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "休息 (xiūxi) — отдыхать: 你要多休息.",
+                "kk": "休息 (xiūxi) — демалу: 你要多休息.",
+                "en": "休息 (xiūxi) is to rest: 你要多休息."
+              },
+              "kind": "input",
+              "accepted": [
+                "休息"
+              ]
+            },
+            {
+              "id": "ill-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 昨天我生病了，所以在家休息。 Где B был вчера?",
+                "kk": "B: 昨天我生病了，所以在家休息。 B кеше қайда болды?",
+                "en": "B: 昨天我生病了，所以在家休息。 Where was B yesterday?"
+              },
+              "explanation": {
+                "ru": "在家休息 — отдыхал дома.",
+                "kk": "在家休息 — үйде демалды.",
+                "en": "在家休息 means rested at home."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "hospital",
+                  "text": {
+                    "ru": "В больнице",
+                    "kk": "Ауруханада",
+                    "en": "At the hospital"
+                  }
+                },
+                {
+                  "id": "work",
+                  "text": {
+                    "ru": "На работе",
+                    "kk": "Жұмыста",
+                    "en": "At work"
+                  }
+                },
+                {
+                  "id": "home",
+                  "text": {
+                    "ru": "Дома",
+                    "kk": "Үйде",
+                    "en": "At home"
+                  }
+                }
+              ],
+              "correct": "home"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-travel",
+      "draft": {
+        "title": {
+          "ru": "Едем в поездку",
+          "kk": "Саяхатқа шығамыз",
+          "en": "Going on a trip"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о планах на поездку и сказать, далеко ли находится место и как туда добраться.",
+                "kk": "Мақсат: сапар жоспары туралы айту, орынның алыс-жақынын және оған қалай жетуге болатынын білдіру.",
+                "en": "Goal: talk about travel plans and say how far a place is and how to get there."
+              },
+              "hanzi": "火车站离你家远吗？",
+              "pinyin": "Huǒchēzhàn lí nǐ jiā yuǎn ma?",
+              "translation": {
+                "ru": "Вокзал далеко от твоего дома?",
+                "kk": "Вокзал үйіңнен алыс па?",
+                "en": "Is the railway station far from your home?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "旅游",
+                  "pinyin": "lǚyóu",
+                  "translation": {
+                    "ru": "путешествовать",
+                    "kk": "саяхаттау",
+                    "en": "to travel"
+                  }
+                },
+                {
+                  "hanzi": "机场",
+                  "pinyin": "jīchǎng",
+                  "translation": {
+                    "ru": "аэропорт",
+                    "kk": "әуежай",
+                    "en": "airport"
+                  }
+                },
+                {
+                  "hanzi": "火车站",
+                  "pinyin": "huǒchēzhàn",
+                  "translation": {
+                    "ru": "железнодорожный вокзал",
+                    "kk": "теміржол вокзалы",
+                    "en": "railway station"
+                  }
+                },
+                {
+                  "hanzi": "公共汽车",
+                  "pinyin": "gōnggòng qìchē",
+                  "translation": {
+                    "ru": "автобус",
+                    "kk": "автобус",
+                    "en": "bus"
+                  }
+                },
+                {
+                  "hanzi": "票",
+                  "pinyin": "piào",
+                  "translation": {
+                    "ru": "билет",
+                    "kk": "билет",
+                    "en": "ticket"
+                  }
+                },
+                {
+                  "hanzi": "路",
+                  "pinyin": "lù",
+                  "translation": {
+                    "ru": "дорога",
+                    "kk": "жол",
+                    "en": "road"
+                  }
+                },
+                {
+                  "hanzi": "离",
+                  "pinyin": "lí",
+                  "translation": {
+                    "ru": "от (о расстоянии)",
+                    "kk": "-дан/-ден (қашықтық туралы)",
+                    "en": "from (distance)"
+                  }
+                },
+                {
+                  "hanzi": "远",
+                  "pinyin": "yuǎn",
+                  "translation": {
+                    "ru": "далёкий, далеко",
+                    "kk": "алыс",
+                    "en": "far"
+                  }
+                },
+                {
+                  "hanzi": "近",
+                  "pinyin": "jìn",
+                  "translation": {
+                    "ru": "близкий, близко",
+                    "kk": "жақын",
+                    "en": "near"
+                  }
+                },
+                {
+                  "hanzi": "走",
+                  "pinyin": "zǒu",
+                  "translation": {
+                    "ru": "идти пешком; уходить",
+                    "kk": "жаяу жүру; кету",
+                    "en": "to walk; to leave"
+                  }
+                },
+                {
+                  "hanzi": "准备",
+                  "pinyin": "zhǔnbèi",
+                  "translation": {
+                    "ru": "готовиться, собираться",
+                    "kk": "дайындалу, ниеттену",
+                    "en": "to prepare, to plan"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Расстояние: A 离 B 远/近",
+                "kk": "Қашықтық: A 离 B 远/近",
+                "en": "Distance: A 离 B 远/近"
+              },
+              "text": {
+                "ru": "A 离 B + 远/近: 机场离我家很远 — аэропорт далеко от моего дома. 离 говорит о расстоянии, 从 — о начале пути: 从我家到机场. Как добраться: 走路 — пешком, 坐公共汽车 — на автобусе. Время в пути называют с 要: 走路要十分钟 — пешком десять минут. 准备 + глагол — «собираюсь»: 我准备去旅游.",
+                "kk": "A 离 B + 远/近: 机场离我家很远 — әуежай үйімнен алыс. 离 қашықтықты, 从 жолдың басын білдіреді: 从我家到机场. Қалай жетуге болады: 走路 — жаяу, 坐公共汽车 — автобуспен. Жолға кететін уақыт 要 арқылы айтылады: 走路要十分钟 — жаяу он минут. 准备 + етістік — ниет: 我准备去旅游 — саяхатқа шықпақпын.",
+                "en": "A 离 B + 远/近: 机场离我家很远, the airport is far from my home. 离 is about distance, 从 is about the starting point: 从我家到机场. Getting there: 走路 is on foot, 坐公共汽车 is by bus. Travel time takes 要: 走路要十分钟, ten minutes on foot. 准备 + verb means to plan to: 我准备去旅游."
+              },
+              "hanzi": "学校离这儿远吗？　不远，坐公共汽车要十分钟。",
+              "pinyin": "Xuéxiào lí zhèr yuǎn ma?　Bù yuǎn, zuò gōnggòng qìchē yào shí fēnzhōng.",
+              "translation": {
+                "ru": "Школа далеко отсюда?　Недалеко, на автобусе десять минут.",
+                "kk": "Мектеп осы жерден алыс па?　Алыс емес, автобуспен он минут.",
+                "en": "Is the school far from here?　No, it takes ten minutes by bus."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我准备去北京旅游。\nB：你怎么去？坐飞机吗？\nA：不，机场离我家太远了。我坐火车去。\nB：火车站离你家近吗？\nA：很近，走路要十分钟。票我已经买了。\nB：太好了！",
+              "pinyin": "A: Wǒ zhǔnbèi qù Běijīng lǚyóu.\nB: Nǐ zěnme qù? Zuò fēijī ma?\nA: Bù, jīchǎng lí wǒ jiā tài yuǎn le. Wǒ zuò huǒchē qù.\nB: Huǒchēzhàn lí nǐ jiā jìn ma?\nA: Hěn jìn, zǒu lù yào shí fēnzhōng. Piào wǒ yǐjīng mǎi le.\nB: Tài hǎo le!",
+              "translation": {
+                "ru": "A: Я собираюсь поехать в Пекин.\nB: Как поедешь? На самолёте?\nA: Нет, аэропорт слишком далеко от моего дома. Я поеду на поезде.\nB: Вокзал близко от твоего дома?\nA: Очень близко, пешком десять минут. Билет я уже купил.\nB: Отлично!",
+                "kk": "A: Мен Бейжіңге саяхатқа бармақпын.\nB: Қалай барасың? Ұшақпен бе?\nA: Жоқ, әуежай үйімнен тым алыс. Пойызбен барамын.\nB: Вокзал үйіңе жақын ба?\nA: Өте жақын, жаяу он минут. Билетті сатып алып қойдым.\nB: Тамаша!",
+                "en": "A: I’m planning a trip to Beijing.\nB: How will you get there? By plane?\nA: No, the airport is too far from my home. I’ll go by train.\nB: Is the railway station near your home?\nA: Very near, ten minutes on foot. I’ve already bought the ticket.\nB: Great!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "travel-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "机场 — аэропорт, 火车站 — вокзал, 公共汽车 — автобус, 票 — билет.",
+                "kk": "机场 — әуежай, 火车站 — вокзал, 公共汽车 — автобус, 票 — билет.",
+                "en": "机场 is airport, 火车站 is railway station, 公共汽车 is bus, 票 is ticket."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "机场",
+                    "kk": "机场",
+                    "en": "机场"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "火车站",
+                    "kk": "火车站",
+                    "en": "火车站"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "公共汽车",
+                    "kk": "公共汽车",
+                    "en": "公共汽车"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "票",
+                    "kk": "票",
+                    "en": "票"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вокзал",
+                    "kk": "вокзал",
+                    "en": "railway station"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "автобус",
+                    "kk": "автобус",
+                    "en": "bus"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "билет",
+                    "kk": "билет",
+                    "en": "ticket"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "аэропорт",
+                    "kk": "әуежай",
+                    "en": "airport"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "far-choice",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Какое слово противоположно 远?",
+                "kk": "远 сөзіне қарама-қарсы сөз қайсы?",
+                "en": "Which word is the opposite of 远?"
+              },
+              "explanation": {
+                "ru": "远 — далеко, 近 — близко.",
+                "kk": "远 — алыс, 近 — жақын.",
+                "en": "远 is far, 近 is near."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "jin",
+                  "text": {
+                    "ru": "近",
+                    "kk": "近",
+                    "en": "近"
+                  }
+                },
+                {
+                  "id": "man",
+                  "text": {
+                    "ru": "慢",
+                    "kk": "慢",
+                    "en": "慢"
+                  }
+                },
+                {
+                  "id": "gao",
+                  "text": {
+                    "ru": "高",
+                    "kk": "高",
+                    "en": "高"
+                  }
+                }
+              ],
+              "correct": "jin"
+            },
+            {
+              "id": "plan-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я собираюсь лететь в Пекин на самолёте».",
+                "kk": "«Мен Бейжіңге ұшақпен бармақпын» сөйлемін құрастырыңыз.",
+                "en": "Build “I plan to go to Beijing by plane”."
+              },
+              "explanation": {
+                "ru": "Способ передвижения стоит перед 去: 坐飞机 + 去北京.",
+                "kk": "Көлік түрі 去 сөзінің алдында тұрады: 坐飞机 + 去北京.",
+                "en": "The means of transport goes before 去: 坐飞机 + 去北京."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "北京",
+                    "kk": "北京",
+                    "en": "北京"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "去",
+                    "kk": "去",
+                    "en": "去"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "坐飞机",
+                    "kk": "坐飞机",
+                    "en": "坐飞机"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "准备",
+                    "kk": "准备",
+                    "en": "准备"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "distance-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Аэропорт далеко от моего дома»: 机场___我家很远。",
+                "kk": "«Әуежай үйімнен алыс»: 机场___我家很远。",
+                "en": "“The airport is far from my home”: 机场___我家很远。"
+              },
+              "explanation": {
+                "ru": "О расстоянии между местами — 离: 机场离我家很远.",
+                "kk": "Екі орынның арақашықтығы — 离: 机场离我家很远.",
+                "en": "Use 离 for the distance between places: 机场离我家很远."
+              },
+              "kind": "gap",
+              "accepted": [
+                "离"
+              ]
+            },
+            {
+              "id": "travel-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «путешествовать».",
+                "kk": "«Саяхаттау» сөзін иероглифпен жазыңыз.",
+                "en": "Write “to travel” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "旅游 (lǚyóu) — путешествовать: 去北京旅游.",
+                "kk": "旅游 (lǚyóu) — саяхаттау: 去北京旅游.",
+                "en": "旅游 (lǚyóu) is to travel: 去北京旅游."
+              },
+              "kind": "input",
+              "accepted": [
+                "旅游"
+              ]
+            },
+            {
+              "id": "station-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 火车站离我家很近，我走路去。 Как A добирается до вокзала?",
+                "kk": "A: 火车站离我家很近，我走路去。 A вокзалға қалай барады?",
+                "en": "A: 火车站离我家很近，我走路去。 How does A get to the station?"
+              },
+              "explanation": {
+                "ru": "走路去 — идти пешком.",
+                "kk": "走路去 — жаяу бару.",
+                "en": "走路去 means to go on foot."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "bus",
+                  "text": {
+                    "ru": "На автобусе",
+                    "kk": "Автобуспен",
+                    "en": "By bus"
+                  }
+                },
+                {
+                  "id": "walk",
+                  "text": {
+                    "ru": "Пешком",
+                    "kk": "Жаяу",
+                    "en": "On foot"
+                  }
+                },
+                {
+                  "id": "taxi",
+                  "text": {
+                    "ru": "На такси",
+                    "kk": "Таксимен",
+                    "en": "By taxi"
+                  }
+                }
+              ],
+              "correct": "walk"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-module1-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 2, модуль 1",
+          "kk": "Қорытынды тест: HSK 2, 1-модуль",
+          "en": "Final quiz: HSK 2, module 1"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 1–5 раздела HSK 2: распорядок дня, спорт, семья, здоровье и поездки. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 2.",
+                "kk": "Тестте HSK 2 бөлімінің 1–5 сабақтары бойынша 10 тапсырма бар: күн тәртібі, спорт, отбасы, денсаулық және сапар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 2 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 1–5 of the HSK 2 section: daily routine, sport, family, health and travel. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 2 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hour-choice",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я каждый день сплю восемь часов»: 我每天睡八个___。",
+                "kk": "«Мен күн сайын сегіз сағат ұйықтаймын»: 我每天睡八个___。",
+                "en": "“I sleep eight hours every day”: 我每天睡八个___。"
+              },
+              "explanation": {
+                "ru": "Длительность — 小时: 八个小时. 点 называет время на часах.",
+                "kk": "Ұзақтық — 小时: 八个小时. 点 сағат тіліндегі уақытты айтады.",
+                "en": "Duration is 小时: 八个小时. 点 is for clock time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "dian",
+                  "text": {
+                    "ru": "点",
+                    "kk": "点",
+                    "en": "点"
+                  }
+                },
+                {
+                  "id": "xiaoshi",
+                  "text": {
+                    "ru": "小时",
+                    "kk": "小时",
+                    "en": "小时"
+                  }
+                },
+                {
+                  "id": "shihou",
+                  "text": {
+                    "ru": "时候",
+                    "kk": "时候",
+                    "en": "时候"
+                  }
+                }
+              ],
+              "correct": "xiaoshi"
+            },
+            {
+              "id": "from-to-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я работаю с девяти до пяти».",
+                "kk": "«Мен тоғыздан беске дейін жұмыс істеймін» сөйлемін құрастырыңыз.",
+                "en": "Build “I work from nine to five”."
+              },
+              "explanation": {
+                "ru": "从…到… стоит перед глаголом: 我 + 从九点到五点 + 工作.",
+                "kk": "从…到… етістіктің алдында тұрады: 我 + 从九点到五点 + 工作.",
+                "en": "从…到… goes before the verb: 我 + 从九点到五点 + 工作."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "工作",
+                    "kk": "工作",
+                    "en": "工作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "到五点",
+                    "kk": "到五点",
+                    "en": "到五点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "从九点",
+                    "kk": "从九点",
+                    "en": "从九点"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "sport-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "В футбол бьют ногой — 踢, в баскетбол играют руками — 打.",
+                "kk": "Футболда допты аяқпен тебеді — 踢, баскетболда қолмен ойнайды — 打.",
+                "en": "Football is kicked, 踢; basketball is played with the hands, 打."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "跑步",
+                    "kk": "跑步",
+                    "en": "跑步"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "游泳",
+                    "kk": "游泳",
+                    "en": "游泳"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "踢足球",
+                    "kk": "踢足球",
+                    "en": "踢足球"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "打篮球",
+                    "kk": "打篮球",
+                    "en": "打篮球"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "плавать",
+                    "kk": "жүзу",
+                    "en": "to swim"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "играть в футбол",
+                    "kk": "футбол ойнау",
+                    "en": "to play football"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "играть в баскетбол",
+                    "kk": "баскетбол ойнау",
+                    "en": "to play basketball"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бегать",
+                    "kk": "жүгіру",
+                    "en": "to run"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "de-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он хорошо играет в футбол»: 他踢足球踢___很好。",
+                "kk": "«Ол футболды жақсы ойнайды»: 他踢足球踢___很好。",
+                "en": "“He plays football well”: 他踢足球踢___很好。"
+              },
+              "explanation": {
+                "ru": "После повторённого глагола ставится 得: 踢得很好.",
+                "kk": "Қайталанған етістіктен кейін 得 қойылады: 踢得很好.",
+                "en": "得 follows the repeated verb: 踢得很好."
+              },
+              "kind": "gap",
+              "accepted": [
+                "得"
+              ]
+            },
+            {
+              "id": "bi-choice",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Младший брат выше меня»?",
+                "kk": "«Інімнің бойы менен ұзын» қалай айтылады?",
+                "en": "How do you say “My younger brother is taller than me”?"
+              },
+              "explanation": {
+                "ru": "A 比 B + признак, без 很: 弟弟比我高.",
+                "kk": "A 比 B + сын, 很 қойылмайды: 弟弟比我高.",
+                "en": "A 比 B + adjective, without 很: 弟弟比我高."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "弟弟比我高。",
+                    "kk": "弟弟比我高。",
+                    "en": "弟弟比我高。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "弟弟比我很高。",
+                    "kk": "弟弟比我很高。",
+                    "en": "弟弟比我很高。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "弟弟高比我。",
+                    "kk": "弟弟高比我。",
+                    "en": "弟弟高比我。"
+                  }
+                }
+              ],
+              "correct": "a"
+            },
+            {
+              "id": "age-reading",
+              "topic": "family",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我二十岁，我哥哥比我大四岁。 Сколько лет брату?",
+                "kk": "B: 我二十岁，我哥哥比我大四岁。 Ағасы неше жаста?",
+                "en": "B: 我二十岁，我哥哥比我大四岁。 How old is the brother?"
+              },
+              "explanation": {
+                "ru": "比我大四岁 — старше меня на четыре года: 20 + 4 = 24.",
+                "kk": "比我大四岁 — менен төрт жас үлкен: 20 + 4 = 24.",
+                "en": "比我大四岁 means four years older than me: 20 + 4 = 24."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "16",
+                  "text": {
+                    "ru": "16",
+                    "kk": "16",
+                    "en": "16"
+                  }
+                },
+                {
+                  "id": "24",
+                  "text": {
+                    "ru": "24",
+                    "kk": "24",
+                    "en": "24"
+                  }
+                },
+                {
+                  "id": "20",
+                  "text": {
+                    "ru": "20",
+                    "kk": "20",
+                    "en": "20"
+                  }
+                }
+              ],
+              "correct": "24"
+            },
+            {
+              "id": "because-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Так как он заболел, он не пришёл».",
+                "kk": "«Ол ауырып қалғандықтан, келмеді» сөйлемін құрастырыңыз.",
+                "en": "Build “Because he fell ill, he didn’t come”."
+              },
+              "explanation": {
+                "ru": "Сначала причина с 因为, затем следствие с 所以.",
+                "kk": "Алдымен 因为 арқылы себеп, содан кейін 所以 арқылы салдар айтылады.",
+                "en": "First the cause with 因为, then the result with 所以."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "他没来",
+                    "kk": "他没来",
+                    "en": "他没来"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "所以",
+                    "kk": "所以",
+                    "en": "所以"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "他生病了",
+                    "kk": "他生病了",
+                    "en": "他生病了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "因为",
+                    "kk": "因为",
+                    "en": "因为"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "already-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я уже принял лекарство»: 我___吃药了。",
+                "kk": "«Мен дәріні ішіп қойдым»: 我___吃药了。",
+                "en": "“I have already taken medicine”: 我___吃药了。"
+              },
+              "explanation": {
+                "ru": "已经…了 — действие уже произошло.",
+                "kk": "已经…了 — әрекет болып қойған.",
+                "en": "已经…了 shows that something has already happened."
+              },
+              "kind": "gap",
+              "accepted": [
+                "已经"
+              ]
+            },
+            {
+              "id": "distance-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Аэропорт далеко от моего дома»: 机场___我家很远。",
+                "kk": "«Әуежай үйімнен алыс»: 机场___我家很远。",
+                "en": "“The airport is far from my home”: 机场___我家很远。"
+              },
+              "explanation": {
+                "ru": "О расстоянии между местами — 离: 机场离我家很远.",
+                "kk": "Екі орынның арақашықтығы — 离: 机场离我家很远.",
+                "en": "Use 离 for the distance between places: 机场离我家很远."
+              },
+              "kind": "gap",
+              "accepted": [
+                "离"
+              ]
+            },
+            {
+              "id": "station-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 火车站离我家很近，我走路去。 Как A добирается до вокзала?",
+                "kk": "A: 火车站离我家很近，我走路去。 A вокзалға қалай барады?",
+                "en": "A: 火车站离我家很近，我走路去。 How does A get to the station?"
+              },
+              "explanation": {
+                "ru": "走路去 — идти пешком.",
+                "kk": "走路去 — жаяу бару.",
+                "en": "走路去 means to go on foot."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "bus",
+                  "text": {
+                    "ru": "На автобусе",
+                    "kk": "Автобуспен",
+                    "en": "By bus"
+                  }
+                },
+                {
+                  "id": "walk",
+                  "text": {
+                    "ru": "Пешком",
+                    "kk": "Жаяу",
+                    "en": "On foot"
+                  }
+                },
+                {
+                  "id": "taxi",
+                  "text": {
+                    "ru": "На такси",
+                    "kk": "Таксимен",
+                    "en": "By taxi"
+                  }
+                }
+              ],
+              "correct": "walk"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

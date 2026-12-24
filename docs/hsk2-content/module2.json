@@ -1,0 +1,2861 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk2-main",
+  "lessons": [
+    {
+      "slug": "hsk2-clothes",
+      "draft": {
+        "title": {
+          "ru": "Покупаем одежду",
+          "kk": "Киім сатып аламыз",
+          "en": "Buying clothes"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить цену, назвать цвет и попросить дешевле. Понадобятся числа и 多少钱 из HSK 1.",
+                "kk": "Мақсат: бағасын сұрау, түсін айту және арзандатуды өтіну. HSK 1 деңгейіндегі сандар мен 多少钱 қажет болады.",
+                "en": "Goal: ask the price, name a colour and ask for a lower price. You need the numbers and 多少钱 from HSK 1."
+              },
+              "hanzi": "这件衣服怎么卖？",
+              "pinyin": "Zhè jiàn yīfu zěnme mài?",
+              "translation": {
+                "ru": "Почём эта вещь?",
+                "kk": "Мына киім қанша тұрады?",
+                "en": "How much is this piece of clothing?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "百",
+                  "pinyin": "bǎi",
+                  "translation": {
+                    "ru": "сто",
+                    "kk": "жүз",
+                    "en": "hundred"
+                  }
+                },
+                {
+                  "hanzi": "千",
+                  "pinyin": "qiān",
+                  "translation": {
+                    "ru": "тысяча",
+                    "kk": "мың",
+                    "en": "thousand"
+                  }
+                },
+                {
+                  "hanzi": "贵",
+                  "pinyin": "guì",
+                  "translation": {
+                    "ru": "дорогой (о цене)",
+                    "kk": "қымбат",
+                    "en": "expensive"
+                  }
+                },
+                {
+                  "hanzi": "便宜",
+                  "pinyin": "piányi",
+                  "translation": {
+                    "ru": "дешёвый",
+                    "kk": "арзан",
+                    "en": "cheap"
+                  }
+                },
+                {
+                  "hanzi": "卖",
+                  "pinyin": "mài",
+                  "translation": {
+                    "ru": "продавать",
+                    "kk": "сату",
+                    "en": "to sell"
+                  }
+                },
+                {
+                  "hanzi": "件",
+                  "pinyin": "jiàn",
+                  "translation": {
+                    "ru": "счётное слово для одежды и дел",
+                    "kk": "киім мен іске арналған есептік сөз",
+                    "en": "measure word for clothes and matters"
+                  }
+                },
+                {
+                  "hanzi": "颜色",
+                  "pinyin": "yánsè",
+                  "translation": {
+                    "ru": "цвет",
+                    "kk": "түс",
+                    "en": "colour"
+                  }
+                },
+                {
+                  "hanzi": "红",
+                  "pinyin": "hóng",
+                  "translation": {
+                    "ru": "красный",
+                    "kk": "қызыл",
+                    "en": "red"
+                  }
+                },
+                {
+                  "hanzi": "黑",
+                  "pinyin": "hēi",
+                  "translation": {
+                    "ru": "чёрный",
+                    "kk": "қара",
+                    "en": "black"
+                  }
+                },
+                {
+                  "hanzi": "白",
+                  "pinyin": "bái",
+                  "translation": {
+                    "ru": "белый",
+                    "kk": "ақ",
+                    "en": "white"
+                  }
+                },
+                {
+                  "hanzi": "穿",
+                  "pinyin": "chuān",
+                  "translation": {
+                    "ru": "надевать, носить",
+                    "kk": "кию",
+                    "en": "to wear, to put on"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "件 и цвет + 的",
+                "kk": "件 және түс + 的",
+                "en": "件 and colour + 的"
+              },
+              "text": {
+                "ru": "Одежду считают словом 件: 一件衣服, 这件衣服. Если понятно, о чём речь, предмет можно не называть: 红的 — красный (тот, что красный). Сотни: 二百 — 200, 三百 — 300. Не путайте тоны: 买 mǎi — покупать, 卖 mài — продавать.",
+                "kk": "Киімді 件 сөзімен санайды: 一件衣服, 这件衣服. Не туралы айтылғаны түсінікті болса, затты атамауға болады: 红的 — қызылы. Жүздіктер: 二百 — 200, 三百 — 300. Тондарды шатастырмаңыз: 买 mǎi — сатып алу, 卖 mài — сату.",
+                "en": "Clothes are counted with 件: 一件衣服, 这件衣服. When the item is clear, leave it out: 红的 is the red one. Hundreds: 二百 is 200, 三百 is 300. Mind the tones: 买 mǎi is to buy, 卖 mài is to sell."
+              },
+              "hanzi": "你想买什么颜色的？　我想买白的。",
+              "pinyin": "Nǐ xiǎng mǎi shénme yánsè de?　Wǒ xiǎng mǎi bái de.",
+              "translation": {
+                "ru": "Какого цвета ты хочешь купить?　Я хочу купить белую.",
+                "kk": "Қандай түстісін алғың келеді?　Ағын алғым келеді.",
+                "en": "What colour do you want to buy?　I want the white one."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这件衣服怎么卖？\nB：三百块。\nA：太贵了！那件黑的呢？\nB：黑的便宜，二百块。\nA：我不喜欢黑的。有红的吗？\nB：有。红的二百八十块，很漂亮。\nA：好，我买这件红的。",
+              "pinyin": "A: Zhè jiàn yīfu zěnme mài?\nB: Sānbǎi kuài.\nA: Tài guì le! Nà jiàn hēi de ne?\nB: Hēi de piányi, èrbǎi kuài.\nA: Wǒ bù xǐhuan hēi de. Yǒu hóng de ma?\nB: Yǒu. Hóng de èrbǎi bāshí kuài, hěn piàoliang.\nA: Hǎo, wǒ mǎi zhè jiàn hóng de.",
+              "translation": {
+                "ru": "A: Сколько стоит эта вещь?\nB: Триста юаней.\nA: Слишком дорого! А та чёрная?\nB: Чёрная дешевле, двести юаней.\nA: Мне не нравится чёрная. Есть красная?\nB: Есть. Красная — двести восемьдесят, очень красивая.\nA: Хорошо, беру эту красную.",
+                "kk": "A: Мына киім қанша тұрады?\nB: Үш жүз юань.\nA: Тым қымбат! Ана қарасы ше?\nB: Қарасы арзан, екі жүз юань.\nA: Маған қарасы ұнамайды. Қызылы бар ма?\nB: Бар. Қызылы екі жүз сексен юань, өте әдемі.\nA: Жақсы, мына қызылын аламын.",
+                "en": "A: How much is this?\nB: Three hundred yuan.\nA: Too expensive! And that black one?\nB: The black one is cheap, two hundred.\nA: I don’t like the black one. Do you have a red one?\nB: Yes. The red one is two hundred and eighty, it’s very pretty.\nA: OK, I’ll take this red one."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "color-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "红 — красный, 黑 — чёрный, 白 — белый, 颜色 — цвет.",
+                "kk": "红 — қызыл, 黑 — қара, 白 — ақ, 颜色 — түс.",
+                "en": "红 is red, 黑 is black, 白 is white, 颜色 is colour."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "红",
+                    "kk": "红",
+                    "en": "红"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "黑",
+                    "kk": "黑",
+                    "en": "黑"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "白",
+                    "kk": "白",
+                    "en": "白"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "颜色",
+                    "kk": "颜色",
+                    "en": "颜色"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "чёрный",
+                    "kk": "қара",
+                    "en": "black"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "белый",
+                    "kk": "ақ",
+                    "en": "white"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "цвет",
+                    "kk": "түс",
+                    "en": "colour"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "красный",
+                    "kk": "қызыл",
+                    "en": "red"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "jian-choice",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово нужно: 一___衣服？",
+                "kk": "Қай есептік сөз керек: 一___衣服？",
+                "en": "Which measure word fits: 一___衣服？"
+              },
+              "explanation": {
+                "ru": "Одежду считают словом 件; 本 — для книг.",
+                "kk": "Киімді 件 сөзімен санайды; 本 — кітаптарға.",
+                "en": "Clothes take 件; 本 is for books."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ben",
+                  "text": {
+                    "ru": "本",
+                    "kk": "本",
+                    "en": "本"
+                  }
+                },
+                {
+                  "id": "jian",
+                  "text": {
+                    "ru": "件",
+                    "kk": "件",
+                    "en": "件"
+                  }
+                },
+                {
+                  "id": "sui",
+                  "text": {
+                    "ru": "岁",
+                    "kk": "岁",
+                    "en": "岁"
+                  }
+                }
+              ],
+              "correct": "jian"
+            },
+            {
+              "id": "white-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу купить белую вещь (одежду)».",
+                "kk": "«Мен ақ киім сатып алғым келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to buy a white piece of clothing”."
+              },
+              "explanation": {
+                "ru": "Счётное слово стоит перед предметом: 一件 + 白衣服.",
+                "kk": "Есептік сөз заттың алдында тұрады: 一件 + 白衣服.",
+                "en": "The measure word goes before the item: 一件 + 白衣服."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "白衣服",
+                    "kk": "白衣服",
+                    "en": "白衣服"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一件",
+                    "kk": "一件",
+                    "en": "一件"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "买",
+                    "kk": "买",
+                    "en": "买"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "hundred-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Триста юаней»: 三___块。",
+                "kk": "«Үш жүз юань»: 三___块。",
+                "en": "“Three hundred yuan”: 三___块。"
+              },
+              "explanation": {
+                "ru": "百 (bǎi) — сто, 千 (qiān) — тысяча.",
+                "kk": "百 (bǎi) — жүз, 千 (qiān) — мың.",
+                "en": "百 (bǎi) is hundred, 千 (qiān) is thousand."
+              },
+              "kind": "gap",
+              "accepted": [
+                "百"
+              ]
+            },
+            {
+              "id": "expensive-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифом «дорогой» (о цене).",
+                "kk": "«Қымбат» сөзін иероглифпен жазыңыз.",
+                "en": "Write “expensive” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "贵 (guì) — дорогой; 便宜 (piányi) — дешёвый.",
+                "kk": "贵 (guì) — қымбат; 便宜 (piányi) — арзан.",
+                "en": "贵 (guì) is expensive; 便宜 (piányi) is cheap."
+              },
+              "kind": "input",
+              "accepted": [
+                "贵"
+              ]
+            },
+            {
+              "id": "price-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 红的三百块，黑的二百块。我买黑的。 Сколько заплатит A?",
+                "kk": "A: 红的三百块，黑的二百块。我买黑的。 A қанша төлейді?",
+                "en": "A: 红的三百块，黑的二百块。我买黑的。 How much will A pay?"
+              },
+              "explanation": {
+                "ru": "黑的二百块 — чёрная вещь стоит 200 юаней.",
+                "kk": "黑的二百块 — қарасы 200 юань тұрады.",
+                "en": "黑的二百块 means the black one costs 200 yuan."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "300",
+                  "text": {
+                    "ru": "300",
+                    "kk": "300",
+                    "en": "300"
+                  }
+                },
+                {
+                  "id": "500",
+                  "text": {
+                    "ru": "500",
+                    "kk": "500",
+                    "en": "500"
+                  }
+                },
+                {
+                  "id": "200",
+                  "text": {
+                    "ru": "200",
+                    "kk": "200",
+                    "en": "200"
+                  }
+                }
+              ],
+              "correct": "200"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-cafe",
+      "draft": {
+        "title": {
+          "ru": "В кафе",
+          "kk": "Дәмханада",
+          "en": "In a café"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: позвать официанта, сделать заказ и попросить ещё.",
+                "kk": "Мақсат: даяшыны шақыру, тапсырыс беру және тағы бір нәрсе сұрау.",
+                "en": "Goal: call the waiter, order food and ask for more."
+              },
+              "hanzi": "服务员，请再来一杯咖啡。",
+              "pinyin": "Fúwùyuán, qǐng zài lái yì bēi kāfēi.",
+              "translation": {
+                "ru": "Официант, ещё одну чашку кофе, пожалуйста.",
+                "kk": "Даяшы, тағы бір кесе кофе беріңізші.",
+                "en": "Waiter, another cup of coffee, please."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "面条",
+                  "pinyin": "miàntiáo",
+                  "translation": {
+                    "ru": "лапша",
+                    "kk": "кеспе",
+                    "en": "noodles"
+                  }
+                },
+                {
+                  "hanzi": "鸡蛋",
+                  "pinyin": "jīdàn",
+                  "translation": {
+                    "ru": "куриное яйцо",
+                    "kk": "тауық жұмыртқасы",
+                    "en": "egg"
+                  }
+                },
+                {
+                  "hanzi": "羊肉",
+                  "pinyin": "yángròu",
+                  "translation": {
+                    "ru": "баранина",
+                    "kk": "қой еті",
+                    "en": "lamb, mutton"
+                  }
+                },
+                {
+                  "hanzi": "牛奶",
+                  "pinyin": "niúnǎi",
+                  "translation": {
+                    "ru": "молоко",
+                    "kk": "сиыр сүті",
+                    "en": "milk"
+                  }
+                },
+                {
+                  "hanzi": "咖啡",
+                  "pinyin": "kāfēi",
+                  "translation": {
+                    "ru": "кофе",
+                    "kk": "кофе",
+                    "en": "coffee"
+                  }
+                },
+                {
+                  "hanzi": "西瓜",
+                  "pinyin": "xīguā",
+                  "translation": {
+                    "ru": "арбуз",
+                    "kk": "қарбыз",
+                    "en": "watermelon"
+                  }
+                },
+                {
+                  "hanzi": "鱼",
+                  "pinyin": "yú",
+                  "translation": {
+                    "ru": "рыба",
+                    "kk": "балық",
+                    "en": "fish"
+                  }
+                },
+                {
+                  "hanzi": "好吃",
+                  "pinyin": "hǎochī",
+                  "translation": {
+                    "ru": "вкусный",
+                    "kk": "дәмді",
+                    "en": "tasty"
+                  }
+                },
+                {
+                  "hanzi": "服务员",
+                  "pinyin": "fúwùyuán",
+                  "translation": {
+                    "ru": "официант",
+                    "kk": "даяшы",
+                    "en": "waiter"
+                  }
+                },
+                {
+                  "hanzi": "再",
+                  "pinyin": "zài",
+                  "translation": {
+                    "ru": "ещё раз, снова",
+                    "kk": "тағы, қайтадан",
+                    "en": "again, one more"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Заказ: 来 и 再来",
+                "kk": "Тапсырыс: 来 және 再来",
+                "en": "Ordering: 来 and 再来"
+              },
+              "text": {
+                "ru": "В кафе 来 значит «принесите»: 来一杯牛奶. 再 стоит перед глаголом и говорит о действии, которое ещё предстоит повторить: 再来一杯 — ещё одну чашку, 再吃一点儿 — съешь ещё немного. 好 + глагол — оценка: 好吃 — вкусный (о еде), 好喝 — вкусный (о напитке), 好看 — красивый.",
+                "kk": "Дәмханада 来 «әкеліңіз» дегенді білдіреді: 来一杯牛奶. 再 етістіктің алдында тұрады және алда қайталанатын әрекетті білдіреді: 再来一杯 — тағы бір кесе, 再吃一点儿 — тағы аздап же. 好 + етістік — баға: 好吃 — дәмді (тамақ), 好喝 — дәмді (сусын), 好看 — әдемі.",
+                "en": "In a café 来 means bring me: 来一杯牛奶. 再 goes before the verb for something that is still to be repeated: 再来一杯 is one more cup, 再吃一点儿 is eat a little more. 好 + verb gives an opinion: 好吃 is tasty (food), 好喝 is tasty (drink), 好看 is good-looking."
+              },
+              "hanzi": "羊肉好吃吗？　非常好吃，我想再吃一点儿。",
+              "pinyin": "Yángròu hǎochī ma?　Fēicháng hǎochī, wǒ xiǎng zài chī yìdiǎnr.",
+              "translation": {
+                "ru": "Баранина вкусная?　Очень вкусная, я хочу съесть ещё немного.",
+                "kk": "Қой еті дәмді ме?　Өте дәмді, тағы аздап жегім келеді.",
+                "en": "Is the lamb tasty?　Very tasty, I’d like to eat a little more."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：服务员，我要羊肉面条和一个鸡蛋。\nB：好。你喝什么？\nA：来一杯咖啡。\nB：你的面条来了。\nA：谢谢！面条很好吃。请再来一杯牛奶。\nB：好。要西瓜吗？今天的西瓜很便宜。\nA：不要，谢谢。",
+              "pinyin": "A: Fúwùyuán, wǒ yào yángròu miàntiáo hé yí ge jīdàn.\nB: Hǎo. Nǐ hē shénme?\nA: Lái yì bēi kāfēi.\nB: Nǐ de miàntiáo lái le.\nA: Xièxie! Miàntiáo hěn hǎochī. Qǐng zài lái yì bēi niúnǎi.\nB: Hǎo. Yào xīguā ma? Jīntiān de xīguā hěn piányi.\nA: Bú yào, xièxie.",
+              "translation": {
+                "ru": "A: Официант, мне лапшу с бараниной и одно яйцо.\nB: Хорошо. Что будете пить?\nA: Чашку кофе.\nB: Ваша лапша.\nA: Спасибо! Лапша очень вкусная. Принесите ещё стакан молока.\nB: Хорошо. Арбуз хотите? Сегодня арбузы очень дешёвые.\nA: Нет, спасибо.",
+                "kk": "A: Даяшы, маған қой еті қосылған кеспе және бір жұмыртқа.\nB: Жақсы. Не ішесіз?\nA: Бір кесе кофе.\nB: Кеспеңіз дайын.\nA: Рақмет! Кеспе өте дәмді. Тағы бір стақан сүт әкеліңізші.\nB: Жақсы. Қарбыз аласыз ба? Бүгін қарбыз өте арзан.\nA: Жоқ, рақмет.",
+                "en": "A: Waiter, I’d like lamb noodles and an egg.\nB: OK. What will you drink?\nA: A cup of coffee.\nB: Here are your noodles.\nA: Thank you! The noodles are very tasty. Please bring me a glass of milk as well.\nB: OK. Would you like some watermelon? It’s very cheap today.\nA: No, thank you."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "cafe-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "鸡蛋 — яйцо, 羊肉 — баранина, 牛奶 — молоко, 西瓜 — арбуз.",
+                "kk": "鸡蛋 — жұмыртқа, 羊肉 — қой еті, 牛奶 — сүт, 西瓜 — қарбыз.",
+                "en": "鸡蛋 is egg, 羊肉 is lamb, 牛奶 is milk, 西瓜 is watermelon."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "鸡蛋",
+                    "kk": "鸡蛋",
+                    "en": "鸡蛋"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "羊肉",
+                    "kk": "羊肉",
+                    "en": "羊肉"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "牛奶",
+                    "kk": "牛奶",
+                    "en": "牛奶"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "西瓜",
+                    "kk": "西瓜",
+                    "en": "西瓜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "баранина",
+                    "kk": "қой еті",
+                    "en": "lamb"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "молоко",
+                    "kk": "сүт",
+                    "en": "milk"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "арбуз",
+                    "kk": "қарбыз",
+                    "en": "watermelon"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "яйцо",
+                    "kk": "жұмыртқа",
+                    "en": "egg"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "again-choice",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как попросить ещё одну чашку?",
+                "kk": "Тағы бір кесе қалай сұралады?",
+                "en": "How do you ask for one more cup?"
+              },
+              "explanation": {
+                "ru": "再 стоит перед глаголом: 再来一杯.",
+                "kk": "再 етістіктің алдында тұрады: 再来一杯.",
+                "en": "再 goes before the verb: 再来一杯."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "请再来一杯。",
+                    "kk": "请再来一杯。",
+                    "en": "请再来一杯。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "请来一杯再。",
+                    "kk": "请来一杯再。",
+                    "en": "请来一杯再。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "再一杯请来。",
+                    "kk": "再一杯请来。",
+                    "en": "再一杯请来。"
+                  }
+                }
+              ],
+              "correct": "a"
+            },
+            {
+              "id": "coffee-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу выпить ещё чашку кофе».",
+                "kk": "«Мен тағы бір кесе кофе ішкім келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to drink another cup of coffee”."
+              },
+              "explanation": {
+                "ru": "Порядок: 想 + 再 + глагол + количество.",
+                "kk": "Реті: 想 + 再 + етістік + мөлшер.",
+                "en": "The order is 想 + 再 + verb + amount."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "一杯咖啡",
+                    "kk": "一杯咖啡",
+                    "en": "一杯咖啡"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "喝",
+                    "kk": "喝",
+                    "en": "喝"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "tasty-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Лапша очень вкусная»: 面条很好___。",
+                "kk": "«Кеспе өте дәмді»: 面条很好___。",
+                "en": "“The noodles are very tasty”: 面条很好___。"
+              },
+              "explanation": {
+                "ru": "О еде — 好吃, о напитке — 好喝.",
+                "kk": "Тамақ туралы — 好吃, сусын туралы — 好喝.",
+                "en": "Use 好吃 for food and 好喝 for drinks."
+              },
+              "kind": "gap",
+              "accepted": [
+                "吃"
+              ]
+            },
+            {
+              "id": "fish-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифом «рыба».",
+                "kk": "«Балық» сөзін иероглифпен жазыңыз.",
+                "en": "Write “fish” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "鱼 (yú) — рыба.",
+                "kk": "鱼 (yú) — балық.",
+                "en": "鱼 (yú) is fish."
+              },
+              "kind": "input",
+              "accepted": [
+                "鱼"
+              ]
+            },
+            {
+              "id": "cafe-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我不吃羊肉。我要鱼和一杯牛奶。 Что заказывает A?",
+                "kk": "A: 我不吃羊肉。我要鱼和一杯牛奶。 A не тапсырыс береді?",
+                "en": "A: 我不吃羊肉。我要鱼和一杯牛奶。 What does A order?"
+              },
+              "explanation": {
+                "ru": "我要鱼和一杯牛奶 — мне рыбу и стакан молока.",
+                "kk": "我要鱼和一杯牛奶 — маған балық пен бір стақан сүт.",
+                "en": "我要鱼和一杯牛奶 means I’d like fish and a glass of milk."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "lamb",
+                  "text": {
+                    "ru": "Баранину и молоко",
+                    "kk": "Қой еті мен сүт",
+                    "en": "Lamb and milk"
+                  }
+                },
+                {
+                  "id": "fish",
+                  "text": {
+                    "ru": "Рыбу и молоко",
+                    "kk": "Балық пен сүт",
+                    "en": "Fish and milk"
+                  }
+                },
+                {
+                  "id": "coffee",
+                  "text": {
+                    "ru": "Рыбу и кофе",
+                    "kk": "Балық пен кофе",
+                    "en": "Fish and coffee"
+                  }
+                }
+              ],
+              "correct": "fish"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-hotel",
+      "draft": {
+        "title": {
+          "ru": "В гостинице",
+          "kk": "Қонақүйде",
+          "en": "At the hotel"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить дорогу к гостинице и понять, где что находится.",
+                "kk": "Мақсат: қонақүйге жол сұрау және ненің қайда екенін түсіну.",
+                "en": "Goal: ask the way to a hotel and understand where things are."
+              },
+              "hanzi": "宾馆怎么走？",
+              "pinyin": "Bīnguǎn zěnme zǒu?",
+              "translation": {
+                "ru": "Как пройти к гостинице?",
+                "kk": "Қонақүйге қалай баруға болады?",
+                "en": "How do I get to the hotel?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "宾馆",
+                  "pinyin": "bīnguǎn",
+                  "translation": {
+                    "ru": "гостиница",
+                    "kk": "қонақүй",
+                    "en": "hotel"
+                  }
+                },
+                {
+                  "hanzi": "房间",
+                  "pinyin": "fángjiān",
+                  "translation": {
+                    "ru": "комната, номер",
+                    "kk": "бөлме",
+                    "en": "room"
+                  }
+                },
+                {
+                  "hanzi": "门",
+                  "pinyin": "mén",
+                  "translation": {
+                    "ru": "дверь",
+                    "kk": "есік",
+                    "en": "door"
+                  }
+                },
+                {
+                  "hanzi": "旁边",
+                  "pinyin": "pángbiān",
+                  "translation": {
+                    "ru": "рядом, сбоку",
+                    "kk": "жанында",
+                    "en": "beside, next to"
+                  }
+                },
+                {
+                  "hanzi": "左边",
+                  "pinyin": "zuǒbian",
+                  "translation": {
+                    "ru": "слева",
+                    "kk": "сол жақта",
+                    "en": "on the left"
+                  }
+                },
+                {
+                  "hanzi": "右边",
+                  "pinyin": "yòubian",
+                  "translation": {
+                    "ru": "справа",
+                    "kk": "оң жақта",
+                    "en": "on the right"
+                  }
+                },
+                {
+                  "hanzi": "外",
+                  "pinyin": "wài",
+                  "translation": {
+                    "ru": "снаружи, вне",
+                    "kk": "сырт, тыс",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "hanzi": "进",
+                  "pinyin": "jìn",
+                  "translation": {
+                    "ru": "входить",
+                    "kk": "кіру",
+                    "en": "to enter"
+                  }
+                },
+                {
+                  "hanzi": "出",
+                  "pinyin": "chū",
+                  "translation": {
+                    "ru": "выходить",
+                    "kk": "шығу",
+                    "en": "to go out"
+                  }
+                },
+                {
+                  "hanzi": "着",
+                  "pinyin": "zhe",
+                  "translation": {
+                    "ru": "частица: состояние длится",
+                    "kk": "күйдің созылуын білдіретін көмекші сөз",
+                    "en": "particle for a continuing state"
+                  }
+                },
+                {
+                  "hanzi": "往",
+                  "pinyin": "wǎng",
+                  "translation": {
+                    "ru": "в сторону, к",
+                    "kk": "-ға/-ге қарай",
+                    "en": "towards"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Направление 往 и состояние 着",
+                "kk": "往 бағыты және 着 күйі",
+                "en": "Direction with 往 and state with 着"
+              },
+              "text": {
+                "ru": "往 + направление + 走: 往前走 — идите вперёд, 往左走 — налево, 往右走 — направо. Место рядом с предметом: 医院旁边 — рядом с больницей, 门外 — за дверью. Глагол + 着 показывает, что состояние длится: 门开着 — дверь открыта, 他穿着红衣服 — на нём красная одежда. 请进 — входите.",
+                "kk": "往 + бағыт + 走: 往前走 — алға жүріңіз, 往左走 — солға, 往右走 — оңға. Заттың жанындағы орын: 医院旁边 — аурухананың жанында, 门外 — есіктің сыртында. Етістік + 着 күйдің созылып тұрғанын көрсетеді: 门开着 — есік ашық тұр, 他穿着红衣服 — ол қызыл киім киіп тұр. 请进 — кіріңіз.",
+                "en": "往 + direction + 走: 往前走 is go straight, 往左走 is go left, 往右走 is go right. Position next to something: 医院旁边 is next to the hospital, 门外 is outside the door. Verb + 着 shows a continuing state: 门开着, the door is open; 他穿着红衣服, he is wearing red. 请进 means come in."
+              },
+              "hanzi": "房间的门开着，请进。",
+              "pinyin": "Fángjiān de mén kāizhe, qǐng jìn.",
+              "translation": {
+                "ru": "Дверь номера открыта, входите.",
+                "kk": "Бөлменің есігі ашық тұр, кіріңіз.",
+                "en": "The door of the room is open, come in."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：对不起，宾馆怎么走？\nB：往前走，宾馆在医院旁边。\nA：在医院左边吗？\nB：不，在右边。你看，宾馆的门开着。\nA：看见了。谢谢你！\nB：不客气。",
+              "pinyin": "A: Duìbuqǐ, bīnguǎn zěnme zǒu?\nB: Wǎng qián zǒu, bīnguǎn zài yīyuàn pángbiān.\nA: Zài yīyuàn zuǒbian ma?\nB: Bù, zài yòubian. Nǐ kàn, bīnguǎn de mén kāizhe.\nA: Kànjiàn le. Xièxie nǐ!\nB: Bú kèqi.",
+              "translation": {
+                "ru": "A: Извините, как пройти к гостинице?\nB: Идите вперёд, гостиница рядом с больницей.\nA: Слева от больницы?\nB: Нет, справа. Смотрите, дверь гостиницы открыта.\nA: Вижу. Спасибо вам!\nB: Не за что.",
+                "kk": "A: Кешіріңіз, қонақүйге қалай баруға болады?\nB: Алға жүріңіз, қонақүй аурухананың жанында.\nA: Аурухананың сол жағында ма?\nB: Жоқ, оң жағында. Қараңыз, қонақүйдің есігі ашық тұр.\nA: Көрдім. Рақмет сізге!\nB: Оқасы жоқ.",
+                "en": "A: Excuse me, how do I get to the hotel?\nB: Go straight, the hotel is next to the hospital.\nA: To the left of the hospital?\nB: No, to the right. Look, the hotel door is open.\nA: I see it. Thank you!\nB: You’re welcome."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "side-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "左边 — слева, 右边 — справа, 旁边 — рядом, 房间 — комната.",
+                "kk": "左边 — сол жақта, 右边 — оң жақта, 旁边 — жанында, 房间 — бөлме.",
+                "en": "左边 is on the left, 右边 is on the right, 旁边 is next to, 房间 is room."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "左边",
+                    "kk": "左边",
+                    "en": "左边"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "右边",
+                    "kk": "右边",
+                    "en": "右边"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "旁边",
+                    "kk": "旁边",
+                    "en": "旁边"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "房间",
+                    "kk": "房间",
+                    "en": "房间"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "справа",
+                    "kk": "оң жақта",
+                    "en": "on the right"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "рядом",
+                    "kk": "жанында",
+                    "en": "next to"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "комната",
+                    "kk": "бөлме",
+                    "en": "room"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "слева",
+                    "kk": "сол жақта",
+                    "en": "on the left"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "zhe-choice",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Дверь открыта (стоит открытой)»: 门开___。",
+                "kk": "«Есік ашық тұр»: 门开___。",
+                "en": "“The door is open (standing open)”: 门开___。"
+              },
+              "explanation": {
+                "ru": "着 показывает, что состояние длится: 门开着.",
+                "kk": "着 күйдің созылып тұрғанын көрсетеді: 门开着.",
+                "en": "着 shows a continuing state: 门开着."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "de",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "cong",
+                  "text": {
+                    "ru": "从",
+                    "kk": "从",
+                    "en": "从"
+                  }
+                },
+                {
+                  "id": "zhe",
+                  "text": {
+                    "ru": "着",
+                    "kk": "着",
+                    "en": "着"
+                  }
+                }
+              ],
+              "correct": "zhe"
+            },
+            {
+              "id": "left-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Выйдя за дверь, идите налево».",
+                "kk": "«Есіктен шығып, солға жүріңіз» сөйлемін құрастырыңыз.",
+                "en": "Build “Go out of the door and go left”."
+              },
+              "explanation": {
+                "ru": "往 + направление стоит перед 走: 往左走.",
+                "kk": "往 + бағыт 走 сөзінің алдында тұрады: 往左走.",
+                "en": "往 + direction goes before 走: 往左走."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "走",
+                    "kk": "走",
+                    "en": "走"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "左",
+                    "kk": "左",
+                    "en": "左"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "往",
+                    "kk": "往",
+                    "en": "往"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "出门",
+                    "kk": "出门",
+                    "en": "出门"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "enter-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Входите, пожалуйста»: 请___！",
+                "kk": "«Кіріңіз»: 请___！",
+                "en": "“Please come in”: 请___！"
+              },
+              "explanation": {
+                "ru": "进 (jìn) — входить, 出 (chū) — выходить.",
+                "kk": "进 (jìn) — кіру, 出 (chū) — шығу.",
+                "en": "进 (jìn) is to enter, 出 (chū) is to go out."
+              },
+              "kind": "gap",
+              "accepted": [
+                "进"
+              ]
+            },
+            {
+              "id": "hotel-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «гостиница».",
+                "kk": "«Қонақүй» сөзін иероглифпен жазыңыз.",
+                "en": "Write “hotel” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "宾馆 (bīnguǎn) — гостиница. 饭店 из HSK 1 тоже подходит.",
+                "kk": "宾馆 (bīnguǎn) — қонақүй. HSK 1 деңгейіндегі 饭店 сөзі де дұрыс.",
+                "en": "宾馆 (bīnguǎn) is hotel. 饭店 from HSK 1 is also correct."
+              },
+              "kind": "input",
+              "accepted": [
+                "宾馆",
+                "饭店"
+              ]
+            },
+            {
+              "id": "hotel-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 宾馆在火车站右边，医院在火车站左边。 Что находится справа от вокзала?",
+                "kk": "B: 宾馆在火车站右边，医院在火车站左边。 Вокзалдың оң жағында не бар?",
+                "en": "B: 宾馆在火车站右边，医院在火车站左边。 What is to the right of the station?"
+              },
+              "explanation": {
+                "ru": "宾馆在火车站右边 — гостиница справа от вокзала.",
+                "kk": "宾馆在火车站右边 — қонақүй вокзалдың оң жағында.",
+                "en": "宾馆在火车站右边 means the hotel is to the right of the station."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "hotel",
+                  "text": {
+                    "ru": "Гостиница",
+                    "kk": "Қонақүй",
+                    "en": "The hotel"
+                  }
+                },
+                {
+                  "id": "hospital",
+                  "text": {
+                    "ru": "Больница",
+                    "kk": "Аурухана",
+                    "en": "The hospital"
+                  }
+                },
+                {
+                  "id": "school",
+                  "text": {
+                    "ru": "Школа",
+                    "kk": "Мектеп",
+                    "en": "The school"
+                  }
+                }
+              ],
+              "correct": "hotel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-phone",
+      "draft": {
+        "title": {
+          "ru": "Поговорим по телефону",
+          "kk": "Телефонмен сөйлесеміз",
+          "en": "On the phone"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: позвать человека к телефону, сказать, чем он сейчас занят, и попросить перезвонить.",
+                "kk": "Мақсат: телефонға адамды шақыру, оның қазір не істеп жатқанын айту және қайта қоңырау шалуды өтіну.",
+                "en": "Goal: ask for someone on the phone, say what they are doing now and ask for a call back."
+              },
+              "hanzi": "喂，我找你哥哥。",
+              "pinyin": "Wéi, wǒ zhǎo nǐ gēge.",
+              "translation": {
+                "ru": "Алло, мне нужен твой старший брат.",
+                "kk": "Алло, маған ағаң керек еді.",
+                "en": "Hello, I’d like to speak to your older brother."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "手机",
+                  "pinyin": "shǒujī",
+                  "translation": {
+                    "ru": "мобильный телефон",
+                    "kk": "ұялы телефон",
+                    "en": "mobile phone"
+                  }
+                },
+                {
+                  "hanzi": "给",
+                  "pinyin": "gěi",
+                  "translation": {
+                    "ru": "давать; кому-либо",
+                    "kk": "беру; біреуге",
+                    "en": "to give; to, for"
+                  }
+                },
+                {
+                  "hanzi": "告诉",
+                  "pinyin": "gàosu",
+                  "translation": {
+                    "ru": "сообщить, сказать кому-то",
+                    "kk": "айту, хабарлау",
+                    "en": "to tell"
+                  }
+                },
+                {
+                  "hanzi": "找",
+                  "pinyin": "zhǎo",
+                  "translation": {
+                    "ru": "искать",
+                    "kk": "іздеу",
+                    "en": "to look for"
+                  }
+                },
+                {
+                  "hanzi": "问",
+                  "pinyin": "wèn",
+                  "translation": {
+                    "ru": "спрашивать",
+                    "kk": "сұрау",
+                    "en": "to ask"
+                  }
+                },
+                {
+                  "hanzi": "说话",
+                  "pinyin": "shuō huà",
+                  "translation": {
+                    "ru": "говорить, разговаривать",
+                    "kk": "сөйлеу",
+                    "en": "to speak, to talk"
+                  }
+                },
+                {
+                  "hanzi": "正在",
+                  "pinyin": "zhèngzài",
+                  "translation": {
+                    "ru": "как раз сейчас (делать)",
+                    "kk": "дәл қазір (істеп жатыр)",
+                    "en": "in the middle of doing"
+                  }
+                },
+                {
+                  "hanzi": "知道",
+                  "pinyin": "zhīdào",
+                  "translation": {
+                    "ru": "знать",
+                    "kk": "білу",
+                    "en": "to know"
+                  }
+                },
+                {
+                  "hanzi": "事情",
+                  "pinyin": "shìqing",
+                  "translation": {
+                    "ru": "дело",
+                    "kk": "іс, шаруа",
+                    "en": "matter, thing to do"
+                  }
+                },
+                {
+                  "hanzi": "一下",
+                  "pinyin": "yíxià",
+                  "translation": {
+                    "ru": "немного, разок",
+                    "kk": "біраз, бір рет",
+                    "en": "a bit, briefly"
+                  }
+                },
+                {
+                  "hanzi": "等",
+                  "pinyin": "děng",
+                  "translation": {
+                    "ru": "ждать",
+                    "kk": "күту",
+                    "en": "to wait"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "正在, 给 и 一下",
+                "kk": "正在, 给 және 一下",
+                "en": "正在, 给 and 一下"
+              },
+              "text": {
+                "ru": "正在 + глагол — действие идёт прямо сейчас: 他正在说话 — он сейчас разговаривает. 给 + человек + 打电话 — позвонить кому-то: 我给你打电话. Глагол + 一下 делает просьбу мягкой: 等一下 — подождите немного, 问一下 — спросить. С 告诉 человек стоит сразу после глагола: 告诉他 — скажи ему.",
+                "kk": "正在 + етістік — әрекет дәл қазір жүріп жатыр: 他正在说话 — ол қазір сөйлесіп жатыр. 给 + адам + 打电话 — біреуге қоңырау шалу: 我给你打电话. Етістік + 一下 өтінішті жұмсартады: 等一下 — сәл күтіңіз, 问一下 — сұрап көру. 告诉 сөзінен кейін бірден адам аталады: 告诉他 — оған айт.",
+                "en": "正在 + verb is an action in progress: 他正在说话, he is talking right now. 给 + person + 打电话 is to phone someone: 我给你打电话. Verb + 一下 softens a request: 等一下, wait a moment; 问一下, ask. After 告诉 the person comes at once: 告诉他, tell him."
+              },
+              "hanzi": "我的手机在哪儿？　我不知道，我正在看书。",
+              "pinyin": "Wǒ de shǒujī zài nǎr?　Wǒ bù zhīdào, wǒ zhèngzài kàn shū.",
+              "translation": {
+                "ru": "Где мой телефон?　Не знаю, я сейчас читаю.",
+                "kk": "Менің телефоным қайда?　Білмеймін, мен қазір кітап оқып отырмын.",
+                "en": "Where is my phone?　I don’t know, I’m reading."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：喂，你好！我找你哥哥。\nB：他正在打电话，请等一下。你有什么事情？\nA：我想问一下，他明天几点去机场？\nB：我不知道。我告诉他给你打电话，好吗？\nA：好，谢谢你！",
+              "pinyin": "A: Wéi, nǐ hǎo! Wǒ zhǎo nǐ gēge.\nB: Tā zhèngzài dǎ diànhuà, qǐng děng yíxià. Nǐ yǒu shénme shìqing?\nA: Wǒ xiǎng wèn yíxià, tā míngtiān jǐ diǎn qù jīchǎng?\nB: Wǒ bù zhīdào. Wǒ gàosu tā gěi nǐ dǎ diànhuà, hǎo ma?\nA: Hǎo, xièxie nǐ!",
+              "translation": {
+                "ru": "A: Алло, здравствуй! Мне нужен твой старший брат.\nB: Он сейчас говорит по телефону, подождите немного. Какое у вас дело?\nA: Я хочу спросить, во сколько он завтра едет в аэропорт?\nB: Я не знаю. Я скажу ему, чтобы он вам позвонил, хорошо?\nA: Хорошо, спасибо тебе!",
+                "kk": "A: Алло, сәлем! Маған ағаң керек еді.\nB: Ол қазір телефонмен сөйлесіп жатыр, сәл күтіңіз. Қандай шаруаңыз бар?\nA: Ол ертең сағат нешеде әуежайға баратынын сұрайын деп едім.\nB: Білмеймін. Сізге қоңырау шалсын деп айтайын, жарай ма?\nA: Жарайды, рақмет саған!",
+                "en": "A: Hello! I’d like to speak to your older brother.\nB: He is on the phone right now, please wait a moment. What is it about?\nA: I’d like to ask what time he is going to the airport tomorrow.\nB: I don’t know. I’ll tell him to call you, OK?\nA: OK, thank you!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "phone-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "手机 — мобильный телефон, 事情 — дело, 告诉 — сообщить, 知道 — знать.",
+                "kk": "手机 — ұялы телефон, 事情 — іс, 告诉 — хабарлау, 知道 — білу.",
+                "en": "手机 is mobile phone, 事情 is matter, 告诉 is to tell, 知道 is to know."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "手机",
+                    "kk": "手机",
+                    "en": "手机"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "事情",
+                    "kk": "事情",
+                    "en": "事情"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "告诉",
+                    "kk": "告诉",
+                    "en": "告诉"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "知道",
+                    "kk": "知道",
+                    "en": "知道"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "дело",
+                    "kk": "іс, шаруа",
+                    "en": "matter"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сообщить",
+                    "kk": "айту, хабарлау",
+                    "en": "to tell"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "знать",
+                    "kk": "білу",
+                    "en": "to know"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мобильный телефон",
+                    "kk": "ұялы телефон",
+                    "en": "mobile phone"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "now-choice",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он сейчас спит»?",
+                "kk": "«Ол қазір ұйықтап жатыр» қалай айтылады?",
+                "en": "How do you say “He is sleeping right now”?"
+              },
+              "explanation": {
+                "ru": "正在 стоит перед глаголом: 正在睡觉.",
+                "kk": "正在 етістіктің алдында тұрады: 正在睡觉.",
+                "en": "正在 goes before the verb: 正在睡觉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "他睡觉正在。",
+                    "kk": "他睡觉正在。",
+                    "en": "他睡觉正在。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "他正在睡觉。",
+                    "kk": "他正在睡觉。",
+                    "en": "他正在睡觉。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "正在他睡觉。",
+                    "kk": "正在他睡觉。",
+                    "en": "正在他睡觉。"
+                  }
+                }
+              ],
+              "correct": "b"
+            },
+            {
+              "id": "call-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу позвонить маме».",
+                "kk": "«Мен анама қоңырау шалғым келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to phone my mum”."
+              },
+              "explanation": {
+                "ru": "给 + человек стоит перед 打电话: 给妈妈打电话.",
+                "kk": "给 + адам 打电话 сөзінің алдында тұрады: 给妈妈打电话.",
+                "en": "给 + person goes before 打电话: 给妈妈打电话."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "打电话",
+                    "kk": "打电话",
+                    "en": "打电话"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "给",
+                    "kk": "给",
+                    "en": "给"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "wait-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Подождите немного»: 请等___。",
+                "kk": "«Сәл күтіңіз»: 请等___。",
+                "en": "“Please wait a moment”: 请等___。"
+              },
+              "explanation": {
+                "ru": "Глагол + 一下 — мягкая просьба: 等一下.",
+                "kk": "Етістік + 一下 — жұмсақ өтініш: 等一下.",
+                "en": "Verb + 一下 makes a soft request: 等一下."
+              },
+              "kind": "gap",
+              "accepted": [
+                "一下"
+              ]
+            },
+            {
+              "id": "search-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифом «искать».",
+                "kk": "«Іздеу» сөзін иероглифпен жазыңыз.",
+                "en": "Write “to look for” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "找 (zhǎo) — искать: 我找你.",
+                "kk": "找 (zhǎo) — іздеу: 我找你.",
+                "en": "找 (zhǎo) is to look for: 我找你."
+              },
+              "kind": "input",
+              "accepted": [
+                "找"
+              ]
+            },
+            {
+              "id": "phone-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 他正在开车，不能打电话。 Почему он не может говорить по телефону?",
+                "kk": "B: 他正在开车，不能打电话。 Ол неге телефонмен сөйлесе алмайды?",
+                "en": "B: 他正在开车，不能打电话。 Why can’t he talk on the phone?"
+              },
+              "explanation": {
+                "ru": "正在开车 — сейчас ведёт машину.",
+                "kk": "正在开车 — қазір көлік жүргізіп келеді.",
+                "en": "正在开车 means he is driving right now."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "sleep",
+                  "text": {
+                    "ru": "Он спит",
+                    "kk": "Ол ұйықтап жатыр",
+                    "en": "He is asleep"
+                  }
+                },
+                {
+                  "id": "work",
+                  "text": {
+                    "ru": "Он на работе",
+                    "kk": "Ол жұмыста",
+                    "en": "He is at work"
+                  }
+                },
+                {
+                  "id": "drive",
+                  "text": {
+                    "ru": "Он за рулём",
+                    "kk": "Ол көлік жүргізіп келеді",
+                    "en": "He is driving"
+                  }
+                }
+              ],
+              "correct": "drive"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-birthday",
+      "draft": {
+        "title": {
+          "ru": "День рождения",
+          "kk": "Туған күн",
+          "en": "Birthday"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: пригласить на день рождения, поздравить и подарить подарок.",
+                "kk": "Мақсат: туған күнге шақыру, құттықтау және сыйлық беру.",
+                "en": "Goal: invite someone to a birthday, congratulate and give a present."
+              },
+              "hanzi": "生日快乐！",
+              "pinyin": "Shēngrì kuàilè!",
+              "translation": {
+                "ru": "С днём рождения!",
+                "kk": "Туған күнің құтты болсын!",
+                "en": "Happy birthday!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "生日",
+                  "pinyin": "shēngrì",
+                  "translation": {
+                    "ru": "день рождения",
+                    "kk": "туған күн",
+                    "en": "birthday"
+                  }
+                },
+                {
+                  "hanzi": "日",
+                  "pinyin": "rì",
+                  "translation": {
+                    "ru": "число, день (в дате)",
+                    "kk": "күн (датада)",
+                    "en": "day (in dates)"
+                  }
+                },
+                {
+                  "hanzi": "送",
+                  "pinyin": "sòng",
+                  "translation": {
+                    "ru": "дарить; провожать",
+                    "kk": "сыйлау; шығарып салу",
+                    "en": "to give as a present; to see off"
+                  }
+                },
+                {
+                  "hanzi": "快乐",
+                  "pinyin": "kuàilè",
+                  "translation": {
+                    "ru": "радостный, счастливый",
+                    "kk": "қуанышты, бақытты",
+                    "en": "happy"
+                  }
+                },
+                {
+                  "hanzi": "新",
+                  "pinyin": "xīn",
+                  "translation": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  }
+                },
+                {
+                  "hanzi": "两",
+                  "pinyin": "liǎng",
+                  "translation": {
+                    "ru": "два (перед счётным словом)",
+                    "kk": "екі (есептік сөздің алдында)",
+                    "en": "two (before a measure word)"
+                  }
+                },
+                {
+                  "hanzi": "吧",
+                  "pinyin": "ba",
+                  "translation": {
+                    "ru": "частица предложения: давай",
+                    "kk": "ұсыныс білдіретін көмекші сөз",
+                    "en": "particle for suggestions"
+                  }
+                },
+                {
+                  "hanzi": "也",
+                  "pinyin": "yě",
+                  "translation": {
+                    "ru": "тоже",
+                    "kk": "да/де, сондай-ақ",
+                    "en": "also, too"
+                  }
+                },
+                {
+                  "hanzi": "介绍",
+                  "pinyin": "jièshào",
+                  "translation": {
+                    "ru": "знакомить, представлять",
+                    "kk": "таныстыру",
+                    "en": "to introduce"
+                  }
+                },
+                {
+                  "hanzi": "希望",
+                  "pinyin": "xīwàng",
+                  "translation": {
+                    "ru": "надеяться, желать",
+                    "kk": "үміттену, тілеу",
+                    "en": "to hope"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "两 или 二, 吧 и 也",
+                "kk": "两 немесе 二, 吧 және 也",
+                "en": "两 or 二, 吧 and 也"
+              },
+              "text": {
+                "ru": "Перед счётным словом «два» — 两: 两本书, 两个人. В счёте и датах — 二: 二月二日 — 2 февраля. 日 пишут в датах, в речи чаще говорят 号. 吧 в конце — предложение: 你来我家吧 — приходи ко мне. 也 стоит перед глаголом: 他也是学生. Подарить: 送 + кому + что: 送你一本书.",
+                "kk": "Есептік сөздің алдында «екі» — 两: 两本书, 两个人. Санағанда және датада — 二: 二月二日 — 2 ақпан. 日 датада жазылады, сөйлегенде көбіне 号 дейді. Сөйлем соңындағы 吧 — ұсыныс: 你来我家吧 — үйіме кел. 也 етістіктің алдында тұрады: 他也是学生. Сыйлау: 送 + кімге + не: 送你一本书.",
+                "en": "Before a measure word, two is 两: 两本书, 两个人. In counting and dates it is 二: 二月二日 is 2 February. 日 is used in written dates; in speech 号 is more common. 吧 at the end makes a suggestion: 你来我家吧, come to my place. 也 goes before the verb: 他也是学生. Giving a present: 送 + person + thing: 送你一本书."
+              },
+              "hanzi": "我介绍一下，他是我的新同学。",
+              "pinyin": "Wǒ jièshào yíxià, tā shì wǒ de xīn tóngxué.",
+              "translation": {
+                "ru": "Познакомьтесь, это мой новый одноклассник.",
+                "kk": "Таныстырайын, бұл — менің жаңа сыныптасым.",
+                "en": "Let me introduce him: he is my new classmate."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：五月二日是我的生日，你来我家吧！\nB：好！我朋友也想认识你，我们能一起去吗？\nA：能，你们一起来吧。\nB：生日快乐！我介绍一下，他是我的朋友。我们送你两本新书，希望你喜欢。\nA：我非常喜欢，谢谢你们！",
+              "pinyin": "A: Wǔ yuè èr rì shì wǒ de shēngrì, nǐ lái wǒ jiā ba!\nB: Hǎo! Wǒ péngyou yě xiǎng rènshi nǐ, wǒmen néng yìqǐ qù ma?\nA: Néng, nǐmen yìqǐ lái ba.\nB: Shēngrì kuàilè! Wǒ jièshào yíxià, tā shì wǒ de péngyou. Wǒmen sòng nǐ liǎng běn xīn shū, xīwàng nǐ xǐhuan.\nA: Wǒ fēicháng xǐhuan, xièxie nǐmen!",
+              "translation": {
+                "ru": "A: Второго мая у меня день рождения, приходи ко мне!\nB: Хорошо! Мой друг тоже хочет с тобой познакомиться, можно нам прийти вместе?\nA: Можно, приходите вместе.\nB: С днём рождения! Познакомьтесь, это мой друг. Мы дарим тебе две новые книги, надеюсь, тебе понравится.\nA: Мне очень нравится, спасибо вам!",
+                "kk": "A: Екінші мамыр — менің туған күнім, үйіме кел!\nB: Жақсы! Досым да сенімен танысқысы келеді, бірге барсақ бола ма?\nA: Болады, бірге келіңдер.\nB: Туған күнің құтты болсын! Таныстырайын, бұл — менің досым. Саған екі жаңа кітап сыйлаймыз, ұнайды деп үміттенемін.\nA: Маған өте ұнайды, рақмет сендерге!",
+                "en": "A: 2 May is my birthday, come to my place!\nB: OK! My friend would also like to meet you, can we go together?\nA: Yes, come together.\nB: Happy birthday! Let me introduce my friend. We are giving you two new books, I hope you like them.\nA: I like them very much, thank you!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "birthday-match",
+              "topic": "dates",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "生日 — день рождения, 快乐 — радостный, 新 — новый, 介绍 — знакомить.",
+                "kk": "生日 — туған күн, 快乐 — қуанышты, 新 — жаңа, 介绍 — таныстыру.",
+                "en": "生日 is birthday, 快乐 is happy, 新 is new, 介绍 is to introduce."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "生日",
+                    "kk": "生日",
+                    "en": "生日"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "快乐",
+                    "kk": "快乐",
+                    "en": "快乐"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "新",
+                    "kk": "新",
+                    "en": "新"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "介绍",
+                    "kk": "介绍",
+                    "en": "介绍"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "радостный",
+                    "kk": "қуанышты",
+                    "en": "happy"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "знакомить",
+                    "kk": "таныстыру",
+                    "en": "to introduce"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "день рождения",
+                    "kk": "туған күн",
+                    "en": "birthday"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "two-choice",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У меня два младших брата»: 我有___个弟弟。",
+                "kk": "«Менің екі інім бар»: 我有___个弟弟。",
+                "en": "“I have two younger brothers”: 我有___个弟弟。"
+              },
+              "explanation": {
+                "ru": "Перед счётным словом 个 нужно 两.",
+                "kk": "个 есептік сөзінің алдында 两 керек.",
+                "en": "Use 两 before the measure word 个."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "liang",
+                  "text": {
+                    "ru": "两",
+                    "kk": "两",
+                    "en": "两"
+                  }
+                },
+                {
+                  "id": "er",
+                  "text": {
+                    "ru": "二",
+                    "kk": "二",
+                    "en": "二"
+                  }
+                },
+                {
+                  "id": "ye",
+                  "text": {
+                    "ru": "也",
+                    "kk": "也",
+                    "en": "也"
+                  }
+                }
+              ],
+              "correct": "liang"
+            },
+            {
+              "id": "present-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы дарим ему две книги».",
+                "kk": "«Біз оған екі кітап сыйлаймыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We are giving him two books”."
+              },
+              "explanation": {
+                "ru": "Порядок: 送 + кому + что.",
+                "kk": "Реті: 送 + кімге + не.",
+                "en": "The order is 送 + person + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "两本",
+                    "kk": "两本",
+                    "en": "两本"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "送",
+                    "kk": "送",
+                    "en": "送"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "also-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я тоже студент»: 我___是学生。",
+                "kk": "«Мен де студентпін»: 我___是学生。",
+                "en": "“I am a student too”: 我___是学生。"
+              },
+              "explanation": {
+                "ru": "也 стоит перед глаголом: 我也是学生.",
+                "kk": "也 етістіктің алдында тұрады: 我也是学生.",
+                "en": "也 goes before the verb: 我也是学生."
+              },
+              "kind": "gap",
+              "accepted": [
+                "也"
+              ]
+            },
+            {
+              "id": "hope-input",
+              "topic": "dates",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами «надеяться».",
+                "kk": "«Үміттену» сөзін иероглифпен жазыңыз.",
+                "en": "Write “to hope” in Chinese characters."
+              },
+              "explanation": {
+                "ru": "希望 (xīwàng) — надеяться: 希望你喜欢.",
+                "kk": "希望 (xīwàng) — үміттену: 希望你喜欢.",
+                "en": "希望 (xīwàng) is to hope: 希望你喜欢."
+              },
+              "kind": "input",
+              "accepted": [
+                "希望"
+              ]
+            },
+            {
+              "id": "birthday-reading",
+              "topic": "dates",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我的生日是八月十日，我妹妹的生日是九月十日。 Когда день рождения у младшей сестры?",
+                "kk": "A: 我的生日是八月十日，我妹妹的生日是九月十日。 Қарындасының туған күні қашан?",
+                "en": "A: 我的生日是八月十日，我妹妹的生日是九月十日。 When is the younger sister’s birthday?"
+              },
+              "explanation": {
+                "ru": "九月十日 — 10 сентября.",
+                "kk": "九月十日 — 10 қыркүйек.",
+                "en": "九月十日 is 10 September."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "aug",
+                  "text": {
+                    "ru": "10 августа",
+                    "kk": "10 тамыз",
+                    "en": "10 August"
+                  }
+                },
+                {
+                  "id": "oct",
+                  "text": {
+                    "ru": "9 октября",
+                    "kk": "9 қазан",
+                    "en": "9 October"
+                  }
+                },
+                {
+                  "id": "sep",
+                  "text": {
+                    "ru": "10 сентября",
+                    "kk": "10 қыркүйек",
+                    "en": "10 September"
+                  }
+                }
+              ],
+              "correct": "sep"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk2-module2-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 2, модуль 2",
+          "kk": "Қорытынды тест: HSK 2, 2-модуль",
+          "en": "Final quiz: HSK 2, module 2"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 6–10 раздела HSK 2: одежда, кафе, гостиница, телефон и день рождения. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 2.",
+                "kk": "Тестте HSK 2 бөлімінің 6–10 сабақтары бойынша 10 тапсырма бар: киім, дәмхана, қонақүй, телефон және туған күн. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 2 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 6–10 of the HSK 2 section: clothes, café, hotel, phone and birthday. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 2 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jian-choice",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово нужно: 一___衣服？",
+                "kk": "Қай есептік сөз керек: 一___衣服？",
+                "en": "Which measure word fits: 一___衣服？"
+              },
+              "explanation": {
+                "ru": "Одежду считают словом 件; 本 — для книг.",
+                "kk": "Киімді 件 сөзімен санайды; 本 — кітаптарға.",
+                "en": "Clothes take 件; 本 is for books."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ben",
+                  "text": {
+                    "ru": "本",
+                    "kk": "本",
+                    "en": "本"
+                  }
+                },
+                {
+                  "id": "jian",
+                  "text": {
+                    "ru": "件",
+                    "kk": "件",
+                    "en": "件"
+                  }
+                },
+                {
+                  "id": "sui",
+                  "text": {
+                    "ru": "岁",
+                    "kk": "岁",
+                    "en": "岁"
+                  }
+                }
+              ],
+              "correct": "jian"
+            },
+            {
+              "id": "price-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 红的三百块，黑的二百块。我买黑的。 Сколько заплатит A?",
+                "kk": "A: 红的三百块，黑的二百块。我买黑的。 A қанша төлейді?",
+                "en": "A: 红的三百块，黑的二百块。我买黑的。 How much will A pay?"
+              },
+              "explanation": {
+                "ru": "黑的二百块 — чёрная вещь стоит 200 юаней.",
+                "kk": "黑的二百块 — қарасы 200 юань тұрады.",
+                "en": "黑的二百块 means the black one costs 200 yuan."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "300",
+                  "text": {
+                    "ru": "300",
+                    "kk": "300",
+                    "en": "300"
+                  }
+                },
+                {
+                  "id": "500",
+                  "text": {
+                    "ru": "500",
+                    "kk": "500",
+                    "en": "500"
+                  }
+                },
+                {
+                  "id": "200",
+                  "text": {
+                    "ru": "200",
+                    "kk": "200",
+                    "en": "200"
+                  }
+                }
+              ],
+              "correct": "200"
+            },
+            {
+              "id": "cafe-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "鸡蛋 — яйцо, 羊肉 — баранина, 牛奶 — молоко, 西瓜 — арбуз.",
+                "kk": "鸡蛋 — жұмыртқа, 羊肉 — қой еті, 牛奶 — сүт, 西瓜 — қарбыз.",
+                "en": "鸡蛋 is egg, 羊肉 is lamb, 牛奶 is milk, 西瓜 is watermelon."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "鸡蛋",
+                    "kk": "鸡蛋",
+                    "en": "鸡蛋"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "羊肉",
+                    "kk": "羊肉",
+                    "en": "羊肉"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "牛奶",
+                    "kk": "牛奶",
+                    "en": "牛奶"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "西瓜",
+                    "kk": "西瓜",
+                    "en": "西瓜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "баранина",
+                    "kk": "қой еті",
+                    "en": "lamb"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "молоко",
+                    "kk": "сүт",
+                    "en": "milk"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "арбуз",
+                    "kk": "қарбыз",
+                    "en": "watermelon"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "яйцо",
+                    "kk": "жұмыртқа",
+                    "en": "egg"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "coffee-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу выпить ещё чашку кофе».",
+                "kk": "«Мен тағы бір кесе кофе ішкім келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to drink another cup of coffee”."
+              },
+              "explanation": {
+                "ru": "Порядок: 想 + 再 + глагол + количество.",
+                "kk": "Реті: 想 + 再 + етістік + мөлшер.",
+                "en": "The order is 想 + 再 + verb + amount."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "一杯咖啡",
+                    "kk": "一杯咖啡",
+                    "en": "一杯咖啡"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "喝",
+                    "kk": "喝",
+                    "en": "喝"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "zhe-choice",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Дверь открыта (стоит открытой)»: 门开___。",
+                "kk": "«Есік ашық тұр»: 门开___。",
+                "en": "“The door is open (standing open)”: 门开___。"
+              },
+              "explanation": {
+                "ru": "着 показывает, что состояние длится: 门开着.",
+                "kk": "着 күйдің созылып тұрғанын көрсетеді: 门开着.",
+                "en": "着 shows a continuing state: 门开着."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "de",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "cong",
+                  "text": {
+                    "ru": "从",
+                    "kk": "从",
+                    "en": "从"
+                  }
+                },
+                {
+                  "id": "zhe",
+                  "text": {
+                    "ru": "着",
+                    "kk": "着",
+                    "en": "着"
+                  }
+                }
+              ],
+              "correct": "zhe"
+            },
+            {
+              "id": "left-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Выйдя за дверь, идите налево».",
+                "kk": "«Есіктен шығып, солға жүріңіз» сөйлемін құрастырыңыз.",
+                "en": "Build “Go out of the door and go left”."
+              },
+              "explanation": {
+                "ru": "往 + направление стоит перед 走: 往左走.",
+                "kk": "往 + бағыт 走 сөзінің алдында тұрады: 往左走.",
+                "en": "往 + direction goes before 走: 往左走."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "走",
+                    "kk": "走",
+                    "en": "走"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "左",
+                    "kk": "左",
+                    "en": "左"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "往",
+                    "kk": "往",
+                    "en": "往"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "出门",
+                    "kk": "出门",
+                    "en": "出门"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "now-choice",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он сейчас спит»?",
+                "kk": "«Ол қазір ұйықтап жатыр» қалай айтылады?",
+                "en": "How do you say “He is sleeping right now”?"
+              },
+              "explanation": {
+                "ru": "正在 стоит перед глаголом: 正在睡觉.",
+                "kk": "正在 етістіктің алдында тұрады: 正在睡觉.",
+                "en": "正在 goes before the verb: 正在睡觉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "a",
+                  "text": {
+                    "ru": "他睡觉正在。",
+                    "kk": "他睡觉正在。",
+                    "en": "他睡觉正在。"
+                  }
+                },
+                {
+                  "id": "b",
+                  "text": {
+                    "ru": "他正在睡觉。",
+                    "kk": "他正在睡觉。",
+                    "en": "他正在睡觉。"
+                  }
+                },
+                {
+                  "id": "c",
+                  "text": {
+                    "ru": "正在他睡觉。",
+                    "kk": "正在他睡觉。",
+                    "en": "正在他睡觉。"
+                  }
+                }
+              ],
+              "correct": "b"
+            },
+            {
+              "id": "wait-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Подождите немного»: 请等___。",
+                "kk": "«Сәл күтіңіз»: 请等___。",
+                "en": "“Please wait a moment”: 请等___。"
+              },
+              "explanation": {
+                "ru": "Глагол + 一下 — мягкая просьба: 等一下.",
+                "kk": "Етістік + 一下 — жұмсақ өтініш: 等一下.",
+                "en": "Verb + 一下 makes a soft request: 等一下."
+              },
+              "kind": "gap",
+              "accepted": [
+                "一下"
+              ]
+            },
+            {
+              "id": "two-choice",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У меня два младших брата»: 我有___个弟弟。",
+                "kk": "«Менің екі інім бар»: 我有___个弟弟。",
+                "en": "“I have two younger brothers”: 我有___个弟弟。"
+              },
+              "explanation": {
+                "ru": "Перед счётным словом 个 нужно 两.",
+                "kk": "个 есептік сөзінің алдында 两 керек.",
+                "en": "Use 两 before the measure word 个."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "liang",
+                  "text": {
+                    "ru": "两",
+                    "kk": "两",
+                    "en": "两"
+                  }
+                },
+                {
+                  "id": "er",
+                  "text": {
+                    "ru": "二",
+                    "kk": "二",
+                    "en": "二"
+                  }
+                },
+                {
+                  "id": "ye",
+                  "text": {
+                    "ru": "也",
+                    "kk": "也",
+                    "en": "也"
+                  }
+                }
+              ],
+              "correct": "liang"
+            },
+            {
+              "id": "also-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я тоже студент»: 我___是学生。",
+                "kk": "«Мен де студентпін»: 我___是学生。",
+                "en": "“I am a student too”: 我___是学生。"
+              },
+              "explanation": {
+                "ru": "也 стоит перед глаголом: 我也是学生.",
+                "kk": "也 етістіктің алдында тұрады: 我也是学生.",
+                "en": "也 goes before the verb: 我也是学生."
+              },
+              "kind": "gap",
+              "accepted": [
+                "也"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

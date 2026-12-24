@@ -32,6 +32,8 @@ const db = new PrismaClient();
 // when a later version brings it, the next start loads it into the existing database.
 const modules = [
   ...['module2', 'module3'].map(name => `docs/hsk1-content/${name}.json`),
+  // HSK 2–5: module1.json, module2.json, … in each level's folder.
+  ...[2, 3, 4, 5].flatMap(level => Array.from({ length: 60 }, (_, i) => `docs/hsk${level}-content/module${i + 1}.json`)),
   ...['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam'].map(name => `docs/ja-content/${name}.json`),
 ].filter(file => existsSync(file));
 async function pendingModules() {

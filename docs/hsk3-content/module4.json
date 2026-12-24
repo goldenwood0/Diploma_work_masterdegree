@@ -1,0 +1,2883 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk3-main",
+  "lessons": [
+    {
+      "slug": "hsk3-commute",
+      "draft": {
+        "title": {
+          "ru": "Как добраться?",
+          "kk": "Қалай жетуге болады?",
+          "en": "Getting there"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, на чём вы ездите, и назвать время с половиной и четвертью.",
+                "kk": "Мақсат: немен жүретініңізді айту және жарты мен ширек сағатты атау.",
+                "en": "Goal: say how you travel and tell the time with halves and quarters."
+              },
+              "hanzi": "我经常坐地铁去上班。",
+              "pinyin": "Wǒ jīngcháng zuò dìtiě qù shàng bān.",
+              "translation": {
+                "ru": "Я часто езжу на работу на метро.",
+                "kk": "Мен жұмысқа жиі метромен барамын.",
+                "en": "I often take the metro to work."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "地铁",
+                  "pinyin": "dìtiě",
+                  "translation": {
+                    "ru": "метро",
+                    "kk": "метро",
+                    "en": "metro"
+                  }
+                },
+                {
+                  "hanzi": "自行车",
+                  "pinyin": "zìxíngchē",
+                  "translation": {
+                    "ru": "велосипед",
+                    "kk": "велосипед",
+                    "en": "bicycle"
+                  }
+                },
+                {
+                  "hanzi": "骑",
+                  "pinyin": "qí",
+                  "translation": {
+                    "ru": "ездить верхом, на велосипеде",
+                    "kk": "міну (ат, велосипед)",
+                    "en": "to ride"
+                  }
+                },
+                {
+                  "hanzi": "辆",
+                  "pinyin": "liàng",
+                  "translation": {
+                    "ru": "счётное слово для машин",
+                    "kk": "көлікке арналған есептік сөз",
+                    "en": "measure word for vehicles"
+                  }
+                },
+                {
+                  "hanzi": "司机",
+                  "pinyin": "sījī",
+                  "translation": {
+                    "ru": "водитель",
+                    "kk": "жүргізуші",
+                    "en": "driver"
+                  }
+                },
+                {
+                  "hanzi": "站",
+                  "pinyin": "zhàn",
+                  "translation": {
+                    "ru": "станция, остановка; стоять",
+                    "kk": "станция, аялдама; тұру",
+                    "en": "station, stop; to stand"
+                  }
+                },
+                {
+                  "hanzi": "方便",
+                  "pinyin": "fāngbiàn",
+                  "translation": {
+                    "ru": "удобный",
+                    "kk": "ыңғайлы",
+                    "en": "convenient"
+                  }
+                },
+                {
+                  "hanzi": "刚才",
+                  "pinyin": "gāngcái",
+                  "translation": {
+                    "ru": "только что",
+                    "kk": "жаңа ғана",
+                    "en": "just now"
+                  }
+                },
+                {
+                  "hanzi": "一般",
+                  "pinyin": "yìbān",
+                  "translation": {
+                    "ru": "обычно; обычный",
+                    "kk": "әдетте; қарапайым",
+                    "en": "usually; ordinary"
+                  }
+                },
+                {
+                  "hanzi": "半",
+                  "pinyin": "bàn",
+                  "translation": {
+                    "ru": "половина",
+                    "kk": "жарты",
+                    "en": "half"
+                  }
+                },
+                {
+                  "hanzi": "刻",
+                  "pinyin": "kè",
+                  "translation": {
+                    "ru": "четверть часа",
+                    "kk": "ширек сағат",
+                    "en": "quarter of an hour"
+                  }
+                },
+                {
+                  "hanzi": "经常",
+                  "pinyin": "jīngcháng",
+                  "translation": {
+                    "ru": "часто",
+                    "kk": "жиі",
+                    "en": "often"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Время: 半 и 刻",
+                "kk": "Уақыт: 半 және 刻",
+                "en": "Time: 半 and 刻"
+              },
+              "text": {
+                "ru": "八点半 — половина девятого (8:30), 八点一刻 — 8:15, 八点三刻 — 8:45. Длительность: 半个小时 — полчаса, 一刻钟 — четверть часа. На метро и машине едут с 坐, на велосипеде и лошади — с 骑. Транспорт считают словом 辆: 一辆自行车, 两辆出租车.",
+                "kk": "八点半 — сегіз жарым (8:30), 八点一刻 — 8:15, 八点三刻 — 8:45. Ұзақтық: 半个小时 — жарты сағат, 一刻钟 — ширек сағат. Метро мен көлікке 坐, велосипед пен атқа 骑 қолданылады. Көлікті 辆 сөзімен санайды: 一辆自行车, 两辆出租车.",
+                "en": "八点半 is 8:30, 八点一刻 is 8:15, 八点三刻 is 8:45. Duration: 半个小时 is half an hour, 一刻钟 a quarter of an hour. Use 坐 for the metro and cars, 骑 for bicycles and horses. Vehicles take 辆: 一辆自行车, 两辆出租车."
+              },
+              "hanzi": "现在几点？　八点一刻，地铁八点半到。",
+              "pinyin": "Xiànzài jǐ diǎn?　Bā diǎn yí kè, dìtiě bā diǎn bàn dào.",
+              "translation": {
+                "ru": "Который час?　8:15, поезд метро придёт в 8:30.",
+                "kk": "Сағат неше?　8:15, метро 8:30-да келеді.",
+                "en": "What time is it?　A quarter past eight, the metro comes at half past."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你一般怎么去上班？\nB：我经常坐地铁，很方便，要半个小时。你呢？\nA：我骑自行车，一刻钟就到。\nB：刚才你怎么坐出租车来了？\nA：我的自行车坏了。司机开得很快，八点半就到了。\nB：明天坐地铁吧，地铁站就在公司旁边。",
+              "pinyin": "A: Nǐ yìbān zěnme qù shàng bān?\nB: Wǒ jīngcháng zuò dìtiě, hěn fāngbiàn, yào bàn ge xiǎoshí. Nǐ ne?\nA: Wǒ qí zìxíngchē, yí kè zhōng jiù dào.\nB: Gāngcái nǐ zěnme zuò chūzūchē lái le?\nA: Wǒ de zìxíngchē huài le. Sījī kāi de hěn kuài, bā diǎn bàn jiù dào le.\nB: Míngtiān zuò dìtiě ba, dìtiězhàn jiù zài gōngsī pángbiān.",
+              "translation": {
+                "ru": "A: Как ты обычно добираешься на работу?\nB: Часто на метро, это удобно, полчаса. А ты?\nA: На велосипеде, всего четверть часа.\nB: А почему ты только что приехал на такси?\nA: Велосипед сломался. Водитель ехал быстро, и я был здесь уже в 8:30.\nB: Завтра поезжай на метро, станция прямо рядом с компанией.",
+                "kk": "A: Әдетте жұмысқа қалай барасың?\nB: Көбіне метромен, ыңғайлы, жарты сағат. Ал сен?\nA: Велосипедпен, ширек сағатта жетемін.\nB: Жаңа неге таксимен келдің?\nA: Велосипедім бұзылып қалды. Жүргізуші жылдам жүрді, 8:30-да-ақ жеттім.\nB: Ертең метромен кел, станция компанияның дәл жанында.",
+                "en": "A: How do you usually get to work?\nB: I often take the metro, it’s convenient, half an hour. And you?\nA: I cycle, it takes only a quarter of an hour.\nB: Why did you come by taxi just now?\nA: My bike broke. The driver went fast, I was here by half past eight.\nB: Take the metro tomorrow, the station is right next to the company."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "commute-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "地铁 — метро; 自行车 — велосипед; 司机 — водитель; 站 — станция, остановка; стоять.",
+                "kk": "地铁 — метро; 自行车 — велосипед; 司机 — жүргізуші; 站 — станция, аялдама; тұру.",
+                "en": "地铁 — metro; 自行车 — bicycle; 司机 — driver; 站 — station, stop; to stand."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "地铁",
+                    "kk": "地铁",
+                    "en": "地铁"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "自行车",
+                    "kk": "自行车",
+                    "en": "自行车"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "司机",
+                    "kk": "司机",
+                    "en": "司机"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "站",
+                    "kk": "站",
+                    "en": "站"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "велосипед",
+                    "kk": "велосипед",
+                    "en": "bicycle"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "водитель",
+                    "kk": "жүргізуші",
+                    "en": "driver"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "станция, остановка; стоять",
+                    "kk": "станция, аялдама; тұру",
+                    "en": "station, stop; to stand"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "метро",
+                    "kk": "метро",
+                    "en": "metro"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "commute-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Сколько времени: 九点三刻？",
+                "kk": "九点三刻 — сағат неше?",
+                "en": "What time is 九点三刻?"
+              },
+              "explanation": {
+                "ru": "三刻 — три четверти часа, 45 минут.",
+                "kk": "三刻 — үш ширек, 45 минут.",
+                "en": "三刻 is three quarters, 45 minutes."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "9:30",
+                    "kk": "9:30",
+                    "en": "9:30"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "9:15",
+                    "kk": "9:15",
+                    "en": "9:15"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "9:45",
+                    "kk": "9:45",
+                    "en": "9:45"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "commute-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я часто езжу в школу на велосипеде».",
+                "kk": "«Мен мектепке жиі велосипедпен барамын» сөйлемін құрастырыңыз.",
+                "en": "Build “I often go to school by bicycle”."
+              },
+              "explanation": {
+                "ru": "Способ стоит перед целью: 骑自行车 + 去学校.",
+                "kk": "Тәсіл мақсаттың алдында тұрады: 骑自行车 + 去学校.",
+                "en": "The means goes before the destination: 骑自行车 + 去学校."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "去学校",
+                    "kk": "去学校",
+                    "en": "去学校"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "骑自行车",
+                    "kk": "骑自行车",
+                    "en": "骑自行车"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "经常",
+                    "kk": "经常",
+                    "en": "经常"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "commute-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Полчаса»: ___个小时。",
+                "kk": "«Жарты сағат»: ___个小时。",
+                "en": "“Half an hour”: ___个小时。"
+              },
+              "explanation": {
+                "ru": "半个小时 — полчаса.",
+                "kk": "半个小时 — жарты сағат.",
+                "en": "半个小时 is half an hour."
+              },
+              "kind": "gap",
+              "accepted": [
+                "半"
+              ]
+            },
+            {
+              "id": "commute-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «удобный».",
+                "kk": "Иероглифпен жазыңыз: «ыңғайлы».",
+                "en": "Write in Chinese characters: “convenient”."
+              },
+              "explanation": {
+                "ru": "方便 (fāngbiàn) — удобный.",
+                "kk": "方便 (fāngbiàn) — ыңғайлы.",
+                "en": "方便 (fāngbiàn) — convenient."
+              },
+              "kind": "input",
+              "accepted": [
+                "方便"
+              ]
+            },
+            {
+              "id": "commute-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 坐地铁要一刻钟，骑自行车要半个小时。 Что быстрее?",
+                "kk": "A: 坐地铁要一刻钟，骑自行车要半个小时。 Қайсысы жылдамырақ?",
+                "en": "A: 坐地铁要一刻钟，骑自行车要半个小时。 Which is faster?"
+              },
+              "explanation": {
+                "ru": "一刻钟 — 15 минут, 半个小时 — 30 минут.",
+                "kk": "一刻钟 — 15 минут, 半个小时 — 30 минут.",
+                "en": "一刻钟 is 15 minutes, 半个小时 is 30 minutes."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Метро",
+                    "kk": "Метро",
+                    "en": "The metro"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Велосипед",
+                    "kk": "Велосипед",
+                    "en": "The bicycle"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Одинаково",
+                    "kk": "Бірдей",
+                    "en": "The same"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-directions",
+      "draft": {
+        "title": {
+          "ru": "Где это?",
+          "kk": "Бұл қайда?",
+          "en": "Where is it?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить и объяснить дорогу по карте и сторонам света.",
+                "kk": "Мақсат: карта мен дүние тараптары бойынша жол сұрау және түсіндіру.",
+                "en": "Goal: ask for and give directions with a map and compass points."
+              },
+              "hanzi": "从地铁口向东走。",
+              "pinyin": "Cóng dìtiěkǒu xiàng dōng zǒu.",
+              "translation": {
+                "ru": "От выхода из метро идите на восток.",
+                "kk": "Метродан шыққан соң шығысқа қарай жүріңіз.",
+                "en": "From the metro exit, go east."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "地图",
+                  "pinyin": "dìtú",
+                  "translation": {
+                    "ru": "карта",
+                    "kk": "карта",
+                    "en": "map"
+                  }
+                },
+                {
+                  "hanzi": "地方",
+                  "pinyin": "dìfang",
+                  "translation": {
+                    "ru": "место",
+                    "kk": "жер, орын",
+                    "en": "place"
+                  }
+                },
+                {
+                  "hanzi": "街道",
+                  "pinyin": "jiēdào",
+                  "translation": {
+                    "ru": "улица",
+                    "kk": "көше",
+                    "en": "street"
+                  }
+                },
+                {
+                  "hanzi": "公园",
+                  "pinyin": "gōngyuán",
+                  "translation": {
+                    "ru": "парк",
+                    "kk": "саябақ",
+                    "en": "park"
+                  }
+                },
+                {
+                  "hanzi": "银行",
+                  "pinyin": "yínháng",
+                  "translation": {
+                    "ru": "банк",
+                    "kk": "банк",
+                    "en": "bank"
+                  }
+                },
+                {
+                  "hanzi": "中间",
+                  "pinyin": "zhōngjiān",
+                  "translation": {
+                    "ru": "посередине, между",
+                    "kk": "ортада, арасында",
+                    "en": "in the middle, between"
+                  }
+                },
+                {
+                  "hanzi": "东",
+                  "pinyin": "dōng",
+                  "translation": {
+                    "ru": "восток",
+                    "kk": "шығыс",
+                    "en": "east"
+                  }
+                },
+                {
+                  "hanzi": "西",
+                  "pinyin": "xī",
+                  "translation": {
+                    "ru": "запад",
+                    "kk": "батыс",
+                    "en": "west"
+                  }
+                },
+                {
+                  "hanzi": "南",
+                  "pinyin": "nán",
+                  "translation": {
+                    "ru": "юг",
+                    "kk": "оңтүстік",
+                    "en": "south"
+                  }
+                },
+                {
+                  "hanzi": "口",
+                  "pinyin": "kǒu",
+                  "translation": {
+                    "ru": "вход, выход; рот",
+                    "kk": "кіреберіс, шығаберіс; ауыз",
+                    "en": "entrance, exit; mouth"
+                  }
+                },
+                {
+                  "hanzi": "经过",
+                  "pinyin": "jīngguò",
+                  "translation": {
+                    "ru": "проходить мимо, через",
+                    "kk": "жанынан, арқылы өту",
+                    "en": "to pass by, to go through"
+                  }
+                },
+                {
+                  "hanzi": "向",
+                  "pinyin": "xiàng",
+                  "translation": {
+                    "ru": "в сторону, к",
+                    "kk": "-ға/-ге қарай",
+                    "en": "towards"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "向 + направление, 在 A 和 B 中间",
+                "kk": "向 + бағыт, 在 A 和 B 中间",
+                "en": "向 + direction, 在 A 和 B 中间"
+              },
+              "text": {
+                "ru": "向东走 — идти на восток, 向南走 — на юг. 向 похоже на 往, но подходит и для людей: 向他学习 — учиться у него. «Между»: 银行在公园和超市中间. 口 — место, где входят и выходят: 地铁口, 门口 — у входа. Стороны света легко найти в названиях городов: 南京, 北京.",
+                "kk": "向东走 — шығысқа жүру, 向南走 — оңтүстікке. 向 сөзі 往 сөзіне ұқсайды, бірақ адамға да қатысты: 向他学习 — одан үйрену. «Арасында»: 银行在公园和超市中间. 口 — кіріп-шығатын жер: 地铁口, 门口 — кіреберісте. Тараптар атауларда жиі кездеседі: 南京, 北京.",
+                "en": "向东走 is go east, 向南走 go south. 向 is like 往 but also works with people: 向他学习, learn from him. Between: 银行在公园和超市中间. 口 is where you go in or out: 地铁口, 门口, at the entrance. Compass points appear in place names: 南京, 北京."
+              },
+              "hanzi": "公园在什么地方？　在银行和学校中间，经过这条街道就到。",
+              "pinyin": "Gōngyuán zài shénme dìfang?　Zài yínháng hé xuéxiào zhōngjiān, jīngguò zhè tiáo jiēdào jiù dào.",
+              "translation": {
+                "ru": "Где находится парк?　Между банком и школой, пройдёте эту улицу — и вы на месте.",
+                "kk": "Саябақ қай жерде?　Банк пен мектептің арасында, осы көшеден өтсеңіз, жетесіз.",
+                "en": "Where is the park?　Between the bank and the school, just past this street."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：对不起，银行在什么地方？\nB：你看地图。从地铁口向东走，经过一个公园。\nA：到了公园，向南走还是向西走？\nB：向南走，走五分钟就到。\nA：是这条街道吗？\nB：对，银行在超市和学校中间。",
+              "pinyin": "A: Duìbuqǐ, yínháng zài shénme dìfang?\nB: Nǐ kàn dìtú. Cóng dìtiěkǒu xiàng dōng zǒu, jīngguò yí ge gōngyuán.\nA: Dàole gōngyuán, xiàng nán zǒu háishi xiàng xī zǒu?\nB: Xiàng nán zǒu, zǒu wǔ fēnzhōng jiù dào.\nA: Shì zhè tiáo jiēdào ma?\nB: Duì, yínháng zài chāoshì hé xuéxiào zhōngjiān.",
+              "translation": {
+                "ru": "A: Извините, где находится банк?\nB: Посмотрите на карту. От метро идите на восток, мимо парка.\nA: А от парка — на юг или на запад?\nB: На юг, через пять минут будете на месте.\nA: Это вот эта улица?\nB: Да, банк между супермаркетом и школой.",
+                "kk": "A: Кешіріңіз, банк қай жерде?\nB: Картаға қараңыз. Метродан шығысқа қарай жүріңіз, саябақтың жанынан өтесіз.\nA: Саябақтан оңтүстікке ме, әлде батысқа ма?\nB: Оңтүстікке, бес минутта жетесіз.\nA: Мына көше ме?\nB: Иә, банк супермаркет пен мектептің арасында.",
+                "en": "A: Excuse me, where is the bank?\nB: Look at the map. From the metro exit go east, past a park.\nA: At the park, do I go south or west?\nB: South, it’s a five-minute walk.\nA: Is it this street?\nB: Yes, the bank is between the supermarket and the school."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "directions-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "东 — восток; 西 — запад; 南 — юг; 中间 — посередине, между.",
+                "kk": "东 — шығыс; 西 — батыс; 南 — оңтүстік; 中间 — ортада, арасында.",
+                "en": "东 — east; 西 — west; 南 — south; 中间 — in the middle, between."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "东",
+                    "kk": "东",
+                    "en": "东"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "西",
+                    "kk": "西",
+                    "en": "西"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "南",
+                    "kk": "南",
+                    "en": "南"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "中间",
+                    "kk": "中间",
+                    "en": "中间"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "запад",
+                    "kk": "батыс",
+                    "en": "west"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "юг",
+                    "kk": "оңтүстік",
+                    "en": "south"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "посередине, между",
+                    "kk": "ортада, арасында",
+                    "en": "in the middle, between"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "восток",
+                    "kk": "шығыс",
+                    "en": "east"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "directions-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Идите на восток»?",
+                "kk": "«Шығысқа қарай жүріңіз» қалай айтылады?",
+                "en": "How do you say “Go east”?"
+              },
+              "explanation": {
+                "ru": "向 + направление + 走.",
+                "kk": "向 + бағыт + 走.",
+                "en": "向 + direction + 走."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "请走东向。",
+                    "kk": "请走东向。",
+                    "en": "请走东向。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "请向东走。",
+                    "kk": "请向东走。",
+                    "en": "请向东走。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "请东走向。",
+                    "kk": "请东走向。",
+                    "en": "请东走向。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "directions-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Парк между банком и школой» (банк, затем школа).",
+                "kk": "«Саябақ банк пен мектептің арасында» сөйлемін құрастырыңыз (банк, содан кейін мектеп).",
+                "en": "Build “The park is between the bank and the school” (bank first)."
+              },
+              "explanation": {
+                "ru": "在 A 和 B 中间 — между A и B.",
+                "kk": "在 A 和 B 中间 — A мен B арасында.",
+                "en": "在 A 和 B 中间 is between A and B."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "中间",
+                    "kk": "中间",
+                    "en": "中间"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "和学校",
+                    "kk": "和学校",
+                    "en": "和学校"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "银行",
+                    "kk": "银行",
+                    "en": "银行"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "公园",
+                    "kk": "公园",
+                    "en": "公园"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "directions-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Идите на юг»: ___南走。",
+                "kk": "«Оңтүстікке қарай жүріңіз»: ___南走。",
+                "en": "“Go south”: ___南走。"
+              },
+              "explanation": {
+                "ru": "Подходят оба слова: 向南走, 往南走.",
+                "kk": "Екі сөз де дұрыс: 向南走, 往南走.",
+                "en": "Both words work: 向南走, 往南走."
+              },
+              "kind": "gap",
+              "accepted": [
+                "向",
+                "往"
+              ]
+            },
+            {
+              "id": "directions-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «банк».",
+                "kk": "Иероглифпен жазыңыз: «банк».",
+                "en": "Write in Chinese characters: “bank”."
+              },
+              "explanation": {
+                "ru": "银行 (yínháng) — банк.",
+                "kk": "银行 (yínháng) — банк.",
+                "en": "银行 (yínháng) — bank."
+              },
+              "kind": "input",
+              "accepted": [
+                "银行"
+              ]
+            },
+            {
+              "id": "directions-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 你向西走，经过一个公园，就能看见图书馆。 Куда идёт собеседник?",
+                "kk": "A: 你向西走，经过一个公园，就能看见图书馆。 Әңгімелесуші қайда барады?",
+                "en": "A: 你向西走，经过一个公园，就能看见图书馆。 Where is the other person going?"
+              },
+              "explanation": {
+                "ru": "Парк только по пути (经过), цель — 图书馆.",
+                "kk": "Саябақ тек жол бойында (经过), мақсат — 图书馆.",
+                "en": "The park is only on the way (经过); the goal is 图书馆."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В банк",
+                    "kk": "Банкке",
+                    "en": "To the bank"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "В парк",
+                    "kk": "Саябаққа",
+                    "en": "To the park"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В библиотеку",
+                    "kk": "Кітапханаға",
+                    "en": "To the library"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-flight",
+      "draft": {
+        "title": {
+          "ru": "Перелёт",
+          "kk": "Ұшақпен сапар",
+          "en": "The flight"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: собраться в поездку, договориться о встрече и сказать «если…, то…».",
+                "kk": "Мақсат: сапарға дайындалу, күтіп алу туралы келісу және «егер…, онда…» деп айту.",
+                "en": "Goal: get ready for a trip, arrange to be met and say “if…, then…”."
+              },
+              "hanzi": "你带护照了吗？",
+              "pinyin": "Nǐ dài hùzhào le ma?",
+              "translation": {
+                "ru": "Ты взял паспорт?",
+                "kk": "Паспортыңды алдың ба?",
+                "en": "Have you got your passport?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "护照",
+                  "pinyin": "hùzhào",
+                  "translation": {
+                    "ru": "заграничный паспорт",
+                    "kk": "шетелдік паспорт",
+                    "en": "passport"
+                  }
+                },
+                {
+                  "hanzi": "起飞",
+                  "pinyin": "qǐfēi",
+                  "translation": {
+                    "ru": "взлетать",
+                    "kk": "ұшып шығу",
+                    "en": "to take off"
+                  }
+                },
+                {
+                  "hanzi": "船",
+                  "pinyin": "chuán",
+                  "translation": {
+                    "ru": "корабль, лодка",
+                    "kk": "кеме, қайық",
+                    "en": "ship, boat"
+                  }
+                },
+                {
+                  "hanzi": "带",
+                  "pinyin": "dài",
+                  "translation": {
+                    "ru": "брать с собой",
+                    "kk": "өзімен бірге алу",
+                    "en": "to take along"
+                  }
+                },
+                {
+                  "hanzi": "接",
+                  "pinyin": "jiē",
+                  "translation": {
+                    "ru": "встречать; отвечать на звонок",
+                    "kk": "күтіп алу; қоңырауға жауап беру",
+                    "en": "to meet, to pick up; to answer a call"
+                  }
+                },
+                {
+                  "hanzi": "离开",
+                  "pinyin": "líkāi",
+                  "translation": {
+                    "ru": "покидать, уезжать",
+                    "kk": "кету, тастап шығу",
+                    "en": "to leave"
+                  }
+                },
+                {
+                  "hanzi": "信用卡",
+                  "pinyin": "xìnyòngkǎ",
+                  "translation": {
+                    "ru": "кредитная карта",
+                    "kk": "несие картасы",
+                    "en": "credit card"
+                  }
+                },
+                {
+                  "hanzi": "照相机",
+                  "pinyin": "zhàoxiàngjī",
+                  "translation": {
+                    "ru": "фотоаппарат",
+                    "kk": "фотоаппарат",
+                    "en": "camera"
+                  }
+                },
+                {
+                  "hanzi": "国家",
+                  "pinyin": "guójiā",
+                  "translation": {
+                    "ru": "страна, государство",
+                    "kk": "ел, мемлекет",
+                    "en": "country"
+                  }
+                },
+                {
+                  "hanzi": "世界",
+                  "pinyin": "shìjiè",
+                  "translation": {
+                    "ru": "мир",
+                    "kk": "әлем",
+                    "en": "world"
+                  }
+                },
+                {
+                  "hanzi": "如果",
+                  "pinyin": "rúguǒ",
+                  "translation": {
+                    "ru": "если",
+                    "kk": "егер",
+                    "en": "if"
+                  }
+                },
+                {
+                  "hanzi": "万",
+                  "pinyin": "wàn",
+                  "translation": {
+                    "ru": "десять тысяч",
+                    "kk": "он мың",
+                    "en": "ten thousand"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Условие: 如果…就…",
+                "kk": "Шарт: 如果…就…",
+                "en": "Condition: 如果…就…"
+              },
+              "text": {
+                "ru": "如果 вводит условие, 就 — следствие и стоит перед глаголом: 如果你到了，就给我打电话 — если приедешь, позвони мне. Числа больше 9999 считают десятками тысяч: 一万 — 10 000, 十万 — 100 000, 一百万 — миллион. 带 — взять с собой, 拿 — взять в руку.",
+                "kk": "如果 шартты, 就 салдарды білдіреді және етістіктің алдында тұрады: 如果你到了，就给我打电话 — жетсең, маған қоңырау шал. 9999-дан үлкен сандар он мыңдықпен саналады: 一万 — 10 000, 十万 — 100 000, 一百万 — миллион. 带 — өзімен бірге алу, 拿 — қолға алу.",
+                "en": "如果 gives the condition; 就 marks the result and goes before the verb: 如果你到了，就给我打电话, call me if you arrive. Numbers above 9999 are counted in ten-thousands: 一万 is 10,000, 十万 100,000, 一百万 a million. 带 is to take along, 拿 to take in the hand."
+              },
+              "hanzi": "如果明天下雨，你还去吗？　如果下雨，我就不去了。",
+              "pinyin": "Rúguǒ míngtiān xià yǔ, nǐ hái qù ma?　Rúguǒ xià yǔ, wǒ jiù bú qù le.",
+              "translation": {
+                "ru": "Если завтра будет дождь, ты всё равно поедешь?　Если дождь, то не поеду.",
+                "kk": "Ертең жаңбыр жауса, бәрібір барасың ба?　Жаңбыр жауса, бармаймын.",
+                "en": "If it rains tomorrow, will you still go?　If it rains, I won’t."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：飞机几点起飞？\nB：十点半，我们七点就要离开家。你带护照了吗？\nA：带了，信用卡和照相机也带了。\nB：如果你到了，就给我打电话，我朋友去机场接你。\nA：太好了！我这次要去三个国家。\nB：真好！我也想去看看世界。",
+              "pinyin": "A: Fēijī jǐ diǎn qǐfēi?\nB: Shí diǎn bàn, wǒmen qī diǎn jiù yào líkāi jiā. Nǐ dài hùzhào le ma?\nA: Dài le, xìnyòngkǎ hé zhàoxiàngjī yě dài le.\nB: Rúguǒ nǐ dào le, jiù gěi wǒ dǎ diànhuà, wǒ péngyou qù jīchǎng jiē nǐ.\nA: Tài hǎo le! Wǒ zhè cì yào qù sān ge guójiā.\nB: Zhēn hǎo! Wǒ yě xiǎng qù kànkan shìjiè.",
+              "translation": {
+                "ru": "A: Во сколько вылет?\nB: В 10:30, из дома нужно выйти уже в семь. Ты взял паспорт?\nA: Взял, кредитную карту и фотоаппарат тоже.\nB: Как прилетишь, позвони мне, мой друг встретит тебя в аэропорту.\nA: Отлично! В этот раз я побываю в трёх странах.\nB: Здорово! Я тоже хочу посмотреть мир.",
+                "kk": "A: Ұшақ сағат нешеде ұшады?\nB: 10:30-да, үйден жетіде шығуымыз керек. Паспортыңды алдың ба?\nA: Алдым, несие картасы мен фотоаппаратты да алдым.\nB: Жетсең, маған қоңырау шал, досым сені әуежайдан күтіп алады.\nA: Тамаша! Бұл жолы үш елге барамын.\nB: Керемет! Мен де әлемді көргім келеді.",
+                "en": "A: What time does the plane take off?\nB: At half past ten, we have to leave home at seven. Have you got your passport?\nA: Yes, and my credit card and camera too.\nB: When you arrive, call me, my friend will meet you at the airport.\nA: Great! I’m visiting three countries this time.\nB: Wonderful! I’d like to see the world too."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "flight-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "护照 — заграничный паспорт; 船 — корабль, лодка; 信用卡 — кредитная карта; 照相机 — фотоаппарат.",
+                "kk": "护照 — шетелдік паспорт; 船 — кеме, қайық; 信用卡 — несие картасы; 照相机 — фотоаппарат.",
+                "en": "护照 — passport; 船 — ship, boat; 信用卡 — credit card; 照相机 — camera."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "护照",
+                    "kk": "护照",
+                    "en": "护照"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "船",
+                    "kk": "船",
+                    "en": "船"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "信用卡",
+                    "kk": "信用卡",
+                    "en": "信用卡"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "照相机",
+                    "kk": "照相机",
+                    "en": "照相机"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "корабль, лодка",
+                    "kk": "кеме, қайық",
+                    "en": "ship, boat"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "кредитная карта",
+                    "kk": "несие картасы",
+                    "en": "credit card"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "фотоаппарат",
+                    "kk": "фотоаппарат",
+                    "en": "camera"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "заграничный паспорт",
+                    "kk": "шетелдік паспорт",
+                    "en": "passport"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "flight-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Если пойдёт дождь, я не пойду»: ___下雨，我就不去。",
+                "kk": "«Жаңбыр жауса, бармаймын»: ___下雨，我就不去。",
+                "en": "“If it rains, I won’t go”: ___下雨，我就不去。"
+              },
+              "explanation": {
+                "ru": "Условие вводит 如果, в паре с ним 就.",
+                "kk": "Шартты 如果 білдіреді, жұбы — 就.",
+                "en": "如果 introduces a condition and pairs with 就."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "如果",
+                    "kk": "如果",
+                    "en": "如果"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "为了",
+                    "kk": "为了",
+                    "en": "为了"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "虽然",
+                    "kk": "虽然",
+                    "en": "虽然"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "flight-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я еду в аэропорт встречать друга».",
+                "kk": "«Мен әуежайға досымды күтіп алуға барамын» сөйлемін құрастырыңыз.",
+                "en": "Build “I am going to the airport to meet a friend”."
+              },
+              "explanation": {
+                "ru": "Сначала 去 + место, затем цель: 接朋友.",
+                "kk": "Алдымен 去 + орын, содан кейін мақсат: 接朋友.",
+                "en": "First 去 + place, then the purpose: 接朋友."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "朋友",
+                    "kk": "朋友",
+                    "en": "朋友"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "接",
+                    "kk": "接",
+                    "en": "接"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "机场",
+                    "kk": "机场",
+                    "en": "机场"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "去",
+                    "kk": "去",
+                    "en": "去"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "flight-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Впишите один иероглиф: 10 000 — это 一___。",
+                "kk": "Бір иероглиф жазыңыз: 10 000 — бұл 一___。",
+                "en": "Fill in one character: 10,000 is 一___。"
+              },
+              "explanation": {
+                "ru": "万 (wàn) — десять тысяч.",
+                "kk": "万 (wàn) — он мың.",
+                "en": "万 (wàn) is ten thousand."
+              },
+              "kind": "gap",
+              "accepted": [
+                "万"
+              ]
+            },
+            {
+              "id": "flight-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «мир».",
+                "kk": "Иероглифпен жазыңыз: «әлем».",
+                "en": "Write in Chinese characters: “world”."
+              },
+              "explanation": {
+                "ru": "世界 (shìjiè) — мир.",
+                "kk": "世界 (shìjiè) — әлем.",
+                "en": "世界 (shìjiè) — world."
+              },
+              "kind": "input",
+              "accepted": [
+                "世界"
+              ]
+            },
+            {
+              "id": "flight-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 飞机九点起飞，我们六点半离开家。 Когда они выходят из дома?",
+                "kk": "A: 飞机九点起飞，我们六点半离开家。 Олар үйден қашан шығады?",
+                "en": "A: 飞机九点起飞，我们六点半离开家。 When do they leave home?"
+              },
+              "explanation": {
+                "ru": "六点半离开家 — выходят в 6:30, в 9:00 вылет.",
+                "kk": "六点半离开家 — 6:30-да шығады, 9:00-де ұшақ ұшады.",
+                "en": "六点半离开家: they leave at 6:30; the flight is at 9:00."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "9:00",
+                    "kk": "9:00",
+                    "en": "9:00"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "6:30",
+                    "kk": "6:30",
+                    "en": "6:30"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "6:15",
+                    "kk": "6:15",
+                    "en": "6:15"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-city",
+      "draft": {
+        "title": {
+          "ru": "Город меняется",
+          "kk": "Қала өзгеруде",
+          "en": "A changing city"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сравнить город раньше и теперь и рассказать, чем он известен.",
+                "kk": "Мақсат: қаланың бұрынғысы мен қазіргісін салыстыру және немен танымал екенін айту.",
+                "en": "Goal: compare a city then and now and say what it is known for."
+              },
+              "hanzi": "这个城市的变化真大！",
+              "pinyin": "Zhège chéngshì de biànhuà zhēn dà!",
+              "translation": {
+                "ru": "Как сильно изменился этот город!",
+                "kk": "Бұл қала қатты өзгеріпті!",
+                "en": "This city has changed so much!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "城市",
+                  "pinyin": "chéngshì",
+                  "translation": {
+                    "ru": "город",
+                    "kk": "қала",
+                    "en": "city"
+                  }
+                },
+                {
+                  "hanzi": "有名",
+                  "pinyin": "yǒumíng",
+                  "translation": {
+                    "ru": "известный",
+                    "kk": "танымал",
+                    "en": "famous"
+                  }
+                },
+                {
+                  "hanzi": "文化",
+                  "pinyin": "wénhuà",
+                  "translation": {
+                    "ru": "культура",
+                    "kk": "мәдениет",
+                    "en": "culture"
+                  }
+                },
+                {
+                  "hanzi": "北方",
+                  "pinyin": "běifāng",
+                  "translation": {
+                    "ru": "север, северная часть",
+                    "kk": "солтүстік",
+                    "en": "the north"
+                  }
+                },
+                {
+                  "hanzi": "黄河",
+                  "pinyin": "Huáng Hé",
+                  "translation": {
+                    "ru": "река Хуанхэ (Жёлтая река)",
+                    "kk": "Хуанхэ (Сары өзен)",
+                    "en": "the Yellow River"
+                  }
+                },
+                {
+                  "hanzi": "变化",
+                  "pinyin": "biànhuà",
+                  "translation": {
+                    "ru": "изменение, меняться",
+                    "kk": "өзгеріс, өзгеру",
+                    "en": "change, to change"
+                  }
+                },
+                {
+                  "hanzi": "环境",
+                  "pinyin": "huánjìng",
+                  "translation": {
+                    "ru": "окружающая среда, обстановка",
+                    "kk": "қоршаған орта, жағдай",
+                    "en": "environment"
+                  }
+                },
+                {
+                  "hanzi": "过去",
+                  "pinyin": "guòqù",
+                  "translation": {
+                    "ru": "прошлое, раньше",
+                    "kk": "өткен шақ, бұрын",
+                    "en": "the past"
+                  }
+                },
+                {
+                  "hanzi": "以前",
+                  "pinyin": "yǐqián",
+                  "translation": {
+                    "ru": "раньше, до",
+                    "kk": "бұрын, дейін",
+                    "en": "before, formerly"
+                  }
+                },
+                {
+                  "hanzi": "越",
+                  "pinyin": "yuè",
+                  "translation": {
+                    "ru": "всё более (越来越)",
+                    "kk": "барған сайын (越来越)",
+                    "en": "more and more (越来越)"
+                  }
+                },
+                {
+                  "hanzi": "几乎",
+                  "pinyin": "jīhū",
+                  "translation": {
+                    "ru": "почти",
+                    "kk": "дерлік",
+                    "en": "almost"
+                  }
+                },
+                {
+                  "hanzi": "节日",
+                  "pinyin": "jiérì",
+                  "translation": {
+                    "ru": "праздник",
+                    "kk": "мереке",
+                    "en": "festival, holiday"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "越来越 — всё более",
+                "kk": "越来越 — барған сайын",
+                "en": "越来越: more and more"
+              },
+              "text": {
+                "ru": "越来越 + признак: 天气越来越冷 — становится всё холоднее. 很 здесь не нужно. 越 A 越 B — «чем больше A, тем больше B»: 越快越好 — чем быстрее, тем лучше. 几乎 — почти: 几乎没有 — почти нет. 以前 — раньше; после срока — «до»: 吃饭以前 — перед едой.",
+                "kk": "越来越 + сын: 天气越来越冷 — күн барған сайын суып барады. Мұнда 很 керек емес. 越 A 越 B — «неғұрлым A, соғұрлым B»: 越快越好 — неғұрлым тез болса, соғұрлым жақсы. 几乎 — дерлік: 几乎没有 — жоқтың қасы. 以前 — бұрын; әрекеттен кейін — «дейін»: 吃饭以前 — тамақтан бұрын.",
+                "en": "越来越 + adjective: 天气越来越冷, it is getting colder and colder. Do not add 很. 越 A 越 B is the more A, the more B: 越快越好, the faster the better. 几乎 is almost: 几乎没有, hardly any. 以前 is formerly; after an action it means before: 吃饭以前, before eating."
+              },
+              "hanzi": "你的中文怎么样了？　越来越好，我几乎每天都练习。",
+              "pinyin": "Nǐ de zhōngwén zěnmeyàng le?　Yuè lái yuè hǎo, wǒ jīhū měi tiān dōu liànxí.",
+              "translation": {
+                "ru": "Как твой китайский?　Всё лучше, я занимаюсь почти каждый день.",
+                "kk": "Қытай тілің қалай?　Барған сайын жақсы, күн сайын дерлік жаттығамын.",
+                "en": "How is your Chinese?　Better and better, I practise almost every day."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个城市的变化真大！\nB：对，以前这儿几乎没有高楼，现在越来越多了。\nA：环境怎么样？\nB：比过去好，街道越来越干净。\nA：这儿有什么有名的地方？\nB：黄河就在附近。北方的文化很有意思，节日的时候大家都来这儿玩。",
+              "pinyin": "A: Zhège chéngshì de biànhuà zhēn dà!\nB: Duì, yǐqián zhèr jīhū méiyǒu gāo lóu, xiànzài yuè lái yuè duō le.\nA: Huánjìng zěnmeyàng?\nB: Bǐ guòqù hǎo, jiēdào yuè lái yuè gānjìng.\nA: Zhèr yǒu shénme yǒumíng de dìfang?\nB: Huáng Hé jiù zài fùjìn. Běifāng de wénhuà hěn yǒu yìsi, jiérì de shíhou dàjiā dōu lái zhèr wán.",
+              "translation": {
+                "ru": "A: Как сильно изменился этот город!\nB: Да, раньше здесь почти не было высоких зданий, а теперь их всё больше.\nA: А экология?\nB: Лучше, чем в прошлом, улицы всё чище.\nA: Какие здесь есть известные места?\nB: Рядом Хуанхэ. Культура севера очень интересная, в праздники все приезжают сюда погулять.",
+                "kk": "A: Бұл қала қатты өзгеріпті!\nB: Иә, бұрын мұнда биік үйлер жоқтың қасы еді, қазір барған сайын көбейіп жатыр.\nA: Қоршаған орта қалай?\nB: Бұрынғыдан жақсы, көшелер барған сайын тазарып келеді.\nA: Мұнда қандай танымал жерлер бар?\nB: Хуанхэ осы маңда. Солтүстіктің мәдениеті өте қызық, мерекеде бәрі осында келіп серуендейді.",
+                "en": "A: This city has changed so much!\nB: Yes, there used to be almost no tall buildings here, and now there are more and more.\nA: What is the environment like?\nB: Better than in the past, the streets are getting cleaner and cleaner.\nA: What famous places are there?\nB: The Yellow River is nearby. The culture of the north is very interesting, and everyone comes here during festivals."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "city-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "城市 — город; 文化 — культура; 环境 — окружающая среда, обстановка; 节日 — праздник.",
+                "kk": "城市 — қала; 文化 — мәдениет; 环境 — қоршаған орта, жағдай; 节日 — мереке.",
+                "en": "城市 — city; 文化 — culture; 环境 — environment; 节日 — festival, holiday."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "城市",
+                    "kk": "城市",
+                    "en": "城市"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "文化",
+                    "kk": "文化",
+                    "en": "文化"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "环境",
+                    "kk": "环境",
+                    "en": "环境"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "节日",
+                    "kk": "节日",
+                    "en": "节日"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "культура",
+                    "kk": "мәдениет",
+                    "en": "culture"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "окружающая среда, обстановка",
+                    "kk": "қоршаған орта, жағдай",
+                    "en": "environment"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "праздник",
+                    "kk": "мереке",
+                    "en": "festival, holiday"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "город",
+                    "kk": "қала",
+                    "en": "city"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "city-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Становится всё холоднее»?",
+                "kk": "«Күн барған сайын суып барады» қалай айтылады?",
+                "en": "How do you say “It is getting colder and colder”?"
+              },
+              "explanation": {
+                "ru": "越来越 стоит перед признаком, без 很.",
+                "kk": "越来越 сынның алдында, 很 сөзінсіз тұрады.",
+                "en": "越来越 goes before the adjective, without 很."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "天气很越来越冷。",
+                    "kk": "天气很越来越冷。",
+                    "en": "天气很越来越冷。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "天气越冷来越。",
+                    "kk": "天气越冷来越。",
+                    "en": "天气越冷来越。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "天气越来越冷。",
+                    "kk": "天气越来越冷。",
+                    "en": "天气越来越冷。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "city-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Улицы становятся всё чище».",
+                "kk": "«Көшелер барған сайын тазарып барады» сөйлемін құрастырыңыз.",
+                "en": "Build “The streets are getting cleaner and cleaner”."
+              },
+              "explanation": {
+                "ru": "越来越 + признак + 了.",
+                "kk": "越来越 + сын + 了.",
+                "en": "越来越 + adjective + 了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "干净",
+                    "kk": "干净",
+                    "en": "干净"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "越来越",
+                    "kk": "越来越",
+                    "en": "越来越"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "街道",
+                    "kk": "街道",
+                    "en": "街道"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "city-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Почти нет людей»: ___没有人。",
+                "kk": "«Адам жоқтың қасы»: ___没有人。",
+                "en": "“There is almost nobody”: ___没有人。"
+              },
+              "explanation": {
+                "ru": "几乎 — почти.",
+                "kk": "几乎 — дерлік.",
+                "en": "几乎 is almost."
+              },
+              "kind": "gap",
+              "accepted": [
+                "几乎"
+              ]
+            },
+            {
+              "id": "city-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «известный».",
+                "kk": "Иероглифпен жазыңыз: «танымал».",
+                "en": "Write in Chinese characters: “famous”."
+              },
+              "explanation": {
+                "ru": "有名 (yǒumíng) — известный.",
+                "kk": "有名 (yǒumíng) — танымал.",
+                "en": "有名 (yǒumíng) — famous."
+              },
+              "kind": "input",
+              "accepted": [
+                "有名"
+              ]
+            },
+            {
+              "id": "city-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 以前这儿没有地铁，现在有三条。 Что изменилось?",
+                "kk": "A: 以前这儿没有地铁，现在有三条。 Не өзгерді?",
+                "en": "A: 以前这儿没有地铁，现在有三条。 What has changed?"
+              },
+              "explanation": {
+                "ru": "以前没有 — раньше не было, 现在有 — теперь есть.",
+                "kk": "以前没有 — бұрын болмаған, 现在有 — қазір бар.",
+                "en": "以前没有: there was none before; 现在有: now there is."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Метро появилось",
+                    "kk": "Метро пайда болды",
+                    "en": "There is a metro now"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Метро закрыли",
+                    "kk": "Метро жабылды",
+                    "en": "The metro was closed"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ничего",
+                    "kk": "Ештеңе",
+                    "en": "Nothing"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-zoo",
+      "draft": {
+        "title": {
+          "ru": "В зоопарке",
+          "kk": "Хайуанаттар бағында",
+          "en": "At the zoo"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о животных и природе и назвать необходимое условие.",
+                "kk": "Мақсат: жануарлар мен табиғат туралы айту және қажетті шартты атау.",
+                "en": "Goal: talk about animals and nature and state a necessary condition."
+              },
+              "hanzi": "你最喜欢什么动物？",
+              "pinyin": "Nǐ zuì xǐhuan shénme dòngwù?",
+              "translation": {
+                "ru": "Какое животное ты любишь больше всего?",
+                "kk": "Қай жануарды бәрінен де жақсы көресің?",
+                "en": "What is your favourite animal?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "动物",
+                  "pinyin": "dòngwù",
+                  "translation": {
+                    "ru": "животное",
+                    "kk": "жануар",
+                    "en": "animal"
+                  }
+                },
+                {
+                  "hanzi": "熊猫",
+                  "pinyin": "xióngmāo",
+                  "translation": {
+                    "ru": "панда",
+                    "kk": "панда",
+                    "en": "panda"
+                  }
+                },
+                {
+                  "hanzi": "鸟",
+                  "pinyin": "niǎo",
+                  "translation": {
+                    "ru": "птица",
+                    "kk": "құс",
+                    "en": "bird"
+                  }
+                },
+                {
+                  "hanzi": "马",
+                  "pinyin": "mǎ",
+                  "translation": {
+                    "ru": "лошадь",
+                    "kk": "жылқы",
+                    "en": "horse"
+                  }
+                },
+                {
+                  "hanzi": "树",
+                  "pinyin": "shù",
+                  "translation": {
+                    "ru": "дерево",
+                    "kk": "ағаш",
+                    "en": "tree"
+                  }
+                },
+                {
+                  "hanzi": "草",
+                  "pinyin": "cǎo",
+                  "translation": {
+                    "ru": "трава",
+                    "kk": "шөп",
+                    "en": "grass"
+                  }
+                },
+                {
+                  "hanzi": "花",
+                  "pinyin": "huā",
+                  "translation": {
+                    "ru": "цветок",
+                    "kk": "гүл",
+                    "en": "flower"
+                  }
+                },
+                {
+                  "hanzi": "月亮",
+                  "pinyin": "yuèliang",
+                  "translation": {
+                    "ru": "луна",
+                    "kk": "ай",
+                    "en": "moon"
+                  }
+                },
+                {
+                  "hanzi": "太阳",
+                  "pinyin": "tàiyáng",
+                  "translation": {
+                    "ru": "солнце",
+                    "kk": "күн",
+                    "en": "sun"
+                  }
+                },
+                {
+                  "hanzi": "爬山",
+                  "pinyin": "pá shān",
+                  "translation": {
+                    "ru": "подниматься в горы",
+                    "kk": "тауға шығу",
+                    "en": "to climb a mountain, to hike"
+                  }
+                },
+                {
+                  "hanzi": "小心",
+                  "pinyin": "xiǎoxīn",
+                  "translation": {
+                    "ru": "осторожно, осторожный",
+                    "kk": "абайла, сақ",
+                    "en": "careful, be careful"
+                  }
+                },
+                {
+                  "hanzi": "只有",
+                  "pinyin": "zhǐyǒu",
+                  "translation": {
+                    "ru": "только если, только",
+                    "kk": "тек … ғана",
+                    "en": "only if, only"
+                  }
+                },
+                {
+                  "hanzi": "才",
+                  "pinyin": "cái",
+                  "translation": {
+                    "ru": "только тогда, лишь",
+                    "kk": "сонда ғана",
+                    "en": "only then"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Необходимое условие: 只有…才…",
+                "kk": "Қажетті шарт: 只有…才…",
+                "en": "A necessary condition: 只有…才…"
+              },
+              "text": {
+                "ru": "只有 вводит единственное условие, 才 стоит перед глаголом: 只有努力，才能学好 — только если стараться, можно хорошо выучить. Сравните: 如果…就… — если так, то получится; 只有…才… — иначе не получится. 只 здесь читается zhǐ, а счётное слово 只 — zhī: 一只鸟.",
+                "kk": "只有 жалғыз шартты білдіреді, 才 етістіктің алдында тұрады: 只有努力，才能学好 — тек тырысқанда ғана жақсы үйренуге болады. Салыстырыңыз: 如果…就… — солай болса, болады; 只有…才… — әйтпесе болмайды. Мұнда 只 zhǐ деп оқылады, ал есептік сөз 只 — zhī: 一只鸟.",
+                "en": "只有 gives the only condition and 才 goes before the verb: 只有努力，才能学好, only by working hard can you learn well. Compare: 如果…就… means if so, it works; 只有…才… means otherwise it does not. Here 只 is read zhǐ; the measure word 只 is zhī: 一只鸟."
+              },
+              "hanzi": "什么时候能看见熊猫？　只有早上去，才能看见。",
+              "pinyin": "Shénme shíhou néng kànjiàn xióngmāo?　Zhǐyǒu zǎoshang qù, cái néng kànjiàn.",
+              "translation": {
+                "ru": "Когда можно увидеть панду?　Только если пойти утром.",
+                "kk": "Панданы қашан көруге болады?　Тек таңертең барғанда ғана.",
+                "en": "When can you see the panda?　Only if you go in the morning."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你最喜欢什么动物？\nB：熊猫！你看，它在树上，太可爱了！\nA：小心，别离它太近。那边有马在吃草。\nB：花和鸟也很漂亮。今天太阳真大，有点儿热。\nA：明天我们去爬山吧。\nB：好，只有早上去，才不热。",
+              "pinyin": "A: Nǐ zuì xǐhuan shénme dòngwù?\nB: Xióngmāo! Nǐ kàn, tā zài shù shang, tài kě’ài le!\nA: Xiǎoxīn, bié lí tā tài jìn. Nàbiān yǒu mǎ zài chī cǎo.\nB: Huā hé niǎo yě hěn piàoliang. Jīntiān tàiyáng zhēn dà, yǒudiǎnr rè.\nA: Míngtiān wǒmen qù pá shān ba.\nB: Hǎo, zhǐyǒu zǎoshang qù, cái bú rè.",
+              "translation": {
+                "ru": "A: Какое животное ты любишь больше всего?\nB: Панду! Смотри, она на дереве, какая милая!\nA: Осторожно, не подходи слишком близко. Там лошади едят траву.\nB: Цветы и птицы тоже красивые. Сегодня яркое солнце, жарковато.\nA: Давай завтра пойдём в горы.\nB: Давай, только утром, иначе будет жарко.",
+                "kk": "A: Қай жануарды бәрінен де жақсы көресің?\nB: Панданы! Қара, ол ағашта отыр, қандай сүйкімді!\nA: Абайла, оған тым жақындама. Ана жақта жылқылар шөп жеп жүр.\nB: Гүлдер мен құстар да әдемі. Бүгін күн қатты, ыстықтау.\nA: Ертең тауға шығайық.\nB: Жарайды, тек таңертең барсақ қана ыстық болмайды.",
+                "en": "A: What is your favourite animal?\nB: The panda! Look, it’s in the tree, it’s so cute!\nA: Careful, don’t get too close. There are horses eating grass over there.\nB: The flowers and birds are pretty too. The sun is strong today, it’s a bit hot.\nA: Let’s go hiking tomorrow.\nB: OK, only if we go in the morning will it not be hot."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zoo-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "熊猫 — панда; 鸟 — птица; 马 — лошадь; 树 — дерево.",
+                "kk": "熊猫 — панда; 鸟 — құс; 马 — жылқы; 树 — ағаш.",
+                "en": "熊猫 — panda; 鸟 — bird; 马 — horse; 树 — tree."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "熊猫",
+                    "kk": "熊猫",
+                    "en": "熊猫"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "鸟",
+                    "kk": "鸟",
+                    "en": "鸟"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "马",
+                    "kk": "马",
+                    "en": "马"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "树",
+                    "kk": "树",
+                    "en": "树"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "птица",
+                    "kk": "құс",
+                    "en": "bird"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лошадь",
+                    "kk": "жылқы",
+                    "en": "horse"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "дерево",
+                    "kk": "ағаш",
+                    "en": "tree"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "панда",
+                    "kk": "панда",
+                    "en": "panda"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "zoo-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Только если стараться, можно хорошо выучить»: 只有努力，___能学好。",
+                "kk": "«Тек тырысқанда ғана жақсы үйренуге болады»: 只有努力，___能学好。",
+                "en": "“Only by working hard can you learn well”: 只有努力，___能学好。"
+              },
+              "explanation": {
+                "ru": "只有 работает в паре с 才.",
+                "kk": "只有 сөзінің жұбы — 才.",
+                "en": "只有 pairs with 才."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "但是",
+                    "kk": "但是",
+                    "en": "但是"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "才",
+                    "kk": "才",
+                    "en": "才"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "所以",
+                    "kk": "所以",
+                    "en": "所以"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "zoo-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Лошадь ест траву» (сейчас).",
+                "kk": "«Жылқы шөп жеп тұр» сөйлемін құрастырыңыз.",
+                "en": "Build “The horse is eating grass”."
+              },
+              "explanation": {
+                "ru": "在 + глагол — действие идёт сейчас.",
+                "kk": "在 + етістік — әрекет қазір жүріп жатыр.",
+                "en": "在 + verb shows an action in progress."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "草",
+                    "kk": "草",
+                    "en": "草"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "吃",
+                    "kk": "吃",
+                    "en": "吃"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "马",
+                    "kk": "马",
+                    "en": "马"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "zoo-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Осторожно, машина!»: ___，有车！",
+                "kk": "«Абайла, көлік!»: ___，有车！",
+                "en": "“Careful, a car!”: ___，有车！"
+              },
+              "explanation": {
+                "ru": "小心 — осторожно.",
+                "kk": "小心 — абайла.",
+                "en": "小心 means careful."
+              },
+              "kind": "gap",
+              "accepted": [
+                "小心"
+              ]
+            },
+            {
+              "id": "zoo-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «солнце».",
+                "kk": "Иероглифпен жазыңыз: «күн».",
+                "en": "Write in Chinese characters: “sun”."
+              },
+              "explanation": {
+                "ru": "太阳 (tàiyáng) — солнце.",
+                "kk": "太阳 (tàiyáng) — күн.",
+                "en": "太阳 (tàiyáng) — sun."
+              },
+              "kind": "input",
+              "accepted": [
+                "太阳"
+              ]
+            },
+            {
+              "id": "zoo-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 Кого больше всего любит сестра?",
+                "kk": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 Әпкесі нені бәрінен де жақсы көреді?",
+                "en": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 What does the sister like most?"
+              },
+              "explanation": {
+                "ru": "姐姐最喜欢鸟 — сестра больше всего любит птиц.",
+                "kk": "姐姐最喜欢鸟 — әпкем құстарды бәрінен де жақсы көреді.",
+                "en": "姐姐最喜欢鸟: the sister likes birds most."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лошадей",
+                    "kk": "Жылқыны",
+                    "en": "Horses"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Панд",
+                    "kk": "Панданы",
+                    "en": "Pandas"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Птиц",
+                    "kk": "Құстарды",
+                    "en": "Birds"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-module4-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 3, модуль 4",
+          "kk": "Қорытынды тест: HSK 3, 4-модуль",
+          "en": "Final quiz: HSK 3, module 4"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 16–20 раздела HSK 3: транспорт, дорога, перелёт, город и природа. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 3.",
+                "kk": "Тестте HSK 3 бөлімінің 16–20 сабақтары бойынша 10 тапсырма бар: көлік, жол, ұшақпен сапар, қала және табиғат. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 3 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 16–20 of the HSK 3 section: transport, directions, flights, the city and nature. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 3 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "commute-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Сколько времени: 九点三刻？",
+                "kk": "九点三刻 — сағат неше?",
+                "en": "What time is 九点三刻?"
+              },
+              "explanation": {
+                "ru": "三刻 — три четверти часа, 45 минут.",
+                "kk": "三刻 — үш ширек, 45 минут.",
+                "en": "三刻 is three quarters, 45 minutes."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "9:30",
+                    "kk": "9:30",
+                    "en": "9:30"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "9:15",
+                    "kk": "9:15",
+                    "en": "9:15"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "9:45",
+                    "kk": "9:45",
+                    "en": "9:45"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "commute-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я часто езжу в школу на велосипеде».",
+                "kk": "«Мен мектепке жиі велосипедпен барамын» сөйлемін құрастырыңыз.",
+                "en": "Build “I often go to school by bicycle”."
+              },
+              "explanation": {
+                "ru": "Способ стоит перед целью: 骑自行车 + 去学校.",
+                "kk": "Тәсіл мақсаттың алдында тұрады: 骑自行车 + 去学校.",
+                "en": "The means goes before the destination: 骑自行车 + 去学校."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "去学校",
+                    "kk": "去学校",
+                    "en": "去学校"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "骑自行车",
+                    "kk": "骑自行车",
+                    "en": "骑自行车"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "经常",
+                    "kk": "经常",
+                    "en": "经常"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "directions-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Идите на юг»: ___南走。",
+                "kk": "«Оңтүстікке қарай жүріңіз»: ___南走。",
+                "en": "“Go south”: ___南走。"
+              },
+              "explanation": {
+                "ru": "Подходят оба слова: 向南走, 往南走.",
+                "kk": "Екі сөз де дұрыс: 向南走, 往南走.",
+                "en": "Both words work: 向南走, 往南走."
+              },
+              "kind": "gap",
+              "accepted": [
+                "向",
+                "往"
+              ]
+            },
+            {
+              "id": "directions-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 你向西走，经过一个公园，就能看见图书馆。 Куда идёт собеседник?",
+                "kk": "A: 你向西走，经过一个公园，就能看见图书馆。 Әңгімелесуші қайда барады?",
+                "en": "A: 你向西走，经过一个公园，就能看见图书馆。 Where is the other person going?"
+              },
+              "explanation": {
+                "ru": "Парк только по пути (经过), цель — 图书馆.",
+                "kk": "Саябақ тек жол бойында (经过), мақсат — 图书馆.",
+                "en": "The park is only on the way (经过); the goal is 图书馆."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В банк",
+                    "kk": "Банкке",
+                    "en": "To the bank"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "В парк",
+                    "kk": "Саябаққа",
+                    "en": "To the park"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В библиотеку",
+                    "kk": "Кітапханаға",
+                    "en": "To the library"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "flight-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "护照 — заграничный паспорт; 船 — корабль, лодка; 信用卡 — кредитная карта; 照相机 — фотоаппарат.",
+                "kk": "护照 — шетелдік паспорт; 船 — кеме, қайық; 信用卡 — несие картасы; 照相机 — фотоаппарат.",
+                "en": "护照 — passport; 船 — ship, boat; 信用卡 — credit card; 照相机 — camera."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "护照",
+                    "kk": "护照",
+                    "en": "护照"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "船",
+                    "kk": "船",
+                    "en": "船"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "信用卡",
+                    "kk": "信用卡",
+                    "en": "信用卡"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "照相机",
+                    "kk": "照相机",
+                    "en": "照相机"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "корабль, лодка",
+                    "kk": "кеме, қайық",
+                    "en": "ship, boat"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "кредитная карта",
+                    "kk": "несие картасы",
+                    "en": "credit card"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "фотоаппарат",
+                    "kk": "фотоаппарат",
+                    "en": "camera"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "заграничный паспорт",
+                    "kk": "шетелдік паспорт",
+                    "en": "passport"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "flight-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Если пойдёт дождь, я не пойду»: ___下雨，我就不去。",
+                "kk": "«Жаңбыр жауса, бармаймын»: ___下雨，我就不去。",
+                "en": "“If it rains, I won’t go”: ___下雨，我就不去。"
+              },
+              "explanation": {
+                "ru": "Условие вводит 如果, в паре с ним 就.",
+                "kk": "Шартты 如果 білдіреді, жұбы — 就.",
+                "en": "如果 introduces a condition and pairs with 就."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "如果",
+                    "kk": "如果",
+                    "en": "如果"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "为了",
+                    "kk": "为了",
+                    "en": "为了"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "虽然",
+                    "kk": "虽然",
+                    "en": "虽然"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "city-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Улицы становятся всё чище».",
+                "kk": "«Көшелер барған сайын тазарып барады» сөйлемін құрастырыңыз.",
+                "en": "Build “The streets are getting cleaner and cleaner”."
+              },
+              "explanation": {
+                "ru": "越来越 + признак + 了.",
+                "kk": "越来越 + сын + 了.",
+                "en": "越来越 + adjective + 了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "干净",
+                    "kk": "干净",
+                    "en": "干净"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "越来越",
+                    "kk": "越来越",
+                    "en": "越来越"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "街道",
+                    "kk": "街道",
+                    "en": "街道"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "city-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Почти нет людей»: ___没有人。",
+                "kk": "«Адам жоқтың қасы»: ___没有人。",
+                "en": "“There is almost nobody”: ___没有人。"
+              },
+              "explanation": {
+                "ru": "几乎 — почти.",
+                "kk": "几乎 — дерлік.",
+                "en": "几乎 is almost."
+              },
+              "kind": "gap",
+              "accepted": [
+                "几乎"
+              ]
+            },
+            {
+              "id": "zoo-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 Кого больше всего любит сестра?",
+                "kk": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 Әпкесі нені бәрінен де жақсы көреді?",
+                "en": "A: 我喜欢动物，最喜欢马，但是姐姐最喜欢鸟。 What does the sister like most?"
+              },
+              "explanation": {
+                "ru": "姐姐最喜欢鸟 — сестра больше всего любит птиц.",
+                "kk": "姐姐最喜欢鸟 — әпкем құстарды бәрінен де жақсы көреді.",
+                "en": "姐姐最喜欢鸟: the sister likes birds most."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лошадей",
+                    "kk": "Жылқыны",
+                    "en": "Horses"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Панд",
+                    "kk": "Панданы",
+                    "en": "Pandas"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Птиц",
+                    "kk": "Құстарды",
+                    "en": "Birds"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "zoo-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «солнце».",
+                "kk": "Иероглифпен жазыңыз: «күн».",
+                "en": "Write in Chinese characters: “sun”."
+              },
+              "explanation": {
+                "ru": "太阳 (tàiyáng) — солнце.",
+                "kk": "太阳 (tàiyáng) — күн.",
+                "en": "太阳 (tàiyáng) — sun."
+              },
+              "kind": "input",
+              "accepted": [
+                "太阳"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

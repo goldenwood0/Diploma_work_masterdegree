@@ -1,0 +1,2893 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk4-main",
+  "lessons": [
+    {
+      "slug": "hsk4-nature",
+      "draft": {
+        "title": {
+          "ru": "Природа",
+          "kk": "Табиғат",
+          "en": "Nature"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать лес, погоду и свои ощущения на прогулке.",
+                "kk": "Мақсат: орманды, ауа райын және серуендегі сезіміңізді сипаттау.",
+                "en": "Goal: describe a forest, the weather and how you feel on a walk."
+              },
+              "hanzi": "森林里的空气真新鲜！",
+              "pinyin": "Sēnlín li de kōngqì zhēn xīnxiān!",
+              "translation": {
+                "ru": "В лесу такой свежий воздух!",
+                "kk": "Ормандағы ауа қандай таза!",
+                "en": "The air in the forest is so fresh!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "森林",
+                  "pinyin": "sēnlín",
+                  "translation": {
+                    "ru": "лес",
+                    "kk": "орман",
+                    "en": "forest"
+                  }
+                },
+                {
+                  "hanzi": "海洋",
+                  "pinyin": "hǎiyáng",
+                  "translation": {
+                    "ru": "океан, море",
+                    "kk": "мұхит, теңіз",
+                    "en": "ocean"
+                  }
+                },
+                {
+                  "hanzi": "叶子",
+                  "pinyin": "yèzi",
+                  "translation": {
+                    "ru": "лист",
+                    "kk": "жапырақ",
+                    "en": "leaf"
+                  }
+                },
+                {
+                  "hanzi": "植物",
+                  "pinyin": "zhíwù",
+                  "translation": {
+                    "ru": "растение",
+                    "kk": "өсімдік",
+                    "en": "plant"
+                  }
+                },
+                {
+                  "hanzi": "棵",
+                  "pinyin": "kē",
+                  "translation": {
+                    "ru": "счётное слово для деревьев",
+                    "kk": "ағашқа арналған есептік сөз",
+                    "en": "measure word for trees"
+                  }
+                },
+                {
+                  "hanzi": "老虎",
+                  "pinyin": "lǎohǔ",
+                  "translation": {
+                    "ru": "тигр",
+                    "kk": "жолбарыс",
+                    "en": "tiger"
+                  }
+                },
+                {
+                  "hanzi": "云",
+                  "pinyin": "yún",
+                  "translation": {
+                    "ru": "облако",
+                    "kk": "бұлт",
+                    "en": "cloud"
+                  }
+                },
+                {
+                  "hanzi": "阳光",
+                  "pinyin": "yángguāng",
+                  "translation": {
+                    "ru": "солнечный свет",
+                    "kk": "күн сәулесі",
+                    "en": "sunshine"
+                  }
+                },
+                {
+                  "hanzi": "空气",
+                  "pinyin": "kōngqì",
+                  "translation": {
+                    "ru": "воздух",
+                    "kk": "ауа",
+                    "en": "air"
+                  }
+                },
+                {
+                  "hanzi": "凉快",
+                  "pinyin": "liángkuai",
+                  "translation": {
+                    "ru": "прохладный (приятно)",
+                    "kk": "салқын (жағымды)",
+                    "en": "pleasantly cool"
+                  }
+                },
+                {
+                  "hanzi": "暖和",
+                  "pinyin": "nuǎnhuo",
+                  "translation": {
+                    "ru": "тёплый",
+                    "kk": "жылы",
+                    "en": "warm"
+                  }
+                },
+                {
+                  "hanzi": "自然",
+                  "pinyin": "zìrán",
+                  "translation": {
+                    "ru": "природа, естественный",
+                    "kk": "табиғат, табиғи",
+                    "en": "nature, natural"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Число + 多 и счётное слово 棵",
+                "kk": "Сан + 多 және 棵 есептік сөзі",
+                "en": "Number + 多 and the measure word 棵"
+              },
+              "text": {
+                "ru": "多 после круглого числа — «с лишним»: 一千多种植物 — тысяча с лишним видов, 二十多棵树. Деревья и растения со стволом считают словом 棵. 凉快 и 暖和 — приятная прохлада и тепло; неприятные — 冷 и 热. Сравнение с большой разницей: 比城里凉快多了 — намного прохладнее, чем в городе.",
+                "kk": "多 дөңгелек саннан кейін «…дан астам» дегенді білдіреді: 一千多种植物 — мыңнан астам түр, 二十多棵树. Ағаштарды 棵 сөзімен санайды. 凉快 мен 暖和 — жағымды салқын мен жылы; жағымсызы — 冷 мен 热. Үлкен айырмалы салыстыру: 比城里凉快多了 — қаладан әлдеқайда салқын.",
+                "en": "多 after a round number is “more than”: 一千多种植物, over a thousand kinds, 二十多棵树. Trees are counted with 棵. 凉快 and 暖和 are pleasant coolness and warmth; the unpleasant ones are 冷 and 热. Comparing with a big difference: 比城里凉快多了, much cooler than in the city."
+              },
+              "hanzi": "这棵树多大了？　一百多年了，叶子还是这么绿。",
+              "pinyin": "Zhè kē shù duō dà le?　Yìbǎi duō nián le, yèzi háishi zhème lǜ.",
+              "translation": {
+                "ru": "Сколько лет этому дереву?　Больше ста, а листья всё такие же зелёные.",
+                "kk": "Бұл ағаш неше жаста?　Жүзден асқан, жапырағы әлі жасыл.",
+                "en": "How old is this tree?　Over a hundred, and its leaves are still this green."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个森林真美丽！空气多新鲜啊！\nB：是啊，比城里凉快多了。你看那棵树，叶子已经黄了。\nA：秋天就是这样，自然的变化真有趣。这儿有多少种植物？\nB：听说有一千多种。以前还有老虎呢！\nA：真的？现在没有了吧？\nB：放心，现在只能在动物园里看到。\nA：云走了，阳光真暖和！咱们休息一会儿吧。\nB：好。其实我更喜欢海洋，放暑假的时候一起去吧？",
+              "pinyin": "A: Zhège sēnlín zhēn měilì! Kōngqì duō xīnxiān a!\nB: Shì a, bǐ chéng li liángkuai duō le. Nǐ kàn nà kē shù, yèzi yǐjīng huáng le.\nA: Qiūtiān jiù shì zhèyàng, zìrán de biànhuà zhēn yǒuqù. Zhèr yǒu duōshao zhǒng zhíwù?\nB: Tīngshuō yǒu yìqiān duō zhǒng. Yǐqián hái yǒu lǎohǔ ne!\nA: Zhēn de? Xiànzài méiyǒu le ba?\nB: Fàng xīn, xiànzài zhǐ néng zài dòngwùyuán li kàndào.\nA: Yún zǒu le, yángguāng zhēn nuǎnhuo! Zánmen xiūxi yíhuìr ba.\nB: Hǎo. Qíshí wǒ gèng xǐhuan hǎiyáng, fàng shǔjià de shíhou yìqǐ qù ba?",
+              "translation": {
+                "ru": "A: Какой красивый лес! И какой свежий воздух!\nB: Да, намного прохладнее, чем в городе. Смотри, у того дерева листья уже пожелтели.\nA: Осень есть осень, перемены в природе так интересны. Сколько здесь видов растений?\nB: Говорят, больше тысячи. Раньше даже тигры водились!\nA: Правда? Сейчас их уже нет?\nB: Не волнуйся, теперь их увидишь только в зоопарке.\nA: Облака ушли, солнышко греет! Давай отдохнём.\nB: Давай. Вообще-то я больше люблю море, поедем вместе летом?",
+                "kk": "A: Бұл орман қандай әдемі! Ауасы қандай таза!\nB: Иә, қаладан әлдеқайда салқын. Анау ағашты қара, жапырағы сарғайып кетіпті.\nA: Күз деген осы, табиғаттың өзгерісі қызық. Мұнда өсімдіктің неше түрі бар?\nB: Мыңнан астам дейді. Бұрын жолбарыс та болған!\nA: Шын ба? Қазір жоқ шығар?\nB: Алаңдама, қазір тек хайуанаттар бағында көруге болады.\nA: Бұлт кетті, күн қандай жылы! Сәл демалайық.\nB: Жақсы. Шынымды айтсам, маған теңіз көбірек ұнайды, жазғы демалыста бірге барайық па?",
+                "en": "A: This forest is so beautiful! And the air is so fresh!\nB: Yes, much cooler than in the city. Look at that tree, its leaves have already turned yellow.\nA: That’s autumn, changes in nature are so interesting. How many kinds of plants are there here?\nB: Over a thousand, I’ve heard. There used to be tigers too!\nA: Really? There aren’t any now, are there?\nB: Don’t worry, now you can only see them in the zoo.\nA: The clouds have gone, the sunshine is so warm! Let’s rest a while.\nB: OK. Actually I prefer the ocean, shall we go together in the summer holiday?"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "nature-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "森林 — лес; 叶子 — лист; 云 — облако; 老虎 — тигр.",
+                "kk": "森林 — орман; 叶子 — жапырақ; 云 — бұлт; 老虎 — жолбарыс.",
+                "en": "森林 — forest; 叶子 — leaf; 云 — cloud; 老虎 — tiger."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "森林",
+                    "kk": "森林",
+                    "en": "森林"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "叶子",
+                    "kk": "叶子",
+                    "en": "叶子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "云",
+                    "kk": "云",
+                    "en": "云"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "老虎",
+                    "kk": "老虎",
+                    "en": "老虎"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "лист",
+                    "kk": "жапырақ",
+                    "en": "leaf"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "облако",
+                    "kk": "бұлт",
+                    "en": "cloud"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "тигр",
+                    "kk": "жолбарыс",
+                    "en": "tiger"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "лес",
+                    "kk": "орман",
+                    "en": "forest"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "nature-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «больше тридцати деревьев»?",
+                "kk": "«отыздан астам ағаш» қалай айтылады?",
+                "en": "How do you say “more than thirty trees”?"
+              },
+              "explanation": {
+                "ru": "Число + 多 + счётное слово.",
+                "kk": "Сан + 多 + есептік сөз.",
+                "en": "Number + 多 + measure word."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "三十棵多树",
+                    "kk": "三十棵多树",
+                    "en": "三十棵多树"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "多三十棵树",
+                    "kk": "多三十棵树",
+                    "en": "多三十棵树"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "三十多棵树",
+                    "kk": "三十多棵树",
+                    "en": "三十多棵树"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "nature-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Сегодня намного теплее, чем вчера».",
+                "kk": "«Бүгін кешегіден әлдеқайда жылы» сөйлемін құрастырыңыз.",
+                "en": "Build “Today is much warmer than yesterday”."
+              },
+              "explanation": {
+                "ru": "A 比 B + признак + 多了.",
+                "kk": "A 比 B + сын + 多了.",
+                "en": "A 比 B + adjective + 多了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "多了",
+                    "kk": "多了",
+                    "en": "多了"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "暖和",
+                    "kk": "暖和",
+                    "en": "暖和"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "昨天",
+                    "kk": "昨天",
+                    "en": "昨天"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "比",
+                    "kk": "比",
+                    "en": "比"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "今天",
+                    "kk": "今天",
+                    "en": "今天"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "nature-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Счётное слово: «одно дерево» — 一___树。",
+                "kk": "Есептік сөз: «бір ағаш» — 一___树。",
+                "en": "Measure word: “one tree”: 一___树。"
+              },
+              "explanation": {
+                "ru": "Деревья — 棵.",
+                "kk": "Ағаш — 棵.",
+                "en": "Trees take 棵."
+              },
+              "kind": "gap",
+              "accepted": [
+                "棵"
+              ]
+            },
+            {
+              "id": "nature-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «воздух».",
+                "kk": "Иероглифпен жазыңыз: «ауа».",
+                "en": "Write in Chinese characters: “air”."
+              },
+              "explanation": {
+                "ru": "空气 (kōngqì) — воздух.",
+                "kk": "空气 (kōngqì) — ауа.",
+                "en": "空气 (kōngqì) — air."
+              },
+              "kind": "input",
+              "accepted": [
+                "空气"
+              ]
+            },
+            {
+              "id": "nature-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 城里太热了，周末我想去森林，那儿又凉快又安静。 Почему A хочет в лес?",
+                "kk": "A: 城里太热了，周末我想去森林，那儿又凉快又安静。 A орманға неге барғысы келеді?",
+                "en": "A: 城里太热了，周末我想去森林，那儿又凉快又安静。 Why does A want to go to the forest?"
+              },
+              "explanation": {
+                "ru": "又凉快又安静 — и прохладно, и тихо.",
+                "kk": "又凉快又安静 — әрі салқын, әрі тыныш.",
+                "en": "又凉快又安静: both cool and quiet."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Там прохладно и тихо",
+                    "kk": "Онда салқын әрі тыныш",
+                    "en": "It is cool and quiet"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Там есть тигры",
+                    "kk": "Онда жолбарыс бар",
+                    "en": "There are tigers"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Там тепло",
+                    "kk": "Онда жылы",
+                    "en": "It is warm"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-ecology",
+      "draft": {
+        "title": {
+          "ru": "Беречь планету",
+          "kk": "Жер шарын қорғау",
+          "en": "Looking after the planet"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить, как вы бережёте природу, и посоветовать простые шаги.",
+                "kk": "Мақсат: табиғатты қалай қорғайтыныңызды айту және қарапайым қадамдар ұсыну.",
+                "en": "Goal: say how you protect the environment and suggest simple steps."
+              },
+              "hanzi": "每个人都应该保护地球。",
+              "pinyin": "Měi ge rén dōu yīnggāi bǎohù dìqiú.",
+              "translation": {
+                "ru": "Каждый должен беречь Землю.",
+                "kk": "Әр адам Жерді қорғауы керек.",
+                "en": "Everyone should protect the Earth."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "保护",
+                  "pinyin": "bǎohù",
+                  "translation": {
+                    "ru": "защищать, беречь",
+                    "kk": "қорғау",
+                    "en": "to protect"
+                  }
+                },
+                {
+                  "hanzi": "污染",
+                  "pinyin": "wūrǎn",
+                  "translation": {
+                    "ru": "загрязнять, загрязнение",
+                    "kk": "ластау, ластану",
+                    "en": "to pollute, pollution"
+                  }
+                },
+                {
+                  "hanzi": "地球",
+                  "pinyin": "dìqiú",
+                  "translation": {
+                    "ru": "Земля, земной шар",
+                    "kk": "Жер шары",
+                    "en": "the Earth"
+                  }
+                },
+                {
+                  "hanzi": "气候",
+                  "pinyin": "qìhòu",
+                  "translation": {
+                    "ru": "климат",
+                    "kk": "климат",
+                    "en": "climate"
+                  }
+                },
+                {
+                  "hanzi": "温度",
+                  "pinyin": "wēndù",
+                  "translation": {
+                    "ru": "температура",
+                    "kk": "температура",
+                    "en": "temperature"
+                  }
+                },
+                {
+                  "hanzi": "塑料袋",
+                  "pinyin": "sùliàodài",
+                  "translation": {
+                    "ru": "пластиковый пакет",
+                    "kk": "пластик пакет",
+                    "en": "plastic bag"
+                  }
+                },
+                {
+                  "hanzi": "节约",
+                  "pinyin": "jiéyuē",
+                  "translation": {
+                    "ru": "экономить, беречь",
+                    "kk": "үнемдеу",
+                    "en": "to save, to economise"
+                  }
+                },
+                {
+                  "hanzi": "浪费",
+                  "pinyin": "làngfèi",
+                  "translation": {
+                    "ru": "тратить впустую",
+                    "kk": "ысырап ету",
+                    "en": "to waste"
+                  }
+                },
+                {
+                  "hanzi": "减少",
+                  "pinyin": "jiǎnshǎo",
+                  "translation": {
+                    "ru": "сокращать, уменьшать",
+                    "kk": "азайту",
+                    "en": "to reduce"
+                  }
+                },
+                {
+                  "hanzi": "使用",
+                  "pinyin": "shǐyòng",
+                  "translation": {
+                    "ru": "использовать",
+                    "kk": "пайдалану",
+                    "en": "to use"
+                  }
+                },
+                {
+                  "hanzi": "低",
+                  "pinyin": "dī",
+                  "translation": {
+                    "ru": "низкий",
+                    "kk": "төмен",
+                    "en": "low"
+                  }
+                },
+                {
+                  "hanzi": "火",
+                  "pinyin": "huǒ",
+                  "translation": {
+                    "ru": "огонь",
+                    "kk": "от",
+                    "en": "fire"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "减少, 降低 и глагол + 得 + признак",
+                "kk": "减少, 降低 және етістік + 得 + сын",
+                "en": "减少, 降低 and verb + 得 + adjective"
+              },
+              "text": {
+                "ru": "减少 — о количестве: 减少污染, 减少塑料袋的使用. 降低 — об уровне: 降低温度, 降低价格. 使用 — официальное 用. 节约 + что: 节约用水 — экономить воду. Результат настройки — через 得: 空调开得很低, 火开得太大. 对…污染严重 — сильно загрязняет: 对环境污染很严重.",
+                "kk": "减少 — мөлшер туралы: 减少污染, 减少塑料袋的使用. 降低 — деңгей туралы: 降低温度, 降低价格. 使用 — 用 сөзінің ресми түрі. 节约 + не: 节约用水 — суды үнемдеу. Реттеу нәтижесі 得 арқылы: 空调开得很低, 火开得太大. 对…污染严重 — қатты ластайды: 对环境污染很严重.",
+                "en": "减少 is about quantity: 减少污染, 减少塑料袋的使用. 降低 is about level: 降低温度, 降低价格. 使用 is the formal 用. 节约 + thing: 节约用水, to save water. The result of a setting takes 得: 空调开得很低, 火开得太大. 对…污染严重 is to pollute badly: 对环境污染很严重."
+              },
+              "hanzi": "怎么减少污染？　少开车，少使用塑料袋。",
+              "pinyin": "Zěnme jiǎnshǎo wūrǎn?　Shǎo kāi chē, shǎo shǐyòng sùliàodài.",
+              "translation": {
+                "ru": "Как уменьшить загрязнение?　Меньше ездить на машине и меньше пользоваться пакетами.",
+                "kk": "Ластануды қалай азайтамыз?　Көлікті аз жүргізіп, пакетті аз пайдалану керек.",
+                "en": "How do we reduce pollution?　Drive less and use fewer plastic bags."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么自己带包去超市？\nB：为了减少塑料袋的使用。塑料袋对环境污染很严重。\nA：你说得对。地球的气候变化很大，温度一年比一年高。\nB：所以每个人都应该保护环境，比如节约用水。\nA：我家的空调开得很低，太浪费了。\nB：二十六度就行，又舒服又节约。\nA：做饭的时候，火也别开得太大，对吧？\nB：对！小事也能保护地球。",
+              "pinyin": "A: Nǐ zěnme zìjǐ dài bāo qù chāoshì?\nB: Wèile jiǎnshǎo sùliàodài de shǐyòng. Sùliàodài duì huánjìng wūrǎn hěn yánzhòng.\nA: Nǐ shuō de duì. Dìqiú de qìhòu biànhuà hěn dà, wēndù yì nián bǐ yì nián gāo.\nB: Suǒyǐ měi ge rén dōu yīnggāi bǎohù huánjìng, bǐrú jiéyuē yòng shuǐ.\nA: Wǒ jiā de kōngtiáo kāi de hěn dī, tài làngfèi le.\nB: Èrshíliù dù jiù xíng, yòu shūfu yòu jiéyuē.\nA: Zuò fàn de shíhou, huǒ yě bié kāi de tài dà, duì ba?\nB: Duì! Xiǎo shì yě néng bǎohù dìqiú.",
+              "translation": {
+                "ru": "A: Почему ты ходишь в магазин со своей сумкой?\nB: Чтобы меньше пользоваться пакетами. Они сильно загрязняют природу.\nA: Ты прав. Климат Земли сильно меняется, с каждым годом теплее.\nB: Поэтому каждый должен беречь природу, например экономить воду.\nA: А у меня дома кондиционер стоит на низкой температуре, это такая трата.\nB: Двадцати шести градусов достаточно: и удобно, и экономно.\nA: И огонь, когда готовишь, не надо делать слишком большим, да?\nB: Верно! Малые дела тоже берегут Землю.",
+                "kk": "A: Дүкенге неге өз сөмкеңмен барасың?\nB: Пакетті азырақ пайдалану үшін. Пластик пакет қоршаған ортаны қатты ластайды.\nA: Дұрыс айтасың. Жердің климаты қатты өзгеріп жатыр, температура жылдан жылға жоғарылауда.\nB: Сондықтан әр адам табиғатты қорғауы керек, мысалы, суды үнемдеу.\nA: Үйімдегі кондиционер тым төмен қойылған, нағыз ысырап.\nB: Жиырма алты градус жеткілікті: әрі жайлы, әрі үнемді.\nA: Тамақ пісіргенде отты да тым үлкен қылмау керек, солай ма?\nB: Дұрыс! Кішкентай істер де Жерді қорғайды.",
+                "en": "A: Why do you take your own bag to the supermarket?\nB: To use fewer plastic bags. They pollute the environment badly.\nA: You’re right. The Earth’s climate is changing a lot, temperatures rise every year.\nB: So everyone should protect the environment, for example by saving water.\nA: The air conditioning at my place is set very low, it’s such a waste.\nB: Twenty-six degrees is fine, comfortable and economical.\nA: And when cooking, don’t turn the flame up too high, right?\nB: Right! Small things can protect the Earth too."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "ecology-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "地球 — Земля, земной шар; 气候 — климат; 温度 — температура; 火 — огонь.",
+                "kk": "地球 — Жер шары; 气候 — климат; 温度 — температура; 火 — от.",
+                "en": "地球 — the Earth; 气候 — climate; 温度 — temperature; 火 — fire."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "地球",
+                    "kk": "地球",
+                    "en": "地球"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "气候",
+                    "kk": "气候",
+                    "en": "气候"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "温度",
+                    "kk": "温度",
+                    "en": "温度"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "火",
+                    "kk": "火",
+                    "en": "火"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "климат",
+                    "kk": "климат",
+                    "en": "climate"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "температура",
+                    "kk": "температура",
+                    "en": "temperature"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "огонь",
+                    "kk": "от",
+                    "en": "fire"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "Земля, земной шар",
+                    "kk": "Жер шары",
+                    "en": "the Earth"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "ecology-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните (о цене): 商店___了价格。",
+                "kk": "Толықтырыңыз (баға туралы): 商店___了价格。",
+                "en": "Complete (about price): 商店___了价格。"
+              },
+              "explanation": {
+                "ru": "Цена и температура — 降低, количество — 减少.",
+                "kk": "Баға мен температура — 降低, мөлшер — 减少.",
+                "en": "Prices and temperature take 降低, quantity 减少."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "减少",
+                    "kk": "减少",
+                    "en": "减少"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "降低",
+                    "kk": "降低",
+                    "en": "降低"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "浪费",
+                    "kk": "浪费",
+                    "en": "浪费"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "ecology-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Не трать воду впустую».",
+                "kk": "«Суды ысырап етпе» сөйлемін құрастырыңыз.",
+                "en": "Build “Please don’t waste water”."
+              },
+              "explanation": {
+                "ru": "请不要 + глагол.",
+                "kk": "请不要 + етістік.",
+                "en": "请不要 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "水",
+                    "kk": "水",
+                    "en": "水"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "浪费",
+                    "kk": "浪费",
+                    "en": "浪费"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "不要",
+                    "kk": "不要",
+                    "en": "不要"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请",
+                    "kk": "请",
+                    "en": "请"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "ecology-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Экономить время»: ___时间。",
+                "kk": "«Уақытты үнемдеу»: ___时间。",
+                "en": "“To save time”: ___时间。"
+              },
+              "explanation": {
+                "ru": "节约 — беречь, не тратить лишнего.",
+                "kk": "节约 — үнемдеу, артық жұмсамау.",
+                "en": "节约: to save, not to spend too much."
+              },
+              "kind": "gap",
+              "accepted": [
+                "节约"
+              ]
+            },
+            {
+              "id": "ecology-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «защищать, беречь».",
+                "kk": "Иероглифпен жазыңыз: «қорғау».",
+                "en": "Write in Chinese characters: “to protect”."
+              },
+              "explanation": {
+                "ru": "保护 (bǎohù) — защищать, беречь.",
+                "kk": "保护 (bǎohù) — қорғау.",
+                "en": "保护 (bǎohù) — to protect."
+              },
+              "kind": "input",
+              "accepted": [
+                "保护"
+              ]
+            },
+            {
+              "id": "ecology-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 Сколько причин у A?",
+                "kk": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 A неше себеп айтты?",
+                "en": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 How many reasons does A give?"
+              },
+              "explanation": {
+                "ru": "一是…, 二是… — во-первых, во-вторых.",
+                "kk": "一是…, 二是… — біріншіден, екіншіден.",
+                "en": "一是…, 二是…: first, second."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Одна",
+                    "kk": "Бір",
+                    "en": "One"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Три",
+                    "kk": "Үш",
+                    "en": "Three"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Две",
+                    "kk": "Екі",
+                    "en": "Two"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-peoples",
+      "draft": {
+        "title": {
+          "ru": "Традиции народов",
+          "kk": "Халықтар дәстүрі",
+          "en": "Customs of different peoples"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сравнить обычаи двух народов: что похоже, а что наоборот.",
+                "kk": "Мақсат: екі халықтың әдетін салыстыру: ненің ұқсас, ненің керісінше екенін айту.",
+                "en": "Goal: compare the customs of two peoples, what is alike and what is the opposite."
+              },
+              "hanzi": "我们的习惯正好相反。",
+              "pinyin": "Wǒmen de xíguàn zhènghǎo xiāngfǎn.",
+              "translation": {
+                "ru": "Наши привычки прямо противоположны.",
+                "kk": "Біздің әдетіміз дәл керісінше.",
+                "en": "Our customs are exactly the opposite."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "民族",
+                  "pinyin": "mínzú",
+                  "translation": {
+                    "ru": "народ, национальность",
+                    "kk": "халық, ұлт",
+                    "en": "ethnic group, people"
+                  }
+                },
+                {
+                  "hanzi": "区别",
+                  "pinyin": "qūbié",
+                  "translation": {
+                    "ru": "различие",
+                    "kk": "айырмашылық",
+                    "en": "difference"
+                  }
+                },
+                {
+                  "hanzi": "相反",
+                  "pinyin": "xiāngfǎn",
+                  "translation": {
+                    "ru": "противоположный, наоборот",
+                    "kk": "қарама-қарсы, керісінше",
+                    "en": "opposite"
+                  }
+                },
+                {
+                  "hanzi": "相同",
+                  "pinyin": "xiāngtóng",
+                  "translation": {
+                    "ru": "одинаковый",
+                    "kk": "бірдей",
+                    "en": "the same"
+                  }
+                },
+                {
+                  "hanzi": "发展",
+                  "pinyin": "fāzhǎn",
+                  "translation": {
+                    "ru": "развиваться, развитие",
+                    "kk": "даму",
+                    "en": "to develop, development"
+                  }
+                },
+                {
+                  "hanzi": "世纪",
+                  "pinyin": "shìjì",
+                  "translation": {
+                    "ru": "век, столетие",
+                    "kk": "ғасыр",
+                    "en": "century"
+                  }
+                },
+                {
+                  "hanzi": "适应",
+                  "pinyin": "shìyìng",
+                  "translation": {
+                    "ru": "привыкать, приспосабливаться",
+                    "kk": "бейімделу",
+                    "en": "to adapt"
+                  }
+                },
+                {
+                  "hanzi": "改变",
+                  "pinyin": "gǎibiàn",
+                  "translation": {
+                    "ru": "менять, изменять",
+                    "kk": "өзгерту, өзгеру",
+                    "en": "to change"
+                  }
+                },
+                {
+                  "hanzi": "态度",
+                  "pinyin": "tàidu",
+                  "translation": {
+                    "ru": "отношение, манера",
+                    "kk": "көзқарас, қарым-қатынас",
+                    "en": "attitude"
+                  }
+                },
+                {
+                  "hanzi": "方式",
+                  "pinyin": "fāngshì",
+                  "translation": {
+                    "ru": "способ, образ",
+                    "kk": "тәсіл, түр",
+                    "en": "way, manner"
+                  }
+                },
+                {
+                  "hanzi": "方面",
+                  "pinyin": "fāngmiàn",
+                  "translation": {
+                    "ru": "сторона, аспект",
+                    "kk": "жақ, қыр",
+                    "en": "aspect"
+                  }
+                },
+                {
+                  "hanzi": "重视",
+                  "pinyin": "zhòngshì",
+                  "translation": {
+                    "ru": "придавать значение, ценить",
+                    "kk": "мән беру, бағалау",
+                    "en": "to attach importance to"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "A 和 B 相同 / 相反, 在…方面",
+                "kk": "A 和 B 相同 / 相反, 在…方面",
+                "en": "A 和 B 相同 / 相反, 在…方面"
+              },
+              "text": {
+                "ru": "Сравнение без 比: A 和 B 相同 — одинаковы, A 和 B 相反 — противоположны; дополнение после них не ставят. 在…方面 — «в отношении, в области»: 在学习方面他很努力. 改变 берёт дополнение (改变计划), 变化 — существительное (很大的变化). 适应 — сразу с дополнением: 适应新环境.",
+                "kk": "比 сөзінсіз салыстыру: A 和 B 相同 — бірдей, A 和 B 相反 — керісінше; кейін толықтауыш қойылмайды. 在…方面 — «…жағынан»: 在学习方面他很努力. 改变 толықтауыш алады (改变计划), 变化 — зат есім (很大的变化). 适应 тікелей толықтауышпен: 适应新环境.",
+                "en": "Comparing without 比: A 和 B 相同, the same, A 和 B 相反, the opposite; no object follows. 在…方面 is “in terms of”: 在学习方面他很努力. 改变 takes an object (改变计划), 变化 is a noun (很大的变化). 适应 takes its object directly: 适应新环境."
+              },
+              "hanzi": "你适应新环境了吗？　在吃的方面，还没适应。",
+              "pinyin": "Nǐ shìyìng xīn huánjìng le ma?　Zài chī de fāngmiàn, hái méi shìyìng.",
+              "translation": {
+                "ru": "Ты привык к новой обстановке?　В том, что касается еды, ещё нет.",
+                "kk": "Жаңа ортаға бейімделдің бе?　Тамақ жағынан әлі жоқ.",
+                "en": "Have you adapted to the new environment?　Not yet, as far as food goes."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你来北京一年了，适应了吗？\nB：差不多适应了。可是我发现，我们两个民族的习惯区别很大。\nA：在哪些方面？\nB：比如吃饭的方式。我们先喝茶后吃饭，你们正好相反。\nA：有没有相同的地方？\nB：当然有。两个民族都很重视家人，对客人的态度也都很热情。\nA：二十一世纪了，社会发展得这么快，这些习惯会改变吗？\nB：方式也许会改变，可是热情的态度不会变。",
+              "pinyin": "A: Nǐ lái Běijīng yì nián le, shìyìng le ma?\nB: Chàbuduō shìyìng le. Kěshì wǒ fāxiàn, wǒmen liǎng ge mínzú de xíguàn qūbié hěn dà.\nA: Zài nǎxiē fāngmiàn?\nB: Bǐrú chī fàn de fāngshì. Wǒmen xiān hē chá hòu chī fàn, nǐmen zhènghǎo xiāngfǎn.\nA: Yǒu méiyǒu xiāngtóng de dìfang?\nB: Dāngrán yǒu. Liǎng ge mínzú dōu hěn zhòngshì jiārén, duì kèrén de tàidu yě dōu hěn rèqíng.\nA: Èrshíyī shìjì le, shèhuì fāzhǎn de zhème kuài, zhèxiē xíguàn huì gǎibiàn ma?\nB: Fāngshì yěxǔ huì gǎibiàn, kěshì rèqíng de tàidu bú huì biàn.",
+              "translation": {
+                "ru": "A: Ты уже год в Пекине, привык?\nB: Почти. Но я заметил, что обычаи наших народов сильно различаются.\nA: В чём именно?\nB: Например, как мы едим. У нас сначала чай, потом еда, а у вас ровно наоборот.\nA: А что-нибудь одинаковое есть?\nB: Конечно. Оба народа дорожат семьёй и радушно принимают гостей.\nA: Двадцать первый век, общество так быстро развивается. Изменятся ли эти обычаи?\nB: Форма, возможно, изменится, а радушие останется.",
+                "kk": "A: Пекинге келгеніңе бір жыл болды, бейімделдің бе?\nB: Дерлік бейімделдім. Бірақ екі халықтың әдетінде айырмашылық үлкен екенін байқадым.\nA: Қай жағынан?\nB: Мысалы, тамақтану тәртібі. Біз алдымен шай ішіп, кейін тамақ жейміз, ал сендерде дәл керісінше.\nA: Ұқсас жерлері бар ма?\nB: Әрине бар. Екі халық та отбасын қадірлейді, қонақты да жылы қарсы алады.\nA: Жиырма бірінші ғасыр ғой, қоғам тез дамып жатыр, бұл әдеттер өзгере ме?\nB: Түрі өзгеруі мүмкін, ал жылы қабақ өзгермейді.",
+                "en": "A: You’ve been in Beijing for a year, have you adapted?\nB: Almost. But I’ve noticed that the customs of our two peoples differ a lot.\nA: In what ways?\nB: The way we eat, for example. We drink tea first and then eat, you do exactly the opposite.\nA: Is anything the same?\nB: Of course. Both peoples value family, and both are warm to guests.\nA: It’s the twenty-first century and society is developing so fast, will these customs change?\nB: The form may change, but the warm attitude won’t."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "peoples-match",
+              "topic": "countries",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "民族 — народ, национальность; 区别 — различие; 世纪 — век, столетие; 态度 — отношение, манера.",
+                "kk": "民族 — халық, ұлт; 区别 — айырмашылық; 世纪 — ғасыр; 态度 — көзқарас, қарым-қатынас.",
+                "en": "民族 — ethnic group, people; 区别 — difference; 世纪 — century; 态度 — attitude."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "民族",
+                    "kk": "民族",
+                    "en": "民族"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "区别",
+                    "kk": "区别",
+                    "en": "区别"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "世纪",
+                    "kk": "世纪",
+                    "en": "世纪"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "态度",
+                    "kk": "态度",
+                    "en": "态度"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "различие",
+                    "kk": "айырмашылық",
+                    "en": "difference"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "век, столетие",
+                    "kk": "ғасыр",
+                    "en": "century"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "отношение, манера",
+                    "kk": "көзқарас, қарым-қатынас",
+                    "en": "attitude"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "народ, национальность",
+                    "kk": "халық, ұлт",
+                    "en": "ethnic group, people"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "peoples-grammar",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Наши мнения одинаковы»?",
+                "kk": "«Біздің пікіріміз бірдей» қалай айтылады?",
+                "en": "How do you say “Our views are the same”?"
+              },
+              "explanation": {
+                "ru": "相同 стоит в конце, без дополнения.",
+                "kk": "相同 соңында, толықтауышсыз тұрады.",
+                "en": "相同 comes last, with no object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我们的看法相同。",
+                    "kk": "我们的看法相同。",
+                    "en": "我们的看法相同。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我们相同看法的。",
+                    "kk": "我们相同看法的。",
+                    "en": "我们相同看法的。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我们的看法比相同。",
+                    "kk": "我们的看法比相同。",
+                    "en": "我们的看法比相同。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "peoples-order",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мама придаёт большое значение моей учёбе».",
+                "kk": "«Анам менің оқуыма үлкен мән береді» сөйлемін құрастырыңыз.",
+                "en": "Build “Mum attaches great importance to my studies”."
+              },
+              "explanation": {
+                "ru": "重视 + что.",
+                "kk": "重视 + не.",
+                "en": "重视 + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "学习",
+                    "kk": "学习",
+                    "en": "学习"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "我的",
+                    "kk": "我的",
+                    "en": "我的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "重视",
+                    "kk": "重视",
+                    "en": "重视"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "peoples-gap",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В учёбе он очень старателен»: 在学习___，他很努力。",
+                "kk": "«Оқу жағынан ол өте еңбекқор»: 在学习___，他很努力。",
+                "en": "“When it comes to studying, he works hard”: 在学习___，他很努力。"
+              },
+              "explanation": {
+                "ru": "在…方面 — в том, что касается….",
+                "kk": "在…方面 — …жағынан.",
+                "en": "在…方面: in terms of…."
+              },
+              "kind": "gap",
+              "accepted": [
+                "方面",
+                "上"
+              ]
+            },
+            {
+              "id": "peoples-input",
+              "topic": "countries",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «развиваться, развитие».",
+                "kk": "Иероглифпен жазыңыз: «даму».",
+                "en": "Write in Chinese characters: “to develop, development”."
+              },
+              "explanation": {
+                "ru": "发展 (fāzhǎn) — развиваться, развитие.",
+                "kk": "发展 (fāzhǎn) — даму.",
+                "en": "发展 (fāzhǎn) — to develop, development."
+              },
+              "kind": "input",
+              "accepted": [
+                "发展"
+              ]
+            },
+            {
+              "id": "peoples-reading",
+              "topic": "countries",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 姐姐喜欢热闹，我正好相反。 Что нравится A?",
+                "kk": "A: 姐姐喜欢热闹，我正好相反。 A-ға не ұнайды?",
+                "en": "A: 姐姐喜欢热闹，我正好相反。 What does A like?"
+              },
+              "explanation": {
+                "ru": "正好相反 — ровно наоборот.",
+                "kk": "正好相反 — дәл керісінше.",
+                "en": "正好相反: exactly the opposite."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Шумные компании",
+                    "kk": "Шулы жер",
+                    "en": "Lively places"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Тишина",
+                    "kk": "Тыныштық",
+                    "en": "Peace and quiet"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "То же, что сестре",
+                    "kk": "Әпкесі сияқты",
+                    "en": "The same as the sister"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-theatre",
+      "draft": {
+        "title": {
+          "ru": "Театр",
+          "kk": "Театр",
+          "en": "At the theatre"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить программу концерта и оценить выступление.",
+                "kk": "Мақсат: концерт бағдарламасын талқылау және өнерді бағалау.",
+                "en": "Goal: discuss a concert programme and comment on a performance."
+              },
+              "hanzi": "他的表演棒极了！",
+              "pinyin": "Tā de biǎoyǎn bàng jí le!",
+              "translation": {
+                "ru": "Он выступил просто здорово!",
+                "kk": "Ол керемет өнер көрсетті!",
+                "en": "His performance was fantastic!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "表演",
+                  "pinyin": "biǎoyǎn",
+                  "translation": {
+                    "ru": "выступать, выступление",
+                    "kk": "өнер көрсету",
+                    "en": "to perform, performance"
+                  }
+                },
+                {
+                  "hanzi": "演出",
+                  "pinyin": "yǎnchū",
+                  "translation": {
+                    "ru": "представление, концерт",
+                    "kk": "қойылым, концерт",
+                    "en": "show, to put on a show"
+                  }
+                },
+                {
+                  "hanzi": "演员",
+                  "pinyin": "yǎnyuán",
+                  "translation": {
+                    "ru": "актёр, артист",
+                    "kk": "актёр, әртіс",
+                    "en": "actor, performer"
+                  }
+                },
+                {
+                  "hanzi": "京剧",
+                  "pinyin": "jīngjù",
+                  "translation": {
+                    "ru": "пекинская опера",
+                    "kk": "Пекин операсы",
+                    "en": "Peking opera"
+                  }
+                },
+                {
+                  "hanzi": "艺术",
+                  "pinyin": "yìshù",
+                  "translation": {
+                    "ru": "искусство",
+                    "kk": "өнер",
+                    "en": "art"
+                  }
+                },
+                {
+                  "hanzi": "观众",
+                  "pinyin": "guānzhòng",
+                  "translation": {
+                    "ru": "зрители",
+                    "kk": "көрермен",
+                    "en": "audience"
+                  }
+                },
+                {
+                  "hanzi": "弹钢琴",
+                  "pinyin": "tán gāngqín",
+                  "translation": {
+                    "ru": "играть на пианино",
+                    "kk": "пианинода ойнау",
+                    "en": "to play the piano"
+                  }
+                },
+                {
+                  "hanzi": "功夫",
+                  "pinyin": "gōngfu",
+                  "translation": {
+                    "ru": "кунг-фу; мастерство",
+                    "kk": "кунг-фу; шеберлік",
+                    "en": "kung fu; skill"
+                  }
+                },
+                {
+                  "hanzi": "举办",
+                  "pinyin": "jǔbàn",
+                  "translation": {
+                    "ru": "организовывать, проводить",
+                    "kk": "ұйымдастыру, өткізу",
+                    "en": "to hold, to organise"
+                  }
+                },
+                {
+                  "hanzi": "流行",
+                  "pinyin": "liúxíng",
+                  "translation": {
+                    "ru": "популярный, модный",
+                    "kk": "танымал, сәнді",
+                    "en": "popular"
+                  }
+                },
+                {
+                  "hanzi": "排队",
+                  "pinyin": "pái duì",
+                  "translation": {
+                    "ru": "стоять в очереди",
+                    "kk": "кезекке тұру",
+                    "en": "to queue"
+                  }
+                },
+                {
+                  "hanzi": "棒",
+                  "pinyin": "bàng",
+                  "translation": {
+                    "ru": "здорово, отличный",
+                    "kk": "керемет",
+                    "en": "great"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "举办 и 举行, глаголы с дополнением и 得",
+                "kk": "举办 және 举行, толықтауышты етістік пен 得",
+                "en": "举办 and 举行, verb–object words with 得"
+              },
+              "text": {
+                "ru": "举办 подчёркивает организатора: 学校举办演出; 举行 — само событие: 会议九点举行. Чтобы оценить игру, глагол повторяют: 他弹钢琴弹得很好, или выносят предмет вперёд: 他钢琴弹得很好. Так же 唱歌唱得很好. Признак + 极了 — высшая степень: 棒极了.",
+                "kk": "举办 ұйымдастырушыны көрсетеді: 学校举办演出; 举行 — оқиғаның өзін: 会议九点举行. Ойынды бағалау үшін етістік қайталанады: 他弹钢琴弹得很好 немесе зат алға шығады: 他钢琴弹得很好. 唱歌唱得很好 да осылай. Сын + 极了 — ең жоғары дәреже: 棒极了.",
+                "en": "举办 stresses the organiser: 学校举办演出; 举行 the event itself: 会议九点举行. To comment on how someone plays, repeat the verb: 他弹钢琴弹得很好, or move the object forward: 他钢琴弹得很好. The same goes for 唱歌唱得很好. Adjective + 极了 is the highest degree: 棒极了."
+              },
+              "hanzi": "她弹钢琴弹得怎么样？　棒极了，观众都很激动。",
+              "pinyin": "Tā tán gāngqín tán de zěnmeyàng?　Bàng jí le, guānzhòng dōu hěn jīdòng.",
+              "translation": {
+                "ru": "Как она играет на пианино?　Потрясающе, зрители в восторге.",
+                "kk": "Ол пианинода қалай ойнайды?　Керемет, көрермен толқыды.",
+                "en": "How does she play the piano?　Brilliantly, the audience was thrilled."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个周末学校举办艺术节，你去看演出吗？\nB：去！有什么节目？\nA：有京剧，有中国功夫，小李还要弹钢琴呢！\nB：他弹得怎么样？\nA：棒极了！去年的观众都很喜欢他的表演。\nB：我想听流行音乐，有吗？\nA：有，最后一个节目就是。那个演员现在特别有名。\nB：那去的人一定很多，咱们早点儿去排队吧！",
+              "pinyin": "A: Zhège zhōumò xuéxiào jǔbàn yìshùjié, nǐ qù kàn yǎnchū ma?\nB: Qù! Yǒu shénme jiémù?\nA: Yǒu jīngjù, yǒu Zhōngguó gōngfu, Xiǎo Lǐ hái yào tán gāngqín ne!\nB: Tā tán de zěnmeyàng?\nA: Bàng jí le! Qùnián de guānzhòng dōu hěn xǐhuan tā de biǎoyǎn.\nB: Wǒ xiǎng tīng liúxíng yīnyuè, yǒu ma?\nA: Yǒu, zuìhòu yí ge jiémù jiù shì. Nàge yǎnyuán xiànzài tèbié yǒumíng.\nB: Nà qù de rén yídìng hěn duō, zánmen zǎo diǎnr qù pái duì ba!",
+              "translation": {
+                "ru": "A: В эти выходные в школе фестиваль искусств, пойдёшь на концерт?\nB: Пойду! Что в программе?\nA: Пекинская опера, кунг-фу, а Сяо Ли сыграет на пианино!\nB: И как он играет?\nA: Потрясающе! В прошлом году зрителям очень понравилось его выступление.\nB: Я хочу послушать популярную музыку, она будет?\nA: Да, это последний номер. Тот артист сейчас очень известен.\nB: Тогда народу будет много, пойдём занимать очередь пораньше!",
+                "kk": "A: Осы демалыста мектепте өнер фестивалі өтеді, концертке барасың ба?\nB: Барамын! Бағдарламада не бар?\nA: Пекин операсы, қытай кунг-фуы бар, Сяо Ли пианинода ойнайды!\nB: Ол қалай ойнайды?\nA: Керемет! Былтыр көрерменге оның өнері қатты ұнады.\nB: Мен танымал музыка тыңдағым келеді, бола ма?\nA: Болады, соңғы нөмір сол. Ол әртіс қазір өте әйгілі.\nB: Онда адам көп болады, ертерек барып кезекке тұрайық!",
+                "en": "A: The school is holding an arts festival this weekend, are you going to the show?\nB: Yes! What’s on the programme?\nA: Peking opera, Chinese kung fu, and Xiao Li is going to play the piano!\nB: How well does he play?\nA: Fantastic! Last year’s audience loved his performance.\nB: I’d like to hear pop music, is there any?\nA: Yes, that’s the last item. That performer is very famous now.\nB: Then lots of people will go, let’s queue up early!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "theatre-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "演员 — актёр, артист; 观众 — зрители; 艺术 — искусство; 流行 — популярный, модный.",
+                "kk": "演员 — актёр, әртіс; 观众 — көрермен; 艺术 — өнер; 流行 — танымал, сәнді.",
+                "en": "演员 — actor, performer; 观众 — audience; 艺术 — art; 流行 — popular."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "演员",
+                    "kk": "演员",
+                    "en": "演员"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "观众",
+                    "kk": "观众",
+                    "en": "观众"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "艺术",
+                    "kk": "艺术",
+                    "en": "艺术"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "流行",
+                    "kk": "流行",
+                    "en": "流行"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "зрители",
+                    "kk": "көрермен",
+                    "en": "audience"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "искусство",
+                    "kk": "өнер",
+                    "en": "art"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "популярный, модный",
+                    "kk": "танымал, сәнді",
+                    "en": "popular"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "актёр, артист",
+                    "kk": "актёр, әртіс",
+                    "en": "actor, performer"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "theatre-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое предложение верно?",
+                "kk": "Қай сөйлем дұрыс?",
+                "en": "Which sentence is correct?"
+              },
+              "explanation": {
+                "ru": "Глагол + дополнение + глагол + 得.",
+                "kk": "Етістік + толықтауыш + етістік + 得.",
+                "en": "Verb + object + verb + 得."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他弹钢琴得很好。",
+                    "kk": "他弹钢琴得很好。",
+                    "en": "他弹钢琴得很好。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他弹钢琴弹得很好。",
+                    "kk": "他弹钢琴弹得很好。",
+                    "en": "他弹钢琴弹得很好。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他弹得钢琴很好。",
+                    "kk": "他弹得钢琴很好。",
+                    "en": "他弹得钢琴很好。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "theatre-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стояли в очереди час».",
+                "kk": "«Біз бір сағат кезекте тұрдық» сөйлемін құрастырыңыз.",
+                "en": "Build “We queued for an hour”."
+              },
+              "explanation": {
+                "ru": "Срок ставят внутрь: 排了…的队.",
+                "kk": "Мерзім ортасына қойылады: 排了…的队.",
+                "en": "The length goes in the middle: 排了…的队."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "队",
+                    "kk": "队",
+                    "en": "队"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一个小时的",
+                    "kk": "一个小时的",
+                    "en": "一个小时的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "排了",
+                    "kk": "排了",
+                    "en": "排了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "theatre-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Школа организует соревнования»: 学校___比赛。",
+                "kk": "«Мектеп жарыс ұйымдастырады»: 学校___比赛。",
+                "en": "“The school organises a competition”: 学校___比赛。"
+              },
+              "explanation": {
+                "ru": "举办 — организовать; 举行 тоже возможно.",
+                "kk": "举办 — ұйымдастыру; 举行 да болады.",
+                "en": "举办: to organise; 举行 is possible too."
+              },
+              "kind": "gap",
+              "accepted": [
+                "举办",
+                "举行"
+              ]
+            },
+            {
+              "id": "theatre-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «выступать, выступление».",
+                "kk": "Иероглифпен жазыңыз: «өнер көрсету».",
+                "en": "Write in Chinese characters: “to perform, performance”."
+              },
+              "explanation": {
+                "ru": "表演 (biǎoyǎn) — выступать, выступление.",
+                "kk": "表演 (biǎoyǎn) — өнер көрсету.",
+                "en": "表演 (biǎoyǎn) — to perform, performance."
+              },
+              "kind": "input",
+              "accepted": [
+                "表演"
+              ]
+            },
+            {
+              "id": "theatre-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 京剧我看不懂，可是演员的功夫真棒！ Что понравилось A?",
+                "kk": "A: 京剧我看不懂，可是演员的功夫真棒！ A-ға не ұнады?",
+                "en": "A: 京剧我看不懂，可是演员的功夫真棒！ What did A like?"
+              },
+              "explanation": {
+                "ru": "演员的功夫真棒 — мастерство актёров отличное.",
+                "kk": "演员的功夫真棒 — актёрлердің шеберлігі керемет.",
+                "en": "演员的功夫真棒: the performers’ skill is great."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Содержание оперы",
+                    "kk": "Операның мазмұны",
+                    "en": "The story of the opera"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Музыка",
+                    "kk": "Музыка",
+                    "en": "The music"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Мастерство актёров",
+                    "kk": "Актёрлердің шеберлігі",
+                    "en": "The performers’ skill"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-future",
+      "draft": {
+        "title": {
+          "ru": "Город будущего",
+          "kk": "Болашақ қаласы",
+          "en": "The city of the future"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: порассуждать о будущем, назвать причины и следствия.",
+                "kk": "Мақсат: болашақ туралы ой қозғау, себеп пен салдарды атау.",
+                "en": "Goal: talk about the future, giving causes and results."
+              },
+              "hanzi": "将来的城市会是什么样的？",
+              "pinyin": "Jiānglái de chéngshì huì shì shénmeyàng de?",
+              "translation": {
+                "ru": "Каким будет город будущего?",
+                "kk": "Болашақтың қаласы қандай болады?",
+                "en": "What will the city of the future be like?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "将来",
+                  "pinyin": "jiānglái",
+                  "translation": {
+                    "ru": "будущее, в будущем",
+                    "kk": "болашақ, болашақта",
+                    "en": "the future, in future"
+                  }
+                },
+                {
+                  "hanzi": "随着",
+                  "pinyin": "suízhe",
+                  "translation": {
+                    "ru": "вместе с, по мере",
+                    "kk": "…мен бірге, сайын",
+                    "en": "along with, as"
+                  }
+                },
+                {
+                  "hanzi": "交通",
+                  "pinyin": "jiāotōng",
+                  "translation": {
+                    "ru": "транспорт, движение",
+                    "kk": "көлік қатынасы",
+                    "en": "transport, traffic"
+                  }
+                },
+                {
+                  "hanzi": "距离",
+                  "pinyin": "jùlí",
+                  "translation": {
+                    "ru": "расстояние",
+                    "kk": "қашықтық",
+                    "en": "distance"
+                  }
+                },
+                {
+                  "hanzi": "之",
+                  "pinyin": "zhī",
+                  "translation": {
+                    "ru": "книжная частица (之间, 之一)",
+                    "kk": "кітаби көмекші сөз (之间, 之一)",
+                    "en": "formal particle (之间, 之一)"
+                  }
+                },
+                {
+                  "hanzi": "既然",
+                  "pinyin": "jìrán",
+                  "translation": {
+                    "ru": "раз уж, поскольку",
+                    "kk": "…ғандықтан, …ған екен",
+                    "en": "since, now that"
+                  }
+                },
+                {
+                  "hanzi": "于是",
+                  "pinyin": "yúshì",
+                  "translation": {
+                    "ru": "и тогда, вследствие чего",
+                    "kk": "сөйтіп, сондықтан",
+                    "en": "and so, thereupon"
+                  }
+                },
+                {
+                  "hanzi": "由于",
+                  "pinyin": "yóuyú",
+                  "translation": {
+                    "ru": "из-за, благодаря тому что",
+                    "kk": "…ғандықтан, салдарынан",
+                    "en": "due to, because"
+                  }
+                },
+                {
+                  "hanzi": "是否",
+                  "pinyin": "shìfǒu",
+                  "translation": {
+                    "ru": "ли (книжное)",
+                    "kk": "…ма, …ме (кітаби)",
+                    "en": "whether (formal)"
+                  }
+                },
+                {
+                  "hanzi": "实际",
+                  "pinyin": "shíjì",
+                  "translation": {
+                    "ru": "действительный, реальный",
+                    "kk": "шынайы, нақты",
+                    "en": "actual, real"
+                  }
+                },
+                {
+                  "hanzi": "直接",
+                  "pinyin": "zhíjiē",
+                  "translation": {
+                    "ru": "прямо, непосредственно",
+                    "kk": "тікелей",
+                    "en": "directly"
+                  }
+                },
+                {
+                  "hanzi": "接受",
+                  "pinyin": "jiēshòu",
+                  "translation": {
+                    "ru": "принимать",
+                    "kk": "қабылдау",
+                    "en": "to accept"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "随着, 既然…就…, 由于 и 于是",
+                "kk": "随着, 既然…就…, 由于 және 于是",
+                "en": "随着, 既然…就…, 由于 and 于是"
+              },
+              "text": {
+                "ru": "随着 + изменение, затем следствие: 随着技术的发展，交通越来越方便. 既然 + известный факт, 就 + вывод: 既然来了，就坐一会儿吧. 由于 — книжное «потому что», стоит в первой части. 于是 — что произошло следом: 他累了，于是回家了. 是否 = 是不是. 之间 — между: 城市之间.",
+                "kk": "随着 + өзгеріс, сосын салдар: 随着技术的发展，交通越来越方便. 既然 + белгілі дерек, 就 + қорытынды: 既然来了，就坐一会儿吧. 由于 — кітаби «өйткені», бірінші бөлікте тұрады. 于是 — одан кейін не болғаны: 他累了，于是回家了. 是否 = 是不是. 之间 — арасында: 城市之间.",
+                "en": "随着 + change, then the result: 随着技术的发展，交通越来越方便. 既然 + known fact, 就 + conclusion: 既然来了，就坐一会儿吧. 由于 is a formal “because” in the first part. 于是 is what happened next: 他累了，于是回家了. 是否 = 是不是. 之间 is between: 城市之间."
+              },
+              "hanzi": "外面下雨了。　既然下雨了，咱们就在家看电影吧。",
+              "pinyin": "Wàimiàn xià yǔ le.　Jìrán xià yǔ le, zánmen jiù zài jiā kàn diànyǐng ba.",
+              "translation": {
+                "ru": "На улице дождь.　Раз дождь, давай посмотрим кино дома.",
+                "kk": "Далада жаңбыр жауып тұр.　Жаңбыр жауған екен, үйде кино көрейік.",
+                "en": "It’s raining outside.　Since it’s raining, let’s watch a film at home."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你觉得将来的城市会是什么样的？\nB：随着技术的发展，交通会越来越方便，城市之间的距离好像也短了。\nA：由于网上什么都有，人们是否还需要去商店？\nB：实际上，现在很多人就直接在网上购物。\nA：我爷爷不能接受这种变化。我教他用手机付款，他不愿意学。\nB：后来呢？\nA：后来奶奶学会了，于是他也开始学了。\nB：既然爷爷能学会，大家就都能学会！",
+              "pinyin": "A: Nǐ juéde jiānglái de chéngshì huì shì shénmeyàng de?\nB: Suízhe jìshù de fāzhǎn, jiāotōng huì yuè lái yuè fāngbiàn, chéngshì zhījiān de jùlí hǎoxiàng yě duǎn le.\nA: Yóuyú wǎngshang shénme dōu yǒu, rénmen shìfǒu hái xūyào qù shāngdiàn?\nB: Shíjìshang, xiànzài hěn duō rén jiù zhíjiē zài wǎngshang gòuwù.\nA: Wǒ yéye bù néng jiēshòu zhè zhǒng biànhuà. Wǒ jiāo tā yòng shǒujī fù kuǎn, tā bú yuànyì xué.\nB: Hòulái ne?\nA: Hòulái nǎinai xuéhuì le, yúshì tā yě kāishǐ xué le.\nB: Jìrán yéye néng xuéhuì, dàjiā jiù dōu néng xuéhuì!",
+              "translation": {
+                "ru": "A: Каким, по-твоему, будет город будущего?\nB: С развитием технологий транспорт станет всё удобнее, и расстояния между городами как будто сократятся.\nA: В интернете есть всё, так нужны ли ещё людям магазины?\nB: На самом деле многие уже сейчас покупают прямо в интернете.\nA: Мой дедушка не может принять такие перемены. Я учил его платить телефоном, а он не хотел.\nB: И что потом?\nA: Потом научилась бабушка, и тогда он тоже начал учиться.\nB: Раз дедушка может научиться, то и все смогут!",
+                "kk": "A: Болашақтың қаласы қандай болады деп ойлайсың?\nB: Технология дамыған сайын көлік қатынасы ыңғайлана түседі, қалалар арасы да қысқарғандай болады.\nA: Интернетте бәрі болғандықтан, адамдарға дүкенге бару әлі керек пе?\nB: Шын мәнінде қазірдің өзінде көп адам тікелей интернеттен сатып алады.\nA: Атам мұндай өзгерісті қабылдай алмайды. Телефонмен төлеуді үйреттім, үйренгісі келмеді.\nB: Кейін ше?\nA: Кейін әжем үйреніп алды, сөйтіп ол да үйрене бастады.\nB: Атаң үйрене алған екен, бәрі де үйрене алады!",
+                "en": "A: What do you think the city of the future will be like?\nB: As technology develops, transport will get more and more convenient, and the distance between cities seems shorter too.\nA: Since everything is online, will people still need to go to shops?\nB: Actually, many people already shop directly online.\nA: My grandpa can’t accept this change. I tried to teach him to pay by phone and he didn’t want to learn.\nB: And then?\nA: Then Grandma learned, and so he started learning too.\nB: Since Grandpa can learn, everyone can!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "future-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "将来 — будущее, в будущем; 距离 — расстояние; 交通 — транспорт, движение; 接受 — принимать.",
+                "kk": "将来 — болашақ, болашақта; 距离 — қашықтық; 交通 — көлік қатынасы; 接受 — қабылдау.",
+                "en": "将来 — the future, in future; 距离 — distance; 交通 — transport, traffic; 接受 — to accept."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "将来",
+                    "kk": "将来",
+                    "en": "将来"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "距离",
+                    "kk": "距离",
+                    "en": "距离"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "交通",
+                    "kk": "交通",
+                    "en": "交通"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "接受",
+                    "kk": "接受",
+                    "en": "接受"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "расстояние",
+                    "kk": "қашықтық",
+                    "en": "distance"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "транспорт, движение",
+                    "kk": "көлік қатынасы",
+                    "en": "transport, traffic"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "принимать",
+                    "kk": "қабылдау",
+                    "en": "to accept"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "будущее, в будущем",
+                    "kk": "болашақ, болашақта",
+                    "en": "the future, in future"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "future-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: ___你不舒服，就在家休息吧。",
+                "kk": "Толықтырыңыз: ___你不舒服，就在家休息吧。",
+                "en": "Complete: ___你不舒服，就在家休息吧。"
+              },
+              "explanation": {
+                "ru": "既然 + известный факт, 就 + вывод.",
+                "kk": "既然 + белгілі дерек, 就 + қорытынды.",
+                "en": "既然 + known fact, 就 + conclusion."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "既然",
+                    "kk": "既然",
+                    "en": "既然"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "于是",
+                    "kk": "于是",
+                    "en": "于是"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "随着",
+                    "kk": "随着",
+                    "en": "随着"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "future-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он один из моих лучших друзей».",
+                "kk": "«Ол — менің ең жақсы достарымның бірі» сөйлемін құрастырыңыз.",
+                "en": "Build “He is one of my best friends”."
+              },
+              "explanation": {
+                "ru": "…之一 — один из….",
+                "kk": "…之一 — …бірі.",
+                "en": "…之一: one of…."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "之一",
+                    "kk": "之一",
+                    "en": "之一"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "朋友",
+                    "kk": "朋友",
+                    "en": "朋友"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我最好的",
+                    "kk": "我最好的",
+                    "en": "我最好的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "future-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«С развитием экономики»: ___经济的发展。",
+                "kk": "«Экономиканың дамуымен бірге»: ___经济的发展。",
+                "en": "“Along with the development of the economy”: ___经济的发展。"
+              },
+              "explanation": {
+                "ru": "随着 + процесс.",
+                "kk": "随着 + үдеріс.",
+                "en": "随着 + process."
+              },
+              "kind": "gap",
+              "accepted": [
+                "随着"
+              ]
+            },
+            {
+              "id": "future-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «прямо, непосредственно».",
+                "kk": "Иероглифпен жазыңыз: «тікелей».",
+                "en": "Write in Chinese characters: “directly”."
+              },
+              "explanation": {
+                "ru": "直接 (zhíjiē) — прямо, непосредственно.",
+                "kk": "直接 (zhíjiē) — тікелей.",
+                "en": "直接 (zhíjiē) — directly."
+              },
+              "kind": "input",
+              "accepted": [
+                "直接"
+              ]
+            },
+            {
+              "id": "future-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 Как они поехали?",
+                "kk": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 Олар қалай барды?",
+                "en": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 How did they go?"
+              },
+              "explanation": {
+                "ru": "于是我们坐火车去 — и мы поехали поездом.",
+                "kk": "于是我们坐火车去 — сөйтіп пойызбен бардық.",
+                "en": "于是我们坐火车去: and so we went by train."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "На самолёте",
+                    "kk": "Ұшақпен",
+                    "en": "By plane"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "На поезде",
+                    "kk": "Пойызбен",
+                    "en": "By train"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не поехали",
+                    "kk": "Бармады",
+                    "en": "They did not go"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-module9-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 4, модуль 9",
+          "kk": "Қорытынды тест: HSK 4, 9-модуль",
+          "en": "Final quiz: HSK 4, module 9"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 41–45 раздела HSK 4: природа, экология, обычаи, театр и будущее. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 4.",
+                "kk": "Тестте HSK 4 бөлімінің 41–45 сабақтары бойынша 10 тапсырма бар: табиғат, экология, әдет-ғұрып, театр және болашақ. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 4 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 41–45 of the HSK 4 section: nature, ecology, customs, theatre and the future. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 4 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "nature-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «больше тридцати деревьев»?",
+                "kk": "«отыздан астам ағаш» қалай айтылады?",
+                "en": "How do you say “more than thirty trees”?"
+              },
+              "explanation": {
+                "ru": "Число + 多 + счётное слово.",
+                "kk": "Сан + 多 + есептік сөз.",
+                "en": "Number + 多 + measure word."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "三十棵多树",
+                    "kk": "三十棵多树",
+                    "en": "三十棵多树"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "多三十棵树",
+                    "kk": "多三十棵树",
+                    "en": "多三十棵树"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "三十多棵树",
+                    "kk": "三十多棵树",
+                    "en": "三十多棵树"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "nature-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Сегодня намного теплее, чем вчера».",
+                "kk": "«Бүгін кешегіден әлдеқайда жылы» сөйлемін құрастырыңыз.",
+                "en": "Build “Today is much warmer than yesterday”."
+              },
+              "explanation": {
+                "ru": "A 比 B + признак + 多了.",
+                "kk": "A 比 B + сын + 多了.",
+                "en": "A 比 B + adjective + 多了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "多了",
+                    "kk": "多了",
+                    "en": "多了"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "暖和",
+                    "kk": "暖和",
+                    "en": "暖和"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "昨天",
+                    "kk": "昨天",
+                    "en": "昨天"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "比",
+                    "kk": "比",
+                    "en": "比"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "今天",
+                    "kk": "今天",
+                    "en": "今天"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "ecology-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Экономить время»: ___时间。",
+                "kk": "«Уақытты үнемдеу»: ___时间。",
+                "en": "“To save time”: ___时间。"
+              },
+              "explanation": {
+                "ru": "节约 — беречь, не тратить лишнего.",
+                "kk": "节约 — үнемдеу, артық жұмсамау.",
+                "en": "节约: to save, not to spend too much."
+              },
+              "kind": "gap",
+              "accepted": [
+                "节约"
+              ]
+            },
+            {
+              "id": "ecology-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 Сколько причин у A?",
+                "kk": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 A неше себеп айтты?",
+                "en": "A: 我现在骑车上班，一是为了健康，二是为了减少污染。 How many reasons does A give?"
+              },
+              "explanation": {
+                "ru": "一是…, 二是… — во-первых, во-вторых.",
+                "kk": "一是…, 二是… — біріншіден, екіншіден.",
+                "en": "一是…, 二是…: first, second."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Одна",
+                    "kk": "Бір",
+                    "en": "One"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Три",
+                    "kk": "Үш",
+                    "en": "Three"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Две",
+                    "kk": "Екі",
+                    "en": "Two"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "peoples-match",
+              "topic": "countries",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "民族 — народ, национальность; 区别 — различие; 世纪 — век, столетие; 态度 — отношение, манера.",
+                "kk": "民族 — халық, ұлт; 区别 — айырмашылық; 世纪 — ғасыр; 态度 — көзқарас, қарым-қатынас.",
+                "en": "民族 — ethnic group, people; 区别 — difference; 世纪 — century; 态度 — attitude."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "民族",
+                    "kk": "民族",
+                    "en": "民族"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "区别",
+                    "kk": "区别",
+                    "en": "区别"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "世纪",
+                    "kk": "世纪",
+                    "en": "世纪"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "态度",
+                    "kk": "态度",
+                    "en": "态度"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "различие",
+                    "kk": "айырмашылық",
+                    "en": "difference"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "век, столетие",
+                    "kk": "ғасыр",
+                    "en": "century"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "отношение, манера",
+                    "kk": "көзқарас, қарым-қатынас",
+                    "en": "attitude"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "народ, национальность",
+                    "kk": "халық, ұлт",
+                    "en": "ethnic group, people"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "peoples-grammar",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Наши мнения одинаковы»?",
+                "kk": "«Біздің пікіріміз бірдей» қалай айтылады?",
+                "en": "How do you say “Our views are the same”?"
+              },
+              "explanation": {
+                "ru": "相同 стоит в конце, без дополнения.",
+                "kk": "相同 соңында, толықтауышсыз тұрады.",
+                "en": "相同 comes last, with no object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我们的看法相同。",
+                    "kk": "我们的看法相同。",
+                    "en": "我们的看法相同。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我们相同看法的。",
+                    "kk": "我们相同看法的。",
+                    "en": "我们相同看法的。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我们的看法比相同。",
+                    "kk": "我们的看法比相同。",
+                    "en": "我们的看法比相同。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "theatre-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стояли в очереди час».",
+                "kk": "«Біз бір сағат кезекте тұрдық» сөйлемін құрастырыңыз.",
+                "en": "Build “We queued for an hour”."
+              },
+              "explanation": {
+                "ru": "Срок ставят внутрь: 排了…的队.",
+                "kk": "Мерзім ортасына қойылады: 排了…的队.",
+                "en": "The length goes in the middle: 排了…的队."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "队",
+                    "kk": "队",
+                    "en": "队"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一个小时的",
+                    "kk": "一个小时的",
+                    "en": "一个小时的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "排了",
+                    "kk": "排了",
+                    "en": "排了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "theatre-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Школа организует соревнования»: 学校___比赛。",
+                "kk": "«Мектеп жарыс ұйымдастырады»: 学校___比赛。",
+                "en": "“The school organises a competition”: 学校___比赛。"
+              },
+              "explanation": {
+                "ru": "举办 — организовать; 举行 тоже возможно.",
+                "kk": "举办 — ұйымдастыру; 举行 да болады.",
+                "en": "举办: to organise; 举行 is possible too."
+              },
+              "kind": "gap",
+              "accepted": [
+                "举办",
+                "举行"
+              ]
+            },
+            {
+              "id": "future-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 Как они поехали?",
+                "kk": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 Олар қалай барды?",
+                "en": "A: 由于下大雪，航班推迟了，于是我们坐火车去。 How did they go?"
+              },
+              "explanation": {
+                "ru": "于是我们坐火车去 — и мы поехали поездом.",
+                "kk": "于是我们坐火车去 — сөйтіп пойызбен бардық.",
+                "en": "于是我们坐火车去: and so we went by train."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "На самолёте",
+                    "kk": "Ұшақпен",
+                    "en": "By plane"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "На поезде",
+                    "kk": "Пойызбен",
+                    "en": "By train"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не поехали",
+                    "kk": "Бармады",
+                    "en": "They did not go"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "future-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «прямо, непосредственно».",
+                "kk": "Иероглифпен жазыңыз: «тікелей».",
+                "en": "Write in Chinese characters: “directly”."
+              },
+              "explanation": {
+                "ru": "直接 (zhíjiē) — прямо, непосредственно.",
+                "kk": "直接 (zhíjiē) — тікелей.",
+                "en": "直接 (zhíjiē) — directly."
+              },
+              "kind": "input",
+              "accepted": [
+                "直接"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

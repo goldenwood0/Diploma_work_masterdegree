@@ -17,6 +17,7 @@ export const topicLabels = {
   transport: "Транспорт и звонки",
   home: "Дом и вещи",
   people: "Работа и вежливость",
+  health: "Здоровье",
 } as const
 export const skillLabels = {
   vocabulary: "Лексика",

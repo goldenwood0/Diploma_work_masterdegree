@@ -1,0 +1,2856 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-apartment",
+      "draft": {
+        "title": {
+          "ru": "Новая квартира",
+          "kk": "Жаңа пәтер",
+          "en": "A new flat"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать квартиру и обсудить с посредником условия аренды.",
+                "kk": "Мақсат: пәтерді сипаттау және делдалмен жалға алу шарттарын талқылау.",
+                "en": "Goal: describe a flat and discuss renting terms with an agent."
+              },
+              "hanzi": "这个公寓的阳台真大！",
+              "pinyin": "Zhège gōngyù de yángtái zhēn dà!",
+              "translation": {
+                "ru": "В этой квартире такой большой балкон!",
+                "kk": "Бұл пәтердің балконы қандай үлкен!",
+                "en": "This flat has such a big balcony!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "公寓",
+                  "pinyin": "gōngyù",
+                  "translation": {
+                    "ru": "квартира, многоквартирный дом",
+                    "kk": "пәтер, көппәтерлі үй",
+                    "en": "flat, apartment building"
+                  }
+                },
+                {
+                  "hanzi": "卧室",
+                  "pinyin": "wòshì",
+                  "translation": {
+                    "ru": "спальня",
+                    "kk": "жатын бөлме",
+                    "en": "bedroom"
+                  }
+                },
+                {
+                  "hanzi": "阳台",
+                  "pinyin": "yángtái",
+                  "translation": {
+                    "ru": "балкон",
+                    "kk": "балкон",
+                    "en": "balcony"
+                  }
+                },
+                {
+                  "hanzi": "屋子",
+                  "pinyin": "wūzi",
+                  "translation": {
+                    "ru": "комната, помещение",
+                    "kk": "бөлме, үй іші",
+                    "en": "room"
+                  }
+                },
+                {
+                  "hanzi": "台阶",
+                  "pinyin": "táijiē",
+                  "translation": {
+                    "ru": "ступеньки, крыльцо",
+                    "kk": "баспалдақ, саты",
+                    "en": "steps"
+                  }
+                },
+                {
+                  "hanzi": "隔壁",
+                  "pinyin": "gébì",
+                  "translation": {
+                    "ru": "соседняя дверь, по соседству",
+                    "kk": "көрші есік, іргелес",
+                    "en": "next door"
+                  }
+                },
+                {
+                  "hanzi": "押金",
+                  "pinyin": "yājīn",
+                  "translation": {
+                    "ru": "залог",
+                    "kk": "кепілақы",
+                    "en": "deposit"
+                  }
+                },
+                {
+                  "hanzi": "中介",
+                  "pinyin": "zhōngjiè",
+                  "translation": {
+                    "ru": "посредник, агентство",
+                    "kk": "делдал, агенттік",
+                    "en": "agent, agency"
+                  }
+                },
+                {
+                  "hanzi": "装修",
+                  "pinyin": "zhuāngxiū",
+                  "translation": {
+                    "ru": "делать ремонт, отделка",
+                    "kk": "жөндеу жасау, әрлеу",
+                    "en": "to renovate, renovation"
+                  }
+                },
+                {
+                  "hanzi": "窗帘",
+                  "pinyin": "chuānglián",
+                  "translation": {
+                    "ru": "шторы",
+                    "kk": "перде",
+                    "en": "curtains"
+                  }
+                },
+                {
+                  "hanzi": "地毯",
+                  "pinyin": "dìtǎn",
+                  "translation": {
+                    "ru": "ковёр",
+                    "kk": "кілем",
+                    "en": "carpet"
+                  }
+                },
+                {
+                  "hanzi": "墙",
+                  "pinyin": "qiáng",
+                  "translation": {
+                    "ru": "стена",
+                    "kk": "қабырға",
+                    "en": "wall"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глагол + 着: что где находится",
+                "kk": "Етістік + 着: не қайда тұр",
+                "en": "Verb + 着: what is where"
+              },
+              "text": {
+                "ru": "Место + глагол + 着 + предмет описывает обстановку: 墙上挂着一张地图 — на стене висит карта. Место стоит первым, без 在. Отрицание — 没 + глагол + 着: 墙上没挂着画儿.",
+                "kk": "Орын + етістік + 着 + зат жағдайды сипаттайды: 墙上挂着一张地图 — қабырғада карта ілулі тұр. Орын бірінші тұрады, 在 қойылмайды. Болымсыз түрі — 没 + етістік + 着: 墙上没挂着画儿.",
+                "en": "Place + verb + 着 + thing describes a scene: 墙上挂着一张地图, a map hangs on the wall. The place comes first, without 在. The negative is 没 + verb + 着: 墙上没挂着画儿."
+              },
+              "hanzi": "卧室的窗户上挂着蓝色的窗帘。",
+              "pinyin": "Wòshì de chuānghu shang guàzhe lánsè de chuānglián.",
+              "translation": {
+                "ru": "На окне спальни висят синие шторы.",
+                "kk": "Жатын бөлменің терезесінде көк перде ілулі тұр.",
+                "en": "Blue curtains hang at the bedroom window."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我是中介小张。这个公寓刚装修完，请进，小心台阶。\nB：屋子真干净！墙是新的吧？\nA：对，窗帘和地毯也都是新的。这边是卧室，外面有个阳台。\nB：隔壁住着什么人？晚上安静吗？\nA：隔壁住着一位老教授，非常安静。\nB：押金要交多少？\nA：一个月的房租。不租了，押金就还给您。\nB：好，我考虑一下，明天给您打电话。",
+              "pinyin": "A: Nín hǎo, wǒ shì zhōngjiè Xiǎo Zhāng. Zhège gōngyù gāng zhuāngxiū wán, qǐng jìn, xiǎoxīn táijiē.\nB: Wūzi zhēn gānjìng! Qiáng shì xīn de ba?\nA: Duì, chuānglián hé dìtǎn yě dōu shì xīn de. Zhèbiān shì wòshì, wàimiàn yǒu ge yángtái.\nB: Gébì zhùzhe shénme rén? Wǎnshang ānjìng ma?\nA: Gébì zhùzhe yí wèi lǎo jiàoshòu, fēicháng ānjìng.\nB: Yājīn yào jiāo duōshao?\nA: Yí ge yuè de fángzū. Bù zū le, yājīn jiù huán gěi nín.\nB: Hǎo, wǒ kǎolǜ yíxià, míngtiān gěi nín dǎ diànhuà.",
+              "translation": {
+                "ru": "A: Здравствуйте, я агент Сяо Чжан. В этой квартире только что закончили ремонт. Входите, осторожно, ступеньки.\nB: Как чисто в комнате! Стены, наверное, новые?\nA: Да, шторы и ковёр тоже новые. Здесь спальня, за ней балкон.\nB: Кто живёт за стеной? Вечером тихо?\nA: По соседству живёт пожилой профессор, очень тихий.\nB: Какой нужен залог?\nA: Плата за месяц. Когда съедете, залог вернут.\nB: Хорошо, я подумаю и завтра вам позвоню.",
+                "kk": "A: Сәлеметсіз бе, мен делдал Сяо Чжанмын. Бұл пәтердің жөндеуі жаңа бітті. Кіріңіз, баспалдақтан абайлаңыз.\nB: Бөлме қандай таза! Қабырғалары жаңа ма?\nA: Иә, перде мен кілем де жаңа. Мына жақ жатын бөлме, сыртында балкон бар.\nB: Көрші пәтерде кім тұрады? Кешке тыныш па?\nA: Көрші пәтерде бір қарт профессор тұрады, өте тыныш.\nB: Кепілақы қанша?\nA: Бір айлық жалдау ақысы. Шыққан кезде кепілақы қайтарылады.\nB: Жақсы, ойланып, ертең сізге қоңырау шаламын.",
+                "en": "A: Hello, I’m Xiao Zhang, the agent. This flat has just been renovated. Come in, mind the steps.\nB: The room is so clean! The walls are new, aren’t they?\nA: Yes, and so are the curtains and the carpet. This is the bedroom, with a balcony outside.\nB: Who lives next door? Is it quiet at night?\nA: An old professor lives next door, very quiet.\nB: How much is the deposit?\nA: One month’s rent. When you leave, you get it back.\nB: All right, I’ll think about it and call you tomorrow."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "apartment-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "卧室 — спальня; 押金 — залог; 隔壁 — соседняя дверь, по соседству; 窗帘 — шторы.",
+                "kk": "卧室 — жатын бөлме; 押金 — кепілақы; 隔壁 — көрші есік, іргелес; 窗帘 — перде.",
+                "en": "卧室 — bedroom; 押金 — deposit; 隔壁 — next door; 窗帘 — curtains."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "卧室",
+                    "kk": "卧室",
+                    "en": "卧室"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "押金",
+                    "kk": "押金",
+                    "en": "押金"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "隔壁",
+                    "kk": "隔壁",
+                    "en": "隔壁"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "窗帘",
+                    "kk": "窗帘",
+                    "en": "窗帘"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "залог",
+                    "kk": "кепілақы",
+                    "en": "deposit"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "соседняя дверь, по соседству",
+                    "kk": "көрші есік, іргелес",
+                    "en": "next door"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "шторы",
+                    "kk": "перде",
+                    "en": "curtains"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "спальня",
+                    "kk": "жатын бөлме",
+                    "en": "bedroom"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "apartment-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «На стене висит карта»?",
+                "kk": "«Қабырғада карта ілулі тұр» қалай айтылады?",
+                "en": "How do you say “A map hangs on the wall”?"
+              },
+              "explanation": {
+                "ru": "Место + глагол + 着 + предмет.",
+                "kk": "Орын + етістік + 着 + зат.",
+                "en": "Place + verb + 着 + thing."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一张地图挂着墙上。",
+                    "kk": "一张地图挂着墙上。",
+                    "en": "一张地图挂着墙上。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "墙上挂着一张地图。",
+                    "kk": "墙上挂着一张地图。",
+                    "en": "墙上挂着一张地图。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "挂着墙上一张地图。",
+                    "kk": "挂着墙上一张地图。",
+                    "en": "挂着墙上一张地图。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "apartment-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «По соседству живёт профессор».",
+                "kk": "«Көрші пәтерде бір профессор тұрады» сөйлемін құрастырыңыз.",
+                "en": "Build “A professor lives next door”."
+              },
+              "explanation": {
+                "ru": "Место стоит первым, человек — в конце.",
+                "kk": "Орын басында, адам соңында тұрады.",
+                "en": "The place comes first, the person last."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "教授",
+                    "kk": "教授",
+                    "en": "教授"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一位",
+                    "kk": "一位",
+                    "en": "一位"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "住着",
+                    "kk": "住着",
+                    "en": "住着"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "隔壁",
+                    "kk": "隔壁",
+                    "en": "隔壁"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "apartment-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«На полу лежит ковёр» (放): 地上放___一块地毯。",
+                "kk": "«Еденде кілем жатыр» (放): 地上放___一块地毯。",
+                "en": "“A carpet lies on the floor” (放): 地上放___一块地毯。"
+              },
+              "explanation": {
+                "ru": "Глагол + 着 — состояние длится.",
+                "kk": "Етістік + 着 — күй жалғасып тұр.",
+                "en": "Verb + 着: the state goes on."
+              },
+              "kind": "gap",
+              "accepted": [
+                "着"
+              ]
+            },
+            {
+              "id": "apartment-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «балкон».",
+                "kk": "Иероглифпен жазыңыз: «балкон».",
+                "en": "Write in Chinese characters: “balcony”."
+              },
+              "explanation": {
+                "ru": "阳台 (yángtái) — балкон.",
+                "kk": "阳台 (yángtái) — балкон.",
+                "en": "阳台 (yángtái) — balcony."
+              },
+              "kind": "input",
+              "accepted": [
+                "阳台"
+              ]
+            },
+            {
+              "id": "apartment-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 不租房子的时候，押金会还给您。 Когда вернут залог?",
+                "kk": "A: 不租房子的时候，押金会还给您。 Кепілақы қашан қайтарылады?",
+                "en": "A: 不租房子的时候，押金会还给您。 When is the deposit returned?"
+              },
+              "explanation": {
+                "ru": "不租房子的时候 — когда перестанете снимать.",
+                "kk": "不租房子的时候 — жалға алуды тоқтатқанда.",
+                "en": "不租房子的时候: when you stop renting."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Через неделю после въезда",
+                    "kk": "Кіргеннен кейін бір аптадан соң",
+                    "en": "A week after moving in"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Его не возвращают",
+                    "kk": "Қайтарылмайды",
+                    "en": "It isn’t returned"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Когда жилец съедет",
+                    "kk": "Жалға алушы шыққанда",
+                    "en": "When the tenant moves out"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-household",
+      "draft": {
+        "title": {
+          "ru": "Нужные мелочи",
+          "kk": "Қажетті ұсақ-түйек",
+          "en": "Handy little things"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить, где лежат мелочи, и попросить нужную.",
+                "kk": "Мақсат: ұсақ заттардың қайда екенін сұрау және керегін өтіну.",
+                "en": "Goal: ask where small things are and ask for one."
+              },
+              "hanzi": "剪刀在抽屉里。",
+              "pinyin": "Jiǎndāo zài chōuti li.",
+              "translation": {
+                "ru": "Ножницы в ящике.",
+                "kk": "Қайшы тартпада.",
+                "en": "The scissors are in the drawer."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "日用品",
+                  "pinyin": "rìyòngpǐn",
+                  "translation": {
+                    "ru": "предметы быта",
+                    "kk": "тұрмыстық заттар",
+                    "en": "everyday items"
+                  }
+                },
+                {
+                  "hanzi": "抽屉",
+                  "pinyin": "chōuti",
+                  "translation": {
+                    "ru": "выдвижной ящик",
+                    "kk": "тартпа, жәшік",
+                    "en": "drawer"
+                  }
+                },
+                {
+                  "hanzi": "夹子",
+                  "pinyin": "jiāzi",
+                  "translation": {
+                    "ru": "зажим, прищепка",
+                    "kk": "қысқыш",
+                    "en": "clip, peg"
+                  }
+                },
+                {
+                  "hanzi": "剪刀",
+                  "pinyin": "jiǎndāo",
+                  "translation": {
+                    "ru": "ножницы",
+                    "kk": "қайшы",
+                    "en": "scissors"
+                  }
+                },
+                {
+                  "hanzi": "绳子",
+                  "pinyin": "shéngzi",
+                  "translation": {
+                    "ru": "верёвка",
+                    "kk": "жіп, арқан",
+                    "en": "rope, string"
+                  }
+                },
+                {
+                  "hanzi": "胶水",
+                  "pinyin": "jiāoshuǐ",
+                  "translation": {
+                    "ru": "клей",
+                    "kk": "желім",
+                    "en": "glue"
+                  }
+                },
+                {
+                  "hanzi": "锁",
+                  "pinyin": "suǒ",
+                  "translation": {
+                    "ru": "замок; запирать",
+                    "kk": "құлып; құлыптау",
+                    "en": "lock; to lock"
+                  }
+                },
+                {
+                  "hanzi": "梳子",
+                  "pinyin": "shūzi",
+                  "translation": {
+                    "ru": "расчёска",
+                    "kk": "тарақ",
+                    "en": "comb"
+                  }
+                },
+                {
+                  "hanzi": "肥皂",
+                  "pinyin": "féizào",
+                  "translation": {
+                    "ru": "мыло",
+                    "kk": "сабын",
+                    "en": "soap"
+                  }
+                },
+                {
+                  "hanzi": "被子",
+                  "pinyin": "bèizi",
+                  "translation": {
+                    "ru": "одеяло",
+                    "kk": "көрпе",
+                    "en": "quilt"
+                  }
+                },
+                {
+                  "hanzi": "扇子",
+                  "pinyin": "shànzi",
+                  "translation": {
+                    "ru": "веер",
+                    "kk": "желпуіш",
+                    "en": "fan"
+                  }
+                },
+                {
+                  "hanzi": "玻璃",
+                  "pinyin": "bōli",
+                  "translation": {
+                    "ru": "стекло",
+                    "kk": "шыны, әйнек",
+                    "en": "glass"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把 + предмет + глагол + место",
+                "kk": "把 + зат + етістік + орын",
+                "en": "把 + thing + verb + place"
+              },
+              "text": {
+                "ru": "Если предмет перемещают, порядок такой: 把 + предмет + глагол + 在/到/进 + место: 把剪刀放在抽屉里 — положи ножницы в ящик. Без 把 так сказать нельзя. Счётные слова: 一把剪刀, 一把锁, 一块肥皂, 一条绳子, 一瓶胶水.",
+                "kk": "Зат орнын ауыстырса, рет мынадай: 把 + зат + етістік + 在/到/进 + орын: 把剪刀放在抽屉里 — қайшыны тартпаға сал. Бұл жерде 把 міндетті. Есептік сөздер: 一把剪刀, 一把锁, 一块肥皂, 一条绳子, 一瓶胶水.",
+                "en": "When a thing is moved, the order is 把 + thing + verb + 在/到/进 + place: 把剪刀放在抽屉里, put the scissors in the drawer. 把 is required here. Measure words: 一把剪刀, 一把锁, 一块肥皂, 一条绳子, 一瓶胶水."
+              },
+              "hanzi": "请把被子放进箱子里。",
+              "pinyin": "Qǐng bǎ bèizi fàngjìn xiāngzi li.",
+              "translation": {
+                "ru": "Положи, пожалуйста, одеяло в чемодан.",
+                "kk": "Көрпені шабаданға салып қойшы.",
+                "en": "Please put the quilt in the suitcase."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你看见剪刀了吗？我要用一下。\nB：剪刀、夹子和胶水都在第一个抽屉里。\nA：抽屉打不开，是不是锁了？\nB：没锁，你用点儿力气拉。\nA：开了！啊，里面什么都有：扇子、梳子、肥皂……\nB：都是日用品，我还没整理呢。\nA：那我帮你把它们放进盒子里吧。\nB：谢谢！小心，下面有一块玻璃。",
+              "pinyin": "A: Nǐ kànjiàn jiǎndāo le ma? Wǒ yào yòng yíxià.\nB: Jiǎndāo, jiāzi hé jiāoshuǐ dōu zài dì yī ge chōuti li.\nA: Chōuti dǎ bu kāi, shì bu shì suǒ le?\nB: Méi suǒ, nǐ yòng diǎnr lìqi lā.\nA: Kāi le! À, lǐmiàn shénme dōu yǒu: shànzi, shūzi, féizào……\nB: Dōu shì rìyòngpǐn, wǒ hái méi zhěnglǐ ne.\nA: Nà wǒ bāng nǐ bǎ tāmen fàngjìn hézi li ba.\nB: Xièxie! Xiǎoxīn, xiàmiàn yǒu yí kuài bōli.",
+              "translation": {
+                "ru": "A: Ты не видел ножницы? Мне они нужны.\nB: Ножницы, зажимы и клей в первом ящике.\nA: Ящик не открывается. Он заперт?\nB: Нет, потяни посильнее.\nA: Открылся! О, тут есть всё: веер, расчёска, мыло…\nB: Это всё бытовые мелочи, я их ещё не разобрал.\nA: Давай я помогу сложить их в коробку.\nB: Спасибо! Осторожно, внизу кусок стекла.",
+                "kk": "A: Қайшыны көрдің бе? Маған керек еді.\nB: Қайшы, қысқыш, желім — бәрі бірінші тартпада.\nA: Тартпа ашылмайды, құлыптаулы ма?\nB: Құлыптаулы емес, қаттырақ тарт.\nA: Ашылды! О, мұнда бәрі бар: желпуіш, тарақ, сабын…\nB: Бәрі тұрмыстық заттар, әлі ретке келтірген жоқпын.\nA: Онда қорапқа салып беруге көмектесейін.\nB: Рақмет! Абайла, астында шыны бар.",
+                "en": "A: Have you seen the scissors? I need them.\nB: The scissors, clips and glue are all in the first drawer.\nA: The drawer won’t open. Is it locked?\nB: No, pull a bit harder.\nA: It’s open! Oh, there’s everything in here: a fan, a comb, soap…\nB: They’re all everyday items, I haven’t sorted them yet.\nA: Let me help you put them in a box.\nB: Thanks! Careful, there’s a piece of glass at the bottom."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "household-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "剪刀 — ножницы; 绳子 — верёвка; 肥皂 — мыло; 被子 — одеяло.",
+                "kk": "剪刀 — қайшы; 绳子 — жіп, арқан; 肥皂 — сабын; 被子 — көрпе.",
+                "en": "剪刀 — scissors; 绳子 — rope, string; 肥皂 — soap; 被子 — quilt."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "剪刀",
+                    "kk": "剪刀",
+                    "en": "剪刀"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "绳子",
+                    "kk": "绳子",
+                    "en": "绳子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "肥皂",
+                    "kk": "肥皂",
+                    "en": "肥皂"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "被子",
+                    "kk": "被子",
+                    "en": "被子"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "верёвка",
+                    "kk": "жіп, арқан",
+                    "en": "rope, string"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мыло",
+                    "kk": "сабын",
+                    "en": "soap"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "одеяло",
+                    "kk": "көрпе",
+                    "en": "quilt"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ножницы",
+                    "kk": "қайшы",
+                    "en": "scissors"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "household-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как правильно сказать «Положи клей в ящик»?",
+                "kk": "«Желімді тартпаға сал» қалай дұрыс айтылады?",
+                "en": "Which is right for “Put the glue in the drawer”?"
+              },
+              "explanation": {
+                "ru": "把 + предмет + 放在 + место.",
+                "kk": "把 + зат + 放在 + орын.",
+                "en": "把 + thing + 放在 + place."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把胶水放在抽屉里。",
+                    "kk": "把胶水放在抽屉里。",
+                    "en": "把胶水放在抽屉里。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "放胶水把抽屉里。",
+                    "kk": "放胶水把抽屉里。",
+                    "en": "放胶水把抽屉里。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "把抽屉里放胶水在。",
+                    "kk": "把抽屉里放胶水在。",
+                    "en": "把抽屉里放胶水在。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "household-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Положи, пожалуйста, одеяло на кровать».",
+                "kk": "«Көрпені төсекке қойшы» сөйлемін құрастырыңыз.",
+                "en": "Build “Please put the quilt on the bed”."
+              },
+              "explanation": {
+                "ru": "请 + 把 + предмет + 放在 + место.",
+                "kk": "请 + 把 + зат + 放在 + орын.",
+                "en": "请 + 把 + thing + 放在 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "床上",
+                    "kk": "床上",
+                    "en": "床上"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "放在",
+                    "kk": "放在",
+                    "en": "放在"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把被子",
+                    "kk": "把被子",
+                    "en": "把被子"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请",
+                    "kk": "请",
+                    "en": "请"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "household-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он положил ножницы в коробку»: 他___剪刀放进了盒子里。",
+                "kk": "«Ол қайшыны қорапқа салды»: 他___剪刀放进了盒子里。",
+                "en": "“He put the scissors into the box”: 他___剪刀放进了盒子里。"
+              },
+              "explanation": {
+                "ru": "Предмет перемещают — нужно 把.",
+                "kk": "Зат орнын ауыстырады — 把 керек.",
+                "en": "The thing is moved, so 把 is needed."
+              },
+              "kind": "gap",
+              "accepted": [
+                "把"
+              ]
+            },
+            {
+              "id": "household-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «выдвижной ящик».",
+                "kk": "Иероглифпен жазыңыз: «тартпа, жәшік».",
+                "en": "Write in Chinese characters: “drawer”."
+              },
+              "explanation": {
+                "ru": "抽屉 (chōuti) — выдвижной ящик.",
+                "kk": "抽屉 (chōuti) — тартпа, жәшік.",
+                "en": "抽屉 (chōuti) — drawer."
+              },
+              "kind": "input",
+              "accepted": [
+                "抽屉"
+              ]
+            },
+            {
+              "id": "household-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 门没锁，你用力推一下就开了。 Что с дверью?",
+                "kk": "A: 门没锁，你用力推一下就开了。 Есікке не болған?",
+                "en": "A: 门没锁，你用力推一下就开了。 What about the door?"
+              },
+              "explanation": {
+                "ru": "没锁 — не заперта; 用力推 — толкнуть с силой.",
+                "kk": "没锁 — құлыптаулы емес; 用力推 — күштеп итеру.",
+                "en": "没锁: not locked; 用力推: push hard."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она заперта",
+                    "kk": "Құлыптаулы",
+                    "en": "It’s locked"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Не заперта, нужно толкнуть сильнее",
+                    "kk": "Құлыптаулы емес, қаттырақ итеру керек",
+                    "en": "It isn’t locked, just push hard"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она сломана",
+                    "kk": "Сынған",
+                    "en": "It’s broken"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-housework",
+      "draft": {
+        "title": {
+          "ru": "Уборка и починка",
+          "kk": "Жинау және жөндеу",
+          "en": "Chores and repairs"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о домашних делах и о поломке.",
+                "kk": "Мақсат: үй шаруасы мен ақау туралы айту.",
+                "en": "Goal: talk about chores and something that broke."
+              },
+              "hanzi": "厨房的管子漏水了。",
+              "pinyin": "Chúfáng de guǎnzi lòu shuǐ le.",
+              "translation": {
+                "ru": "На кухне течёт труба.",
+                "kk": "Ас үйдің құбырынан су ағып жатыр.",
+                "en": "The kitchen pipe is leaking."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "家务",
+                  "pinyin": "jiāwù",
+                  "translation": {
+                    "ru": "домашние дела",
+                    "kk": "үй шаруасы",
+                    "en": "housework"
+                  }
+                },
+                {
+                  "hanzi": "干活儿",
+                  "pinyin": "gàn huór",
+                  "translation": {
+                    "ru": "работать (руками), делать дела",
+                    "kk": "жұмыс істеу, іс тындыру",
+                    "en": "to work, to do jobs"
+                  }
+                },
+                {
+                  "hanzi": "灰尘",
+                  "pinyin": "huīchén",
+                  "translation": {
+                    "ru": "пыль",
+                    "kk": "шаң",
+                    "en": "dust"
+                  }
+                },
+                {
+                  "hanzi": "洒",
+                  "pinyin": "sǎ",
+                  "translation": {
+                    "ru": "пролить, рассыпать",
+                    "kk": "төгіп алу, шашу",
+                    "en": "to spill"
+                  }
+                },
+                {
+                  "hanzi": "碎",
+                  "pinyin": "suì",
+                  "translation": {
+                    "ru": "разбиться вдребезги",
+                    "kk": "быт-шыт сыну",
+                    "en": "broken to pieces"
+                  }
+                },
+                {
+                  "hanzi": "摔倒",
+                  "pinyin": "shuāidǎo",
+                  "translation": {
+                    "ru": "упасть (о человеке)",
+                    "kk": "құлап қалу",
+                    "en": "to fall over"
+                  }
+                },
+                {
+                  "hanzi": "盆",
+                  "pinyin": "pén",
+                  "translation": {
+                    "ru": "таз, миска",
+                    "kk": "леген, шара",
+                    "en": "basin, pot"
+                  }
+                },
+                {
+                  "hanzi": "管子",
+                  "pinyin": "guǎnzi",
+                  "translation": {
+                    "ru": "труба, трубка",
+                    "kk": "құбыр, түтік",
+                    "en": "pipe"
+                  }
+                },
+                {
+                  "hanzi": "漏",
+                  "pinyin": "lòu",
+                  "translation": {
+                    "ru": "протекать",
+                    "kk": "ағу, өткізу",
+                    "en": "to leak"
+                  }
+                },
+                {
+                  "hanzi": "维修",
+                  "pinyin": "wéixiū",
+                  "translation": {
+                    "ru": "ремонтировать, обслуживать",
+                    "kk": "жөндеу, күтіп ұстау",
+                    "en": "to repair, to maintain"
+                  }
+                },
+                {
+                  "hanzi": "工具",
+                  "pinyin": "gōngjù",
+                  "translation": {
+                    "ru": "инструмент",
+                    "kk": "құрал",
+                    "en": "tool"
+                  }
+                },
+                {
+                  "hanzi": "整齐",
+                  "pinyin": "zhěngqí",
+                  "translation": {
+                    "ru": "аккуратный, ровный",
+                    "kk": "ұқыпты, тегіс",
+                    "en": "tidy, neat"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глагол + 得 + результат и 弄 + 碎",
+                "kk": "Етістік + 得 + нәтиже және 弄 + 碎",
+                "en": "Verb + 得 + result, and 弄 + 碎"
+              },
+              "text": {
+                "ru": "Как сделано — глагол + 得 + прилагательное: 收拾得很整齐 — убрано аккуратно. 弄 — «сделать так, что»: 弄碎 — разбить, 弄脏 — испачкать. О том, что вышло из строя: 坏了, 漏水了, 碎了. 维修 — слово для служб и техники, в быту чаще говорят 修.",
+                "kk": "Қалай істелгені — етістік + 得 + сын есім: 收拾得很整齐 — ұқыпты жиналған. 弄 — «…тіп қою»: 弄碎 — сындырып алу, 弄脏 — кірлету. Істен шыққаны туралы: 坏了, 漏水了, 碎了. 维修 — қызмет пен техникаға қатысты сөз, тұрмыста көбіне 修 дейді.",
+                "en": "How it was done is verb + 得 + adjective: 收拾得很整齐, tidied up neatly. 弄 means “to make it so”: 弄碎, to smash, 弄脏, to make dirty. For something that failed: 坏了, 漏水了, 碎了. 维修 is for services and equipment; at home people usually say 修."
+              },
+              "hanzi": "他把房间收拾得很整齐，可是弄碎了一个杯子。",
+              "pinyin": "Tā bǎ fángjiān shōushi de hěn zhěngqí, kěshì nòngsuì le yí ge bēizi.",
+              "translation": {
+                "ru": "Он аккуратно убрал комнату, но разбил чашку.",
+                "kk": "Ол бөлмені ұқыпты жинады, бірақ бір кесені сындырып алды.",
+                "en": "He tidied the room neatly but broke a cup."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：周末你在家做什么了？\nB：干活儿！我先擦了桌子上的灰尘，再把屋子收拾整齐。\nA：你真喜欢做家务。\nB：不喜欢。后来厨房的管子漏水，水洒了一地，我差点儿摔倒。\nA：没事儿吧？\nB：我没事，可是手里的盘子碎了。\nA：管子修好了吗？\nB：我没有工具，先放了一个盆，然后给维修师傅打了电话。",
+              "pinyin": "A: Zhōumò nǐ zài jiā zuò shénme le?\nB: Gàn huór! Wǒ xiān cā le zhuōzi shang de huīchén, zài bǎ wūzi shōushi zhěngqí.\nA: Nǐ zhēn xǐhuan zuò jiāwù.\nB: Bù xǐhuan. Hòulái chúfáng de guǎnzi lòu shuǐ, shuǐ sǎ le yí dì, wǒ chàdiǎnr shuāidǎo.\nA: Méi shìr ba?\nB: Wǒ méi shì, kěshì shǒu li de pánzi suì le.\nA: Guǎnzi xiūhǎo le ma?\nB: Wǒ méiyǒu gōngjù, xiān fàng le yí ge pén, ránhòu gěi wéixiū shīfu dǎ le diànhuà.",
+              "translation": {
+                "ru": "A: Что ты делал дома в выходные?\nB: Работал! Сначала вытер пыль со стола, потом привёл комнату в порядок.\nA: Ты и правда любишь домашние дела.\nB: Не люблю. А потом на кухне потекла труба, вода разлилась по всему полу, и я чуть не упал.\nA: Всё обошлось?\nB: Со мной всё хорошо, но тарелка в руках разбилась.\nA: Трубу починили?\nB: У меня нет инструментов. Я подставил таз и позвонил мастеру.",
+                "kk": "A: Демалыста үйде не істедің?\nB: Жұмыс істедім! Алдымен үстелдің шаңын сүрттім, сосын бөлмені ретке келтірдім.\nA: Үй шаруасын шынымен жақсы көреді екенсің.\nB: Жақсы көрмеймін. Кейін ас үйдің құбыры ағып, су еденге жайылып кетті, құлап қала жаздадым.\nA: Бәрі дұрыс па?\nB: Өзім аманмын, бірақ қолымдағы тәрелке быт-шыт болды.\nA: Құбыр жөнделді ме?\nB: Менде құрал жоқ. Алдымен леген қойып, сосын жөндеушіге қоңырау шалдым.",
+                "en": "A: What did you do at home at the weekend?\nB: Jobs! First I wiped the dust off the table, then I tidied up the room.\nA: You really like housework.\nB: I don’t. Then the kitchen pipe leaked, water went all over the floor and I nearly fell.\nA: Are you all right?\nB: I’m fine, but the plate in my hand broke.\nA: Has the pipe been fixed?\nB: I have no tools. I put a basin under it and phoned the repairman."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "housework-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "灰尘 — пыль; 管子 — труба, трубка; 工具 — инструмент; 家务 — домашние дела.",
+                "kk": "灰尘 — шаң; 管子 — құбыр, түтік; 工具 — құрал; 家务 — үй шаруасы.",
+                "en": "灰尘 — dust; 管子 — pipe; 工具 — tool; 家务 — housework."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "灰尘",
+                    "kk": "灰尘",
+                    "en": "灰尘"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "管子",
+                    "kk": "管子",
+                    "en": "管子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "工具",
+                    "kk": "工具",
+                    "en": "工具"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "家务",
+                    "kk": "家务",
+                    "en": "家务"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "труба, трубка",
+                    "kk": "құбыр, түтік",
+                    "en": "pipe"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "инструмент",
+                    "kk": "құрал",
+                    "en": "tool"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "домашние дела",
+                    "kk": "үй шаруасы",
+                    "en": "housework"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пыль",
+                    "kk": "шаң",
+                    "en": "dust"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "housework-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он аккуратно убрал комнату»?",
+                "kk": "«Ол бөлмені ұқыпты жинады» қалай айтылады?",
+                "en": "How do you say “He tidied the room neatly”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 得 + 很 + прилагательное.",
+                "kk": "Етістік + 得 + 很 + сын есім.",
+                "en": "Verb + 得 + 很 + adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他把房间收拾整齐得很。",
+                    "kk": "他把房间收拾整齐得很。",
+                    "en": "他把房间收拾整齐得很。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他收拾房间得整齐。",
+                    "kk": "他收拾房间得整齐。",
+                    "en": "他收拾房间得整齐。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他把房间收拾得很整齐。",
+                    "kk": "他把房间收拾得很整齐。",
+                    "en": "他把房间收拾得很整齐。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "housework-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он пролил воду на пол».",
+                "kk": "«Ол суды еденге төгіп алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He spilled the water on the floor”."
+              },
+              "explanation": {
+                "ru": "把 + предмет + глагол + 在 + место.",
+                "kk": "把 + зат + етістік + 在 + орын.",
+                "en": "把 + thing + verb + 在 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "地上了",
+                    "kk": "地上了",
+                    "en": "地上了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "洒在",
+                    "kk": "洒在",
+                    "en": "洒在"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把水",
+                    "kk": "把水",
+                    "en": "把水"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "housework-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я чуть не упал»: 我差点儿___。",
+                "kk": "«Құлап қала жаздадым»: 我差点儿___。",
+                "en": "“I nearly fell over”: 我差点儿___。"
+              },
+              "explanation": {
+                "ru": "摔倒 — упасть.",
+                "kk": "摔倒 — құлап қалу.",
+                "en": "摔倒: to fall over."
+              },
+              "kind": "gap",
+              "accepted": [
+                "摔倒"
+              ]
+            },
+            {
+              "id": "housework-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «аккуратный, ровный».",
+                "kk": "Иероглифпен жазыңыз: «ұқыпты, тегіс».",
+                "en": "Write in Chinese characters: “tidy, neat”."
+              },
+              "explanation": {
+                "ru": "整齐 (zhěngqí) — аккуратный, ровный.",
+                "kk": "整齐 (zhěngqí) — ұқыпты, тегіс.",
+                "en": "整齐 (zhěngqí) — tidy, neat."
+              },
+              "kind": "input",
+              "accepted": [
+                "整齐"
+              ]
+            },
+            {
+              "id": "housework-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我没有工具，只好找维修师傅。 Почему A позвал мастера?",
+                "kk": "A: 我没有工具，只好找维修师傅。 A шеберді неге шақырды?",
+                "en": "A: 我没有工具，只好找维修师傅。 Why did A call a repairman?"
+              },
+              "explanation": {
+                "ru": "没有工具 — нет инструментов; 只好 — остаётся только.",
+                "kk": "没有工具 — құрал жоқ; 只好 — амал жоқ.",
+                "en": "没有工具: no tools; 只好: have no choice but."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "У него нет инструментов",
+                    "kk": "Құралы жоқ",
+                    "en": "He has no tools"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он не любит работать",
+                    "kk": "Жұмысты ұнатпайды",
+                    "en": "He doesn’t like working"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он заболел",
+                    "kk": "Ауырып қалды",
+                    "en": "He is ill"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-kitchen",
+      "draft": {
+        "title": {
+          "ru": "На кухне",
+          "kk": "Ас үйде",
+          "en": "In the kitchen"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить по шагам, как готовить блюдо.",
+                "kk": "Мақсат: тағамды қалай дайындау керегін қадамдап түсіндіру.",
+                "en": "Goal: explain step by step how to cook a dish."
+              },
+              "hanzi": "先把鸡蛋炒一下。",
+              "pinyin": "Xiān bǎ jīdàn chǎo yíxià.",
+              "translation": {
+                "ru": "Сначала обжарь яйца.",
+                "kk": "Алдымен жұмыртқаны қуырып ал.",
+                "en": "First fry the eggs a little."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "锅",
+                  "pinyin": "guō",
+                  "translation": {
+                    "ru": "кастрюля, сковорода",
+                    "kk": "қазан, таба",
+                    "en": "pot, pan"
+                  }
+                },
+                {
+                  "hanzi": "壶",
+                  "pinyin": "hú",
+                  "translation": {
+                    "ru": "чайник, кувшин",
+                    "kk": "шәйнек, құмыра",
+                    "en": "kettle, pot"
+                  }
+                },
+                {
+                  "hanzi": "叉子",
+                  "pinyin": "chāzi",
+                  "translation": {
+                    "ru": "вилка",
+                    "kk": "шанышқы",
+                    "en": "fork"
+                  }
+                },
+                {
+                  "hanzi": "炒",
+                  "pinyin": "chǎo",
+                  "translation": {
+                    "ru": "жарить, помешивая",
+                    "kk": "араластырып қуыру",
+                    "en": "to stir-fry"
+                  }
+                },
+                {
+                  "hanzi": "煮",
+                  "pinyin": "zhǔ",
+                  "translation": {
+                    "ru": "варить",
+                    "kk": "қайнатып пісіру",
+                    "en": "to boil"
+                  }
+                },
+                {
+                  "hanzi": "油炸",
+                  "pinyin": "yóuzhá",
+                  "translation": {
+                    "ru": "жарить во фритюре",
+                    "kk": "майға қуыру",
+                    "en": "to deep-fry"
+                  }
+                },
+                {
+                  "hanzi": "醋",
+                  "pinyin": "cù",
+                  "translation": {
+                    "ru": "уксус",
+                    "kk": "сірке суы",
+                    "en": "vinegar"
+                  }
+                },
+                {
+                  "hanzi": "酱油",
+                  "pinyin": "jiàngyóu",
+                  "translation": {
+                    "ru": "соевый соус",
+                    "kk": "соя тұздығы",
+                    "en": "soy sauce"
+                  }
+                },
+                {
+                  "hanzi": "切",
+                  "pinyin": "qiē",
+                  "translation": {
+                    "ru": "резать (ножом)",
+                    "kk": "турау, кесу",
+                    "en": "to cut"
+                  }
+                },
+                {
+                  "hanzi": "开水",
+                  "pinyin": "kāishuǐ",
+                  "translation": {
+                    "ru": "кипяток",
+                    "kk": "қайнаған су",
+                    "en": "boiling water"
+                  }
+                },
+                {
+                  "hanzi": "烫",
+                  "pinyin": "tàng",
+                  "translation": {
+                    "ru": "горячий, обжигающий; обжечь",
+                    "kk": "ыстық, күйдіретін; күйдіру",
+                    "en": "scalding; to scald"
+                  }
+                },
+                {
+                  "hanzi": "火柴",
+                  "pinyin": "huǒchái",
+                  "translation": {
+                    "ru": "спички",
+                    "kk": "сіріңке",
+                    "en": "matches"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "先…再…最后… и глагол + 成",
+                "kk": "先…再…最后… және етістік + 成",
+                "en": "先…再…最后… and verb + 成"
+              },
+              "text": {
+                "ru": "Шаги рецепта: 先 — сначала, 再 — потом, 最后 — в конце. Глагол + 成 — «превратить в»: 把肉切成小块 — нарезать мясо кусочками. Способы: 炒 — на сковороде, помешивая; 煮 — в воде; 油炸 — в большом количестве масла. 一根火柴 — одна спичка.",
+                "kk": "Рецепт қадамдары: 先 — алдымен, 再 — сосын, 最后 — соңында. Етістік + 成 — «…ға айналдыру»: 把肉切成小块 — етті кішкене кесектеп турау. Тәсілдер: 炒 — табада араластырып; 煮 — суда; 油炸 — көп майда. 一根火柴 — бір сіріңке.",
+                "en": "Recipe steps: 先, first, 再, then, 最后, finally. Verb + 成 is “into”: 把肉切成小块, cut the meat into small pieces. Methods: 炒, stirring in a pan; 煮, in water; 油炸, in a lot of oil. 一根火柴 is one match."
+              },
+              "hanzi": "先把西红柿切成小块，再放进锅里炒。",
+              "pinyin": "Xiān bǎ xīhóngshì qiēchéng xiǎo kuài, zài fàngjìn guō li chǎo.",
+              "translation": {
+                "ru": "Сначала нарежь помидоры кусочками, потом обжарь на сковороде.",
+                "kk": "Алдымен қызанақты кесектеп тура, сосын табада қуыр.",
+                "en": "First cut the tomatoes into pieces, then fry them in the pan."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天我教你做西红柿鸡蛋面。先把西红柿切成小块。\nB：切好了。然后呢？\nA：把鸡蛋炒一下，再放西红柿。用另外一个锅煮面。\nB：壶里有开水，可以用吗？\nA：可以，小心烫！\nB：要放酱油和醋吗？\nA：酱油放一点儿，醋随便。最后把面和菜放在一起。\nB：真香！比油炸的东西健康。给我一双筷子，叉子我用不习惯。",
+              "pinyin": "A: Jīntiān wǒ jiāo nǐ zuò xīhóngshì jīdàn miàn. Xiān bǎ xīhóngshì qiēchéng xiǎo kuài.\nB: Qiēhǎo le. Ránhòu ne?\nA: Bǎ jīdàn chǎo yíxià, zài fàng xīhóngshì. Yòng lìngwài yí ge guō zhǔ miàn.\nB: Hú li yǒu kāishuǐ, kěyǐ yòng ma?\nA: Kěyǐ, xiǎoxīn tàng!\nB: Yào fàng jiàngyóu hé cù ma?\nA: Jiàngyóu fàng yìdiǎnr, cù suíbiàn. Zuìhòu bǎ miàn hé cài fàng zài yìqǐ.\nB: Zhēn xiāng! Bǐ yóuzhá de dōngxi jiànkāng. Gěi wǒ yì shuāng kuàizi, chāzi wǒ yòng bu xíguàn.",
+              "translation": {
+                "ru": "A: Сегодня научу тебя готовить лапшу с помидорами и яйцом. Сначала нарежь помидоры кусочками.\nB: Готово. А потом?\nA: Обжарь яйца и добавь помидоры. В другой кастрюле свари лапшу.\nB: В чайнике есть кипяток, можно взять его?\nA: Можно, осторожно, горячо!\nB: Соевый соус и уксус класть?\nA: Соуса немного, уксус по желанию. В конце соедини лапшу с овощами.\nB: Как вкусно пахнет! Полезнее, чем жареное во фритюре. Дай мне палочки, к вилке я не привык.",
+                "kk": "A: Бүгін саған қызанақ пен жұмыртқа қосылған кеспе жасауды үйретемін. Алдымен қызанақты кесектеп тура.\nB: Турап болдым. Сосын ше?\nA: Жұмыртқаны қуырып ал, сосын қызанақ қос. Кеспені басқа қазанда пісір.\nB: Шәйнекте қайнаған су бар, қолдануға бола ма?\nA: Болады, абайла, ыстық!\nB: Соя тұздығы мен сірке суын қосу керек пе?\nA: Соя тұздығын аздап, сірке суын қалауыңша. Соңында кеспе мен көкөністі араластыр.\nB: Иісі қандай жақсы! Майға қуырылғаннан пайдалырақ. Маған таяқша бер, шанышқыға үйренбегенмін.",
+                "en": "A: Today I’ll teach you to make noodles with tomato and egg. First cut the tomatoes into pieces.\nB: Done. And then?\nA: Fry the eggs a little, then add the tomatoes. Boil the noodles in another pot.\nB: There’s boiling water in the kettle, can I use it?\nA: Yes, careful, it’s hot!\nB: Do we add soy sauce and vinegar?\nA: A little soy sauce, vinegar if you like. Finally put the noodles and the rest together.\nB: It smells great! Healthier than deep-fried food. Give me chopsticks, I’m not used to a fork."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "kitchen-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "锅 — кастрюля, сковорода; 醋 — уксус; 酱油 — соевый соус; 火柴 — спички.",
+                "kk": "锅 — қазан, таба; 醋 — сірке суы; 酱油 — соя тұздығы; 火柴 — сіріңке.",
+                "en": "锅 — pot, pan; 醋 — vinegar; 酱油 — soy sauce; 火柴 — matches."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "锅",
+                    "kk": "锅",
+                    "en": "锅"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "醋",
+                    "kk": "醋",
+                    "en": "醋"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "酱油",
+                    "kk": "酱油",
+                    "en": "酱油"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "火柴",
+                    "kk": "火柴",
+                    "en": "火柴"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "уксус",
+                    "kk": "сірке суы",
+                    "en": "vinegar"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "соевый соус",
+                    "kk": "соя тұздығы",
+                    "en": "soy sauce"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "спички",
+                    "kk": "сіріңке",
+                    "en": "matches"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "кастрюля, сковорода",
+                    "kk": "қазан, таба",
+                    "en": "pot, pan"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "kitchen-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Нарежь мясо кусочками»?",
+                "kk": "«Етті кесектеп тура» қалай айтылады?",
+                "en": "How do you say “Cut the meat into small pieces”?"
+              },
+              "explanation": {
+                "ru": "把 + что + 切成 + во что.",
+                "kk": "把 + не + 切成 + неге.",
+                "en": "把 + what + 切成 + into what."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把小块切成肉。",
+                    "kk": "把小块切成肉。",
+                    "en": "把小块切成肉。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "把肉切成小块。",
+                    "kk": "把肉切成小块。",
+                    "en": "把肉切成小块。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "切把肉成小块。",
+                    "kk": "切把肉成小块。",
+                    "en": "切把肉成小块。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "kitchen-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Сначала свари лапшу, потом положи яйцо».",
+                "kk": "«Алдымен кеспені пісір, сосын жұмыртқа сал» сөйлемін құрастырыңыз.",
+                "en": "Build “First boil the noodles, then add the egg”."
+              },
+              "explanation": {
+                "ru": "先 + первое, 再 + второе.",
+                "kk": "先 + біріншісі, 再 + екіншісі.",
+                "en": "先 + first step, 再 + second step."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "放鸡蛋",
+                    "kk": "放鸡蛋",
+                    "en": "放鸡蛋"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "煮面，",
+                    "kk": "煮面，",
+                    "en": "煮面，"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "先",
+                    "kk": "先",
+                    "en": "先"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "kitchen-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Осторожно, суп горячий, обожжёшься»: 小心，汤很___。",
+                "kk": "«Абайла, сорпа ыстық, күйіп қаласың»: 小心，汤很___。",
+                "en": "“Careful, the soup is scalding”: 小心，汤很___。"
+              },
+              "explanation": {
+                "ru": "烫 — обжигающе горячий.",
+                "kk": "烫 — күйдіретіндей ыстық.",
+                "en": "烫: hot enough to burn."
+              },
+              "kind": "gap",
+              "accepted": [
+                "烫",
+                "热"
+              ]
+            },
+            {
+              "id": "kitchen-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «кипяток».",
+                "kk": "Иероглифпен жазыңыз: «қайнаған су».",
+                "en": "Write in Chinese characters: “boiling water”."
+              },
+              "explanation": {
+                "ru": "开水 (kāishuǐ) — кипяток.",
+                "kk": "开水 (kāishuǐ) — қайнаған су.",
+                "en": "开水 (kāishuǐ) — boiling water."
+              },
+              "kind": "input",
+              "accepted": [
+                "开水"
+              ]
+            },
+            {
+              "id": "kitchen-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 少吃油炸的，煮的菜更健康。 Что советует A?",
+                "kk": "A: 少吃油炸的，煮的菜更健康。 A не кеңес береді?",
+                "en": "A: 少吃油炸的，煮的菜更健康。 What does A advise?"
+              },
+              "explanation": {
+                "ru": "少吃油炸的 — меньше жареного; 煮的菜更健康 — варёное полезнее.",
+                "kk": "少吃油炸的 — қуырылғанды аз жеу; 煮的菜更健康 — піскені пайдалырақ.",
+                "en": "少吃油炸的: eat less fried food; 煮的菜更健康: boiled dishes are healthier."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Есть больше жареного",
+                    "kk": "Қуырылғанды көбірек жеу",
+                    "en": "Eat more fried food"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Не есть овощей",
+                    "kk": "Көкөніс жемеу",
+                    "en": "Not to eat vegetables"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Есть варёное вместо жареного",
+                    "kk": "Қуырылғанның орнына піскенді жеу",
+                    "en": "Eat boiled food instead of fried"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-groceries",
+      "draft": {
+        "title": {
+          "ru": "Продукты с рынка",
+          "kk": "Базардан азық-түлік",
+          "en": "Food from the market"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: купить продукты на рынке и обсудить, что приготовить.",
+                "kk": "Мақсат: базардан азық-түлік сатып алу және не пісіретінді талқылау.",
+                "en": "Goal: buy food at the market and discuss what to cook."
+              },
+              "hanzi": "土豆怎么卖？",
+              "pinyin": "Tǔdòu zěnme mài?",
+              "translation": {
+                "ru": "Почём картошка?",
+                "kk": "Картоп қанша тұрады?",
+                "en": "How much are the potatoes?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "蔬菜",
+                  "pinyin": "shūcài",
+                  "translation": {
+                    "ru": "овощи",
+                    "kk": "көкөніс",
+                    "en": "vegetables"
+                  }
+                },
+                {
+                  "hanzi": "土豆",
+                  "pinyin": "tǔdòu",
+                  "translation": {
+                    "ru": "картофель",
+                    "kk": "картоп",
+                    "en": "potato"
+                  }
+                },
+                {
+                  "hanzi": "豆腐",
+                  "pinyin": "dòufu",
+                  "translation": {
+                    "ru": "тофу",
+                    "kk": "тофу",
+                    "en": "tofu"
+                  }
+                },
+                {
+                  "hanzi": "辣椒",
+                  "pinyin": "làjiāo",
+                  "translation": {
+                    "ru": "острый перец",
+                    "kk": "ащы бұрыш",
+                    "en": "chilli pepper"
+                  }
+                },
+                {
+                  "hanzi": "玉米",
+                  "pinyin": "yùmǐ",
+                  "translation": {
+                    "ru": "кукуруза",
+                    "kk": "жүгері",
+                    "en": "corn"
+                  }
+                },
+                {
+                  "hanzi": "花生",
+                  "pinyin": "huāshēng",
+                  "translation": {
+                    "ru": "арахис",
+                    "kk": "жержаңғақ",
+                    "en": "peanut"
+                  }
+                },
+                {
+                  "hanzi": "桔子",
+                  "pinyin": "júzi",
+                  "translation": {
+                    "ru": "мандарин",
+                    "kk": "мандарин",
+                    "en": "tangerine"
+                  }
+                },
+                {
+                  "hanzi": "梨",
+                  "pinyin": "lí",
+                  "translation": {
+                    "ru": "груша",
+                    "kk": "алмұрт",
+                    "en": "pear"
+                  }
+                },
+                {
+                  "hanzi": "桃",
+                  "pinyin": "táo",
+                  "translation": {
+                    "ru": "персик",
+                    "kk": "шабдалы",
+                    "en": "peach"
+                  }
+                },
+                {
+                  "hanzi": "香肠",
+                  "pinyin": "xiāngcháng",
+                  "translation": {
+                    "ru": "колбаса, сосиска",
+                    "kk": "шұжық",
+                    "en": "sausage"
+                  }
+                },
+                {
+                  "hanzi": "海鲜",
+                  "pinyin": "hǎixiān",
+                  "translation": {
+                    "ru": "морепродукты",
+                    "kk": "теңіз өнімдері",
+                    "en": "seafood"
+                  }
+                },
+                {
+                  "hanzi": "食物",
+                  "pinyin": "shíwù",
+                  "translation": {
+                    "ru": "еда, пища",
+                    "kk": "тамақ, ас",
+                    "en": "food"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "怎么卖 и 除了…以外，还…",
+                "kk": "怎么卖 және 除了…以外，还…",
+                "en": "怎么卖 and 除了…以外，还…"
+              },
+              "text": {
+                "ru": "На рынке цену спрашивают так: 怎么卖? — «почём?». Ответ: 三块一斤 — три юаня за полкило (斤 — 500 г). 除了 А 以外，还 Б — «кроме А, ещё и Б»; 除了 А 以外，都 — «все, кроме А». 菜 — и овощи, и блюдо, 蔬菜 — только овощи, 食物 — любая пища.",
+                "kk": "Базарда бағаны былай сұрайды: 怎么卖? — «қаншадан?». Жауабы: 三块一斤 — жарты келісі үш юань (斤 — 500 г). 除了 А 以外，还 Б — «А-дан басқа, Б да»; 除了 А 以外，都 — «А-дан басқасының бәрі». 菜 — көкөніс те, тағам да, 蔬菜 — тек көкөніс, 食物 — кез келген тамақ.",
+                "en": "At a market you ask the price with 怎么卖?, “how much?”. The answer: 三块一斤, three yuan for half a kilo (斤 is 500 g). 除了 A 以外，还 B is “besides A, also B”; 除了 A 以外，都 is “all except A”. 菜 is both vegetables and a dish, 蔬菜 only vegetables, 食物 any food."
+              },
+              "hanzi": "除了蔬菜以外，我还买了豆腐。",
+              "pinyin": "Chúle shūcài yǐwài, wǒ hái mǎi le dòufu.",
+              "translation": {
+                "ru": "Кроме овощей, я купил ещё тофу.",
+                "kk": "Көкөністен басқа, тофу да сатып алдым.",
+                "en": "Besides vegetables, I also bought tofu."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：土豆怎么卖？\nB：两块五一斤。今天的蔬菜都很新鲜，玉米也不错。\nA：来两斤土豆、三个玉米，再来一块豆腐。桃甜不甜？\nB：桃不太甜，桔子和梨特别甜。\nA：那来一斤桔子。有没有海鲜？\nB：我这儿没有，香肠和花生倒是有。\nA：不用了。对了，再给我几个辣椒，我朋友喜欢辣的食物。\nB：好，一共三十二块。",
+              "pinyin": "A: Tǔdòu zěnme mài?\nB: Liǎng kuài wǔ yì jīn. Jīntiān de shūcài dōu hěn xīnxiān, yùmǐ yě búcuò.\nA: Lái liǎng jīn tǔdòu, sān ge yùmǐ, zài lái yí kuài dòufu. Táo tián bu tián?\nB: Táo bú tài tián, júzi hé lí tèbié tián.\nA: Nà lái yì jīn júzi. Yǒu méiyǒu hǎixiān?\nB: Wǒ zhèr méiyǒu, xiāngcháng hé huāshēng dàoshì yǒu.\nA: Búyòng le. Duì le, zài gěi wǒ jǐ ge làjiāo, wǒ péngyou xǐhuan là de shíwù.\nB: Hǎo, yígòng sānshí’èr kuài.",
+              "translation": {
+                "ru": "A: Почём картошка?\nB: Два пятьдесят за полкило. Сегодня все овощи свежие, и кукуруза хорошая.\nA: Дайте килограмм картошки, три кукурузы и кусок тофу. Персики сладкие?\nB: Персики не очень, а мандарины и груши очень сладкие.\nA: Тогда полкило мандаринов. Морепродукты есть?\nB: У меня нет, а вот колбаса и арахис есть.\nA: Не нужно. Да, и ещё несколько острых перцев: мой друг любит острую еду.\nB: Хорошо, всего тридцать два юаня.",
+                "kk": "A: Картоп қаншадан?\nB: Жарты келісі екі жарым юань. Бүгін көкөністің бәрі балғын, жүгері де жақсы.\nA: Бір келі картоп, үш жүгері және бір кесек тофу беріңіз. Шабдалы тәтті ме?\nB: Шабдалы онша емес, мандарин мен алмұрт өте тәтті.\nA: Онда жарты келі мандарин. Теңіз өнімдері бар ма?\nB: Менде жоқ, ал шұжық пен жержаңғақ бар.\nA: Керек емес. Айтпақшы, бірнеше ащы бұрыш беріңізші, досым ащы тамақты жақсы көреді.\nB: Жақсы, барлығы отыз екі юань.",
+                "en": "A: How much are the potatoes?\nB: Two fifty for half a kilo. All the vegetables are fresh today, and the corn is good too.\nA: A kilo of potatoes, three corn cobs and a piece of tofu. Are the peaches sweet?\nB: Not very, but the tangerines and pears are really sweet.\nA: Then half a kilo of tangerines. Do you have seafood?\nB: Not here, but I do have sausage and peanuts.\nA: No, thanks. Oh, and give me a few chillies, my friend likes spicy food.\nB: Right, thirty-two yuan in all."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "groceries-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "玉米 — кукуруза; 辣椒 — острый перец; 桔子 — мандарин; 海鲜 — морепродукты.",
+                "kk": "玉米 — жүгері; 辣椒 — ащы бұрыш; 桔子 — мандарин; 海鲜 — теңіз өнімдері.",
+                "en": "玉米 — corn; 辣椒 — chilli pepper; 桔子 — tangerine; 海鲜 — seafood."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "玉米",
+                    "kk": "玉米",
+                    "en": "玉米"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "辣椒",
+                    "kk": "辣椒",
+                    "en": "辣椒"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "桔子",
+                    "kk": "桔子",
+                    "en": "桔子"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "海鲜",
+                    "kk": "海鲜",
+                    "en": "海鲜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "острый перец",
+                    "kk": "ащы бұрыш",
+                    "en": "chilli pepper"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мандарин",
+                    "kk": "мандарин",
+                    "en": "tangerine"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "морепродукты",
+                    "kk": "теңіз өнімдері",
+                    "en": "seafood"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "кукуруза",
+                    "kk": "жүгері",
+                    "en": "corn"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "groceries-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как спросить на рынке «Почём груши?»",
+                "kk": "Базарда «Алмұрт қаншадан?» деп қалай сұрайды?",
+                "en": "How do you ask at a market “How much are the pears?”"
+              },
+              "explanation": {
+                "ru": "Товар + 怎么卖？",
+                "kk": "Тауар + 怎么卖？",
+                "en": "Item + 怎么卖？"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "梨怎么卖？",
+                    "kk": "梨怎么卖？",
+                    "en": "梨怎么卖？"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "梨怎么买得到？",
+                    "kk": "梨怎么买得到？",
+                    "en": "梨怎么买得到？"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "怎么梨卖？",
+                    "kk": "怎么梨卖？",
+                    "en": "怎么梨卖？"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "groceries-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Кроме картофеля, я купил ещё тофу».",
+                "kk": "«Картоптан басқа, тофу да сатып алдым» сөйлемін құрастырыңыз.",
+                "en": "Build “Besides potatoes, I also bought tofu”."
+              },
+              "explanation": {
+                "ru": "除了…以外，+ подлежащее + 还 + глагол.",
+                "kk": "除了…以外，+ бастауыш + 还 + етістік.",
+                "en": "除了…以外，+ subject + 还 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "豆腐",
+                    "kk": "豆腐",
+                    "en": "豆腐"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "还买了",
+                    "kk": "还买了",
+                    "en": "还买了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "除了土豆以外，",
+                    "kk": "除了土豆以外，",
+                    "en": "除了土豆以外，"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "groceries-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Кроме морепродуктов, я ем всё»: ___海鲜以外，我什么都吃。",
+                "kk": "«Теңіз өнімдерінен басқасының бәрін жеймін»: ___海鲜以外，我什么都吃。",
+                "en": "“I eat everything except seafood”: ___海鲜以外，我什么都吃。"
+              },
+              "explanation": {
+                "ru": "除了… , 都 — всё, кроме.",
+                "kk": "除了… , 都 — …дан басқасының бәрі.",
+                "en": "除了… , 都: all except."
+              },
+              "kind": "gap",
+              "accepted": [
+                "除了"
+              ]
+            },
+            {
+              "id": "groceries-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «картофель».",
+                "kk": "Иероглифпен жазыңыз: «картоп».",
+                "en": "Write in Chinese characters: “potato”."
+              },
+              "explanation": {
+                "ru": "土豆 (tǔdòu) — картофель.",
+                "kk": "土豆 (tǔdòu) — картоп.",
+                "en": "土豆 (tǔdòu) — potato."
+              },
+              "kind": "input",
+              "accepted": [
+                "土豆"
+              ]
+            },
+            {
+              "id": "groceries-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 今天的桃不太甜，买梨吧。 Что советует A?",
+                "kk": "A: 今天的桃不太甜，买梨吧。 A не кеңес береді?",
+                "en": "A: 今天的桃不太甜，买梨吧。 What does A suggest?"
+              },
+              "explanation": {
+                "ru": "买梨吧 — купи груши.",
+                "kk": "买梨吧 — алмұрт ал.",
+                "en": "买梨吧: buy pears."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Купить персики",
+                    "kk": "Шабдалы сатып алу",
+                    "en": "Buy peaches"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Купить груши",
+                    "kk": "Алмұрт сатып алу",
+                    "en": "Buy pears"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ничего не покупать",
+                    "kk": "Ештеңе алмау",
+                    "en": "Buy nothing"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module1-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 1",
+          "kk": "Қорытынды тест: HSK 5, 1-модуль",
+          "en": "Final quiz: HSK 5, module 1"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 1–5 раздела HSK 5: квартира, вещи, домашние дела, кухня и продукты. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 1–5 сабақтары бойынша 10 тапсырма бар: пәтер, заттар, үй шаруасы, ас үй және азық-түлік. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 1–5 of the HSK 5 section: flats, household things, chores, the kitchen and food. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "apartment-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «На стене висит карта»?",
+                "kk": "«Қабырғада карта ілулі тұр» қалай айтылады?",
+                "en": "How do you say “A map hangs on the wall”?"
+              },
+              "explanation": {
+                "ru": "Место + глагол + 着 + предмет.",
+                "kk": "Орын + етістік + 着 + зат.",
+                "en": "Place + verb + 着 + thing."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一张地图挂着墙上。",
+                    "kk": "一张地图挂着墙上。",
+                    "en": "一张地图挂着墙上。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "墙上挂着一张地图。",
+                    "kk": "墙上挂着一张地图。",
+                    "en": "墙上挂着一张地图。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "挂着墙上一张地图。",
+                    "kk": "挂着墙上一张地图。",
+                    "en": "挂着墙上一张地图。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "apartment-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «По соседству живёт профессор».",
+                "kk": "«Көрші пәтерде бір профессор тұрады» сөйлемін құрастырыңыз.",
+                "en": "Build “A professor lives next door”."
+              },
+              "explanation": {
+                "ru": "Место стоит первым, человек — в конце.",
+                "kk": "Орын басында, адам соңында тұрады.",
+                "en": "The place comes first, the person last."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "教授",
+                    "kk": "教授",
+                    "en": "教授"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一位",
+                    "kk": "一位",
+                    "en": "一位"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "住着",
+                    "kk": "住着",
+                    "en": "住着"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "隔壁",
+                    "kk": "隔壁",
+                    "en": "隔壁"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "household-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он положил ножницы в коробку»: 他___剪刀放进了盒子里。",
+                "kk": "«Ол қайшыны қорапқа салды»: 他___剪刀放进了盒子里。",
+                "en": "“He put the scissors into the box”: 他___剪刀放进了盒子里。"
+              },
+              "explanation": {
+                "ru": "Предмет перемещают — нужно 把.",
+                "kk": "Зат орнын ауыстырады — 把 керек.",
+                "en": "The thing is moved, so 把 is needed."
+              },
+              "kind": "gap",
+              "accepted": [
+                "把"
+              ]
+            },
+            {
+              "id": "household-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 门没锁，你用力推一下就开了。 Что с дверью?",
+                "kk": "A: 门没锁，你用力推一下就开了。 Есікке не болған?",
+                "en": "A: 门没锁，你用力推一下就开了。 What about the door?"
+              },
+              "explanation": {
+                "ru": "没锁 — не заперта; 用力推 — толкнуть с силой.",
+                "kk": "没锁 — құлыптаулы емес; 用力推 — күштеп итеру.",
+                "en": "没锁: not locked; 用力推: push hard."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она заперта",
+                    "kk": "Құлыптаулы",
+                    "en": "It’s locked"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Не заперта, нужно толкнуть сильнее",
+                    "kk": "Құлыптаулы емес, қаттырақ итеру керек",
+                    "en": "It isn’t locked, just push hard"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она сломана",
+                    "kk": "Сынған",
+                    "en": "It’s broken"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "housework-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "灰尘 — пыль; 管子 — труба, трубка; 工具 — инструмент; 家务 — домашние дела.",
+                "kk": "灰尘 — шаң; 管子 — құбыр, түтік; 工具 — құрал; 家务 — үй шаруасы.",
+                "en": "灰尘 — dust; 管子 — pipe; 工具 — tool; 家务 — housework."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "灰尘",
+                    "kk": "灰尘",
+                    "en": "灰尘"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "管子",
+                    "kk": "管子",
+                    "en": "管子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "工具",
+                    "kk": "工具",
+                    "en": "工具"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "家务",
+                    "kk": "家务",
+                    "en": "家务"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "труба, трубка",
+                    "kk": "құбыр, түтік",
+                    "en": "pipe"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "инструмент",
+                    "kk": "құрал",
+                    "en": "tool"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "домашние дела",
+                    "kk": "үй шаруасы",
+                    "en": "housework"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пыль",
+                    "kk": "шаң",
+                    "en": "dust"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "housework-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он аккуратно убрал комнату»?",
+                "kk": "«Ол бөлмені ұқыпты жинады» қалай айтылады?",
+                "en": "How do you say “He tidied the room neatly”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 得 + 很 + прилагательное.",
+                "kk": "Етістік + 得 + 很 + сын есім.",
+                "en": "Verb + 得 + 很 + adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他把房间收拾整齐得很。",
+                    "kk": "他把房间收拾整齐得很。",
+                    "en": "他把房间收拾整齐得很。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他收拾房间得整齐。",
+                    "kk": "他收拾房间得整齐。",
+                    "en": "他收拾房间得整齐。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他把房间收拾得很整齐。",
+                    "kk": "他把房间收拾得很整齐。",
+                    "en": "他把房间收拾得很整齐。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "kitchen-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Сначала свари лапшу, потом положи яйцо».",
+                "kk": "«Алдымен кеспені пісір, сосын жұмыртқа сал» сөйлемін құрастырыңыз.",
+                "en": "Build “First boil the noodles, then add the egg”."
+              },
+              "explanation": {
+                "ru": "先 + первое, 再 + второе.",
+                "kk": "先 + біріншісі, 再 + екіншісі.",
+                "en": "先 + first step, 再 + second step."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "放鸡蛋",
+                    "kk": "放鸡蛋",
+                    "en": "放鸡蛋"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "煮面，",
+                    "kk": "煮面，",
+                    "en": "煮面，"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "先",
+                    "kk": "先",
+                    "en": "先"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "kitchen-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Осторожно, суп горячий, обожжёшься»: 小心，汤很___。",
+                "kk": "«Абайла, сорпа ыстық, күйіп қаласың»: 小心，汤很___。",
+                "en": "“Careful, the soup is scalding”: 小心，汤很___。"
+              },
+              "explanation": {
+                "ru": "烫 — обжигающе горячий.",
+                "kk": "烫 — күйдіретіндей ыстық.",
+                "en": "烫: hot enough to burn."
+              },
+              "kind": "gap",
+              "accepted": [
+                "烫",
+                "热"
+              ]
+            },
+            {
+              "id": "groceries-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 今天的桃不太甜，买梨吧。 Что советует A?",
+                "kk": "A: 今天的桃不太甜，买梨吧。 A не кеңес береді?",
+                "en": "A: 今天的桃不太甜，买梨吧。 What does A suggest?"
+              },
+              "explanation": {
+                "ru": "买梨吧 — купи груши.",
+                "kk": "买梨吧 — алмұрт ал.",
+                "en": "买梨吧: buy pears."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Купить персики",
+                    "kk": "Шабдалы сатып алу",
+                    "en": "Buy peaches"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Купить груши",
+                    "kk": "Алмұрт сатып алу",
+                    "en": "Buy pears"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ничего не покупать",
+                    "kk": "Ештеңе алмау",
+                    "en": "Buy nothing"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "groceries-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «картофель».",
+                "kk": "Иероглифпен жазыңыз: «картоп».",
+                "en": "Write in Chinese characters: “potato”."
+              },
+              "explanation": {
+                "ru": "土豆 (tǔdòu) — картофель.",
+                "kk": "土豆 (tǔdòu) — картоп.",
+                "en": "土豆 (tǔdòu) — potato."
+              },
+              "kind": "input",
+              "accepted": [
+                "土豆"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

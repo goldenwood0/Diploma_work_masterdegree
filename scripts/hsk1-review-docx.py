@@ -2,8 +2,10 @@
 
 No third-party packages: a .docx is a ZIP of WordprocessingML files written here directly.
 Usage: python scripts/hsk1-review-docx.py  ->  docs/hsk1-content/REVIEW_SHEET.docx
+       python scripts/hsk1-review-docx.py 2 out.docx  ->  the same sheet for HSK 2 (or 3)
 """
 import json
+import sys
 import zipfile
 from xml.sax.saxutils import escape
 
@@ -13,6 +15,27 @@ FILES = [
     ('Модуль 3 (уроки 13–19 и тест): новые черновики, остальные 79 слов HSK 1', 'docs/hsk1-content/module3.json'),
 ]
 OUT = 'docs/hsk1-content/REVIEW_SHEET.docx'
+NOTES = [
+    ('kk', 'Казахские тексты писал не носитель языка — просьба проверить особенно внимательно.'),
+    ('HSK', '哈萨克斯坦 (Казахстан) добавлен как дополнительное слово; его нет в списке HSK 1.'),
+    ('Тоны', 'Изменение тонов: 不是 bú shì, 一个 yí ge, 你好 ní hǎo (в записи сохраняются исходные тоны).'),
+    ('哪儿', 'В ответах принимается и вариант 哪里.'),
+]
+LEVEL = sys.argv[1] if len(sys.argv) > 1 else '1'
+if LEVEL != '1':
+    MODULES = {'2': ['1–5', '6–10', '11–14'], '3': ['1–5', '6–10', '11–15', '16–20', '21–25'],
+               '4': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(10)],
+               '5': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(22)]}[LEVEL]
+    FILES = [(f'HSK {LEVEL}, модуль {n} (уроки {lessons} и тест)', f'docs/hsk{LEVEL}-content/module{n}.json')
+             for n, lessons in enumerate(MODULES, 1)]
+    OUT = sys.argv[2]
+    NOTES = [
+        NOTES[0],
+        ('Тоны', 'В записи отражено изменение тонов 不 и 一: 不要 bú yào, 一起 yìqǐ, 一下 yíxià.'),
+        ('Порядок', 'В заданиях «порядок» принимается один вариант. Отметьте, если возможен и другой.'),
+    ]
+    if LEVEL == '2':
+        NOTES.append(('宾馆', 'В ответе «гостиница» принимается и вариант 饭店.'))
 KINDS = {'choice': 'выбор', 'match': 'сопоставление', 'order': 'порядок', 'gap': 'пропуск', 'input': 'ввод', 'dictation': 'диктант'}
 PAGE_W, PAGE_H, MARGIN = 16838, 11906, 850  # A4 landscape, ~1.5 cm margins (twips)
 TEXT_W = PAGE_W - 2 * MARGIN
@@ -81,13 +104,10 @@ def answer(q):
     return [' / '.join(q['accepted'])]
 
 
-body.append(para([run('HSK 1: лист проверки уроков ZhPath', True, 40)], after=120))
+body.append(para([run(f'HSK {LEVEL}: лист проверки уроков ZhPath', True, 40)], after=120))
 body.append(para([run('Для преподавателя. Проверьте иероглифы, пиньинь и тоны, переводы ru/kk/en, правильность ответов и объяснений, '
                       'пригодность для начинающего. Отметки и исправления — в колонке ✓ или на полях.', size=21)], after=80))
-for mark, note in [('kk', 'Казахские тексты писал не носитель языка — просьба проверить особенно внимательно.'),
-                   ('HSK', '哈萨克斯坦 (Казахстан) добавлен как дополнительное слово; его нет в списке HSK 1.'),
-                   ('Тоны', 'Изменение тонов: 不是 bú shì, 一个 yí ge, 你好 ní hǎo (в записи сохраняются исходные тоны).'),
-                   ('哪儿', 'В ответах принимается и вариант 哪里.')]:
+for mark, note in NOTES:
     body.append(para([run(f'{mark}: ', True, 20), run(note, size=20)], after=40))
 
 for f_index, (heading, path) in enumerate(FILES):

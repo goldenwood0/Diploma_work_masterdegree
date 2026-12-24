@@ -1,0 +1,2813 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-village",
+      "draft": {
+        "title": {
+          "ru": "В деревне",
+          "kk": "Ауылда",
+          "en": "In the village"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о жизни и работе в деревне.",
+                "kk": "Мақсат: ауыл өмірі мен жұмысы туралы айту.",
+                "en": "Goal: talk about life and work in a village."
+              },
+              "hanzi": "农民们在外面晒粮食。",
+              "pinyin": "Nóngmínmen zài wàimiàn shài liángshi.",
+              "translation": {
+                "ru": "Крестьяне сушат зерно на улице.",
+                "kk": "Шаруалар сыртта астық кептіріп жатыр.",
+                "en": "The farmers are drying grain outside."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "粮食",
+                  "pinyin": "liángshi",
+                  "translation": {
+                    "ru": "зерно, продовольствие",
+                    "kk": "астық, азық",
+                    "en": "grain, food"
+                  }
+                },
+                {
+                  "hanzi": "小麦",
+                  "pinyin": "xiǎomài",
+                  "translation": {
+                    "ru": "пшеница",
+                    "kk": "бидай",
+                    "en": "wheat"
+                  }
+                },
+                {
+                  "hanzi": "洞",
+                  "pinyin": "dòng",
+                  "translation": {
+                    "ru": "дыра, нора, пещера",
+                    "kk": "тесік, ін, үңгір",
+                    "en": "hole, cave"
+                  }
+                },
+                {
+                  "hanzi": "影子",
+                  "pinyin": "yǐngzi",
+                  "translation": {
+                    "ru": "тень, отражение",
+                    "kk": "көлеңке, бейне",
+                    "en": "shadow"
+                  }
+                },
+                {
+                  "hanzi": "晒",
+                  "pinyin": "shài",
+                  "translation": {
+                    "ru": "сушить на солнце, загорать",
+                    "kk": "күнге кептіру, күнге қыздырыну",
+                    "en": "to dry in the sun, to sunbathe"
+                  }
+                },
+                {
+                  "hanzi": "飘",
+                  "pinyin": "piāo",
+                  "translation": {
+                    "ru": "развеваться, лететь по ветру",
+                    "kk": "желбіреу, қалықтау",
+                    "en": "to float in the air"
+                  }
+                },
+                {
+                  "hanzi": "浅",
+                  "pinyin": "qiǎn",
+                  "translation": {
+                    "ru": "мелкий; светлый (о цвете)",
+                    "kk": "таяз; ашық (түс)",
+                    "en": "shallow; light (colour)"
+                  }
+                },
+                {
+                  "hanzi": "夜",
+                  "pinyin": "yè",
+                  "translation": {
+                    "ru": "ночь",
+                    "kk": "түн",
+                    "en": "night"
+                  }
+                },
+                {
+                  "hanzi": "背",
+                  "pinyin": "bēi",
+                  "translation": {
+                    "ru": "нести на спине",
+                    "kk": "арқалау",
+                    "en": "to carry on one’s back"
+                  }
+                },
+                {
+                  "hanzi": "劳动",
+                  "pinyin": "láodòng",
+                  "translation": {
+                    "ru": "труд, трудиться",
+                    "kk": "еңбек, еңбек ету",
+                    "en": "labour, to work"
+                  }
+                },
+                {
+                  "hanzi": "杀",
+                  "pinyin": "shā",
+                  "translation": {
+                    "ru": "убивать, резать (скот)",
+                    "kk": "өлтіру, сою (мал)",
+                    "en": "to kill, to slaughter"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "背 bēi и 背 bèi, 晒太阳",
+                "kk": "背 bēi және 背 bèi, 晒太阳",
+                "en": "背 bēi and 背 bèi, 晒太阳"
+              },
+              "text": {
+                "ru": "背 bēi — нести на спине: 背着书包; 背 bèi — спина и «учить наизусть»: 背课文. 晒太阳 — греться на солнце, 晒衣服 — сушить бельё. 浅 ↔ 深: 河水很浅, 浅蓝色 — голубой. 半夜 — глубокая ночь, 一夜没睡 — не спал всю ночь. 飘着雪 — летит снег.",
+                "kk": "背 bēi — арқалау: 背着书包; 背 bèi — арқа және «жаттау»: 背课文. 晒太阳 — күнге қыздырыну, 晒衣服 — кір кептіру. 浅 ↔ 深: 河水很浅, 浅蓝色 — көгілдір. 半夜 — түн ортасы, 一夜没睡 — түні бойы ұйықтамады. 飘着雪 — қар ұшып жүр.",
+                "en": "背 bēi is to carry on the back: 背着书包; 背 bèi is the back and “to learn by heart”: 背课文. 晒太阳 is to bask in the sun, 晒衣服 to dry clothes. 浅 ↔ 深: 河水很浅, 浅蓝色 is light blue. 半夜 is the middle of the night, 一夜没睡 not to sleep all night. 飘着雪 is snow drifting down."
+              },
+              "hanzi": "这条河很浅，孩子也能走过去。",
+              "pinyin": "Zhè tiáo hé hěn qiǎn, háizi yě néng zǒu guòqu.",
+              "translation": {
+                "ru": "Эта река мелкая, даже ребёнок перейдёт.",
+                "kk": "Бұл өзен таяз, бала да өте алады.",
+                "en": "This river is shallow, even a child can wade across."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：在农村住了一个月，感觉怎么样？\nB：很累，可是很有意思！白天跟大家一起劳动，背小麦、晒粮食。\nA：晚上呢？\nB：夜里特别安静，月光下能看见树的影子。\nA：真美！有没有动物？\nB：有一只小猫住在墙边的洞里。对了，他们过节的时候要杀羊，我不敢看。\nA：哈哈！附近有河吗？\nB：有，很浅。水上飘着树叶，像小船一样。",
+              "pinyin": "A: Zài nóngcūn zhù le yí ge yuè, gǎnjué zěnmeyàng?\nB: Hěn lèi, kěshì hěn yǒu yìsi! Báitiān gēn dàjiā yìqǐ láodòng, bēi xiǎomài, shài liángshi.\nA: Wǎnshang ne?\nB: Yèli tèbié ānjìng, yuèguāng xià néng kànjiàn shù de yǐngzi.\nA: Zhēn měi! Yǒu méiyǒu dòngwù?\nB: Yǒu yì zhī xiǎo māo zhù zài qiáng biān de dòng li. Duì le, tāmen guòjié de shíhou yào shā yáng, wǒ bù gǎn kàn.\nA: Hāhā! Fùjìn yǒu hé ma?\nB: Yǒu, hěn qiǎn. Shuǐ shang piāozhe shùyè, xiàng xiǎo chuán yíyàng.",
+              "translation": {
+                "ru": "A: Ты месяц прожил в деревне. Как ощущения?\nB: Устал, но очень интересно! Днём работал со всеми: носил на спине пшеницу, сушил зерно.\nA: А вечером?\nB: Ночью особенно тихо, при луне видны тени деревьев.\nA: Красота! А животные есть?\nB: Котёнок живёт в норе у стены. Кстати, на праздник они режут барана, я боялся смотреть.\nA: Ха-ха! А река рядом есть?\nB: Есть, мелкая. По воде плывут листья, как лодочки.",
+                "kk": "A: Ауылда бір ай тұрдың, қалай екен?\nB: Шаршадым, бірақ өте қызық! Күндіз бәрімен еңбек етіп, бидай арқалап, астық кептірдім.\nA: Кешке ше?\nB: Түнде тым-тырыс, ай жарығында ағаш көлеңкесі көрінеді.\nA: Қандай әдемі! Жануар бар ма?\nB: Қабырға жанындағы інде мысық тұрады. Айтпақшы, мерекеде қой сояды, қарауға батылым бармады.\nA: Ха-ха! Жақын жерде өзен бар ма?\nB: Бар, таяз. Суда жапырақтар қайықтай қалқып жүр.",
+                "en": "A: You spent a month in the countryside. How was it?\nB: Tiring but fascinating! By day I worked with everyone, carrying wheat and drying grain.\nA: And in the evening?\nB: The nights are so quiet, and you can see the shadows of the trees in the moonlight.\nA: How beautiful! Any animals?\nB: A kitten lives in a hole by the wall. Oh, and for the festival they slaughter a sheep, I didn’t dare look.\nA: Haha! Is there a river nearby?\nB: Yes, a shallow one. Leaves float on the water like little boats."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "village-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "粮食 — зерно, продовольствие; 影子 — тень, отражение; 夜 — ночь; 劳动 — труд, трудиться.",
+                "kk": "粮食 — астық, азық; 影子 — көлеңке, бейне; 夜 — түн; 劳动 — еңбек, еңбек ету.",
+                "en": "粮食 — grain, food; 影子 — shadow; 夜 — night; 劳动 — labour, to work."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "粮食",
+                    "kk": "粮食",
+                    "en": "粮食"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "影子",
+                    "kk": "影子",
+                    "en": "影子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "夜",
+                    "kk": "夜",
+                    "en": "夜"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "劳动",
+                    "kk": "劳动",
+                    "en": "劳动"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "тень, отражение",
+                    "kk": "көлеңке, бейне",
+                    "en": "shadow"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ночь",
+                    "kk": "түн",
+                    "en": "night"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "труд, трудиться",
+                    "kk": "еңбек, еңбек ету",
+                    "en": "labour, to work"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "зерно, продовольствие",
+                    "kk": "астық, азық",
+                    "en": "grain, food"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "village-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Антоним 深 — это",
+                "kk": "深 сөзінің антонимі —",
+                "en": "The opposite of 深 is"
+              },
+              "explanation": {
+                "ru": "深 ↔ 浅: глубокий и мелкий.",
+                "kk": "深 ↔ 浅: терең мен таяз.",
+                "en": "深 ↔ 浅: deep and shallow."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "浅",
+                    "kk": "浅",
+                    "en": "浅"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "薄",
+                    "kk": "薄",
+                    "en": "薄"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "窄",
+                    "kk": "窄",
+                    "en": "窄"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "village-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Бабушка греется на солнце».",
+                "kk": "«Әжем күнге қыздырынып отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Grandma is basking in the sun”."
+              },
+              "explanation": {
+                "ru": "晒太阳 — греться на солнце.",
+                "kk": "晒太阳 — күнге қыздырыну.",
+                "en": "晒太阳: to bask in the sun."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "太阳",
+                    "kk": "太阳",
+                    "en": "太阳"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "晒",
+                    "kk": "晒",
+                    "en": "晒"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在外面",
+                    "kk": "在外面",
+                    "en": "在外面"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "奶奶",
+                    "kk": "奶奶",
+                    "en": "奶奶"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "village-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он несёт рюкзак на спине»: 他___着一个大包。",
+                "kk": "«Ол үлкен сөмке арқалап келеді»: 他___着一个大包。",
+                "en": "“He is carrying a big bag on his back”: 他___着一个大包。"
+              },
+              "explanation": {
+                "ru": "背 (bēi) — нести на спине.",
+                "kk": "背 (bēi) — арқалау.",
+                "en": "背 (bēi): to carry on the back."
+              },
+              "kind": "gap",
+              "accepted": [
+                "背"
+              ]
+            },
+            {
+              "id": "village-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пшеница».",
+                "kk": "Иероглифпен жазыңыз: «бидай».",
+                "en": "Write in Chinese characters: “wheat”."
+              },
+              "explanation": {
+                "ru": "小麦 (xiǎomài) — пшеница.",
+                "kk": "小麦 (xiǎomài) — бидай.",
+                "en": "小麦 (xiǎomài) — wheat."
+              },
+              "kind": "input",
+              "accepted": [
+                "小麦"
+              ]
+            },
+            {
+              "id": "village-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他一夜没睡，今天很困。 Почему он сонный?",
+                "kk": "A: 他一夜没睡，今天很困。 Ол неге ұйқылы?",
+                "en": "A: 他一夜没睡，今天很困。 Why is he sleepy?"
+              },
+              "explanation": {
+                "ru": "一夜 — всю ночь.",
+                "kk": "一夜 — түні бойы.",
+                "en": "一夜: all night."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Рано лёг",
+                    "kk": "Ерте жатты",
+                    "en": "He went to bed early"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Болеет",
+                    "kk": "Ауырып тұр",
+                    "en": "He is ill"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не спал всю ночь",
+                    "kk": "Түні бойы ұйықтамады",
+                    "en": "He didn’t sleep all night"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-paperwork",
+      "draft": {
+        "title": {
+          "ru": "Оформление документов",
+          "kk": "Құжат рәсімдеу",
+          "en": "Paperwork"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: зарегистрироваться и показать документы.",
+                "kk": "Мақсат: тіркелу және құжат көрсету.",
+                "en": "Goal: register and show your documents."
+              },
+              "hanzi": "请出示您的身份证。",
+              "pinyin": "Qǐng chūshì nín de shēnfènzhèng.",
+              "translation": {
+                "ru": "Предъявите, пожалуйста, удостоверение личности.",
+                "kk": "Жеке куәлігіңізді көрсетіңіз.",
+                "en": "Please show your identity card."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "登记",
+                  "pinyin": "dēngjì",
+                  "translation": {
+                    "ru": "регистрироваться, записаться",
+                    "kk": "тіркелу",
+                    "en": "to register, to check in"
+                  }
+                },
+                {
+                  "hanzi": "报到",
+                  "pinyin": "bàodào",
+                  "translation": {
+                    "ru": "сообщить о прибытии, явиться",
+                    "kk": "келгенін хабарлау",
+                    "en": "to report for duty, to sign in"
+                  }
+                },
+                {
+                  "hanzi": "出示",
+                  "pinyin": "chūshì",
+                  "translation": {
+                    "ru": "предъявлять",
+                    "kk": "көрсету (құжат)",
+                    "en": "to show, to present"
+                  }
+                },
+                {
+                  "hanzi": "取消",
+                  "pinyin": "qǔxiāo",
+                  "translation": {
+                    "ru": "отменить",
+                    "kk": "болдырмау, жою",
+                    "en": "to cancel"
+                  }
+                },
+                {
+                  "hanzi": "印刷",
+                  "pinyin": "yìnshuā",
+                  "translation": {
+                    "ru": "печатать (типографски)",
+                    "kk": "басып шығару",
+                    "en": "to print"
+                  }
+                },
+                {
+                  "hanzi": "复制",
+                  "pinyin": "fùzhì",
+                  "translation": {
+                    "ru": "копировать",
+                    "kk": "көшіру",
+                    "en": "to copy"
+                  }
+                },
+                {
+                  "hanzi": "公布",
+                  "pinyin": "gōngbù",
+                  "translation": {
+                    "ru": "обнародовать",
+                    "kk": "жариялау",
+                    "en": "to publish, to announce"
+                  }
+                },
+                {
+                  "hanzi": "公开",
+                  "pinyin": "gōngkāi",
+                  "translation": {
+                    "ru": "открытый, публичный",
+                    "kk": "ашық, жария",
+                    "en": "open, public"
+                  }
+                },
+                {
+                  "hanzi": "报告",
+                  "pinyin": "bàogào",
+                  "translation": {
+                    "ru": "доклад, отчёт; докладывать",
+                    "kk": "баяндама, есеп; баяндау",
+                    "en": "report; to report"
+                  }
+                },
+                {
+                  "hanzi": "私人",
+                  "pinyin": "sīrén",
+                  "translation": {
+                    "ru": "личный, частный",
+                    "kk": "жеке",
+                    "en": "private, personal"
+                  }
+                },
+                {
+                  "hanzi": "身份",
+                  "pinyin": "shēnfèn",
+                  "translation": {
+                    "ru": "личность, статус",
+                    "kk": "тұлға, мәртебе",
+                    "en": "identity, status"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "登记, 注册, 报到; 公布 и 公开",
+                "kk": "登记, 注册, 报到; 公布 және 公开",
+                "en": "登记, 注册, 报到; 公布 and 公开"
+              },
+              "text": {
+                "ru": "登记 — вписать данные (гостиница, гости), 注册 — создать учётную запись или компанию, 报到 — явиться в первый день. 公布 + результаты: 公布成绩. 公开 — открыто для всех: 公开课, 公开信; антоним 秘密. 身份证 — удостоверение личности. 私人问题 — личный вопрос.",
+                "kk": "登记 — деректі жазу (қонақүй), 注册 — аккаунт не компания ашу, 报到 — алғашқы күні келіп тіркелу. 公布 + нәтиже: 公布成绩. 公开 — бәріне ашық: 公开课, 公开信; антонимі 秘密. 身份证 — жеке куәлік. 私人问题 — жеке сұрақ.",
+                "en": "登记 is to enter details (a hotel), 注册 to create an account or company, 报到 to report on the first day. 公布 + results: 公布成绩. 公开 is open to all: 公开课, 公开信; its opposite is 秘密. 身份证 is an ID card. 私人问题 is a personal question."
+              },
+              "hanzi": "考试成绩明天公布。",
+              "pinyin": "Kǎoshì chéngjì míngtiān gōngbù.",
+              "translation": {
+                "ru": "Результаты экзамена объявят завтра.",
+                "kk": "Емтихан нәтижесі ертең жарияланады.",
+                "en": "The exam results will be announced tomorrow."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我是新学生，来报到。\nB：欢迎！请出示身份证件，在这儿登记。\nA：私人电话也要写吗？\nB：要，不过不会公开。这张表请复制一份。\nA：好。宿舍什么时候公布？\nB：下午。书还在印刷，下星期发。\nA：听说明天的报告会取消了？\nB：没取消，时间改到后天了。",
+              "pinyin": "A: Nín hǎo, wǒ shì xīn xuésheng, lái bàodào.\nB: Huānyíng! Qǐng chūshì shēnfèn zhèngjiàn, zài zhèr dēngjì.\nA: Sīrén diànhuà yě yào xiě ma?\nB: Yào, búguò bú huì gōngkāi. Zhè zhāng biǎo qǐng fùzhì yí fèn.\nA: Hǎo. Sùshè shénme shíhou gōngbù?\nB: Xiàwǔ. Shū hái zài yìnshuā, xià xīngqī fā.\nA: Tīngshuō míngtiān de bàogào huì qǔxiāo le?\nB: Méi qǔxiāo, shíjiān gǎi dào hòutiān le.",
+              "translation": {
+                "ru": "A: Здравствуйте, я новый студент, пришёл отметиться.\nB: Добро пожаловать! Предъявите документ и зарегистрируйтесь здесь.\nA: Личный телефон тоже писать?\nB: Да, но он не будет общедоступным. Сделайте копию этого бланка.\nA: Хорошо. Когда объявят, кто в каком общежитии?\nB: Днём. Учебники ещё печатают, выдадут на следующей неделе.\nA: Говорят, завтрашний доклад отменили?\nB: Не отменили, а перенесли на послезавтра.",
+                "kk": "A: Сәлеметсіз бе, мен жаңа студентпін, тіркелуге келдім.\nB: Қош келдіңіз! Жеке куәлігіңізді көрсетіп, осында тіркеліңіз.\nA: Жеке телефонымды да жазу керек пе?\nB: Иә, бірақ жария болмайды. Мына бланктің көшірмесін жасаңыз.\nA: Жақсы. Жатақхана тізімі қашан жарияланады?\nB: Түстен кейін. Кітаптар әлі басылып жатыр, келесі аптада беріледі.\nA: Ертеңгі баяндама болмайды дейді ғой?\nB: Болады, уақыты бүрсігүнге ауысты.",
+                "en": "A: Hello, I’m a new student, here to sign in.\nB: Welcome! Please show your ID and register here.\nA: Do I have to write my private number too?\nB: Yes, but it won’t be made public. Please make a copy of this form.\nA: All right. When will the dormitories be announced?\nB: This afternoon. The books are still being printed and will be given out next week.\nA: I heard tomorrow’s talk has been cancelled?\nB: Not cancelled, just moved to the day after tomorrow."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "paperwork-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "登记 — регистрироваться, записаться; 取消 — отменить; 复制 — копировать; 身份 — личность, статус.",
+                "kk": "登记 — тіркелу; 取消 — болдырмау, жою; 复制 — көшіру; 身份 — тұлға, мәртебе.",
+                "en": "登记 — to register, to check in; 取消 — to cancel; 复制 — to copy; 身份 — identity, status."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "登记",
+                    "kk": "登记",
+                    "en": "登记"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "取消",
+                    "kk": "取消",
+                    "en": "取消"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "复制",
+                    "kk": "复制",
+                    "en": "复制"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "身份",
+                    "kk": "身份",
+                    "en": "身份"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "отменить",
+                    "kk": "болдырмау, жою",
+                    "en": "to cancel"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "копировать",
+                    "kk": "көшіру",
+                    "en": "to copy"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "личность, статус",
+                    "kk": "тұлға, мәртебе",
+                    "en": "identity, status"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "регистрироваться, записаться",
+                    "kk": "тіркелу",
+                    "en": "to register, to check in"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "paperwork-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что говорят в аэропорту: 请___护照?",
+                "kk": "Әуежайда не дейді: 请___护照?",
+                "en": "What do they say at the airport: 请___护照?"
+              },
+              "explanation": {
+                "ru": "出示 + документ.",
+                "kk": "出示 + құжат.",
+                "en": "出示 + document."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "印刷",
+                    "kk": "印刷",
+                    "en": "印刷"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "出示",
+                    "kk": "出示",
+                    "en": "出示"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "取消",
+                    "kk": "取消",
+                    "en": "取消"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "paperwork-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Встречу отменили».",
+                "kk": "«Кездесу болмайтын болды» сөйлемін құрастырыңыз.",
+                "en": "Build “Tomorrow’s meeting has been cancelled”."
+              },
+              "explanation": {
+                "ru": "被 + глагол — пассив.",
+                "kk": "被 + етістік — ырықсыз етіс.",
+                "en": "被 + verb: the passive."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "取消了",
+                    "kk": "取消了",
+                    "en": "取消了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "被",
+                    "kk": "被",
+                    "en": "被"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "会议",
+                    "kk": "会议",
+                    "en": "会议"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "明天的",
+                    "kk": "明天的",
+                    "en": "明天的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "paperwork-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это личный вопрос»: 这是我的___问题。",
+                "kk": "«Бұл — жеке мәселем»: 这是我的___问题。",
+                "en": "“It’s a private matter”: 这是我的___问题。"
+              },
+              "explanation": {
+                "ru": "私人 — личный.",
+                "kk": "私人 — жеке.",
+                "en": "私人: private."
+              },
+              "kind": "gap",
+              "accepted": [
+                "私人",
+                "个人"
+              ]
+            },
+            {
+              "id": "paperwork-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «обнародовать».",
+                "kk": "Иероглифпен жазыңыз: «жариялау».",
+                "en": "Write in Chinese characters: “to publish, to announce”."
+              },
+              "explanation": {
+                "ru": "公布 (gōngbù) — обнародовать.",
+                "kk": "公布 (gōngbù) — жариялау.",
+                "en": "公布 (gōngbù) — to publish, to announce."
+              },
+              "kind": "input",
+              "accepted": [
+                "公布"
+              ]
+            },
+            {
+              "id": "paperwork-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 新职员下周一来公司报到。 Что будет в понедельник?",
+                "kk": "A: 新职员下周一来公司报到。 Дүйсенбіде не болады?",
+                "en": "A: 新职员下周一来公司报到。 What happens on Monday?"
+              },
+              "explanation": {
+                "ru": "报到 — явиться в первый день.",
+                "kk": "报到 — алғашқы күні келу.",
+                "en": "报到: to report on the first day."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Новый сотрудник выйдет на работу",
+                    "kk": "Жаңа қызметкер жұмысқа келеді",
+                    "en": "A new employee will report for work"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Сотрудник уволится",
+                    "kk": "Қызметкер жұмыстан кетеді",
+                    "en": "An employee will resign"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Компания закроется",
+                    "kk": "Компания жабылады",
+                    "en": "The company will close"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-store",
+      "draft": {
+        "title": {
+          "ru": "Магазин и доставка",
+          "kk": "Дүкен және жеткізу",
+          "en": "Shop and delivery"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: купить, отправить посылку и рассчитаться.",
+                "kk": "Мақсат: сатып алу, сәлемдеме жіберу, есеп айырысу.",
+                "en": "Goal: shop, send a parcel and settle up."
+              },
+              "hanzi": "欢迎光临！",
+              "pinyin": "Huānyíng guānglín!",
+              "translation": {
+                "ru": "Добро пожаловать! (в магазине)",
+                "kk": "Қош келдіңіз! (дүкенде)",
+                "en": "Welcome! (in a shop)"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "光临",
+                  "pinyin": "guānglín",
+                  "translation": {
+                    "ru": "почтить визитом (вежл.)",
+                    "kk": "келу (сыпайы)",
+                    "en": "to honour with a visit"
+                  }
+                },
+                {
+                  "hanzi": "关闭",
+                  "pinyin": "guānbì",
+                  "translation": {
+                    "ru": "закрыть",
+                    "kk": "жабу",
+                    "en": "to close, to shut down"
+                  }
+                },
+                {
+                  "hanzi": "包裹",
+                  "pinyin": "bāoguǒ",
+                  "translation": {
+                    "ru": "посылка",
+                    "kk": "сәлемдеме",
+                    "en": "parcel"
+                  }
+                },
+                {
+                  "hanzi": "节省",
+                  "pinyin": "jiéshěng",
+                  "translation": {
+                    "ru": "экономить",
+                    "kk": "үнемдеу",
+                    "en": "to save, to economise"
+                  }
+                },
+                {
+                  "hanzi": "价值",
+                  "pinyin": "jiàzhí",
+                  "translation": {
+                    "ru": "ценность, стоимость",
+                    "kk": "құндылық, құн",
+                    "en": "value"
+                  }
+                },
+                {
+                  "hanzi": "欠",
+                  "pinyin": "qiàn",
+                  "translation": {
+                    "ru": "быть должным",
+                    "kk": "қарыз болу",
+                    "en": "to owe"
+                  }
+                },
+                {
+                  "hanzi": "用途",
+                  "pinyin": "yòngtú",
+                  "translation": {
+                    "ru": "назначение, применение",
+                    "kk": "қолданылуы",
+                    "en": "use, purpose"
+                  }
+                },
+                {
+                  "hanzi": "运输",
+                  "pinyin": "yùnshū",
+                  "translation": {
+                    "ru": "перевозка",
+                    "kk": "тасымал",
+                    "en": "transport"
+                  }
+                },
+                {
+                  "hanzi": "涨",
+                  "pinyin": "zhǎng",
+                  "translation": {
+                    "ru": "расти (о цене, воде)",
+                    "kk": "өсу (баға, су)",
+                    "en": "to rise (prices, water)"
+                  }
+                },
+                {
+                  "hanzi": "书架",
+                  "pinyin": "shūjià",
+                  "translation": {
+                    "ru": "книжная полка",
+                    "kk": "кітап сөресі",
+                    "en": "bookshelf"
+                  }
+                },
+                {
+                  "hanzi": "文具",
+                  "pinyin": "wénjù",
+                  "translation": {
+                    "ru": "канцтовары",
+                    "kk": "кеңсе тауарлары",
+                    "en": "stationery"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "欠 + кому + сколько, 涨 ↔ 降",
+                "kk": "欠 + кімге + қанша, 涨 ↔ 降",
+                "en": "欠 + whom + how much, 涨 ↔ 降"
+              },
+              "text": {
+                "ru": "Я должен ему сто юаней — 我欠他一百块. Цена выросла: 涨价了, 涨了三块, 涨到二十块; снизилась — 降价. 节省 — о времени, деньгах, силах; 节约 — ещё и о воде, бумаге. 有价值 — ценный. 价格 — цена на ярлыке. 关闭 — книжное «закрыть»: магазин, программу; дверь — 关.",
+                "kk": "Мен оған жүз юань қарызбын — 我欠他一百块. Баға өсті: 涨价了, 涨了三块, 涨到二十块; түсті — 降价. 节省 — уақыт, ақша, күш; 节约 — су, қағаз да. 有价值 — құнды. 价格 — жапсырмадағы баға. 关闭 — кітаби «жабу»: дүкен, бағдарлама; есік — 关.",
+                "en": "I owe him a hundred yuan: 我欠他一百块. The price rose: 涨价了, 涨了三块, 涨到二十块; it fell: 降价. 节省 is for time, money, energy; 节约 also for water, paper. 有价值 is valuable. 价格 is the price on the label. 关闭 is a formal “close”: a shop, a program; for a door use 关."
+              },
+              "hanzi": "我还欠你五十块钱呢。",
+              "pinyin": "Wǒ hái qiàn nǐ wǔshí kuài qián ne.",
+              "translation": {
+                "ru": "Я ведь ещё должен тебе пятьдесят юаней.",
+                "kk": "Мен саған әлі елу юань қарызбын ғой.",
+                "en": "I still owe you fifty yuan."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：欢迎光临！您想买什么文具？\nB：我想买个书架，可以放书和文具的。\nA：这个用途很多，价值三百块。\nB：上个月才二百五，怎么涨了？\nA：运输费涨了。您自己来拿，能节省五十块。\nB：好！对了，上次我还欠你们二十块。\nA：谢谢您还记得！这儿还有您的一个包裹。\nB：听说这家店要关闭了？\nA：没有，只是搬到对面。",
+              "pinyin": "A: Huānyíng guānglín! Nín xiǎng mǎi shénme wénjù?\nB: Wǒ xiǎng mǎi ge shūjià, kěyǐ fàng shū hé wénjù de.\nA: Zhège yòngtú hěn duō, jiàzhí sānbǎi kuài.\nB: Shàng ge yuè cái èrbǎi wǔ, zěnme zhǎng le?\nA: Yùnshū fèi zhǎng le. Nín zìjǐ lái ná, néng jiéshěng wǔshí kuài.\nB: Hǎo! Duì le, shàng cì wǒ hái qiàn nǐmen èrshí kuài.\nA: Xièxie nín hái jìde! Zhèr hái yǒu nín de yí ge bāoguǒ.\nB: Tīngshuō zhè jiā diàn yào guānbì le?\nA: Méiyǒu, zhǐshì bān dào duìmiàn.",
+              "translation": {
+                "ru": "A: Добро пожаловать! Какие канцтовары ищете?\nB: Мне нужна полка для книг и канцтоваров.\nA: Вот эта многофункциональная, стоит триста юаней.\nB: В прошлом месяце была двести пятьдесят. Почему подорожала?\nA: Выросла стоимость перевозки. Если заберёте сами, сэкономите пятьдесят.\nB: Хорошо! Кстати, я ещё с прошлого раза должен вам двадцать.\nA: Спасибо, что помните! Тут для вас и посылка.\nB: Говорят, магазин закрывается?\nA: Нет, просто переезжает напротив.",
+                "kk": "A: Қош келдіңіз! Қандай кеңсе тауары керек?\nB: Кітап пен кеңсе тауарын қоятын сөре керек еді.\nA: Мынаның қолданылуы көп, құны үш жүз юань.\nB: Өткен айда екі жүз елу еді ғой, неге өсті?\nA: Тасымал ақысы өсті. Өзіңіз алып кетсеңіз, елу юань үнемдейсіз.\nB: Жақсы! Айтпақшы, өткеннен жиырма юань қарызым бар еді.\nA: Ұмытпағаныңызға рақмет! Сізге бір сәлемдеме де бар.\nB: Дүкен жабылады дейді ғой?\nA: Жоқ, тек қарсы бетке көшеді.",
+                "en": "A: Welcome! What stationery would you like?\nB: I’d like a shelf for books and stationery.\nA: This one has many uses, it’s worth three hundred yuan.\nB: Last month it was two hundred and fifty. Why has it gone up?\nA: Transport costs have risen. If you collect it yourself, you save fifty.\nB: Good! Oh, I still owe you twenty from last time.\nA: Thank you for remembering! There’s also a parcel here for you.\nB: I hear this shop is closing down?\nA: No, we’re just moving across the road."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "store-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "包裹 — посылка; 欠 — быть должным; 书架 — книжная полка; 用途 — назначение, применение.",
+                "kk": "包裹 — сәлемдеме; 欠 — қарыз болу; 书架 — кітап сөресі; 用途 — қолданылуы.",
+                "en": "包裹 — parcel; 欠 — to owe; 书架 — bookshelf; 用途 — use, purpose."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "包裹",
+                    "kk": "包裹",
+                    "en": "包裹"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "欠",
+                    "kk": "欠",
+                    "en": "欠"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "书架",
+                    "kk": "书架",
+                    "en": "书架"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "用途",
+                    "kk": "用途",
+                    "en": "用途"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "быть должным",
+                    "kk": "қарыз болу",
+                    "en": "to owe"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "книжная полка",
+                    "kk": "кітап сөресі",
+                    "en": "bookshelf"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "назначение, применение",
+                    "kk": "қолданылуы",
+                    "en": "use, purpose"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "посылка",
+                    "kk": "сәлемдеме",
+                    "en": "parcel"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "store-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Цены на овощи выросли: 菜又___价了。",
+                "kk": "Көкөніс бағасы өсті: 菜又___价了。",
+                "en": "Vegetable prices rose: 菜又___价了。"
+              },
+              "explanation": {
+                "ru": "涨价 — подорожать.",
+                "kk": "涨价 — қымбаттау.",
+                "en": "涨价: to go up in price."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "欠",
+                    "kk": "欠",
+                    "en": "欠"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "降",
+                    "kk": "降",
+                    "en": "降"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "涨",
+                    "kk": "涨",
+                    "en": "涨"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "store-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он должен мне сто юаней».",
+                "kk": "«Ол маған жүз юань қарыз» сөйлемін құрастырыңыз.",
+                "en": "Build “He owes me a hundred yuan”."
+              },
+              "explanation": {
+                "ru": "欠 + кому + сколько.",
+                "kk": "欠 + кімге + қанша.",
+                "en": "欠 + whom + how much."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一百块钱",
+                    "kk": "一百块钱",
+                    "en": "一百块钱"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "欠",
+                    "kk": "欠",
+                    "en": "欠"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "store-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Эта книга очень ценная»: 这本书很有___。",
+                "kk": "«Бұл кітап өте құнды»: 这本书很有___。",
+                "en": "“This book is of great value”: 这本书很有___。"
+              },
+              "explanation": {
+                "ru": "有价值 — ценный.",
+                "kk": "有价值 — құнды.",
+                "en": "有价值: valuable."
+              },
+              "kind": "gap",
+              "accepted": [
+                "价值"
+              ]
+            },
+            {
+              "id": "store-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «экономить».",
+                "kk": "Иероглифпен жазыңыз: «үнемдеу».",
+                "en": "Write in Chinese characters: “to save, to economise”."
+              },
+              "explanation": {
+                "ru": "节省 (jiéshěng) — экономить.",
+                "kk": "节省 (jiéshěng) — үнемдеу.",
+                "en": "节省 (jiéshěng) — to save, to economise."
+              },
+              "kind": "input",
+              "accepted": [
+                "节省"
+              ]
+            },
+            {
+              "id": "store-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 坐地铁可以节省半个小时。 Почему выгодно метро?",
+                "kk": "A: 坐地铁可以节省半个小时。 Метро неге тиімді?",
+                "en": "A: 坐地铁可以节省半个小时。 Why take the metro?"
+              },
+              "explanation": {
+                "ru": "节省 + время.",
+                "kk": "节省 + уақыт.",
+                "en": "节省 + time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дешевле",
+                    "kk": "Арзан",
+                    "en": "It’s cheaper"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Быстрее на полчаса",
+                    "kk": "Жарты сағат үнемдейді",
+                    "en": "It saves half an hour"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не так людно",
+                    "kk": "Адам аз",
+                    "en": "It’s less crowded"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-together",
+      "draft": {
+        "title": {
+          "ru": "Вместе",
+          "kk": "Бірге",
+          "en": "Together"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: договориться о совместном деле.",
+                "kk": "Мақсат: ортақ іс туралы келісу.",
+                "en": "Goal: arrange something as a group."
+              },
+              "hanzi": "明天八点在门口集合。",
+              "pinyin": "Míngtiān bā diǎn zài ménkǒu jíhé.",
+              "translation": {
+                "ru": "Завтра в восемь сбор у входа.",
+                "kk": "Ертең сегізде есік алдында жиналамыз.",
+                "en": "Tomorrow we meet at the entrance at eight."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "集体",
+                  "pinyin": "jítǐ",
+                  "translation": {
+                    "ru": "коллектив",
+                    "kk": "ұжым",
+                    "en": "collective, group"
+                  }
+                },
+                {
+                  "hanzi": "集合",
+                  "pinyin": "jíhé",
+                  "translation": {
+                    "ru": "собираться",
+                    "kk": "жиналу",
+                    "en": "to assemble"
+                  }
+                },
+                {
+                  "hanzi": "群",
+                  "pinyin": "qún",
+                  "translation": {
+                    "ru": "группа, стая",
+                    "kk": "топ, үйір",
+                    "en": "group, flock"
+                  }
+                },
+                {
+                  "hanzi": "联合",
+                  "pinyin": "liánhé",
+                  "translation": {
+                    "ru": "объединяться; совместный",
+                    "kk": "бірігу; бірлескен",
+                    "en": "to unite; joint"
+                  }
+                },
+                {
+                  "hanzi": "组",
+                  "pinyin": "zǔ",
+                  "translation": {
+                    "ru": "группа, команда",
+                    "kk": "топ",
+                    "en": "team, group"
+                  }
+                },
+                {
+                  "hanzi": "组合",
+                  "pinyin": "zǔhé",
+                  "translation": {
+                    "ru": "сочетать; сочетание, группа (муз.)",
+                    "kk": "біріктіру; жиынтық, топ (муз.)",
+                    "en": "to combine; combination, band"
+                  }
+                },
+                {
+                  "hanzi": "成人",
+                  "pinyin": "chéngrén",
+                  "translation": {
+                    "ru": "взрослый",
+                    "kk": "ересек",
+                    "en": "adult"
+                  }
+                },
+                {
+                  "hanzi": "人类",
+                  "pinyin": "rénlèi",
+                  "translation": {
+                    "ru": "человечество",
+                    "kk": "адамзат",
+                    "en": "mankind"
+                  }
+                },
+                {
+                  "hanzi": "对象",
+                  "pinyin": "duìxiàng",
+                  "translation": {
+                    "ru": "объект; пара (жених, невеста)",
+                    "kk": "нысан; жұп (сүйгені)",
+                    "en": "object, target; partner"
+                  }
+                },
+                {
+                  "hanzi": "派",
+                  "pinyin": "pài",
+                  "translation": {
+                    "ru": "посылать, направлять",
+                    "kk": "жіберу",
+                    "en": "to send, to dispatch"
+                  }
+                },
+                {
+                  "hanzi": "行动",
+                  "pinyin": "xíngdòng",
+                  "translation": {
+                    "ru": "действие; действовать",
+                    "kk": "әрекет; әрекет ету",
+                    "en": "action; to act"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "派 + кого + глагол, 一群 и 一组",
+                "kk": "派 + кімді + етістік, 一群 және 一组",
+                "en": "派 + whom + verb, 一群 and 一组"
+              },
+              "text": {
+                "ru": "派 + кого + куда / что делать: 公司派他去上海. 一群人, 一群羊 — толпа, стая; 一组学生 — организованная группа. 分成三组 — разделить на три группы. 联合举办 — провести совместно. 对象: 研究对象 — предмет исследования, 找对象 — искать пару. 集合 — собраться людям, 集中 — сосредоточить.",
+                "kk": "派 + кімді + қайда / не істеуге: 公司派他去上海. 一群人, 一群羊 — топ, үйір; 一组学生 — ұйымдасқан топ. 分成三组 — үш топқа бөлу. 联合举办 — бірлесіп өткізу. 对象: 研究对象 — зерттеу нысаны, 找对象 — жар іздеу. 集合 — адамдардың жиналуы, 集中 — шоғырландыру.",
+                "en": "派 + whom + where / to do: 公司派他去上海. 一群人, 一群羊 is a crowd or flock; 一组学生 an organised group. 分成三组 is to divide into three groups. 联合举办 is to hold jointly. 对象: 研究对象 is the object of study, 找对象 to look for a partner. 集合 is for people assembling, 集中 to concentrate."
+              },
+              "hanzi": "公司派他去上海工作。",
+              "pinyin": "Gōngsī pài tā qù Shànghǎi gōngzuò.",
+              "translation": {
+                "ru": "Компания направила его работать в Шанхай.",
+                "kk": "Компания оны Шанхайға жұмысқа жіберді.",
+                "en": "The company sent him to work in Shanghai."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：明天的集体活动，在哪儿集合？\nB：学校门口。我们跟三班联合举办，人很多。\nA：怎么分组？\nB：分成四组，每组派一个人去拿工具。\nA：有成人陪我们吗？\nB：有，两位老师。活动的对象是中学生，主题是“人类和自然”。\nA：我们俩一组吧，这是最好的组合！\nB：好。你看，那群同学已经开始行动了！",
+              "pinyin": "A: Míngtiān de jítǐ huódòng, zài nǎr jíhé?\nB: Xuéxiào ménkǒu. Wǒmen gēn sān bān liánhé jǔbàn, rén hěn duō.\nA: Zěnme fēn zǔ?\nB: Fēn chéng sì zǔ, měi zǔ pài yí ge rén qù ná gōngjù.\nA: Yǒu chéngrén péi wǒmen ma?\nB: Yǒu, liǎng wèi lǎoshī. Huódòng de duìxiàng shì zhōngxuéshēng, zhǔtí shì “rénlèi hé zìrán”.\nA: Wǒmen liǎ yì zǔ ba, zhè shì zuì hǎo de zǔhé!\nB: Hǎo. Nǐ kàn, nà qún tóngxué yǐjīng kāishǐ xíngdòng le!",
+              "translation": {
+                "ru": "A: Где сбор на завтрашнее общее мероприятие?\nB: У входа в школу. Проводим вместе с третьей группой, людей много.\nA: Как разделимся?\nB: На четыре команды, каждая отправит одного человека за инструментами.\nA: Кто-то из взрослых пойдёт?\nB: Да, два учителя. Мероприятие для школьников, тема — «Человечество и природа».\nA: Давай мы вдвоём в одной команде, это лучшее сочетание!\nB: Давай. Смотри, та группа ребят уже действует!",
+                "kk": "A: Ертеңгі ұжымдық шараға қайда жиналамыз?\nB: Мектеп есігінің алдында. Үшінші топпен бірлесіп өткіземіз, адам көп.\nA: Қалай бөлінеміз?\nB: Төрт топқа, әр топ құралға бір адам жібереді.\nA: Ересектер бара ма?\nB: Иә, екі мұғалім. Шара мектеп оқушыларына арналған, тақырыбы — «Адамзат және табиғат».\nA: Екеуміз бір топ болайық, ең жақсы жұп!\nB: Жақсы. Қара, анау топ әрекетке кірісіп кетті!",
+                "en": "A: Where do we assemble for tomorrow’s group activity?\nB: At the school entrance. We’re holding it jointly with Class Three, so there’ll be a lot of people.\nA: How do we divide up?\nB: Into four teams, and each sends one person to fetch the tools.\nA: Will any adults be with us?\nB: Yes, two teachers. It’s aimed at secondary pupils, and the theme is “Mankind and nature”.\nA: Let’s be on the same team, it’s the best combination!\nB: OK. Look, that group has already gone into action!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "together-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "集体 — коллектив; 群 — группа, стая; 人类 — человечество; 成人 — взрослый.",
+                "kk": "集体 — ұжым; 群 — топ, үйір; 人类 — адамзат; 成人 — ересек.",
+                "en": "集体 — collective, group; 群 — group, flock; 人类 — mankind; 成人 — adult."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "集体",
+                    "kk": "集体",
+                    "en": "集体"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "群",
+                    "kk": "群",
+                    "en": "群"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "人类",
+                    "kk": "人类",
+                    "en": "人类"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "成人",
+                    "kk": "成人",
+                    "en": "成人"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "группа, стая",
+                    "kk": "топ, үйір",
+                    "en": "group, flock"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "человечество",
+                    "kk": "адамзат",
+                    "en": "mankind"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "взрослый",
+                    "kk": "ересек",
+                    "en": "adult"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "коллектив",
+                    "kk": "ұжым",
+                    "en": "collective, group"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "together-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «стадо овец»?",
+                "kk": "«Бір отар қой» қалай айтылады?",
+                "en": "How do you say “a flock of sheep”?"
+              },
+              "explanation": {
+                "ru": "Стая, толпа — 群.",
+                "kk": "Үйір, топ — 群.",
+                "en": "A flock or crowd: 群."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一群羊",
+                    "kk": "一群羊",
+                    "en": "一群羊"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一届羊",
+                    "kk": "一届羊",
+                    "en": "一届羊"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一首羊",
+                    "kk": "一首羊",
+                    "en": "一首羊"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "together-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Школа послала его учиться в Пекин».",
+                "kk": "«Мектеп оны Бейжіңге оқуға жіберді» сөйлемін құрастырыңыз.",
+                "en": "Build “The school sent him to study in Beijing”."
+              },
+              "explanation": {
+                "ru": "派 + кого + куда + что делать.",
+                "kk": "派 + кімді + қайда + не істеуге.",
+                "en": "派 + whom + where + to do what."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "学习",
+                    "kk": "学习",
+                    "en": "学习"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "去北京",
+                    "kk": "去北京",
+                    "en": "去北京"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "派他",
+                    "kk": "派他",
+                    "en": "派他"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "together-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сбор в девять»: 九点___。",
+                "kk": "«Тоғызда жиналамыз»: 九点___。",
+                "en": "“We assemble at nine”: 九点___。"
+              },
+              "explanation": {
+                "ru": "集合 — собраться в одном месте.",
+                "kk": "集合 — бір жерге жиналу.",
+                "en": "集合: to assemble."
+              },
+              "kind": "gap",
+              "accepted": [
+                "集合"
+              ]
+            },
+            {
+              "id": "together-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «действие; действовать».",
+                "kk": "Иероглифпен жазыңыз: «әрекет; әрекет ету».",
+                "en": "Write in Chinese characters: “action; to act”."
+              },
+              "explanation": {
+                "ru": "行动 (xíngdòng) — действие; действовать.",
+                "kk": "行动 (xíngdòng) — әрекет; әрекет ету.",
+                "en": "行动 (xíngdòng) — action; to act."
+              },
+              "kind": "input",
+              "accepted": [
+                "行动"
+              ]
+            },
+            {
+              "id": "together-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 成人票六十，儿童票三十。 Сколько стоит билет для взрослого?",
+                "kk": "A: 成人票六十，儿童票三十。 Ересек билеті қанша тұрады?",
+                "en": "A: 成人票六十，儿童票三十。 How much is an adult ticket?"
+              },
+              "explanation": {
+                "ru": "成人 — взрослый.",
+                "kk": "成人 — ересек.",
+                "en": "成人: adult."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "30",
+                    "kk": "30",
+                    "en": "30"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "90",
+                    "kk": "90",
+                    "en": "90"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "60",
+                    "kk": "60",
+                    "en": "60"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-values",
+      "draft": {
+        "title": {
+          "ru": "Ценности",
+          "kk": "Құндылықтар",
+          "en": "Values"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить, что правильно и справедливо.",
+                "kk": "Мақсат: не дұрыс, не әділ екенін талқылау.",
+                "en": "Goal: discuss what is right and fair."
+              },
+              "hanzi": "我们提倡节约用水。",
+              "pinyin": "Wǒmen tíchàng jiéyuē yòng shuǐ.",
+              "translation": {
+                "ru": "Мы призываем экономить воду.",
+                "kk": "Біз суды үнемдеуге шақырамыз.",
+                "en": "We advocate saving water."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "提倡",
+                  "pinyin": "tíchàng",
+                  "translation": {
+                    "ru": "пропагандировать, призывать",
+                    "kk": "насихаттау, шақыру",
+                    "en": "to advocate"
+                  }
+                },
+                {
+                  "hanzi": "道德",
+                  "pinyin": "dàodé",
+                  "translation": {
+                    "ru": "мораль",
+                    "kk": "адамгершілік",
+                    "en": "morality"
+                  }
+                },
+                {
+                  "hanzi": "行为",
+                  "pinyin": "xíngwéi",
+                  "translation": {
+                    "ru": "поступок, поведение",
+                    "kk": "іс-әрекет, мінез-құлық",
+                    "en": "behaviour"
+                  }
+                },
+                {
+                  "hanzi": "利益",
+                  "pinyin": "lìyì",
+                  "translation": {
+                    "ru": "выгода, интересы",
+                    "kk": "мүдде, пайда",
+                    "en": "interest, benefit"
+                  }
+                },
+                {
+                  "hanzi": "合理",
+                  "pinyin": "hélǐ",
+                  "translation": {
+                    "ru": "разумный, обоснованный",
+                    "kk": "орынды, дұрыс",
+                    "en": "reasonable"
+                  }
+                },
+                {
+                  "hanzi": "原则",
+                  "pinyin": "yuánzé",
+                  "translation": {
+                    "ru": "принцип",
+                    "kk": "қағида",
+                    "en": "principle"
+                  }
+                },
+                {
+                  "hanzi": "自由",
+                  "pinyin": "zìyóu",
+                  "translation": {
+                    "ru": "свобода; свободный",
+                    "kk": "еркіндік; еркін",
+                    "en": "freedom; free"
+                  }
+                },
+                {
+                  "hanzi": "秩序",
+                  "pinyin": "zhìxù",
+                  "translation": {
+                    "ru": "порядок",
+                    "kk": "тәртіп",
+                    "en": "order"
+                  }
+                },
+                {
+                  "hanzi": "控制",
+                  "pinyin": "kòngzhì",
+                  "translation": {
+                    "ru": "контролировать, сдерживать",
+                    "kk": "бақылау, ұстау",
+                    "en": "to control"
+                  }
+                },
+                {
+                  "hanzi": "促进",
+                  "pinyin": "cùjìn",
+                  "translation": {
+                    "ru": "способствовать",
+                    "kk": "ықпал ету, дамыту",
+                    "en": "to promote"
+                  }
+                },
+                {
+                  "hanzi": "学问",
+                  "pinyin": "xuéwen",
+                  "translation": {
+                    "ru": "знания, учёность",
+                    "kk": "білім, ғылым",
+                    "en": "learning, knowledge"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "促进 и 促使, 原则上",
+                "kk": "促进 және 促使, 原则上",
+                "en": "促进 and 促使, 原则上"
+              },
+              "text": {
+                "ru": "促进 + что (хорошее): 促进发展, 促进交流; 促使 + кого + что сделать. 提倡 + глагол: 提倡早睡早起. 控制 + чувства, вес, скорость: 控制自己. 遵守秩序, 维护利益 — устойчивые пары. 原则上 — «в принципе». 有学问 — образованный. 不道德的行为 — безнравственный поступок.",
+                "kk": "促进 + не (жақсы): 促进发展, 促进交流; 促使 + кімді + не істеуге. 提倡 + етістік: 提倡早睡早起. 控制 + сезім, салмақ, жылдамдық: 控制自己. 遵守秩序 — тұрақты тіркес. 原则上 — «негізінде». 有学问 — білімді. 不道德的行为 — адамгершілікке жат іс.",
+                "en": "促进 + something good: 促进发展, 促进交流; 促使 + whom + to do. 提倡 + verb: 提倡早睡早起. 控制 + feelings, weight, speed: 控制自己. 遵守秩序 is a set phrase. 原则上 is “in principle”. 有学问 is learned. 不道德的行为 is immoral behaviour."
+              },
+              "hanzi": "运动能促进身体健康。",
+              "pinyin": "Yùndòng néng cùjìn shēntǐ jiànkāng.",
+              "translation": {
+                "ru": "Спорт укрепляет здоровье.",
+                "kk": "Спорт денсаулықты нығайтады.",
+                "en": "Exercise promotes good health."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我认为自由就是想做什么就做什么。\nB：我不同意。自由也要有秩序，不能伤害别人的利益。\nA：你说得合理。那在地铁上大声说话呢？\nB：那种行为不文明，不过不算违反法律，是道德问题。\nA：你的原则是什么？\nB：先控制自己，再要求别人。\nA：真有学问！学校应该提倡这样的讨论。\nB：对，讨论能促进互相理解。",
+              "pinyin": "A: Wǒ rènwéi zìyóu jiù shì xiǎng zuò shénme jiù zuò shénme.\nB: Wǒ bù tóngyì. Zìyóu yě yào yǒu zhìxù, bù néng shānghài biérén de lìyì.\nA: Nǐ shuō de hélǐ. Nà zài dìtiě shang dàshēng shuōhuà ne?\nB: Nà zhǒng xíngwéi bù wénmíng, búguò bú suàn wéifǎn fǎlǜ, shì dàodé wèntí.\nA: Nǐ de yuánzé shì shénme?\nB: Xiān kòngzhì zìjǐ, zài yāoqiú biérén.\nA: Zhēn yǒu xuéwen! Xuéxiào yīnggāi tíchàng zhèyàng de tǎolùn.\nB: Duì, tǎolùn néng cùjìn hùxiāng lǐjiě.",
+              "translation": {
+                "ru": "A: По-моему, свобода — это делать что хочешь.\nB: Не согласен. Свободе нужен порядок, нельзя вредить интересам других.\nA: Разумно. А громко говорить в метро?\nB: Это некультурное поведение, но не нарушение закона, а вопрос морали.\nA: Какой у тебя принцип?\nB: Сначала контролируй себя, потом требуй от других.\nA: Мудро! Школе стоит поощрять такие обсуждения.\nB: Да, обсуждения помогают понимать друг друга.",
+                "kk": "A: Менің ойымша, еркіндік — қалағаныңды істеу.\nB: Келіспеймін. Еркіндікке де тәртіп керек, басқаның мүддесіне зиян келтіруге болмайды.\nA: Орынды сөз. Ал метрода қатты сөйлеу ше?\nB: Мәдениетсіз әрекет, бірақ заң бұзу емес, адамгершілік мәселесі.\nA: Сенің қағидаң қандай?\nB: Алдымен өзіңді ұста, сосын басқадан талап ет.\nA: Білімді екенсің! Мектеп мұндай талқылауды насихаттауы керек.\nB: Иә, талқылау өзара түсіністікке көмектеседі.",
+                "en": "A: I think freedom means doing whatever you want.\nB: I disagree. Freedom needs order too, you can’t harm other people’s interests.\nA: That’s reasonable. What about talking loudly on the metro?\nB: That behaviour is uncivilised, though it isn’t against the law. It’s a moral question.\nA: What’s your principle?\nB: Control yourself first, then make demands of others.\nA: How wise! Schools should encourage discussions like this.\nB: Yes, discussion promotes mutual understanding."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "values-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "道德 — мораль; 自由 — свобода; свободный; 秩序 — порядок; 原则 — принцип.",
+                "kk": "道德 — адамгершілік; 自由 — еркіндік; еркін; 秩序 — тәртіп; 原则 — қағида.",
+                "en": "道德 — morality; 自由 — freedom; free; 秩序 — order; 原则 — principle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "道德",
+                    "kk": "道德",
+                    "en": "道德"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "自由",
+                    "kk": "自由",
+                    "en": "自由"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "秩序",
+                    "kk": "秩序",
+                    "en": "秩序"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "原则",
+                    "kk": "原则",
+                    "en": "原则"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "свобода; свободный",
+                    "kk": "еркіндік; еркін",
+                    "en": "freedom; free"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "порядок",
+                    "kk": "тәртіп",
+                    "en": "order"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "принцип",
+                    "kk": "қағида",
+                    "en": "principle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мораль",
+                    "kk": "адамгершілік",
+                    "en": "morality"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "values-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит: ___两国的交流?",
+                "kk": "Қайсысы сәйкес: ___两国的交流?",
+                "en": "Which fits: ___两国的交流?"
+              },
+              "explanation": {
+                "ru": "促进 + развитие / обмен.",
+                "kk": "促进 + даму / алмасу.",
+                "en": "促进 + development / exchange."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "控制",
+                    "kk": "控制",
+                    "en": "控制"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "促进",
+                    "kk": "促进",
+                    "en": "促进"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "促使",
+                    "kk": "促使",
+                    "en": "促使"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "values-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он не смог сдержать себя».",
+                "kk": "«Ол өзін ұстай алмады» сөйлемін құрастырыңыз.",
+                "en": "Build “He couldn’t control himself”."
+              },
+              "explanation": {
+                "ru": "控制住 — удержать.",
+                "kk": "控制住 — ұстап қалу.",
+                "en": "控制住: to keep under control."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "自己",
+                    "kk": "自己",
+                    "en": "自己"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "控制住",
+                    "kk": "控制住",
+                    "en": "控制住"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "没能",
+                    "kk": "没能",
+                    "en": "没能"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "values-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Соблюдайте порядок, пожалуйста»: 请遵守___。",
+                "kk": "«Тәртіп сақтаңыздар»: 请遵守___。",
+                "en": "“Please keep order”: 请遵守___。"
+              },
+              "explanation": {
+                "ru": "遵守秩序 — соблюдать порядок.",
+                "kk": "遵守秩序 — тәртіп сақтау.",
+                "en": "遵守秩序: to keep order."
+              },
+              "kind": "gap",
+              "accepted": [
+                "秩序",
+                "规则",
+                "纪律"
+              ]
+            },
+            {
+              "id": "values-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «разумный, обоснованный».",
+                "kk": "Иероглифпен жазыңыз: «орынды, дұрыс».",
+                "en": "Write in Chinese characters: “reasonable”."
+              },
+              "explanation": {
+                "ru": "合理 (hélǐ) — разумный, обоснованный.",
+                "kk": "合理 (hélǐ) — орынды, дұрыс.",
+                "en": "合理 (hélǐ) — reasonable."
+              },
+              "kind": "input",
+              "accepted": [
+                "合理"
+              ]
+            },
+            {
+              "id": "values-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个价格不合理，我不买。 Почему не покупает?",
+                "kk": "A: 这个价格不合理，我不买。 Неге алмайды?",
+                "en": "A: 这个价格不合理，我不买。 Why doesn’t the person buy it?"
+              },
+              "explanation": {
+                "ru": "不合理 — неразумный.",
+                "kk": "不合理 — орынсыз.",
+                "en": "不合理: unreasonable."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Цена необоснованна",
+                    "kk": "Бағасы орынсыз",
+                    "en": "The price is unreasonable"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Товар сломан",
+                    "kk": "Тауар бұзық",
+                    "en": "The goods are broken"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет его размера",
+                    "kk": "Өлшемі жоқ",
+                    "en": "Not the right size"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module20-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 20",
+          "kk": "Қорытынды тест: HSK 5, 20-модуль",
+          "en": "Final quiz: HSK 5, module 20"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 96–100 раздела HSK 5: деревня, документы, магазин, коллектив и ценности. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 96–100 сабақтары бойынша 10 тапсырма бар: ауыл, құжат, дүкен, ұжым және құндылықтар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 96–100 of the HSK 5 section: the village, paperwork, shopping, teamwork and values. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "village-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Антоним 深 — это",
+                "kk": "深 сөзінің антонимі —",
+                "en": "The opposite of 深 is"
+              },
+              "explanation": {
+                "ru": "深 ↔ 浅: глубокий и мелкий.",
+                "kk": "深 ↔ 浅: терең мен таяз.",
+                "en": "深 ↔ 浅: deep and shallow."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "浅",
+                    "kk": "浅",
+                    "en": "浅"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "薄",
+                    "kk": "薄",
+                    "en": "薄"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "窄",
+                    "kk": "窄",
+                    "en": "窄"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "village-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Бабушка греется на солнце».",
+                "kk": "«Әжем күнге қыздырынып отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Grandma is basking in the sun”."
+              },
+              "explanation": {
+                "ru": "晒太阳 — греться на солнце.",
+                "kk": "晒太阳 — күнге қыздырыну.",
+                "en": "晒太阳: to bask in the sun."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "太阳",
+                    "kk": "太阳",
+                    "en": "太阳"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "晒",
+                    "kk": "晒",
+                    "en": "晒"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在外面",
+                    "kk": "在外面",
+                    "en": "在外面"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "奶奶",
+                    "kk": "奶奶",
+                    "en": "奶奶"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "paperwork-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это личный вопрос»: 这是我的___问题。",
+                "kk": "«Бұл — жеке мәселем»: 这是我的___问题。",
+                "en": "“It’s a private matter”: 这是我的___问题。"
+              },
+              "explanation": {
+                "ru": "私人 — личный.",
+                "kk": "私人 — жеке.",
+                "en": "私人: private."
+              },
+              "kind": "gap",
+              "accepted": [
+                "私人",
+                "个人"
+              ]
+            },
+            {
+              "id": "paperwork-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 新职员下周一来公司报到。 Что будет в понедельник?",
+                "kk": "A: 新职员下周一来公司报到。 Дүйсенбіде не болады?",
+                "en": "A: 新职员下周一来公司报到。 What happens on Monday?"
+              },
+              "explanation": {
+                "ru": "报到 — явиться в первый день.",
+                "kk": "报到 — алғашқы күні келу.",
+                "en": "报到: to report on the first day."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Новый сотрудник выйдет на работу",
+                    "kk": "Жаңа қызметкер жұмысқа келеді",
+                    "en": "A new employee will report for work"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Сотрудник уволится",
+                    "kk": "Қызметкер жұмыстан кетеді",
+                    "en": "An employee will resign"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Компания закроется",
+                    "kk": "Компания жабылады",
+                    "en": "The company will close"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "store-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "包裹 — посылка; 欠 — быть должным; 书架 — книжная полка; 用途 — назначение, применение.",
+                "kk": "包裹 — сәлемдеме; 欠 — қарыз болу; 书架 — кітап сөресі; 用途 — қолданылуы.",
+                "en": "包裹 — parcel; 欠 — to owe; 书架 — bookshelf; 用途 — use, purpose."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "包裹",
+                    "kk": "包裹",
+                    "en": "包裹"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "欠",
+                    "kk": "欠",
+                    "en": "欠"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "书架",
+                    "kk": "书架",
+                    "en": "书架"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "用途",
+                    "kk": "用途",
+                    "en": "用途"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "быть должным",
+                    "kk": "қарыз болу",
+                    "en": "to owe"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "книжная полка",
+                    "kk": "кітап сөресі",
+                    "en": "bookshelf"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "назначение, применение",
+                    "kk": "қолданылуы",
+                    "en": "use, purpose"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "посылка",
+                    "kk": "сәлемдеме",
+                    "en": "parcel"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "store-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Цены на овощи выросли: 菜又___价了。",
+                "kk": "Көкөніс бағасы өсті: 菜又___价了。",
+                "en": "Vegetable prices rose: 菜又___价了。"
+              },
+              "explanation": {
+                "ru": "涨价 — подорожать.",
+                "kk": "涨价 — қымбаттау.",
+                "en": "涨价: to go up in price."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "欠",
+                    "kk": "欠",
+                    "en": "欠"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "降",
+                    "kk": "降",
+                    "en": "降"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "涨",
+                    "kk": "涨",
+                    "en": "涨"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "together-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Школа послала его учиться в Пекин».",
+                "kk": "«Мектеп оны Бейжіңге оқуға жіберді» сөйлемін құрастырыңыз.",
+                "en": "Build “The school sent him to study in Beijing”."
+              },
+              "explanation": {
+                "ru": "派 + кого + куда + что делать.",
+                "kk": "派 + кімді + қайда + не істеуге.",
+                "en": "派 + whom + where + to do what."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "学习",
+                    "kk": "学习",
+                    "en": "学习"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "去北京",
+                    "kk": "去北京",
+                    "en": "去北京"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "派他",
+                    "kk": "派他",
+                    "en": "派他"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "together-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сбор в девять»: 九点___。",
+                "kk": "«Тоғызда жиналамыз»: 九点___。",
+                "en": "“We assemble at nine”: 九点___。"
+              },
+              "explanation": {
+                "ru": "集合 — собраться в одном месте.",
+                "kk": "集合 — бір жерге жиналу.",
+                "en": "集合: to assemble."
+              },
+              "kind": "gap",
+              "accepted": [
+                "集合"
+              ]
+            },
+            {
+              "id": "values-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个价格不合理，我不买。 Почему не покупает?",
+                "kk": "A: 这个价格不合理，我不买。 Неге алмайды?",
+                "en": "A: 这个价格不合理，我不买。 Why doesn’t the person buy it?"
+              },
+              "explanation": {
+                "ru": "不合理 — неразумный.",
+                "kk": "不合理 — орынсыз.",
+                "en": "不合理: unreasonable."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Цена необоснованна",
+                    "kk": "Бағасы орынсыз",
+                    "en": "The price is unreasonable"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Товар сломан",
+                    "kk": "Тауар бұзық",
+                    "en": "The goods are broken"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет его размера",
+                    "kk": "Өлшемі жоқ",
+                    "en": "Not the right size"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "values-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «разумный, обоснованный».",
+                "kk": "Иероглифпен жазыңыз: «орынды, дұрыс».",
+                "en": "Write in Chinese characters: “reasonable”."
+              },
+              "explanation": {
+                "ru": "合理 (hélǐ) — разумный, обоснованный.",
+                "kk": "合理 (hélǐ) — орынды, дұрыс.",
+                "en": "合理 (hélǐ) — reasonable."
+              },
+              "kind": "input",
+              "accepted": [
+                "合理"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
