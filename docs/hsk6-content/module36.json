@@ -1,0 +1,2886 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-machine",
+      "draft": {
+        "title": {
+          "ru": "Прочность",
+          "kk": "Беріктік",
+          "en": "Strength"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать устройство и неисправность.",
+                "kk": "Мақсат: құрылғы мен ақауды сипаттау.",
+                "en": "Goal: describe a device and its faults."
+              },
+              "hanzi": "发动机出了故障。",
+              "pinyin": "Fādòngjī chū le gùzhàng.",
+              "translation": {
+                "ru": "Двигатель вышел из строя.",
+                "kk": "Қозғалтқыш істен шықты.",
+                "en": "The engine has broken down."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "性能",
+                  "pinyin": "xìngnéng",
+                  "translation": {
+                    "ru": "характеристики, работа (техники)",
+                    "kk": "техникалық қасиеті",
+                    "en": "performance, function"
+                  }
+                },
+                {
+                  "hanzi": "模型",
+                  "pinyin": "móxíng",
+                  "translation": {
+                    "ru": "модель, макет",
+                    "kk": "модель, үлгі",
+                    "en": "model"
+                  }
+                },
+                {
+                  "hanzi": "元素",
+                  "pinyin": "yuánsù",
+                  "translation": {
+                    "ru": "элемент",
+                    "kk": "элемент",
+                    "en": "element"
+                  }
+                },
+                {
+                  "hanzi": "框架",
+                  "pinyin": "kuàngjià",
+                  "translation": {
+                    "ru": "каркас, рамки",
+                    "kk": "қаңқа, шеңбер",
+                    "en": "frame, framework"
+                  }
+                },
+                {
+                  "hanzi": "故障",
+                  "pinyin": "gùzhàng",
+                  "translation": {
+                    "ru": "неисправность",
+                    "kk": "ақау",
+                    "en": "fault, breakdown"
+                  }
+                },
+                {
+                  "hanzi": "坚固",
+                  "pinyin": "jiāngù",
+                  "translation": {
+                    "ru": "прочный (о постройке)",
+                    "kk": "берік (құрылыс)",
+                    "en": "solid, sturdy"
+                  }
+                },
+                {
+                  "hanzi": "牢固",
+                  "pinyin": "láogù",
+                  "translation": {
+                    "ru": "крепкий, надёжно закреплённый",
+                    "kk": "мықты бекітілген",
+                    "en": "firm, secure"
+                  }
+                },
+                {
+                  "hanzi": "坚实",
+                  "pinyin": "jiānshí",
+                  "translation": {
+                    "ru": "прочный, основательный",
+                    "kk": "нық, мығым",
+                    "en": "solid (base)"
+                  }
+                },
+                {
+                  "hanzi": "健全",
+                  "pinyin": "jiànquán",
+                  "translation": {
+                    "ru": "здоровый, полноценный; отладить",
+                    "kk": "толыққанды, жетілдіру",
+                    "en": "sound, complete"
+                  }
+                },
+                {
+                  "hanzi": "生锈",
+                  "pinyin": "shēngxiù",
+                  "translation": {
+                    "ru": "ржаветь",
+                    "kk": "тот басу",
+                    "en": "to rust"
+                  }
+                },
+                {
+                  "hanzi": "磨合",
+                  "pinyin": "móhé",
+                  "translation": {
+                    "ru": "притираться, обкатка",
+                    "kk": "бейімделу, үйлесу",
+                    "en": "to run in, to get used to each other"
+                  }
+                },
+                {
+                  "hanzi": "密封",
+                  "pinyin": "mìfēng",
+                  "translation": {
+                    "ru": "герметично закрыть",
+                    "kk": "тығыз жабу",
+                    "en": "to seal"
+                  }
+                },
+                {
+                  "hanzi": "指南针",
+                  "pinyin": "zhǐnánzhēn",
+                  "translation": {
+                    "ru": "компас",
+                    "kk": "компас",
+                    "en": "compass"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "坚固, 牢固, 坚实, 健全",
+                "kk": "坚固, 牢固, 坚实, 健全",
+                "en": "坚固, 牢固, 坚实, 健全"
+              },
+              "text": {
+                "ru": "坚固 — о мосте, доме: не сломать; 牢固 — держится крепко: 绑得很牢固; 坚实 — о фундаменте и основе: 打下坚实的基础; 健全 — о системе и теле: 健全的制度. 出故障 — сломаться (о технике). 磨合 — обкатка машины, а также притирка людей: 新同事需要磨合. 在…的框架内 — в рамках. 中国元素 — китайские мотивы. 密封保存 — хранить закрытым.",
+                "kk": "坚固 — көпір, үй туралы: сынбайды; 牢固 — мықты ұсталып тұр: 绑得很牢固; 坚实 — іргетас, негіз туралы: 打下坚实的基础; 健全 — жүйе мен дене туралы: 健全的制度. 出故障 — техника істен шығу. 磨合 — көлікті үйрету, адамдардың үйлесуі де: 新同事需要磨合. 在…的框架内 — шеңберінде. 中国元素 — қытай элементтері. 密封保存 — тығыз жауып сақтау.",
+                "en": "坚固 is for bridges and houses that won’t break; 牢固 for things held fast: 绑得很牢固; 坚实 for foundations: 打下坚实的基础; 健全 for systems and bodies: 健全的制度. 出故障 is to break down. 磨合 is running in a car, and also people getting used to each other: 新同事需要磨合. 在…的框架内 is within the framework of. 中国元素 are Chinese elements. 密封保存 is keep sealed."
+              },
+              "hanzi": "他打下了坚实的基础。",
+              "pinyin": "Tā dǎ xià le jiānshí de jīchǔ.",
+              "translation": {
+                "ru": "Он заложил прочную основу.",
+                "kk": "Ол нық негіз қалады.",
+                "en": "He laid a solid foundation."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这是我做的船模型，里面有中国元素。\nB：真漂亮！框架坚固吗？\nA：很坚固，每个部分都固定得很牢固，门窗也密封好了。\nB：性能怎么样？会不会出故障？\nA：上次生锈了，我换了新零件，再磨合几天就好。\nB：船上还有指南针！你一个人做的？\nA：不，是我们小组。我们有健全的计划，老师也帮我们打下了坚实的基础。\nB：真厉害！",
+              "pinyin": "A: Zhè shì wǒ zuò de chuán móxíng, lǐmiàn yǒu Zhōngguó yuánsù.\nB: Zhēn piàoliang! Kuàngjià jiāngù ma?\nA: Hěn jiāngù, měi ge bùfen dōu gùdìng de hěn láogù, ménchuāng yě mìfēng hǎo le.\nB: Xìngnéng zěnmeyàng? Huì bu huì chū gùzhàng?\nA: Shàng cì shēngxiù le, wǒ huàn le xīn língjiàn, zài móhé jǐ tiān jiù hǎo.\nB: Chuán shang hái yǒu zhǐnánzhēn! Nǐ yí ge rén zuò de?\nA: Bù, shì wǒmen xiǎozǔ. Wǒmen yǒu jiànquán de jìhuà, lǎoshī yě bāng wǒmen dǎ xià le jiānshí de jīchǔ.\nB: Zhēn lìhai!",
+              "translation": {
+                "ru": "A: Это модель корабля, я сделал её с китайскими мотивами.\nB: Красота! Каркас прочный?\nA: Очень, все части крепко закреплены, окна и двери герметичны.\nB: А как работает? Не ломается?\nA: В прошлый раз заржавела, я сменил детали, ещё несколько дней обкатки и готово.\nB: Тут даже компас есть! Ты один делал?\nA: Нет, вся группа. У нас продуманный план, и учитель помог заложить прочную основу.\nB: Здорово!",
+                "kk": "A: Бұл мен жасаған кеме моделі, қытай элементтері бар.\nB: Әдемі! Қаңқасы берік пе?\nA: Өте берік, әр бөлігі мықты бекітілген, есік-терезесі де тығыз жабылған.\nB: Жұмысы қалай? Істен шықпай ма?\nA: Өткенде тот басты, бөлшектерін ауыстырдым, бірнеше күн бейімделсе болды.\nB: Компасы да бар екен! Жалғыз жасадың ба?\nA: Жоқ, тобымызбен. Жоспарымыз толық, мұғалім нық негіз қалауға көмектесті.\nB: Мықты!",
+                "en": "A: This is a model ship I made, with Chinese elements.\nB: Beautiful! Is the frame sturdy?\nA: Very. Every part is firmly fixed, and the doors and windows are sealed.\nB: How does it perform? Does it break down?\nA: It rusted last time, so I changed the parts. A few days’ running in and it’ll be fine.\nB: There’s even a compass! Did you make it alone?\nA: No, our group did. We had a sound plan, and our teacher helped us lay a solid foundation.\nB: Amazing!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "machine-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "故障 — неисправность; 模型 — модель, макет; 生锈 — ржаветь; 框架 — каркас, рамки.",
+                "kk": "故障 — ақау; 模型 — модель, үлгі; 生锈 — тот басу; 框架 — қаңқа, шеңбер.",
+                "en": "故障 — fault, breakdown; 模型 — model; 生锈 — to rust; 框架 — frame, framework."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "故障",
+                    "kk": "故障",
+                    "en": "故障"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "模型",
+                    "kk": "模型",
+                    "en": "模型"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "生锈",
+                    "kk": "生锈",
+                    "en": "生锈"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "框架",
+                    "kk": "框架",
+                    "en": "框架"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "модель, макет",
+                    "kk": "модель, үлгі",
+                    "en": "model"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ржаветь",
+                    "kk": "тот басу",
+                    "en": "to rust"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "каркас, рамки",
+                    "kk": "қаңқа, шеңбер",
+                    "en": "frame, framework"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "неисправность",
+                    "kk": "ақау",
+                    "en": "fault, breakdown"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "machine-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Новые коллеги должны притереться:",
+                "kk": "Жаңа әріптестер бір-біріне үйренуі керек:",
+                "en": "New colleagues must get used to each other:"
+              },
+              "explanation": {
+                "ru": "磨合 — притираться.",
+                "kk": "磨合 — үйлесу.",
+                "en": "磨合: to adjust to each other."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "需要磨合",
+                    "kk": "需要磨合",
+                    "en": "需要磨合"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "需要生锈",
+                    "kk": "需要生锈",
+                    "en": "需要生锈"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "需要密封",
+                    "kk": "需要密封",
+                    "en": "需要密封"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "machine-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Этот мост очень прочный».",
+                "kk": "«Бұл көпір өте берік» сөйлемін құрастырыңыз.",
+                "en": "Build “This bridge is extremely sturdy”."
+              },
+              "explanation": {
+                "ru": "О постройке — 坚固.",
+                "kk": "Құрылыс туралы — 坚固.",
+                "en": "Buildings are 坚固."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "坚固",
+                    "kk": "坚固",
+                    "en": "坚固"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "非常",
+                    "kk": "非常",
+                    "en": "非常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "桥",
+                    "kk": "桥",
+                    "en": "桥"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这座",
+                    "kk": "这座",
+                    "en": "这座"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "machine-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Лифт сломался (возникла неисправность)»: 电梯出了___。",
+                "kk": "«Лифт істен шықты»: 电梯出了___。",
+                "en": "“The lift has broken down”: 电梯出了___。"
+              },
+              "explanation": {
+                "ru": "出故障 — сломаться.",
+                "kk": "出故障 — істен шығу.",
+                "en": "出故障: to break down."
+              },
+              "kind": "gap",
+              "accepted": [
+                "故障",
+                "毛病",
+                "问题"
+              ]
+            },
+            {
+              "id": "machine-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «характеристики, работа (техники)».",
+                "kk": "Иероглифпен жазыңыз: «техникалық қасиеті».",
+                "en": "Write in Chinese characters: “performance, function”."
+              },
+              "explanation": {
+                "ru": "性能 (xìngnéng) — характеристики, работа (техники).",
+                "kk": "性能 (xìngnéng) — техникалық қасиеті.",
+                "en": "性能 (xìngnéng) — performance, function."
+              },
+              "kind": "input",
+              "accepted": [
+                "性能"
+              ]
+            },
+            {
+              "id": "machine-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 迷路时可以用指南针。 Когда нужен компас?",
+                "kk": "A: 迷路时可以用指南针。 Компас қашан керек?",
+                "en": "A: 迷路时可以用指南针。 When is a compass useful?"
+              },
+              "explanation": {
+                "ru": "指南针 — компас.",
+                "kk": "指南针 — компас.",
+                "en": "指南针: compass."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Когда холодно",
+                    "kk": "Суықта",
+                    "en": "When it’s cold"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Когда заблудился",
+                    "kk": "Адасқанда",
+                    "en": "When you’re lost"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Когда голоден",
+                    "kk": "Қарын ашқанда",
+                    "en": "When you’re hungry"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-traffic",
+      "draft": {
+        "title": {
+          "ru": "Движение",
+          "kk": "Қозғалыс",
+          "en": "On the move"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать транспорт и перемещение.",
+                "kk": "Мақсат: көлік пен қозғалысты сипаттау.",
+                "en": "Goal: describe transport and movement."
+              },
+              "hanzi": "司机赶紧刹车。",
+              "pinyin": "Sījī gǎnjǐn shāchē.",
+              "translation": {
+                "ru": "Водитель резко затормозил.",
+                "kk": "Жүргізуші бірден тежеді.",
+                "en": "The driver braked at once."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "刹车",
+                  "pinyin": "shāchē",
+                  "translation": {
+                    "ru": "тормозить, тормоз",
+                    "kk": "тежеу, тежегіш",
+                    "en": "to brake, brake"
+                  }
+                },
+                {
+                  "hanzi": "装备",
+                  "pinyin": "zhuāngbèi",
+                  "translation": {
+                    "ru": "снаряжение, оснастить",
+                    "kk": "жабдық, жабдықтау",
+                    "en": "equipment, to equip"
+                  }
+                },
+                {
+                  "hanzi": "装卸",
+                  "pinyin": "zhuāngxiè",
+                  "translation": {
+                    "ru": "погрузка и разгрузка",
+                    "kk": "тиеп-түсіру",
+                    "en": "to load and unload"
+                  }
+                },
+                {
+                  "hanzi": "停泊",
+                  "pinyin": "tíngbó",
+                  "translation": {
+                    "ru": "стоять на якоре",
+                    "kk": "кеме тұрақтау",
+                    "en": "to be moored"
+                  }
+                },
+                {
+                  "hanzi": "停顿",
+                  "pinyin": "tíngdùn",
+                  "translation": {
+                    "ru": "пауза, прерваться",
+                    "kk": "кідіріс",
+                    "en": "to pause, a halt"
+                  }
+                },
+                {
+                  "hanzi": "幢",
+                  "pinyin": "zhuàng",
+                  "translation": {
+                    "ru": "сч. слово для зданий",
+                    "kk": "ғимарат мөлшер сөзі",
+                    "en": "measure word for buildings"
+                  }
+                },
+                {
+                  "hanzi": "转移",
+                  "pinyin": "zhuǎnyí",
+                  "translation": {
+                    "ru": "переместить, перевести",
+                    "kk": "көшіру, ауыстыру",
+                    "en": "to transfer, to shift"
+                  }
+                },
+                {
+                  "hanzi": "流通",
+                  "pinyin": "liútōng",
+                  "translation": {
+                    "ru": "циркулировать, обращение",
+                    "kk": "айналым, айналу",
+                    "en": "to circulate, circulation"
+                  }
+                },
+                {
+                  "hanzi": "流浪",
+                  "pinyin": "liúlàng",
+                  "translation": {
+                    "ru": "скитаться, бродячий",
+                    "kk": "қаңғу",
+                    "en": "to roam, stray"
+                  }
+                },
+                {
+                  "hanzi": "行列",
+                  "pinyin": "hángliè",
+                  "translation": {
+                    "ru": "ряды, колонна",
+                    "kk": "қатар",
+                    "en": "ranks, procession"
+                  }
+                },
+                {
+                  "hanzi": "过渡",
+                  "pinyin": "guòdù",
+                  "translation": {
+                    "ru": "переход, переходный",
+                    "kk": "өтпелі кезең",
+                    "en": "transition"
+                  }
+                },
+                {
+                  "hanzi": "过滤",
+                  "pinyin": "guòlǜ",
+                  "translation": {
+                    "ru": "фильтровать",
+                    "kk": "сүзу",
+                    "en": "to filter"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "转移, 流通, 过渡",
+                "kk": "转移, 流通, 过渡",
+                "en": "转移, 流通, 过渡"
+              },
+              "text": {
+                "ru": "转移注意力 — отвлечь внимание, 转移到安全的地方 — перевести в безопасное место. 空气流通 — воздух циркулирует, 商品流通 — товарооборот. 过渡时期 — переходный период. 加入…的行列 — войти в ряды. 流浪狗 — бездомная собака. 停顿 — короткая остановка в речи и работе; 停泊 — только суда. 一幢楼 = 一栋楼. 踩刹车 — нажать на тормоз. 行列 читается hángliè.",
+                "kk": "转移注意力 — назарын аудару, 转移到安全的地方 — қауіпсіз жерге көшіру. 空气流通 — ауа айналымы, 商品流通 — тауар айналымы. 过渡时期 — өтпелі кезең. 加入…的行列 — қатарына қосылу. 流浪狗 — қаңғыбас ит. 停顿 — сөз бен жұмыстағы кідіріс; 停泊 — тек кеме. 一幢楼 = 一栋楼. 踩刹车 — тежегішті басу. 行列 hángliè деп оқылады.",
+                "en": "转移注意力 is to divert attention, 转移到安全的地方 to move to safety. 空气流通 is good air circulation, 商品流通 circulation of goods. 过渡时期 is a transition period. 加入…的行列 is to join the ranks of. 流浪狗 is a stray dog. 停顿 is a pause in speech or work; 停泊 is only for ships. 一幢楼 = 一栋楼. 踩刹车 is to hit the brakes. 行列 is read hángliè."
+              },
+              "hanzi": "请保持室内空气流通。",
+              "pinyin": "Qǐng bǎochí shìnèi kōngqì liútōng.",
+              "translation": {
+                "ru": "Проветривайте помещение.",
+                "kk": "Бөлмедегі ауа айналымын сақтаңыз.",
+                "en": "Please keep the room ventilated."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在港口工作？\nB：对，就在那幢白楼旁边。每天有很多船停泊，工人们装卸货物，一刻也不停顿。\nA：设备怎么样？\nB：正在过渡时期，新装备很先进，商品流通也快了。\nA：那只流浪狗是你们养的？\nB：是啊！上星期它跑到路中间，司机赶紧刹车。我们把它转移到院子里，它就加入了我们的行列！\nA：它喝什么水？\nB：过滤过的，跟我们一样！",
+              "pinyin": "A: Nǐ zài gǎngkǒu gōngzuò?\nB: Duì, jiù zài nà zhuàng bái lóu pángbiān. Měi tiān yǒu hěn duō chuán tíngbó, gōngrénmen zhuāngxiè huòwù, yí kè yě bù tíngdùn.\nA: Shèbèi zěnmeyàng?\nB: Zhèngzài guòdù shíqī, xīn zhuāngbèi hěn xiānjìn, shāngpǐn liútōng yě kuài le.\nA: Nà zhī liúlàng gǒu shì nǐmen yǎng de?\nB: Shì a! Shàng xīngqī tā pǎo dào lù zhōngjiān, sījī gǎnjǐn shāchē. Wǒmen bǎ tā zhuǎnyí dào yuànzi li, tā jiù jiārù le wǒmen de hángliè!\nA: Tā hē shénme shuǐ?\nB: Guòlǜ guo de, gēn wǒmen yíyàng!",
+              "translation": {
+                "ru": "A: Ты работаешь в порту?\nB: Да, рядом с тем белым зданием. Каждый день стоит много судов, рабочие грузят и разгружают без остановки.\nA: А оборудование?\nB: Сейчас переходный период: новое оснащение современное, и товарооборот ускорился.\nA: Та бездомная собака ваша?\nB: Да! На прошлой неделе она выбежала на дорогу, водитель еле затормозил. Мы перевели её во двор, и она вступила в наши ряды!\nA: Какую воду она пьёт?\nB: Фильтрованную, как и мы!",
+                "kk": "A: Портта жұмыс істейсің бе?\nB: Иә, ана ақ ғимараттың жанында. Күнде көп кеме тұрақтап, жұмысшылар жүкті тынбай тиеп-түсіреді.\nA: Жабдық қалай?\nB: Қазір өтпелі кезең: жаңа жабдық озық, тауар айналымы да жылдамдады.\nA: Ана қаңғыбас ит сендердікі ме?\nB: Иә! Өткен аптада жол ортасына шығып кетіп, жүргізуші бірден тежеді. Аулаға ауыстырдық, енді ол біздің қатарымызда!\nA: Қандай су ішеді?\nB: Сүзілген, біз сияқты!",
+                "en": "A: Do you work at the port?\nB: Yes, next to that white building. Many ships moor there daily, and the workers load and unload without a pause.\nA: What’s the equipment like?\nB: We’re in a transition period. The new gear is advanced, and goods circulate faster.\nA: Is that stray dog yours?\nB: It is! Last week it ran into the road and a driver had to brake hard. We moved it to the yard, and it joined our ranks!\nA: What water does it drink?\nB: Filtered, the same as us!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "traffic-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "刹车 — тормозить, тормоз; 过滤 — фильтровать; 流浪 — скитаться, бродячий; 装卸 — погрузка и разгрузка.",
+                "kk": "刹车 — тежеу, тежегіш; 过滤 — сүзу; 流浪 — қаңғу; 装卸 — тиеп-түсіру.",
+                "en": "刹车 — to brake, brake; 过滤 — to filter; 流浪 — to roam, stray; 装卸 — to load and unload."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "刹车",
+                    "kk": "刹车",
+                    "en": "刹车"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "过滤",
+                    "kk": "过滤",
+                    "en": "过滤"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "流浪",
+                    "kk": "流浪",
+                    "en": "流浪"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "装卸",
+                    "kk": "装卸",
+                    "en": "装卸"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "фильтровать",
+                    "kk": "сүзу",
+                    "en": "to filter"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "скитаться, бродячий",
+                    "kk": "қаңғу",
+                    "en": "to roam, stray"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "погрузка и разгрузка",
+                    "kk": "тиеп-түсіру",
+                    "en": "to load and unload"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "тормозить, тормоз",
+                    "kk": "тежеу, тежегіш",
+                    "en": "to brake, brake"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "traffic-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Большое здание» — счётное слово:",
+                "kk": "«Үлкен ғимарат» — мөлшер сөз:",
+                "en": "“A big building”: the measure word:"
+              },
+              "explanation": {
+                "ru": "Здания — 幢 или 栋.",
+                "kk": "Ғимарат — 幢 не 栋.",
+                "en": "Buildings take 幢 or 栋."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一辆大楼",
+                    "kk": "一辆大楼",
+                    "en": "一辆大楼"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一张大楼",
+                    "kk": "一张大楼",
+                    "en": "一张大楼"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一幢大楼",
+                    "kk": "一幢大楼",
+                    "en": "一幢大楼"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "traffic-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «У причала стоит много кораблей».",
+                "kk": "«Портта көп кеме тұр» сөйлемін құрастырыңыз.",
+                "en": "Build “Many ships are moored in the port”."
+              },
+              "explanation": {
+                "ru": "Место + глагол + 着 + предмет.",
+                "kk": "Орын + етістік + 着 + зат.",
+                "en": "Place + verb + 着 + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "船",
+                    "kk": "船",
+                    "en": "船"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很多",
+                    "kk": "很多",
+                    "en": "很多"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "停泊着",
+                    "kk": "停泊着",
+                    "en": "停泊着"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "港口",
+                    "kk": "港口",
+                    "en": "港口"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "traffic-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Откройте окно, пусть воздух циркулирует»: 开窗，让空气___。",
+                "kk": "«Терезені ашып, ауаны айналдыр»: 开窗，让空气___。",
+                "en": "“Open the window and let the air circulate”: 开窗，让空气___。"
+              },
+              "explanation": {
+                "ru": "空气流通.",
+                "kk": "空气流通.",
+                "en": "空气流通."
+              },
+              "kind": "gap",
+              "accepted": [
+                "流通"
+              ]
+            },
+            {
+              "id": "traffic-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «переместить, перевести».",
+                "kk": "Иероглифпен жазыңыз: «көшіру, ауыстыру».",
+                "en": "Write in Chinese characters: “to transfer, to shift”."
+              },
+              "explanation": {
+                "ru": "转移 (zhuǎnyí) — переместить, перевести.",
+                "kk": "转移 (zhuǎnyí) — көшіру, ауыстыру.",
+                "en": "转移 (zhuǎnyí) — to transfer, to shift."
+              },
+              "kind": "input",
+              "accepted": [
+                "转移"
+              ]
+            },
+            {
+              "id": "traffic-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他想转移话题。 Чего он хочет?",
+                "kk": "A: 他想转移话题。 Ол не қалайды?",
+                "en": "A: 他想转移话题。 What does he want?"
+              },
+              "explanation": {
+                "ru": "转移话题 — сменить тему.",
+                "kk": "转移话题 — тақырыпты ауыстыру.",
+                "en": "转移话题: to change the subject."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сменить тему",
+                    "kk": "Тақырыпты өзгерту",
+                    "en": "To change the subject"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Продолжить спор",
+                    "kk": "Дауды жалғастыру",
+                    "en": "To go on arguing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Сесть в машину",
+                    "kk": "Көлікке отыру",
+                    "en": "To get in the car"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-opinion2",
+      "draft": {
+        "title": {
+          "ru": "Высказаться",
+          "kk": "Пікір білдіру",
+          "en": "Speaking up"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: предложить, возразить, уступить на совещании.",
+                "kk": "Мақсат: жиналыста ұсыныс айту, көнбеу, жол беру.",
+                "en": "Goal: propose, decline and compromise at a meeting."
+              },
+              "hanzi": "大家采纳了他的提议。",
+              "pinyin": "Dàjiā cǎinà le tā de tíyì.",
+              "translation": {
+                "ru": "Все приняли его предложение.",
+                "kk": "Бәрі оның ұсынысын қабылдады.",
+                "en": "Everyone adopted his proposal."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "表态",
+                  "pinyin": "biǎotài",
+                  "translation": {
+                    "ru": "высказать позицию",
+                    "kk": "ұстанымын білдіру",
+                    "en": "to state one’s position"
+                  }
+                },
+                {
+                  "hanzi": "阐述",
+                  "pinyin": "chǎnshù",
+                  "translation": {
+                    "ru": "излагать, разъяснять",
+                    "kk": "баяндап түсіндіру",
+                    "en": "to expound"
+                  }
+                },
+                {
+                  "hanzi": "陈述",
+                  "pinyin": "chénshù",
+                  "translation": {
+                    "ru": "изложить (факты)",
+                    "kk": "баяндау",
+                    "en": "to state"
+                  }
+                },
+                {
+                  "hanzi": "探讨",
+                  "pinyin": "tàntǎo",
+                  "translation": {
+                    "ru": "обсудить, исследовать",
+                    "kk": "талқылап зерттеу",
+                    "en": "to explore, to discuss"
+                  }
+                },
+                {
+                  "hanzi": "审查",
+                  "pinyin": "shěnchá",
+                  "translation": {
+                    "ru": "проверять, рассматривать",
+                    "kk": "тексеріп қарау",
+                    "en": "to examine, to review"
+                  }
+                },
+                {
+                  "hanzi": "过问",
+                  "pinyin": "guòwèn",
+                  "translation": {
+                    "ru": "интересоваться, вмешиваться",
+                    "kk": "назар салу, араласу",
+                    "en": "to take an interest in"
+                  }
+                },
+                {
+                  "hanzi": "采纳",
+                  "pinyin": "cǎinà",
+                  "translation": {
+                    "ru": "принять (совет)",
+                    "kk": "қабылдау (кеңес)",
+                    "en": "to adopt, to accept"
+                  }
+                },
+                {
+                  "hanzi": "让步",
+                  "pinyin": "ràngbù",
+                  "translation": {
+                    "ru": "уступить",
+                    "kk": "жол беру",
+                    "en": "to give way, concession"
+                  }
+                },
+                {
+                  "hanzi": "谢绝",
+                  "pinyin": "xièjué",
+                  "translation": {
+                    "ru": "вежливо отказаться",
+                    "kk": "сыпайы бас тарту",
+                    "en": "to decline politely"
+                  }
+                },
+                {
+                  "hanzi": "告诫",
+                  "pinyin": "gàojiè",
+                  "translation": {
+                    "ru": "предостеречь, наставлять",
+                    "kk": "ескерту, ақыл айту",
+                    "en": "to warn, to admonish"
+                  }
+                },
+                {
+                  "hanzi": "指示",
+                  "pinyin": "zhǐshì",
+                  "translation": {
+                    "ru": "указание, указать",
+                    "kk": "нұсқау",
+                    "en": "instruction, to instruct"
+                  }
+                },
+                {
+                  "hanzi": "提示",
+                  "pinyin": "tíshì",
+                  "translation": {
+                    "ru": "подсказка, подсказать",
+                    "kk": "ишара, еске салу",
+                    "en": "hint, to prompt"
+                  }
+                },
+                {
+                  "hanzi": "提议",
+                  "pinyin": "tíyì",
+                  "translation": {
+                    "ru": "предлагать, предложение",
+                    "kk": "ұсыныс жасау",
+                    "en": "to propose, proposal"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глаголы совещания",
+                "kk": "Жиналыс етістіктері",
+                "en": "Verbs for meetings"
+              },
+              "text": {
+                "ru": "阐述观点 — изложить взгляды (с пояснением), 陈述事实 — изложить факты. 采纳建议 — принять совет. 对…作出让步 — пойти на уступку. 谢绝参观 — «Посещение запрещено» (вежливо). 按照指示 — согласно указаниям (сверху), 给个提示 — дать подсказку. 老师告诫我们不要骄傲 — учитель наставлял не зазнаваться. 从不过问 — никогда не вмешивается. 你表个态吧 — выскажись.",
+                "kk": "阐述观点 — көзқарасты түсіндіре баяндау, 陈述事实 — деректі баяндау. 采纳建议 — кеңесті қабылдау. 对…作出让步 — жол беру. 谢绝参观 — «Кіруге болмайды» (сыпайы). 按照指示 — нұсқау бойынша, 给个提示 — ишара беру. 老师告诫我们不要骄傲 — мұғалім тәкаппар болмаңдар деді. 从不过问 — ешқашан араласпайды. 你表个态吧 — пікіріңді айт.",
+                "en": "阐述观点 is to explain one’s views, 陈述事实 to state facts. 采纳建议 is to take advice. 对…作出让步 is to make a concession. 谢绝参观 is “No visitors” (polite). 按照指示 is following instructions, 给个提示 is give a hint. 老师告诫我们不要骄傲 is the teacher warned us not to be proud. 从不过问 is never interferes. 你表个态吧 is tell us where you stand."
+              },
+              "hanzi": "能给我一个提示吗？",
+              "pinyin": "Néng gěi wǒ yí ge tíshì ma?",
+              "translation": {
+                "ru": "Можете дать подсказку?",
+                "kk": "Маған ишара бере аласыз ба?",
+                "en": "Can you give me a hint?"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天我们探讨新网站的方案。谁先阐述一下？\nB：我来。我提议给每课加上学习提示。\nA：大家表个态吧。\nC：我陈述一个事实：时间不够。\nB：那我让步，先做一半。\nA：好，采纳！经理有指示：内容要严格审查。\nC：经理平时从不过问，这次怎么了？\nA：他告诫我们，质量第一。还有，有家公司想买我们的网站。\nB：谢绝！",
+              "pinyin": "A: Jīntiān wǒmen tàntǎo xīn wǎngzhàn de fāng’àn. Shéi xiān chǎnshù yíxià?\nB: Wǒ lái. Wǒ tíyì gěi měi kè jiā shang xuéxí tíshì.\nA: Dàjiā biǎo ge tài ba.\nC: Wǒ chénshù yí ge shìshí: shíjiān bú gòu.\nB: Nà wǒ ràngbù, xiān zuò yíbàn.\nA: Hǎo, cǎinà! Jīnglǐ yǒu zhǐshì: nèiróng yào yángé shěnchá.\nC: Jīnglǐ píngshí cóng bú guòwèn, zhè cì zěnme le?\nA: Tā gàojiè wǒmen, zhìliàng dì yī. Háiyǒu, yǒu jiā gōngsī xiǎng mǎi wǒmen de wǎngzhàn.\nB: Xièjué!",
+              "translation": {
+                "ru": "A: Сегодня обсуждаем проект нового сайта. Кто изложит первым?\nB: Я. Предлагаю добавить к каждому уроку подсказки.\nA: Выскажитесь все.\nC: Изложу факт: времени не хватает.\nB: Тогда уступлю: сделаем половину.\nA: Хорошо, принято! Есть указание менеджера: содержание строго проверять.\nC: Обычно он не вмешивается, что случилось?\nA: Он наставляет: качество прежде всего. И ещё: одна компания хочет купить наш сайт.\nB: Вежливо откажем!",
+                "kk": "A: Бүгін жаңа сайт жобасын талқылаймыз. Кім бірінші баяндайды?\nB: Мен. Әр сабаққа кеңес-ишара қосуды ұсынамын.\nA: Бәріңіз пікір білдіріңіздер.\nC: Бір деректі айтайын: уақыт жетпейді.\nB: Онда жол беремін, әуелі жартысын жасайық.\nA: Жақсы, қабылданды! Менеджердің нұсқауы бар: мазмұнды қатаң тексеру керек.\nC: Әдетте ол араласпайды ғой, не болды?\nA: Сапа бірінші деп ескертті. Тағы бірі, бір компания сайтымызды сатып алғысы келеді.\nB: Сыпайы бас тартамыз!",
+                "en": "A: Today we’re discussing the plan for the new site. Who’ll set it out first?\nB: I will. I propose adding study hints to each lesson.\nA: Tell us where you stand, everyone.\nC: Let me state a fact: there isn’t enough time.\nB: Then I’ll compromise. Let’s do half first.\nA: Good, adopted! The manager’s instruction is that content must be strictly reviewed.\nC: He usually never gets involved. Why now?\nA: He warned us that quality comes first. Also, a company wants to buy our site.\nB: Decline politely!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "opinion2-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "让步 — уступить; 谢绝 — вежливо отказаться; 提示 — подсказка, подсказать; 审查 — проверять, рассматривать.",
+                "kk": "让步 — жол беру; 谢绝 — сыпайы бас тарту; 提示 — ишара, еске салу; 审查 — тексеріп қарау.",
+                "en": "让步 — to give way, concession; 谢绝 — to decline politely; 提示 — hint, to prompt; 审查 — to examine, to review."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "让步",
+                    "kk": "让步",
+                    "en": "让步"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "谢绝",
+                    "kk": "谢绝",
+                    "en": "谢绝"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "提示",
+                    "kk": "提示",
+                    "en": "提示"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "审查",
+                    "kk": "审查",
+                    "en": "审查"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вежливо отказаться",
+                    "kk": "сыпайы бас тарту",
+                    "en": "to decline politely"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "подсказка, подсказать",
+                    "kk": "ишара, еске салу",
+                    "en": "hint, to prompt"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "проверять, рассматривать",
+                    "kk": "тексеріп қарау",
+                    "en": "to examine, to review"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "уступить",
+                    "kk": "жол беру",
+                    "en": "to give way, concession"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "opinion2-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Принять чей-то совет»:",
+                "kk": "«Кеңесті қабылдау»:",
+                "en": "“To take someone’s advice”:"
+              },
+              "explanation": {
+                "ru": "采纳 — принять.",
+                "kk": "采纳 — қабылдау.",
+                "en": "采纳: to adopt."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "谢绝建议",
+                    "kk": "谢绝建议",
+                    "en": "谢绝建议"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "采纳建议",
+                    "kk": "采纳建议",
+                    "en": "采纳建议"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "告诫建议",
+                    "kk": "告诫建议",
+                    "en": "告诫建议"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "opinion2-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он подробно изложил свои взгляды».",
+                "kk": "«Ол өз көзқарасын егжей-тегжейлі баяндады» сөйлемін құрастырыңыз.",
+                "en": "Build “He explained his views in detail”."
+              },
+              "explanation": {
+                "ru": "阐述 + 观点.",
+                "kk": "阐述 + 观点.",
+                "en": "阐述 + 观点."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "自己的观点",
+                    "kk": "自己的观点",
+                    "en": "自己的观点"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "阐述了",
+                    "kk": "阐述了",
+                    "en": "阐述了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "详细地",
+                    "kk": "详细地",
+                    "en": "详细地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "opinion2-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Действуй по указаниям врача»: 按照医生的___做。",
+                "kk": "«Дәрігер нұсқауымен істе»: 按照医生的___做。",
+                "en": "“Follow the doctor’s instructions”: 按照医生的___做。"
+              },
+              "explanation": {
+                "ru": "指示 — указание.",
+                "kk": "指示 — нұсқау.",
+                "en": "指示: instruction."
+              },
+              "kind": "gap",
+              "accepted": [
+                "指示",
+                "要求",
+                "建议"
+              ]
+            },
+            {
+              "id": "opinion2-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «предлагать, предложение».",
+                "kk": "Иероглифпен жазыңыз: «ұсыныс жасау».",
+                "en": "Write in Chinese characters: “to propose, proposal”."
+              },
+              "explanation": {
+                "ru": "提议 (tíyì) — предлагать, предложение.",
+                "kk": "提议 (tíyì) — ұсыныс жасау.",
+                "en": "提议 (tíyì) — to propose, proposal."
+              },
+              "kind": "input",
+              "accepted": [
+                "提议"
+              ]
+            },
+            {
+              "id": "opinion2-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 双方都不肯让步。 Что происходит?",
+                "kk": "A: 双方都不肯让步。 Не болып жатыр?",
+                "en": "A: 双方都不肯让步。 What’s going on?"
+              },
+              "explanation": {
+                "ru": "让步 — уступить.",
+                "kk": "让步 — жол беру.",
+                "en": "让步: to give way."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Стороны договорились",
+                    "kk": "Тараптар келісті",
+                    "en": "They’ve agreed"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Одна уступила",
+                    "kk": "Біреуі жол берді",
+                    "en": "One gave way"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Никто не уступает",
+                    "kk": "Ешкім жол бермейді",
+                    "en": "Neither gives way"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-document",
+      "draft": {
+        "title": {
+          "ru": "Документы и допуски",
+          "kk": "Құжаттар мен рұқсат",
+          "en": "Papers and permits"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: читать объявления и подавать документы.",
+                "kk": "Мақсат: хабарландыру оқу, құжат тапсыру.",
+                "en": "Goal: read notices and submit papers."
+              },
+              "hanzi": "请先看考试须知。",
+              "pinyin": "Qǐng xiān kàn kǎoshì xūzhī.",
+              "translation": {
+                "ru": "Сначала прочтите памятку к экзамену.",
+                "kk": "Алдымен емтихан ескертпесін оқыңыз.",
+                "en": "Please read the exam notes first."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "证书",
+                  "pinyin": "zhèngshū",
+                  "translation": {
+                    "ru": "сертификат",
+                    "kk": "куәлік, сертификат",
+                    "en": "certificate"
+                  }
+                },
+                {
+                  "hanzi": "许可",
+                  "pinyin": "xǔkě",
+                  "translation": {
+                    "ru": "разрешение, разрешать",
+                    "kk": "рұқсат",
+                    "en": "permission, to permit"
+                  }
+                },
+                {
+                  "hanzi": "须知",
+                  "pinyin": "xūzhī",
+                  "translation": {
+                    "ru": "памятка, правила",
+                    "kk": "ескертпе, ереже",
+                    "en": "notice, guidelines"
+                  }
+                },
+                {
+                  "hanzi": "公告",
+                  "pinyin": "gōnggào",
+                  "translation": {
+                    "ru": "официальное объявление",
+                    "kk": "ресми хабарлама",
+                    "en": "announcement"
+                  }
+                },
+                {
+                  "hanzi": "布告",
+                  "pinyin": "bùgào",
+                  "translation": {
+                    "ru": "объявление (на стене)",
+                    "kk": "хабарландыру",
+                    "en": "notice, bulletin"
+                  }
+                },
+                {
+                  "hanzi": "传单",
+                  "pinyin": "chuándān",
+                  "translation": {
+                    "ru": "листовка",
+                    "kk": "үнпарақ",
+                    "en": "leaflet"
+                  }
+                },
+                {
+                  "hanzi": "档案",
+                  "pinyin": "dàng’àn",
+                  "translation": {
+                    "ru": "архив, личное дело",
+                    "kk": "мұрағат, жеке іс",
+                    "en": "file, archives"
+                  }
+                },
+                {
+                  "hanzi": "版本",
+                  "pinyin": "bǎnběn",
+                  "translation": {
+                    "ru": "версия, издание",
+                    "kk": "нұсқа",
+                    "en": "version, edition"
+                  }
+                },
+                {
+                  "hanzi": "副",
+                  "pinyin": "fù",
+                  "translation": {
+                    "ru": "заместитель, вице-; комплект",
+                    "kk": "орынбасар; жұп",
+                    "en": "deputy, vice-; set"
+                  }
+                },
+                {
+                  "hanzi": "标记",
+                  "pinyin": "biāojì",
+                  "translation": {
+                    "ru": "пометка, отметить",
+                    "kk": "белгі",
+                    "en": "mark, to mark"
+                  }
+                },
+                {
+                  "hanzi": "申报",
+                  "pinyin": "shēnbào",
+                  "translation": {
+                    "ru": "подать заявление, декларировать",
+                    "kk": "мәлімдеу, өтінім беру",
+                    "en": "to declare, to apply"
+                  }
+                },
+                {
+                  "hanzi": "验收",
+                  "pinyin": "yànshōu",
+                  "translation": {
+                    "ru": "приёмка, принять работу",
+                    "kk": "қабылдап алу (тексеріп)",
+                    "en": "to check and accept"
+                  }
+                },
+                {
+                  "hanzi": "验证",
+                  "pinyin": "yànzhèng",
+                  "translation": {
+                    "ru": "проверить, подтвердить",
+                    "kk": "растау, тексеру",
+                    "en": "to verify"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "副 + должность; 验证 и 验收",
+                "kk": "副 + лауазым; 验证 және 验收",
+                "en": "副 + post; 验证 and 验收"
+              },
+              "text": {
+                "ru": "副经理 — замменеджера, 副教授 — доцент; 一副眼镜 — очки (пара). 验证码 — код подтверждения; 验收 — принять готовую работу: 工程通过了验收. 公告 — от имени властей и компании, 布告 — лист на стене. 未经许可，不得进入 — без разрешения не входить. 考生须知 — памятка для экзаменуемых. 向海关申报 — заявить на таможне. 做标记 — сделать пометку. 最新版本 — новейшая версия.",
+                "kk": "副经理 — менеджер орынбасары, 副教授 — доцент; 一副眼镜 — көзілдірік. 验证码 — растау коды; 验收 — дайын жұмысты қабылдау: 工程通过了验收. 公告 — билік не компания атынан, 布告 — қабырғадағы қағаз. 未经许可，不得进入 — рұқсатсыз кіруге болмайды. 考生须知 — үміткерге ескертпе. 向海关申报 — кеденде мәлімдеу. 做标记 — белгі қою. 最新版本 — соңғы нұсқа.",
+                "en": "副经理 is a deputy manager, 副教授 an associate professor; 一副眼镜 is a pair of glasses. 验证码 is a verification code; 验收 is to accept finished work: 工程通过了验收. 公告 is issued by authorities or a company, 布告 is a sheet on the wall. 未经许可，不得进入 is no entry without permission. 考生须知 are notes for candidates. 向海关申报 is to declare at customs. 做标记 is to make a mark. 最新版本 is the latest version."
+              },
+              "hanzi": "请输入验证码。",
+              "pinyin": "Qǐng shūrù yànzhèngmǎ.",
+              "translation": {
+                "ru": "Введите код подтверждения.",
+                "kk": "Растау кодын енгізіңіз.",
+                "en": "Please enter the verification code."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：公告上说，软件的新版本要申报。\nB：须知看了吗？要带什么？\nA：身份证、毕业证书，还有许可文件。\nB：我帮你做个标记，别忘了。然后呢？\nA：先在网上验证身份，然后把材料放进档案。\nB：谁来验收？\nA：王副主任。\nB：可是墙上的布告说他今天不在！\nA：那先去发传单吧，明天再来。",
+              "pinyin": "A: Gōnggào shang shuō, ruǎnjiàn de xīn bǎnběn yào shēnbào.\nB: Xūzhī kàn le ma? Yào dài shénme?\nA: Shēnfènzhèng, bìyè zhèngshū, háiyǒu xǔkě wénjiàn.\nB: Wǒ bāng nǐ zuò ge biāojì, bié wàng le. Ránhòu ne?\nA: Xiān zài wǎng shang yànzhèng shēnfèn, ránhòu bǎ cáiliào fàng jìn dàng’àn.\nB: Shéi lái yànshōu?\nA: Wáng fù zhǔrèn.\nB: Kěshì qiáng shang de bùgào shuō tā jīntiān bú zài!\nA: Nà xiān qù fā chuándān ba, míngtiān zài lái.",
+              "translation": {
+                "ru": "A: В объявлении сказано, что новую версию программы нужно заявить.\nB: Памятку читал? Что взять?\nA: Удостоверение, диплом и документ с разрешением.\nB: Сделаю тебе пометку, не забудь. А потом?\nA: Сначала подтвердить личность на сайте, потом материалы кладут в архив.\nB: Кто принимает работу?\nA: Заместитель заведующего Ван.\nB: Но на стене объявление, что сегодня его нет!\nA: Тогда пойдём раздавать листовки, а завтра вернёмся.",
+                "kk": "A: Хабарламада бағдарламаның жаңа нұсқасын мәлімдеу керек делінген.\nB: Ескертпені оқыдың ба? Не керек?\nA: Жеке куәлік, диплом және рұқсат құжаты.\nB: Белгі қойып берейін, ұмытпа. Сосын ше?\nA: Алдымен сайтта жеке басты растау, сосын материалдар мұрағатқа салынады.\nB: Кім қабылдайды?\nA: Меңгеруші орынбасары Ван.\nB: Бірақ қабырғадағы хабарландыруда ол бүгін жоқ делінген!\nA: Онда үнпарақ таратайық, ертең келеміз.",
+                "en": "A: The announcement says new versions of software must be declared.\nB: Have you read the guidelines? What do you need?\nA: My ID, my degree certificate and the permit.\nB: I’ll mark it for you so you don’t forget. And then?\nA: First verify my identity online, then the papers go into the files.\nB: Who checks and accepts it?\nA: Deputy director Wang.\nB: But the notice on the wall says he’s out today!\nA: Then let’s hand out leaflets and come back tomorrow."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "document-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "证书 — сертификат; 传单 — листовка; 档案 — архив, личное дело; 许可 — разрешение, разрешать.",
+                "kk": "证书 — куәлік, сертификат; 传单 — үнпарақ; 档案 — мұрағат, жеке іс; 许可 — рұқсат.",
+                "en": "证书 — certificate; 传单 — leaflet; 档案 — file, archives; 许可 — permission, to permit."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "证书",
+                    "kk": "证书",
+                    "en": "证书"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "传单",
+                    "kk": "传单",
+                    "en": "传单"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "档案",
+                    "kk": "档案",
+                    "en": "档案"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "许可",
+                    "kk": "许可",
+                    "en": "许可"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "листовка",
+                    "kk": "үнпарақ",
+                    "en": "leaflet"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "архив, личное дело",
+                    "kk": "мұрағат, жеке іс",
+                    "en": "file, archives"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "разрешение, разрешать",
+                    "kk": "рұқсат",
+                    "en": "permission, to permit"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сертификат",
+                    "kk": "куәлік, сертификат",
+                    "en": "certificate"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "document-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Заместитель менеджера»:",
+                "kk": "«Менеджер орынбасары»:",
+                "en": "“Deputy manager”:"
+              },
+              "explanation": {
+                "ru": "副 стоит перед должностью.",
+                "kk": "副 лауазым алдында.",
+                "en": "副 goes before the post."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "副经理",
+                    "kk": "副经理",
+                    "en": "副经理"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "经理副",
+                    "kk": "经理副",
+                    "en": "经理副"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "标记经理",
+                    "kk": "标记经理",
+                    "en": "标记经理"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "document-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Без разрешения не входить».",
+                "kk": "«Рұқсатсыз кіруге болмайды» сөйлемін құрастырыңыз.",
+                "en": "Build “No entry without permission”."
+              },
+              "explanation": {
+                "ru": "未经…不得… — офиц. запрет.",
+                "kk": "未经…不得… — ресми тыйым.",
+                "en": "未经…不得…: a formal ban."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "进入",
+                    "kk": "进入",
+                    "en": "进入"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不得",
+                    "kk": "不得",
+                    "en": "不得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "许可",
+                    "kk": "许可",
+                    "en": "许可"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "未经",
+                    "kk": "未经",
+                    "en": "未经"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "document-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это новейшая версия»: 这是最新的___。",
+                "kk": "«Бұл — ең жаңа нұсқа»: 这是最新的___。",
+                "en": "“This is the latest version”: 这是最新的___。"
+              },
+              "explanation": {
+                "ru": "版本 — версия.",
+                "kk": "版本 — нұсқа.",
+                "en": "版本: version."
+              },
+              "kind": "gap",
+              "accepted": [
+                "版本"
+              ]
+            },
+            {
+              "id": "document-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «версия, издание».",
+                "kk": "Иероглифпен жазыңыз: «нұсқа».",
+                "en": "Write in Chinese characters: “version, edition”."
+              },
+              "explanation": {
+                "ru": "版本 (bǎnběn) — версия, издание.",
+                "kk": "版本 (bǎnběn) — нұсқа.",
+                "en": "版本 (bǎnběn) — version, edition."
+              },
+              "kind": "input",
+              "accepted": [
+                "版本"
+              ]
+            },
+            {
+              "id": "document-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 工程昨天通过了验收。 Что это значит?",
+                "kk": "A: 工程昨天通过了验收。 Бұл не дегені?",
+                "en": "A: 工程昨天通过了验收。 What does it mean?"
+              },
+              "explanation": {
+                "ru": "验收 — приёмка.",
+                "kk": "验收 — қабылдап алу.",
+                "en": "验收: acceptance."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Стройка началась",
+                    "kk": "Құрылыс басталды",
+                    "en": "Building began"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Работу приняли",
+                    "kk": "Жұмыс қабылданды",
+                    "en": "The work was accepted"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Проект отменили",
+                    "kk": "Жоба тоқтатылды",
+                    "en": "It was cancelled"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-law",
+      "draft": {
+        "title": {
+          "ru": "Против закона",
+          "kk": "Заңға қайшы",
+          "en": "Against the law"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать новости о преступлениях и судах.",
+                "kk": "Мақсат: қылмыс пен сот жаңалықтарын түсіну.",
+                "en": "Goal: follow news about crime and courts."
+              },
+              "hanzi": "非法行为一定会被追究。",
+              "pinyin": "Fēifǎ xíngwéi yídìng huì bèi zhuījiū.",
+              "translation": {
+                "ru": "Незаконные действия будут наказаны.",
+                "kk": "Заңсыз әрекет міндетті түрде жазаланады.",
+                "en": "Illegal acts will be pursued."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "非法",
+                  "pinyin": "fēifǎ",
+                  "translation": {
+                    "ru": "незаконный",
+                    "kk": "заңсыз",
+                    "en": "illegal"
+                  }
+                },
+                {
+                  "hanzi": "追究",
+                  "pinyin": "zhuījiū",
+                  "translation": {
+                    "ru": "привлечь (к ответственности)",
+                    "kk": "жауапқа тарту",
+                    "en": "to hold responsible, to look into"
+                  }
+                },
+                {
+                  "hanzi": "投诉",
+                  "pinyin": "tóusù",
+                  "translation": {
+                    "ru": "жаловаться, жалоба",
+                    "kk": "шағымдану",
+                    "en": "to complain, complaint"
+                  }
+                },
+                {
+                  "hanzi": "调解",
+                  "pinyin": "tiáojiě",
+                  "translation": {
+                    "ru": "мирить, посредничать",
+                    "kk": "татуластыру",
+                    "en": "to mediate"
+                  }
+                },
+                {
+                  "hanzi": "打官司",
+                  "pinyin": "dǎ guānsi",
+                  "translation": {
+                    "ru": "судиться",
+                    "kk": "соттасу",
+                    "en": "to go to court"
+                  }
+                },
+                {
+                  "hanzi": "贪污",
+                  "pinyin": "tānwū",
+                  "translation": {
+                    "ru": "коррупция, казнокрадство",
+                    "kk": "жемқорлық",
+                    "en": "to embezzle, corruption"
+                  }
+                },
+                {
+                  "hanzi": "出卖",
+                  "pinyin": "chūmài",
+                  "translation": {
+                    "ru": "продать, предать",
+                    "kk": "сату, сатып кету",
+                    "en": "to sell out, to betray"
+                  }
+                },
+                {
+                  "hanzi": "背叛",
+                  "pinyin": "bèipàn",
+                  "translation": {
+                    "ru": "предать, изменить",
+                    "kk": "опасыздық жасау",
+                    "en": "to betray"
+                  }
+                },
+                {
+                  "hanzi": "阴谋",
+                  "pinyin": "yīnmóu",
+                  "translation": {
+                    "ru": "заговор, козни",
+                    "kk": "астыртын жоспар",
+                    "en": "plot, conspiracy"
+                  }
+                },
+                {
+                  "hanzi": "投机",
+                  "pinyin": "tóujī",
+                  "translation": {
+                    "ru": "спекулировать; сойтись (во взглядах)",
+                    "kk": "алыпсатарлық; пікірі жарасу",
+                    "en": "to speculate; to be congenial"
+                  }
+                },
+                {
+                  "hanzi": "掠夺",
+                  "pinyin": "lüèduó",
+                  "translation": {
+                    "ru": "грабить",
+                    "kk": "тонап алу",
+                    "en": "to plunder"
+                  }
+                },
+                {
+                  "hanzi": "压榨",
+                  "pinyin": "yāzhà",
+                  "translation": {
+                    "ru": "выжимать, эксплуатировать",
+                    "kk": "қанау, сығу",
+                    "en": "to squeeze, to exploit"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "追究责任; 跟…打官司; 话不投机",
+                "kk": "追究责任; 跟…打官司; 话不投机",
+                "en": "追究责任; 跟…打官司; 话不投机"
+              },
+              "text": {
+                "ru": "追究责任 — привлечь к ответственности. 跟公司打官司 — судиться с компанией. 向…投诉 — пожаловаться кому. 出卖朋友 — продать друга; 背叛朋友 — предать друга. 调解 tiáojiě — помирить (调 читается tiáo). 投机 — два смысла: спекулировать на рынке и «сойтись»: 谈得很投机 — разговор клеится. 压榨工人 — эксплуатировать рабочих.",
+                "kk": "追究责任 — жауапқа тарту. 跟公司打官司 — компаниямен соттасу. 向…投诉 — біреуге шағымдану. 出卖朋友, 背叛朋友 — досын сату. 调解 tiáojiě — татуластыру (调 tiáo деп оқылады). 投机 — екі мағына: алыпсатарлық және пікірі жарасу: 谈得很投机 — әңгімесі жарасты. 压榨工人 — жұмысшыларды қанау.",
+                "en": "追究责任 is to hold responsible. 跟公司打官司 is to sue a company. 向…投诉 is to complain to. 出卖朋友, 背叛朋友 is to betray a friend. 调解 tiáojiě is to mediate (调 is read tiáo). 投机 has two senses: to speculate, and to get on well: 谈得很投机 is they hit it off. 压榨工人 is to exploit workers."
+              },
+              "hanzi": "他们俩谈得很投机。",
+              "pinyin": "Tāmen liǎ tán de hěn tóujī.",
+              "translation": {
+                "ru": "Они отлично поладили в разговоре.",
+                "kk": "Екеуінің әңгімесі жарасты.",
+                "en": "The two of them hit it off."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：看新闻了吗？那个经理贪污了很多钱！\nB：看了。他还非法出卖公司的秘密，做投机生意。\nA：真是背叛了大家！听说他一直压榨工人？\nB：对。工人投诉过，调解没有用，只好打官司。\nA：背后还有阴谋吧？\nB：有。几个人计划一起掠夺公司的钱。现在警察正在追究他们的责任。\nA：正义不会缺席！\nB：说得好！我们俩谈得真投机。",
+              "pinyin": "A: Kàn xīnwén le ma? Nàge jīnglǐ tānwū le hěn duō qián!\nB: Kàn le. Tā hái fēifǎ chūmài gōngsī de mìmì, zuò tóujī shēngyi.\nA: Zhēn shì bèipàn le dàjiā! Tīngshuō tā yìzhí yāzhà gōngrén?\nB: Duì. Gōngrén tóusù guo, tiáojiě méiyǒu yòng, zhǐhǎo dǎ guānsi.\nA: Bèihòu hái yǒu yīnmóu ba?\nB: Yǒu. Jǐ ge rén jìhuà yìqǐ lüèduó gōngsī de qián. Xiànzài jǐngchá zhèngzài zhuījiū tāmen de zérèn.\nA: Zhèngyì bú huì quēxí!\nB: Shuō de hǎo! Wǒmen liǎ tán de zhēn tóujī.",
+              "translation": {
+                "ru": "A: Смотрел новости? Тот менеджер присвоил кучу денег!\nB: Смотрел. Он ещё незаконно продавал секреты компании и занимался спекуляцией.\nA: Предал всех! Говорят, он эксплуатировал рабочих?\nB: Да. Рабочие жаловались, посредники не помогли, пришлось судиться.\nA: За этим был и заговор?\nB: Был. Несколько человек задумали вместе разграбить деньги компании. Теперь полиция привлекает их к ответственности.\nA: Справедливость восторжествует!\nB: Точно! Мы с тобой отлично понимаем друг друга.",
+                "kk": "A: Жаңалық көрдің бе? Әлгі менеджер көп ақша жемқорлап алыпты!\nB: Көрдім. Компания құпиясын заңсыз сатып, алыпсатарлық та жасаған.\nA: Бәрін сатып кетіпті! Жұмысшыларды қанаған дейді ғой?\nB: Иә. Жұмысшылар шағымданды, татуластыру көмектеспеді, соттасуға тура келді.\nA: Артында астыртын жоспар да бар шығар?\nB: Бар. Бірнеше адам компания ақшасын тонамақ болған. Қазір полиция жауапқа тартып жатыр.\nA: Әділдік орнайды!\nB: Дұрыс айтасың! Екеуміздің әңгімеміз жарасты.",
+                "en": "A: Seen the news? That manager embezzled a fortune!\nB: I have. He also illegally sold company secrets and did speculative deals.\nA: He betrayed everyone! I hear he exploited the workers?\nB: Yes. They complained, mediation didn’t work, so they had to go to court.\nA: Was there a plot behind it?\nB: There was. A few people planned to plunder the company’s money together. Now the police are holding them responsible.\nA: Justice will be done!\nB: Well said! You and I really see eye to eye."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "law-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "非法 — незаконный; 背叛 — предать, изменить; 投诉 — жаловаться, жалоба; 阴谋 — заговор, козни.",
+                "kk": "非法 — заңсыз; 背叛 — опасыздық жасау; 投诉 — шағымдану; 阴谋 — астыртын жоспар.",
+                "en": "非法 — illegal; 背叛 — to betray; 投诉 — to complain, complaint; 阴谋 — plot, conspiracy."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "非法",
+                    "kk": "非法",
+                    "en": "非法"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "背叛",
+                    "kk": "背叛",
+                    "en": "背叛"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "投诉",
+                    "kk": "投诉",
+                    "en": "投诉"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "阴谋",
+                    "kk": "阴谋",
+                    "en": "阴谋"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "предать, изменить",
+                    "kk": "опасыздық жасау",
+                    "en": "to betray"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "жаловаться, жалоба",
+                    "kk": "шағымдану",
+                    "en": "to complain, complaint"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "заговор, козни",
+                    "kk": "астыртын жоспар",
+                    "en": "plot, conspiracy"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "незаконный",
+                    "kk": "заңсыз",
+                    "en": "illegal"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "law-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Они сразу поладили»:",
+                "kk": "«Олардың әңгімесі жарасты»:",
+                "en": "“They hit it off”:"
+              },
+              "explanation": {
+                "ru": "谈得投机 — сойтись во взглядах.",
+                "kk": "谈得投机 — пікірі жарасу.",
+                "en": "谈得投机: to be on the same wavelength."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他们打官司",
+                    "kk": "他们打官司",
+                    "en": "他们打官司"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他们互相投诉",
+                    "kk": "他们互相投诉",
+                    "en": "他们互相投诉"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他们谈得很投机",
+                    "kk": "他们谈得很投机",
+                    "en": "他们谈得很投机"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "law-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он судится с компанией».",
+                "kk": "«Ол компаниямен соттасып жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “He is suing the company”."
+              },
+              "explanation": {
+                "ru": "跟 + кто + 打官司.",
+                "kk": "跟 + кім + 打官司.",
+                "en": "跟 + who + 打官司."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "打官司",
+                    "kk": "打官司",
+                    "en": "打官司"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "跟公司",
+                    "kk": "跟公司",
+                    "en": "跟公司"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "law-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это незаконно»: 这是___的。",
+                "kk": "«Бұл заңсыз»: 这是___的。",
+                "en": "“This is illegal”: 这是___的。"
+              },
+              "explanation": {
+                "ru": "非法 — незаконный.",
+                "kk": "非法 — заңсыз.",
+                "en": "非法: illegal."
+              },
+              "kind": "gap",
+              "accepted": [
+                "非法",
+                "违法"
+              ]
+            },
+            {
+              "id": "law-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «коррупция, казнокрадство».",
+                "kk": "Иероглифпен жазыңыз: «жемқорлық».",
+                "en": "Write in Chinese characters: “to embezzle, corruption”."
+              },
+              "explanation": {
+                "ru": "贪污 (tānwū) — коррупция, казнокрадство.",
+                "kk": "贪污 (tānwū) — жемқорлық.",
+                "en": "贪污 (tānwū) — to embezzle, corruption."
+              },
+              "kind": "input",
+              "accepted": [
+                "贪污"
+              ]
+            },
+            {
+              "id": "law-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 服务太差了，我要投诉！ Что собирается сделать A?",
+                "kk": "A: 服务太差了，我要投诉！ A не істемек?",
+                "en": "A: 服务太差了，我要投诉！ What will A do?"
+              },
+              "explanation": {
+                "ru": "投诉 — жаловаться.",
+                "kk": "投诉 — шағымдану.",
+                "en": "投诉: to complain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Пожаловаться",
+                    "kk": "Шағымдану",
+                    "en": "Complain"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Поблагодарить",
+                    "kk": "Рақмет айту",
+                    "en": "Say thanks"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Устроиться на работу",
+                    "kk": "Жұмысқа тұру",
+                    "en": "Apply for a job"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module36-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 36",
+          "kk": "Қорытынды тест: HSK 6, 36-модуль",
+          "en": "Final quiz: HSK 6, module 36"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 176–180 раздела HSK 6: техника, движение, обсуждения, документы и закон. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 176–180 сабақтары бойынша 10 тапсырма бар: техника, қозғалыс, талқылау, құжат және заң. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 176–180 of the HSK 6 section: machines, movement, discussion, papers and the law. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "machine-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Новые коллеги должны притереться:",
+                "kk": "Жаңа әріптестер бір-біріне үйренуі керек:",
+                "en": "New colleagues must get used to each other:"
+              },
+              "explanation": {
+                "ru": "磨合 — притираться.",
+                "kk": "磨合 — үйлесу.",
+                "en": "磨合: to adjust to each other."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "需要磨合",
+                    "kk": "需要磨合",
+                    "en": "需要磨合"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "需要生锈",
+                    "kk": "需要生锈",
+                    "en": "需要生锈"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "需要密封",
+                    "kk": "需要密封",
+                    "en": "需要密封"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "machine-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Этот мост очень прочный».",
+                "kk": "«Бұл көпір өте берік» сөйлемін құрастырыңыз.",
+                "en": "Build “This bridge is extremely sturdy”."
+              },
+              "explanation": {
+                "ru": "О постройке — 坚固.",
+                "kk": "Құрылыс туралы — 坚固.",
+                "en": "Buildings are 坚固."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "坚固",
+                    "kk": "坚固",
+                    "en": "坚固"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "非常",
+                    "kk": "非常",
+                    "en": "非常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "桥",
+                    "kk": "桥",
+                    "en": "桥"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这座",
+                    "kk": "这座",
+                    "en": "这座"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "traffic-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Откройте окно, пусть воздух циркулирует»: 开窗，让空气___。",
+                "kk": "«Терезені ашып, ауаны айналдыр»: 开窗，让空气___。",
+                "en": "“Open the window and let the air circulate”: 开窗，让空气___。"
+              },
+              "explanation": {
+                "ru": "空气流通.",
+                "kk": "空气流通.",
+                "en": "空气流通."
+              },
+              "kind": "gap",
+              "accepted": [
+                "流通"
+              ]
+            },
+            {
+              "id": "traffic-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他想转移话题。 Чего он хочет?",
+                "kk": "A: 他想转移话题。 Ол не қалайды?",
+                "en": "A: 他想转移话题。 What does he want?"
+              },
+              "explanation": {
+                "ru": "转移话题 — сменить тему.",
+                "kk": "转移话题 — тақырыпты ауыстыру.",
+                "en": "转移话题: to change the subject."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сменить тему",
+                    "kk": "Тақырыпты өзгерту",
+                    "en": "To change the subject"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Продолжить спор",
+                    "kk": "Дауды жалғастыру",
+                    "en": "To go on arguing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Сесть в машину",
+                    "kk": "Көлікке отыру",
+                    "en": "To get in the car"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "opinion2-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "让步 — уступить; 谢绝 — вежливо отказаться; 提示 — подсказка, подсказать; 审查 — проверять, рассматривать.",
+                "kk": "让步 — жол беру; 谢绝 — сыпайы бас тарту; 提示 — ишара, еске салу; 审查 — тексеріп қарау.",
+                "en": "让步 — to give way, concession; 谢绝 — to decline politely; 提示 — hint, to prompt; 审查 — to examine, to review."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "让步",
+                    "kk": "让步",
+                    "en": "让步"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "谢绝",
+                    "kk": "谢绝",
+                    "en": "谢绝"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "提示",
+                    "kk": "提示",
+                    "en": "提示"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "审查",
+                    "kk": "审查",
+                    "en": "审查"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вежливо отказаться",
+                    "kk": "сыпайы бас тарту",
+                    "en": "to decline politely"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "подсказка, подсказать",
+                    "kk": "ишара, еске салу",
+                    "en": "hint, to prompt"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "проверять, рассматривать",
+                    "kk": "тексеріп қарау",
+                    "en": "to examine, to review"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "уступить",
+                    "kk": "жол беру",
+                    "en": "to give way, concession"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "opinion2-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Принять чей-то совет»:",
+                "kk": "«Кеңесті қабылдау»:",
+                "en": "“To take someone’s advice”:"
+              },
+              "explanation": {
+                "ru": "采纳 — принять.",
+                "kk": "采纳 — қабылдау.",
+                "en": "采纳: to adopt."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "谢绝建议",
+                    "kk": "谢绝建议",
+                    "en": "谢绝建议"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "采纳建议",
+                    "kk": "采纳建议",
+                    "en": "采纳建议"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "告诫建议",
+                    "kk": "告诫建议",
+                    "en": "告诫建议"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "document-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Без разрешения не входить».",
+                "kk": "«Рұқсатсыз кіруге болмайды» сөйлемін құрастырыңыз.",
+                "en": "Build “No entry without permission”."
+              },
+              "explanation": {
+                "ru": "未经…不得… — офиц. запрет.",
+                "kk": "未经…不得… — ресми тыйым.",
+                "en": "未经…不得…: a formal ban."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "进入",
+                    "kk": "进入",
+                    "en": "进入"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不得",
+                    "kk": "不得",
+                    "en": "不得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "许可",
+                    "kk": "许可",
+                    "en": "许可"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "未经",
+                    "kk": "未经",
+                    "en": "未经"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "document-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это новейшая версия»: 这是最新的___。",
+                "kk": "«Бұл — ең жаңа нұсқа»: 这是最新的___。",
+                "en": "“This is the latest version”: 这是最新的___。"
+              },
+              "explanation": {
+                "ru": "版本 — версия.",
+                "kk": "版本 — нұсқа.",
+                "en": "版本: version."
+              },
+              "kind": "gap",
+              "accepted": [
+                "版本"
+              ]
+            },
+            {
+              "id": "law-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 服务太差了，我要投诉！ Что собирается сделать A?",
+                "kk": "A: 服务太差了，我要投诉！ A не істемек?",
+                "en": "A: 服务太差了，我要投诉！ What will A do?"
+              },
+              "explanation": {
+                "ru": "投诉 — жаловаться.",
+                "kk": "投诉 — шағымдану.",
+                "en": "投诉: to complain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Пожаловаться",
+                    "kk": "Шағымдану",
+                    "en": "Complain"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Поблагодарить",
+                    "kk": "Рақмет айту",
+                    "en": "Say thanks"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Устроиться на работу",
+                    "kk": "Жұмысқа тұру",
+                    "en": "Apply for a job"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "law-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «коррупция, казнокрадство».",
+                "kk": "Иероглифпен жазыңыз: «жемқорлық».",
+                "en": "Write in Chinese characters: “to embezzle, corruption”."
+              },
+              "explanation": {
+                "ru": "贪污 (tānwū) — коррупция, казнокрадство.",
+                "kk": "贪污 (tānwū) — жемқорлық.",
+                "en": "贪污 (tānwū) — to embezzle, corruption."
+              },
+              "kind": "input",
+              "accepted": [
+                "贪污"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
