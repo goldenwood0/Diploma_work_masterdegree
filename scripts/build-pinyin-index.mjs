@@ -3,7 +3,7 @@
 // Run: node scripts/build-pinyin-index.mjs
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
-const sources = ['docs/hsk1-audit/proposed-content.json', ...['hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5'].flatMap(level => readdirSync(`docs/${level}-content`)
+const sources = ['docs/hsk1-audit/proposed-content.json', ...['hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5', 'hsk6'].flatMap(level => readdirSync(`docs/${level}-content`)
   .filter(name => /^module\d+\.json$/.test(name)).sort().map(name => `docs/${level}-content/${name}`))];
 const onlyHanzi = /^\p{Script=Han}+$/u;
 export const pinyinKey = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ü/g, 'u').replace(/v/g, 'u').replace(/[^a-z]/g, '');
