@@ -1,10 +1,12 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
   const { t, explanationLanguage } = useLanguage()
+  const course = useCourse()
   const ref = useRef<HTMLAudioElement>(null)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
@@ -83,7 +85,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
       </div>
       {transcript && (
         <div>
-          <p lang="zh-CN" className="text-4xl sc-text">
+          <p lang={course.lang} className="text-4xl sc-text">
             {content.hanzi}
           </p>
           <p className="text-lg mt-2">{content.pinyin}</p>

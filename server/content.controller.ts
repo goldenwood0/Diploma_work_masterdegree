@@ -13,7 +13,7 @@ export class ContentController {
   constructor(private db: Database) {}
   @Get('units') @RequirePermission('content:edit')
   async units() {
-    return { units: await this.db.courseUnit.findMany({ orderBy: [{ levelId: 'asc' }, { position: 'asc' }], select: { id: true, title: true, level: { select: { number: true, curriculum: { select: { title: true } } } } } }) };
+    return { units: await this.db.courseUnit.findMany({ orderBy: [{ levelId: 'asc' }, { position: 'asc' }], select: { id: true, title: true, level: { select: { number: true, curriculum: { select: { title: true, language: true } } } } } }) };
   }
   @Post('lessons') @RequirePermission('content:edit')
   async create(@Body() body: unknown, @Req() req: AuthRequest) {

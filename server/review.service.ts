@@ -1,13 +1,14 @@
 import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
+import { toCourseLanguage, type CourseLanguage } from './course-language.js';
 export const wordSchema = z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }) });
 export function isKnown(content: unknown): boolean {
   const knowledge = z.object({ knowledge: z.object({ status: z.enum(['known', 'learning']) }) }).safeParse(content);
   if (knowledge.success) return knowledge.data.knowledge.status === 'known';
   return z.object({ selfReportedKnown: z.literal(true) }).safeParse(content).success;
 }
-export async function publishedWords(db: Prisma.TransactionClient) {
-  const lessons = await db.lesson.findMany({ where: { published: true }, include: { blocks: { where: { kind: 'vocabulary' }, orderBy: { position: 'asc' } } }, orderBy: { id: 'asc' } });
+export async function publishedWords(db: Prisma.TransactionClient, language: CourseLanguage) {
+  const lessons = await db.lesson.findMany({ where: { published: true, unit: { level: { curriculum: { language } } } }, include: { blocks: { where: { kind: 'vocabulary' }, orderBy: { position: 'asc' } } }, orderBy: { id: 'asc' } });
   const words = new Map<string, z.infer<typeof wordSchema>>();
   for (const lesson of lessons) for (const block of lesson.blocks) {
     const parsed = z.object({ words: z.array(wordSchema) }).safeParse(block.content);
@@ -21,14 +22,15 @@ export function schedule(interval: number, repetitions: number, rating: z.infer<
   return { interval: days, repetitions: rating === 'again' ? 0 : repetitions + 1, dueAt: new Date(now.getTime() + (days ? days * 86400000 : 600000)) };
 }
 export async function collectWords(db: Prisma.TransactionClient, userId: string) {
-  const lessons = await db.lesson.findMany({ where: { published: true, progress: { some: { userId, completedAt: { not: null } } } }, include: { blocks: { where: { kind: 'vocabulary' } }, progress: { where: { userId }, select: { revision: true } } } });
+  const lessons = await db.lesson.findMany({ where: { published: true, progress: { some: { userId, completedAt: { not: null } } } }, include: { blocks: { where: { kind: 'vocabulary' } }, progress: { where: { userId }, select: { revision: true } }, unit: { select: { level: { select: { curriculum: { select: { language: true } } } } } } } });
   for (const lesson of lessons) {
     // A completion of an older revision must not import newly published words.
     if (!lesson.progress.some(progress => progress.revision === lesson.revision)) continue;
+    const language = toCourseLanguage(lesson.unit.level.curriculum.language);
     for (const block of lesson.blocks) {
       const content = z.object({ words: z.array(wordSchema) }).safeParse(block.content);
       if (!content.success) continue;
-      for (const word of content.data.words) await db.reviewCard.upsert({ where: { userId_wordKey: { userId, wordKey: `${word.hanzi}|${word.pinyin}` } }, update: {}, create: { userId, wordKey: `${word.hanzi}|${word.pinyin}`, content: word } });
+      for (const word of content.data.words) await db.reviewCard.upsert({ where: { userId_wordKey: { userId, wordKey: `${word.hanzi}|${word.pinyin}` } }, update: {}, create: { userId, wordKey: `${word.hanzi}|${word.pinyin}`, language, content: word } });
     }
   }
 }

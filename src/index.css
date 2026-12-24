@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -81,6 +81,10 @@ body {
 
 .sc-text {
   font-family: var(--font-sc);
+}
+/* Many characters share a code point but are drawn differently in Japanese (直, 今, 语/語). */
+:lang(ja) {
+  font-family: 'Noto Sans JP', var(--font-sans);
 }
 
 /* Measured navigation height includes wrapped labels and the device safe area. */

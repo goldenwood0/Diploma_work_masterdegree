@@ -5,6 +5,7 @@ import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/le
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { CourseProvider, courses } from "../app/course"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
 import CharacterPractice from "../components/CharacterPractice"
@@ -108,6 +109,7 @@ export default function Lesson({
   }
   const block = lesson?.blocks[index]
   return (
+    <CourseProvider language={lesson?.language ?? "zh"}>
     <section className="max-w-3xl mx-auto space-y-6">
       {lesson && !error && <StudyTimeTracker source="lesson" lessonSlug={slug} />}
       <button
@@ -160,7 +162,7 @@ export default function Lesson({
                 {t(lesson.quiz?.kind === "module" ? "Пилотный модуль завершён." : "Урок завершён. Можно повторить материал.")}
               </p>
               <p>{t(lesson.quiz?.kind === "module"
-                ? "Результат сохранён. Это итог пилотного модуля, а не всего HSK 1. Следующий шаг — повторение изученных слов."
+                ? "Результат сохранён. Это итог модуля, а не всего уровня. Следующий шаг — повторение изученных слов."
                 : "Результат сохранён. Откройте каталог, чтобы перейти к следующему уроку, или повторите изученные слова.")}</p>
               <div className="flex flex-wrap gap-4">
                 <button className="min-h-11 underline" onClick={() => onNavigate("reviews")}>{t("Повторить слова")}</button>
@@ -198,7 +200,7 @@ export default function Lesson({
               <div className="grid sm:grid-cols-2 gap-4">
                 {block.content.words.map((word) => (
                   <div key={word.hanzi} className="bg-secondary rounded-xl p-5">
-                    <p lang="zh-CN" className="text-4xl sc-text">
+                    <p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
@@ -214,7 +216,7 @@ export default function Lesson({
                 </p>
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
                   <p
-                    lang="zh-CN"
+                    lang={courses[lesson.language].lang}
                     className="text-3xl sc-text whitespace-pre-line leading-relaxed"
                   >
                     {block.content.hanzi}
@@ -267,5 +269,6 @@ export default function Lesson({
         </>
       )}
     </section>
+    </CourseProvider>
   )
 }

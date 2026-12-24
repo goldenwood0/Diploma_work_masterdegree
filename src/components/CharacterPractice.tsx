@@ -1,6 +1,7 @@
 import { useRef, useState, type PointerEvent } from "react"
 import { PenLine, Undo2, Trash2 } from "lucide-react"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 import StrokeOrder from "./StrokeOrder"
 import GuidedWriting from "./GuidedWriting"
 
@@ -12,6 +13,7 @@ const limit = 100
 
 export default function CharacterPractice({ text }: { text: string }) {
   const { t } = useLanguage()
+  const course = useCourse()
   const characters = [
     ...new Set(Array.from(text).filter((char) => /\p{Script=Han}/u.test(char))),
   ]
@@ -81,7 +83,7 @@ export default function CharacterPractice({ text }: { text: string }) {
             setSelected(Number(event.target.value))
           }}
           className="block rounded-xl border border-border bg-background px-4 py-2 text-2xl sc-text"
-          lang="zh-CN"
+          lang={course.lang}
         >
           {characters.map((character, index) => (
             <option key={character} value={index}>
@@ -155,7 +157,7 @@ export default function CharacterPractice({ text }: { text: string }) {
             fontSize="260"
             className="sc-text"
             fill="#d1d5db"
-            lang="zh-CN"
+            lang={course.lang}
           >
             {characters[selected]}
           </text>

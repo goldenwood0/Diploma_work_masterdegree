@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react"
 import { getStrokes, hasStrokes, type StrokeData } from "../api/strokes"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 
 export default function StrokeOrder({ character }: { character: string }) {
   const { t } = useLanguage()
+  const course = useCourse()
   const [data, setData] = useState<StrokeData | null>(null)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -35,7 +37,7 @@ export default function StrokeOrder({ character }: { character: string }) {
   if (!data) return <p role="status">{t("Загрузка порядка черт…")}</p>
   const median = step ? data.medians[step - 1] : null
   return <section className="rounded-xl bg-secondary/50 p-3 space-y-3" aria-label={t("Порядок черт")}>
-    <h4 className="font-semibold">{t("Порядок черт")}: <span lang="zh-CN">{character}</span></h4>
+    <h4 className="font-semibold">{t("Порядок черт")}: <span lang={course.lang}>{character}</span></h4>
     <svg viewBox="0 0 1024 1024" className="w-full max-w-80 mx-auto bg-white rounded-xl border border-border" role="img" aria-label={`${t("Черта")}: ${step} / ${data.strokes.length}`}>
       <path d="M512 0V1024M0 512H1024" stroke="#d1d5db" strokeDasharray="16 16"/>
       <g transform="scale(1,-1) translate(0,-900)">

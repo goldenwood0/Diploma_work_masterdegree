@@ -17,7 +17,9 @@ const summary = z.object({
   searchText: z.string(),
   progress,
 })
+const courseLanguage = z.enum(["zh", "ja"])
 const catalogSchema = z.object({
+  language: courseLanguage,
   curricula: z.array(
     z.object({
       id: z.string(),
@@ -66,6 +68,7 @@ const block = z.discriminatedUnion("kind", [
 ])
 const lessonSchema = z.object({
   id: z.string(),
+  language: courseLanguage,
   slug: z.string(),
   title: localized,
   revision: z.number(),

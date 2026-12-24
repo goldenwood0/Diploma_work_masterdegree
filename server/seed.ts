@@ -240,9 +240,27 @@ try {
       prerequisiteId = stored.id
     }
     await seedQuizzes(tx)
+    // Japanese: levels and units only; lessons are loaded from docs/ja-content.
+    // Level 0 is kana, levels 1–5 are JLPT N5–N1 (server/course-language.ts).
+    await tx.curriculum.upsert({
+      where: { id: "jlpt" },
+      update: {},
+      create: { id: "jlpt", language: "ja", title: l("Японский язык · JLPT", "Жапон тілі · JLPT", "Japanese · JLPT") },
+    })
+    for (let number = 0; number <= 5; number++) {
+      const id = number === 0 ? "jlpt-kana" : `jlpt-n${6 - number}`
+      await tx.courseLevel.upsert({ where: { id }, update: {}, create: { id, curriculumId: "jlpt", number } })
+    }
+    const japaneseUnits = [
+      { id: "ja-hiragana", levelId: "jlpt-kana", position: 0, title: l("Хирагана", "Хирагана", "Hiragana") },
+      { id: "ja-katakana", levelId: "jlpt-kana", position: 1, title: l("Катакана", "Катакана", "Katakana") },
+      { id: "ja-n5-first", levelId: "jlpt-n5", position: 0, title: l("Первые разговоры", "Алғашқы әңгімелер", "First conversations") },
+    ]
+    for (const unit of japaneseUnits)
+      await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })
   })
   console.log(
-    "Pilot curriculum ready: HSK 1–6, four lessons and a module test. Editorial review pending.",
+    "Pilot curriculum ready: HSK 1–6 with four lessons and a module test, Japanese levels and units. Editorial review pending.",
   )
 } finally {
   await db.$disconnect()
