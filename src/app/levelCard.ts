@@ -3,15 +3,15 @@ import type { Language } from '../i18n/translate';
 import { levelLabel } from './course';
 import type { CardContent } from './levelCardImage';
 
-export const blankProfile: CardProfile = { nickname: '', avatar: 'panda', photo: null };
+export const blankProfile: CardProfile = { nickname: '', avatar: 'panda', photo: null, background: 'classic' };
 export const knownWords = (card: LevelCardData) => card.courses.reduce((sum, course) => sum + course.knownWords, 0);
 export const completedLessons = (card: LevelCardData) => card.courses.reduce((sum, course) => sum + course.completedLessons, 0);
 
-export function cardContent(card: LevelCardData, profile: CardProfile, t: (key: string) => string, language: Language): CardContent {
+export function cardContent(card: LevelCardData, profile: CardProfile, t: (key: string) => string, language: Language, unnamed = 'Ваш ник'): CardContent {
   const started = card.courses.filter(course => course.knownWords > 0 || course.completedLessons > 0);
   const courses = (started.length ? started : card.courses.slice(0, 1)).slice(0, 3);
   return {
-    profile: { ...profile, nickname: profile.nickname.trim() || t('Ваш ник') },
+    profile: { ...profile, nickname: profile.nickname.trim() || t(unnamed) },
     heading: t('Карточка уровня'),
     level: `${t('Уровень')} ${card.points.level}`,
     levelProgress: card.points.levelXp / card.points.nextLevelXp,

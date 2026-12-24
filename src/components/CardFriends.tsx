@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ApiError } from '../api/client';
-import { getCardFriends, removeCardFriend, type CardFriends as Friends, type LevelCardData } from '../api/levelCard';
+import { getCardFriends, removeCardFriend, type CardFriends as Friends, type CardProfile, type LevelCardData } from '../api/levelCard';
 import { blankProfile, knownWords } from '../app/levelCard';
-import { avatarStyle } from '../app/levelCardImage';
 import { useLanguage } from '../i18n/LanguageProvider';
+import CardAvatar from './CardAvatar';
 
 const measures = {
   points: { label: 'Очки', value: (card: LevelCardData) => card.points.xp },
@@ -12,7 +12,7 @@ const measures = {
 };
 type Measure = keyof typeof measures;
 
-export default function CardFriends() {
+export default function CardFriends({ own }: { own: CardProfile | null }) {
   const { t } = useLanguage();
   const [data, setData] = useState<Friends | null>(null);
   const [measure, setMeasure] = useState<Measure>('points');
@@ -50,16 +50,15 @@ export default function CardFriends() {
         </label>
         <ol className="divide-y divide-border">
           {rows.map(card => {
-            const profile = card.profile ?? blankProfile;
+            const profile = (card.id ? card.profile : own) ?? blankProfile;
+            const nickname = profile.nickname || t(card.id ? 'Ученик' : 'Вы');
             // Equal results share a place.
             const place = rows.findIndex(row => value(row) === value(card)) + 1;
             return <li key={card.id} className={`flex flex-wrap items-center gap-3 py-3 ${card.id ? '' : 'font-bold'}`}>
               <span className="w-6 shrink-0 text-center text-lg font-bold tabular-nums">{place}</span>
-              <span aria-hidden="true" className="flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full text-2xl" style={{ backgroundColor: avatarStyle[profile.avatar].color }}>
-                {profile.photo ? <img src={profile.photo} alt="" className="size-full object-cover" /> : avatarStyle[profile.avatar].emoji}
-              </span>
+              <CardAvatar profile={profile} className="size-11 text-2xl" />
               <span className="min-w-0 flex-1">
-                <span className="block break-words">{profile.nickname || t('Вы')}{!card.id && profile.nickname && ` (${t('вы')})`}</span>
+                <span className="block break-words">{nickname}{!card.id && profile.nickname && ` (${t('вы')})`}</span>
                 <span className="block text-sm font-normal text-muted-foreground">{t('Уровень')} {card.points.level}</span>
               </span>
               <span className="text-xl font-bold tabular-nums text-dark-green">{value(card)}</span>
@@ -68,7 +67,7 @@ export default function CardFriends() {
                     <button type="button" disabled={busy} className="min-h-11 text-danger underline disabled:opacity-50" onClick={() => void remove(card.id)}>{t('Да, убрать')}</button>
                     <button type="button" disabled={busy} className="min-h-11 underline" onClick={() => setRemoving('')}>{t('Отмена')}</button>
                   </span>
-                : <button type="button" aria-label={`${t('Убрать')}: ${profile.nickname}`} className="min-h-11 text-sm text-muted-foreground underline" onClick={() => setRemoving(card.id)}>{t('Убрать')}</button>)}
+                : <button type="button" aria-label={`${t('Убрать')}: ${nickname}`} className="min-h-11 text-sm text-muted-foreground underline" onClick={() => setRemoving(card.id)}>{t('Убрать')}</button>)}
             </li>;
           })}
         </ol>

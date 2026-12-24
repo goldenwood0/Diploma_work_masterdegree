@@ -38,12 +38,13 @@ export function checkInvite(code: string | undefined) {
 }
 export const emailTaken = () => new ConflictException('Этот email уже зарегистрирован. Войдите в аккаунт.');
 
-// One learner cannot use up the shared AI budget: a persistent daily limit of requests per account.
-export async function claimDailyTutorRequest(db: Pick<Database, 'tutorLedger'>, userId: string, now = new Date()) {
-  const limit = getConfig().ZHPATH_TUTOR_DAILY_LIMIT;
-  const prefix = `day:${now.toISOString().slice(0, 10)}:`;
-  const id = prefix + userId;
+// One learner cannot use up the shared AI budget: persistent daily limits of requests per account.
+export async function claimDaily(db: Pick<Database, 'tutorLedger'>, kind: string, userId: string, limit: number, now = new Date()) {
+  const id = `${kind}:${now.toISOString().slice(0, 10)}:${userId}`;
   await db.tutorLedger.createMany({ data: { id }, skipDuplicates: true });
   const claimed = await db.tutorLedger.updateMany({ where: { id, answers: { lt: limit } }, data: { answers: { increment: 1 } } });
-  if (claimed.count !== 1) throw new HttpException({ message: 'TUTOR_DAILY_LIMIT' }, 429);
+  return claimed.count === 1;
+}
+export async function claimDailyTutorRequest(db: Pick<Database, 'tutorLedger'>, userId: string, now = new Date()) {
+  if (!await claimDaily(db, 'day', userId, getConfig().ZHPATH_TUTOR_DAILY_LIMIT, now)) throw new HttpException({ message: 'TUTOR_DAILY_LIMIT' }, 429);
 }

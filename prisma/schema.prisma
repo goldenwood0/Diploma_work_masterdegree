@@ -47,6 +47,9 @@ model LevelCard {
   nickname  String
   avatar    String
   photo     String?
+  // Null until the photo passes the check; until then only its owner sees it.
+  photoCheckedAt DateTime?
+  background String @default("classic")
   // Set only while the owner keeps the card link on; anyone with the link sees the card.
   shareToken String? @unique
   updatedAt DateTime @updatedAt

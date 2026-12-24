@@ -1,19 +1,18 @@
-import { Download, ImagePlus, Pencil, Share2 } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
+import { Download, Pencil, Share2 } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ApiError } from '../api/client';
-import { avatars, getLevelCard, saveLevelCard, type CardProfile } from '../api/levelCard';
-import { blankProfile, cardContent } from '../app/levelCard';
-import { avatarStyle, cardFile, preparePhoto } from '../app/levelCardImage';
+import { getLevelCard, type CardProfile } from '../api/levelCard';
+import { cardContent } from '../app/levelCard';
+import { cardFile } from '../app/levelCardImage';
 import CardLink from './CardLink';
 import LevelCardCanvas from './LevelCardCanvas';
 import { useLanguage } from '../i18n/LanguageProvider';
 
-export default function LevelCard() {
+// The look (nickname, avatar, background) comes from the page and may be an unsaved draft; the results are loaded here.
+export default function LevelCard({ profile, saved, onEdit }: { profile: CardProfile; saved: boolean; onEdit: () => void }) {
   const { t, language } = useLanguage();
   const [data, setData] = useState<Awaited<ReturnType<typeof getLevelCard>> | null>(null);
-  const [draft, setDraft] = useState<CardProfile | null>(null);
   const [error, setError] = useState('');
-  const [busy, setBusy] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const canvas = useRef<HTMLCanvasElement>(null);
 
@@ -21,36 +20,13 @@ export default function LevelCard() {
     const controller = new AbortController();
     setError('');
     getLevelCard(controller.signal)
-      .then(card => {
-        if (controller.signal.aborted) return;
-        setData(card);
-        if (!card.profile) setDraft(blankProfile);
-      })
+      .then(card => { if (!controller.signal.aborted) setData(card); })
       .catch(err => { if (!controller.signal.aborted) setError(err instanceof ApiError ? err.message : 'Не удалось загрузить учебные данные.'); });
     return () => controller.abort();
   }, [attempt]);
 
-  const content = useMemo(() => data && cardContent(data, draft ?? data.profile ?? blankProfile, t, language), [data, draft, language, t]);
+  const content = useMemo(() => data && cardContent(data, profile, t, language), [data, profile, language, t]);
 
-  async function pickPhoto(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.target.files?.[0];
-    event.target.value = '';
-    if (!file) return;
-    setError('');
-    try { const photo = await preparePhoto(file); setDraft(value => value && { ...value, photo }); }
-    catch { setError('Не удалось открыть фото. Выберите файл JPG или PNG.'); }
-  }
-  async function save(event: FormEvent) {
-    event.preventDefault();
-    if (!draft || busy) return;
-    setBusy(true); setError('');
-    try {
-      const profile = await saveLevelCard({ ...draft, nickname: draft.nickname.trim() });
-      setData(value => value && { ...value, profile });
-      setDraft(null);
-    } catch (err) { setError(err instanceof ApiError ? err.message : 'Не удалось сохранить карточку.'); }
-    finally { setBusy(false); }
-  }
   async function download() {
     if (!canvas.current) return;
     setError('');
@@ -83,38 +59,15 @@ export default function LevelCard() {
       <LevelCardCanvas ref={canvas} content={content} />
       <div className="min-w-0 space-y-4">
         {error && <p role="alert" className="rounded-xl bg-danger-soft p-3 text-danger">{t(error)}</p>}
-        {draft ? <form onSubmit={event => void save(event)} className="space-y-5">
-          <label className="block font-medium">{t('Ник')}
-            <input required maxLength={24} autoComplete="off" value={draft.nickname} onChange={event => setDraft({ ...draft, nickname: event.target.value })}
-              className="mt-2 w-full rounded-xl border border-border bg-background p-3" />
-          </label>
-          <p className="text-sm text-muted-foreground">{t('На карточке видны только ник, аватар и учебные результаты. Имя и email на неё не попадают.')}</p>
-          <fieldset>
-            <legend className="font-medium">{t('Аватар')}</legend>
-            <div className="mt-2 grid grid-cols-4 gap-2">
-              {avatars.map(key => <label key={key} title={t(avatarStyle[key].label)}
-                className="flex aspect-square cursor-pointer items-center justify-center rounded-2xl border-2 border-transparent text-3xl has-checked:border-primary has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary"
-                style={{ backgroundColor: avatarStyle[key].color }}>
-                <input type="radio" name="avatar" className="sr-only" checked={!draft.photo && draft.avatar === key} aria-label={t(avatarStyle[key].label)}
-                  onChange={() => setDraft({ ...draft, avatar: key, photo: null })} />
-                <span aria-hidden="true">{avatarStyle[key].emoji}</span>
-              </label>)}
-            </div>
-          </fieldset>
-          <label className={`${secondary} w-full cursor-pointer has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-primary`}>
-            <ImagePlus size={20} aria-hidden="true" />{t(draft.photo ? 'Выбрать другое фото' : 'Загрузить своё фото')}
-            <input type="file" accept="image/*" className="sr-only" onChange={event => void pickPhoto(event)} />
-          </label>
-          <div className="flex flex-wrap gap-3">
-            <button disabled={busy} className={primary}>{t(busy ? 'Сохранение…' : 'Сохранить карточку')}</button>
-            {data.profile && <button type="button" disabled={busy} className={secondary} onClick={() => { setDraft(null); setError(''); }}>{t('Отмена')}</button>}
-          </div>
-        </form> : <>
+        {!saved ? <>
+          <p>{t('Выберите ник, аватар и фон, и карточку можно будет отправить другу.')}</p>
+          <button type="button" className={primary} onClick={onEdit}><Pencil size={20} aria-hidden="true" />{t('Создать карточку')}</button>
+        </> : <>
           <p>{t('Отправьте карточку другу и сравните, кто знает больше слов.')}</p>
           <div className="flex flex-wrap gap-3">
             {canShare && <button type="button" className={primary} onClick={() => void share()}><Share2 size={20} aria-hidden="true" />{t('Поделиться')}</button>}
             <button type="button" className={canShare ? secondary : primary} onClick={() => void download()}><Download size={20} aria-hidden="true" />{t('Скачать картинку')}</button>
-            <button type="button" className={secondary} onClick={() => setDraft(data.profile ?? blankProfile)}><Pencil size={20} aria-hidden="true" />{t('Изменить')}</button>
+            <button type="button" className={secondary} onClick={onEdit}><Pencil size={20} aria-hidden="true" />{t('Изменить')}</button>
           </div>
           <p className="text-sm text-muted-foreground">{t('Слово считается выученным, если вы отметили его как известное, прошли по нему тест или повторение отложено на 4 дня и больше.')}</p>
           <CardLink token={data.shareToken} onChange={shareToken => setData(value => value && { ...value, shareToken })} />

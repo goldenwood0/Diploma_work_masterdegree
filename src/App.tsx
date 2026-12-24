@@ -18,9 +18,12 @@ import Profile from './pages/Profile';
 import Reviews from './pages/Reviews';
 import SharedCard from './pages/SharedCard';
 import { takePendingCard } from './app/levelCard';
+import NameChange from './pages/NameChange';
 import NotFound from './pages/NotFound';
 import Auth, { isAuthScreen } from './pages/Auth';
 import useAccount from './app/useAccount';
+import useCardProfile from './app/useCardProfile';
+import CardAvatar from './components/CardAvatar';
 import ContentAdmin from './pages/ContentAdmin';
 import UsersAdmin from './pages/UsersAdmin';
 
@@ -31,6 +34,9 @@ export default function App() {
   const [reviewMistakes, setReviewMistakes] = useState(false);
   const [reviewQuestion, setReviewQuestion] = useState<string | undefined>();
   const { account, loading, error, refresh, accept } = useAccount();
+
+  const card = useCardProfile(account?.id);
+  const avatar = card.value?.profile ?? null;
 
   const mobileNav = useRef<HTMLElement>(null);
   const header = useRef<HTMLElement>(null);
@@ -65,13 +71,14 @@ export default function App() {
   if (!account && currentScreen === 'card') return <SharedCard token={lessonSlug} signedIn={false} onNavigate={setCurrentScreen} />;
   if (!account) return <Auth key="login" mode="login" onNavigate={setCurrentScreen} onSignedIn={refresh} />;
 
+  if (account.nameNeedsChange) return <NameChange onSaved={accept} onSignedOut={refresh} />;
   if (!account.settings?.onboardingCompletedAt) return <main className="max-w-2xl mx-auto px-4 py-10"><ProfileForm account={account} onboarding onSaved={user => { accept(user); setCurrentScreen('dashboard'); }} /></main>;
 
   const learningLanguage = account.settings.learningLanguage;
   return (
     <CourseProvider language={learningLanguage}>
     <div className="app-shell flex flex-col min-h-dvh bg-background relative font-sans">
-      <AppHeader ref={header} name={account.name} current={currentScreen} aiOpen={isAiTutorOpen}
+      <AppHeader ref={header} name={account.name} avatar={avatar} current={currentScreen} aiOpen={isAiTutorOpen}
         onNavigate={setCurrentScreen}
         onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
 
@@ -95,7 +102,7 @@ export default function App() {
         {currentScreen === 'catalog' && <Catalog onNavigate={setCurrentScreen} />}
         {currentScreen === 'intro' && <LanguageIntro onNavigate={setCurrentScreen} />}
         {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
-        {currentScreen === 'profile' && <Profile account={account} onSignedOut={refresh} onSaved={accept} />}
+        {currentScreen === 'profile' && <Profile account={account} card={card} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'card' && <SharedCard token={lessonSlug} signedIn onNavigate={setCurrentScreen} />}
         {currentScreen === 'reviews' && <Reviews />}
         {currentScreen === 'rules' && <Rules />}
@@ -114,7 +121,7 @@ export default function App() {
         <MobileNavButton label={t("Курсы")} icon={<LayoutPanelTop size={24} />} active={['catalog', 'lesson', 'intro'].includes(currentScreen)} onClick={() => setCurrentScreen('catalog')} />
         <MobileNavButton label={t("Повтор")} icon={<RefreshCw size={24} />} active={currentScreen === 'reviews'} onClick={() => setCurrentScreen('reviews')} />
         <MobileNavButton label={t("Словарь")} icon={<BookOpen size={24} />} active={currentScreen === 'dictionary'} onClick={() => setCurrentScreen('dictionary')} />
-        <MobileNavButton label={t("Профиль")} icon={<User size={24} />} active={currentScreen === 'profile'} onClick={() => setCurrentScreen('profile')} />
+        <MobileNavButton label={t("Профиль")} icon={avatar ? <CardAvatar profile={avatar} className="size-6 text-base" /> : <User size={24} />} active={currentScreen === 'profile'} onClick={() => setCurrentScreen('profile')} />
       </nav>
     </div>
     </CourseProvider>
