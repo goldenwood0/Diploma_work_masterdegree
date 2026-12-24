@@ -3,6 +3,7 @@ import { RefreshCw } from 'lucide-react';
 import { loadReviews, rateCard, type Card } from '../api/reviews';
 import { ApiError } from '../api/client';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { useCourse } from '../app/course';
 
 const LIMIT = 3;
 
@@ -10,6 +11,7 @@ const LIMIT = 3;
 // reviewed before (new words stay on the review page and its daily limit).
 export default function LessonWarmup() {
   const { t, explanationLanguage: lang } = useLanguage();
+  const course = useCourse();
   const [cards, setCards] = useState<Card[] | null>(null);
   const [index, setIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -51,7 +53,7 @@ export default function LessonWarmup() {
       <p role="status" className="font-semibold text-primary">{t('Разминка завершена. Переходите к уроку.')}</p>
       <button type="button" className="min-h-11 rounded-xl px-3 underline" onClick={() => setClosed(true)}>{t('Скрыть')}</button>
     </div> : <>
-      <p lang="zh-CN" className="sc-text text-4xl">{card.content.hanzi}</p>
+      <p lang={course.lang} className="sc-text text-4xl">{card.content.hanzi}</p>
       {revealed && <div><p className="text-lg text-primary">{card.content.pinyin}</p><p>{card.content.translation[lang]}</p></div>}
       {error && <p role="alert">{t(error)}</p>}
       <div className="flex flex-wrap gap-3">

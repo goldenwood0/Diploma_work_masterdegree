@@ -1,0 +1,4429 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "ja-n5-first",
+  "lessons": [
+    {
+      "slug": "ja-n5-greetings",
+      "draft": {
+        "title": {
+          "ru": "Приветствия",
+          "kk": "Сәлемдесу",
+          "en": "Greetings"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: поздороваться, поблагодарить и попрощаться. Все выражения записаны хираганой, повторите её перед уроком.",
+                "kk": "Мақсат: амандасу, алғыс айту және қоштасу. Барлық тіркестер хираганамен жазылған, сабақ алдында оны қайталаңыз.",
+                "en": "Goal: say hello, thank you and goodbye. Everything is written in hiragana, so review it first."
+              },
+              "hanzi": "こんにちは。",
+              "pinyin": "Konnichiwa.",
+              "translation": {
+                "ru": "Здравствуйте (днём).",
+                "kk": "Сәлеметсіз бе (күндіз).",
+                "en": "Hello (daytime)."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "おはようございます",
+                  "pinyin": "ohayō gozaimasu",
+                  "translation": {
+                    "ru": "доброе утро",
+                    "kk": "қайырлы таң",
+                    "en": "good morning"
+                  }
+                },
+                {
+                  "hanzi": "こんにちは",
+                  "pinyin": "konnichiwa",
+                  "translation": {
+                    "ru": "здравствуйте, добрый день",
+                    "kk": "сәлеметсіз бе, қайырлы күн",
+                    "en": "hello, good afternoon"
+                  }
+                },
+                {
+                  "hanzi": "こんばんは",
+                  "pinyin": "konbanwa",
+                  "translation": {
+                    "ru": "добрый вечер",
+                    "kk": "қайырлы кеш",
+                    "en": "good evening"
+                  }
+                },
+                {
+                  "hanzi": "おやすみなさい",
+                  "pinyin": "oyasuminasai",
+                  "translation": {
+                    "ru": "спокойной ночи",
+                    "kk": "қайырлы түн",
+                    "en": "good night"
+                  }
+                },
+                {
+                  "hanzi": "さようなら",
+                  "pinyin": "sayōnara",
+                  "translation": {
+                    "ru": "до свидания",
+                    "kk": "сау болыңыз",
+                    "en": "goodbye"
+                  }
+                },
+                {
+                  "hanzi": "ありがとうございます",
+                  "pinyin": "arigatō gozaimasu",
+                  "translation": {
+                    "ru": "спасибо",
+                    "kk": "рақмет",
+                    "en": "thank you"
+                  }
+                },
+                {
+                  "hanzi": "すみません",
+                  "pinyin": "sumimasen",
+                  "translation": {
+                    "ru": "извините; простите",
+                    "kk": "кешіріңіз",
+                    "en": "excuse me; sorry"
+                  }
+                },
+                {
+                  "hanzi": "はい",
+                  "pinyin": "hai",
+                  "translation": {
+                    "ru": "да",
+                    "kk": "иә",
+                    "en": "yes"
+                  }
+                },
+                {
+                  "hanzi": "いいえ",
+                  "pinyin": "iie",
+                  "translation": {
+                    "ru": "нет; не за что",
+                    "kk": "жоқ; оқасы жоқ",
+                    "en": "no; not at all"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Вежливость и частица は",
+                "kk": "Сыпайылық және は шылауы",
+                "en": "Politeness and は"
+              },
+              "text": {
+                "ru": "ございます делает фразу вежливой: друзьям говорят просто おはよう и ありがとう. В こんにちは и こんばんは последний знак は читается wa: когда-то это была частица темы. さようなら звучит как прощание надолго, друзьям чаще говорят じゃあね. На «спасибо» можно ответить いいえ.",
+                "kk": "ございます тіркесті сыпайы етеді: достарға жай おはよう және ありがとう дейді. こんにちは мен こんばんは соңындағы は — wa деп оқылады: бұрын ол тақырып шылауы болған. さようなら ұзаққа қоштасу сияқты естіледі, достарға көбіне じゃあね дейді. «Рақмет» дегенге いいえ деп жауап беруге болады.",
+                "en": "ございます makes a phrase polite: friends just say おはよう and ありがとう. The final は in こんにちは and こんばんは is read wa, because it used to be the topic particle. さようなら sounds like a long goodbye; friends usually say じゃあね. You can answer “thank you” with いいえ."
+              },
+              "hanzi": "ありがとうございます。",
+              "pinyin": "Arigatō gozaimasu.",
+              "translation": {
+                "ru": "Спасибо.",
+                "kk": "Рақмет.",
+                "en": "Thank you."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：おはようございます。\nB：おはようございます。\nA：ありがとうございます。\nB：いいえ。",
+              "pinyin": "A: Ohayō gozaimasu.\nB: Ohayō gozaimasu.\nA: Arigatō gozaimasu.\nB: Iie.",
+              "translation": {
+                "ru": "A: Доброе утро.\nB: Доброе утро.\nA: Спасибо.\nB: Не за что.",
+                "kk": "A: Қайырлы таң.\nB: Қайырлы таң.\nA: Рақмет.\nB: Оқасы жоқ.",
+                "en": "A: Good morning.\nB: Good morning.\nA: Thank you.\nB: Not at all."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5gr-match",
+              "topic": "greetings",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "おはようございます говорят утром, こんばんは — вечером при встрече, おやすみなさい — перед сном.",
+                "kk": "おはようございます — таңертең, こんばんは — кешке кездескенде, おやすみなさい — ұйықтар алдында айтылады.",
+                "en": "おはようございます is for the morning, こんばんは for meeting in the evening, おやすみなさい before sleep."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "おはようございます",
+                    "kk": "おはようございます",
+                    "en": "おはようございます"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "こんばんは",
+                    "kk": "こんばんは",
+                    "en": "こんばんは"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "おやすみなさい",
+                    "kk": "おやすみなさい",
+                    "en": "おやすみなさい"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "добрый вечер",
+                    "kk": "қайырлы кеш",
+                    "en": "good evening"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "спокойной ночи",
+                    "kk": "қайырлы түн",
+                    "en": "good night"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "доброе утро",
+                    "kk": "қайырлы таң",
+                    "en": "good morning"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5gr-shop",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Вы хотите обратиться к прохожему. Что скажете?",
+                "kk": "Өтіп бара жатқан адамға сөз айтқыңыз келеді. Не дейсіз?",
+                "en": "You want to stop a passer-by. What do you say?"
+              },
+              "explanation": {
+                "ru": "すみません — «извините», им и просят прощения, и обращаются к незнакомым.",
+                "kk": "すみません — «кешіріңіз», онымен кешірім сұрайды әрі бейтаныс адамға сөз бастайды.",
+                "en": "すみません means “excuse me”: it is used both to apologise and to get attention."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "sumi",
+                  "text": {
+                    "ru": "すみません",
+                    "kk": "すみません",
+                    "en": "すみません"
+                  }
+                },
+                {
+                  "id": "sayo",
+                  "text": {
+                    "ru": "さようなら",
+                    "kk": "さようなら",
+                    "en": "さようなら"
+                  }
+                },
+                {
+                  "id": "oyasu",
+                  "text": {
+                    "ru": "おやすみなさい",
+                    "kk": "おやすみなさい",
+                    "en": "おやすみなさい"
+                  }
+                }
+              ],
+              "correct": "sumi"
+            },
+            {
+              "id": "n5gr-wa",
+              "topic": "greetings",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается последний знак в こんにちは?",
+                "kk": "こんにちは сөзіндегі соңғы таңба қалай оқылады?",
+                "en": "How is the last character of こんにちは read?"
+              },
+              "explanation": {
+                "ru": "Здесь は — бывшая частица темы, поэтому читается wa.",
+                "kk": "Мұндағы は — бұрынғы тақырып шылауы, сондықтан wa деп оқылады.",
+                "en": "This は is a former topic particle, so it is read wa."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "wa",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "id": "ha",
+                  "text": {
+                    "ru": "ha",
+                    "kk": "ha",
+                    "en": "ha"
+                  }
+                },
+                {
+                  "id": "ho",
+                  "text": {
+                    "ru": "ho",
+                    "kk": "ho",
+                    "en": "ho"
+                  }
+                }
+              ],
+              "correct": "wa"
+            },
+            {
+              "id": "n5gr-thanks",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «спасибо (коротко)» (arigatō).",
+                "kk": "«рақмет (қысқаша)» сөзін хираганамен жазыңыз (arigatō).",
+                "en": "Write “thanks (short form)” (arigatō) in hiragana."
+              },
+              "explanation": {
+                "ru": "«спасибо (коротко)» — ありがとう (arigatō).",
+                "kk": "«рақмет (қысқаша)» — ありがとう (arigatō).",
+                "en": "“thanks (short form)” is ありがとう (arigatō)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ありがとう",
+                "ありがとうございます"
+              ]
+            },
+            {
+              "id": "n5gr-yes",
+              "topic": "greetings",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «да» (hai).",
+                "kk": "«иә» сөзін хираганамен жазыңыз (hai).",
+                "en": "Write “yes” (hai) in hiragana."
+              },
+              "explanation": {
+                "ru": "«да» — はい (hai).",
+                "kk": "«иә» — はい (hai).",
+                "en": "“yes” is はい (hai)."
+              },
+              "kind": "input",
+              "accepted": [
+                "はい"
+              ]
+            },
+            {
+              "id": "n5gr-gap",
+              "topic": "greetings",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «Доброе утро»: おはよう___。",
+                "kk": "«Қайырлы таң» тіркесін толықтырыңыз: おはよう___。",
+                "en": "Complete “Good morning”: おはよう___。"
+              },
+              "explanation": {
+                "ru": "ございます добавляет вежливость: おはようございます。",
+                "kk": "ございます сыпайылық қосады: おはようございます。",
+                "en": "ございます adds politeness: おはようございます。"
+              },
+              "kind": "gap",
+              "accepted": [
+                "ございます"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-introduction",
+      "draft": {
+        "title": {
+          "ru": "Кто вы?",
+          "kk": "Сіз кімсіз?",
+          "en": "Who are you?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать себя, профессию и национальность. Схема: A は B です — «A — это B».",
+                "kk": "Мақсат: өзіңізді, мамандығыңызды және ұлтыңызды айту. Үлгі: A は B です — «A — бұл B».",
+                "en": "Goal: say your name, occupation and nationality. Pattern: A は B です, “A is B”."
+              },
+              "hanzi": "私は学生です。",
+              "pinyin": "わたしは がくせいです。",
+              "translation": {
+                "ru": "Я студент.",
+                "kk": "Мен студентпін.",
+                "en": "I am a student."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "私",
+                  "pinyin": "わたし",
+                  "translation": {
+                    "ru": "я",
+                    "kk": "мен",
+                    "en": "I"
+                  },
+                  "cognate": {
+                    "hanzi": "私",
+                    "pinyin": "sī",
+                    "meaning": {
+                      "ru": "частный, личный",
+                      "kk": "жеке",
+                      "en": "private"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "名前",
+                  "pinyin": "なまえ",
+                  "translation": {
+                    "ru": "имя",
+                    "kk": "есім",
+                    "en": "name"
+                  }
+                },
+                {
+                  "hanzi": "人",
+                  "pinyin": "ひと",
+                  "translation": {
+                    "ru": "человек",
+                    "kk": "адам",
+                    "en": "person"
+                  },
+                  "cognate": {
+                    "hanzi": "人",
+                    "pinyin": "rén"
+                  }
+                },
+                {
+                  "hanzi": "学生",
+                  "pinyin": "がくせい",
+                  "translation": {
+                    "ru": "студент, учащийся",
+                    "kk": "студент, оқушы",
+                    "en": "student"
+                  },
+                  "cognate": {
+                    "hanzi": "学生",
+                    "pinyin": "xuésheng"
+                  }
+                },
+                {
+                  "hanzi": "先生",
+                  "pinyin": "せんせい",
+                  "translation": {
+                    "ru": "учитель, преподаватель",
+                    "kk": "мұғалім, оқытушы",
+                    "en": "teacher"
+                  },
+                  "cognate": {
+                    "hanzi": "先生",
+                    "pinyin": "xiānsheng",
+                    "meaning": {
+                      "ru": "господин",
+                      "kk": "мырза",
+                      "en": "Mr, sir"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "友達",
+                  "pinyin": "ともだち",
+                  "translation": {
+                    "ru": "друг",
+                    "kk": "дос",
+                    "en": "friend"
+                  }
+                },
+                {
+                  "hanzi": "日本",
+                  "pinyin": "にほん",
+                  "translation": {
+                    "ru": "Япония",
+                    "kk": "Жапония",
+                    "en": "Japan"
+                  },
+                  "cognate": {
+                    "hanzi": "日本",
+                    "pinyin": "Rìběn"
+                  }
+                },
+                {
+                  "hanzi": "中国",
+                  "pinyin": "ちゅうごく",
+                  "translation": {
+                    "ru": "Китай",
+                    "kk": "Қытай",
+                    "en": "China"
+                  },
+                  "cognate": {
+                    "hanzi": "中国",
+                    "pinyin": "Zhōngguó"
+                  }
+                },
+                {
+                  "hanzi": "はじめまして",
+                  "pinyin": "hajimemashite",
+                  "translation": {
+                    "ru": "очень приятно (при первой встрече)",
+                    "kk": "танысқаныма қуаныштымын",
+                    "en": "nice to meet you"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "は, です и か",
+                "kk": "は, です және か",
+                "en": "は, です and か"
+              },
+              "text": {
+                "ru": "は отмечает тему и читается wa. です стоит в конце и заменяет «есть, являюсь». Вопрос — та же фраза с か: 学生ですか. Отрицание: 学生じゃありません. Национальность — страна + 人, здесь 人 читается じん: 日本人 にほんじん. К чужим именам добавляют さん, к своему — никогда.",
+                "kk": "は тақырыпты белгілейді, wa деп оқылады. です сөйлем соңында тұрады. Сұрақ — сол сөйлемге か қосылады: 学生ですか. Болымсыз түрі: 学生じゃありません. Ұлт — ел атауы + 人, мұнда 人 じん деп оқылады: 日本人 にほんじん. Өзге адамның есіміне さん қосылады, өз есіміңізге — ешқашан.",
+                "en": "は marks the topic and is read wa. です closes the sentence like “is”. A question is the same sentence plus か: 学生ですか. Negative: 学生じゃありません. Nationality is country + 人, read じん here: 日本人 にほんじん. Add さん to other people’s names, never to your own."
+              },
+              "hanzi": "私は日本人じゃありません。",
+              "pinyin": "わたしは にほんじんじゃ ありません。",
+              "translation": {
+                "ru": "Я не японец (не японка).",
+                "kk": "Мен жапон емеспін.",
+                "en": "I am not Japanese."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：はじめまして。アンナです。\nB：はじめまして。田中です。\nA：田中さんは学生ですか。\nB：いいえ、先生です。",
+              "pinyin": "A：はじめまして。アンナです。\nB：はじめまして。たなかです。\nA：たなかさんは がくせいですか。\nB：いいえ、せんせいです。",
+              "translation": {
+                "ru": "A: Очень приятно. Я Анна.\nB: Очень приятно. Я Танака.\nA: Вы студент?\nB: Нет, я преподаватель.",
+                "kk": "A: Танысқаныма қуаныштымын. Мен Аннамын.\nB: Танысқаныма қуаныштымын. Мен Танакамын.\nA: Сіз студентсіз бе?\nB: Жоқ, мен оқытушымын.",
+                "en": "A: Nice to meet you. I am Anna.\nB: Nice to meet you. I am Tanaka.\nA: Are you a student?\nB: No, I am a teacher."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "学生, 日本 и 中国 пишутся и значат одно и то же в обоих языках, отличается только чтение. Но 先生 по-китайски — «господин», а по-японски — «учитель». Такие слова называют ложными друзьями, в карточках они отмечены.",
+                "kk": "学生, 日本 және 中国 екі тілде де бірдей жазылады әрі бір мағынаны білдіреді, тек оқылуы бөлек. Ал 先生 қытайша — «мырза», жапонша — «мұғалім». Мұндай сөздерді жалған достар деп атайды, олар карточкаларда белгіленген.",
+                "en": "学生, 日本 and 中国 are written the same and mean the same in both languages; only the reading differs. But 先生 is “Mr” in Chinese and “teacher” in Japanese. Such words are false friends and are marked on the cards."
+              },
+              "hanzi": "先生",
+              "pinyin": "せんせい",
+              "translation": {
+                "ru": "учитель",
+                "kk": "мұғалім",
+                "en": "teacher"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5in-match",
+              "topic": "introductions",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "学生 がくせい, 先生 せんせい, 友達 ともだち.",
+                "kk": "学生 がくせい, 先生 せんせい, 友達 ともだち.",
+                "en": "学生 がくせい, 先生 せんせい, 友達 ともだち."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "学生",
+                    "kk": "学生",
+                    "en": "学生"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "先生",
+                    "kk": "先生",
+                    "en": "先生"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "友達",
+                    "kk": "友達",
+                    "en": "友達"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "учитель",
+                    "kk": "мұғалім",
+                    "en": "teacher"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "друг",
+                    "kk": "дос",
+                    "en": "friend"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "студент",
+                    "kk": "студент",
+                    "en": "student"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5in-order",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Я студент».",
+                "kk": "«Мен студентпін» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “I am a student”."
+              },
+              "explanation": {
+                "ru": "Тема + は + кто + です.",
+                "kk": "Тақырып + は + кім + です.",
+                "en": "Topic + は + noun + です."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "です",
+                    "kk": "です",
+                    "en": "です"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "学生",
+                    "kk": "学生",
+                    "en": "学生"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "は",
+                    "kk": "は",
+                    "en": "は"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "私",
+                    "kk": "私",
+                    "en": "私"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "n5in-gap",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Сделайте вопрос «Вы учитель?»: 先生です___。",
+                "kk": "«Сіз мұғалімсіз бе?» сұрағын жасаңыз: 先生です___。",
+                "en": "Make the question “Are you a teacher?”: 先生です___。"
+              },
+              "explanation": {
+                "ru": "Частица か в конце превращает фразу в вопрос.",
+                "kk": "Соңындағы か шылауы сөйлемді сұраққа айналдырады.",
+                "en": "か at the end turns a sentence into a question."
+              },
+              "kind": "gap",
+              "accepted": [
+                "か"
+              ]
+            },
+            {
+              "id": "n5in-name",
+              "topic": "introductions",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «имя» (namae).",
+                "kk": "«есім» сөзін хираганамен жазыңыз (namae).",
+                "en": "Write “name” (namae) in hiragana."
+              },
+              "explanation": {
+                "ru": "«имя» — なまえ (namae).",
+                "kk": "«есім» — なまえ (namae).",
+                "en": "“name” is なまえ (namae)."
+              },
+              "kind": "input",
+              "accepted": [
+                "なまえ",
+                "名前"
+              ]
+            },
+            {
+              "id": "n5in-friend",
+              "topic": "introductions",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Что значит 先生?",
+                "kk": "先生 нені білдіреді?",
+                "en": "What does 先生 mean?"
+              },
+              "explanation": {
+                "ru": "В японском 先生 せんせい — учитель. «Господин» — это китайское 先生 xiānsheng.",
+                "kk": "Жапон тілінде 先生 せんせい — мұғалім. «Мырза» — қытайша 先生 xiānsheng.",
+                "en": "In Japanese 先生 せんせい is a teacher. “Mr” is the Chinese 先生 xiānsheng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "teacher",
+                  "text": {
+                    "ru": "учитель",
+                    "kk": "мұғалім",
+                    "en": "teacher"
+                  }
+                },
+                {
+                  "id": "mister",
+                  "text": {
+                    "ru": "господин",
+                    "kk": "мырза",
+                    "en": "Mr"
+                  }
+                },
+                {
+                  "id": "student",
+                  "text": {
+                    "ru": "студент",
+                    "kk": "студент",
+                    "en": "student"
+                  }
+                }
+              ],
+              "correct": "teacher"
+            },
+            {
+              "id": "n5in-nat",
+              "topic": "countries",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 日本人?",
+                "kk": "日本人 қалай оқылады?",
+                "en": "How is 日本人 read?"
+              },
+              "explanation": {
+                "ru": "После названия страны 人 читается じん.",
+                "kk": "Ел атауынан кейін 人 じん деп оқылады.",
+                "en": "After a country name 人 is read じん."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "jin",
+                  "text": {
+                    "ru": "にほんじん",
+                    "kk": "にほんじん",
+                    "en": "にほんじん"
+                  }
+                },
+                {
+                  "id": "hito",
+                  "text": {
+                    "ru": "にほんひと",
+                    "kk": "にほんひと",
+                    "en": "にほんひと"
+                  }
+                },
+                {
+                  "id": "nin",
+                  "text": {
+                    "ru": "にほんにん",
+                    "kk": "にほんにん",
+                    "en": "にほんにん"
+                  }
+                }
+              ],
+              "correct": "jin"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-things",
+      "draft": {
+        "title": {
+          "ru": "Что это?",
+          "kk": "Бұл не?",
+          "en": "What is this?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить о предмете и сказать, чей он. Указательные слова зависят от того, к кому предмет ближе.",
+                "kk": "Мақсат: зат туралы сұрау және оның кімдікі екенін айту. Сілтеу сөздері заттың кімге жақын екеніне байланысты.",
+                "en": "Goal: ask about an object and say whose it is. Pointing words depend on who the object is close to."
+              },
+              "hanzi": "これは何ですか。",
+              "pinyin": "これは なんですか。",
+              "translation": {
+                "ru": "Что это?",
+                "kk": "Бұл не?",
+                "en": "What is this?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "これ",
+                  "pinyin": "kore",
+                  "translation": {
+                    "ru": "это (у меня)",
+                    "kk": "мынау (менің қасымда)",
+                    "en": "this (near me)"
+                  }
+                },
+                {
+                  "hanzi": "それ",
+                  "pinyin": "sore",
+                  "translation": {
+                    "ru": "это, то (у вас)",
+                    "kk": "анау (сіздің қасыңызда)",
+                    "en": "that (near you)"
+                  }
+                },
+                {
+                  "hanzi": "あれ",
+                  "pinyin": "are",
+                  "translation": {
+                    "ru": "вон то (далеко от обоих)",
+                    "kk": "ана жақтағы (екеумізден алыс)",
+                    "en": "that over there"
+                  }
+                },
+                {
+                  "hanzi": "何",
+                  "pinyin": "なに",
+                  "translation": {
+                    "ru": "что",
+                    "kk": "не",
+                    "en": "what"
+                  }
+                },
+                {
+                  "hanzi": "本",
+                  "pinyin": "ほん",
+                  "translation": {
+                    "ru": "книга",
+                    "kk": "кітап",
+                    "en": "book"
+                  },
+                  "cognate": {
+                    "hanzi": "本",
+                    "pinyin": "běn",
+                    "meaning": {
+                      "ru": "счётное слово для книг",
+                      "kk": "кітап санайтын сөз",
+                      "en": "measure word for books"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "車",
+                  "pinyin": "くるま",
+                  "translation": {
+                    "ru": "машина",
+                    "kk": "көлік",
+                    "en": "car"
+                  },
+                  "cognate": {
+                    "hanzi": "车",
+                    "pinyin": "chē"
+                  }
+                },
+                {
+                  "hanzi": "電話",
+                  "pinyin": "でんわ",
+                  "translation": {
+                    "ru": "телефон",
+                    "kk": "телефон",
+                    "en": "telephone"
+                  },
+                  "cognate": {
+                    "hanzi": "电话",
+                    "pinyin": "diànhuà"
+                  }
+                },
+                {
+                  "hanzi": "手紙",
+                  "pinyin": "てがみ",
+                  "translation": {
+                    "ru": "письмо",
+                    "kk": "хат",
+                    "en": "letter"
+                  },
+                  "cognate": {
+                    "hanzi": "手纸",
+                    "pinyin": "shǒuzhǐ",
+                    "meaning": {
+                      "ru": "туалетная бумага",
+                      "kk": "дәретхана қағазы",
+                      "en": "toilet paper"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "新聞",
+                  "pinyin": "しんぶん",
+                  "translation": {
+                    "ru": "газета",
+                    "kk": "газет",
+                    "en": "newspaper"
+                  },
+                  "cognate": {
+                    "hanzi": "新闻",
+                    "pinyin": "xīnwén",
+                    "meaning": {
+                      "ru": "новости",
+                      "kk": "жаңалықтар",
+                      "en": "news"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "の — чей?",
+                "kk": "の — кімдікі?",
+                "en": "の: whose?"
+              },
+              "text": {
+                "ru": "の соединяет два существительных, главное слово стоит вторым: 私の本 — моя книга, 日本の車 — японская машина. Она работает как китайское 的. Перед です слово 何 читается なん. Если после указательного слова идёт предмет, форма меняется: この本 — эта книга, その本, あの本.",
+                "kk": "の екі зат есімді байланыстырады, негізгі сөз екінші тұрады: 私の本 — менің кітабым, 日本の車 — жапон көлігі. Ол қытайдың 的 сөзі сияқты. です алдында 何 なん деп оқылады. Сілтеу сөзінен кейін зат атауы келсе, түрі өзгереді: この本 — мына кітап, その本, あの本.",
+                "en": "の joins two nouns with the main word second: 私の本 is my book, 日本の車 a Japanese car. It works like Chinese 的. Before です, 何 is read なん. When a noun follows the pointing word, the form changes: この本 this book, その本, あの本."
+              },
+              "hanzi": "それは私の本です。",
+              "pinyin": "それは わたしの ほんです。",
+              "translation": {
+                "ru": "Это моя книга.",
+                "kk": "Бұл — менің кітабым.",
+                "en": "That is my book."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：これは何ですか。\nB：それは手紙です。\nA：あれは田中さんの車ですか。\nB：はい、そうです。",
+              "pinyin": "A：これは なんですか。\nB：それは てがみです。\nA：あれは たなかさんの くるまですか。\nB：はい、そうです。",
+              "translation": {
+                "ru": "A: Что это?\nB: Это письмо.\nA: Вон то — машина Танаки?\nB: Да, верно.",
+                "kk": "A: Бұл не?\nB: Бұл — хат.\nA: Анау — Танаканың көлігі ме?\nB: Иә, солай.",
+                "en": "A: What is this?\nB: That is a letter.\nA: Is that Tanaka’s car over there?\nB: Yes, it is."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "Японские кандзи часто сохраняют полную форму, а в Китае её упростили: 車 → 车, 電話 → 电话, 新聞 → 新闻. Осторожно: 手紙 по-японски — письмо, а по-китайски 手纸 — туалетная бумага.",
+                "kk": "Жапон кандзилері көбіне толық түрін сақтайды, ал Қытайда олар ықшамдалған: 車 → 车, 電話 → 电话, 新聞 → 新闻. Абайлаңыз: 手紙 жапонша — хат, ал қытайша 手纸 — дәретхана қағазы.",
+                "en": "Japanese kanji often keep the full form that China simplified: 車 → 车, 電話 → 电话, 新聞 → 新闻. Careful: 手紙 is a letter in Japanese, while Chinese 手纸 is toilet paper."
+              },
+              "hanzi": "手紙",
+              "pinyin": "てがみ",
+              "translation": {
+                "ru": "письмо",
+                "kk": "хат",
+                "en": "letter"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5th-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "本 ほん, 車 くるま, 新聞 しんぶん.",
+                "kk": "本 ほん, 車 くるま, 新聞 しんぶん.",
+                "en": "本 ほん, 車 くるま, 新聞 しんぶん."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "本",
+                    "kk": "本",
+                    "en": "本"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "車",
+                    "kk": "車",
+                    "en": "車"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "新聞",
+                    "kk": "新聞",
+                    "en": "新聞"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "машина",
+                    "kk": "көлік",
+                    "en": "car"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "газета",
+                    "kk": "газет",
+                    "en": "newspaper"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "книга",
+                    "kk": "кітап",
+                    "en": "book"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5th-sore",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Книга в руках у собеседника. Как вы её назовёте?",
+                "kk": "Кітап әңгімелесушінің қолында. Оны қалай атайсыз?",
+                "en": "The book is in the other person’s hands. Which word do you use?"
+              },
+              "explanation": {
+                "ru": "それ — то, что рядом с собеседником; これ — рядом со мной; あれ — далеко от обоих.",
+                "kk": "それ — әңгімелесушінің қасындағы зат; これ — менің қасымдағы; あれ — екеумізден алыс.",
+                "en": "それ is near the listener, これ near the speaker, あれ far from both."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "kore",
+                  "text": {
+                    "ru": "これ",
+                    "kk": "これ",
+                    "en": "これ"
+                  }
+                },
+                {
+                  "id": "sore",
+                  "text": {
+                    "ru": "それ",
+                    "kk": "それ",
+                    "en": "それ"
+                  }
+                },
+                {
+                  "id": "are",
+                  "text": {
+                    "ru": "あれ",
+                    "kk": "あれ",
+                    "en": "あれ"
+                  }
+                }
+              ],
+              "correct": "sore"
+            },
+            {
+              "id": "n5th-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Это моя книга».",
+                "kk": "«Бұл — менің кітабым» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “This is my book”."
+              },
+              "explanation": {
+                "ru": "Владелец + の + предмет: 私の本.",
+                "kk": "Иесі + の + зат: 私の本.",
+                "en": "Owner + の + thing: 私の本."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w5",
+                  "text": {
+                    "ru": "です",
+                    "kk": "です",
+                    "en": "です"
+                  }
+                },
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "本",
+                    "kk": "本",
+                    "en": "本"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "の",
+                    "kk": "の",
+                    "en": "の"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "私",
+                    "kk": "私",
+                    "en": "私"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "は",
+                    "kk": "は",
+                    "en": "は"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "これ",
+                    "kk": "これ",
+                    "en": "これ"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4",
+                "w5"
+              ]
+            },
+            {
+              "id": "n5th-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «японская машина»: 日本___車",
+                "kk": "«Жапон көлігі» тіркесін толықтырыңыз: 日本___車",
+                "en": "Complete “Japanese car”: 日本___車"
+              },
+              "explanation": {
+                "ru": "Два существительных соединяет の.",
+                "kk": "Екі зат есімді の байланыстырады.",
+                "en": "の joins two nouns."
+              },
+              "kind": "gap",
+              "accepted": [
+                "の"
+              ]
+            },
+            {
+              "id": "n5th-phone",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «телефон» (denwa).",
+                "kk": "«телефон» сөзін хираганамен жазыңыз (denwa).",
+                "en": "Write “telephone” (denwa) in hiragana."
+              },
+              "explanation": {
+                "ru": "«телефон» — でんわ (denwa).",
+                "kk": "«телефон» — でんわ (denwa).",
+                "en": "“telephone” is でんわ (denwa)."
+              },
+              "kind": "input",
+              "accepted": [
+                "でんわ",
+                "電話"
+              ]
+            },
+            {
+              "id": "n5th-letter",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Что значит 手紙?",
+                "kk": "手紙 нені білдіреді?",
+                "en": "What does 手紙 mean?"
+              },
+              "explanation": {
+                "ru": "手紙 てがみ — письмо. Туалетная бумага — это китайское 手纸 shǒuzhǐ.",
+                "kk": "手紙 てがみ — хат. Дәретхана қағазы — қытайша 手纸 shǒuzhǐ.",
+                "en": "手紙 てがみ is a letter. Toilet paper is the Chinese 手纸 shǒuzhǐ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "letter",
+                  "text": {
+                    "ru": "письмо",
+                    "kk": "хат",
+                    "en": "letter"
+                  }
+                },
+                {
+                  "id": "paper",
+                  "text": {
+                    "ru": "туалетная бумага",
+                    "kk": "дәретхана қағазы",
+                    "en": "toilet paper"
+                  }
+                },
+                {
+                  "id": "book",
+                  "text": {
+                    "ru": "книга",
+                    "kk": "кітап",
+                    "en": "book"
+                  }
+                }
+              ],
+              "correct": "letter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-numbers",
+      "draft": {
+        "title": {
+          "ru": "Числа и цены",
+          "kk": "Сандар және бағалар",
+          "en": "Numbers and prices"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: считать до 10 000 и спросить цену. Кандзи чисел те же, что в китайском.",
+                "kk": "Мақсат: 10 000-ға дейін санау және бағасын сұрау. Сандардың кандзилері қытай тіліндегідей.",
+                "en": "Goal: count to 10,000 and ask a price. The number kanji are the same as in Chinese."
+              },
+              "hanzi": "いくらですか。",
+              "pinyin": "Ikura desu ka.",
+              "translation": {
+                "ru": "Сколько стоит?",
+                "kk": "Қанша тұрады?",
+                "en": "How much is it?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "一",
+                  "pinyin": "いち",
+                  "translation": {
+                    "ru": "один",
+                    "kk": "бір",
+                    "en": "one"
+                  },
+                  "cognate": {
+                    "hanzi": "一",
+                    "pinyin": "yī"
+                  }
+                },
+                {
+                  "hanzi": "二",
+                  "pinyin": "に",
+                  "translation": {
+                    "ru": "два",
+                    "kk": "екі",
+                    "en": "two"
+                  },
+                  "cognate": {
+                    "hanzi": "二",
+                    "pinyin": "èr"
+                  }
+                },
+                {
+                  "hanzi": "三",
+                  "pinyin": "さん",
+                  "translation": {
+                    "ru": "три",
+                    "kk": "үш",
+                    "en": "three"
+                  },
+                  "cognate": {
+                    "hanzi": "三",
+                    "pinyin": "sān"
+                  }
+                },
+                {
+                  "hanzi": "四",
+                  "pinyin": "よん",
+                  "translation": {
+                    "ru": "четыре",
+                    "kk": "төрт",
+                    "en": "four"
+                  },
+                  "cognate": {
+                    "hanzi": "四",
+                    "pinyin": "sì"
+                  }
+                },
+                {
+                  "hanzi": "五",
+                  "pinyin": "ご",
+                  "translation": {
+                    "ru": "пять",
+                    "kk": "бес",
+                    "en": "five"
+                  },
+                  "cognate": {
+                    "hanzi": "五",
+                    "pinyin": "wǔ"
+                  }
+                },
+                {
+                  "hanzi": "六",
+                  "pinyin": "ろく",
+                  "translation": {
+                    "ru": "шесть",
+                    "kk": "алты",
+                    "en": "six"
+                  },
+                  "cognate": {
+                    "hanzi": "六",
+                    "pinyin": "liù"
+                  }
+                },
+                {
+                  "hanzi": "七",
+                  "pinyin": "なな",
+                  "translation": {
+                    "ru": "семь",
+                    "kk": "жеті",
+                    "en": "seven"
+                  },
+                  "cognate": {
+                    "hanzi": "七",
+                    "pinyin": "qī"
+                  }
+                },
+                {
+                  "hanzi": "八",
+                  "pinyin": "はち",
+                  "translation": {
+                    "ru": "восемь",
+                    "kk": "сегіз",
+                    "en": "eight"
+                  },
+                  "cognate": {
+                    "hanzi": "八",
+                    "pinyin": "bā"
+                  }
+                },
+                {
+                  "hanzi": "九",
+                  "pinyin": "きゅう",
+                  "translation": {
+                    "ru": "девять",
+                    "kk": "тоғыз",
+                    "en": "nine"
+                  },
+                  "cognate": {
+                    "hanzi": "九",
+                    "pinyin": "jiǔ"
+                  }
+                },
+                {
+                  "hanzi": "十",
+                  "pinyin": "じゅう",
+                  "translation": {
+                    "ru": "десять",
+                    "kk": "он",
+                    "en": "ten"
+                  },
+                  "cognate": {
+                    "hanzi": "十",
+                    "pinyin": "shí"
+                  }
+                },
+                {
+                  "hanzi": "百",
+                  "pinyin": "ひゃく",
+                  "translation": {
+                    "ru": "сто",
+                    "kk": "жүз",
+                    "en": "hundred"
+                  },
+                  "cognate": {
+                    "hanzi": "百",
+                    "pinyin": "bǎi"
+                  }
+                },
+                {
+                  "hanzi": "千",
+                  "pinyin": "せん",
+                  "translation": {
+                    "ru": "тысяча",
+                    "kk": "мың",
+                    "en": "thousand"
+                  },
+                  "cognate": {
+                    "hanzi": "千",
+                    "pinyin": "qiān"
+                  }
+                },
+                {
+                  "hanzi": "円",
+                  "pinyin": "えん",
+                  "translation": {
+                    "ru": "иена",
+                    "kk": "иена",
+                    "en": "yen"
+                  }
+                },
+                {
+                  "hanzi": "いくら",
+                  "pinyin": "ikura",
+                  "translation": {
+                    "ru": "сколько (стоит)",
+                    "kk": "қанша (тұрады)",
+                    "en": "how much"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Как складывать числа",
+                "kk": "Сандарды қалай құрау керек",
+                "en": "Building numbers"
+              },
+              "text": {
+                "ru": "Числа складываются как в китайском: 二十 — 20, 二十五 — 25, 三百 — 300. У 100 и 1000 нет «один»: 百, 千, но 10 000 — 一万 いちまん. Чтения меняются для удобства: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく. У 4, 7 и 9 есть вторые чтения: し, しち, く — они понадобятся для времени.",
+                "kk": "Сандар қытай тіліндегідей құралады: 二十 — 20, 二十五 — 25, 三百 — 300. 100 мен 1000 алдында «бір» айтылмайды: 百, 千, бірақ 10 000 — 一万 いちまん. Айтуға ыңғайлы болуы үшін оқылуы өзгереді: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく. 4, 7, 9 сандарының екінші оқылуы бар: し, しち, く — олар уақыт үшін қажет.",
+                "en": "Numbers are built as in Chinese: 二十 is 20, 二十五 25, 三百 300. 100 and 1000 take no “one”: 百, 千, but 10,000 is 一万 いちまん. Some readings change: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく. 4, 7 and 9 have second readings し, しち, く, needed for telling the time."
+              },
+              "hanzi": "三百五十円です。",
+              "pinyin": "さんびゃく ごじゅうえんです。",
+              "translation": {
+                "ru": "350 иен.",
+                "kk": "350 иена.",
+                "en": "It is 350 yen."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：すみません。この本はいくらですか。\nB：九百円です。\nA：それは？\nB：千二百円です。",
+              "pinyin": "A：すみません。このほんは いくらですか。\nB：きゅうひゃくえんです。\nA：それは？\nB：せん にひゃくえんです。",
+              "translation": {
+                "ru": "A: Извините, сколько стоит эта книга?\nB: 900 иен.\nA: А та?\nB: 1200 иен.",
+                "kk": "A: Кешіріңіз, мына кітап қанша тұрады?\nB: 900 иена.\nA: Ал анау?\nB: 1200 иена.",
+                "en": "A: Excuse me, how much is this book?\nB: 900 yen.\nA: And that one?\nB: 1,200 yen."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5nu-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте числа и чтение.",
+                "kk": "Сандар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the numbers and readings."
+              },
+              "explanation": {
+                "ru": "3 さん, 6 ろく, 8 はち, 9 きゅう.",
+                "kk": "3 さん, 6 ろく, 8 はち, 9 きゅう.",
+                "en": "3 さん, 6 ろく, 8 はち, 9 きゅう."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "三",
+                    "kk": "三",
+                    "en": "三"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "六",
+                    "kk": "六",
+                    "en": "六"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "八",
+                    "kk": "八",
+                    "en": "八"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "九",
+                    "kk": "九",
+                    "en": "九"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ろく",
+                    "kk": "ろく",
+                    "en": "ろく"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "はち",
+                    "kk": "はち",
+                    "en": "はち"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "きゅう",
+                    "kk": "きゅう",
+                    "en": "きゅう"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "さん",
+                    "kk": "さん",
+                    "en": "さん"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "n5nu-25",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какое число: にじゅうご?",
+                "kk": "にじゅうご — қай сан?",
+                "en": "Which number is にじゅうご?"
+              },
+              "explanation": {
+                "ru": "に (2) + じゅう (10) + ご (5) = 25.",
+                "kk": "に (2) + じゅう (10) + ご (5) = 25.",
+                "en": "に (2) + じゅう (10) + ご (5) = 25."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "25",
+                  "text": {
+                    "ru": "25",
+                    "kk": "25",
+                    "en": "25"
+                  }
+                },
+                {
+                  "id": "52",
+                  "text": {
+                    "ru": "52",
+                    "kk": "52",
+                    "en": "52"
+                  }
+                },
+                {
+                  "id": "205",
+                  "text": {
+                    "ru": "205",
+                    "kk": "205",
+                    "en": "205"
+                  }
+                }
+              ],
+              "correct": "25"
+            },
+            {
+              "id": "n5nu-300",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 三百?",
+                "kk": "三百 қалай оқылады?",
+                "en": "How is 三百 read?"
+              },
+              "explanation": {
+                "ru": "После さん звук становится звонким: さんびゃく.",
+                "kk": "さん кейін дыбыс ұяңдайды: さんびゃく.",
+                "en": "After さん the sound becomes voiced: さんびゃく."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "byaku",
+                  "text": {
+                    "ru": "さんびゃく",
+                    "kk": "さんびゃく",
+                    "en": "さんびゃく"
+                  }
+                },
+                {
+                  "id": "hyaku",
+                  "text": {
+                    "ru": "さんひゃく",
+                    "kk": "さんひゃく",
+                    "en": "さんひゃく"
+                  }
+                },
+                {
+                  "id": "pyaku",
+                  "text": {
+                    "ru": "さんぴゃく",
+                    "kk": "さんぴゃく",
+                    "en": "さんぴゃく"
+                  }
+                }
+              ],
+              "correct": "byaku"
+            },
+            {
+              "id": "n5nu-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Сколько стоит эта книга?».",
+                "kk": "«Мына кітап қанша тұрады?» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “How much is this book?”."
+              },
+              "explanation": {
+                "ru": "Предмет + は + いくらですか.",
+                "kk": "Зат + は + いくらですか.",
+                "en": "Thing + は + いくらですか."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w5",
+                  "text": {
+                    "ru": "か",
+                    "kk": "か",
+                    "en": "か"
+                  }
+                },
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "です",
+                    "kk": "です",
+                    "en": "です"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "いくら",
+                    "kk": "いくら",
+                    "en": "いくら"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "は",
+                    "kk": "は",
+                    "en": "は"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "本",
+                    "kk": "本",
+                    "en": "本"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "この",
+                    "kk": "この",
+                    "en": "この"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4",
+                "w5"
+              ]
+            },
+            {
+              "id": "n5nu-ten",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «десять» (jū).",
+                "kk": "«он» сөзін хираганамен жазыңыз (jū).",
+                "en": "Write “ten” (jū) in hiragana."
+              },
+              "explanation": {
+                "ru": "«десять» — じゅう (jū).",
+                "kk": "«он» — じゅう (jū).",
+                "en": "“ten” is じゅう (jū)."
+              },
+              "kind": "input",
+              "accepted": [
+                "じゅう",
+                "十"
+              ]
+            },
+            {
+              "id": "n5nu-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «500 иен»: 五百___",
+                "kk": "«500 иена» тіркесін толықтырыңыз: 五百___",
+                "en": "Complete “500 yen”: 五百___"
+              },
+              "explanation": {
+                "ru": "円 えん — иена.",
+                "kk": "円 えん — иена.",
+                "en": "円 えん is yen."
+              },
+              "kind": "gap",
+              "accepted": [
+                "円",
+                "えん"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-time",
+      "draft": {
+        "title": {
+          "ru": "Время и дни",
+          "kk": "Уақыт және күндер",
+          "en": "Time and days"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать время и сказать «сегодня», «завтра», «вчера».",
+                "kk": "Мақсат: уақытты айту және «бүгін», «ертең», «кеше» деп айту.",
+                "en": "Goal: tell the time and say today, tomorrow and yesterday."
+              },
+              "hanzi": "今、何時ですか。",
+              "pinyin": "いま、なんじですか。",
+              "translation": {
+                "ru": "Который сейчас час?",
+                "kk": "Қазір сағат неше?",
+                "en": "What time is it now?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "今",
+                  "pinyin": "いま",
+                  "translation": {
+                    "ru": "сейчас",
+                    "kk": "қазір",
+                    "en": "now"
+                  },
+                  "cognate": {
+                    "hanzi": "今",
+                    "pinyin": "jīn"
+                  }
+                },
+                {
+                  "hanzi": "何時",
+                  "pinyin": "なんじ",
+                  "translation": {
+                    "ru": "который час",
+                    "kk": "сағат неше",
+                    "en": "what time"
+                  }
+                },
+                {
+                  "hanzi": "時",
+                  "pinyin": "じ",
+                  "translation": {
+                    "ru": "час (на часах)",
+                    "kk": "сағат (уақыт)",
+                    "en": "o’clock"
+                  },
+                  "cognate": {
+                    "hanzi": "时",
+                    "pinyin": "shí"
+                  }
+                },
+                {
+                  "hanzi": "分",
+                  "pinyin": "ふん",
+                  "translation": {
+                    "ru": "минута",
+                    "kk": "минут",
+                    "en": "minute"
+                  },
+                  "cognate": {
+                    "hanzi": "分",
+                    "pinyin": "fēn"
+                  }
+                },
+                {
+                  "hanzi": "半",
+                  "pinyin": "はん",
+                  "translation": {
+                    "ru": "половина",
+                    "kk": "жарты",
+                    "en": "half"
+                  },
+                  "cognate": {
+                    "hanzi": "半",
+                    "pinyin": "bàn"
+                  }
+                },
+                {
+                  "hanzi": "今日",
+                  "pinyin": "きょう",
+                  "translation": {
+                    "ru": "сегодня",
+                    "kk": "бүгін",
+                    "en": "today"
+                  },
+                  "cognate": {
+                    "hanzi": "今日",
+                    "pinyin": "jīnrì"
+                  }
+                },
+                {
+                  "hanzi": "明日",
+                  "pinyin": "あした",
+                  "translation": {
+                    "ru": "завтра",
+                    "kk": "ертең",
+                    "en": "tomorrow"
+                  },
+                  "cognate": {
+                    "hanzi": "明日",
+                    "pinyin": "míngrì"
+                  }
+                },
+                {
+                  "hanzi": "昨日",
+                  "pinyin": "きのう",
+                  "translation": {
+                    "ru": "вчера",
+                    "kk": "кеше",
+                    "en": "yesterday"
+                  },
+                  "cognate": {
+                    "hanzi": "昨日",
+                    "pinyin": "zuórì"
+                  }
+                },
+                {
+                  "hanzi": "月曜日",
+                  "pinyin": "げつようび",
+                  "translation": {
+                    "ru": "понедельник",
+                    "kk": "дүйсенбі",
+                    "en": "Monday"
+                  }
+                },
+                {
+                  "hanzi": "日曜日",
+                  "pinyin": "にちようび",
+                  "translation": {
+                    "ru": "воскресенье",
+                    "kk": "жексенбі",
+                    "en": "Sunday"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Часы и дни недели",
+                "kk": "Сағат және апта күндері",
+                "en": "Hours and days of the week"
+              },
+              "text": {
+                "ru": "Время — число + 時: 三時 さんじ. Запомните три исключения: 四時 よじ, 七時 しちじ, 九時 くじ. Половина часа — 半: 六時半 ろくじはん. Дни недели названы по светилам и стихиям: 月 луна, 火 огонь, 水 вода, 木 дерево, 金 металл, 土 земля, 日 солнце + 曜日 ようび.",
+                "kk": "Уақыт — сан + 時: 三時 さんじ. Үш ерекшелікті есте сақтаңыз: 四時 よじ, 七時 しちじ, 九時 くじ. Жарты сағат — 半: 六時半 ろくじはん. Апта күндері аспан денелері мен табиғат күштерінің атымен аталған: 月 ай, 火 от, 水 су, 木 ағаш, 金 металл, 土 жер, 日 күн + 曜日 ようび.",
+                "en": "Time is number + 時: 三時 さんじ. Learn three exceptions: 四時 よじ, 七時 しちじ, 九時 くじ. Half past is 半: 六時半 ろくじはん. Weekdays are named after heavenly bodies and elements: 月 moon, 火 fire, 水 water, 木 wood, 金 metal, 土 earth, 日 sun + 曜日 ようび."
+              },
+              "hanzi": "今、七時半です。",
+              "pinyin": "いま、しちじはんです。",
+              "translation": {
+                "ru": "Сейчас половина восьмого (7:30).",
+                "kk": "Қазір сағат жеті жарым (7:30).",
+                "en": "It is half past seven."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今、何時ですか。\nB：四時半です。\nA：明日は日曜日ですか。\nB：いいえ、月曜日です。",
+              "pinyin": "A：いま、なんじですか。\nB：よじはんです。\nA：あしたは にちようびですか。\nB：いいえ、げつようびです。",
+              "translation": {
+                "ru": "A: Который час?\nB: Половина пятого.\nA: Завтра воскресенье?\nB: Нет, понедельник.",
+                "kk": "A: Сағат неше?\nB: Төрт жарым.\nA: Ертең жексенбі ме?\nB: Жоқ, дүйсенбі.",
+                "en": "A: What time is it?\nB: Half past four.\nA: Is tomorrow Sunday?\nB: No, it is Monday."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "今日, 明日 и 昨日 есть и в китайском, но это книжный стиль: в разговоре говорят 今天, 明天, 昨天. В японском же это обычные слова с особым чтением: 今日 читают целиком きょう, а не по одному знаку.",
+                "kk": "今日, 明日, 昨日 қытай тілінде де бар, бірақ бұл — кітаби стиль: сөйлеуде 今天, 明天, 昨天 дейді. Ал жапон тілінде бұлар — ерекше оқылатын кәдімгі сөздер: 今日 тұтас きょう деп оқылады.",
+                "en": "今日, 明日 and 昨日 exist in Chinese too, but they are literary: people say 今天, 明天, 昨天. In Japanese they are everyday words with a special reading: 今日 is read as a whole, きょう."
+              },
+              "hanzi": "今日",
+              "pinyin": "きょう",
+              "translation": {
+                "ru": "сегодня",
+                "kk": "бүгін",
+                "en": "today"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5ti-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "今日 きょう, 明日 あした, 昨日 きのう.",
+                "kk": "今日 きょう, 明日 あした, 昨日 きのう.",
+                "en": "今日 きょう, 明日 あした, 昨日 きのう."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "今日",
+                    "kk": "今日",
+                    "en": "今日"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "明日",
+                    "kk": "明日",
+                    "en": "明日"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "昨日",
+                    "kk": "昨日",
+                    "en": "昨日"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "завтра",
+                    "kk": "ертең",
+                    "en": "tomorrow"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вчера",
+                    "kk": "кеше",
+                    "en": "yesterday"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сегодня",
+                    "kk": "бүгін",
+                    "en": "today"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5ti-four",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 四時?",
+                "kk": "四時 қалай оқылады?",
+                "en": "How is 四時 read?"
+              },
+              "explanation": {
+                "ru": "Исключение: четыре часа — よじ.",
+                "kk": "Ерекшелік: сағат төрт — よじ.",
+                "en": "An exception: four o’clock is よじ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "yo",
+                  "text": {
+                    "ru": "よじ",
+                    "kk": "よじ",
+                    "en": "よじ"
+                  }
+                },
+                {
+                  "id": "yon",
+                  "text": {
+                    "ru": "よんじ",
+                    "kk": "よんじ",
+                    "en": "よんじ"
+                  }
+                },
+                {
+                  "id": "shi",
+                  "text": {
+                    "ru": "しじ",
+                    "kk": "しじ",
+                    "en": "しじ"
+                  }
+                }
+              ],
+              "correct": "yo"
+            },
+            {
+              "id": "n5ti-half",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сколько времени: 六時半?",
+                "kk": "六時半 — сағат неше?",
+                "en": "What time is 六時半?"
+              },
+              "explanation": {
+                "ru": "六時 — шесть часов, 半 — ещё половина: 6:30. По-русски это «половина седьмого».",
+                "kk": "六時 — сағат алты, 半 — тағы жарты: 6:30, «алты жарым».",
+                "en": "六時 is six o’clock and 半 adds half an hour: 6:30."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "630",
+                  "text": {
+                    "ru": "6:30",
+                    "kk": "6:30",
+                    "en": "6:30"
+                  }
+                },
+                {
+                  "id": "530",
+                  "text": {
+                    "ru": "5:30",
+                    "kk": "5:30",
+                    "en": "5:30"
+                  }
+                },
+                {
+                  "id": "600",
+                  "text": {
+                    "ru": "6:00",
+                    "kk": "6:00",
+                    "en": "6:00"
+                  }
+                }
+              ],
+              "correct": "630"
+            },
+            {
+              "id": "n5ti-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Который сейчас час?».",
+                "kk": "«Қазір сағат неше?» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “What time is it now?”."
+              },
+              "explanation": {
+                "ru": "今 + 何時 + ですか.",
+                "kk": "今 + 何時 + ですか.",
+                "en": "今 + 何時 + ですか."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "か",
+                    "kk": "か",
+                    "en": "か"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "です",
+                    "kk": "です",
+                    "en": "です"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "何時",
+                    "kk": "何時",
+                    "en": "何時"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "今",
+                    "kk": "今",
+                    "en": "今"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "n5ti-tomorrow",
+              "topic": "dates",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «завтра» (ashita).",
+                "kk": "«ертең» сөзін хираганамен жазыңыз (ashita).",
+                "en": "Write “tomorrow” (ashita) in hiragana."
+              },
+              "explanation": {
+                "ru": "«завтра» — あした (ashita).",
+                "kk": "«ертең» — あした (ashita).",
+                "en": "“tomorrow” is あした (ashita)."
+              },
+              "kind": "input",
+              "accepted": [
+                "あした",
+                "明日"
+              ]
+            },
+            {
+              "id": "n5ti-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «понедельник»: ___曜日",
+                "kk": "«Дүйсенбі» сөзін толықтырыңыз: ___曜日",
+                "en": "Complete “Monday”: ___曜日"
+              },
+              "explanation": {
+                "ru": "Понедельник — день луны: 月曜日 げつようび.",
+                "kk": "Дүйсенбі — ай күні: 月曜日 げつようび.",
+                "en": "Monday is the day of the moon: 月曜日 げつようび."
+              },
+              "kind": "gap",
+              "accepted": [
+                "月",
+                "げつ"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-food",
+      "draft": {
+        "title": {
+          "ru": "Еда и напитки",
+          "kk": "Тамақ және сусындар",
+          "en": "Food and drinks"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, что вы едите и пьёте. Глагол в японском всегда стоит в конце предложения.",
+                "kk": "Мақсат: не жейтініңізді және ішетініңізді айту. Жапон тілінде етістік қазақ тіліндегідей әрқашан сөйлем соңында тұрады.",
+                "en": "Goal: say what you eat and drink. The verb always comes at the end in Japanese."
+              },
+              "hanzi": "水を飲みます。",
+              "pinyin": "みずを のみます。",
+              "translation": {
+                "ru": "Я пью воду.",
+                "kk": "Мен су ішемін.",
+                "en": "I drink water."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "食べます",
+                  "pinyin": "たべます",
+                  "translation": {
+                    "ru": "есть, кушать",
+                    "kk": "жеу",
+                    "en": "to eat"
+                  }
+                },
+                {
+                  "hanzi": "飲みます",
+                  "pinyin": "のみます",
+                  "translation": {
+                    "ru": "пить",
+                    "kk": "ішу",
+                    "en": "to drink"
+                  }
+                },
+                {
+                  "hanzi": "水",
+                  "pinyin": "みず",
+                  "translation": {
+                    "ru": "вода",
+                    "kk": "су",
+                    "en": "water"
+                  },
+                  "cognate": {
+                    "hanzi": "水",
+                    "pinyin": "shuǐ"
+                  }
+                },
+                {
+                  "hanzi": "お茶",
+                  "pinyin": "おちゃ",
+                  "translation": {
+                    "ru": "чай",
+                    "kk": "шай",
+                    "en": "tea"
+                  },
+                  "cognate": {
+                    "hanzi": "茶",
+                    "pinyin": "chá"
+                  }
+                },
+                {
+                  "hanzi": "ご飯",
+                  "pinyin": "ごはん",
+                  "translation": {
+                    "ru": "рис; еда",
+                    "kk": "күріш; тамақ",
+                    "en": "rice; meal"
+                  },
+                  "cognate": {
+                    "hanzi": "饭",
+                    "pinyin": "fàn"
+                  }
+                },
+                {
+                  "hanzi": "肉",
+                  "pinyin": "にく",
+                  "translation": {
+                    "ru": "мясо",
+                    "kk": "ет",
+                    "en": "meat"
+                  },
+                  "cognate": {
+                    "hanzi": "肉",
+                    "pinyin": "ròu"
+                  }
+                },
+                {
+                  "hanzi": "魚",
+                  "pinyin": "さかな",
+                  "translation": {
+                    "ru": "рыба",
+                    "kk": "балық",
+                    "en": "fish"
+                  },
+                  "cognate": {
+                    "hanzi": "鱼",
+                    "pinyin": "yú"
+                  }
+                },
+                {
+                  "hanzi": "野菜",
+                  "pinyin": "やさい",
+                  "translation": {
+                    "ru": "овощи",
+                    "kk": "көкөніс",
+                    "en": "vegetables"
+                  },
+                  "cognate": {
+                    "hanzi": "野菜",
+                    "pinyin": "yěcài",
+                    "meaning": {
+                      "ru": "дикорастущая зелень",
+                      "kk": "жабайы көк шөп",
+                      "en": "wild greens"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "パン",
+                  "pinyin": "pan",
+                  "translation": {
+                    "ru": "хлеб",
+                    "kk": "нан",
+                    "en": "bread"
+                  }
+                },
+                {
+                  "hanzi": "毎日",
+                  "pinyin": "まいにち",
+                  "translation": {
+                    "ru": "каждый день",
+                    "kk": "күн сайын",
+                    "en": "every day"
+                  },
+                  "cognate": {
+                    "hanzi": "每日",
+                    "pinyin": "měi rì"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Частица を и глаголы на ます",
+                "kk": "を шылауы және ます етістіктері",
+                "en": "を and ます verbs"
+              },
+              "text": {
+                "ru": "を отмечает, на что направлено действие, как винительный падеж: パンを食べます. ます — вежливая форма и для настоящего, и для будущего. Отрицание — ません: 肉を食べません. Лицо не меняется, а 私は часто опускают.",
+                "kk": "を іс-әрекет неге бағытталғанын білдіреді, қазақша табыс септігі (-ды/-ді) сияқты: パンを食べます — нанды жеймін. ます — осы және келер шақтың сыпайы түрі. Болымсыз түрі — ません: 肉を食べません. Жақ өзгермейді, ал 私は көбіне айтылмайды.",
+                "en": "を marks the object of the action: パンを食べます. ます is the polite form for both present and future. The negative is ません: 肉を食べません. Verbs do not change by person, and 私は is often dropped."
+              },
+              "hanzi": "私は肉を食べません。",
+              "pinyin": "わたしは にくを たべません。",
+              "translation": {
+                "ru": "Я не ем мясо.",
+                "kk": "Мен ет жемеймін.",
+                "en": "I do not eat meat."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：毎日、何を食べますか。\nB：ご飯と魚を食べます。\nA：お茶を飲みますか。\nB：いいえ、水を飲みます。",
+              "pinyin": "A：まいにち、なにを たべますか。\nB：ごはんと さかなを たべます。\nA：おちゃを のみますか。\nB：いいえ、みずを のみます。",
+              "translation": {
+                "ru": "A: Что ты ешь каждый день?\nB: Рис и рыбу.\nA: Чай пьёшь?\nB: Нет, пью воду.",
+                "kk": "A: Күн сайын не жейсің?\nB: Күріш пен балық жеймін.\nA: Шай ішесің бе?\nB: Жоқ, су ішемін.",
+                "en": "A: What do you eat every day?\nB: Rice and fish.\nA: Do you drink tea?\nB: No, I drink water."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "В японском 飲 и 食 — обычные глаголы «пить» и «есть». В современном китайском говорят 喝 и 吃, а 饮 и 食 остались в словах вроде 饮食 «питание». К кандзи добавляется хирагана: она показывает форму глагола — 飲みます, 飲みません.",
+                "kk": "Жапон тілінде 飲 мен 食 — «ішу» және «жеу» деген кәдімгі етістіктер. Қазіргі қытай тілінде 喝 және 吃 дейді, ал 饮 мен 食 — 饮食 «тамақтану» сияқты сөздерде қалған. Кандзиге хирагана жалғанып, етістіктің түрін көрсетеді — 飲みます, 飲みません.",
+                "en": "In Japanese 飲 and 食 are the everyday verbs “drink” and “eat”. Modern Chinese says 喝 and 吃, keeping 饮 and 食 in words like 饮食 “diet”. Hiragana after the kanji shows the verb form: 飲みます, 飲みません."
+              },
+              "hanzi": "飲みます",
+              "pinyin": "のみます",
+              "translation": {
+                "ru": "пить",
+                "kk": "ішу",
+                "en": "to drink"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5fo-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "肉 にく, 魚 さかな, 野菜 やさい.",
+                "kk": "肉 にく, 魚 さかな, 野菜 やさい.",
+                "en": "肉 にく, 魚 さかな, 野菜 やさい."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "肉",
+                    "kk": "肉",
+                    "en": "肉"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "魚",
+                    "kk": "魚",
+                    "en": "魚"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "野菜",
+                    "kk": "野菜",
+                    "en": "野菜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "рыба",
+                    "kk": "балық",
+                    "en": "fish"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "овощи",
+                    "kk": "көкөніс",
+                    "en": "vegetables"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мясо",
+                    "kk": "ет",
+                    "en": "meat"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5fo-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «Я ем хлеб»: パン___食べます。",
+                "kk": "«Мен нан жеймін» сөйлемін толықтырыңыз: パン___食べます。",
+                "en": "Complete “I eat bread”: パン___食べます。"
+              },
+              "explanation": {
+                "ru": "То, что едят, отмечает を.",
+                "kk": "Жейтін затты を белгілейді.",
+                "en": "を marks what is eaten."
+              },
+              "kind": "gap",
+              "accepted": [
+                "を"
+              ]
+            },
+            {
+              "id": "n5fo-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Я пью чай каждый день».",
+                "kk": "«Мен күн сайын шай ішемін» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “I drink tea every day”."
+              },
+              "explanation": {
+                "ru": "Время + предмет + を + глагол в конце.",
+                "kk": "Уақыт + зат + を + соңында етістік.",
+                "en": "Time + object + を + the verb at the end."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "飲みます",
+                    "kk": "飲みます",
+                    "en": "飲みます"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "を",
+                    "kk": "を",
+                    "en": "を"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "お茶",
+                    "kk": "お茶",
+                    "en": "お茶"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "毎日",
+                    "kk": "毎日",
+                    "en": "毎日"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "n5fo-neg",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «не пью»?",
+                "kk": "«Ішпеймін» қалай айтылады?",
+                "en": "How do you say “I do not drink”?"
+              },
+              "explanation": {
+                "ru": "Отрицание глагола: ます → ません.",
+                "kk": "Етістіктің болымсыз түрі: ます → ません.",
+                "en": "To negate a verb, ます becomes ません."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "masen",
+                  "text": {
+                    "ru": "飲みません",
+                    "kk": "飲みません",
+                    "en": "飲みません"
+                  }
+                },
+                {
+                  "id": "masu",
+                  "text": {
+                    "ru": "飲みます",
+                    "kk": "飲みます",
+                    "en": "飲みます"
+                  }
+                },
+                {
+                  "id": "ja",
+                  "text": {
+                    "ru": "飲みじゃありません",
+                    "kk": "飲みじゃありません",
+                    "en": "飲みじゃありません"
+                  }
+                }
+              ],
+              "correct": "masen"
+            },
+            {
+              "id": "n5fo-water",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «вода» (mizu).",
+                "kk": "«су» сөзін хираганамен жазыңыз (mizu).",
+                "en": "Write “water” (mizu) in hiragana."
+              },
+              "explanation": {
+                "ru": "«вода» — みず (mizu).",
+                "kk": "«су» — みず (mizu).",
+                "en": "“water” is みず (mizu)."
+              },
+              "kind": "input",
+              "accepted": [
+                "みず",
+                "水"
+              ]
+            },
+            {
+              "id": "n5fo-meal",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «рис, еда» (gohan).",
+                "kk": "«күріш, тамақ» сөзін хираганамен жазыңыз (gohan).",
+                "en": "Write “rice, meal” (gohan) in hiragana."
+              },
+              "explanation": {
+                "ru": "«рис, еда» — ごはん (gohan).",
+                "kk": "«күріш, тамақ» — ごはん (gohan).",
+                "en": "“rice, meal” is ごはん (gohan)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ごはん",
+                "ご飯"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-places",
+      "draft": {
+        "title": {
+          "ru": "Куда вы едете?",
+          "kk": "Қайда барасыз?",
+          "en": "Where are you going?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, куда, на чём и когда вы едете.",
+                "kk": "Мақсат: қайда, немен және қашан баратыныңызды айту.",
+                "en": "Goal: say where, how and when you are going."
+              },
+              "hanzi": "学校へ行きます。",
+              "pinyin": "がっこうへ いきます。",
+              "translation": {
+                "ru": "Я иду в школу.",
+                "kk": "Мен мектепке барамын.",
+                "en": "I am going to school."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "行きます",
+                  "pinyin": "いきます",
+                  "translation": {
+                    "ru": "идти, ехать (туда)",
+                    "kk": "бару",
+                    "en": "to go"
+                  }
+                },
+                {
+                  "hanzi": "来ます",
+                  "pinyin": "きます",
+                  "translation": {
+                    "ru": "приходить, приезжать",
+                    "kk": "келу",
+                    "en": "to come"
+                  },
+                  "cognate": {
+                    "hanzi": "来",
+                    "pinyin": "lái"
+                  }
+                },
+                {
+                  "hanzi": "帰ります",
+                  "pinyin": "かえります",
+                  "translation": {
+                    "ru": "возвращаться домой",
+                    "kk": "үйге қайту",
+                    "en": "to return home"
+                  }
+                },
+                {
+                  "hanzi": "学校",
+                  "pinyin": "がっこう",
+                  "translation": {
+                    "ru": "школа",
+                    "kk": "мектеп",
+                    "en": "school"
+                  },
+                  "cognate": {
+                    "hanzi": "学校",
+                    "pinyin": "xuéxiào"
+                  }
+                },
+                {
+                  "hanzi": "駅",
+                  "pinyin": "えき",
+                  "translation": {
+                    "ru": "станция, вокзал",
+                    "kk": "станция, вокзал",
+                    "en": "station"
+                  }
+                },
+                {
+                  "hanzi": "家",
+                  "pinyin": "いえ",
+                  "translation": {
+                    "ru": "дом",
+                    "kk": "үй",
+                    "en": "house"
+                  },
+                  "cognate": {
+                    "hanzi": "家",
+                    "pinyin": "jiā"
+                  }
+                },
+                {
+                  "hanzi": "会社",
+                  "pinyin": "かいしゃ",
+                  "translation": {
+                    "ru": "компания, работа",
+                    "kk": "компания, жұмыс",
+                    "en": "company"
+                  }
+                },
+                {
+                  "hanzi": "東京",
+                  "pinyin": "とうきょう",
+                  "translation": {
+                    "ru": "Токио",
+                    "kk": "Токио",
+                    "en": "Tokyo"
+                  },
+                  "cognate": {
+                    "hanzi": "东京",
+                    "pinyin": "Dōngjīng"
+                  }
+                },
+                {
+                  "hanzi": "電車",
+                  "pinyin": "でんしゃ",
+                  "translation": {
+                    "ru": "электричка, поезд",
+                    "kk": "электр пойызы",
+                    "en": "train"
+                  },
+                  "cognate": {
+                    "hanzi": "电车",
+                    "pinyin": "diànchē",
+                    "meaning": {
+                      "ru": "трамвай, троллейбус",
+                      "kk": "трамвай, троллейбус",
+                      "en": "tram, trolleybus"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "どこ",
+                  "pinyin": "doko",
+                  "translation": {
+                    "ru": "где, куда",
+                    "kk": "қайда",
+                    "en": "where"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Частицы へ, で и に",
+                "kk": "へ, で және に шылаулары",
+                "en": "へ, で and に"
+              },
+              "text": {
+                "ru": "へ (читается e) показывает направление: 東京へ行きます. Средство — で: 電車で行きます. Точное время — に: 七時に行きます. После «сегодня», «завтра» に не нужна: 明日、行きます. «Пешком» — особое слово 歩いて, без で.",
+                "kk": "へ (e деп оқылады) бағытты білдіреді, қазақша барыс септігі сияқты: 東京へ行きます — Токиоға барамын. Көлік түрі — で: 電車で行きます. Нақты уақыт — に: 七時に行きます. «Бүгін», «ертең» сөздерінен кейін に қажет емес: 明日、行きます. «Жаяу» — で қосылмайтын ерекше сөз 歩いて.",
+                "en": "へ (read e) shows direction: 東京へ行きます. Means of transport takes で: 電車で行きます. An exact time takes に: 七時に行きます. Words like today and tomorrow take no に: 明日、行きます. “On foot” is a special word, 歩いて, without で."
+              },
+              "hanzi": "七時に電車で会社へ行きます。",
+              "pinyin": "しちじに でんしゃで かいしゃへ いきます。",
+              "translation": {
+                "ru": "В семь часов я еду на работу на электричке.",
+                "kk": "Сағат жетіде жұмысқа электр пойызымен барамын.",
+                "en": "I go to work by train at seven."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：明日、どこへ行きますか。\nB：東京へ行きます。\nA：何で行きますか。\nB：電車で行きます。",
+              "pinyin": "A：あした、どこへ いきますか。\nB：とうきょうへ いきます。\nA：なんで いきますか。\nB：でんしゃで いきます。",
+              "translation": {
+                "ru": "A: Куда ты едешь завтра?\nB: В Токио.\nA: На чём?\nB: На электричке.",
+                "kk": "A: Ертең қайда барасың?\nB: Токиоға.\nA: Немен барасың?\nB: Электр пойызымен.",
+                "en": "A: Where are you going tomorrow?\nB: To Tokyo.\nA: How are you getting there?\nB: By train."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "学校 и 東京 (东京) вы узнаете по китайскому. Но 会社 — это те же знаки, что в китайском 社会 «общество», в обратном порядке. А 電車 — поезд, хотя в китайском 电车 — трамвай или троллейбус.",
+                "kk": "学校 мен 東京 (东京) сөздерін қытай тілі арқылы танисыз. Ал 会社 — қытайша 社会 «қоғам» сөзіндегі таңбалар, тек кері ретпен. 電車 — пойыз, бірақ қытайша 电车 — трамвай немесе троллейбус.",
+                "en": "You will recognise 学校 and 東京 (东京) from Chinese. But 会社 uses the characters of Chinese 社会 “society” in reverse order, and 電車 is a train while Chinese 电车 is a tram or trolleybus."
+              },
+              "hanzi": "電車",
+              "pinyin": "でんしゃ",
+              "translation": {
+                "ru": "электричка",
+                "kk": "электр пойызы",
+                "en": "train"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5pl-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "学校 がっこう, 駅 えき, 会社 かいしゃ.",
+                "kk": "学校 がっこう, 駅 えき, 会社 かいしゃ.",
+                "en": "学校 がっこう, 駅 えき, 会社 かいしゃ."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "駅",
+                    "kk": "駅",
+                    "en": "駅"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "会社",
+                    "kk": "会社",
+                    "en": "会社"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "станция",
+                    "kk": "станция",
+                    "en": "station"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "компания",
+                    "kk": "компания",
+                    "en": "company"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "школа",
+                    "kk": "мектеп",
+                    "en": "school"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5pl-de",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «Еду на электричке»: 電車___行きます。",
+                "kk": "«Электр пойызымен барамын» сөйлемін толықтырыңыз: 電車___行きます。",
+                "en": "Complete “I go by train”: 電車___行きます。"
+              },
+              "explanation": {
+                "ru": "Средство передвижения отмечает で.",
+                "kk": "Көлік түрін で белгілейді.",
+                "en": "で marks the means of transport."
+              },
+              "kind": "gap",
+              "accepted": [
+                "で"
+              ]
+            },
+            {
+              "id": "n5pl-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Завтра я поеду в Токио».",
+                "kk": "«Ертең мен Токиоға барамын» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “Tomorrow I will go to Tokyo”."
+              },
+              "explanation": {
+                "ru": "Время + место + へ + глагол.",
+                "kk": "Уақыт + орын + へ + етістік.",
+                "en": "Time + place + へ + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "行きます",
+                    "kk": "行きます",
+                    "en": "行きます"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "へ",
+                    "kk": "へ",
+                    "en": "へ"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "東京",
+                    "kk": "東京",
+                    "en": "東京"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "明日",
+                    "kk": "明日",
+                    "en": "明日"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "n5pl-e",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается частица へ?",
+                "kk": "へ шылауы қалай оқылады?",
+                "en": "How is the particle へ read?"
+              },
+              "explanation": {
+                "ru": "В роли частицы へ читается e.",
+                "kk": "Шылау ретінде へ e деп оқылады.",
+                "en": "As a particle へ is read e."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "e",
+                  "text": {
+                    "ru": "e",
+                    "kk": "e",
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "he",
+                  "text": {
+                    "ru": "he",
+                    "kk": "he",
+                    "en": "he"
+                  }
+                },
+                {
+                  "id": "wa",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                }
+              ],
+              "correct": "e"
+            },
+            {
+              "id": "n5pl-return",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Что значит 帰ります?",
+                "kk": "帰ります нені білдіреді?",
+                "en": "What does 帰ります mean?"
+              },
+              "explanation": {
+                "ru": "帰ります かえります — возвращаться домой; 行きます — идти, 来ます — приходить.",
+                "kk": "帰ります かえります — үйге қайту; 行きます — бару, 来ます — келу.",
+                "en": "帰ります かえります is to return home; 行きます to go, 来ます to come."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "home",
+                  "text": {
+                    "ru": "возвращаться домой",
+                    "kk": "үйге қайту",
+                    "en": "to return home"
+                  }
+                },
+                {
+                  "id": "go",
+                  "text": {
+                    "ru": "идти туда",
+                    "kk": "бару",
+                    "en": "to go"
+                  }
+                },
+                {
+                  "id": "come",
+                  "text": {
+                    "ru": "приходить",
+                    "kk": "келу",
+                    "en": "to come"
+                  }
+                }
+              ],
+              "correct": "home"
+            },
+            {
+              "id": "n5pl-where",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «где, куда» (doko).",
+                "kk": "«қайда» сөзін хираганамен жазыңыз (doko).",
+                "en": "Write “where” (doko) in hiragana."
+              },
+              "explanation": {
+                "ru": "«где, куда» — どこ (doko).",
+                "kk": "«қайда» — どこ (doko).",
+                "en": "“where” is どこ (doko)."
+              },
+              "kind": "input",
+              "accepted": [
+                "どこ"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-likes",
+      "draft": {
+        "title": {
+          "ru": "Какой он? Что вы любите?",
+          "kk": "Ол қандай? Не ұнатасыз?",
+          "en": "Describing and liking"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать предмет и сказать, что вам нравится.",
+                "kk": "Мақсат: затты сипаттау және не ұнайтынын айту.",
+                "en": "Goal: describe things and say what you like."
+              },
+              "hanzi": "猫が好きです。",
+              "pinyin": "ねこが すきです。",
+              "translation": {
+                "ru": "Я люблю кошек.",
+                "kk": "Мен мысықтарды жақсы көремін.",
+                "en": "I like cats."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "好き",
+                  "pinyin": "すき",
+                  "translation": {
+                    "ru": "нравится, любимый",
+                    "kk": "ұнайды, сүйікті",
+                    "en": "liked, favourite"
+                  }
+                },
+                {
+                  "hanzi": "大きい",
+                  "pinyin": "おおきい",
+                  "translation": {
+                    "ru": "большой",
+                    "kk": "үлкен",
+                    "en": "big"
+                  },
+                  "cognate": {
+                    "hanzi": "大",
+                    "pinyin": "dà"
+                  }
+                },
+                {
+                  "hanzi": "小さい",
+                  "pinyin": "ちいさい",
+                  "translation": {
+                    "ru": "маленький",
+                    "kk": "кішкентай",
+                    "en": "small"
+                  },
+                  "cognate": {
+                    "hanzi": "小",
+                    "pinyin": "xiǎo"
+                  }
+                },
+                {
+                  "hanzi": "新しい",
+                  "pinyin": "あたらしい",
+                  "translation": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  },
+                  "cognate": {
+                    "hanzi": "新",
+                    "pinyin": "xīn"
+                  }
+                },
+                {
+                  "hanzi": "古い",
+                  "pinyin": "ふるい",
+                  "translation": {
+                    "ru": "старый (о вещах)",
+                    "kk": "ескі",
+                    "en": "old (of things)"
+                  },
+                  "cognate": {
+                    "hanzi": "古",
+                    "pinyin": "gǔ",
+                    "meaning": {
+                      "ru": "древний",
+                      "kk": "ежелгі",
+                      "en": "ancient"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "高い",
+                  "pinyin": "たかい",
+                  "translation": {
+                    "ru": "дорогой; высокий",
+                    "kk": "қымбат; биік",
+                    "en": "expensive; high"
+                  },
+                  "cognate": {
+                    "hanzi": "高",
+                    "pinyin": "gāo",
+                    "meaning": {
+                      "ru": "только «высокий», не «дорогой»",
+                      "kk": "тек «биік», «қымбат» емес",
+                      "en": "only “high”, not “expensive”"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "安い",
+                  "pinyin": "やすい",
+                  "translation": {
+                    "ru": "дешёвый",
+                    "kk": "арзан",
+                    "en": "cheap"
+                  },
+                  "cognate": {
+                    "hanzi": "安",
+                    "pinyin": "ān",
+                    "meaning": {
+                      "ru": "спокойный, безопасный",
+                      "kk": "тыныш, қауіпсіз",
+                      "en": "calm, safe"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "きれい",
+                  "pinyin": "kirei",
+                  "translation": {
+                    "ru": "красивый; чистый",
+                    "kk": "әдемі; таза",
+                    "en": "beautiful; clean"
+                  }
+                },
+                {
+                  "hanzi": "猫",
+                  "pinyin": "ねこ",
+                  "translation": {
+                    "ru": "кошка",
+                    "kk": "мысық",
+                    "en": "cat"
+                  },
+                  "cognate": {
+                    "hanzi": "猫",
+                    "pinyin": "māo"
+                  }
+                },
+                {
+                  "hanzi": "犬",
+                  "pinyin": "いぬ",
+                  "translation": {
+                    "ru": "собака",
+                    "kk": "ит",
+                    "en": "dog"
+                  },
+                  "cognate": {
+                    "hanzi": "犬",
+                    "pinyin": "quǎn"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Два вида прилагательных",
+                "kk": "Сын есімнің екі түрі",
+                "en": "Two kinds of adjectives"
+              },
+              "text": {
+                "ru": "Прилагательные на い ставят прямо перед словом: 大きい犬. Отрицание: 大きくないです. 好き и きれい — другого вида, им нужна な: 好きな本, きれいな人, отрицание じゃありません. きれい кончается на い, но это исключение. То, что нравится, отмечает が: 犬が好きです.",
+                "kk": "い-ге аяқталатын сын есімдер сөздің алдына тікелей қойылады: 大きい犬. Болымсыз түрі: 大きくないです. 好き пен きれい — басқа түрі, оларға な керек: 好きな本, きれいな人, болымсыз түрі じゃありません. きれい い-ге аяқталады, бірақ бұл — ерекшелік. Ұнайтын затты が белгілейді: 犬が好きです.",
+                "en": "い adjectives stand directly before the noun: 大きい犬. Negative: 大きくないです. 好き and きれい are the other kind and need な: 好きな本, きれいな人, with the negative じゃありません. きれい ends in い but is an exception. What you like takes が: 犬が好きです."
+              },
+              "hanzi": "この車は高くないです。",
+              "pinyin": "このくるまは たかくないです。",
+              "translation": {
+                "ru": "Эта машина недорогая.",
+                "kk": "Бұл көлік қымбат емес.",
+                "en": "This car is not expensive."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：犬が好きですか。\nB：はい、大きい犬が好きです。\nA：私は小さい猫が好きです。\nB：きれいな猫ですね。",
+              "pinyin": "A：いぬが すきですか。\nB：はい、おおきい いぬが すきです。\nA：わたしは ちいさい ねこが すきです。\nB：きれいな ねこですね。",
+              "translation": {
+                "ru": "A: Ты любишь собак?\nB: Да, люблю больших собак.\nA: А я люблю маленьких кошек.\nB: Красивая кошка!",
+                "kk": "A: Иттерді жақсы көресің бе?\nB: Иә, үлкен иттерді жақсы көремін.\nA: Мен кішкентай мысықтарды жақсы көремін.\nB: Әдемі мысық екен!",
+                "en": "A: Do you like dogs?\nB: Yes, I like big dogs.\nA: I like small cats.\nB: What a pretty cat!"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Кандзи и китайские иероглифы",
+                "kk": "Кандзи және қытай иероглифтері",
+                "en": "Kanji and Chinese characters"
+              },
+              "text": {
+                "ru": "Иероглиф подскажет смысл, но не всегда целиком. 高い — и «высокий», и «дорогой», а китайское 高 — только «высокий» («дорогой» — 贵). 安い — «дешёвый», хотя 安 в китайском — «спокойный» («дешёвый» — 便宜). 犬 в китайском — книжное слово, в речи говорят 狗.",
+                "kk": "Иероглиф мағынаны аңғартады, бірақ әрдайым толық емес. 高い — әрі «биік», әрі «қымбат», ал қытайша 高 — тек «биік» («қымбат» — 贵). 安い — «арзан», бірақ 安 қытайша — «тыныш» («арзан» — 便宜). 犬 қытай тілінде — кітаби сөз, сөйлеуде 狗 дейді.",
+                "en": "The character hints at the meaning, but not always fully. 高い is both “high” and “expensive”, while Chinese 高 is only “high” (“expensive” is 贵). 安い is “cheap”, though 安 is “calm” in Chinese (“cheap” is 便宜). 犬 is literary in Chinese; people say 狗."
+              },
+              "hanzi": "高い",
+              "pinyin": "たかい",
+              "translation": {
+                "ru": "дорогой; высокий",
+                "kk": "қымбат; биік",
+                "en": "expensive; high"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5li-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "大きい おおきい, 新しい あたらしい, 安い やすい.",
+                "kk": "大きい おおきい, 新しい あたらしい, 安い やすい.",
+                "en": "大きい おおきい, 新しい あたらしい, 安い やすい."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "大きい",
+                    "kk": "大きい",
+                    "en": "大きい"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "新しい",
+                    "kk": "新しい",
+                    "en": "新しい"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "安い",
+                    "kk": "安い",
+                    "en": "安い"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дешёвый",
+                    "kk": "арзан",
+                    "en": "cheap"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "большой",
+                    "kk": "үлкен",
+                    "en": "big"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2"
+              ]
+            },
+            {
+              "id": "n5li-ga",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «Я люблю кошек»: 猫___好きです。",
+                "kk": "«Мен мысықтарды жақсы көремін» сөйлемін толықтырыңыз: 猫___好きです。",
+                "en": "Complete “I like cats”: 猫___好きです。"
+              },
+              "explanation": {
+                "ru": "То, что нравится, отмечает が.",
+                "kk": "Ұнайтын затты が белгілейді.",
+                "en": "が marks what you like."
+              },
+              "kind": "gap",
+              "accepted": [
+                "が"
+              ]
+            },
+            {
+              "id": "n5li-na",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «красивый человек»?",
+                "kk": "«Әдемі адам» қалай айтылады?",
+                "en": "How do you say “a beautiful person”?"
+              },
+              "explanation": {
+                "ru": "きれい относится к прилагательным на な: きれいな人.",
+                "kk": "きれい — な түріндегі сын есім: きれいな人.",
+                "en": "きれい is a な adjective: きれいな人."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "na",
+                  "text": {
+                    "ru": "きれいな人",
+                    "kk": "きれいな人",
+                    "en": "きれいな人"
+                  }
+                },
+                {
+                  "id": "i",
+                  "text": {
+                    "ru": "きれい人",
+                    "kk": "きれい人",
+                    "en": "きれい人"
+                  }
+                },
+                {
+                  "id": "no",
+                  "text": {
+                    "ru": "きれいの人",
+                    "kk": "きれいの人",
+                    "en": "きれいの人"
+                  }
+                }
+              ],
+              "correct": "na"
+            },
+            {
+              "id": "n5li-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Я люблю больших собак».",
+                "kk": "«Мен үлкен иттерді жақсы көремін» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “I like big dogs”."
+              },
+              "explanation": {
+                "ru": "Прилагательное на い стоит прямо перед словом: 大きい犬.",
+                "kk": "い түріндегі сын есім сөздің алдында тікелей тұрады: 大きい犬.",
+                "en": "An い adjective goes directly before the noun: 大きい犬."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w5",
+                  "text": {
+                    "ru": "好きです",
+                    "kk": "好きです",
+                    "en": "好きです"
+                  }
+                },
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "が",
+                    "kk": "が",
+                    "en": "が"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "犬",
+                    "kk": "犬",
+                    "en": "犬"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "大きい",
+                    "kk": "大きい",
+                    "en": "大きい"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "は",
+                    "kk": "は",
+                    "en": "は"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "私",
+                    "kk": "私",
+                    "en": "私"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4",
+                "w5"
+              ]
+            },
+            {
+              "id": "n5li-yasui",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Что значит 安い?",
+                "kk": "安い нені білдіреді?",
+                "en": "What does 安い mean?"
+              },
+              "explanation": {
+                "ru": "安い やすい — дешёвый. «Спокойный» — значение китайского 安 ān.",
+                "kk": "安い やすい — арзан. «Тыныш» — қытайша 安 ān мағынасы.",
+                "en": "安い やすい is cheap. “Calm” is the meaning of Chinese 安 ān."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "cheap",
+                  "text": {
+                    "ru": "дешёвый",
+                    "kk": "арзан",
+                    "en": "cheap"
+                  }
+                },
+                {
+                  "id": "calm",
+                  "text": {
+                    "ru": "спокойный",
+                    "kk": "тыныш",
+                    "en": "calm"
+                  }
+                },
+                {
+                  "id": "old",
+                  "text": {
+                    "ru": "старый",
+                    "kk": "ескі",
+                    "en": "old"
+                  }
+                }
+              ],
+              "correct": "cheap"
+            },
+            {
+              "id": "n5li-dog",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «собака» (inu).",
+                "kk": "«ит» сөзін хираганамен жазыңыз (inu).",
+                "en": "Write “dog” (inu) in hiragana."
+              },
+              "explanation": {
+                "ru": "«собака» — いぬ (inu).",
+                "kk": "«ит» — いぬ (inu).",
+                "en": "“dog” is いぬ (inu)."
+              },
+              "kind": "input",
+              "accepted": [
+                "いぬ",
+                "犬"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-n5-module1-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: JLPT N5, модуль 1",
+          "kk": "Қорытынды тест: JLPT N5, 1-модуль",
+          "en": "Final test: JLPT N5, module 1"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Повторение модуля",
+                "kk": "Модульді қайталау",
+                "en": "Module review"
+              },
+              "text": {
+                "ru": "Вспомните частицы: は — тема, の — принадлежность, を — предмет действия, へ — направление, で — средство, に — точное время, が — то, что нравится, か — вопрос.",
+                "kk": "Шылауларды еске түсіріңіз: は — тақырып, の — тиесілік, を — іс-әрекет нысаны, へ — бағыт, で — құрал, に — нақты уақыт, が — ұнайтын зат, か — сұрақ.",
+                "en": "Recall the particles: は topic, の possession, を object, へ direction, で means, に exact time, が what you like, か question."
+              },
+              "hanzi": "私は七時に電車で学校へ行きます。",
+              "pinyin": "わたしは しちじに でんしゃで がっこうへ いきます。",
+              "translation": {
+                "ru": "В семь часов я еду в школу на электричке.",
+                "kk": "Мен сағат жетіде мектепке электр пойызымен барамын.",
+                "en": "I go to school by train at seven."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "n5t1-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "Во всех четырёх словах китайское значение другое, поэтому запомните японское.",
+                "kk": "Осы төрт сөздің қытайша мағынасы бөлек, сондықтан жапоншасын есте сақтаңыз.",
+                "en": "All four mean something else in Chinese, so remember the Japanese meaning."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "先生",
+                    "kk": "先生",
+                    "en": "先生"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "手紙",
+                    "kk": "手紙",
+                    "en": "手紙"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "電車",
+                    "kk": "電車",
+                    "en": "電車"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "野菜",
+                    "kk": "野菜",
+                    "en": "野菜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "письмо",
+                    "kk": "хат",
+                    "en": "letter"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "поезд",
+                    "kk": "пойыз",
+                    "en": "train"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "овощи",
+                    "kk": "көкөніс",
+                    "en": "vegetables"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "учитель",
+                    "kk": "мұғалім",
+                    "en": "teacher"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "n5t1-greet",
+              "topic": "greetings",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Вечером вы встретили знакомого. Что скажете?",
+                "kk": "Кешке танысыңызды кездестірдіңіз. Не дейсіз?",
+                "en": "You meet someone in the evening. What do you say?"
+              },
+              "explanation": {
+                "ru": "こんばんは — при встрече вечером, おやすみなさい — перед сном.",
+                "kk": "こんばんは — кешке кездескенде, おやすみなさい — ұйықтар алдында.",
+                "en": "こんばんは is for meeting in the evening, おやすみなさい before sleep."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "konban",
+                  "text": {
+                    "ru": "こんばんは",
+                    "kk": "こんばんは",
+                    "en": "こんばんは"
+                  }
+                },
+                {
+                  "id": "oyasumi",
+                  "text": {
+                    "ru": "おやすみなさい",
+                    "kk": "おやすみなさい",
+                    "en": "おやすみなさい"
+                  }
+                },
+                {
+                  "id": "ohayo",
+                  "text": {
+                    "ru": "おはようございます",
+                    "kk": "おはようございます",
+                    "en": "おはようございます"
+                  }
+                }
+              ],
+              "correct": "konban"
+            },
+            {
+              "id": "n5t1-order1",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Танака — преподаватель?».",
+                "kk": "«Танака — оқытушы ма?» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “Is Tanaka a teacher?”."
+              },
+              "explanation": {
+                "ru": "Тема + は + кто + です + か.",
+                "kk": "Тақырып + は + кім + です + か.",
+                "en": "Topic + は + noun + です + か."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "か",
+                    "kk": "か",
+                    "en": "か"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "です",
+                    "kk": "です",
+                    "en": "です"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "先生",
+                    "kk": "先生",
+                    "en": "先生"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "は",
+                    "kk": "は",
+                    "en": "は"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "田中さん",
+                    "kk": "田中さん",
+                    "en": "田中さん"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "n5t1-no",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «моя машина»: 私___車",
+                "kk": "«Менің көлігім» тіркесін толықтырыңыз: 私___車",
+                "en": "Complete “my car”: 私___車"
+              },
+              "explanation": {
+                "ru": "Принадлежность — の.",
+                "kk": "Тиесілік — の.",
+                "en": "Possession is の."
+              },
+              "kind": "gap",
+              "accepted": [
+                "の"
+              ]
+            },
+            {
+              "id": "n5t1-price",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сколько стоит: 六百円?",
+                "kk": "六百円 — қанша?",
+                "en": "How much is 六百円?"
+              },
+              "explanation": {
+                "ru": "六百 ろっぴゃく — 600.",
+                "kk": "六百 ろっぴゃく — 600.",
+                "en": "六百 ろっぴゃく is 600."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "600",
+                  "text": {
+                    "ru": "600",
+                    "kk": "600",
+                    "en": "600"
+                  }
+                },
+                {
+                  "id": "800",
+                  "text": {
+                    "ru": "800",
+                    "kk": "800",
+                    "en": "800"
+                  }
+                },
+                {
+                  "id": "900",
+                  "text": {
+                    "ru": "900",
+                    "kk": "900",
+                    "en": "900"
+                  }
+                }
+              ],
+              "correct": "600"
+            },
+            {
+              "id": "n5t1-nine",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 九時?",
+                "kk": "九時 қалай оқылады?",
+                "en": "How is 九時 read?"
+              },
+              "explanation": {
+                "ru": "Исключение: девять часов — くじ.",
+                "kk": "Ерекшелік: сағат тоғыз — くじ.",
+                "en": "An exception: nine o’clock is くじ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ku",
+                  "text": {
+                    "ru": "くじ",
+                    "kk": "くじ",
+                    "en": "くじ"
+                  }
+                },
+                {
+                  "id": "kyuu",
+                  "text": {
+                    "ru": "きゅうじ",
+                    "kk": "きゅうじ",
+                    "en": "きゅうじ"
+                  }
+                },
+                {
+                  "id": "kyo",
+                  "text": {
+                    "ru": "きょじ",
+                    "kk": "きょじ",
+                    "en": "きょじ"
+                  }
+                }
+              ],
+              "correct": "ku"
+            },
+            {
+              "id": "n5t1-wo",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните «Я пью воду»: 水___飲みます。",
+                "kk": "«Мен су ішемін» сөйлемін толықтырыңыз: 水___飲みます。",
+                "en": "Complete “I drink water”: 水___飲みます。"
+              },
+              "explanation": {
+                "ru": "Предмет действия отмечает を.",
+                "kk": "Іс-әрекет нысанын を белгілейді.",
+                "en": "を marks the object."
+              },
+              "kind": "gap",
+              "accepted": [
+                "を"
+              ]
+            },
+            {
+              "id": "n5t1-order2",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите предложение «Я еду в школу на электричке».",
+                "kk": "«Мен мектепке электр пойызымен барамын» сөйлемін құрастырыңыз.",
+                "en": "Build the sentence “I go to school by train”."
+              },
+              "explanation": {
+                "ru": "Средство + で + место + へ + глагол.",
+                "kk": "Көлік + で + орын + へ + етістік.",
+                "en": "Means + で + place + へ + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "行きます",
+                    "kk": "行きます",
+                    "en": "行きます"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "へ",
+                    "kk": "へ",
+                    "en": "へ"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "で",
+                    "kk": "で",
+                    "en": "で"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "電車",
+                    "kk": "電車",
+                    "en": "電車"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "n5t1-friend",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хираганой слово «друг» (tomodachi).",
+                "kk": "«дос» сөзін хираганамен жазыңыз (tomodachi).",
+                "en": "Write “friend” (tomodachi) in hiragana."
+              },
+              "explanation": {
+                "ru": "«друг» — ともだち (tomodachi).",
+                "kk": "«дос» — ともだち (tomodachi).",
+                "en": "“friend” is ともだち (tomodachi)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ともだち",
+                "友達"
+              ]
+            },
+            {
+              "id": "n5t1-neg",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «небольшой, не большой»?",
+                "kk": "«Үлкен емес» қалай айтылады?",
+                "en": "How do you say “not big”?"
+              },
+              "explanation": {
+                "ru": "У прилагательных на い: い → くないです.",
+                "kk": "い түріндегі сын есімде: い → くないです.",
+                "en": "For い adjectives, い becomes くないです."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "kunai",
+                  "text": {
+                    "ru": "大きくないです",
+                    "kk": "大きくないです",
+                    "en": "大きくないです"
+                  }
+                },
+                {
+                  "id": "ja",
+                  "text": {
+                    "ru": "大きいじゃありません",
+                    "kk": "大きいじゃありません",
+                    "en": "大きいじゃありません"
+                  }
+                },
+                {
+                  "id": "masen",
+                  "text": {
+                    "ru": "大きいません",
+                    "kk": "大きいません",
+                    "en": "大きいません"
+                  }
+                }
+              ],
+              "correct": "kunai"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 import { ChevronDown, Search, Sparkles } from 'lucide-react';
 import { forwardRef, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { useCourse } from '../app/course';
+import type { Account } from '../api/auth';
+import CourseSwitch from './CourseSwitch';
 import type { Screen } from '../app/routes';
 
 type Page = 'dashboard' | 'catalog' | 'reviews' | 'dictionary';
@@ -20,10 +23,12 @@ const AppHeader = forwardRef<HTMLElement, {
   aiOpen: boolean;
   onNavigate: (screen: Screen) => void;
   onOpenAi: () => void;
-}>(function AppHeader({ name, current, aiOpen, onNavigate, onOpenAi }, ref) {
+  onSwitched: (account: Account) => void;
+}>(function AppHeader({ name, current, aiOpen, onNavigate, onOpenAi, onSwitched }, ref) {
   const { t } = useLanguage();
+  const course = useCourse();
   const [query, setQuery] = useState('');
-  const isActive = (screen: Page) => current === screen || (screen === 'catalog' && current === 'lesson');
+  const isActive = (screen: Page) => current === screen || (screen === 'catalog' && (current === 'lesson' || current === 'intro'));
   const initials = name.trim().split(/\s+/).slice(0, 2).map(part => part[0]?.toUpperCase() ?? '').join('') || 'Z';
 
   function search(event: FormEvent) {
@@ -44,7 +49,7 @@ const AppHeader = forwardRef<HTMLElement, {
     <header ref={ref} className="app-header sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur-md">
       <div className="page-container flex h-16 items-center gap-3 tablet:h-[72px] desktop:gap-6">
         <button type="button" aria-label={`ZhPath — ${t('Главная')}`} className="flex min-h-11 shrink-0 items-center gap-2 rounded-lg" onClick={() => onNavigate('dashboard')}>
-          <span aria-hidden="true" className="sc-text flex size-9 items-center justify-center rounded-lg bg-primary text-xl font-bold text-primary-foreground">中</span>
+          <span aria-hidden="true" lang={course.lang} className="sc-text flex size-9 items-center justify-center rounded-lg bg-primary text-xl font-bold text-primary-foreground">{course.glyph}</span>
           <span className="text-xl font-bold tracking-tight text-dark-green">ZhPath</span>
         </button>
 
@@ -67,6 +72,7 @@ const AppHeader = forwardRef<HTMLElement, {
         </form>
 
         <div className="ml-auto flex shrink-0 items-center gap-2 tablet:ml-0">
+          <CourseSwitch onSwitched={onSwitched} />
           <button type="button" aria-label={t('Поиск уроков')} onClick={() => { window.location.hash = '/courses?focus=search'; }}
             className="flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary tablet:hidden">
             <Search size={24} aria-hidden="true" />

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { toCourseLanguage } from './course-language.js';
 import { isKnown, wordSchema } from './review.service.js';
 
 export const avatars = ['panda', 'dragon', 'tiger', 'fox', 'cat', 'rabbit', 'monkey', 'owl'] as const;
@@ -23,12 +24,12 @@ export const levelCardSchema = z.object({
 export const knownIntervalDays = 4;
 
 type Course = {
-  id: string; title: unknown;
+  id: string; language: string; title: unknown;
   levels: Array<{ number: number; units: Array<{ lessons: Array<{
     blocks: Array<{ content: unknown }>; progress: Array<{ completedAt: Date | null }>;
   }> }> }>;
 };
-type Card = { wordKey: string; interval: number; content: unknown };
+type Card = { language: string; wordKey: string; interval: number; content: unknown };
 
 // One row per curriculum: each language is a separate curriculum with its own words and lessons.
 // Points and the level in points stay common to all languages (GET /learning/stats).
@@ -41,11 +42,11 @@ export function courseSummary(course: Course, cards: Card[]) {
     const parsed = z.object({ words: z.array(wordSchema) }).safeParse(block.content);
     if (parsed.success) for (const word of parsed.data.words) words.add(`${word.hanzi}|${word.pinyin}`);
   }
-  const own = cards.filter(card => words.has(card.wordKey));
+  const own = cards.filter(card => card.language === course.language && words.has(card.wordKey));
   const done = (lesson: (typeof lessons)[number]) => lesson.progress.some(progress => progress.completedAt);
   const reached = levels.filter(level => level.lessons.some(done)).at(-1) ?? levels[0];
   return {
-    id: course.id, title: course.title, courseLevel: reached?.number ?? null,
+    id: course.id, language: toCourseLanguage(course.language), title: course.title, courseLevel: reached?.number ?? null,
     knownWords: own.filter(card => isKnown(card.content) || card.interval >= knownIntervalDays).length, totalWords: words.size,
     completedLessons: lessons.filter(done).length, totalLessons: lessons.length,
   };

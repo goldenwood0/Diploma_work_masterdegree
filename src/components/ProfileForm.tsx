@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { saveProfile, type Account, type ProfileInput } from '../api/auth';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { courseLanguages, courses } from '../app/course';
 import { isLanguage } from '../i18n/translate';
 import ReminderStatus from './ReminderStatus';
 
@@ -10,6 +11,7 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
   const { language, setLanguage, t } = useLanguage();
   const [form, setForm] = useState<ProfileInput>(() => ({
     name: account.name, uiLanguage: account.settings?.uiLanguage ?? language,
+    learningLanguage: account.settings?.learningLanguage ?? 'zh',
     explanationLanguage: account.settings?.explanationLanguage ?? language,
     timezone: account.settings?.onboardingCompletedAt ? account.settings.timezone : Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
     dailyGoalMinutes: account.settings?.dailyGoalMinutes ?? 20,
@@ -42,6 +44,9 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
     {saved && <p role="status" className="bg-sage rounded-xl p-3">{t('Настройки сохранены.')}</p>}
     <fieldset disabled={busy} className="space-y-5 disabled:opacity-60">
       <label className="block font-medium">{t('Имя')}<input required maxLength={80} autoComplete="name" value={form.name} onChange={e => update('name', e.target.value)} className={field} /></label>
+      <label className="block font-medium">{t('Изучаемый язык')}<select className={field} value={form.learningLanguage} onChange={e => update('learningLanguage', e.target.value as ProfileInput['learningLanguage'])}>
+        {courseLanguages.map(code => <option key={code} value={code}>{courses[code].glyph} {t(courses[code].name)}</option>)}
+      </select></label>
       <div className="grid sm:grid-cols-2 gap-5">
         <label className="block font-medium">{t('Язык интерфейса')}<select className={field} value={form.uiLanguage} onChange={e => { const value = e.target.value; if (isLanguage(value)) { update('uiLanguage', value); if (onboarding) update('explanationLanguage', value); setLanguage(value); } }}>
           <option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option>
@@ -52,16 +57,16 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
       </div>
       {!onboarding && <p className="text-sm text-muted-foreground">{t('Язык меню и язык объяснений можно выбрать независимо.')}</p>}
       <label className="block font-medium">{t('Опыт изучения')}<select className={field} value={form.experience} onChange={e => update('experience', e.target.value as ProfileInput['experience'])}>
-        <option value="beginner">{t('Начинаю с нуля')}</option><option value="some">{t('Знаю основы')}</option><option value="experienced">{t('Уже изучаю китайский')}</option>
+        <option value="beginner">{t('Начинаю с нуля')}</option><option value="some">{t('Знаю основы')}</option><option value="experienced">{t('Уже изучаю этот язык')}</option>
       </select></label>
       <label className="block font-medium">{t('Цель обучения')}<select className={field} value={form.goal} onChange={e => update('goal', e.target.value as ProfileInput['goal'])}>
-        <option value="communication">{t('Общение')}</option><option value="study">{t('Учёба')}</option><option value="work">{t('Работа')}</option><option value="exam">{t('Экзамен HSK')}</option>
+        <option value="communication">{t('Общение')}</option><option value="study">{t('Учёба')}</option><option value="work">{t('Работа')}</option><option value="exam">{t('Экзамен')} {courses[form.learningLanguage].exam}</option>
       </select></label>
       {!onboarding && <>
-      <label className="block font-medium">{t('Стартовый уровень')}<select className={field} value={form.startLevel} onChange={e => update('startLevel', Number(e.target.value))}>
+      {form.learningLanguage === 'zh' && <><label className="block font-medium">{t('Стартовый уровень')}<select className={field} value={form.startLevel} onChange={e => update('startLevel', Number(e.target.value))}>
         {[1, 2, 3, 4, 5, 6].map(level => <option key={level} value={level}>HSK {level}</option>)}
       </select></label>
-      <p className="text-sm text-muted-foreground">{t('Уровень сохранится в профиле. Доступность уроков зависит от опубликованной программы.')}</p>
+      <p className="text-sm text-muted-foreground">{t('Уровень сохранится в профиле. Доступность уроков зависит от опубликованной программы.')}</p></>}
       </>}
       <label className="block font-medium">{t('Дневная норма (мин)')}: <output>{form.dailyGoalMinutes}</output>
         <input type="range" min={5} max={60} step={5} value={form.dailyGoalMinutes} onChange={e => update('dailyGoalMinutes', Number(e.target.value))} className="mt-3 block h-11 w-full accent-primary" />

@@ -1,0 +1,2570 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "ja-katakana",
+  "lessons": [
+    {
+      "slug": "ja-katakana-1",
+      "draft": {
+        "title": {
+          "ru": "Катакана: ア, カ, サ",
+          "kk": "Катакана: ア, カ, サ",
+          "en": "Katakana: ア, カ, サ"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Катакана передаёт те же слоги, что и хирагана, но знаки угловатые. Ею пишут заимствованные слова, имена иностранцев и страны. Знаки катаканы — это части китайских иероглифов: カ — левая часть 加, поэтому か и カ похожи.",
+                "kk": "Катакана хирагана сияқты сол буындарды береді, бірақ таңбалары бұрышты. Онымен кірме сөздер, шетелдіктердің есімдері мен елдер жазылады. Катакана таңбалары — қытай иероглифтерінің бөліктері: カ — 加 иероглифінің сол жағы, сондықтан か мен カ ұқсас.",
+                "en": "Katakana writes the same syllables as hiragana with angular characters. It is used for loanwords, foreign names and countries. Katakana are pieces of Chinese characters: カ is the left part of 加, which is why か and カ look alike."
+              },
+              "hanzi": "アイウエオ",
+              "pinyin": "a i u e o",
+              "translation": {
+                "ru": "Пять гласных",
+                "kk": "Бес дауысты дыбыс",
+                "en": "The five vowels"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые знаки",
+                "kk": "Жаңа таңбалар",
+                "en": "New characters"
+              },
+              "words": [
+                {
+                  "hanzi": "ア",
+                  "pinyin": "a",
+                  "translation": {
+                    "ru": "звук «а», от иероглифа 阿",
+                    "kk": "«а» дыбысы, 阿 иероглифінен",
+                    "en": "sound “a”, from the character 阿"
+                  }
+                },
+                {
+                  "hanzi": "イ",
+                  "pinyin": "i",
+                  "translation": {
+                    "ru": "звук «и», от иероглифа 伊",
+                    "kk": "«и» дыбысы, 伊 иероглифінен",
+                    "en": "sound “i”, from the character 伊"
+                  }
+                },
+                {
+                  "hanzi": "ウ",
+                  "pinyin": "u",
+                  "translation": {
+                    "ru": "звук «у», от иероглифа 宇",
+                    "kk": "«у» дыбысы, 宇 иероглифінен",
+                    "en": "sound “u”, from the character 宇"
+                  }
+                },
+                {
+                  "hanzi": "エ",
+                  "pinyin": "e",
+                  "translation": {
+                    "ru": "звук «э», от иероглифа 江",
+                    "kk": "«э» дыбысы, 江 иероглифінен",
+                    "en": "sound “e”, from the character 江"
+                  }
+                },
+                {
+                  "hanzi": "オ",
+                  "pinyin": "o",
+                  "translation": {
+                    "ru": "звук «о», от иероглифа 於",
+                    "kk": "«о» дыбысы, 於 иероглифінен",
+                    "en": "sound “o”, from the character 於"
+                  }
+                },
+                {
+                  "hanzi": "カ",
+                  "pinyin": "ka",
+                  "translation": {
+                    "ru": "звук «ка», от иероглифа 加",
+                    "kk": "«ка» дыбысы, 加 иероглифінен",
+                    "en": "sound “ka”, from the character 加"
+                  }
+                },
+                {
+                  "hanzi": "キ",
+                  "pinyin": "ki",
+                  "translation": {
+                    "ru": "звук «ки», от иероглифа 幾",
+                    "kk": "«ки» дыбысы, 幾 иероглифінен",
+                    "en": "sound “ki”, from the character 幾"
+                  }
+                },
+                {
+                  "hanzi": "ク",
+                  "pinyin": "ku",
+                  "translation": {
+                    "ru": "звук «ку», от иероглифа 久",
+                    "kk": "«ку» дыбысы, 久 иероглифінен",
+                    "en": "sound “ku”, from the character 久"
+                  }
+                },
+                {
+                  "hanzi": "ケ",
+                  "pinyin": "ke",
+                  "translation": {
+                    "ru": "звук «кэ», от иероглифа 介",
+                    "kk": "«кэ» дыбысы, 介 иероглифінен",
+                    "en": "sound “ke”, from the character 介"
+                  }
+                },
+                {
+                  "hanzi": "コ",
+                  "pinyin": "ko",
+                  "translation": {
+                    "ru": "звук «ко», от иероглифа 己",
+                    "kk": "«ко» дыбысы, 己 иероглифінен",
+                    "en": "sound “ko”, from the character 己"
+                  }
+                },
+                {
+                  "hanzi": "サ",
+                  "pinyin": "sa",
+                  "translation": {
+                    "ru": "звук «са», от иероглифа 散",
+                    "kk": "«са» дыбысы, 散 иероглифінен",
+                    "en": "sound “sa”, from the character 散"
+                  }
+                },
+                {
+                  "hanzi": "シ",
+                  "pinyin": "shi",
+                  "translation": {
+                    "ru": "звук «си», от иероглифа 之",
+                    "kk": "«си» дыбысы, 之 иероглифінен",
+                    "en": "sound “shi”, from the character 之"
+                  }
+                },
+                {
+                  "hanzi": "ス",
+                  "pinyin": "su",
+                  "translation": {
+                    "ru": "звук «су», от иероглифа 須",
+                    "kk": "«су» дыбысы, 須 иероглифінен",
+                    "en": "sound “su”, from the character 須"
+                  }
+                },
+                {
+                  "hanzi": "セ",
+                  "pinyin": "se",
+                  "translation": {
+                    "ru": "звук «сэ», от иероглифа 世",
+                    "kk": "«сэ» дыбысы, 世 иероглифінен",
+                    "en": "sound “se”, from the character 世"
+                  }
+                },
+                {
+                  "hanzi": "ソ",
+                  "pinyin": "so",
+                  "translation": {
+                    "ru": "звук «со», от иероглифа 曽",
+                    "kk": "«со» дыбысы, 曽 иероглифінен",
+                    "en": "sound “so”, from the character 曽"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Долгота: знак ー",
+                "kk": "Созылыңқылық: ー белгісі",
+                "en": "Long vowels: ー"
+              },
+              "text": {
+                "ru": "В катакане долгий гласный обозначают чертой ー: ケーキ kēki. Слова обычно пришли из английского, попробуйте узнать их на слух.",
+                "kk": "Катаканада созылыңқы дауысты ー сызығымен белгіленеді: ケーキ kēki. Сөздер көбіне ағылшын тілінен келген, оларды естіп тануға тырысыңыз.",
+                "en": "In katakana a long vowel is written with ー: ケーキ kēki. Most of these words come from English, so try to recognise them by ear."
+              },
+              "hanzi": "ケーキ",
+              "pinyin": "kēki",
+              "translation": {
+                "ru": "торт",
+                "kk": "торт",
+                "en": "cake"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Слова с этими знаками",
+                "kk": "Осы таңбалары бар сөздер",
+                "en": "Words with these characters"
+              },
+              "words": [
+                {
+                  "hanzi": "ケーキ",
+                  "pinyin": "kēki",
+                  "translation": {
+                    "ru": "торт, пирожное",
+                    "kk": "торт",
+                    "en": "cake"
+                  }
+                },
+                {
+                  "hanzi": "アイス",
+                  "pinyin": "aisu",
+                  "translation": {
+                    "ru": "мороженое",
+                    "kk": "балмұздақ",
+                    "en": "ice cream"
+                  }
+                },
+                {
+                  "hanzi": "スキー",
+                  "pinyin": "sukī",
+                  "translation": {
+                    "ru": "лыжи",
+                    "kk": "шаңғы",
+                    "en": "skiing"
+                  }
+                },
+                {
+                  "hanzi": "キス",
+                  "pinyin": "kisu",
+                  "translation": {
+                    "ru": "поцелуй",
+                    "kk": "сүйісу",
+                    "en": "kiss"
+                  }
+                },
+                {
+                  "hanzi": "コース",
+                  "pinyin": "kōsu",
+                  "translation": {
+                    "ru": "курс",
+                    "kk": "курс",
+                    "en": "course"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "k1-match",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "ア — a, ク — ku, ケ — ke, サ — sa.",
+                "kk": "ア — a, ク — ku, ケ — ke, サ — sa.",
+                "en": "ア — a, ク — ku, ケ — ke, サ — sa."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "ア",
+                    "kk": "ア",
+                    "en": "ア"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ク",
+                    "kk": "ク",
+                    "en": "ク"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ケ",
+                    "kk": "ケ",
+                    "en": "ケ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "サ",
+                    "kk": "サ",
+                    "en": "サ"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ku",
+                    "kk": "ku",
+                    "en": "ku"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ke",
+                    "kk": "ke",
+                    "en": "ke"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "sa",
+                    "kk": "sa",
+                    "en": "sa"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "a",
+                    "kk": "a",
+                    "en": "a"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "k1-shi",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается シ?",
+                "kk": "シ қалай оқылады?",
+                "en": "How is シ read?"
+              },
+              "explanation": {
+                "ru": "シ читается shi.",
+                "kk": "シ — shi деп оқылады.",
+                "en": "シ is read shi."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "shi",
+                  "text": {
+                    "ru": "shi",
+                    "kk": "shi",
+                    "en": "shi"
+                  }
+                },
+                {
+                  "id": "so",
+                  "text": {
+                    "ru": "so",
+                    "kk": "so",
+                    "en": "so"
+                  }
+                },
+                {
+                  "id": "su",
+                  "text": {
+                    "ru": "su",
+                    "kk": "su",
+                    "en": "su"
+                  }
+                },
+                {
+                  "id": "tsu",
+                  "text": {
+                    "ru": "tsu",
+                    "kk": "tsu",
+                    "en": "tsu"
+                  }
+                }
+              ],
+              "correct": "shi"
+            },
+            {
+              "id": "k1-o",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается オ?",
+                "kk": "オ қалай оқылады?",
+                "en": "How is オ read?"
+              },
+              "explanation": {
+                "ru": "オ читается o.",
+                "kk": "オ — o деп оқылады.",
+                "en": "オ is read o."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "e",
+                  "text": {
+                    "ru": "e",
+                    "kk": "e",
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "ko",
+                  "text": {
+                    "ru": "ko",
+                    "kk": "ko",
+                    "en": "ko"
+                  }
+                },
+                {
+                  "id": "o",
+                  "text": {
+                    "ru": "o",
+                    "kk": "o",
+                    "en": "o"
+                  }
+                },
+                {
+                  "id": "u",
+                  "text": {
+                    "ru": "u",
+                    "kk": "u",
+                    "en": "u"
+                  }
+                }
+              ],
+              "correct": "o"
+            },
+            {
+              "id": "k1-u",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается u?",
+                "kk": "Қай таңба u деп оқылады?",
+                "en": "Which character is read u?"
+              },
+              "explanation": {
+                "ru": "u — это ウ.",
+                "kk": "u — бұл ウ.",
+                "en": "u is ウ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "ウ",
+                    "kk": "ウ",
+                    "en": "ウ"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "ク",
+                    "kk": "ク",
+                    "en": "ク"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "コ",
+                    "kk": "コ",
+                    "en": "コ"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "ワ",
+                    "kk": "ワ",
+                    "en": "ワ"
+                  }
+                }
+              ],
+              "correct": "k0"
+            },
+            {
+              "id": "k1-cake",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «торт» (kēki).",
+                "kk": "«торт» сөзін катаканамен жазыңыз (kēki).",
+                "en": "Write “cake” (kēki) in katakana."
+              },
+              "explanation": {
+                "ru": "«торт» — ケーキ (kēki).",
+                "kk": "«торт» — ケーキ (kēki).",
+                "en": "“cake” is ケーキ (kēki)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ケーキ"
+              ]
+            },
+            {
+              "id": "k1-ice",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «мороженое» (aisu).",
+                "kk": "«балмұздақ» сөзін катаканамен жазыңыз (aisu).",
+                "en": "Write “ice cream” (aisu) in katakana."
+              },
+              "explanation": {
+                "ru": "«мороженое» — アイス (aisu).",
+                "kk": "«балмұздақ» — アイス (aisu).",
+                "en": "“ice cream” is アイス (aisu)."
+              },
+              "kind": "input",
+              "accepted": [
+                "アイス"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-katakana-2",
+      "draft": {
+        "title": {
+          "ru": "Катакана: タ, ナ, ハ",
+          "kk": "Катакана: タ, ナ, ハ",
+          "en": "Katakana: タ, ナ, ハ"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые знаки",
+                "kk": "Жаңа таңбалар",
+                "en": "New characters"
+              },
+              "words": [
+                {
+                  "hanzi": "タ",
+                  "pinyin": "ta",
+                  "translation": {
+                    "ru": "звук «та», от иероглифа 多",
+                    "kk": "«та» дыбысы, 多 иероглифінен",
+                    "en": "sound “ta”, from the character 多"
+                  }
+                },
+                {
+                  "hanzi": "チ",
+                  "pinyin": "chi",
+                  "translation": {
+                    "ru": "звук «ти», от иероглифа 千",
+                    "kk": "«ти» дыбысы, 千 иероглифінен",
+                    "en": "sound “chi”, from the character 千"
+                  }
+                },
+                {
+                  "hanzi": "ツ",
+                  "pinyin": "tsu",
+                  "translation": {
+                    "ru": "звук «цу», от иероглифа 川",
+                    "kk": "«цу» дыбысы, 川 иероглифінен",
+                    "en": "sound “tsu”, from the character 川"
+                  }
+                },
+                {
+                  "hanzi": "テ",
+                  "pinyin": "te",
+                  "translation": {
+                    "ru": "звук «тэ», от иероглифа 天",
+                    "kk": "«тэ» дыбысы, 天 иероглифінен",
+                    "en": "sound “te”, from the character 天"
+                  }
+                },
+                {
+                  "hanzi": "ト",
+                  "pinyin": "to",
+                  "translation": {
+                    "ru": "звук «то», от иероглифа 止",
+                    "kk": "«то» дыбысы, 止 иероглифінен",
+                    "en": "sound “to”, from the character 止"
+                  }
+                },
+                {
+                  "hanzi": "ナ",
+                  "pinyin": "na",
+                  "translation": {
+                    "ru": "звук «на», от иероглифа 奈",
+                    "kk": "«на» дыбысы, 奈 иероглифінен",
+                    "en": "sound “na”, from the character 奈"
+                  }
+                },
+                {
+                  "hanzi": "ニ",
+                  "pinyin": "ni",
+                  "translation": {
+                    "ru": "звук «ни», от иероглифа 仁",
+                    "kk": "«ни» дыбысы, 仁 иероглифінен",
+                    "en": "sound “ni”, from the character 仁"
+                  }
+                },
+                {
+                  "hanzi": "ヌ",
+                  "pinyin": "nu",
+                  "translation": {
+                    "ru": "звук «ну», от иероглифа 奴",
+                    "kk": "«ну» дыбысы, 奴 иероглифінен",
+                    "en": "sound “nu”, from the character 奴"
+                  }
+                },
+                {
+                  "hanzi": "ネ",
+                  "pinyin": "ne",
+                  "translation": {
+                    "ru": "звук «нэ», от иероглифа 祢",
+                    "kk": "«нэ» дыбысы, 祢 иероглифінен",
+                    "en": "sound “ne”, from the character 祢"
+                  }
+                },
+                {
+                  "hanzi": "ノ",
+                  "pinyin": "no",
+                  "translation": {
+                    "ru": "звук «но», от иероглифа 乃",
+                    "kk": "«но» дыбысы, 乃 иероглифінен",
+                    "en": "sound “no”, from the character 乃"
+                  }
+                },
+                {
+                  "hanzi": "ハ",
+                  "pinyin": "ha",
+                  "translation": {
+                    "ru": "звук «ха», от иероглифа 八",
+                    "kk": "«ха» дыбысы, 八 иероглифінен",
+                    "en": "sound “ha”, from the character 八"
+                  }
+                },
+                {
+                  "hanzi": "ヒ",
+                  "pinyin": "hi",
+                  "translation": {
+                    "ru": "звук «хи», от иероглифа 比",
+                    "kk": "«хи» дыбысы, 比 иероглифінен",
+                    "en": "sound “hi”, from the character 比"
+                  }
+                },
+                {
+                  "hanzi": "フ",
+                  "pinyin": "fu",
+                  "translation": {
+                    "ru": "звук «фу», от иероглифа 不",
+                    "kk": "«фу» дыбысы, 不 иероглифінен",
+                    "en": "sound “fu”, from the character 不"
+                  }
+                },
+                {
+                  "hanzi": "ヘ",
+                  "pinyin": "he",
+                  "translation": {
+                    "ru": "звук «хэ», от иероглифа 部",
+                    "kk": "«хэ» дыбысы, 部 иероглифінен",
+                    "en": "sound “he”, from the character 部"
+                  }
+                },
+                {
+                  "hanzi": "ホ",
+                  "pinyin": "ho",
+                  "translation": {
+                    "ru": "звук «хо», от иероглифа 保",
+                    "kk": "«хо» дыбысы, 保 иероглифінен",
+                    "en": "sound “ho”, from the character 保"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Не путайте シ и ツ",
+                "kk": "シ мен ツ таңбаларын шатастырмаңыз",
+                "en": "Do not mix up シ and ツ"
+              },
+              "text": {
+                "ru": "シ shi: короткие черты лежат одна под другой, длинную ведут снизу вверх. ツ tsu: короткие черты стоят рядом, длинную ведут сверху вниз. Подсказка — хирагана: し заканчивается вверх, つ — вниз. ハ — это само число 八, ニ похожа на 二.",
+                "kk": "シ shi: қысқа сызықтар бірінің астында бірі орналасады, ұзын сызық төменнен жоғары жүргізіледі. ツ tsu: қысқа сызықтар қатар тұрады, ұзын сызық жоғарыдан төмен жүргізіледі. Хирагана көмектеседі: し жоғары, つ төмен аяқталады. ハ — 八 санының өзі, ニ — 二 таңбасына ұқсайды.",
+                "en": "シ shi: the short strokes are stacked and the long one goes up. ツ tsu: the short strokes stand side by side and the long one goes down. Hiragana helps: し ends upwards, つ downwards. ハ comes from the number 八, and ニ looks like 二."
+              },
+              "hanzi": "シ ツ",
+              "pinyin": "shi tsu",
+              "translation": {
+                "ru": "Два похожих знака",
+                "kk": "Екі ұқсас таңба",
+                "en": "Two similar characters"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Слова с этими знаками",
+                "kk": "Осы таңбалары бар сөздер",
+                "en": "Words with these characters"
+              },
+              "words": [
+                {
+                  "hanzi": "テスト",
+                  "pinyin": "tesuto",
+                  "translation": {
+                    "ru": "тест",
+                    "kk": "тест",
+                    "en": "test"
+                  }
+                },
+                {
+                  "hanzi": "ノート",
+                  "pinyin": "nōto",
+                  "translation": {
+                    "ru": "тетрадь",
+                    "kk": "дәптер",
+                    "en": "notebook"
+                  }
+                },
+                {
+                  "hanzi": "スカート",
+                  "pinyin": "sukāto",
+                  "translation": {
+                    "ru": "юбка",
+                    "kk": "юбка",
+                    "en": "skirt"
+                  }
+                },
+                {
+                  "hanzi": "コーヒー",
+                  "pinyin": "kōhī",
+                  "translation": {
+                    "ru": "кофе",
+                    "kk": "кофе",
+                    "en": "coffee"
+                  }
+                },
+                {
+                  "hanzi": "ネクタイ",
+                  "pinyin": "nekutai",
+                  "translation": {
+                    "ru": "галстук",
+                    "kk": "галстук",
+                    "en": "necktie"
+                  }
+                },
+                {
+                  "hanzi": "タクシー",
+                  "pinyin": "takushī",
+                  "translation": {
+                    "ru": "такси",
+                    "kk": "такси",
+                    "en": "taxi"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "k2-match",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "シ — shi, ツ — tsu, ナ — na, チ — chi.",
+                "kk": "シ — shi, ツ — tsu, ナ — na, チ — chi.",
+                "en": "シ — shi, ツ — tsu, ナ — na, チ — chi."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "シ",
+                    "kk": "シ",
+                    "en": "シ"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ツ",
+                    "kk": "ツ",
+                    "en": "ツ"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ナ",
+                    "kk": "ナ",
+                    "en": "ナ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "チ",
+                    "kk": "チ",
+                    "en": "チ"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "tsu",
+                    "kk": "tsu",
+                    "en": "tsu"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "na",
+                    "kk": "na",
+                    "en": "na"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "chi",
+                    "kk": "chi",
+                    "en": "chi"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "shi",
+                    "kk": "shi",
+                    "en": "shi"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "k2-nu",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ヌ?",
+                "kk": "ヌ қалай оқылады?",
+                "en": "How is ヌ read?"
+              },
+              "explanation": {
+                "ru": "ヌ читается nu.",
+                "kk": "ヌ — nu деп оқылады.",
+                "en": "ヌ is read nu."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "fu",
+                  "text": {
+                    "ru": "fu",
+                    "kk": "fu",
+                    "en": "fu"
+                  }
+                },
+                {
+                  "id": "nu",
+                  "text": {
+                    "ru": "nu",
+                    "kk": "nu",
+                    "en": "nu"
+                  }
+                },
+                {
+                  "id": "su",
+                  "text": {
+                    "ru": "su",
+                    "kk": "su",
+                    "en": "su"
+                  }
+                },
+                {
+                  "id": "ta",
+                  "text": {
+                    "ru": "ta",
+                    "kk": "ta",
+                    "en": "ta"
+                  }
+                }
+              ],
+              "correct": "nu"
+            },
+            {
+              "id": "k2-ho",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ホ?",
+                "kk": "ホ қалай оқылады?",
+                "en": "How is ホ read?"
+              },
+              "explanation": {
+                "ru": "ホ читается ho.",
+                "kk": "ホ — ho деп оқылады.",
+                "en": "ホ is read ho."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ha",
+                  "text": {
+                    "ru": "ha",
+                    "kk": "ha",
+                    "en": "ha"
+                  }
+                },
+                {
+                  "id": "ho",
+                  "text": {
+                    "ru": "ho",
+                    "kk": "ho",
+                    "en": "ho"
+                  }
+                },
+                {
+                  "id": "ne",
+                  "text": {
+                    "ru": "ne",
+                    "kk": "ne",
+                    "en": "ne"
+                  }
+                },
+                {
+                  "id": "o",
+                  "text": {
+                    "ru": "o",
+                    "kk": "o",
+                    "en": "o"
+                  }
+                }
+              ],
+              "correct": "ho"
+            },
+            {
+              "id": "k2-te",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается te?",
+                "kk": "Қай таңба te деп оқылады?",
+                "en": "Which character is read te?"
+              },
+              "explanation": {
+                "ru": "te — это テ.",
+                "kk": "te — бұл テ.",
+                "en": "te is テ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "チ",
+                    "kk": "チ",
+                    "en": "チ"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "テ",
+                    "kk": "テ",
+                    "en": "テ"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "ト",
+                    "kk": "ト",
+                    "en": "ト"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "ナ",
+                    "kk": "ナ",
+                    "en": "ナ"
+                  }
+                }
+              ],
+              "correct": "k1"
+            },
+            {
+              "id": "k2-coffee",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «кофе» (kōhī).",
+                "kk": "«кофе» сөзін катаканамен жазыңыз (kōhī).",
+                "en": "Write “coffee” (kōhī) in katakana."
+              },
+              "explanation": {
+                "ru": "«кофе» — コーヒー (kōhī).",
+                "kk": "«кофе» — コーヒー (kōhī).",
+                "en": "“coffee” is コーヒー (kōhī)."
+              },
+              "kind": "input",
+              "accepted": [
+                "コーヒー"
+              ]
+            },
+            {
+              "id": "k2-test",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «тест» (tesuto).",
+                "kk": "«тест» сөзін катаканамен жазыңыз (tesuto).",
+                "en": "Write “test” (tesuto) in katakana."
+              },
+              "explanation": {
+                "ru": "«тест» — テスト (tesuto).",
+                "kk": "«тест» — テスト (tesuto).",
+                "en": "“test” is テスト (tesuto)."
+              },
+              "kind": "input",
+              "accepted": [
+                "テスト"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-katakana-3",
+      "draft": {
+        "title": {
+          "ru": "Катакана: от マ до ン",
+          "kk": "Катакана: マ-дан ン-ға дейін",
+          "en": "Katakana: from マ to ン"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые знаки",
+                "kk": "Жаңа таңбалар",
+                "en": "New characters"
+              },
+              "words": [
+                {
+                  "hanzi": "マ",
+                  "pinyin": "ma",
+                  "translation": {
+                    "ru": "звук «ма», от иероглифа 末",
+                    "kk": "«ма» дыбысы, 末 иероглифінен",
+                    "en": "sound “ma”, from the character 末"
+                  }
+                },
+                {
+                  "hanzi": "ミ",
+                  "pinyin": "mi",
+                  "translation": {
+                    "ru": "звук «ми», от иероглифа 三",
+                    "kk": "«ми» дыбысы, 三 иероглифінен",
+                    "en": "sound “mi”, from the character 三"
+                  }
+                },
+                {
+                  "hanzi": "ム",
+                  "pinyin": "mu",
+                  "translation": {
+                    "ru": "звук «му», от иероглифа 牟",
+                    "kk": "«му» дыбысы, 牟 иероглифінен",
+                    "en": "sound “mu”, from the character 牟"
+                  }
+                },
+                {
+                  "hanzi": "メ",
+                  "pinyin": "me",
+                  "translation": {
+                    "ru": "звук «мэ», от иероглифа 女",
+                    "kk": "«мэ» дыбысы, 女 иероглифінен",
+                    "en": "sound “me”, from the character 女"
+                  }
+                },
+                {
+                  "hanzi": "モ",
+                  "pinyin": "mo",
+                  "translation": {
+                    "ru": "звук «мо», от иероглифа 毛",
+                    "kk": "«мо» дыбысы, 毛 иероглифінен",
+                    "en": "sound “mo”, from the character 毛"
+                  }
+                },
+                {
+                  "hanzi": "ヤ",
+                  "pinyin": "ya",
+                  "translation": {
+                    "ru": "звук «я», от иероглифа 也",
+                    "kk": "«я» дыбысы, 也 иероглифінен",
+                    "en": "sound “ya”, from the character 也"
+                  }
+                },
+                {
+                  "hanzi": "ユ",
+                  "pinyin": "yu",
+                  "translation": {
+                    "ru": "звук «ю», от иероглифа 由",
+                    "kk": "«ю» дыбысы, 由 иероглифінен",
+                    "en": "sound “yu”, from the character 由"
+                  }
+                },
+                {
+                  "hanzi": "ヨ",
+                  "pinyin": "yo",
+                  "translation": {
+                    "ru": "звук «ё», от иероглифа 与",
+                    "kk": "«ё» дыбысы, 与 иероглифінен",
+                    "en": "sound “yo”, from the character 与"
+                  }
+                },
+                {
+                  "hanzi": "ラ",
+                  "pinyin": "ra",
+                  "translation": {
+                    "ru": "звук «ра», от иероглифа 良",
+                    "kk": "«ра» дыбысы, 良 иероглифінен",
+                    "en": "sound “ra”, from the character 良"
+                  }
+                },
+                {
+                  "hanzi": "リ",
+                  "pinyin": "ri",
+                  "translation": {
+                    "ru": "звук «ри», от иероглифа 利",
+                    "kk": "«ри» дыбысы, 利 иероглифінен",
+                    "en": "sound “ri”, from the character 利"
+                  }
+                },
+                {
+                  "hanzi": "ル",
+                  "pinyin": "ru",
+                  "translation": {
+                    "ru": "звук «ру», от иероглифа 流",
+                    "kk": "«ру» дыбысы, 流 иероглифінен",
+                    "en": "sound “ru”, from the character 流"
+                  }
+                },
+                {
+                  "hanzi": "レ",
+                  "pinyin": "re",
+                  "translation": {
+                    "ru": "звук «рэ», от иероглифа 礼",
+                    "kk": "«рэ» дыбысы, 礼 иероглифінен",
+                    "en": "sound “re”, from the character 礼"
+                  }
+                },
+                {
+                  "hanzi": "ロ",
+                  "pinyin": "ro",
+                  "translation": {
+                    "ru": "звук «ро», от иероглифа 呂",
+                    "kk": "«ро» дыбысы, 呂 иероглифінен",
+                    "en": "sound “ro”, from the character 呂"
+                  }
+                },
+                {
+                  "hanzi": "ワ",
+                  "pinyin": "wa",
+                  "translation": {
+                    "ru": "звук «ва», от иероглифа 和",
+                    "kk": "«ва» дыбысы, 和 иероглифінен",
+                    "en": "sound “wa”, from the character 和"
+                  }
+                },
+                {
+                  "hanzi": "ヲ",
+                  "pinyin": "o",
+                  "translation": {
+                    "ru": "звук «о», от иероглифа 乎",
+                    "kk": "«о» дыбысы, 乎 иероглифінен",
+                    "en": "sound “o”, from the character 乎"
+                  }
+                },
+                {
+                  "hanzi": "ン",
+                  "pinyin": "n",
+                  "translation": {
+                    "ru": "звук «н», от иероглифа 尔",
+                    "kk": "«н» дыбысы, 尔 иероглифінен",
+                    "en": "sound “n”, from the character 尔"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "ソ и ン",
+                "kk": "ソ және ン",
+                "en": "ソ and ン"
+              },
+              "text": {
+                "ru": "ン n ведут снизу вверх, как シ, а ソ so — сверху вниз, как ツ. ミ — это 三 «три» под наклоном. Буквы L в японском нет, поэтому и r, и l передаёт ряд ラ: ホテル hoteru — hotel.",
+                "kk": "ン n シ сияқты төменнен жоғары, ал ソ so ツ сияқты жоғарыдан төмен жазылады. ミ — қисайған 三 «үш». Жапон тілінде L дыбысы жоқ, сондықтан r мен l ラ қатарымен беріледі: ホテル hoteru — hotel.",
+                "en": "ン n is drawn upwards like シ, and ソ so downwards like ツ. ミ is a slanted 三 “three”. Japanese has no L, so both r and l use the ラ row: ホテル hoteru is “hotel”."
+              },
+              "hanzi": "ソ ン",
+              "pinyin": "so n",
+              "translation": {
+                "ru": "Два похожих знака",
+                "kk": "Екі ұқсас таңба",
+                "en": "Two similar characters"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Слова с этими знаками",
+                "kk": "Осы таңбалары бар сөздер",
+                "en": "Words with these characters"
+              },
+              "words": [
+                {
+                  "hanzi": "ホテル",
+                  "pinyin": "hoteru",
+                  "translation": {
+                    "ru": "отель",
+                    "kk": "қонақүй",
+                    "en": "hotel"
+                  }
+                },
+                {
+                  "hanzi": "カメラ",
+                  "pinyin": "kamera",
+                  "translation": {
+                    "ru": "фотоаппарат",
+                    "kk": "фотоаппарат",
+                    "en": "camera"
+                  }
+                },
+                {
+                  "hanzi": "トイレ",
+                  "pinyin": "toire",
+                  "translation": {
+                    "ru": "туалет",
+                    "kk": "дәретхана",
+                    "en": "toilet"
+                  }
+                },
+                {
+                  "hanzi": "レストラン",
+                  "pinyin": "resutoran",
+                  "translation": {
+                    "ru": "ресторан",
+                    "kk": "мейрамхана",
+                    "en": "restaurant"
+                  }
+                },
+                {
+                  "hanzi": "ワイン",
+                  "pinyin": "wain",
+                  "translation": {
+                    "ru": "вино",
+                    "kk": "шарап",
+                    "en": "wine"
+                  }
+                },
+                {
+                  "hanzi": "ミルク",
+                  "pinyin": "miruku",
+                  "translation": {
+                    "ru": "молоко",
+                    "kk": "сүт",
+                    "en": "milk"
+                  }
+                },
+                {
+                  "hanzi": "ロシア",
+                  "pinyin": "roshia",
+                  "translation": {
+                    "ru": "Россия",
+                    "kk": "Ресей",
+                    "en": "Russia"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "k3-match",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "ソ — so, ン — n, ル — ru, レ — re.",
+                "kk": "ソ — so, ン — n, ル — ru, レ — re.",
+                "en": "ソ — so, ン — n, ル — ru, レ — re."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "ソ",
+                    "kk": "ソ",
+                    "en": "ソ"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ン",
+                    "kk": "ン",
+                    "en": "ン"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ル",
+                    "kk": "ル",
+                    "en": "ル"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "レ",
+                    "kk": "レ",
+                    "en": "レ"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "n",
+                    "kk": "n",
+                    "en": "n"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ru",
+                    "kk": "ru",
+                    "en": "ru"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "re",
+                    "kk": "re",
+                    "en": "re"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "so",
+                    "kk": "so",
+                    "en": "so"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "k3-yu",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ユ?",
+                "kk": "ユ қалай оқылады?",
+                "en": "How is ユ read?"
+              },
+              "explanation": {
+                "ru": "ユ читается yu.",
+                "kk": "ユ — yu деп оқылады.",
+                "en": "ユ is read yu."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ko",
+                  "text": {
+                    "ru": "ko",
+                    "kk": "ko",
+                    "en": "ko"
+                  }
+                },
+                {
+                  "id": "ro",
+                  "text": {
+                    "ru": "ro",
+                    "kk": "ro",
+                    "en": "ro"
+                  }
+                },
+                {
+                  "id": "yo",
+                  "text": {
+                    "ru": "yo",
+                    "kk": "yo",
+                    "en": "yo"
+                  }
+                },
+                {
+                  "id": "yu",
+                  "text": {
+                    "ru": "yu",
+                    "kk": "yu",
+                    "en": "yu"
+                  }
+                }
+              ],
+              "correct": "yu"
+            },
+            {
+              "id": "k3-me",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается メ?",
+                "kk": "メ қалай оқылады?",
+                "en": "How is メ read?"
+              },
+              "explanation": {
+                "ru": "メ читается me.",
+                "kk": "メ — me деп оқылады.",
+                "en": "メ is read me."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "me",
+                  "text": {
+                    "ru": "me",
+                    "kk": "me",
+                    "en": "me"
+                  }
+                },
+                {
+                  "id": "mu",
+                  "text": {
+                    "ru": "mu",
+                    "kk": "mu",
+                    "en": "mu"
+                  }
+                },
+                {
+                  "id": "no",
+                  "text": {
+                    "ru": "no",
+                    "kk": "no",
+                    "en": "no"
+                  }
+                },
+                {
+                  "id": "nu",
+                  "text": {
+                    "ru": "nu",
+                    "kk": "nu",
+                    "en": "nu"
+                  }
+                }
+              ],
+              "correct": "me"
+            },
+            {
+              "id": "k3-ma",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается ma?",
+                "kk": "Қай таңба ma деп оқылады?",
+                "en": "Which character is read ma?"
+              },
+              "explanation": {
+                "ru": "ma — это マ.",
+                "kk": "ma — бұл マ.",
+                "en": "ma is マ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "ア",
+                    "kk": "ア",
+                    "en": "ア"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "マ",
+                    "kk": "マ",
+                    "en": "マ"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "ム",
+                    "kk": "ム",
+                    "en": "ム"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "ヤ",
+                    "kk": "ヤ",
+                    "en": "ヤ"
+                  }
+                }
+              ],
+              "correct": "k1"
+            },
+            {
+              "id": "k3-hotel",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «отель» (hoteru).",
+                "kk": "«қонақүй» сөзін катаканамен жазыңыз (hoteru).",
+                "en": "Write “hotel” (hoteru) in katakana."
+              },
+              "explanation": {
+                "ru": "«отель» — ホテル (hoteru).",
+                "kk": "«қонақүй» — ホテル (hoteru).",
+                "en": "“hotel” is ホテル (hoteru)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ホテル"
+              ]
+            },
+            {
+              "id": "k3-camera",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «фотоаппарат» (kamera).",
+                "kk": "«фотоаппарат» сөзін катаканамен жазыңыз (kamera).",
+                "en": "Write “camera” (kamera) in katakana."
+              },
+              "explanation": {
+                "ru": "«фотоаппарат» — カメラ (kamera).",
+                "kk": "«фотоаппарат» — カメラ (kamera).",
+                "en": "“camera” is カメラ (kamera)."
+              },
+              "kind": "input",
+              "accepted": [
+                "カメラ"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-katakana-4",
+      "draft": {
+        "title": {
+          "ru": "Заимствованные слова и имена",
+          "kk": "Кірме сөздер мен есімдер",
+          "en": "Loanwords and names"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Те же правила, что в хирагане",
+                "kk": "Хираганадағы сияқты ережелер",
+                "en": "The same rules as in hiragana"
+              },
+              "text": {
+                "ru": "゛, ゜, маленькие ッ и ャ ュ ョ работают так же: カ ka → ガ ga, ハ ha → パ pa, ベッド beddo. Для чужих звуков есть сочетания с маленькими гласными: ファ fa, ティ ti, ディ di, チェ che, ヴィ vi. Слоги закрывают гласной: test → テスト tesuto.",
+                "kk": "゛, ゜, кіші ッ және ャ ュ ョ дәл солай жұмыс істейді: カ ka → ガ ga, ハ ha → パ pa, ベッド beddo. Бөтен дыбыстар үшін кіші дауыстылары бар тіркестер қолданылады: ファ fa, ティ ti, ディ di, チェ che, ヴィ vi. Буындар дауыстымен жабылады: test → テスト tesuto.",
+                "en": "゛, ゜, small ッ and ャ ュ ョ work the same way: カ ka → ガ ga, ハ ha → パ pa, ベッド beddo. Foreign sounds use small vowels: ファ fa, ティ ti, ディ di, チェ che, ヴィ vi. Syllables are closed with a vowel: test → テスト tesuto."
+              },
+              "hanzi": "ファ ティ ディ チェ",
+              "pinyin": "fa ti di che",
+              "translation": {
+                "ru": "Сочетания для чужих звуков",
+                "kk": "Бөтен дыбыстарға арналған тіркестер",
+                "en": "Combinations for foreign sounds"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Слова с этими знаками",
+                "kk": "Осы таңбалары бар сөздер",
+                "en": "Words with these characters"
+              },
+              "words": [
+                {
+                  "hanzi": "カザフスタン",
+                  "pinyin": "kazafusutan",
+                  "translation": {
+                    "ru": "Казахстан",
+                    "kk": "Қазақстан",
+                    "en": "Kazakhstan"
+                  }
+                },
+                {
+                  "hanzi": "アメリカ",
+                  "pinyin": "amerika",
+                  "translation": {
+                    "ru": "Америка, США",
+                    "kk": "Америка, АҚШ",
+                    "en": "America, the USA"
+                  }
+                },
+                {
+                  "hanzi": "パン",
+                  "pinyin": "pan",
+                  "translation": {
+                    "ru": "хлеб",
+                    "kk": "нан",
+                    "en": "bread"
+                  }
+                },
+                {
+                  "hanzi": "テレビ",
+                  "pinyin": "terebi",
+                  "translation": {
+                    "ru": "телевизор",
+                    "kk": "теледидар",
+                    "en": "TV"
+                  }
+                },
+                {
+                  "hanzi": "バス",
+                  "pinyin": "basu",
+                  "translation": {
+                    "ru": "автобус",
+                    "kk": "автобус",
+                    "en": "bus"
+                  }
+                },
+                {
+                  "hanzi": "パソコン",
+                  "pinyin": "pasokon",
+                  "translation": {
+                    "ru": "компьютер",
+                    "kk": "компьютер",
+                    "en": "computer"
+                  }
+                },
+                {
+                  "hanzi": "ベッド",
+                  "pinyin": "beddo",
+                  "translation": {
+                    "ru": "кровать",
+                    "kk": "кереует",
+                    "en": "bed"
+                  }
+                },
+                {
+                  "hanzi": "シャワー",
+                  "pinyin": "shawā",
+                  "translation": {
+                    "ru": "душ",
+                    "kk": "душ",
+                    "en": "shower"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Напишите своё имя",
+                "kk": "Өз есіміңізді жазыңыз",
+                "en": "Write your name"
+              },
+              "text": {
+                "ru": "Имена записывают по звучанию: Анна — アンナ, Айгуль — アイグリ, Марат — マラト. Разбейте своё имя на слоги и найдите знаки.",
+                "kk": "Есімдер естілуі бойынша жазылады: Анна — アンナ, Айгүл — アイグリ, Марат — マラト. Есіміңізді буындарға бөліп, таңбаларын табыңыз.",
+                "en": "Names are written by sound: Anna is アンナ, Aigul is アイグリ, Marat is マラト. Split your name into syllables and find the characters."
+              },
+              "hanzi": "アンナ",
+              "pinyin": "anna",
+              "translation": {
+                "ru": "Анна",
+                "kk": "Анна",
+                "en": "Anna"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "k4-match",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "ガ — ga, パ — pa, ジ — ji, ド — do.",
+                "kk": "ガ — ga, パ — pa, ジ — ji, ド — do.",
+                "en": "ガ — ga, パ — pa, ジ — ji, ド — do."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "ガ",
+                    "kk": "ガ",
+                    "en": "ガ"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "パ",
+                    "kk": "パ",
+                    "en": "パ"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ジ",
+                    "kk": "ジ",
+                    "en": "ジ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "ド",
+                    "kk": "ド",
+                    "en": "ド"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "pa",
+                    "kk": "pa",
+                    "en": "pa"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ji",
+                    "kk": "ji",
+                    "en": "ji"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "do",
+                    "kk": "do",
+                    "en": "do"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ga",
+                    "kk": "ga",
+                    "en": "ga"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "k4-tv",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается テレビ?",
+                "kk": "テレビ қалай оқылады?",
+                "en": "How is テレビ read?"
+              },
+              "explanation": {
+                "ru": "テレビ читается terebi.",
+                "kk": "テレビ — terebi деп оқылады.",
+                "en": "テレビ is read terebi."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "chirebi",
+                  "text": {
+                    "ru": "chirebi",
+                    "kk": "chirebi",
+                    "en": "chirebi"
+                  }
+                },
+                {
+                  "id": "serebi",
+                  "text": {
+                    "ru": "serebi",
+                    "kk": "serebi",
+                    "en": "serebi"
+                  }
+                },
+                {
+                  "id": "terebi",
+                  "text": {
+                    "ru": "terebi",
+                    "kk": "terebi",
+                    "en": "terebi"
+                  }
+                },
+                {
+                  "id": "teribe",
+                  "text": {
+                    "ru": "teribe",
+                    "kk": "teribe",
+                    "en": "teribe"
+                  }
+                }
+              ],
+              "correct": "terebi"
+            },
+            {
+              "id": "k4-bed",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ベッド?",
+                "kk": "ベッド қалай оқылады?",
+                "en": "How is ベッド read?"
+              },
+              "explanation": {
+                "ru": "ベッド читается beddo.",
+                "kk": "ベッド — beddo деп оқылады.",
+                "en": "ベッド is read beddo."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "beddo",
+                  "text": {
+                    "ru": "beddo",
+                    "kk": "beddo",
+                    "en": "beddo"
+                  }
+                },
+                {
+                  "id": "bedo",
+                  "text": {
+                    "ru": "bedo",
+                    "kk": "bedo",
+                    "en": "bedo"
+                  }
+                },
+                {
+                  "id": "betsudo",
+                  "text": {
+                    "ru": "betsudo",
+                    "kk": "betsudo",
+                    "en": "betsudo"
+                  }
+                },
+                {
+                  "id": "heddo",
+                  "text": {
+                    "ru": "heddo",
+                    "kk": "heddo",
+                    "en": "heddo"
+                  }
+                }
+              ],
+              "correct": "beddo"
+            },
+            {
+              "id": "k4-fa",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается fa?",
+                "kk": "Қай таңба fa деп оқылады?",
+                "en": "Which character is read fa?"
+              },
+              "explanation": {
+                "ru": "fa — это ファ.",
+                "kk": "fa — бұл ファ.",
+                "en": "fa is ファ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "ハ",
+                    "kk": "ハ",
+                    "en": "ハ"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "ファ",
+                    "kk": "ファ",
+                    "en": "ファ"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "フア",
+                    "kk": "フア",
+                    "en": "フア"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "ワ",
+                    "kk": "ワ",
+                    "en": "ワ"
+                  }
+                }
+              ],
+              "correct": "k1"
+            },
+            {
+              "id": "k4-bread",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «хлеб» (pan).",
+                "kk": "«нан» сөзін катаканамен жазыңыз (pan).",
+                "en": "Write “bread” (pan) in katakana."
+              },
+              "explanation": {
+                "ru": "«хлеб» — パン (pan).",
+                "kk": "«нан» — パン (pan).",
+                "en": "“bread” is パン (pan)."
+              },
+              "kind": "input",
+              "accepted": [
+                "パン"
+              ]
+            },
+            {
+              "id": "k4-kazakhstan",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «Казахстан» (kazafusutan).",
+                "kk": "«Қазақстан» сөзін катаканамен жазыңыз (kazafusutan).",
+                "en": "Write “Kazakhstan” (kazafusutan) in katakana."
+              },
+              "explanation": {
+                "ru": "«Казахстан» — カザフスタン (kazafusutan).",
+                "kk": "«Қазақстан» — カザフスタン (kazafusutan).",
+                "en": "“Kazakhstan” is カザフスタン (kazafusutan)."
+              },
+              "kind": "input",
+              "accepted": [
+                "カザフスタン"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-katakana-test",
+      "draft": {
+        "title": {
+          "ru": "Тест: катакана",
+          "kk": "Тест: катакана",
+          "en": "Test: katakana"
+        },
+        "minutes": 10,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Вся катакана",
+                "kk": "Барлық катакана",
+                "en": "All katakana"
+              },
+              "text": {
+                "ru": "Прочитайте таблицу вслух по рядам, затем пройдите тест.",
+                "kk": "Кестені қатарымен дауыстап оқып, содан кейін тест тапсырыңыз.",
+                "en": "Read the table aloud row by row, then take the test."
+              },
+              "hanzi": "アイウエオ カキクケコ\nサシスセソ タチツテト\nナニヌネノ ハヒフヘホ\nマミムメモ ヤ ユ ヨ\nラリルレロ ワ ヲ ン",
+              "pinyin": "a i u e o, ka ki ku ke ko\nsa shi su se so, ta chi tsu te to\nna ni nu ne no, ha hi fu he ho\nma mi mu me mo, ya yu yo\nra ri ru re ro, wa o n",
+              "translation": {
+                "ru": "46 знаков",
+                "kk": "46 таңба",
+                "en": "46 characters"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "kt-match1",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "シ — shi, ツ — tsu, ソ — so, ン — n.",
+                "kk": "シ — shi, ツ — tsu, ソ — so, ン — n.",
+                "en": "シ — shi, ツ — tsu, ソ — so, ン — n."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "シ",
+                    "kk": "シ",
+                    "en": "シ"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ツ",
+                    "kk": "ツ",
+                    "en": "ツ"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ソ",
+                    "kk": "ソ",
+                    "en": "ソ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "ン",
+                    "kk": "ン",
+                    "en": "ン"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "tsu",
+                    "kk": "tsu",
+                    "en": "tsu"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "so",
+                    "kk": "so",
+                    "en": "so"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "n",
+                    "kk": "n",
+                    "en": "n"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "shi",
+                    "kk": "shi",
+                    "en": "shi"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "kt-match2",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сопоставьте знаки и чтение.",
+                "kk": "Таңбалар мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the characters and readings."
+              },
+              "explanation": {
+                "ru": "ク — ku, ケ — ke, タ — ta, ワ — wa.",
+                "kk": "ク — ku, ケ — ke, タ — ta, ワ — wa.",
+                "en": "ク — ku, ケ — ke, タ — ta, ワ — wa."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "ク",
+                    "kk": "ク",
+                    "en": "ク"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ケ",
+                    "kk": "ケ",
+                    "en": "ケ"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "タ",
+                    "kk": "タ",
+                    "en": "タ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "ワ",
+                    "kk": "ワ",
+                    "en": "ワ"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ke",
+                    "kk": "ke",
+                    "en": "ke"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ta",
+                    "kk": "ta",
+                    "en": "ta"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ku",
+                    "kk": "ku",
+                    "en": "ku"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "kt-ne",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ネ?",
+                "kk": "ネ қалай оқылады?",
+                "en": "How is ネ read?"
+              },
+              "explanation": {
+                "ru": "ネ читается ne.",
+                "kk": "ネ — ne деп оқылады.",
+                "en": "ネ is read ne."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ho",
+                  "text": {
+                    "ru": "ho",
+                    "kk": "ho",
+                    "en": "ho"
+                  }
+                },
+                {
+                  "id": "mi",
+                  "text": {
+                    "ru": "mi",
+                    "kk": "mi",
+                    "en": "mi"
+                  }
+                },
+                {
+                  "id": "ne",
+                  "text": {
+                    "ru": "ne",
+                    "kk": "ne",
+                    "en": "ne"
+                  }
+                },
+                {
+                  "id": "so",
+                  "text": {
+                    "ru": "so",
+                    "kk": "so",
+                    "en": "so"
+                  }
+                }
+              ],
+              "correct": "ne"
+            },
+            {
+              "id": "kt-ro",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается ロ?",
+                "kk": "ロ қалай оқылады?",
+                "en": "How is ロ read?"
+              },
+              "explanation": {
+                "ru": "ロ читается ro.",
+                "kk": "ロ — ro деп оқылады.",
+                "en": "ロ is read ro."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "ko",
+                  "text": {
+                    "ru": "ko",
+                    "kk": "ko",
+                    "en": "ko"
+                  }
+                },
+                {
+                  "id": "ro",
+                  "text": {
+                    "ru": "ro",
+                    "kk": "ro",
+                    "en": "ro"
+                  }
+                },
+                {
+                  "id": "ru",
+                  "text": {
+                    "ru": "ru",
+                    "kk": "ru",
+                    "en": "ru"
+                  }
+                },
+                {
+                  "id": "yo",
+                  "text": {
+                    "ru": "yo",
+                    "kk": "yo",
+                    "en": "yo"
+                  }
+                }
+              ],
+              "correct": "ro"
+            },
+            {
+              "id": "kt-taxi",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается タクシー?",
+                "kk": "タクシー қалай оқылады?",
+                "en": "How is タクシー read?"
+              },
+              "explanation": {
+                "ru": "タクシー читается takushī.",
+                "kk": "タクシー — takushī деп оқылады.",
+                "en": "タクシー is read takushī."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "nukutsu",
+                  "text": {
+                    "ru": "nukutsu",
+                    "kk": "nukutsu",
+                    "en": "nukutsu"
+                  }
+                },
+                {
+                  "id": "takasu",
+                  "text": {
+                    "ru": "takasu",
+                    "kk": "takasu",
+                    "en": "takasu"
+                  }
+                },
+                {
+                  "id": "takush",
+                  "text": {
+                    "ru": "takushī",
+                    "kk": "takushī",
+                    "en": "takushī"
+                  }
+                },
+                {
+                  "id": "takus",
+                  "text": {
+                    "ru": "takusō",
+                    "kk": "takusō",
+                    "en": "takusō"
+                  }
+                }
+              ],
+              "correct": "takush"
+            },
+            {
+              "id": "kt-mu",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается mu?",
+                "kk": "Қай таңба mu деп оқылады?",
+                "en": "Which character is read mu?"
+              },
+              "explanation": {
+                "ru": "mu — это ム.",
+                "kk": "mu — бұл ム.",
+                "en": "mu is ム."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "ア",
+                    "kk": "ア",
+                    "en": "ア"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "マ",
+                    "kk": "マ",
+                    "en": "マ"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "ム",
+                    "kk": "ム",
+                    "en": "ム"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "メ",
+                    "kk": "メ",
+                    "en": "メ"
+                  }
+                }
+              ],
+              "correct": "k2"
+            },
+            {
+              "id": "kt-chi",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Какой знак читается chi?",
+                "kk": "Қай таңба chi деп оқылады?",
+                "en": "Which character is read chi?"
+              },
+              "explanation": {
+                "ru": "chi — это チ.",
+                "kk": "chi — бұл チ.",
+                "en": "chi is チ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "k0",
+                  "text": {
+                    "ru": "ケ",
+                    "kk": "ケ",
+                    "en": "ケ"
+                  }
+                },
+                {
+                  "id": "k1",
+                  "text": {
+                    "ru": "チ",
+                    "kk": "チ",
+                    "en": "チ"
+                  }
+                },
+                {
+                  "id": "k2",
+                  "text": {
+                    "ru": "テ",
+                    "kk": "テ",
+                    "en": "テ"
+                  }
+                },
+                {
+                  "id": "k3",
+                  "text": {
+                    "ru": "ナ",
+                    "kk": "ナ",
+                    "en": "ナ"
+                  }
+                }
+              ],
+              "correct": "k1"
+            },
+            {
+              "id": "kt-hotel",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «отель» (hoteru).",
+                "kk": "«қонақүй» сөзін катаканамен жазыңыз (hoteru).",
+                "en": "Write “hotel” (hoteru) in katakana."
+              },
+              "explanation": {
+                "ru": "«отель» — ホテル (hoteru).",
+                "kk": "«қонақүй» — ホテル (hoteru).",
+                "en": "“hotel” is ホテル (hoteru)."
+              },
+              "kind": "input",
+              "accepted": [
+                "ホテル"
+              ]
+            },
+            {
+              "id": "kt-coffee",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «кофе» (kōhī).",
+                "kk": "«кофе» сөзін катаканамен жазыңыз (kōhī).",
+                "en": "Write “coffee” (kōhī) in katakana."
+              },
+              "explanation": {
+                "ru": "«кофе» — コーヒー (kōhī).",
+                "kk": "«кофе» — コーヒー (kōhī).",
+                "en": "“coffee” is コーヒー (kōhī)."
+              },
+              "kind": "input",
+              "accepted": [
+                "コーヒー"
+              ]
+            },
+            {
+              "id": "kt-tv",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите катаканой слово «телевизор» (terebi).",
+                "kk": "«теледидар» сөзін катаканамен жазыңыз (terebi).",
+                "en": "Write “TV” (terebi) in katakana."
+              },
+              "explanation": {
+                "ru": "«телевизор» — テレビ (terebi).",
+                "kk": "«теледидар» — テレビ (terebi).",
+                "en": "“TV” is テレビ (terebi)."
+              },
+              "kind": "input",
+              "accepted": [
+                "テレビ"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

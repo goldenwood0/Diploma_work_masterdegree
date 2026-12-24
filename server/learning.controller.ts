@@ -22,6 +22,7 @@ import { QuizChecks } from './quiz-checks.js'
 import { digest } from './passwords.js'
 import { collectWords } from './review.service.js'
 import { searchableContent } from './content-search.js'
+import { toCourseLanguage } from './course-language.js'
 
 const checkpoint = z
   .object({
@@ -43,8 +44,10 @@ export class LearningController {
   @Get("catalog")
   async catalog(@Req() req: AuthRequest) {
     const userId = req.session!.user.id
+    const language = toCourseLanguage(req.session!.user.settings?.learningLanguage)
     const [curricula, progress] = await this.db.$transaction([
       this.db.curriculum.findMany({
+        where: { language },
         orderBy: { id: "asc" },
         include: {
           levels: {
@@ -75,6 +78,7 @@ export class LearningController {
       !!lesson.prerequisiteId && (!byLesson.get(lesson.prerequisiteId)?.completedAt ||
         byLesson.get(lesson.prerequisiteId)?.revision !== lesson.prerequisite?.revision)
     return {
+      language,
       curricula: curricula.map((c) => ({
         ...c,
         levels: c.levels.map((level) => ({
@@ -111,6 +115,7 @@ export class LearningController {
         blocks: { orderBy: { position: "asc" } },
         prerequisite: { select: { revision: true } },
         quiz: { select: { id: true, revision: true, passPercent: true, kind: true } },
+        unit: { select: { level: { select: { curriculum: { select: { language: true } } } } } },
       },
     })
     if (!lesson?.published || !lesson.blocks.length)
@@ -125,8 +130,8 @@ export class LearningController {
       )
         throw new ForbiddenException("Сначала завершите предыдущий урок.")
     }
-    const { draft: _draft, ...publishedLesson } = lesson
-    return publishedLesson
+    const { draft: _draft, unit, ...publishedLesson } = lesson
+    return { ...publishedLesson, language: toCourseLanguage(unit.level.curriculum.language) }
   }
 
   @Get("lessons/:slug")

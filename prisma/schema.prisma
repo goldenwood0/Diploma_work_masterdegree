@@ -92,6 +92,8 @@ model RoleChange {
 model Curriculum {
   id     String @id
   title  Json
+  // Language taught by the course: "zh" (Chinese) or "ja" (Japanese), see server/course-language.ts.
+  language String @default("zh")
   levels CourseLevel[]
 }
 
@@ -201,6 +203,8 @@ model ReviewCard {
   userId     String
   user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
   wordKey    String
+  // Course language of the word; the review queue shows only the learner's current language.
+  language   String @default("zh")
   content    Json
   favorite   Boolean @default(false)
   note       String @default("")
@@ -211,7 +215,7 @@ model ReviewCard {
   createdAt  DateTime @default(now())
   events     ReviewEvent[]
   @@unique([userId, wordKey])
-  @@index([userId, dueAt])
+  @@index([userId, language, dueAt])
 }
 
 model ReviewEvent {
@@ -275,6 +279,8 @@ model UserSettings {
   user                User   @relation(fields: [userId], references: [id], onDelete: Cascade)
   uiLanguage          String @default("ru")
   explanationLanguage String @default("ru")
+  // The language being learned; uiLanguage and explanationLanguage stay independent of it.
+  learningLanguage    String @default("zh")
   timezone            String @default("UTC")
   dailyGoalMinutes    Int    @default(20)
   experience          String @default("beginner")
@@ -307,4 +313,14 @@ model AccountToken {
   createdAt DateTime     @default(now())
   @@index([userId, purpose])
   @@index([expiresAt])
+}
+
+// Spending ledger of the hosted AI tutor: a free hosting disk is wiped on every restart,
+// so a file ledger would forget what was already spent. Local runs keep the file ledger.
+model TutorLedger {
+  id            String @id
+  reservedCents Int    @default(0)
+  inputTokens   Int    @default(0)
+  outputTokens  Int    @default(0)
+  answers       Int    @default(0)
 }

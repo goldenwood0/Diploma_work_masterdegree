@@ -6,6 +6,7 @@ const userSchema = z.object({
   role: z.enum(['STUDENT', 'EDITOR', 'ADMIN']), emailVerifiedAt: z.string().nullable(),
   settings: z.object({
     uiLanguage: z.enum(['ru', 'kk', 'en']), explanationLanguage: z.enum(['ru', 'kk', 'en']),
+    learningLanguage: z.enum(['zh', 'ja']).default('zh'),
     timezone: z.string(), dailyGoalMinutes: z.number(), startLevel: z.number(),
     experience: z.enum(['beginner', 'some', 'experienced']),
     goal: z.enum(['communication', 'study', 'work', 'exam']),
@@ -19,6 +20,11 @@ export type ProfileInput = Omit<Settings, 'onboardingCompletedAt'> & { name: str
 export async function saveProfile(body: ProfileInput) {
   return z.object({ user: userSchema }).parse(await request('/profile', {
     method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+  })).user;
+}
+export async function saveLearningLanguage(learningLanguage: Settings['learningLanguage']) {
+  return z.object({ user: userSchema }).parse(await request('/profile/learning-language', {
+    method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ learningLanguage }),
   })).user;
 }
 export async function currentAccount() {

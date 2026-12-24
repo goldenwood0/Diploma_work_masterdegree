@@ -14,11 +14,11 @@ export class LevelCardController {
     const userId = req.session!.user.id;
     const [profile, curricula, cards] = await this.db.$transaction([
       this.db.levelCard.findUnique({ where: { userId }, select: publicCard }),
-      this.db.curriculum.findMany({ orderBy: { id: 'asc' }, select: { id: true, title: true, levels: { orderBy: { number: 'asc' }, select: { number: true, units: { select: { lessons: {
+      this.db.curriculum.findMany({ orderBy: { id: 'asc' }, select: { id: true, language: true, title: true, levels: { orderBy: { number: 'asc' }, select: { number: true, units: { select: { lessons: {
         where: { published: true, blocks: { some: {} } },
         select: { progress: { where: { userId }, select: { completedAt: true } }, blocks: { where: { kind: 'vocabulary' }, select: { content: true } } },
       } } } } } } }),
-      this.db.reviewCard.findMany({ where: { userId }, select: { wordKey: true, interval: true, content: true } }),
+      this.db.reviewCard.findMany({ where: { userId }, select: { language: true, wordKey: true, interval: true, content: true } }),
     ]);
     return { profile, courses: curricula.map(course => courseSummary(course, cards)).filter(course => course.totalLessons > 0) };
   }

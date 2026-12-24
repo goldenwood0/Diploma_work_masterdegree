@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent 
 import { ApiError } from '../api/client';
 import { avatars, getLevelCard, saveLevelCard, type CardProfile, type LevelCardData } from '../api/levelCard';
 import { getStats, type LearningStats } from '../api/stats';
+import { levelLabel } from '../app/course';
 import { avatarStyle, cardFile, cardHeight, cardWidth, drawLevelCard, preparePhoto, type CardContent } from '../app/levelCardImage';
 import { useLanguage } from '../i18n/LanguageProvider';
 
@@ -45,7 +46,7 @@ export default function LevelCard() {
       wordsLabel: t('слов знаю'),
       courses: courses.map(course => ({
         name: course.title[language].split(' · ')[0],
-        level: courseLevelName(course.id, course.courseLevel, t('Кана')),
+        level: course.courseLevel === null ? '' : t(levelLabel(course.language, course.courseLevel)),
         words: course.knownWords, total: course.totalWords,
         totalLabel: `${t('Слов в курсе')}: ${course.totalWords}`,
       })),
@@ -155,10 +156,4 @@ export default function LevelCard() {
       </div>
     </div>}
   </section>;
-}
-
-function courseLevelName(courseId: string, level: number | null, alphabet: string) {
-  if (level === null) return '';
-  if (courseId === 'jlpt') return level === 0 ? alphabet : `JLPT N${6 - level}`;
-  return `HSK ${level}`;
 }

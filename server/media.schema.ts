@@ -1,7 +1,9 @@
 import { BadRequestException } from '@nestjs/common';
 import { z } from 'zod';
 export const localAudio = /^\/api\/media\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/file$/;
-export const audioUrlSchema = z.union([z.string().regex(localAudio), z.url().max(2000).refine(value => new URL(value).protocol === 'https:' && !new URL(value).username && !new URL(value).password)]);
+// Recordings shipped with the site (public/audio).
+export const siteAudio = /^\/audio\/[a-z]{2}\/[0-9a-f]{12}\.mp3$/;
+export const audioUrlSchema = z.union([z.string().regex(localAudio), z.string().regex(siteAudio), z.url().max(2000).refine(value => new URL(value).protocol === 'https:' && !new URL(value).username && !new URL(value).password)]);
 export const mediaMetadata = z.object({ name: z.string().trim().min(1).max(200), author: z.string().trim().min(1).max(200), license: z.string().trim().min(1).max(200), sourceUrl: z.url().max(2000).startsWith('https://'), licenseUrl: z.url().max(2000).startsWith('https://') }).strict();
 export const maxAudioBytes = 5 * 1024 * 1024;
 

@@ -11,11 +11,12 @@
     "format": "oxfmt",
     "server:build": "tsc -p server/tsconfig.json",
     "server:dev": "node --env-file=.env dist-server/main.js",
+    "start:hosted": "node scripts/start-hosted.mjs",
     "db:generate": "prisma generate",
     "db:deploy": "prisma migrate deploy",
     "db:migrate": "prisma migrate dev",
     "db:seed": "node --env-file=.env dist-server/seed.js",
-    "test:server": "node --env-file=.env --test --test-concurrency=1 dist-server/auth.test.js dist-server/learning.test.js dist-server/quiz.test.js dist-server/analytics.test.js dist-server/tutor.test.js dist-server/tutor-openai.test.js dist-server/tutor-claude.test.js dist-server/tutor-ollama.test.js dist-server/quiz-checks.test.js",
+    "test:server": "node --env-file=.env --test --test-concurrency=1 dist-server/auth.test.js dist-server/learning.test.js dist-server/quiz.test.js dist-server/analytics.test.js dist-server/tutor.test.js dist-server/tutor-openai.test.js dist-server/tutor-claude.test.js dist-server/tutor-ollama.test.js dist-server/quiz-checks.test.js dist-server/hosted.test.js",
     "test:excel": "node scripts/test-vocabulary-excel.cjs",
     "test:voice": "node --test scripts/test-voice.cjs",
     "test:dashboard": "node scripts/test-dashboard.cjs",
@@ -27,7 +28,8 @@
     "test:stroke-matching": "node scripts/test-stroke-matching.cjs",
     "test:csv": "node scripts/test-vocabulary-csv.cjs",
     "test:i18n": "node scripts/check-i18n.cjs",
-    "test:pinyin": "node scripts/test-pinyin-helper.cjs"
+    "test:pinyin": "node scripts/test-pinyin-helper.cjs",
+    "test:japanese": "node scripts/test-japanese.cjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

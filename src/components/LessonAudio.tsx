@@ -1,10 +1,13 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
+import { isSiteAudio } from "../api/media"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
   const { t, explanationLanguage } = useLanguage()
+  const course = useCourse()
   const ref = useRef<HTMLAudioElement>(null)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
@@ -83,13 +86,13 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
       </div>
       {transcript && (
         <div>
-          <p lang="zh-CN" className="text-4xl sc-text">
+          <p lang={course.lang} className="text-3xl sc-text whitespace-pre-line leading-relaxed">
             {content.hanzi}
           </p>
-          <p className="text-lg mt-2">{content.pinyin}</p>
+          <p className="text-lg mt-2 whitespace-pre-line">{content.pinyin}</p>
         </div>
       )}
-      {translation && <p>{content.translation[explanationLanguage]}</p>}
+      {translation && <p className="whitespace-pre-line">{content.translation[explanationLanguage]}</p>}
       <p className="text-xs text-foreground/60">
         <a
           className="underline"
@@ -108,7 +111,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         >
           {content.license}
         </a>{" "}
-        · {t("Запись без изменений")}
+        · {t(isSiteAudio(content.audioUrl) ? "Синтезированный голос" : "Запись без изменений")}
       </p>
       <VoicePractice reference={ref} onCaptureChange={setCapturing} />
     </div>
