@@ -8,6 +8,8 @@ import { useLanguage } from "../i18n/LanguageProvider"
 import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses } from "../app/course"
 import Cognate from "../components/Cognate"
+import WordPicture from "../components/study/WordPicture"
+import { useMemory } from "../content/memory"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
@@ -30,6 +32,7 @@ export default function Lesson({
 }) {
   const { t, language, explanationLanguage } = useLanguage()
   const [lesson, setLesson] = useState<LessonData | null>(null)
+  const memories = useMemory(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
   const [error, setError] = useState("")
   const [saving, setSaving] = useState(false)
@@ -204,14 +207,16 @@ export default function Lesson({
             {block.kind === "vocabulary" && (
               <div className="grid sm:grid-cols-2 gap-4">
                 {block.content.words.map((word) => (
-                  <div key={word.hanzi} className="bg-secondary rounded-xl p-5">
-                    <p lang={courses[lesson.language].lang} className="text-4xl sc-text">
+                  <div key={word.hanzi} className="flex flex-col gap-3 rounded-xl bg-secondary p-5">
+                    <WordPicture memory={memories[word.hanzi]} />
+                    <div><p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
+                    {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
                     <Cognate word={word} />
-                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div>
+                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
                   </div>
                 ))}
               </div>

@@ -13,7 +13,7 @@ function load(file, deps) {
   vm.runInNewContext(code, scope); return scope.exports;
 }
 const language = { useLanguage: () => ({ t: x => x, explanationLanguage: 'ru' }) };
-const hsk = load('src/components/HskBadge.tsx', { '../api/hsk2015.json': require('../src/api/hsk2015.json'), '../i18n/LanguageProvider': language });
+const hsk = load('src/components/HskBadge.tsx', { '../api/hsk2015.json': require('../src/api/hsk2015.json'), '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN' }) }, '../i18n/LanguageProvider': language });
 assert.equal(hsk.hskLevel('你'), 1);
 assert.equal(hsk.hskLevel('你好世界'), undefined);
 const { normalizeSearch } = load('src/api/vocabulary.ts', { './client': {} });
@@ -26,6 +26,11 @@ const page = load('src/pages/Dictionary.tsx', {
   '../i18n/LanguageProvider': language,
   '../api/vocabulary': { normalizeSearch, loadVocabulary: async () => [{ ...word }], markKnowledge: async (_, known) => { writes++; word.known = known; word.inReviews = true; } },
   '../components/HskBadge': hsk,
+  '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN' }) },
+  '../components/Cognate': { __esModule: true, default: () => null },
+  '../components/study/WordPicture': { __esModule: true, default: () => null },
+  '../components/study/PictureCredits': { __esModule: true, default: () => null },
+  '../content/memory': { useMemory: () => ({}) },
   '../components/CharacterPractice': { __esModule: true, default: () => React.createElement('div', { 'data-writing': true }) },
 }).default;
 (async () => {

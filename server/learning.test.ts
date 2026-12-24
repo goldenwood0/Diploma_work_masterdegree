@@ -8,7 +8,7 @@ import { createApp } from "./app.js"
 import { Database } from "./database.js"
 import { digest, newToken } from "./passwords.js"
 import { wavDuration } from './media.schema.js';
-import { schedule } from './review.service.js';
+import { nextIntervals, schedule } from './review.service.js';
 import { localDay } from './analytics.js';
 import { uncovered, timeByDay } from './study-time.js';
 import { ReminderService } from './reminder.service.js';
@@ -492,7 +492,7 @@ test('review scheduling rejects early and stale writes and repeats idempotently'
   const results = await Promise.all([rating(card.id, body), rating(card.id, body)]);
   assert.ok(results.some(r => r.status === 200)); assert.ok(results.every(r => [200, 409].includes(r.status)));
   const result = (await rating(card.id, body).expect(200)).body;
-  assert.equal(result.interval, 1); assert.equal(result.version, 1);
+  assert.equal(result.interval, 2); assert.equal(result.version, 1); assert.deepEqual(result.next, { again: 0, hard: 2, good: 4, easy: 6 });
   assert.equal(await db.reviewEvent.count({ where: { cardId: card.id } }), 1);
   await rating(card.id, { ...body, rating: 'easy' }).expect(409);
   await rating(card.id, { ...body, requestId: randomUUID(), version: 1 }).expect(409);
@@ -514,6 +514,16 @@ test('daily new-card limit is enforced by the server and accounts for profile ti
   assert.equal((await reviews().expect(200)).body.remainingNew, 10);
   await rating(cards[10].id, { requestId: randomUUID(), version: 0, rating: 'good' }).expect(200);
 });
+test('a forgotten card can be answered again in the same session, a scheduled one cannot', async () => {
+  const card = await newCard('再');
+  assert.deepEqual((await reviews().expect(200)).body.cards[0].next, { again: 0, hard: 1, good: 2, easy: 4 });
+  const answer = (version: number, value: string) => rating(card.id, { requestId: randomUUID(), version, rating: value });
+  assert.equal((await answer(0, 'again').expect(200)).body.interval, 0);
+  const again = (await answer(1, 'again').expect(200)).body;
+  assert.equal(again.version, 2); assert.equal(again.repetitions, 0);
+  assert.equal((await answer(2, 'hard').expect(200)).body.interval, 1);
+  await answer(3, 'good').expect(409);
+});
 test('review intervals have stable UTC durations, reset on again and remain bounded', () => {
   const now = new Date('2026-03-08T06:59:00Z');
   assert.equal(schedule(10, 3, 'again', now).dueAt.getTime() - now.getTime(), 600000);
@@ -522,6 +532,10 @@ test('review intervals have stable UTC durations, reset on again and remain boun
   assert.equal(schedule(10, 3, 'good', now).interval, 20);
   assert.equal(schedule(0, 0, 'easy', now).interval, 4);
   assert.equal(schedule(365, 100, 'easy', now).interval, 365);
+  for (let interval = 0; interval < 100; interval++) {
+    const next = nextIntervals(interval);
+    assert.ok(next.again < next.hard && next.hard < next.good && next.good < next.easy, `Equal buttons at interval ${interval}`);
+  }
   assert.equal(schedule(1, 1, 'good', now).dueAt.getTime() - now.getTime(), 2 * 86400000);
 });
 
