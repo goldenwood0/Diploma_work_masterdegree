@@ -1,4 +1,4 @@
-# Public demo of ZhPath on Render's free plan. Draft: not deployed or tested on Render yet.
+# Public demo of ZhPath on Render's free plan. Instructions: docs/DEPLOY.md
 databases:
   - name: zhpath-db
     plan: free
@@ -35,6 +35,12 @@ services:
       - key: ANTHROPIC_API_KEY
         sync: false
       # Random passwords created by Render; see them in the service's Environment tab.
+      # Friends register at https://<site>/#/register?invite=<this code>. Change it to stop new accounts.
+      - key: ZHPATH_INVITE_CODE
+        generateValue: true
+      # AI requests per account per day.
+      - key: ZHPATH_TUTOR_DAILY_LIMIT
+        value: "20"
       - key: STUDENT_PASSWORD
         generateValue: true
       - key: ADMIN_PASSWORD

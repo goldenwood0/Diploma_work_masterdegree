@@ -11,9 +11,11 @@ const schema = z.object({
   SMTP_USER: z.string().optional(),
   SMTP_PASSWORD: z.string().optional(),
   MAIL_FROM: z.string().min(1).default('ZhPath <noreply@zhpath.local>'),
-  // Public hosting: serves the built site itself, closes registration, keeps the AI budget in the database.
+  // Public hosting: serves the built site itself, registration by invite link only, keeps the AI budget in the database.
   ZHPATH_HOSTED: z.enum(['true', 'false']).default('false'),
   ZHPATH_TUTOR_BUDGET_CENTS: z.coerce.number().int().min(0).max(500).default(200),
+  ZHPATH_TUTOR_DAILY_LIMIT: z.coerce.number().int().min(0).max(200).default(20),
+  ZHPATH_INVITE_CODE: z.string().min(16).optional(),
   REMINDERS_ENABLED: z.enum(['true', 'false']).default('false'),
 });
 

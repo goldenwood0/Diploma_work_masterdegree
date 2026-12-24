@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { getConfig } from './config.js';
 import type { Database } from './database.js';
+import { isHosted } from './hosted.js';
 import { TutorBudget } from './tutor-budget.js';
 import { DatabaseTutorBudget } from './tutor-ledger.js';
 import { CLAUDE_MODEL, CLAUDE_RESERVE_CENTS, ClaudeTutorProvider } from './tutor-claude.js';
@@ -69,7 +70,7 @@ export function createTutorProvider(db?: Database): TutorProvider {
   }
   if (choice === 'claude') {
     if (!process.env.ANTHROPIC_API_KEY) return unconfiguredProvider;
-    if (process.env.ZHPATH_HOSTED === 'true') {
+    if (isHosted()) {
       if (!db) return unconfiguredProvider;
       return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new DatabaseTutorBudget(db, { id: 'claude', reserveCents: CLAUDE_RESERVE_CENTS, limitCents: getConfig().ZHPATH_TUTOR_BUDGET_CENTS }));
     }

@@ -2,15 +2,16 @@ import { Body, Controller, Get, HttpCode, Post, Req, Res, UseGuards } from '@nes
 import type { Response } from 'express';
 import { z } from 'zod';
 import { AuthService } from './auth.service.js';
-import { AuthRateGuard, cookieName, OpenRegistrationGuard, SessionGuard, type AuthRequest } from './security.js';
+import { AuthRateGuard, cookieName, SessionGuard, type AuthRequest } from './security.js';
 import { credentialsSchema, emailSchema, parse, passwordSchema, registerSchema, tokenSchema } from './validation.js';
 import { getConfig } from './config.js';
+import { MailAvailableGuard } from './hosted.js';
 
 @Controller('auth')
 export class AuthController {
   constructor(private auth: AuthService) {}
 
-  @Post('register') @UseGuards(OpenRegistrationGuard, AuthRateGuard)
+  @Post('register') @UseGuards(AuthRateGuard)
   register(@Body() body: unknown) { return this.auth.register(parse(registerSchema, body)); }
 
   @Post('login') @HttpCode(200) @UseGuards(AuthRateGuard)
@@ -39,10 +40,10 @@ export class AuthController {
     return { message: 'Все сессии завершены.' };
   }
 
-  @Post('resend-verification') @HttpCode(200) @UseGuards(OpenRegistrationGuard, AuthRateGuard)
+  @Post('resend-verification') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   resend(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'VERIFY_EMAIL'); }
 
-  @Post('forgot-password') @HttpCode(200) @UseGuards(OpenRegistrationGuard, AuthRateGuard)
+  @Post('forgot-password') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   forgot(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'RESET_PASSWORD'); }
 
   @Post('verify-email') @HttpCode(200) @UseGuards(AuthRateGuard)

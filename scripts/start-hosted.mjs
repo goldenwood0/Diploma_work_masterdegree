@@ -1,8 +1,8 @@
 // Starts ZhPath on a public host (see render.yaml). One process serves the site and the API.
-// The first start applies migrations and loads the HSK 1 course; later starts (a free host restarts
+// The first start applies migrations and loads the course; later starts (a free host restarts
 // after every sleep) see that the work is done and go straight to the server. Never used on the laptop.
 import { spawn } from 'node:child_process';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { PrismaClient } from '@prisma/client';
 import { hashPassword, verifyPassword } from '../dist-server/passwords.js';
 
@@ -25,8 +25,13 @@ const run = (args, extra = {}) => new Promise((resolve, reject) => {
 });
 
 const db = new PrismaClient();
-const modules = ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json'];
-const lastSlug = JSON.parse(readFileSync(modules.at(-1), 'utf8')).lessons.at(-1).slug;
+// Course files in loading order. A file missing from this version of the site (Japanese, before it is merged) is skipped;
+// when a later version brings it, the next start loads it into the existing database.
+const modules = ['docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json', 'docs/ja-content/hiragana.json', 'docs/ja-content/katakana.json', 'docs/ja-content/n5-module1.json'].filter(file => existsSync(file));
+async function pendingModules() {
+  const published = new Set((await db.lesson.findMany({ where: { published: true }, select: { slug: true } })).map(lesson => lesson.slug));
+  return modules.filter(file => JSON.parse(readFileSync(file, 'utf8')).lessons.some(lesson => !published.has(lesson.slug)));
+}
 
 async function migrated() {
   const expected = readdirSync('prisma/migrations', { withFileTypes: true }).filter(entry => entry.isDirectory()).length;
@@ -46,8 +51,8 @@ async function account(email, name, role, password) {
 }
 
 if (!await migrated()) await run(['node_modules/prisma/build/index.js', 'migrate', 'deploy']);
-const loaded = await db.lesson.count({ where: { slug: lastSlug, published: true } }) === 1;
-if (!loaded) await run(['dist-server/seed.js']);
+const pending = await pendingModules();
+if (pending.length) await run(['dist-server/seed.js']);
 await account('student@zhpath.local', 'Демо Ученик', 'STUDENT', STUDENT_PASSWORD);
 await account(adminEmail, 'Администратор', 'ADMIN', ADMIN_PASSWORD);
 await db.$disconnect();
@@ -55,10 +60,10 @@ await db.$disconnect();
 delete env.STUDENT_PASSWORD; delete env.ADMIN_PASSWORD;
 
 await import('../dist-server/main.js');
-if (!loaded) {
+if (pending.length) {
   const credentials = { ZHPATH_ADMIN_EMAIL: adminEmail, ZHPATH_ADMIN_PASSWORD: ADMIN_PASSWORD };
-  // Module 1 replaces the four seeded pilot lessons; modules 2 and 3 are appended.
-  await run(['scripts/load-hsk1-module.mjs', modules[0], '--publish', '--update'], credentials);
-  for (const file of modules.slice(1)) await run(['scripts/load-hsk1-module.mjs', file, '--publish'], credentials);
-  console.log('HSK 1 course loaded');
+  // First start only: module 1 replaces the four seeded pilot lessons (this resets progress on them).
+  if (pending.includes(modules[0])) await run(['scripts/load-hsk1-module.mjs', 'docs/hsk1-audit/proposed-content.json', '--publish', '--update'], credentials);
+  for (const file of pending) await run(['scripts/load-hsk1-module.mjs', file, '--publish'], credentials);
+  console.log('Course content loaded');
 }

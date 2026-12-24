@@ -4,8 +4,8 @@ import { Controller, Get, Module } from '@nestjs/common';
 import { APP_GUARD, NestFactory } from '@nestjs/core';
 import cookieParser from 'cookie-parser';
 import helmet from 'helmet';
-import { fileURLToPath } from 'node:url';
 import type { NestExpressApplication } from '@nestjs/platform-express';
+import { isHosted, serveHostedSite } from './hosted.js';
 import { Database } from './database.js';
 import { AuthService } from './auth.service.js';
 import { Mailer } from './mailer.js';
@@ -41,15 +41,7 @@ export async function createApp() {
   getConfig();
   const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'], rawBody: false });
   app.setGlobalPrefix('api');
-  if (getConfig().ZHPATH_HOSTED === 'true') {
-    // The hosting proxy ends TLS; trust only its own (last) hop, so visitors cannot fake their address.
-    app.set('trust proxy', 1);
-    // Lesson audio comes from Wikimedia and other https sources; voice recordings are blob: URLs.
-    app.use(helmet({ contentSecurityPolicy: { directives: { 'media-src': ["'self'", 'blob:', 'https:'] } } }));
-    app.useStaticAssets(fileURLToPath(new URL('../dist', import.meta.url)), {
-      setHeaders: (res, path) => { res.setHeader('Cache-Control', /[\\/]assets[\\/]/.test(path) ? 'public, max-age=31536000, immutable' : 'no-cache'); },
-    });
-  } else app.use(helmet());
+  if (isHosted()) serveHostedSite(app); else app.use(helmet());
   app.use(cookieParser());
   app.use((_req: unknown, res: { setHeader: (name: string, value: string) => void }, next: () => void) => {
     res.setHeader('Cache-Control', 'no-store'); next();

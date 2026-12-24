@@ -13,6 +13,7 @@ export async function askTutor(input: { lessonSlug?: string; mode: TutorMode; te
 export function tutorError(error: unknown, singleQuestion = false) {
   if (!(error instanceof ApiError)) return 'Помощник вернул некорректный ответ.';
   if (error.status === 503) return 'ИИ-провайдер пока не настроен. Ответы ИИ недоступны.';
+  if (error.message === 'TUTOR_DAILY_LIMIT') return 'На сегодня вопросы к ИИ закончились. Возвращайтесь завтра.';
   if (error.status === 429) return 'Лимит запросов. Подождите минуту и повторите.';
   if (error.status === 402) return 'Бюджет ИИ исчерпан или его учёт недоступен. Обратитесь к администратору.';
   if (error.status === 504) return 'Помощник не успел ответить. Попробуйте ещё раз.';

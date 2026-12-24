@@ -597,9 +597,25 @@ export const messages: Record<string, { en: string; kk: string }> = {
     "en": "Too many requests. Please try later.",
     "kk": "Сұрау тым көп. Кейінірек көріңіз."
   },
-  "На демонстрационном сайте регистрация закрыта. Войдите с выданным аккаунтом.": {
-    "en": "Registration is closed on the demo site. Sign in with the account you were given.",
-    "kk": "Демонстрациялық сайтта тіркелу жабық. Берілген аккаунтпен кіріңіз."
+  "Письма на этом сайте пока не отправляются. Напишите автору сайта.": {
+    "en": "This site does not send emails yet. Please contact the site author.",
+    "kk": "Бұл сайт әзірге хат жібермейді. Сайт авторына жазыңыз."
+  },
+  "Регистрация только по приглашению. Откройте ссылку, которую прислал автор сайта.": {
+    "en": "Registration is by invitation only. Open the link the site author sent you.",
+    "kk": "Тіркелу тек шақыру бойынша. Сайт авторы жіберген сілтемені ашыңыз."
+  },
+  "Этот email уже зарегистрирован. Войдите в аккаунт.": {
+    "en": "This email is already registered. Sign in to your account.",
+    "kk": "Бұл email тіркелген. Аккаунтыңызға кіріңіз."
+  },
+  "Аккаунт создан. Теперь можно войти.": {
+    "en": "Your account is ready. You can sign in now.",
+    "kk": "Аккаунт жасалды. Енді кіруге болады."
+  },
+  "На сегодня вопросы к ИИ закончились. Возвращайтесь завтра.": {
+    "en": "You have used today's AI questions. Come back tomorrow.",
+    "kk": "Бүгінгі ЖИ сұрақтары таусылды. Ертең қайта келіңіз."
   },
   "Слишком много попыток. Попробуйте через 15 минут.": {
     "en": "Too many attempts. Try again in 15 minutes.",
