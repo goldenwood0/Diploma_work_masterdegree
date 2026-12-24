@@ -1,7 +1,10 @@
 import { Check, ChevronDown, Lock, Search, SlidersHorizontal, X } from "lucide-react"
 import { useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from "react"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useSimple } from "../app/appearance"
+import { levelLabel, useCourse, type CourseLanguage } from "../app/course"
 import useCatalog from "../app/useCatalog"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 import type { Screen } from "../app/routes"
 import type { CatalogData } from "../api/learning"
 
@@ -18,14 +21,15 @@ const MOBILE_PAGE = 4
 
 // ПР4 user flow: «из урока — к поиску». The search and filters survive a trip to a lesson
 // and back within this browser tab; the header search still wins with its own ?q=.
-const VIEW_KEY = "zhpath:catalog-view"
+// Each course language keeps its own view: level numbers mean different exams.
+const viewKey = (language: CourseLanguage) => language === "zh" ? "zhpath:catalog-view" : `zhpath:catalog-view:${language}`
 type View = { query: string; levels: number[]; status: Status; sort: Sort }
-function readView(): Partial<View> {
+function readView(language: CourseLanguage): Partial<View> {
   try {
-    const value = JSON.parse(sessionStorage.getItem(VIEW_KEY) ?? "{}")
+    const value = JSON.parse(sessionStorage.getItem(viewKey(language)) ?? "{}")
     return {
       query: typeof value.query === "string" ? value.query.slice(0, 200) : undefined,
-      levels: Array.isArray(value.levels) ? value.levels.filter((n: unknown): n is number => Number.isInteger(n) && (n as number) >= 1 && (n as number) <= 6) : undefined,
+      levels: Array.isArray(value.levels) ? value.levels.filter((n: unknown): n is number => Number.isInteger(n) && (n as number) >= 0 && (n as number) <= 6) : undefined,
       status: ["all", "available", "completed"].includes(value.status) ? value.status : undefined,
       sort: ["course", "available"].includes(value.sort) ? value.sort : undefined,
     }
@@ -40,15 +44,19 @@ export default function Catalog({
   onNavigate: (screen: Screen, slug?: string) => void
 }) {
   const { t, language } = useLanguage()
+  const course = useCourse()
+  // "Simple screen": only lessons that can be opened now, without filters.
+  const simple = useSimple()
+  const label = (level: number) => t(levelLabel(course.language, level))
   const { data, error, retry } = useCatalog()
-  const [saved] = useState(readView)
+  const [saved] = useState(() => readView(course.language))
   const [query, setQuery] = useState(() => hashParams().get("q") ?? saved.query ?? "")
   const [levels, setLevels] = useState<number[]>(saved.levels ?? [])
   const [status, setStatus] = useState<Status>(saved.status ?? "all")
   const [sort, setSort] = useState<Sort>(saved.sort ?? "course")
   useEffect(() => {
-    try { sessionStorage.setItem(VIEW_KEY, JSON.stringify({ query, levels, status, sort })) } catch { /* storage unavailable: nothing to restore */ }
-  }, [query, levels, status, sort])
+    try { sessionStorage.setItem(viewKey(course.language), JSON.stringify({ query, levels, status, sort })) } catch { /* storage unavailable: nothing to restore */ }
+  }, [course.language, query, levels, status, sort])
   const [sheetOpen, setSheetOpen] = useState(false)
   const [showAll, setShowAll] = useState(false)
   const asideSearch = useRef<HTMLInputElement>(null)
@@ -88,11 +96,12 @@ export default function Catalog({
   const completed = all.filter((item) => item.lesson.progress.completedAt).length
   const next = all.find((item) => isOpen(item.lesson))?.lesson
 
-  const terms = normalize(query).split(" ").filter(Boolean)
+  const terms = simple ? [] : normalize(query).split(" ").filter(Boolean)
   const filterCount = levels.length + (status !== "all" ? 1 : 0) + (terms.length ? 1 : 0)
   const matches = all.filter(({ curriculum, level, unit, lesson }) => {
+    if (simple) return !lesson.locked
     const text = normalize(
-      [`HSK ${level.number}`, ...Object.values(curriculum.title), ...Object.values(unit.title), ...Object.values(lesson.title), lesson.searchText].join(" "),
+      [label(level.number), ...Object.values(curriculum.title), ...Object.values(unit.title), ...Object.values(lesson.title), lesson.searchText].join(" "),
     )
     return (
       terms.every((term) => text.includes(term)) &&
@@ -130,7 +139,7 @@ export default function Catalog({
       onStatus={setStatus}
     />
   )
-  // Numbering restarts in every HSK level.
+  // Numbering restarts in every level.
   const lessonNumber = (lesson: Lesson) => {
     const level = all.find((item) => item.lesson.id === lesson.id)?.level
     return all.filter((item) => item.level === level).findIndex((item) => item.lesson.id === lesson.id) + 1
@@ -147,9 +156,11 @@ export default function Catalog({
         </nav>
         <h1 className="text-3xl font-bold text-dark-green tablet:text-4xl">{t("Курсы")}</h1>
         <p className="text-muted-foreground tablet:text-lg">
-          {t("Пилотный курс HSK. Материалы проходят методическую проверку.")}
+          {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана и JLPT N5. Материалы проходят методическую проверку.")}
         </p>
+        {course.language === "ja" && <div className="flex flex-wrap gap-2 pt-1"><a href="#/kana" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
+      {!simple && <LanguageIntroLink />}
 
       {error ? (
         <div role="alert" className="space-y-2">
@@ -161,8 +172,8 @@ export default function Catalog({
       ) : all.length === 0 ? (
         <p>{t("Материалы готовятся.")}</p>
       ) : (
-        <div className="grid gap-6 desktop:grid-cols-[282px_minmax(0,1fr)]">
-          <aside className="hidden space-y-6 desktop:block">
+        <div className={`grid gap-6 ${simple ? "" : "desktop:grid-cols-[282px_minmax(0,1fr)]"}`}>
+          {!simple && <aside className="hidden space-y-6 desktop:block">
             <div className="rounded-2xl border border-border bg-card p-6">
               <h2 className="mb-4 text-xl font-bold text-dark-green">{t("Фильтры")}</h2>
               {fields("aside", asideSearch)}
@@ -178,14 +189,14 @@ export default function Catalog({
               <p>{t("уроков пройдено")}</p>
               <Segments done={completed} total={all.length} />
             </div>
-          </aside>
+          </aside>}
 
           <div className="min-w-0 space-y-6">
             {next && (
-              <div className="space-y-3 rounded-2xl bg-primary p-5 text-primary-foreground tablet:hidden">
-                <p className="text-sm font-bold uppercase tracking-wide text-accent">{t("Продолжить обучение")}</p>
+              <div className="space-y-3 hero-pattern rounded-2xl bg-primary p-5 text-primary-foreground tablet:hidden">
+                <p className="text-sm font-bold uppercase tracking-wide text-primary-accent">{t("Продолжить обучение")}</p>
                 <p className="text-2xl font-bold">{next.title[language]}</p>
-                <p>HSK {all.find((item) => item.lesson === next)?.level.number} · {next.minutes} {t("мин")} · {next.progress.nextBlock}/{next.blockCount} {t("блоков")}</p>
+                <p>{label(all.find((item) => item.lesson === next)?.level.number ?? 1)} · {next.minutes} {t("мин")} · {next.progress.nextBlock}/{next.blockCount} {t("блоков")}</p>
                 <div className="flex items-center justify-between gap-3 text-sm">
                   <span>{t("Пройдено уроков")}: {completed} / {all.length}</span>
                   <Segments done={completed} total={all.length} light />
@@ -201,7 +212,7 @@ export default function Catalog({
               <Segments done={completed} total={all.length} />
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
+            {!simple && <div className="flex flex-wrap items-center gap-3">
               <button type="button" onClick={() => setSheetOpen(true)} aria-haspopup="dialog"
                 className="flex min-h-12 items-center gap-2 rounded-xl border border-border bg-card px-4 font-bold text-dark-green desktop:hidden">
                 <SlidersHorizontal size={20} aria-hidden="true" />
@@ -209,7 +220,7 @@ export default function Catalog({
               </button>
               <div className="contents desktop:hidden">
                 {levels.map((n) => (
-                  <Chip key={n} label={`HSK ${n}`} onRemove={() => setLevels(levels.filter((l) => l !== n))} />
+                  <Chip key={n} label={label(n)} onRemove={() => setLevels(levels.filter((l) => l !== n))} />
                 ))}
                 {status !== "all" && <Chip label={t(status === "available" ? "Доступные" : "Пройденные")} onRemove={() => setStatus("all")} />}
                 {terms.length > 0 && <Chip label={`«${query.trim()}»`} onRemove={() => setQuery("")} />}
@@ -225,9 +236,9 @@ export default function Catalog({
                   <ChevronDown size={18} aria-hidden="true" className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" />
                 </span>
               </label>
-            </div>
+            </div>}
 
-            <p role="status" className={filterCount ? "font-semibold" : "sr-only"}>
+            <p role="status" className={filterCount && !simple ? "font-semibold" : "sr-only"}>
               {t("Найдено уроков")}: {matches.length}
             </p>
 
@@ -240,7 +251,7 @@ export default function Catalog({
               groups.map(({ unit, level, items }) => (
                 <section key={unit.id} className="space-y-4">
                   <div>
-                    <h2 className="text-2xl font-bold text-dark-green tablet:text-3xl">HSK {level.number} · {unit.title[language]}</h2>
+                    <h2 className="text-2xl font-bold text-dark-green tablet:text-3xl">{label(level.number)} · {unit.title[language]}</h2>
                     <p className="text-muted-foreground">{t("Уроков")}: {items.length}</p>
                   </div>
                   <ul className="grid grid-cols-1 gap-4 tablet:grid-cols-2 tablet:gap-5 desktop:grid-cols-3 desktop:gap-6">
@@ -265,9 +276,9 @@ export default function Catalog({
               </button>
             )}
 
-            {emptyLevels.length > 0 && filterCount === 0 && (
+            {!simple && emptyLevels.length > 0 && filterCount === 0 && (
               <p className="rounded-2xl border border-dashed border-border p-5 text-muted-foreground">
-                {emptyLevels.map((n) => `HSK ${n}`).join(" · ")} — {t("Материалы готовятся.")}
+                {emptyLevels.map(label).join(" · ")} — {t("Материалы готовятся.")}
               </p>
             )}
           </div>
@@ -285,9 +296,9 @@ export default function Catalog({
 
 function Segments({ done, total, light = false }: { done: number; total: number; light?: boolean }) {
   return (
-    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1">
+    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1 overflow-hidden">
       {Array.from({ length: total }, (_, i) => (
-        <span key={i} className={`h-2 min-w-0 flex-1 rounded-full ${i < done ? (light ? "bg-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
+        <span key={i} className={`h-2 min-w-0 flex-1 rounded-full ${i < done ? (light ? "bg-primary-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
       ))}
     </span>
   )
@@ -311,6 +322,7 @@ function LessonCard({ lesson, level, number, isNext, onOpen }: {
   onOpen: () => void
 }) {
   const { t, language } = useLanguage()
+  const course = useCourse()
   const done = !!lesson.progress.completedAt
   return (
     <article className="flex h-full flex-col gap-3 rounded-2xl border border-border bg-card p-5 tablet:p-6">
@@ -318,7 +330,7 @@ function LessonCard({ lesson, level, number, isNext, onOpen }: {
         {lesson.locked ? <Lock size={28} /> : `${t("Урок")} ${number}`}
       </div>
       <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-lg bg-secondary px-3 py-1 text-sm font-bold text-dark-green">HSK {level}</span>
+        <span className="rounded-lg bg-secondary px-3 py-1 text-sm font-bold text-dark-green">{t(levelLabel(course.language, level))}</span>
         {done ? (
           <span className="ml-auto flex items-center gap-1 text-sm text-muted-foreground"><Check size={16} aria-hidden="true" />{t("Пройден")}</span>
         ) : lesson.locked ? (
@@ -358,6 +370,7 @@ function FilterFields({ prefix, searchRef, query, onQuery, levelNumbers, levels,
   onStatus: (value: Status) => void
 }) {
   const { t } = useLanguage()
+  const course = useCourse()
   const option = "flex min-h-11 cursor-pointer items-center gap-3"
   const control = "size-5 shrink-0 accent-[var(--color-primary)]"
   return (
@@ -367,10 +380,10 @@ function FilterFields({ prefix, searchRef, query, onQuery, levelNumbers, levels,
         <span className="search-field flex min-h-12 items-center gap-2 rounded-xl border border-border px-3 focus-within:border-primary">
           <Search size={20} aria-hidden="true" className="shrink-0 text-muted-foreground" />
           <input ref={searchRef} type="search" value={query} maxLength={200} onChange={(event) => onQuery(event.target.value)}
-            placeholder={t("Название, слово или пиньинь")} aria-describedby={`${prefix}-search-hint`}
+            placeholder={t(course.language === "zh" ? "Название, слово или пиньинь" : "Название, слово или чтение")} aria-describedby={`${prefix}-search-hint`}
             className="min-w-0 flex-1 bg-transparent py-2 outline-none placeholder:text-muted-foreground" />
         </span>
-        <span id={`${prefix}-search-hint`} className="block text-sm text-muted-foreground">{t("Пиньинь можно вводить без тонов.")}</span>
+        <span id={`${prefix}-search-hint`} className="block text-sm text-muted-foreground">{t(course.language === "zh" ? "Пиньинь можно вводить без тонов." : "Ищите по кандзи, кане или переводу.")}</span>
       </label>
       <fieldset className="space-y-1">
         <legend className="mb-2 font-bold text-dark-green">{t("Уровень")}</legend>
@@ -378,7 +391,7 @@ function FilterFields({ prefix, searchRef, query, onQuery, levelNumbers, levels,
           <label key={n} className={option}>
             <input type="checkbox" className={control} checked={levels.includes(n)}
               onChange={(event) => onLevels(event.target.checked ? [...levels, n].sort((a, b) => a - b) : levels.filter((l) => l !== n))} />
-            HSK {n}
+            {t(levelLabel(course.language, n))}
           </label>
         ))}
       </fieldset>
@@ -422,7 +435,7 @@ function FilterSheet({ count, onClose, onReset, searchRef, children }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
   return (
-    <div className="fixed inset-0 z-50 flex justify-end bg-dark-green/40 desktop:hidden" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex justify-end bg-black/40 desktop:hidden" onClick={onClose}>
       <div role="dialog" aria-modal="true" aria-labelledby="filters-title" onClick={(event) => event.stopPropagation()}
         className="flex h-full w-full flex-col bg-card tablet:max-w-md">
         <div className="flex items-center justify-between border-b border-border px-4 py-3 tablet:px-6">

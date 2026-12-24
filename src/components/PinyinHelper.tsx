@@ -24,11 +24,11 @@ export default function PinyinHelper({ onPick, onErase, disabled }: { onPick: (h
         ? <div className="flex flex-wrap gap-2" aria-label={t('Подходящие иероглифы')} role="group">
           {results.map(entry => <button key={entry.hanzi + entry.key} type="button" disabled={disabled} onClick={() => { onPick(entry.hanzi); setQuery(''); }}
             className="flex min-h-12 flex-col items-center justify-center rounded-lg border border-border bg-card px-4 py-1 hover:border-primary disabled:opacity-40">
-            <span lang="zh" className="text-xl">{entry.hanzi}</span><span className="text-xs text-foreground/65">{entry.pinyin}</span></button>)}
+            <span lang="zh" className="text-xl">{entry.hanzi}</span><span className="text-xs text-muted-foreground">{entry.pinyin}</span></button>)}
         </div>
-        : <p className="text-sm text-foreground/70" role="status">{t('Такого слова нет в уроках. Проверьте пиньинь.')}</p>)}
+        : <p className="text-sm text-muted-foreground" role="status">{t('Такого слова нет в уроках. Проверьте пиньинь.')}</p>)}
       <button type="button" disabled={disabled} onClick={onErase} className="min-h-11 underline">{t('Стереть последний иероглиф')}</button>
-      <p className="text-sm text-foreground/70">{t('Нажмите на слово — оно добавится в ответ. Можно также включить китайскую раскладку: Windows — «Microsoft Pinyin», Android — Gboard «Китайский (пиньинь)», iPhone — «Китайская, упрощённая (пиньинь)».')}</p>
+      <p className="text-sm text-muted-foreground">{t('Нажмите на слово — оно добавится в ответ. Можно также включить китайскую раскладку: Windows — «Microsoft Pinyin», Android — Gboard «Китайский (пиньинь)», iPhone — «Китайская, упрощённая (пиньинь)».')}</p>
     </div>}
   </div>;
 }

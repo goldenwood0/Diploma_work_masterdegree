@@ -3,6 +3,9 @@ import type { Screen } from "../app/routes"
 import useStudyDashboard from "../app/useStudyDashboard"
 import studyRecommendation from "../app/studyRecommendation"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useSimple } from "../app/appearance"
+import { useCourse } from "../app/course"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 
 export default function Dashboard({
   name,
@@ -14,6 +17,8 @@ export default function Dashboard({
   onNavigate: (screen: Screen, slug?: string) => void
 }) {
   const { t, language } = useLanguage()
+  const course = useCourse()
+  const simple = useSimple()
   const { data, error, retry } = useStudyDashboard()
   const lessons =
     data?.catalog.curricula.flatMap((c) =>
@@ -45,13 +50,13 @@ export default function Dashboard({
   return (
     <section className="space-y-6 tablet:space-y-8 break-words">
       <header>
-        <p className="mb-2 text-sm uppercase tracking-wide text-muted-foreground">{t("Ваш учебный маршрут")}</p>
+        {!simple && <p className="mb-2 text-sm uppercase tracking-wide text-muted-foreground">{t("Ваш учебный маршрут")}</p>}
         <h1 className="text-3xl font-bold text-dark-green tablet:text-4xl">
           {t("Здравствуйте")}, {name}!
         </h1>
-        <p className="mt-3 text-muted-foreground tablet:text-lg">
-          {t("Продолжайте изучать китайский шаг за шагом.")}
-        </p>
+        {!simple && <p className="mt-3 text-muted-foreground tablet:text-lg">
+          {t(course.language === "zh" ? "Продолжайте изучать китайский шаг за шагом." : "Продолжайте изучать японский шаг за шагом.")}
+        </p>}
       </header>
       {error ? (
         <div role="alert" className="rounded-2xl border border-border bg-card p-5 sm:p-8 space-y-4">
@@ -65,16 +70,16 @@ export default function Dashboard({
       ) : (
         <>
           {/* ПР5 home: dark "continue" card with the daily goal beside it on desktop. */}
-          <div className="grid gap-4 desktop:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] desktop:gap-6">
+          <div className={`grid gap-4 desktop:gap-6 ${simple ? "" : "desktop:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]"}`}>
           <section
-            className="bg-primary text-primary-foreground rounded-2xl p-5 tablet:p-8 space-y-4"
+            className="hero-pattern bg-primary text-primary-foreground rounded-2xl p-5 tablet:p-8 space-y-4"
             aria-labelledby="next-action-title"
           >
-            <h2 id="next-action-title" className="text-sm font-bold uppercase tracking-wide text-accent">
+            <h2 id="next-action-title" className="text-sm font-bold uppercase tracking-wide text-primary-accent">
               {t("Следующее учебное действие")}
             </h2>
             <p className="text-2xl tablet:text-3xl font-bold leading-snug">{actionText[action.kind]}</p>
-            <p className="text-primary-foreground/85">{actionReason[action.kind]}</p>
+            {!simple && <p className="text-primary-foreground/85">{actionReason[action.kind]}</p>}
             {action.kind === "reviews" && (
               <p className="font-semibold break-words">
                 {t("Карточек доступно сейчас")}: {data.reviews.ready}
@@ -89,7 +94,7 @@ export default function Dashboard({
                 {t("блоков")}
               </p>
             )}
-            {action.kind === "mistakes" && (
+            {!simple && action.kind === "mistakes" && (
               <p className="text-sm">
                 {t(
                   "Учтена последняя попытка актуального теста за 30 дней. Откройте урок, чтобы разобрать ошибки и пройти тест снова.",
@@ -104,7 +109,7 @@ export default function Dashboard({
                     ? onNavigate("lesson", action.lesson.slug)
                     : onNavigate("catalog")
               }
-              className="inline-flex w-full tablet:w-auto min-h-14 items-center justify-center gap-3 rounded-xl bg-card text-dark-green px-6 py-3 text-lg font-bold hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent transition-colors"
+              className="inline-flex w-full tablet:w-auto min-h-14 items-center justify-center gap-3 rounded-xl bg-card text-dark-green px-6 py-3 text-lg font-bold hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-accent transition-colors"
             >
               {t(
                 action.kind === "reviews"
@@ -120,7 +125,7 @@ export default function Dashboard({
               <ArrowRight size={18} className="shrink-0" aria-hidden="true" />
             </button>
           </section>
-          <section aria-labelledby="today-title" className="bg-card border border-border rounded-2xl p-5 tablet:p-8 space-y-3">
+          {!simple && <section aria-labelledby="today-title" className="bg-card border border-border rounded-2xl p-5 tablet:p-8 space-y-3">
             <h2 id="today-title" className="text-xl font-bold text-dark-green">{t("Сегодня")}</h2>
             <p className="text-3xl font-bold text-dark-green tabular-nums">
               {todayMinutes} / {dailyGoalMinutes} {t("мин")}
@@ -135,10 +140,12 @@ export default function Dashboard({
               <div role="progressbar" aria-label={t("До следующего уровня")} aria-valuemin={0} aria-valuemax={data.stats.points.nextLevelXp} aria-valuenow={data.stats.points.levelXp} className="h-2 rounded-full bg-secondary">
                 <div className="h-2 rounded-full bg-accent" style={{ width: `${Math.round(data.stats.points.levelXp / data.stats.points.nextLevelXp * 100)}%` }} />
               </div>
-              <p className="text-sm text-muted-foreground">{t("Очки: 10 за верный ответ в лучшей попытке теста, 20 за зачёт, 1 за повторение карточки.")}</p>
+              <p className="text-sm text-muted-foreground">{t("Очки: 10 за верный ответ в лучшей попытке теста, 20 за зачёт, 1 за карточку, которую вы вспомнили.")}</p>
             </div>}
-          </section>
+          </section>}
           </div>
+          {!simple && <>
+          {completed === 0 && <LanguageIntroLink />}
           <section aria-labelledby="next-step-title" className="space-y-4">
             <h2 id="next-step-title" className="text-2xl font-bold text-dark-green">{t("Выберите следующий шаг")}</h2>
             <div className="grid gap-4 tablet:grid-cols-2 tablet:gap-5 desktop:gap-6">
@@ -192,7 +199,7 @@ export default function Dashboard({
                 </dd>
               </div>
             </dl>
-            <p className="text-sm text-foreground/65">
+            <p className="text-sm text-muted-foreground">
               {t("Осталось новых карточек по дневному лимиту")}:{" "}
               {data.reviews.remainingNew} / {data.reviews.newLimit}.
             </p>
@@ -225,6 +232,7 @@ export default function Dashboard({
             )}
           </section>
           <a href="#/profile" className="inline-flex min-h-11 items-center gap-2 font-bold text-primary underline">{t("Весь прогресс")} →</a>
+          </>}
         </>
       )}
     </section>

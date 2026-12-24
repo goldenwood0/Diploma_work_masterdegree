@@ -1,0 +1,52 @@
+# Public demo of ZhPath on Render's free plan. Instructions: docs/DEPLOY.md
+databases:
+  - name: zhpath-db
+    plan: free
+    region: frankfurt
+    postgresMajorVersion: "17"
+    databaseName: zhpath
+    ipAllowList: [] # only services of the same Render account, not the internet
+
+services:
+  - type: web
+    name: zhpath
+    runtime: node
+    plan: free
+    region: frankfurt
+    autoDeployTrigger: "off"
+    buildCommand: npx --yes pnpm@10.34.3 install --frozen-lockfile --prod=false && npx --yes pnpm@10.34.3 db:generate && npx --yes pnpm@10.34.3 server:build && npx --yes pnpm@10.34.3 build
+    startCommand: node scripts/start-hosted.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: zhpath-db
+          property: connectionString
+      - key: ZHPATH_TUTOR_ENABLED
+        value: "true"
+      - key: ZHPATH_TUTOR_PROVIDER
+        value: claude
+      # Hard ceiling of AI spending on the public site, in US cents.
+      - key: ZHPATH_TUTOR_BUDGET_CENTS
+        value: "200"
+      # Asked for once in the Render form; never stored in git.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # Random passwords created by Render; see them in the service's Environment tab.
+      # Friends register at https://<site>/#/register?invite=<this code>. Change it to stop new accounts.
+      - key: ZHPATH_INVITE_CODE
+        generateValue: true
+      # AI requests per account per day.
+      - key: ZHPATH_TUTOR_DAILY_LIMIT
+        value: "20"
+      - key: STUDENT_PASSWORD
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      # Student accounts for friends: friend1@zhpath.local and friend2@zhpath.local.
+      - key: FRIEND1_PASSWORD
+        generateValue: true
+      - key: FRIEND2_PASSWORD
+        generateValue: true

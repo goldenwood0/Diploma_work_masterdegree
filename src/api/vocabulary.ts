@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { request } from './client';
-const schema = z.object({ words: z.array(z.object({ key: z.string(), known: z.boolean(), inReviews: z.boolean(), knowledgeSource: z.string().optional(), content: z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }) }) })) });
+const schema = z.object({ words: z.array(z.object({ key: z.string(), known: z.boolean(), inReviews: z.boolean(), knowledgeSource: z.string().optional(), content: z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }), cognate: z.object({ hanzi: z.string(), pinyin: z.string(), meaning: z.object({ ru: z.string(), kk: z.string(), en: z.string() }).optional() }).optional() }) })) });
 export type VocabularyWord = z.infer<typeof schema>['words'][number];
 export async function loadVocabulary(signal: AbortSignal) {
   return schema.parse(await request('/reviews/vocabulary', { signal })).words;

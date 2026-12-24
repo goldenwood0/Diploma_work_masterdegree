@@ -5,10 +5,11 @@ import { randomUUID } from "node:crypto"
 import supertest from "supertest"
 import type { INestApplication } from "@nestjs/common"
 import { createApp } from "./app.js"
+import { PHOTO_CHECK } from "./photo-check.js"
 import { Database } from "./database.js"
 import { digest, newToken } from "./passwords.js"
 import { wavDuration } from './media.schema.js';
-import { schedule } from './review.service.js';
+import { nextIntervals, schedule } from './review.service.js';
 import { localDay } from './analytics.js';
 import { uncovered, timeByDay } from './study-time.js';
 import { ReminderService } from './reminder.service.js';
@@ -492,7 +493,7 @@ test('review scheduling rejects early and stale writes and repeats idempotently'
   const results = await Promise.all([rating(card.id, body), rating(card.id, body)]);
   assert.ok(results.some(r => r.status === 200)); assert.ok(results.every(r => [200, 409].includes(r.status)));
   const result = (await rating(card.id, body).expect(200)).body;
-  assert.equal(result.interval, 1); assert.equal(result.version, 1);
+  assert.equal(result.interval, 2); assert.equal(result.version, 1); assert.deepEqual(result.next, { again: 0, hard: 2, good: 4, easy: 6 });
   assert.equal(await db.reviewEvent.count({ where: { cardId: card.id } }), 1);
   await rating(card.id, { ...body, rating: 'easy' }).expect(409);
   await rating(card.id, { ...body, requestId: randomUUID(), version: 1 }).expect(409);
@@ -514,6 +515,16 @@ test('daily new-card limit is enforced by the server and accounts for profile ti
   assert.equal((await reviews().expect(200)).body.remainingNew, 10);
   await rating(cards[10].id, { requestId: randomUUID(), version: 0, rating: 'good' }).expect(200);
 });
+test('a forgotten card can be answered again in the same session, a scheduled one cannot', async () => {
+  const card = await newCard('再');
+  assert.deepEqual((await reviews().expect(200)).body.cards[0].next, { again: 0, hard: 1, good: 2, easy: 4 });
+  const answer = (version: number, value: string) => rating(card.id, { requestId: randomUUID(), version, rating: value });
+  assert.equal((await answer(0, 'again').expect(200)).body.interval, 0);
+  const again = (await answer(1, 'again').expect(200)).body;
+  assert.equal(again.version, 2); assert.equal(again.repetitions, 0);
+  assert.equal((await answer(2, 'hard').expect(200)).body.interval, 1);
+  await answer(3, 'good').expect(409);
+});
 test('review intervals have stable UTC durations, reset on again and remain bounded', () => {
   const now = new Date('2026-03-08T06:59:00Z');
   assert.equal(schedule(10, 3, 'again', now).dueAt.getTime() - now.getTime(), 600000);
@@ -522,6 +533,10 @@ test('review intervals have stable UTC durations, reset on again and remain boun
   assert.equal(schedule(10, 3, 'good', now).interval, 20);
   assert.equal(schedule(0, 0, 'easy', now).interval, 4);
   assert.equal(schedule(365, 100, 'easy', now).interval, 365);
+  for (let interval = 0; interval < 100; interval++) {
+    const next = nextIntervals(interval);
+    assert.ok(next.again < next.hard && next.hard < next.good && next.good < next.easy, `Equal buttons at interval ${interval}`);
+  }
   assert.equal(schedule(1, 1, 'good', now).dueAt.getTime() - now.getTime(), 2 * 86400000);
 });
 
@@ -1026,4 +1041,177 @@ test('reminders honor opt-in, verification, onboarding, completed daily goal and
   await worker.processUser(users[0], next); assert.equal(count, 1);
   await worker.processUser(users[0], new Date(+next + 60000)); assert.equal(count, 1);
   assert.equal((await db.reminderDelivery.findFirstOrThrow({ where: { userId: users[0] }, orderBy: { attemptedAt: 'desc' } })).status, 'FAILED');
+});
+
+test('level card counts known words per curriculum and keeps account data private', async () => {
+  await api.get('/api/learning/card').expect(401);
+  const word = (hanzi: string) => ({ hanzi, pinyin: `${fixture}-${hanzi}`, translation: title });
+  const words = ['龘', '龖', '靐', '齉'].map(word);
+  await db.lessonBlock.update({ where: { id: blocks[0] }, data: { kind: 'vocabulary', content: { words } } });
+  const read = async (cookie = session) => (await get('card', cookie).expect(200)).body;
+  const course = (body: any) => body.courses.find((item: any) => item.id === fixture);
+  const empty = await read();
+  assert.equal(empty.profile, null);
+  assert.deepEqual(course(empty), { id: fixture, language: 'zh', title, courseLevel: 1, knownWords: 0, totalWords: 4, completedLessons: 0, totalLessons: 2 });
+  const add = (value: ReturnType<typeof word>, interval: number, content: object = value) =>
+    db.reviewCard.create({ data: { userId: users[0], wordKey: `${value.hanzi}|${value.pinyin}`, content, interval } });
+  await add(words[0], 4);
+  await add(words[1], 3);
+  await add(words[2], 0, { ...words[2], knowledge: { status: 'known', source: 'manual' } });
+  await add(word('爨'), 30); // Not in this curriculum.
+  const lesson = await db.lesson.findUniqueOrThrow({ where: { slug: first } });
+  await db.lessonProgress.create({ data: { userId: users[0], lessonId: lesson.id, revision: 1, nextBlock: 3, completedAt: new Date() } });
+  const learned = course(await read());
+  assert.equal(learned.knownWords, 2); assert.equal(learned.completedLessons, 1);
+  assert.equal(course(await read(other)).knownWords, 0);
+  // The same written word learned in Japanese is counted only in the Japanese course.
+  const ja = `${fixture}-ja`;
+  try {
+    await db.curriculum.create({ data: { id: ja, language: 'ja', title, levels: { create: { id: ja, number: 1, units: { create: { id: ja, title, position: 0, lessons: { create: { slug: ja, position: 0, title, published: true, blocks: { create: { position: 0, kind: 'vocabulary', content: { words } } } } } } } } } } });
+    const japanese = async () => (await read()).courses.find((item: any) => item.id === ja);
+    assert.equal((await japanese()).knownWords, 0);
+    await db.reviewCard.update({ where: { userId_wordKey: { userId: users[0], wordKey: `${words[0].hanzi}|${words[0].pinyin}` } }, data: { language: 'ja' } });
+    assert.equal((await japanese()).language, 'ja'); assert.equal((await japanese()).knownWords, 1);
+    assert.equal(course(await read()).knownWords, 1);
+  } finally { await db.curriculum.deleteMany({ where: { id: ja } }); }
+  // Level 0 is an alphabet: its signs are not counted as words.
+  await db.courseLevel.update({ where: { id: fixture }, data: { number: 0 } });
+  const alphabet = course(await read());
+  assert.equal(alphabet.courseLevel, 0); assert.equal(alphabet.knownWords, 0); assert.equal(alphabet.totalWords, 0);
+
+  const save = (body: object, cookie = session) => api.put('/api/learning/card').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const photo = `data:image/jpeg;base64,${Buffer.from([0xff, 0xd8, 0xff, 0xd9]).toString('base64')}`;
+  await save({ nickname: '  Дракон  ', avatar: 'dragon', photo: null }).expect(200);
+  const verdicts: boolean[] = [];
+  Object.assign(app.get(PHOTO_CHECK), { available: true, allows: async () => { verdicts.push(true); return true; } });
+  await save({ nickname: 'Дракон', avatar: 'dragon', photo }).expect(200);
+  await save({ nickname: 'Дракон', avatar: 'dragon', photo, background: 'night' }).expect(200);
+  assert.equal(verdicts.length, 1); // The same photo is not checked again.
+  for (const bad of [{ nickname: 'me@example.test' }, { nickname: ' ' }, { nickname: 'x'.repeat(25) }, { nickname: 'Дони Еблони' }, { avatar: 'unknown' }, { background: 'https://example.test/a.jpg' }, { photo: 'data:image/svg+xml;base64,PHN2Zz4=' }, { photo: 'https://example.test/a.jpg' }, { photo: `data:image/jpeg;base64,${Buffer.alloc(61_000, 0xff).toString('base64')}` }])
+    await save({ nickname: 'Дракон', avatar: 'dragon', photo: null, ...bad }).expect(400);
+  const saved = await read();
+  assert.deepEqual(saved.profile, { nickname: 'Дракон', avatar: 'dragon', photo, background: 'night' });
+  assert.ok(!JSON.stringify(saved).includes('@example.test'));
+  assert.equal((await read(other)).profile, null);
+});
+
+test('a new photo is saved only after the check allows it, old unchecked parts are hidden from others', async () => {
+  const save = (body: object) => api.put('/api/learning/card').set('Cookie', session).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send({ nickname: 'Лиса', avatar: 'fox', photo: null, ...body });
+  const picture = (n: number) => `data:image/jpeg;base64,${Buffer.from([0xff, 0xd8, 0xff, n]).toString('base64')}`;
+  const own = async () => (await get('card/profile').expect(200)).body;
+  const check = app.get(PHOTO_CHECK);
+  let answer: () => Promise<boolean> = async () => true; let calls = 0;
+  const use = (available: boolean) => Object.assign(check, { available, allows: () => { calls++; return answer(); } });
+  await api.get('/api/learning/card/profile').expect(401);
+  assert.deepEqual(await own(), { profile: null, hidden: null });
+  await save({ background: 'sakura' }).expect(200);
+
+  use(false); assert.match((await save({ photo: picture(1) }).expect(422)).body.message, /не удалось проверить/);
+  assert.equal(calls, 0); // Without a configured check nothing is spent and nothing is published.
+  use(true);
+  answer = async () => { throw new Error('PRIVATE'); };
+  assert.ok(!JSON.stringify((await save({ photo: picture(1) }).expect(422)).body).includes('PRIVATE'));
+  answer = async () => false; await save({ photo: picture(1), background: 'night' }).expect(400);
+  assert.deepEqual((await own()).profile, { nickname: 'Лиса', avatar: 'fox', photo: null, background: 'sakura' });
+  answer = async () => true;
+  assert.deepEqual((await save({ photo: picture(1) }).expect(200)).body.hidden, { nickname: false, photo: false });
+  await save({ photo: picture(2) }).expect(200); await save({ photo: picture(3) }).expect(200);
+  await save({ photo: picture(4) }).expect(429); assert.equal(calls, 5);
+  assert.equal((await own()).profile.photo, picture(3));
+
+  // A card from before the checks: the owner still sees it, others do not see the rude nickname and the photo.
+  await db.levelCard.update({ where: { userId: users[0] }, data: { nickname: 'Дони Еблони', photoCheckedAt: null, shareToken: 'a'.repeat(32) } });
+  assert.deepEqual((await own()).hidden, { nickname: true, photo: true });
+  assert.equal((await own()).profile.photo, picture(3));
+  for (const body of [(await api.get(`/api/cards/${'a'.repeat(32)}`).expect(200)).body.profile, (await get(`card/compare/${'a'.repeat(32)}`, other).expect(200)).body.theirs.profile, (await get(`card/compare/${'a'.repeat(32)}`).expect(200)).body.theirs.profile])
+    assert.deepEqual(body, { nickname: '', avatar: 'fox', photo: null, background: 'sakura' });
+  // The daily limit is used up, but other changes are saved and the old photo stays hidden.
+  assert.deepEqual((await save({ photo: picture(3), background: 'waves' }).expect(200)).body.hidden, { nickname: false, photo: true });
+  await db.tutorLedger.deleteMany({ where: { id: { endsWith: `:${users[0]}` } } });
+  assert.deepEqual((await save({ photo: picture(3) }).expect(200)).body.hidden, { nickname: false, photo: false });
+  await db.tutorLedger.deleteMany({ where: { id: { endsWith: `:${users[0]}` } } });
+});
+
+test('course languages keep the catalog, dictionary, cards and daily limit apart', async () => {
+  const ja = `${fixture}-ja`;
+  const post = (path: string, body: object) => api.post(`/api/reviews${path}`).set('Cookie', session).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const learn = (body: object, cookie = session) => api.patch('/api/profile/learning-language').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  try {
+    await db.lessonBlock.update({ where: { id: blocks[0] }, data: { kind: 'vocabulary', content: { words: [{ hanzi: '龘', pinyin: 'dá', translation: title }] } } });
+    await db.curriculum.create({ data: { id: ja, language: 'ja', title, levels: { create: { id: ja, number: 1, units: { create: { id: ja, title, position: 0 } } } } } });
+    const lesson = await db.lesson.create({ data: { slug: ja, unitId: ja, position: 0, title, published: true, blocks: { create: { position: 0, kind: 'vocabulary', content: { title, words: [{ hanzi: '龘', pinyin: 'とう', translation: title }] } } } }, include: { blocks: true } });
+    const slugs = async (cookie = session) => (await get('catalog', cookie).expect(200)).body.curricula.map((c: any) => c.id);
+    const keys = async () => (await api.get('/api/reviews/vocabulary').set('Cookie', session).expect(200)).body.words.map((w: any) => w.key);
+    // Chinese is the default, also for an account without saved settings.
+    assert.ok((await slugs()).includes(fixture)); assert.ok(!(await slugs()).includes(ja));
+    assert.ok((await keys()).includes('龘|dá')); assert.ok(!(await keys()).includes('龘|とう'));
+    await post('/vocabulary/knowledge', { key: '龘|とう', known: false }).expect(404);
+    await post('/vocabulary/knowledge', { key: '龘|dá', known: false }).expect(200);
+
+    await learn({ learningLanguage: 'fr' }).expect(400);
+    assert.equal((await learn({ learningLanguage: 'ja' }).expect(200)).body.user.settings.learningLanguage, 'ja');
+    assert.deepEqual((await slugs()).includes(fixture), false); assert.ok((await slugs()).includes(ja));
+    assert.ok((await slugs(other)).includes(fixture));
+    assert.ok((await keys()).includes('龘|とう')); assert.ok(!(await keys()).includes('龘|dá'));
+    // A lesson opened by its address names its own language whatever the learner's setting is.
+    assert.equal((await get(`lessons/${ja}`).expect(200)).body.language, 'ja');
+    assert.equal((await get(`lessons/${first}`).expect(200)).body.language, 'zh');
+    await put(ja, { blockId: lesson.blocks[0].id, revision: 1 }).expect(200);
+    const queue = (await api.get('/api/reviews').set('Cookie', session).expect(200)).body;
+    assert.deepEqual(queue.cards.map((c: any) => [c.wordKey, c.language]), [['龘|とう', 'ja']]);
+    await post(`/${queue.cards[0].id}/rate`, { version: 0, rating: 'good', requestId: randomUUID() }).expect(200);
+    assert.equal((await api.get('/api/reviews/summary').set('Cookie', session)).body.remainingNew, 9);
+
+    await learn({ learningLanguage: 'zh' }).expect(200);
+    const back = (await api.get('/api/reviews').set('Cookie', session).expect(200)).body;
+    assert.deepEqual(back.cards.map((c: any) => c.wordKey), ['龘|dá']);
+    assert.equal(back.remainingNew, 10); assert.equal(back.history.length, 0);
+  } finally { await db.curriculum.deleteMany({ where: { id: ja } }); }
+});
+
+test('a card link is opt-in, hides the account and makes friends only by consent', async () => {
+  const call = (method: 'post' | 'put' | 'delete', path: string, body?: object, cookie = session) => api[method](`/api/learning/card${path}`).set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const nick = (nickname: string, cookie: string) => call('put', '', { nickname, avatar: 'fox', photo: null }, cookie).expect(200);
+  await call('post', '/link').expect(400); // No card yet.
+  await nick('Лиса', session);
+  assert.equal((await get('card').expect(200)).body.shareToken, null);
+  const token = (await call('post', '/link').expect(200)).body.shareToken;
+  assert.match(token, /^[a-f0-9]{32}$/);
+  assert.equal((await call('post', '/link').expect(200)).body.shareToken, token);
+  await db.studyActivity.create({ data: { userId: users[0] } });
+
+  const shared = (await api.get(`/api/cards/${token}`).expect(200)).body;
+  assert.deepEqual(Object.keys(shared).sort(), ['courses', 'date', 'points', 'profile', 'streak']);
+  assert.deepEqual(shared.profile, { nickname: 'Лиса', avatar: 'fox', photo: null, background: 'classic' });
+  assert.equal(shared.streak, 1); assert.equal(shared.points.level, 1);
+  for (const secret of [users[0], '@example.test', token]) assert.ok(!JSON.stringify(shared).includes(secret));
+  await api.get(`/api/cards/${'0'.repeat(32)}`).expect(404);
+  await api.get('/api/cards/null').expect(404);
+
+  await api.get(`/api/learning/card/compare/${token}`).expect(401);
+  assert.equal((await get(`card/compare/${token}`).expect(200)).body.relation, 'self');
+  const before = (await get(`card/compare/${token}`, other).expect(200)).body;
+  assert.equal(before.relation, 'none'); assert.equal(before.mine.profile, null); assert.equal(before.mine.streak, 0); assert.equal(before.theirs.streak, 1);
+  await call('post', '/friends', { token }).expect(400); // Own card.
+  await call('post', '/friends', { token }, other).expect(400); // A friend needs a card first.
+  await nick('Друг', other);
+  await call('post', '/friends', { token }, other).expect(200);
+  await call('post', '/friends', { token }, other).expect(200);
+  assert.equal(await db.cardFriendship.count({ where: { OR: [{ firstId: users[0] }, { secondId: users[0] }] } }), 1);
+  assert.equal((await get(`card/compare/${token}`, other)).body.relation, 'friend');
+  const mine = (await get('card/friends').expect(200)).body;
+  assert.equal(mine.me.profile.nickname, 'Лиса'); assert.deepEqual(mine.friends.map((f: any) => f.profile.nickname), ['Друг']);
+  assert.ok(!JSON.stringify(mine).includes('@example.test') && !users.some(id => JSON.stringify(mine).includes(id)));
+  const theirs = (await get('card/friends', other).expect(200)).body;
+  assert.equal(theirs.friends[0].streak, 1);
+
+  // Switching the link off closes the page but keeps friends; a new link is different.
+  await call('delete', '/link').expect(200);
+  await api.get(`/api/cards/${token}`).expect(404);
+  await call('post', '/friends', { token }, other).expect(404);
+  assert.equal((await get('card/friends')).body.friends.length, 1);
+  assert.notEqual((await call('post', '/link')).body.shareToken, token);
+  await call('delete', `/friends/${mine.friends[0].id}`, undefined, other).expect(200);
+  await call('delete', `/friends/${mine.friends[0].id}`).expect(404);
+  assert.equal((await get('card/friends')).body.friends.length, 0);
 });

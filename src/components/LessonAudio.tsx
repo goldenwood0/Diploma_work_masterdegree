@@ -1,10 +1,18 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { canCheck, splitPhrases, type SpeechLang } from "../app/pronunciation"
+import PronunciationCheck from "./PronunciationCheck"
+import SpeechNotice from "./SpeechNotice"
+import { useSimple } from "../app/appearance"
+import { readingLang, useCourse } from "../app/course"
+import { isSiteAudio } from "../api/media"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
   const { t, explanationLanguage } = useLanguage()
+  const course = useCourse()
+  const simple = useSimple()
   const ref = useRef<HTMLAudioElement>(null)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
@@ -12,6 +20,10 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
   const [translation, setTranslation] = useState(false)
   const [error, setError] = useState(false)
   const [capturing, setCapturing] = useState(false)
+  const phrases = splitPhrases(content.hanzi, content.pinyin).filter((phrase) =>
+    canCheck(phrase.text, course.lang as SpeechLang),
+  )
+  const [checking, setChecking] = useState(false)
   return (
     <div className="space-y-5">
       <audio
@@ -24,7 +36,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         aria-label={content.title[explanationLanguage]}
         onError={() => setError(true)}
         onPlay={() => {
-          if (capturing) ref.current?.pause()
+          if (capturing || checking) ref.current?.pause()
         }}
         onLoadedMetadata={() => {
           setError(false)
@@ -83,14 +95,14 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
       </div>
       {transcript && (
         <div>
-          <p lang="zh-CN" className="text-4xl sc-text">
+          <p lang={course.lang} className="text-3xl sc-text whitespace-pre-line leading-relaxed">
             {content.hanzi}
           </p>
-          <p className="text-lg mt-2">{content.pinyin}</p>
+          <p lang={readingLang(course.language, content.pinyin)} className="text-lg mt-2 whitespace-pre-line">{content.pinyin}</p>
         </div>
       )}
-      {translation && <p>{content.translation[explanationLanguage]}</p>}
-      <p className="text-xs text-foreground/60">
+      {translation && <p className="whitespace-pre-line">{content.translation[explanationLanguage]}</p>}
+      <p className="text-xs text-muted-foreground">
         <a
           className="underline"
           target="_blank"
@@ -108,9 +120,35 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         >
           {content.license}
         </a>{" "}
-        · {t("Запись без изменений")}
+        · {t(isSiteAudio(content.audioUrl) ? "Синтезированный голос" : "Запись без изменений")}
       </p>
-      <VoicePractice reference={ref} onCaptureChange={setCapturing} />
+      {!simple && phrases.length > 0 && <section
+        aria-label={t("Проверка произношения")}
+        className="space-y-4 rounded-2xl border border-border bg-secondary/40 p-5"
+      >
+        <h3 className="text-lg font-semibold">{t("Проверка произношения")}</h3>
+        <p>{t("Прослушайте образец, скажите фразу, и сайт покажет, что получилось.")}</p>
+        {phrases.map((phrase) => (
+          <div key={phrase.text} className="space-y-2">
+            {phrases.length > 1 && (
+              <p lang={course.lang} className="sc-text text-xl">
+                {phrase.text}
+              </p>
+            )}
+            <PronunciationCheck
+              text={phrase.text}
+              reading={phrase.reading}
+              disabled={capturing}
+              onActiveChange={(active) => {
+                if (active) ref.current?.pause()
+                setChecking(active)
+              }}
+            />
+          </div>
+        ))}
+        <SpeechNotice />
+      </section>}
+      {!simple && <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />}
     </div>
   )
 }

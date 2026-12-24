@@ -1,15 +1,17 @@
 import { useEffect, useRef, useState } from 'react';
 import { X, Sparkles } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { useCourse } from '../app/course';
 import { askTutor, tutorError, tutorStatus, type TutorMode, type TutorTurn } from '../api/tutor';
 
-const modes: Array<[TutorMode, string]> = [['chat', 'Чат по китайскому'], ['explain', 'Объясни правило'], ['check', 'Проверь мою фразу'], ['dialogue', 'Начать диалог'], ['practice', 'Тренировочные вопросы'], ['mistakes', 'Разбор ошибок теста']];
+const modes: Array<[TutorMode, string]> = [['chat', 'Свободный чат'], ['explain', 'Объясни правило'], ['check', 'Проверь мою фразу'], ['dialogue', 'Начать диалог'], ['practice', 'Тренировочные вопросы'], ['mistakes', 'Разбор ошибок теста']];
 // autoSend: opened from a quiz result, so the first request goes out without extra clicks.
 // questionId: opened under one instantly checked wrong answer; mistakes mode explains only it.
 export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat', autoSend = false, questionId }: { onClose: () => void; lessonSlug?: string; initialMode?: TutorMode; autoSend?: boolean; questionId?: string }) {
   const { t, explanationLanguage } = useLanguage();
+  const course = useCourse();
   const [provider, setProvider] = useState<'unconfigured' | 'test' | 'live' | null>(null);
-  // Outside a lesson only the free chat about Chinese is available.
+  // Outside a lesson only the free chat about the course language is available.
   const available = lessonSlug ? modes : modes.filter(([value]) => value === 'chat');
   const [mode, setMode] = useState<TutorMode>(lessonSlug ? initialMode : 'chat');
   const needsText = mode === 'check' || mode === 'chat';
@@ -53,7 +55,7 @@ export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat'
     if (!autoSend || autoSent.current || !provider || provider === 'unconfigured') return;
     autoSent.current = true; void send();
   }, [provider]);
-  return <div className="fixed inset-0 z-50 bg-dark-green/20 flex justify-end" onClick={onClose}>
+  return <div className="fixed inset-0 z-50 bg-black/30 flex justify-end" onClick={onClose}>
     <section role="dialog" aria-modal="true" aria-labelledby="tutor-title" className="tutor-panel w-full max-w-sm h-dvh bg-background shadow-xl flex flex-col min-w-0" onClick={e => e.stopPropagation()} onKeyDown={e => {
       if (e.key === 'Escape') onClose();
       if (e.key === 'Tab') {
@@ -65,7 +67,7 @@ export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat'
     }}>
       <header className="p-4 flex items-center justify-between border-b border-border"><h2 id="tutor-title" className="font-bold flex items-center gap-2"><Sparkles size={20} />{t('Помощник ZhPath')}</h2><button ref={close} onClick={onClose} aria-label={t('Закрыть')} className="flex size-11 shrink-0 items-center justify-center rounded-lg"><X aria-hidden="true" /></button></header>
       <div className="p-4 flex-1 overflow-y-auto space-y-4 min-h-0" aria-live="polite">
-        {mode === 'chat' && !turns.length && <p>{t('Спросите о китайском языке: слова, иероглифы, тоны, грамматика, перевод. На другие темы помощник не отвечает.')}</p>}
+        {mode === 'chat' && !turns.length && <p>{t(course.language === 'zh' ? 'Спросите о китайском языке: слова, иероглифы, тоны, грамматика, перевод. На другие темы помощник не отвечает.' : 'Спросите о японском языке: слова, кана, кандзи, грамматика, перевод. На другие темы помощник не отвечает.')}</p>}
         {!lessonSlug && <p className="text-sm">{t('Чтобы разобрать материал урока или ошибки теста, откройте урок.')}</p>}
         {provider === null && !error && <p role="status">{t('Проверка доступности помощника…')}</p>}
         {provider === 'unconfigured' && <p role="status">{t('ИИ-провайдер пока не настроен. Ответы ИИ недоступны.')}</p>}

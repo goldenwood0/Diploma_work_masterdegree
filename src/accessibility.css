@@ -1,0 +1,195 @@
+/*
+ * Fonts, text size and accessibility modes. public/theme.js puts the attributes on <html>;
+ * src/app/appearance.ts lists the choices. Modes combine with each other and with every style,
+ * so the selectors start with :root to win over [data-style][data-theme] in themes.css.
+ * Sources and reasons for the numbers: docs/ACCESSIBILITY.md.
+ */
+
+/* Text size: Tailwind sizes are in rem, so the whole page grows, not only the letters. */
+:root[data-size="115"] { font-size: 115%; }
+:root[data-size="130"] { font-size: 130%; }
+:root[data-size="150"] { font-size: 150%; }
+
+/* The user's fonts. Data attributes also work on the samples in the picker. */
+[data-font="plain"] { --font-sans: 'Noto Sans', sans-serif; --font-heading: var(--font-sans); }
+[data-font="clear"] { --font-sans: 'Fira Sans', 'Noto Sans', sans-serif; --font-heading: var(--font-sans); }
+[data-font="book"] { --font-sans: 'Noto Serif', serif; --font-heading: var(--font-sans); }
+[data-font="casual"] { --font-sans: 'Balsamiq Sans', 'Noto Sans', cursive; --font-heading: var(--font-sans); }
+[data-hanzi="print"] { --font-sc: 'Noto Sans SC', sans-serif; --font-ja: 'Noto Sans JP', sans-serif; }
+[data-hanzi="book"] { --font-sc: 'Noto Serif SC', serif; --font-ja: 'Noto Serif JP', serif; }
+[data-hanzi="brush"] { --font-sc: 'Ma Shan Zheng', 'Noto Sans SC', cursive; --font-ja: 'Klee One', 'Noto Sans JP', cursive; }
+
+/* ---------- Large and high contrast (low vision) ---------- */
+:root[data-contrast="on"]:is([data-size="100"], [data-size="115"]) { font-size: 125%; }
+:root[data-contrast="on"][data-theme="light"] {
+  --color-ink: #000000;
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #000000;
+  --color-primary: #002B7F;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-accent: #FFE600;
+  --color-secondary: #E6EDFF;
+  --color-secondary-foreground: #000000;
+  --color-muted: #F2F2F2;
+  --color-muted-foreground: #262626;
+  --color-accent: #FFE600;
+  --color-accent-foreground: #000000;
+  --color-border: #000000;
+  --color-ring: #002B7F;
+  --color-danger: #8F0000;
+  --color-danger-soft: #FFF0F0;
+  --color-dark-green: #000000;
+  --color-primary-green: #002B7F;
+  --color-cream: #FFFFFF;
+  --color-sage: #E6EDFF;
+}
+:root[data-contrast="on"][data-theme="dark"] {
+  --color-background: #000000;
+  --color-foreground: #FFFFFF;
+  --color-card: #000000;
+  --color-card-foreground: #FFFFFF;
+  --color-primary: #FFE600;
+  --color-primary-foreground: #000000;
+  --color-primary-accent: #002B7F;
+  --color-secondary: #262626;
+  --color-secondary-foreground: #FFFFFF;
+  --color-muted: #1A1A1A;
+  --color-muted-foreground: #E6E6E6;
+  --color-accent: #FFE600;
+  --color-accent-foreground: #000000;
+  --color-border: #FFFFFF;
+  --color-ring: #FFE600;
+  --color-danger: #FFB3A7;
+  --color-danger-soft: #330000;
+  --color-dark-green: #FFFFFF;
+  --color-primary-green: #FFE600;
+  --color-cream: #000000;
+  --color-sage: #262626;
+}
+/* A large yellow area would dazzle: on black only its border and button are bright. */
+:root[data-contrast="on"][data-theme="dark"] main :is(section, div).hero-pattern {
+  --color-primary: #000000;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-accent: #FFE600;
+  --color-card: #FFE600;
+  --color-dark-green: #000000;
+  border: 2px solid var(--color-border);
+}
+[data-contrast="on"] {
+  a { text-decoration: underline; text-underline-offset: 0.15em; }
+  /* Half-transparent text and decoration lose contrast. */
+  [class*="text-foreground/"] { color: var(--color-foreground); }
+  [class*="text-primary-foreground/"] { color: var(--color-primary-foreground); }
+  [class*="disabled:opacity-"]:disabled { opacity: 0.75; border-style: dashed; }
+  .hero-pattern::before { display: none; }
+  .app-header { background-color: var(--color-card); backdrop-filter: none; }
+  :is(button, a, input, select, textarea, summary, label, [tabindex="0"]):focus-visible,
+  label:has(:focus-visible) {
+    outline: 4px solid var(--color-foreground);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--color-background);
+  }
+  [aria-current="page"], [aria-pressed="true"] { text-decoration: underline; text-underline-offset: 0.2em; }
+}
+
+/* ---------- Comfortable reading (dyslexia) ---------- */
+/* A font chosen by the user stays; otherwise a plain one without decoration. */
+:root[data-reading="on"][data-font="style"] { --font-sans: 'Noto Sans', sans-serif; --font-heading: var(--font-sans); }
+:root[data-reading="on"][data-theme="light"][data-contrast="off"] {
+  --color-background: #F6EEDC;
+  --color-card: #FFFAEE;
+  --color-muted: #F3EAD6;
+  --color-cream: #F6EEDC;
+}
+:root[data-reading="on"] {
+  /* Line spacing of all Tailwind text sizes. */
+  --text-xs--line-height: 1.6;
+  --text-sm--line-height: 1.6;
+  --text-base--line-height: 1.7;
+  --text-lg--line-height: 1.7;
+  --text-xl--line-height: 1.6;
+  --text-2xl--line-height: 1.5;
+  --text-3xl--line-height: 1.5;
+  --leading-tight: 1.4;
+  --leading-snug: 1.5;
+}
+[data-reading="on"] {
+  body { letter-spacing: 0.12em; word-spacing: 0.16em; line-height: 1.7; }
+  p, li, dd, legend, label { max-width: 65ch; }
+  p, li, dd { hyphens: none; }
+  .uppercase { text-transform: none; }
+  em, i, .italic { font-style: normal; font-weight: 700; }
+  .hero-pattern::before { display: none; }
+  /* Spacing between characters is part of the script itself. */
+  .sc-text, :lang(zh):not(:lang(zh-Latn)), :lang(ja):not(:lang(ja-Latn)) { letter-spacing: normal; word-spacing: normal; }
+}
+
+/* ---------- Simple screen ---------- */
+/* The rest of this mode is in the components: they ask useSimple(). */
+[data-simple="on"] .header-search { display: none; }
+
+/* ---------- Read aloud ---------- */
+[data-reading-now] {
+  border-radius: 0.25rem;
+  background-color: var(--color-accent);
+  color: var(--color-accent-foreground) !important;
+  box-shadow: 0 0 0 0.25rem var(--color-accent);
+}
+[data-reading-now] :not(svg, svg *) { color: inherit !important; }
+
+/* ---------- Shared ---------- */
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.skip-link {
+  position: fixed;
+  z-index: 60;
+  top: 0.5rem;
+  left: 0.5rem;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-primary);
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary-foreground);
+}
+/* The page itself takes focus only so that screen readers start from the new content. */
+[tabindex="-1"]:focus-visible { outline: none; box-shadow: none; }
+
+/*
+ * Large or widely spaced text in the bars that are always on screen. Icons and gaps there stay in
+ * pixels, so the header fits a phone. If it still needs two rows, it scrolls away with the page.
+ */
+:root:is([data-size="115"], [data-size="130"], [data-size="150"], [data-contrast="on"], [data-reading="on"]) {
+  .app-header, .mobile-nav { --spacing: 4px; }
+  .mobile-nav button { padding-inline: 0; }
+  .mobile-nav button span:last-child { font-size: min(0.8rem, 3.3vw); letter-spacing: normal; }
+}
+:root:is([data-size="130"], [data-size="150"], [data-contrast="on"]) {
+  .app-header { position: relative; }
+  .app-header > .page-container { height: auto; min-height: 64px; flex-wrap: wrap; padding-block: 8px; }
+  .header-search:is(form) { min-width: 16rem; }
+}
+.header-tools { margin-left: auto; }
+/* On a phone the width goes to the letters, not to the paddings around them. */
+@media (width < 48rem) {
+  :root:is([data-size="115"], [data-size="130"], [data-size="150"], [data-contrast="on"], [data-reading="on"]) main {
+    --spacing: 4px;
+    overflow-wrap: break-word;
+    h1 { font-size: min(1.875rem, 8vw); }
+    select { max-width: 100%; }
+    .study-ratings { position: static; }
+    .study-ratings > .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    table { font-size: 0.85em; }
+    caption, th, td { overflow-wrap: anywhere; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

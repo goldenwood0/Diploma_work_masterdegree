@@ -73,11 +73,16 @@ export const messages: Record<string, { en: string; kk: string }> = {
   "Показать ещё": {"en": "Show more", "kk": "Тағы көрсету"},
 
   'Оформление': { en: 'Appearance', kk: 'Безендіру' },
-  'Тема': { en: 'Theme', kk: 'Тақырып' },
+  'Стиль': { en: 'Style', kk: 'Стиль' },
+  'Нефрит': { en: 'Jade', kk: 'Нефрит' },
+  'Тушь': { en: 'Ink', kk: 'Тушь' },
+  'Индиго': { en: 'Indigo', kk: 'Индиго' },
+  'Сакура': { en: 'Sakura', kk: 'Сакура' },
+  'Яркость': { en: 'Brightness', kk: 'Жарықтық' },
   'Как на устройстве': { en: 'Use device setting', kk: 'Құрылғыдағыдай' },
   'Светлая': { en: 'Light', kk: 'Ашық' },
   'Тёмная': { en: 'Dark', kk: 'Қараңғы' },
-  'Тема применяется сразу и запоминается в этом браузере.': { en: 'The theme applies immediately and is remembered in this browser.', kk: 'Тақырып бірден қолданылады және осы браузерде сақталады.' },
+  'Оформление применяется сразу и запоминается в этом браузере.': { en: 'The look applies immediately and is remembered in this browser.', kk: 'Безендіру бірден қолданылады және осы браузерде сақталады.' },
   "Основная навигация": { en: "Main navigation", kk: "Негізгі навигация" },
   "Восстановление черновика…": {"en": "Restoring draft…", "kk": "Жоба қалпына келтірілуде…"},
   "Черновик сохранён в этом браузере.": {"en": "Draft saved in this browser.", "kk": "Жоба осы браузерде сақталды."},
@@ -596,6 +601,26 @@ export const messages: Record<string, { en: string; kk: string }> = {
   "Слишком много запросов. Попробуйте позже.": {
     "en": "Too many requests. Please try later.",
     "kk": "Сұрау тым көп. Кейінірек көріңіз."
+  },
+  "Письма на этом сайте пока не отправляются. Напишите автору сайта.": {
+    "en": "This site does not send emails yet. Please contact the site author.",
+    "kk": "Бұл сайт әзірге хат жібермейді. Сайт авторына жазыңыз."
+  },
+  "Регистрация только по приглашению. Откройте ссылку, которую прислал автор сайта.": {
+    "en": "Registration is by invitation only. Open the link the site author sent you.",
+    "kk": "Тіркелу тек шақыру бойынша. Сайт авторы жіберген сілтемені ашыңыз."
+  },
+  "Этот email уже зарегистрирован. Войдите в аккаунт.": {
+    "en": "This email is already registered. Sign in to your account.",
+    "kk": "Бұл email тіркелген. Аккаунтыңызға кіріңіз."
+  },
+  "Аккаунт создан. Теперь можно войти.": {
+    "en": "Your account is ready. You can sign in now.",
+    "kk": "Аккаунт жасалды. Енді кіруге болады."
+  },
+  "На сегодня вопросы к ИИ закончились. Возвращайтесь завтра.": {
+    "en": "You have used today's AI questions. Come back tomorrow.",
+    "kk": "Бүгінгі ЖИ сұрақтары таусылды. Ертең қайта келіңіз."
   },
   "Слишком много попыток. Попробуйте через 15 минут.": {
     "en": "Too many attempts. Try again in 15 minutes.",

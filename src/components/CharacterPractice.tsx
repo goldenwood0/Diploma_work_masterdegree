@@ -1,6 +1,7 @@
 import { useRef, useState, type PointerEvent } from "react"
 import { PenLine, Undo2, Trash2 } from "lucide-react"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 import StrokeOrder from "./StrokeOrder"
 import GuidedWriting from "./GuidedWriting"
 
@@ -12,8 +13,10 @@ const limit = 100
 
 export default function CharacterPractice({ text }: { text: string }) {
   const { t } = useLanguage()
+  const course = useCourse()
+  const ja = course.language === "ja"
   const characters = [
-    ...new Set(Array.from(text).filter((char) => /\p{Script=Han}/u.test(char))),
+    ...new Set(Array.from(text).filter((char) => (ja ? /[\p{Script=Han}ぁ-ヺー]/u : /\p{Script=Han}/u).test(char))),
   ]
   const [selected, setSelected] = useState(0)
   const [guide, setGuide] = useState(true)
@@ -69,11 +72,11 @@ export default function CharacterPractice({ text }: { text: string }) {
       </h3>
       <p>
         {t(
-          "Выберите иероглиф и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.",
+          ja ? "Выберите знак и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти." : "Выберите иероглиф и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.",
         )}
       </p>
       <label className="block space-y-2">
-        <span>{t("Иероглиф для практики")}</span>
+        <span>{t(ja ? "Знак для практики" : "Иероглиф для практики")}</span>
         <select
           value={selected}
           onChange={(event) => {
@@ -81,7 +84,7 @@ export default function CharacterPractice({ text }: { text: string }) {
             setSelected(Number(event.target.value))
           }}
           className="block rounded-xl border border-border bg-background px-4 py-2 text-2xl sc-text"
-          lang="zh-CN"
+          lang={course.lang}
         >
           {characters.map((character, index) => (
             <option key={character} value={index}>
@@ -105,7 +108,7 @@ export default function CharacterPractice({ text }: { text: string }) {
         viewBox="0 0 300 300"
         role="img"
         aria-label={`${t("Поле для письма")}: ${characters[selected]}`}
-        className="w-full max-w-80 aspect-square touch-none select-none rounded-xl border border-border bg-white text-[#164934] mx-auto"
+        className="w-full max-w-80 aspect-square touch-none select-none rounded-xl border border-border bg-white text-ink mx-auto"
         onPointerDown={(event) => {
           if (
             pointer.current !== null ||
@@ -155,7 +158,7 @@ export default function CharacterPractice({ text }: { text: string }) {
             fontSize="260"
             className="sc-text"
             fill="#d1d5db"
-            lang="zh-CN"
+            lang={course.lang}
           >
             {characters[selected]}
           </text>
@@ -220,12 +223,12 @@ export default function CharacterPractice({ text }: { text: string }) {
         />
         {t("Я сравнил форму и пропорции с образцом.")}
       </label>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
-          "Можно также написать иероглиф на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.",
+          ja ? "Можно также написать знак на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока." : "Можно также написать иероглиф на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.",
         )}
       </p>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
           "Это свободное письмо с самопроверкой. Порядок черт и правильность написания автоматически не оцениваются.",
         )}

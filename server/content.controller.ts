@@ -13,7 +13,7 @@ export class ContentController {
   constructor(private db: Database) {}
   @Get('units') @RequirePermission('content:edit')
   async units() {
-    return { units: await this.db.courseUnit.findMany({ orderBy: [{ levelId: 'asc' }, { position: 'asc' }], select: { id: true, title: true, level: { select: { number: true, curriculum: { select: { title: true } } } } } }) };
+    return { units: await this.db.courseUnit.findMany({ orderBy: [{ levelId: 'asc' }, { position: 'asc' }], select: { id: true, title: true, level: { select: { number: true, curriculum: { select: { title: true, language: true } } } } } }) };
   }
   @Post('lessons') @RequirePermission('content:edit')
   async create(@Body() body: unknown, @Req() req: AuthRequest) {
@@ -111,7 +111,7 @@ export class ContentController {
   }
   private async validateDraftMedia(db: Prisma.TransactionClient, draft: z.infer<typeof draftSchema>) {
     for (const value of [...draft.blocks.map(b => b.content), ...(draft.quiz?.questions ?? [])]) {
-      if (!('audioUrl' in value) || !localAudio.test(value.audioUrl)) continue;
+      if (!('audioUrl' in value) || !value.audioUrl || !localAudio.test(value.audioUrl)) continue;
       if (!await db.mediaAsset.findUnique({ where: { id: value.audioUrl.split('/')[3] } })) throw new ConflictException('Указанный файл отсутствует в медиатеке.');
     }
   }

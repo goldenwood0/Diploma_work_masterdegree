@@ -5,24 +5,30 @@ import { AuthService } from './auth.service.js';
 import { AuthRateGuard, cookieName, SessionGuard, type AuthRequest } from './security.js';
 import { credentialsSchema, emailSchema, parse, passwordSchema, registerSchema, tokenSchema } from './validation.js';
 import { getConfig } from './config.js';
+import { MailAvailableGuard } from './hosted.js';
+import { checkName, withNameCheck } from './names.js';
 
 @Controller('auth')
 export class AuthController {
   constructor(private auth: AuthService) {}
 
   @Post('register') @UseGuards(AuthRateGuard)
-  register(@Body() body: unknown) { return this.auth.register(parse(registerSchema, body)); }
+  register(@Body() body: unknown) {
+    const input = parse(registerSchema, body);
+    checkName(input.name);
+    return this.auth.register(input);
+  }
 
   @Post('login') @HttpCode(200) @UseGuards(AuthRateGuard)
   async login(@Body() body: unknown, @Res({ passthrough: true }) res: Response) {
     const { email, password } = parse(credentialsSchema, body);
     const session = await this.auth.login(email, password);
     res.cookie(cookieName(), session.token, { httpOnly: true, secure: getConfig().NODE_ENV === 'production', sameSite: 'strict', path: '/', expires: session.expiresAt });
-    return { user: (await this.auth.session(session.token)).user };
+    return { user: withNameCheck((await this.auth.session(session.token)).user) };
   }
 
   @Get('me') @UseGuards(SessionGuard)
-  me(@Req() req: AuthRequest) { return { user: req.session!.user }; }
+  me(@Req() req: AuthRequest) { return { user: withNameCheck(req.session!.user) }; }
 
   @Post('logout') @HttpCode(200)
   async logout(@Req() req: AuthRequest, @Res({ passthrough: true }) res: Response) {
@@ -39,10 +45,10 @@ export class AuthController {
     return { message: 'Все сессии завершены.' };
   }
 
-  @Post('resend-verification') @HttpCode(200) @UseGuards(AuthRateGuard)
+  @Post('resend-verification') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   resend(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'VERIFY_EMAIL'); }
 
-  @Post('forgot-password') @HttpCode(200) @UseGuards(AuthRateGuard)
+  @Post('forgot-password') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   forgot(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'RESET_PASSWORD'); }
 
   @Post('verify-email') @HttpCode(200) @UseGuards(AuthRateGuard)

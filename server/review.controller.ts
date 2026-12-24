@@ -7,12 +7,16 @@ import { Database } from './database.js';
 import { SessionGuard, type AuthRequest } from './security.js';
 import { parse } from './validation.js';
 import { digest } from './passwords.js';
-import { collectWords, ratingSchema, schedule, publishedWords, isKnown, wordSchema } from './review.service.js';
+import { collectWords, canRate, nextIntervals, ratingSchema, schedule, publishedWords, isKnown, wordSchema } from './review.service.js';
+import { toCourseLanguage } from './course-language.js';
+
+// Cards, dictionary and the daily limit of new cards are separate for every course language.
+const learning = (req: AuthRequest) => toCourseLanguage(req.session!.user.settings?.learningLanguage);
 
 @Controller('reviews')
 @UseGuards(SessionGuard)
 export class ReviewController {
-  private tests = new Map<string, { userId: string; expires: number; questions: VocabularyQuestion[]; words: Map<string, z.infer<typeof wordSchema>>; requestHash?: string; pending?: Promise<unknown> }>();
+  private tests = new Map<string, { userId: string; language: string; expires: number; questions: VocabularyQuestion[]; words: Map<string, z.infer<typeof wordSchema>>; requestHash?: string; pending?: Promise<unknown> }>();
   constructor(private db: Database) {}
   @Post('vocabulary/test')
   @HttpCode(200)
@@ -24,11 +28,11 @@ export class ReviewController {
     const userId = req.session!.user.id;
     // A new test supersedes old unfinished tests for this account.
     for (const [id, test] of this.tests) if (test.userId === userId && !test.pending) this.tests.delete(id);
-    const words = await publishedWords(this.db);
+    const words = await publishedWords(this.db, learning(req));
     const { questions, tested } = makeVocabularyQuestions(words, [...new Set(input.keys)], input.language);
     if (!questions.length) throw new BadRequestException('Недостаточно данных для теста.');
     const id = randomUUID(); const expires = now + 20 * 60_000;
-    this.tests.set(id, { userId, expires, questions, words: new Map(tested.map(key => [key, words.get(key)!])) });
+    this.tests.set(id, { userId, language: learning(req), expires, questions, words: new Map(tested.map(key => [key, words.get(key)!])) });
     return { id, expiresAt: new Date(expires).toISOString(), wordCount: tested.length, questions: questions.map(({ correct, key, ...question }) => question) };
   }
   @Post('vocabulary/test/:id')
@@ -51,7 +55,7 @@ export class ReviewController {
         const card = await db.reviewCard.findUnique({ where: { userId_wordKey: { userId: test.userId, wordKey: key } } });
         const knowledge = { status, source: 'test', testedAt: new Date().toISOString(), correct, total: questions.length };
         const content = { ...(card?.content as Record<string, Prisma.JsonValue> ?? word), knowledge };
-        await db.reviewCard.upsert({ where: { userId_wordKey: { userId: test.userId, wordKey: key } }, update: { content }, create: { userId: test.userId, wordKey: key, content } });
+        await db.reviewCard.upsert({ where: { userId_wordKey: { userId: test.userId, wordKey: key } }, update: { content }, create: { userId: test.userId, wordKey: key, language: test.language, content } });
         results.push({ key, hanzi: word.hanzi, status, correct, total: questions.length });
       }
       return { results, questions: test.questions.map(q => ({ id: q.id, correct: q.correct })) };
@@ -60,8 +64,9 @@ export class ReviewController {
   }
   @Get('vocabulary')
   async vocabulary(@Req() req: AuthRequest) {
-    const words = await publishedWords(this.db);
-    const cards = await this.db.reviewCard.findMany({ where: { userId: req.session!.user.id } });
+    const language = learning(req);
+    const words = await publishedWords(this.db, language);
+    const cards = await this.db.reviewCard.findMany({ where: { userId: req.session!.user.id, language } });
     const byKey = new Map(cards.map(card => [card.wordKey, card]));
     for (const card of cards) {
       const parsed = wordSchema.safeParse(card.content);
@@ -70,7 +75,7 @@ export class ReviewController {
     return { words: [...words].map(([key, content]) => {
       const personal = byKey.get(key)?.content;
       const source = z.object({ knowledge: z.object({ source: z.string() }) }).safeParse(personal);
-      return { key, content, known: isKnown(personal), inReviews: byKey.has(key), knowledgeSource: source.success ? source.data.knowledge.source : 'manual' };
+      return { key, language, content, known: isKnown(personal), inReviews: byKey.has(key), knowledgeSource: source.success ? source.data.knowledge.source : 'manual' };
     }) };
   }
   @Post('vocabulary/knowledge')
@@ -81,11 +86,11 @@ export class ReviewController {
     try {
       return await this.db.$transaction(async db => {
         const card = await db.reviewCard.findUnique({ where: { userId_wordKey: { userId, wordKey: input.key } } });
-        const word = card ? wordSchema.parse(card.content) : (await publishedWords(db)).get(input.key);
+        const word = card ? wordSchema.parse(card.content) : (await publishedWords(db, learning(req))).get(input.key);
         if (!word) throw new NotFoundException('Слово недоступно.');
         // Personal metadata in the existing JSON document; no schema migration or fabricated review event.
         const content = { ...(card?.content as Record<string, Prisma.JsonValue> ?? word), knowledge: { status: input.known ? 'known' : 'learning', source: 'manual' } };
-        await db.reviewCard.upsert({ where: { userId_wordKey: { userId, wordKey: input.key } }, update: { content }, create: { userId, wordKey: input.key, content } });
+        await db.reviewCard.upsert({ where: { userId_wordKey: { userId, wordKey: input.key } }, update: { content }, create: { userId, wordKey: input.key, language: learning(req), content } });
         return { ok: true };
       }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });
     } catch (err) {
@@ -102,8 +107,8 @@ export class ReviewController {
   @Get()
   async list(@Req() req: AuthRequest) {
     const state = await this.queueState(req);
-    const history = await this.db.reviewEvent.findMany({ where: { userId: req.session!.user.id }, orderBy: { createdAt: "desc" }, take: 30, select: { id: true, cardId: true, rating: true, createdAt: true, result: true } });
-    return { ...state, history };
+    const history = await this.db.reviewEvent.findMany({ where: { userId: req.session!.user.id, card: { language: learning(req) } }, orderBy: { createdAt: "desc" }, take: 30, select: { id: true, cardId: true, rating: true, createdAt: true, result: true } });
+    return { ...state, cards: state.cards.map(card => ({ ...card, next: nextIntervals(card.interval) })), history };
   }
   @Get("summary")
   async summary(@Req() req: AuthRequest) {
@@ -118,11 +123,12 @@ export class ReviewController {
     const now = new Date();
     const timezone = req.session!.user.settings?.timezone ?? 'UTC';
     const day = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: timezone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
-    const events = await this.db.reviewEvent.findMany({ where: { userId, createdAt: { gte: new Date(now.getTime() - 48 * 3600000) } }, orderBy: { createdAt: 'asc' }, select: { cardId: true, createdAt: true } });
-    const allCards = await this.db.reviewCard.findMany({ where: { userId }, orderBy: [{ dueAt: 'asc' }, { id: 'asc' }] });
+    const language = learning(req);
+    const events = await this.db.reviewEvent.findMany({ where: { userId, card: { language }, createdAt: { gte: new Date(now.getTime() - 48 * 3600000) } }, orderBy: { createdAt: 'asc' }, select: { cardId: true, createdAt: true } });
+    const allCards = await this.db.reviewCard.findMany({ where: { userId, language }, orderBy: [{ dueAt: 'asc' }, { id: 'asc' }] });
     const cards = allCards.filter(card => !isKnown(card.content));
     const today = events.filter(e => day(e.createdAt) === day(now));
-    const firstEvents = await this.db.reviewEvent.groupBy({ by: ['cardId'], where: { userId }, _min: { createdAt: true } });
+    const firstEvents = await this.db.reviewEvent.groupBy({ by: ['cardId'], where: { userId, card: { language } }, _min: { createdAt: true } });
     const introduced = new Set(firstEvents.filter(e => e._min.createdAt && day(e._min.createdAt) === day(now)).map(e => e.cardId));
     const remainingNew = Math.max(0, 10 - introduced.size);
     const due = cards.filter(c => c.dueAt <= now);
@@ -150,16 +156,16 @@ export class ReviewController {
         if (!card) throw new NotFoundException('Карточка недоступна.');
         if (isKnown(card.content)) throw new ConflictException('Очередь изменилась. Обновите карточки.');
         const now = new Date();
-        if (card.version !== input.version || card.dueAt > now) throw new ConflictException('Очередь изменилась. Обновите карточки.');
+        if (card.version !== input.version || !canRate(card, now)) throw new ConflictException('Очередь изменилась. Обновите карточки.');
         if (!card.version) {
           const timezone = req.session!.user.settings?.timezone ?? 'UTC';
           const day = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: timezone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
-          const firstEvents = await db.reviewEvent.groupBy({ by: ['cardId'], where: { userId }, _min: { createdAt: true } });
+          const firstEvents = await db.reviewEvent.groupBy({ by: ['cardId'], where: { userId, card: { language: card.language } }, _min: { createdAt: true } });
           if (firstEvents.filter(e => e._min.createdAt && day(e._min.createdAt) === day(now)).length >= 10) throw new ConflictException('Лимит новых карточек на сегодня достигнут.');
         }
         const next = schedule(card.interval, card.repetitions, input.rating, now);
         const updated = await db.reviewCard.update({ where: { id }, data: { ...next, version: { increment: 1 } } });
-        const result = { dueAt: updated.dueAt.toISOString(), interval: updated.interval, version: updated.version };
+        const result = { dueAt: updated.dueAt.toISOString(), interval: updated.interval, version: updated.version, repetitions: updated.repetitions, next: nextIntervals(updated.interval) };
         await db.reviewEvent.create({ data: { userId, cardId: id, requestId: input.requestId, requestHash: hash, rating: input.rating, result } });
         return result;
       }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });

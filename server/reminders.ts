@@ -11,9 +11,9 @@ export function reminderDate(now: Date, timezone: string, time: string) {
 
 export function reminderMessage(language: string, origin: string) {
   const messages = {
-    ru: { subject: "Время для китайского — ZhPath", text: "Дневная цель ещё не достигнута. Продолжите урок или повторите слова.", open: "Продолжить обучение", settings: "Изменить время или отключить напоминания в профиле" },
-    kk: { subject: "Қытай тілін үйренетін уақыт — ZhPath", text: "Күндік мақсатқа әлі жеткен жоқсыз. Сабақты жалғастырыңыз немесе сөздерді қайталаңыз.", open: "Оқуды жалғастыру", settings: "Профильде уақытты өзгерту немесе еске салуды өшіру" },
-    en: { subject: "Time for Chinese — ZhPath", text: "Your daily goal is still ahead. Continue a lesson or review some words.", open: "Continue learning", settings: "Change the time or turn off reminders in your profile" },
+    ru: { subject: "Время заниматься — ZhPath", text: "Дневная цель ещё не достигнута. Продолжите урок или повторите слова.", open: "Продолжить обучение", settings: "Изменить время или отключить напоминания в профиле" },
+    kk: { subject: "Сабақ уақыты келді — ZhPath", text: "Күндік мақсатқа әлі жеткен жоқсыз. Сабақты жалғастырыңыз немесе сөздерді қайталаңыз.", open: "Оқуды жалғастыру", settings: "Профильде уақытты өзгерту немесе еске салуды өшіру" },
+    en: { subject: "Time to study — ZhPath", text: "Your daily goal is still ahead. Continue a lesson or review some words.", open: "Continue learning", settings: "Change the time or turn off reminders in your profile" },
   }
   const message = messages[language as keyof typeof messages] ?? messages.ru
   return { subject: message.subject, text: `${message.text}\n\n${message.open}: ${origin}/#/\n\n${message.settings}: ${origin}/#/profile` }

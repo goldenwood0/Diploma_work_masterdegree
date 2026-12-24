@@ -35,8 +35,8 @@ export default function LearningStats({ data }: { data: Stats }) {
           <div><dt>{t("За семь дней")}</dt><dd className="text-2xl font-semibold tabular-nums">{duration(data.studyTime.weekMs)}</dd></div>
           <div><dt>{t("За всё время")}</dt><dd className="text-2xl font-semibold tabular-nums">{duration(data.studyTime.totalMs)}</dd></div>
         </dl>
-        <p className="text-sm text-foreground/65">{t("Часы:минуты:секунды. Учитываются уроки, словарь и повторения в активной вкладке; после минуты без действий — пауза.")}</p>
-        <p className="text-sm text-foreground/65">{t("Учёт начат с подключения таймера. Ранние занятия не восстановлены; при потере связи часть времени может не сохраниться.")}</p>
+        <p className="text-sm text-muted-foreground">{t("Часы:минуты:секунды. Учитываются уроки, словарь и повторения в активной вкладке; после минуты без действий — пауза.")}</p>
+        <p className="text-sm text-muted-foreground">{t("Учёт начат с подключения таймера. Ранние занятия не восстановлены; при потере связи часть времени может не сохраниться.")}</p>
       </section>
       <section
         className="bg-card border border-border rounded-2xl p-6 space-y-4"
@@ -73,7 +73,7 @@ export default function LearningStats({ data }: { data: Stats }) {
               ) : (
                 <Circle
                   aria-hidden="true"
-                  className="mx-auto mb-2 text-foreground/40"
+                  className="mx-auto mb-2 text-muted-foreground"
                 />
               )}
               <time dateTime={day.date}>{dateLabel(day.date)}</time>
@@ -84,10 +84,10 @@ export default function LearningStats({ data }: { data: Stats }) {
             </li>
           ))}
         </ul>
-        <p className="text-sm text-foreground/65">
+        <p className="text-sm text-muted-foreground">
           {t("Серия сохраняется до конца дня, если вы занимались вчера.")}
         </p>
-        <p className="text-sm text-foreground/65">
+        <p className="text-sm text-muted-foreground">
           {t(
             "Ранние занятия могут учитываться не полностью: раньше сохранялось только последнее прохождение блока.",
           )}
@@ -100,7 +100,7 @@ export default function LearningStats({ data }: { data: Stats }) {
         <h2 id="weak-areas-title" className="text-xl font-semibold">
           {t("Трудности по типам заданий")}
         </h2>
-        <p className="text-sm text-foreground/65">
+        <p className="text-sm text-muted-foreground">
           {t(
             "Последняя попытка каждого актуального опубликованного теста за 30 дней. Пересдача заменяет прежний результат.",
           )}
@@ -132,9 +132,9 @@ export default function LearningStats({ data }: { data: Stats }) {
                 ))}
               </ul>
             )}
-            <p className="text-sm text-foreground/65">
+            <p className="text-sm text-muted-foreground">
               {t(
-                "Повторите задания с ошибками в уроке. Это ориентир для практики, а не оценка уровня HSK.",
+                "Повторите задания с ошибками в уроке. Это ориентир для практики, а не оценка уровня языка.",
               )}
             </p>
           </>

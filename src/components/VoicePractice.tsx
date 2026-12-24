@@ -20,9 +20,11 @@ const errors = {
 export default function VoicePractice({
   reference,
   onCaptureChange,
+  disabled = false,
 }: {
   reference: RefObject<HTMLAudioElement | null>
   onCaptureChange: (active: boolean) => void
+  disabled?: boolean
 }) {
   const { t } = useLanguage()
   const recorder = useRef<VoiceRecorder | null>(null)
@@ -73,18 +75,18 @@ export default function VoicePractice({
   return (
     <section
       className="rounded-2xl border border-border bg-secondary/40 p-5 space-y-4"
-      aria-label={t("Практика произношения")}
+      aria-label={t("Запись и сравнение с образцом")}
     >
       <h3 className="font-semibold text-lg flex items-center gap-2">
         <Mic aria-hidden="true" size={20} />
-        {t("Практика произношения")}
+        {t("Запись и сравнение с образцом")}
       </h3>
       <p>
         {t(
           "Прослушайте образец выше, запишите ту же фразу и сравните произношение.",
         )}
       </p>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
           "До 60 секунд. Запись остаётся только в этой вкладке и удаляется при выходе из блока или обновлении страницы. На сервер она не отправляется.",
         )}
@@ -95,7 +97,8 @@ export default function VoicePractice({
         <div className="flex flex-wrap items-center gap-3">
           {!busy && (
             <button
-              className="rounded-xl bg-primary text-primary-foreground px-4 py-3"
+              disabled={disabled}
+              className="rounded-xl bg-primary text-primary-foreground px-4 py-3 disabled:opacity-40"
               onClick={() => {
                 reference.current?.pause()
                 reset()
@@ -195,9 +198,9 @@ export default function VoicePractice({
               </label>
             ))}
           </fieldset>
-          <p className="text-sm text-foreground/65">
+          <p className="text-sm text-muted-foreground">
             {t(
-              "Это самопроверка: автоматическая оценка речи и тонов пока не подключена.",
+              "Это самопроверка: запись нужна, чтобы сравнить себя с образцом на слух.",
             )}
           </p>
         </>

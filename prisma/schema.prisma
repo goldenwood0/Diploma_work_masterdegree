@@ -37,6 +37,36 @@ model User {
   studyActivities StudyActivity[]
   studyTimeEntries StudyTimeEntry[]
   reminderDeliveries ReminderDelivery[]
+  levelCard       LevelCard?
+}
+
+// Shareable level card: a public nickname and avatar, separate from the account name and email.
+model LevelCard {
+  userId    String @id
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nickname  String
+  avatar    String
+  photo     String?
+  // Null until the photo passes the check; until then only its owner sees it.
+  photoCheckedAt DateTime?
+  background String @default("classic")
+  // Set only while the owner keeps the card link on; anyone with the link sees the card.
+  shareToken String? @unique
+  updatedAt DateTime @updatedAt
+  friendsFirst  CardFriendship[] @relation("FriendFirst")
+  friendsSecond CardFriendship[] @relation("FriendSecond")
+}
+
+// Two learners who agreed to see each other's level cards; firstId < secondId, so a pair is stored once.
+model CardFriendship {
+  id        String @id @default(uuid())
+  firstId   String
+  first     LevelCard @relation("FriendFirst", fields: [firstId], references: [userId], onDelete: Cascade)
+  secondId  String
+  second    LevelCard @relation("FriendSecond", fields: [secondId], references: [userId], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@unique([firstId, secondId])
+  @@index([secondId])
 }
 
 model ReminderDelivery {
@@ -81,6 +111,8 @@ model RoleChange {
 model Curriculum {
   id     String @id
   title  Json
+  // Language taught by the course: "zh" (Chinese) or "ja" (Japanese), see server/course-language.ts.
+  language String @default("zh")
   levels CourseLevel[]
 }
 
@@ -190,6 +222,8 @@ model ReviewCard {
   userId     String
   user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
   wordKey    String
+  // Course language of the word; the review queue shows only the learner's current language.
+  language   String @default("zh")
   content    Json
   favorite   Boolean @default(false)
   note       String @default("")
@@ -200,7 +234,7 @@ model ReviewCard {
   createdAt  DateTime @default(now())
   events     ReviewEvent[]
   @@unique([userId, wordKey])
-  @@index([userId, dueAt])
+  @@index([userId, language, dueAt])
 }
 
 model ReviewEvent {
@@ -264,6 +298,8 @@ model UserSettings {
   user                User   @relation(fields: [userId], references: [id], onDelete: Cascade)
   uiLanguage          String @default("ru")
   explanationLanguage String @default("ru")
+  // The language being learned; uiLanguage and explanationLanguage stay independent of it.
+  learningLanguage    String @default("zh")
   timezone            String @default("UTC")
   dailyGoalMinutes    Int    @default(20)
   experience          String @default("beginner")
@@ -296,4 +332,14 @@ model AccountToken {
   createdAt DateTime     @default(now())
   @@index([userId, purpose])
   @@index([expiresAt])
+}
+
+// Spending ledger of the hosted AI tutor: a free hosting disk is wiped on every restart,
+// so a file ledger would forget what was already spent. Local runs keep the file ledger.
+model TutorLedger {
+  id            String @id
+  reservedCents Int    @default(0)
+  inputTokens   Int    @default(0)
+  outputTokens  Int    @default(0)
+  answers       Int    @default(0)
 }

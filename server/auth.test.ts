@@ -145,6 +145,23 @@ test('profile and onboarding persist across sessions without changing another ac
   assert.deepEqual(unchanged.body.user, original.body.user);
 });
 
+test('rude names are refused everywhere, and an old one only asks its owner to choose another', async () => {
+  const refused = /грубое слово/;
+  const email = newEmail();
+  assert.match((await post('register', { email, password, name: 'Дони Еблони' }).expect(400)).body.message, refused);
+  assert.equal(await db.user.count({ where: { email } }), 0);
+  const { email: old, session } = await signedIn();
+  const rename = (name: string, cookies = session) => api.patch('/api/profile/name').set('Origin', origin).set('X-ZhPath-Request', '1').set('Cookie', cookies).send({ name });
+  assert.equal((await api.get('/api/auth/me').set('Cookie', session)).body.user.nameNeedsChange, false);
+  assert.match((await patchProfile(session, { ...profileInput, name: 'Doni Ebloni' }).expect(400)).body.message, refused);
+  await db.user.update({ where: { email: old }, data: { name: 'Дони Еблони' } });
+  assert.equal((await post('login', { email: old, password }).expect(200)).body.user.nameNeedsChange, true);
+  assert.equal((await api.get('/api/auth/me').set('Cookie', session)).body.user.nameNeedsChange, true);
+  await rename('Дони', '').expect(401); await rename(' ').expect(400); await rename('Дони Е6лони').expect(400);
+  const { user } = (await rename('Дони').expect(200)).body;
+  assert.equal(user.name, 'Дони'); assert.equal(user.nameNeedsChange, false);
+});
+
 test('profile rejects unauthorized writes, invalid settings and privilege escalation', async () => {
   const { session } = await signedIn();
   await patchProfile('', profileInput).expect(401);

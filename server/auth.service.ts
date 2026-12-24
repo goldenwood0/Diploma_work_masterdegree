@@ -1,6 +1,7 @@
 import { BadRequestException, Injectable, ServiceUnavailableException, UnauthorizedException } from '@nestjs/common';
 import { Prisma, TokenPurpose } from '@prisma/client';
 import { Database } from './database.js';
+import { checkInvite, emailTaken, isHosted } from './hosted.js';
 import { Mailer } from './mailer.js';
 import { digest, hashPassword, newToken, verifyPassword } from './passwords.js';
 
@@ -21,15 +22,19 @@ export class AuthService {
     }
   }
 
-  async register(input: { email: string; password: string; name: string; uiLanguage?: string }) {
+  async register(input: { email: string; password: string; name: string; uiLanguage?: string; invite?: string }) {
+    const hosted = isHosted();
+    if (hosted) checkInvite(input.invite);
     const passwordHash = await hashPassword(input.password);
     let user;
     try {
-      user = await this.db.user.create({ data: { email: input.email, name: input.name, passwordHash, settings: { create: { uiLanguage: input.uiLanguage ?? 'ru', explanationLanguage: input.uiLanguage ?? 'ru' } } } });
+      user = await this.db.user.create({ data: { email: input.email, name: input.name, passwordHash, ...(hosted ? { emailVerifiedAt: new Date() } : {}), settings: { create: { uiLanguage: input.uiLanguage ?? 'ru', explanationLanguage: input.uiLanguage ?? 'ru' } } } });
     } catch (error) {
-      if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') return genericMessage;
+      if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') { if (hosted) throw emailTaken(); return genericMessage; }
       throw error;
     }
+    // Without mail the invite link replaces the confirmation letter.
+    if (hosted) return { message: 'Аккаунт создан. Теперь можно войти.', ready: true };
     await this.issueToken(user.id, user.email, 'VERIFY_EMAIL', input.uiLanguage);
     return genericMessage;
   }

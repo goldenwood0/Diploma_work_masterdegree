@@ -10,7 +10,7 @@ const option = z.object({ id: key, text: localized }).strict();
 const common = { id: key, topic: z.enum(["greetings", "introductions", "courtesy", "numbers", "countries", "age", "family", "dates", "food", "shopping", "places", "time", "study", "hobbies", "weather", "transport", "home", "people", "health"]).optional(), skill: z.enum(["vocabulary", "grammar", "reading", "listening", "writing"]).optional(), prompt: localized, explanation: localized };
 const textAnswer = { accepted: z.array(z.string().trim().min(1).max(500).refine(value => value.normalize('NFKC').replace(/[\s\p{P}]/gu, '').length > 0)).min(1).max(30) };
 const question = z.discriminatedUnion('kind', [
-  z.object({ ...common, kind: z.literal('choice'), options: z.array(option).min(2).max(30), correct: key }).strict(),
+  z.object({ ...common, kind: z.literal('choice'), audioUrl: audioUrlSchema.optional(), options: z.array(option).min(2).max(30), correct: key }).strict(),
   z.object({ ...common, kind: z.literal('match'), left: z.array(option).min(2).max(30), right: z.array(option).min(2).max(30), correct: z.array(key).max(30) }).strict(),
   z.object({ ...common, kind: z.literal('order'), options: z.array(option).min(2).max(30), correct: z.array(key).max(30) }).strict(),
   z.object({ ...common, kind: z.literal('gap'), ...textAnswer }).strict(),
