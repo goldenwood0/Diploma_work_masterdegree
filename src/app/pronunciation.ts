@@ -10,13 +10,12 @@ export type Assessment = {
 /** Numbered pinyin ("hao3", neutral tone 0), one entry per character. */
 export type ToPinyin = (text: string) => string[]
 
+/** How a language turns written text into sounds; only the one for the course is needed. */
+export type Sounds = { toPinyin?: ToPinyin; toKana?: (text: string) => string }
+
 type Unit = { char: string; base?: string; tone?: string; label?: string }
 
 const DIGITS = "零一二三四五六七八九"
-
-export function detectLang(text: string): SpeechLang {
-  return /[\u3040-\u30ff]/.test(text) ? "ja-JP" : "zh-CN"
-}
 
 /** 0–9999 in characters. Chinese writes 一百零五, Japanese 百五. */
 export function numberToHanzi(value: number, lang: SpeechLang): string {
@@ -42,6 +41,7 @@ export function numberToHanzi(value: number, lang: SpeechLang): string {
 function expandNumbers(text: string, lang: SpeechLang, target: string) {
   const hour = lang === "zh-CN" ? "点" : "時"
   return text
+    .replace(/(?<=\d),(?=\d{3})/g, "")
     .replace(/[¥￥](\d+)/g, lang === "zh-CN" ? "$1块" : "$1円")
     .replace(/(\d{1,2}):00/g, `$1${hour}`)
     .replace(/(\d{1,2}):(\d{2})/g, `$1${hour}$2分`)
@@ -57,19 +57,21 @@ function expandNumbers(text: string, lang: SpeechLang, target: string) {
 
 export function normalize(text: string, lang: SpeechLang, target = text): string {
   let value = expandNumbers(text.normalize("NFKC"), lang, target)
+  value = value.replace(/(?<=[点時])三十分/g, "半")
   if (lang === "ja-JP")
-    value = value.replace(/[\u30a1-\u30f6]/g, (c) =>
-      String.fromCharCode(c.charCodeAt(0) - 0x60),
-    )
+    value = value
+      .replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+      // These pairs sound the same.
+      .replace(/[をぢづ]/g, (c) => ({ を: "お", ぢ: "じ", づ: "ず" })[c] ?? c)
   value = value.replace(/[^\p{Script=Han}\p{Script=Hiragana}ー々]/gu, "")
   // The erhua suffix is a regional habit, not a mistake.
   return lang === "zh-CN" ? value.replace(/(?<=[点哪这那玩会事花])儿/g, "") : value
 }
 
-function units(text: string, lang: SpeechLang, toPinyin: ToPinyin): Unit[] {
+function units(text: string, lang: SpeechLang, toPinyin?: ToPinyin): Unit[] {
   const chars = [...text]
   if (lang === "ja-JP") return chars.map((char) => ({ char }))
-  const syllables = toPinyin(text)
+  const syllables = toPinyin?.(text) ?? []
   return chars.map((char, index) => {
     const label = syllables[index] ?? ""
     const match = /^(.+?)([0-5])$/.exec(label)
@@ -123,28 +125,33 @@ function align(target: Unit[], heard: Unit[]) {
 
 /**
  * Compares what the recognizer heard with the expected phrase. Chinese is compared by sound
- * (他 and 她 are equal), Japanese by spelling or by the kana reading.
+ * (他 and 她 are equal), Japanese by spelling or by kana.
  */
 export function assess(
   input: { text: string; reading?: string; lang: SpeechLang },
   alternatives: string[],
-  toPinyin: ToPinyin,
+  { toPinyin, toKana }: Sounds,
 ): Assessment | null {
   const { lang } = input
-  const targets = [normalize(input.text, lang)]
+  const spellings = (text: string, target?: string) => {
+    const written = normalize(text, lang, target)
+    return lang === "ja-JP" && toKana ? [written, normalize(toKana(written), lang)] : [written]
+  }
+  const targets = spellings(input.text)
   if (lang === "ja-JP" && input.reading && !/[a-z]/i.test(input.reading))
     targets.push(normalize(input.reading, lang))
   const expected = targets.filter(Boolean).map((text) => units(text, lang, toPinyin))
   if (!expected.length) return null
 
   const results = alternatives.filter((text) => text.trim()).map((heard) => {
-    const spoken = units(normalize(heard, lang, input.text), lang, toPinyin)
+    const spoken = spellings(heard, input.text).map((text) => units(text, lang, toPinyin))
     return expected
-      .map((target) => {
-        const { marks, cost } = align(target, spoken)
-        const score = 1 - cost / Math.max(target.length, spoken.length)
+      .flatMap((target) => spoken.map((said) => ({ target, said })))
+      .map(({ target, said }) => {
+        const { marks, cost } = align(target, said)
+        const score = 1 - cost / Math.max(target.length, said.length)
         const toneOnly =
-          target.length === spoken.length && marks.every((mark) => mark.status !== "miss")
+          target.length === said.length && marks.every((mark) => mark.status !== "miss")
         const verdict: Assessment["verdict"] =
           cost === 0 ? "correct" : toneOnly || score >= 0.6 ? "close" : "wrong"
         return { verdict, heard, marks, score, toneOnly }
@@ -160,11 +167,43 @@ export function assess(
   return { verdict: best.verdict, heard: best.heard, marks: best.marks }
 }
 
+/** Replaces known kanji words with kana, longest first; other characters stay. */
+export function kanaConverter(readings: Record<string, string>) {
+  const longest = Math.max(...Object.keys(readings).map((word) => word.length))
+  return (text: string) => {
+    let result = ""
+    for (let i = 0; i < text.length; ) {
+      let size = Math.min(longest, text.length - i)
+      while (size > 0 && readings[text.slice(i, i + size)] === undefined) size--
+      result += size ? readings[text.slice(i, i + size)] : text[i]
+      i += size || 1
+    }
+    return result
+  }
+}
+
+/** Recognizers return words, so a lone kana sign cannot be checked fairly. */
+export function canCheck(text: string, lang: SpeechLang): boolean {
+  if (lang === "zh-CN") return normalize(text, lang) !== ""
+  return text.split(/\s+/).some((part) => {
+    const sounds = normalize(part, lang).replace(/[ゃゅょぁぃぅぇぉ]/g, "")
+    return sounds.length > 1 || /\p{Script=Han}/u.test(sounds)
+  })
+}
+
 /** Splits a lesson text into phrases short enough to say in one breath. */
-export function splitPhrases(text: string): string[] {
-  const phrases = text
-    .split(/\n|(?<=[。？！?!])/)
-    .map((part) => part.replace(/^\s*[A-ZＡ-Ｚ]\s*[：:]\s*/, "").trim())
-    .filter((part) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(part))
-  return [...new Set(phrases)]
+export function splitPhrases(text: string, reading = ""): { text: string; reading?: string }[] {
+  const split = (value: string) =>
+    value
+      .split(/\n|(?<=[。？！?!])/)
+      .map((part) => part.replace(/^\s*[A-ZＡ-Ｚ]\s*[：:]\s*/, "").trim())
+      .filter((part) => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(part))
+  const phrases = split(text)
+  const readings = split(reading)
+  return phrases
+    .map((phrase, index) => ({
+      text: phrase,
+      reading: readings.length === phrases.length ? readings[index] : undefined,
+    }))
+    .filter((item, index) => phrases.indexOf(item.text) === index)
 }

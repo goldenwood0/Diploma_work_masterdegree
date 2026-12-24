@@ -2,15 +2,18 @@ import { useEffect, useRef, useState } from "react"
 import { Mic, Square } from "lucide-react"
 import {
   assess,
-  detectLang,
+  canCheck,
+  kanaConverter,
   type Assessment,
   type MarkStatus,
+  type Sounds,
   type SpeechLang,
 } from "../app/pronunciation"
 import SpeechChecker, {
   browserSpeechEnvironment,
   type SpeechState,
 } from "../app/speechChecker"
+import { useCourse } from "../app/course"
 import { useLanguage } from "../i18n/LanguageProvider"
 
 const errors = {
@@ -47,30 +50,33 @@ function toneName(label?: string) {
   return tone && /[1-4]/.test(tone) ? tone : "0"
 }
 
-// The pinyin dictionary is large, so it loads only when speech is checked.
-const loadPinyin = () =>
-  import("pinyin-pro").then(
-    ({ pinyin }) =>
-      (text: string) =>
-        pinyin(text, { toneType: "num", type: "array", v: true }),
-  )
+// The dictionaries are large, so they load only when speech is checked.
+async function loadSounds(lang: SpeechLang): Promise<Sounds> {
+  if (lang === "ja-JP")
+    return { toKana: kanaConverter((await import("../api/jaReadings.json")).default) }
+  const { pinyin } = await import("pinyin-pro")
+  return { toPinyin: (text) => pinyin(text, { toneType: "num", type: "array", v: true }) }
+}
 
 /** The learner says `text`; the browser's speech recognition shows whether it was understood. */
 export default function PronunciationCheck({
   text,
   reading,
-  lang = detectLang(text),
+  lang: requested,
   disabled = false,
   onActiveChange,
 }: {
   text: string
   /** Kana for Japanese; Chinese pinyin is computed from the text. */
   reading?: string
+  /** Defaults to the course language. */
   lang?: SpeechLang
   disabled?: boolean
   onActiveChange?: (active: boolean) => void
 }) {
   const { t } = useLanguage()
+  const course = useCourse()
+  const lang = requested ?? (course.lang as SpeechLang)
   const checker = useRef<SpeechChecker | null>(null)
   const notify = useRef(onActiveChange)
   notify.current = onActiveChange
@@ -103,11 +109,10 @@ export default function PronunciationCheck({
     setFailed(false)
     if (state.status !== "done") return
     let current = true
-    const pinyin = lang === "zh-CN" ? loadPinyin() : Promise.resolve(() => [])
-    pinyin
-      .then((toPinyin) => {
+    loadSounds(lang)
+      .then((sounds) => {
         if (!current) return
-        const value = assess({ text, reading, lang }, state.alternatives, toPinyin)
+        const value = assess({ text, reading, lang }, state.alternatives, sounds)
         setResult(value)
         setFailed(!value)
       })
@@ -119,6 +124,7 @@ export default function PronunciationCheck({
     }
   }, [state, text, reading, lang])
 
+  if (!canCheck(text, lang)) return null
   const listening = state.status === "listening"
   const waiting = state.status === "processing"
   const tones = result?.marks.filter((mark) => mark.status === "tone") ?? []

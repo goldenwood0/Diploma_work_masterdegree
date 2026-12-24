@@ -4,6 +4,8 @@ import { Controller, Get, Module } from '@nestjs/common';
 import { APP_GUARD, NestFactory } from '@nestjs/core';
 import cookieParser from 'cookie-parser';
 import helmet from 'helmet';
+import type { NestExpressApplication } from '@nestjs/platform-express';
+import { isHosted, serveHostedSite } from './hosted.js';
 import { Database } from './database.js';
 import { AuthService } from './auth.service.js';
 import { Mailer } from './mailer.js';
@@ -31,15 +33,15 @@ class HealthController {
 
 @Module({
   controllers: [TutorController, StudyTimeController, AnalyticsController, MediaController, AuthController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
-  providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
+  providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider, inject: [Database] }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
 })
 class AppModule {}
 
 export async function createApp() {
   getConfig();
-  const app = await NestFactory.create(AppModule, { logger: ['error', 'warn'], rawBody: false });
+  const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn'], rawBody: false });
   app.setGlobalPrefix('api');
-  app.use(helmet());
+  if (isHosted()) serveHostedSite(app); else app.use(helmet());
   app.use(cookieParser());
   app.use((_req: unknown, res: { setHeader: (name: string, value: string) => void }, next: () => void) => {
     res.setHeader('Cache-Control', 'no-store'); next();

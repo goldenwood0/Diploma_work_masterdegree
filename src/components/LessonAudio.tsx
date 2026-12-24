@@ -1,12 +1,16 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { canCheck, splitPhrases, type SpeechLang } from "../app/pronunciation"
 import PronunciationCheck from "./PronunciationCheck"
 import SpeechNotice from "./SpeechNotice"
+import { useCourse } from "../app/course"
+import { isSiteAudio } from "../api/media"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
   const { t, explanationLanguage } = useLanguage()
+  const course = useCourse()
   const ref = useRef<HTMLAudioElement>(null)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
@@ -14,6 +18,9 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
   const [translation, setTranslation] = useState(false)
   const [error, setError] = useState(false)
   const [capturing, setCapturing] = useState(false)
+  const phrases = splitPhrases(content.hanzi, content.pinyin).filter((phrase) =>
+    canCheck(phrase.text, course.lang as SpeechLang),
+  )
   const [checking, setChecking] = useState(false)
   return (
     <div className="space-y-5">
@@ -86,13 +93,13 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
       </div>
       {transcript && (
         <div>
-          <p lang="zh-CN" className="text-4xl sc-text">
+          <p lang={course.lang} className="text-3xl sc-text whitespace-pre-line leading-relaxed">
             {content.hanzi}
           </p>
-          <p className="text-lg mt-2">{content.pinyin}</p>
+          <p className="text-lg mt-2 whitespace-pre-line">{content.pinyin}</p>
         </div>
       )}
-      {translation && <p>{content.translation[explanationLanguage]}</p>}
+      {translation && <p className="whitespace-pre-line">{content.translation[explanationLanguage]}</p>}
       <p className="text-xs text-foreground/60">
         <a
           className="underline"
@@ -111,25 +118,34 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         >
           {content.license}
         </a>{" "}
-        · {t("Запись без изменений")}
+        · {t(isSiteAudio(content.audioUrl) ? "Синтезированный голос" : "Запись без изменений")}
       </p>
-      <section
+      {phrases.length > 0 && <section
         aria-label={t("Проверка произношения")}
         className="space-y-4 rounded-2xl border border-border bg-secondary/40 p-5"
       >
         <h3 className="text-lg font-semibold">{t("Проверка произношения")}</h3>
         <p>{t("Прослушайте образец, скажите фразу, и сайт покажет, что получилось.")}</p>
-        <PronunciationCheck
-          text={content.hanzi}
-          reading={content.pinyin}
-          disabled={capturing}
-          onActiveChange={(active) => {
-            if (active) ref.current?.pause()
-            setChecking(active)
-          }}
-        />
+        {phrases.map((phrase) => (
+          <div key={phrase.text} className="space-y-2">
+            {phrases.length > 1 && (
+              <p lang={course.lang} className="sc-text text-xl">
+                {phrase.text}
+              </p>
+            )}
+            <PronunciationCheck
+              text={phrase.text}
+              reading={phrase.reading}
+              disabled={capturing}
+              onActiveChange={(active) => {
+                if (active) ref.current?.pause()
+                setChecking(active)
+              }}
+            />
+          </div>
+        ))}
         <SpeechNotice />
-      </section>
+      </section>}
       <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />
     </div>
   )

@@ -1,6 +1,8 @@
 import { z } from 'zod';
 import { request } from './client';
-export const isAudioUrl = (value: string) => /^\/api\/media\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/file$/.test(value) || /^https:\/\//.test(value);
+/** Recordings shipped with the site: synthesised speech. */
+export const isSiteAudio = (value: string) => /^\/audio\/[a-z]{2}\/[0-9a-f]{12}\.mp3$/.test(value);
+export const isAudioUrl = (value: string) => /^\/api\/media\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/file$/.test(value) || isSiteAudio(value) || /^https:\/\//.test(value);
 export const audioUrlSchema = z.string().refine(isAudioUrl);
 const asset = z.object({ id: z.string(), name: z.string(), audioUrl: audioUrlSchema, author: z.string(), license: z.string(), sourceUrl: z.string(), licenseUrl: z.string(), archived: z.boolean(), version: z.number(), size: z.number(), duration: z.number(), createdAt: z.string() });
 export type MediaAsset = z.infer<typeof asset>;

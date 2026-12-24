@@ -11,11 +11,12 @@ function load(file) {
   }).outputText, scope);
   return scope.exports;
 }
-const { assess, detectLang, numberToHanzi, splitPhrases } = load('src/app/pronunciation.ts');
+const { assess, canCheck, kanaConverter, numberToHanzi, splitPhrases } = load('src/app/pronunciation.ts');
 const SpeechChecker = load('src/app/speechChecker.ts').default;
 const toPinyin = text => pinyin(text, { toneType: 'num', type: 'array', v: true });
-const zh = (text, ...heard) => assess({ text, lang: 'zh-CN' }, heard, toPinyin);
-const ja = (text, reading, ...heard) => assess({ text, reading, lang: 'ja-JP' }, heard, () => []);
+const toKana = kanaConverter(JSON.parse(fs.readFileSync('src/api/jaReadings.json', 'utf8')));
+const zh = (text, ...heard) => assess({ text, lang: 'zh-CN' }, heard, { toPinyin });
+const ja = (text, reading, ...heard) => assess({ text, reading, lang: 'ja-JP' }, heard, { toKana });
 const statuses = result => result.marks.map(mark => mark.status).join(' ');
 
 test('Chinese is compared by sound: punctuation, homophones and erhua do not matter', () => {
@@ -46,7 +47,7 @@ test('missing, extra and foreign words are not accepted as correct', () => {
 });
 
 test('digits from the recognizer match numbers written in characters', () => {
-  for (const [text, heard] of [['二十五', '25'], ['现在中午十二点。', '现在中午12:00'], ['两点', '2点'], ['五块', '¥5'], ['今天十一月二十三号', '今天11月23号'], ['二零二六年', '2026年']])
+  for (const [text, heard] of [['二十五', '25'], ['现在中午十二点。', '现在中午12:00'], ['两点', '2点'], ['五块', '¥5'], ['现在七点半', '现在7:30'], ['今天十一月二十三号', '今天11月23号'], ['二零二六年', '2026年']])
     assert.equal(zh(text, heard).verdict, 'correct', text);
   assert.equal(numberToHanzi(105, 'zh-CN'), '一百零五'); assert.equal(numberToHanzi(1010, 'zh-CN'), '一千零一十');
   assert.equal(numberToHanzi(110, 'zh-CN'), '一百一十'); assert.equal(numberToHanzi(0, 'zh-CN'), '零');
@@ -63,10 +64,29 @@ test('Japanese accepts the spelling or the kana reading and ignores romaji readi
   assert.equal(ja('おはようございます', undefined, 'おはよう').verdict, 'wrong');
 });
 
-test('language detection and phrase splitting', () => {
-  assert.equal(detectLang('食べる'), 'ja-JP'); assert.equal(detectLang('カメラ'), 'ja-JP'); assert.equal(detectLang('你好'), 'zh-CN');
-  assert.deepEqual([...splitPhrases('A：你多大了？\nB：我十九岁。你呢？\nA：你多大了？')], ['你多大了？', '我十九岁。', '你呢？']);
-  assert.deepEqual([...splitPhrases('十一　二十')], ['十一　二十']);
+test('kana words are accepted when the recognizer writes them in kanji', () => {
+  const kana = JSON.parse(fs.readFileSync('docs/ja-content/hiragana.json', 'utf8'));
+  assert.ok(kana.lessons.length);
+  for (const [text, heard] of [['ねこ', '猫'], ['えき', '駅'], ['くつ', '靴'], ['ともだち', '友達'], ['こんにちは。', '今日は'], ['がっこう', '学校'], ['おばあさん', 'お婆さん']])
+    assert.equal(ja(text, undefined, heard).verdict, 'correct', text);
+  assert.equal(ja('えき', 'eki', '猫').verdict, 'wrong');
+  assert.equal(ja('みず', undefined, 'みづ').verdict, 'correct');
+  assert.equal(ja('三百五十円です。', undefined, '350円です').verdict, 'correct');
+  assert.equal(ja('千二百円です。', undefined, '1,200円です').verdict, 'correct');
+  assert.equal(ja('今、七時半です。', undefined, '今7時30分です').verdict, 'correct');
+  assert.equal(ja('水を飲みます。', 'みずを のみます。', '水を飲みます').verdict, 'correct');
+});
+
+test('lone kana signs are not checked', () => {
+  for (const text of ['あ', 'きゃ', 'シ ツ', 'が ぎ ぐ げ ご']) assert.equal(canCheck(text, 'ja-JP'), false, text);
+  for (const text of ['あいうえお', 'ねこ', '私', '一', 'きって']) assert.equal(canCheck(text, 'ja-JP'), true, text);
+  assert.equal(canCheck('八', 'zh-CN'), true);
+});
+
+test('phrase splitting keeps readings in step', () => {
+  assert.deepEqual([...splitPhrases('A：你多大了？\nB：我十九岁。你呢？\nA：你多大了？').map(p => p.text)], ['你多大了？', '我十九岁。', '你呢？']);
+  const pairs = splitPhrases('A：犬です。\nB：はい。', 'A：いぬです。\nB：はい。');
+  assert.equal(pairs[0].reading, 'いぬです。'); assert.equal(splitPhrases('犬です。', 'inu desu')[0].reading, undefined);
 });
 
 function fixture() {

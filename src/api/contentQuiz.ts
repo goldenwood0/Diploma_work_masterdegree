@@ -3,7 +3,7 @@ const localized = z.object({ ru: z.string(), kk: z.string(), en: z.string() });
 const option = z.object({ id: z.string(), text: localized });
 const common = { id: z.string(), topic: z.enum(["greetings", "introductions", "courtesy", "numbers", "countries", "age", "family", "dates", "food", "shopping", "places", "time", "study", "hobbies", "weather", "transport", "home", "people"]).optional(), skill: z.enum(["vocabulary", "grammar", "reading", "listening", "writing"]).optional(), prompt: localized, explanation: localized };
 export const editorQuestionSchema = z.discriminatedUnion('kind', [
-  z.object({ ...common, kind: z.literal('choice'), options: z.array(option), correct: z.string() }),
+  z.object({ ...common, kind: z.literal('choice'), audioUrl: z.string().optional(), options: z.array(option), correct: z.string() }),
   z.object({ ...common, kind: z.literal('order'), options: z.array(option), correct: z.array(z.string()) }),
   z.object({ ...common, kind: z.literal('match'), left: z.array(option), right: z.array(option), correct: z.array(z.string()) }),
   z.object({ ...common, kind: z.literal('gap'), accepted: z.array(z.string()) }),

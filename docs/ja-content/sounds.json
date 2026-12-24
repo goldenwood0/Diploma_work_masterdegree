@@ -1,0 +1,2751 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "ja-sounds",
+  "lessons": [
+    {
+      "slug": "ja-sounds-rhythm",
+      "draft": {
+        "title": {
+          "ru": "Ритм, долгота и удвоение",
+          "kk": "Ырғақ, созылыңқылық және қосарлану",
+          "en": "Rhythm, length and doubling"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: слышать длину звуков. Хлопайте на каждую мору и повторяйте за записью.",
+                "kk": "Мақсат: дыбыстың ұзақтығын есту. Әр мораға шапалақтап, жазбаны қайталаңыз.",
+                "en": "Goal: hear the length of sounds. Clap on every beat and repeat after the recording."
+              },
+              "hanzi": "切手を切ってください。",
+              "pinyin": "きってを きってください。",
+              "translation": {
+                "ru": "Отрежьте марку, пожалуйста.",
+                "kk": "Марканы кесіп беріңізші.",
+                "en": "Please cut off a stamp."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "切手",
+                  "pinyin": "きって",
+                  "translation": {
+                    "ru": "марка",
+                    "kk": "пошта маркасы",
+                    "en": "stamp"
+                  }
+                },
+                {
+                  "hanzi": "学校",
+                  "pinyin": "がっこう",
+                  "translation": {
+                    "ru": "школа",
+                    "kk": "мектеп",
+                    "en": "school"
+                  }
+                },
+                {
+                  "hanzi": "雑誌",
+                  "pinyin": "ざっし",
+                  "translation": {
+                    "ru": "журнал",
+                    "kk": "журнал",
+                    "en": "magazine"
+                  }
+                },
+                {
+                  "hanzi": "おばさん",
+                  "pinyin": "obasan",
+                  "translation": {
+                    "ru": "тётя",
+                    "kk": "тәте",
+                    "en": "aunt"
+                  }
+                },
+                {
+                  "hanzi": "おばあさん",
+                  "pinyin": "obāsan",
+                  "translation": {
+                    "ru": "бабушка",
+                    "kk": "әже",
+                    "en": "grandmother"
+                  }
+                },
+                {
+                  "hanzi": "おじさん",
+                  "pinyin": "ojisan",
+                  "translation": {
+                    "ru": "дядя",
+                    "kk": "аға, көке",
+                    "en": "uncle"
+                  }
+                },
+                {
+                  "hanzi": "おじいさん",
+                  "pinyin": "ojiisan",
+                  "translation": {
+                    "ru": "дедушка",
+                    "kk": "ата",
+                    "en": "grandfather"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Мора: ритм японской речи",
+                "kk": "Мора: жапон тілінің ырғағы",
+                "en": "The mora: Japanese rhythm"
+              },
+              "text": {
+                "ru": "に・ほ・ん = 3\n\nЯпонский ритм держится на морах — равных по длине долях. Каждый знак каны занимает одну мору, в том числе ん, маленькая っ и знак долготы ー. Сочетания с маленькими ゃ, ゅ, ょ занимают одну мору. Хлопайте на каждую мору: に・ほ・ん — три хлопка, とう・きょう — четыре.",
+                "kk": "に・ほ・ん = 3\n\nЖапон ырғағы мораға — ұзақтығы тең бөліктерге сүйенеді. Кананың әр таңбасы бір мора, оның ішінде ん, кіші っ және созылу белгісі ー. Кіші ゃ, ゅ, ょ бар тіркес — бір мора. Әр мораға қол шапалақтаңыз: に・ほ・ん — үш рет, とう・きょう — төрт рет.",
+                "en": "に・ほ・ん = 3\n\nJapanese rhythm is built from morae, beats of equal length. Every kana takes one beat, including ん, small っ and the long mark ー. Combinations with small ゃ, ゅ, ょ take one beat. Clap for each: に・ほ・ん is three claps, とう・きょう is four."
+              },
+              "hanzi": "日本\n東京",
+              "pinyin": "にほん\nとうきょう",
+              "translation": {
+                "ru": "Япония (3 моры)\nТокио (4 моры)",
+                "kk": "Жапония (3 мора)\nТокио (4 мора)",
+                "en": "Japan (3 beats)\nTokyo (4 beats)"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Долгие гласные",
+                "kk": "Созылыңқы дауыстылар",
+                "en": "Long vowels"
+              },
+              "text": {
+                "ru": "おう = ō ・ えい = ē ・ ー\n\nДолгота меняет смысл: おばさん — тётя, おばあさん — бабушка. В хирагане долгое «о» пишут как おう (реже おお: おおきい), долгое «э» — как えい (せんせい звучит «сэнсэ:»). В катакане долготу показывает черта: コーヒー.",
+                "kk": "おう = ō ・ えい = ē ・ ー\n\nСозылыңқылық мағынаны өзгертеді: おばさん — тәте, おばあさん — әже. Хираганада созылыңқы «о» おう деп (сирек おお: おおきい), созылыңқы «э» えい деп жазылады (せんせい — «сэнсэ:»). Катаканада созылыңқылықты сызықша көрсетеді: コーヒー.",
+                "en": "おう = ō ・ えい = ē ・ ー\n\nLength changes meaning: おばさん is an aunt, おばあさん a grandmother. In hiragana long “o” is written おう (sometimes おお: おおきい), and long “e” is written えい (せんせい sounds like “sensē”). Katakana uses a bar: コーヒー."
+              },
+              "hanzi": "おばさん\nおばあさん",
+              "pinyin": "obasan\nobāsan",
+              "translation": {
+                "ru": "тётя\nбабушка",
+                "kk": "тәте\nәже",
+                "en": "aunt\ngrandmother"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Маленькая っ: удвоение",
+                "kk": "Кіші っ: қосарлану",
+                "en": "Small っ: doubled consonants"
+              },
+              "text": {
+                "ru": "っ + か・さ・た・ぱ\n\nМаленькая っ сама не звучит: перед следующим согласным делают паузу в одну мору. きて — «приходи», きって — «марка». っ бывает перед к, с, т, п. В ромадзи её пишут удвоением: gakkō, zasshi, kitte.",
+                "kk": "っ + か・さ・た・ぱ\n\nКіші っ өзі айтылмайды: келесі дауыссыздың алдында бір мора кідіріс жасалады. きて — «кел», きって — «марка». っ к, с, т, п алдында келеді. Ромадзиде дауыссыз екі рет жазылады: gakkō, zasshi, kitte.",
+                "en": "っ + か・さ・た・ぱ\n\nSmall っ has no sound of its own: you hold a one-beat pause before the next consonant. きて means “come”, きって “stamp”. It comes before k, s, t and p, and romaji doubles the letter: gakkō, zasshi, kitte."
+              },
+              "hanzi": "切手\n学校",
+              "pinyin": "きって\nがっこう",
+              "translation": {
+                "ru": "марка\nшкола",
+                "kk": "марка\nмектеп",
+                "en": "stamp\nschool"
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A：おばさんですか。\nB：いいえ、おばあさんです。",
+              "pinyin": "A：おばさんですか。\nB：いいえ、おばあさんです。",
+              "translation": {
+                "ru": "A: Это тётя?\nB: Нет, это бабушка.",
+                "kk": "A: Бұл тәте ме?\nB: Жоқ, бұл әжем.",
+                "en": "A: Is that your aunt?\nB: No, that is my grandmother."
+              },
+              "audioUrl": "/audio/ja/eabf663eb67c.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jsr-aunt",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте. Кого назвали?",
+                "kk": "Тыңдаңыз. Кімді атады?",
+                "en": "Listen. Who was named?"
+              },
+              "explanation": {
+                "ru": "おばあさん",
+                "kk": "おばあさん",
+                "en": "おばあさん"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/d84dbcd96800.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "бабушка",
+                    "kk": "әже",
+                    "en": "grandmother"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "тётя",
+                    "kk": "тәте",
+                    "en": "aunt"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsr-uncle",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте. Кого назвали?",
+                "kk": "Тыңдаңыз. Кімді атады?",
+                "en": "Listen. Who was named?"
+              },
+              "explanation": {
+                "ru": "おじさん",
+                "kk": "おじさん",
+                "en": "おじさん"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/c1bdedbc64ce.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "дедушка",
+                    "kk": "ата",
+                    "en": "grandfather"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "дядя",
+                    "kk": "аға",
+                    "en": "uncle"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsr-kitte",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Какое слово вы услышали?",
+                "kk": "Қай сөзді естідіңіз?",
+                "en": "Which word did you hear?"
+              },
+              "explanation": {
+                "ru": "切手",
+                "kk": "切手",
+                "en": "切手"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/aca77bd60362.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "きいて",
+                    "kk": "きいて",
+                    "en": "きいて"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "きって",
+                    "kk": "きって",
+                    "en": "きって"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "きて",
+                    "kk": "きて",
+                    "en": "きて"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsr-mora",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сколько мор в слове がっこう?",
+                "kk": "がっこう сөзінде неше мора бар?",
+                "en": "How many beats are in がっこう?"
+              },
+              "explanation": {
+                "ru": "が・っ・こ・う: っ и う тоже занимают по одной море.",
+                "kk": "が・っ・こ・う: っ мен う да бір-бір мора.",
+                "en": "が・っ・こ・う: っ and う each take a beat."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "4",
+                    "kk": "4",
+                    "en": "4"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "3",
+                    "kk": "3",
+                    "en": "3"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "2",
+                    "kk": "2",
+                    "en": "2"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsr-tokyo",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сколько мор в слове とうきょう?",
+                "kk": "とうきょう сөзінде неше мора бар?",
+                "en": "How many beats are in とうきょう?"
+              },
+              "explanation": {
+                "ru": "と・う・きょ・う: きょ — одна мора.",
+                "kk": "と・う・きょ・う: きょ — бір мора.",
+                "en": "と・う・きょ・う: きょ is one beat."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "5",
+                    "kk": "5",
+                    "en": "5"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "2",
+                    "kk": "2",
+                    "en": "2"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "4",
+                    "kk": "4",
+                    "en": "4"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsr-dict",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите слово каной.",
+                "kk": "Тыңдап, сөзді канамен жазыңыз.",
+                "en": "Listen and write the word in kana."
+              },
+              "explanation": {
+                "ru": "学校 がっこう — школа",
+                "kk": "学校 がっこう — мектеп",
+                "en": "学校 がっこう — school"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "がっこう",
+                "学校"
+              ],
+              "audioUrl": "/audio/ja/bd644d49e04c.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            {
+              "id": "jsr-write",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите каной: «журнал».",
+                "kk": "Канамен жазыңыз: «журнал».",
+                "en": "Write in kana: “magazine”."
+              },
+              "explanation": {
+                "ru": "雑誌 ざっし",
+                "kk": "雑誌 ざっし",
+                "en": "雑誌 ざっし"
+              },
+              "kind": "input",
+              "accepted": [
+                "ざっし",
+                "雑誌"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-sounds-particles",
+      "draft": {
+        "title": {
+          "ru": "は, へ, を, ん и «тихие» гласные",
+          "kk": "は, へ, を, ん және «күңгірт» дауыстылар",
+          "en": "は, へ, を, ん and whispered vowels"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: читать частицы правильно и не произносить лишнего в です и ます.",
+                "kk": "Мақсат: шылауларды дұрыс оқу, です пен ます-та артық дыбыс айтпау.",
+                "en": "Goal: read particles correctly and avoid extra sounds in です and ます."
+              },
+              "hanzi": "私は銀行へ行きます。",
+              "pinyin": "わたしは ぎんこうへ いきます。",
+              "translation": {
+                "ru": "Я иду в банк (watashi wa ginkō e ikimas).",
+                "kk": "Мен банкке барамын (watashi wa ginkō e ikimas).",
+                "en": "I am going to the bank (watashi wa ginkō e ikimas)."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "銀行",
+                  "pinyin": "ぎんこう",
+                  "translation": {
+                    "ru": "банк",
+                    "kk": "банк",
+                    "en": "bank"
+                  }
+                },
+                {
+                  "hanzi": "散歩",
+                  "pinyin": "さんぽ",
+                  "translation": {
+                    "ru": "прогулка",
+                    "kk": "серуен",
+                    "en": "walk"
+                  }
+                },
+                {
+                  "hanzi": "鉛筆",
+                  "pinyin": "えんぴつ",
+                  "translation": {
+                    "ru": "карандаш",
+                    "kk": "қарындаш",
+                    "en": "pencil"
+                  }
+                },
+                {
+                  "hanzi": "公園",
+                  "pinyin": "こうえん",
+                  "translation": {
+                    "ru": "парк",
+                    "kk": "саябақ",
+                    "en": "park"
+                  }
+                },
+                {
+                  "hanzi": "新しい",
+                  "pinyin": "あたらしい",
+                  "translation": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Частицы は, へ, を читаются иначе",
+                "kk": "は, へ, を шылаулары басқаша оқылады",
+                "en": "は, へ, を are read differently as particles"
+              },
+              "text": {
+                "ru": "は = wa ・ へ = e ・ を = o\n\nКогда эти знаки — частицы, их чтение другое: は — wa, へ — e, を — o. Внутри слов は и へ читаются как обычно: はな hana, へや heya. Знак を встречается только как частица. По привычке は = wa сохранилось в こんにちは и こんばんは.",
+                "kk": "は = wa ・ へ = e ・ を = o\n\nБұл таңбалар шылау болғанда басқаша оқылады: は — wa, へ — e, を — o. Сөз ішінде は мен へ әдеттегідей: はな hana, へや heya. を тек шылау ретінде кездеседі. は = wa оқылуы こんにちは және こんばんは сөздерінде сақталған.",
+                "en": "は = wa ・ へ = e ・ を = o\n\nAs particles these signs are read differently: は is wa, へ is e, を is o. Inside words は and へ are regular: はな hana, へや heya. を appears only as a particle. The reading wa also survives in こんにちは and こんばんは."
+              },
+              "hanzi": "私は学校へ行きます。\n水を飲みます。",
+              "pinyin": "わたしは がっこうへ いきます。\nみずを のみます。",
+              "translation": {
+                "ru": "Я иду в школу (watashi wa gakkō e).\nПью воду (mizu o).",
+                "kk": "Мен мектепке барамын (watashi wa gakkō e).\nСу ішемін (mizu o).",
+                "en": "I go to school (watashi wa gakkō e).\nI drink water (mizu o)."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "ん меняет звук",
+                "kk": "ん дыбысы өзгереді",
+                "en": "ん changes its sound"
+              },
+              "text": {
+                "ru": "ん → m ・ ng ・ n\n\nん подстраивается под следующий звук. Перед п, б, м звучит как «м»: さんぽ — «сампо». Перед к, г и в конце слова — носовой звук, как в английском sing: ぎんこう, ほん. Перед т, д, н — обычное «н»: おんな. Пишется всегда одинаково.",
+                "kk": "ん → m ・ ng ・ n\n\nん келесі дыбысқа бейімделеді. п, б, м алдында «м» болып естіледі: さんぽ — «сампо». к, г алдында және сөз соңында — «ң» сияқты: ぎんこう, ほん. т, д, н алдында — кәдімгі «н»: おんな. Жазылуы өзгермейді.",
+                "en": "ん → m ・ ng ・ n\n\nん adapts to the next sound. Before p, b, m it sounds like “m”: さんぽ “sampo”. Before k, g and at the end of a word it is nasal as in “sing”: ぎんこう, ほん. Before t, d, n it is a plain “n”: おんな. The spelling never changes."
+              },
+              "hanzi": "散歩\n銀行",
+              "pinyin": "さんぽ\nぎんこう",
+              "translation": {
+                "ru": "прогулка (звучит «сампо»)\nбанк",
+                "kk": "серуен («сампо» деп естіледі)\nбанк",
+                "en": "a walk (sounds like “sampo”)\nbank"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глухие «и» и «у»",
+                "kk": "Күңгірт «и» мен «у»",
+                "en": "Whispered i and u"
+              },
+              "text": {
+                "ru": "です = des ・ ます = mas ・ すき = s(u)ki\n\nГласные i и u между глухими согласными (к, с, т, х, п) и в конце です, ます почти не слышны: です — «дэс», すき — «ски», ひと — «х(и)то». Моры при этом не исчезают: ритм остаётся прежним.",
+                "kk": "です = des ・ ます = mas ・ すき = s(u)ki\n\nҚатаң дауыссыздар (к, с, т, х, п) арасындағы және です, ます соңындағы i мен u дерлік естілмейді: です — «дэс», すき — «ски», ひと — «х(и)то». Бірақ мора жоғалмайды: ырғақ сол қалпында.",
+                "en": "です = des ・ ます = mas ・ すき = s(u)ki\n\nThe vowels i and u between voiceless consonants (k, s, t, h, p) and at the end of です and ます are almost silent: です “des”, すき “ski”, ひと “h(i)to”. The beat stays, so the rhythm does not change."
+              },
+              "hanzi": "好きです。",
+              "pinyin": "すきです。",
+              "translation": {
+                "ru": "Нравится (звучит «ски дэс»).",
+                "kk": "Ұнайды («ски дэс» деп естіледі).",
+                "en": "I like it (sounds like “ski des”)."
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A：公園へ行きますか。\nB：はい、散歩をします。",
+              "pinyin": "A：こうえんへ いきますか。\nB：はい、さんぽを します。",
+              "translation": {
+                "ru": "A: Идёте в парк?\nB: Да, буду гулять.",
+                "kk": "A: Саябаққа барасыз ба?\nB: Иә, серуендеймін.",
+                "en": "A: Are you going to the park?\nB: Yes, I am going for a walk."
+              },
+              "audioUrl": "/audio/ja/52a68872fb46.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jsp-wa",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается は в 私は学生です?",
+                "kk": "私は学生です сөйлеміндегі は қалай оқылады?",
+                "en": "How is は read in 私は学生です?"
+              },
+              "explanation": {
+                "ru": "Частица темы は читается wa.",
+                "kk": "Тақырып шылауы は — wa.",
+                "en": "The topic particle は is read wa."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "ba",
+                    "kk": "ba",
+                    "en": "ba"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "ha",
+                    "kk": "ha",
+                    "en": "ha"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsp-e",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается へ в 学校へ行きます?",
+                "kk": "学校へ行きます сөйлеміндегі へ қалай оқылады?",
+                "en": "How is へ read in 学校へ行きます?"
+              },
+              "explanation": {
+                "ru": "Частица направления へ читается e.",
+                "kk": "Бағыт шылауы へ — e.",
+                "en": "The direction particle へ is read e."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "e",
+                    "kk": "e",
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "he",
+                    "kk": "he",
+                    "en": "he"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "be",
+                    "kk": "be",
+                    "en": "be"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsp-heya",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "А как читается へ в слове へや (комната)?",
+                "kk": "Ал へや (бөлме) сөзіндегі へ қалай оқылады?",
+                "en": "And how is へ read in へや (room)?"
+              },
+              "explanation": {
+                "ru": "Внутри слова へ читается как обычно: heya.",
+                "kk": "Сөз ішінде へ әдеттегідей оқылады: heya.",
+                "en": "Inside a word へ is regular: heya."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "he",
+                    "kk": "he",
+                    "en": "he"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "e",
+                    "kk": "e",
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "pe",
+                    "kk": "pe",
+                    "en": "pe"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsp-n",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "В каком слове ん звучит как «м»?",
+                "kk": "Қай сөзде ん «м» болып естіледі?",
+                "en": "In which word does ん sound like “m”?"
+              },
+              "explanation": {
+                "ru": "Перед п, б, м звук ん превращается в «м»: сампо.",
+                "kk": "п, б, м алдында ん «м»-ға айналады: сампо.",
+                "en": "Before p, b, m, ん becomes “m”: sampo."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "さんぽ",
+                    "kk": "さんぽ",
+                    "en": "さんぽ"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "ぎんこう",
+                    "kk": "ぎんこう",
+                    "en": "ぎんこう"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "おんな",
+                    "kk": "おんな",
+                    "en": "おんな"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsp-listen",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Куда идёт говорящий?",
+                "kk": "Сөйлеуші қайда барады?",
+                "en": "Where is the speaker going?"
+              },
+              "explanation": {
+                "ru": "公園へ行きます。",
+                "kk": "公園へ行きます。",
+                "en": "公園へ行きます。"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/9fed00d72c1b.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в банк",
+                    "kk": "банкке",
+                    "en": "to the bank"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в школу",
+                    "kk": "мектепке",
+                    "en": "to school"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "в парк",
+                    "kk": "саябаққа",
+                    "en": "to the park"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsp-dict",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите слово каной.",
+                "kk": "Тыңдап, сөзді канамен жазыңыз.",
+                "en": "Listen and write the word in kana."
+              },
+              "explanation": {
+                "ru": "鉛筆 えんぴつ — карандаш",
+                "kk": "鉛筆 えんぴつ — қарындаш",
+                "en": "鉛筆 えんぴつ — pencil"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "えんぴつ",
+                "鉛筆"
+              ],
+              "audioUrl": "/audio/ja/e6e512f99f73.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            {
+              "id": "jsp-write",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите каной: «прогулка».",
+                "kk": "Канамен жазыңыз: «серуен».",
+                "en": "Write in kana: “walk”."
+              },
+              "explanation": {
+                "ru": "散歩 さんぽ",
+                "kk": "散歩 さんぽ",
+                "en": "散歩 さんぽ"
+              },
+              "kind": "input",
+              "accepted": [
+                "さんぽ",
+                "散歩"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-sounds-rendaku",
+      "draft": {
+        "title": {
+          "ru": "Рэндаку: когда звук становится звонким",
+          "kk": "Рэндаку: дыбыс қашан ұяңдайды",
+          "en": "Rendaku: when a sound turns voiced"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать, почему てがみ, а не てかみ. Это то самое изменение звука при соединении слов.",
+                "kk": "Мақсат: неге てかみ емес, てがみ екенін түсіну. Бұл — сөздер біріккендегі дыбыс өзгерісі.",
+                "en": "Goal: see why it is てがみ and not てかみ. This is the sound change that happens when words join."
+              },
+              "hanzi": "手紙",
+              "pinyin": "てがみ",
+              "translation": {
+                "ru": "письмо: て (рука) + かみ (бумага)",
+                "kk": "хат: て (қол) + かみ (қағаз)",
+                "en": "letter: て (hand) + かみ (paper)"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "本棚",
+                  "pinyin": "ほんだな",
+                  "translation": {
+                    "ru": "книжная полка",
+                    "kk": "кітап сөресі",
+                    "en": "bookshelf"
+                  }
+                },
+                {
+                  "hanzi": "灰皿",
+                  "pinyin": "はいざら",
+                  "translation": {
+                    "ru": "пепельница",
+                    "kk": "күлсалғыш",
+                    "en": "ashtray"
+                  }
+                },
+                {
+                  "hanzi": "鼻",
+                  "pinyin": "はな",
+                  "translation": {
+                    "ru": "нос",
+                    "kk": "мұрын",
+                    "en": "nose"
+                  }
+                },
+                {
+                  "hanzi": "花",
+                  "pinyin": "はな",
+                  "translation": {
+                    "ru": "цветок",
+                    "kk": "гүл",
+                    "en": "flower"
+                  }
+                },
+                {
+                  "hanzi": "紙",
+                  "pinyin": "かみ",
+                  "translation": {
+                    "ru": "бумага",
+                    "kk": "қағаз",
+                    "en": "paper"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Рэндаку: озвончение в сложных словах",
+                "kk": "Рэндаку: күрделі сөздердегі ұяңдау",
+                "en": "Rendaku: voicing in compounds"
+              },
+              "text": {
+                "ru": "か→が ・ さ→ざ ・ た→だ ・ は→ば\n\nКогда два слова сливаются в одно, первый звук второго часто становится звонким: て + かみ → てがみ (письмо), はな + ひ → はなび (фейерверк), ひと + ひと → ひとびと (люди). Меняются ряды か→が, さ→ざ, た→だ, は→ば. В кане это видно по точкам ゛, в кандзи — нет: 手紙.",
+                "kk": "か→が ・ さ→ざ ・ た→だ ・ は→ば\n\nЕкі сөз бірігіп бір сөз болғанда, екіншісінің алғашқы дыбысы жиі ұяңдайды: て + かみ → てがみ (хат), はな + ひ → はなび (отшашу), ひと + ひと → ひとびと (адамдар). Қатарлар өзгереді: か→が, さ→ざ, た→だ, は→ば. Канада ゛ нүктелерінен көрінеді, кандзиде көрінбейді: 手紙.",
+                "en": "か→が ・ さ→ざ ・ た→だ ・ は→ば\n\nWhen two words join, the first sound of the second often becomes voiced: て + かみ → てがみ (letter), はな + ひ → はなび (fireworks), ひと + ひと → ひとびと (people). The rows change か→が, さ→ざ, た→だ, は→ば. Kana shows it with ゛; kanji do not: 手紙."
+              },
+              "hanzi": "手紙\n花火",
+              "pinyin": "てがみ\nはなび",
+              "translation": {
+                "ru": "письмо: て + かみ\nфейерверк: はな + ひ",
+                "kk": "хат: て + かみ\nотшашу: はな + ひ",
+                "en": "letter: て + かみ\nfireworks: はな + ひ"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Когда рэндаку не бывает",
+                "kk": "Рэндаку болмайтын жағдайлар",
+                "en": "When rendaku does not happen"
+              },
+              "text": {
+                "ru": "はる + かぜ → はるかぜ\n\nОзвончения обычно нет, если во второй части уже есть звонкий согласный (закон Лаймана): はる + かぜ → はるかぜ. Его нет в заимствованиях из западных языков и в парах «А и Б»: やまかわ — горы и реки. Слова китайского происхождения озвончаются редко. Это тенденция, а не строгий закон, поэтому новые слова запоминайте с чтением.",
+                "kk": "はる + かぜ → はるかぜ\n\nЕкінші бөлікте ұяң дауыссыз бұрыннан болса, әдетте ұяңдау болмайды (Лайман заңы): はる + かぜ → はるかぜ. Батыс тілдерінен енген сөздерде және «А мен Б» жұптарында да жоқ: やまかわ — таулар мен өзендер. Қытайдан енген сөздер сирек ұяңдайды. Бұл — үрдіс, қатаң заң емес, сондықтан жаңа сөзді оқылуымен бірге жаттаңыз.",
+                "en": "はる + かぜ → はるかぜ\n\nVoicing usually does not happen if the second part already has a voiced consonant (Lyman’s law): はる + かぜ → はるかぜ. It is absent in Western loanwords and in “A and B” pairs: やまかわ, mountains and rivers. Words of Chinese origin rarely voice. This is a tendency, not a strict law, so learn new words with their reading."
+              },
+              "hanzi": "春風\n山川",
+              "pinyin": "はるかぜ\nやまかわ",
+              "translation": {
+                "ru": "весенний ветер: かぜ уже содержит «дз»\nгоры и реки",
+                "kk": "көктем желі: かぜ ішінде «дз» бар\nтаулар мен өзендер",
+                "en": "spring wind: かぜ already has z\nmountains and rivers"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "じ или ぢ, ず или づ",
+                "kk": "じ ме, ぢ ме, ず ма, づ ма",
+                "en": "じ or ぢ, ず or づ"
+              },
+              "text": {
+                "ru": "じ = ぢ ・ ず = づ\n\nПары じ и ぢ, ず и づ звучат одинаково. Почти всегда пишут じ и ず. ぢ и づ пишут в двух случаях: при рэндаку (はな + ち → はなぢ, кровь из носа) и после такого же глухого слога (つづく, продолжаться).",
+                "kk": "じ = ぢ ・ ず = づ\n\nじ мен ぢ, ず мен づ бірдей естіледі. Әдетте じ және ず жазылады. ぢ мен づ екі жағдайда жазылады: рэндакуда (はな + ち → はなぢ, мұрыннан қан кету) және дәл сондай қатаң буыннан кейін (つづく, жалғасу).",
+                "en": "じ = ぢ ・ ず = づ\n\nじ and ぢ, ず and づ sound the same. じ and ず are the usual spellings. ぢ and づ appear in two cases: with rendaku (はな + ち → はなぢ, nosebleed) and after the same voiceless syllable (つづく, to continue)."
+              },
+              "hanzi": "続く",
+              "pinyin": "つづく",
+              "translation": {
+                "ru": "продолжаться",
+                "kk": "жалғасу",
+                "en": "to continue"
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A：昨日、花火を見ました。\nB：人々が大勢いましたか。",
+              "pinyin": "A：きのう、はなびを みました。\nB：ひとびとが おおぜい いましたか。",
+              "translation": {
+                "ru": "A: Вчера я смотрел фейерверк.\nB: Людей было много?",
+                "kk": "A: Кеше отшашу көрдім.\nB: Адам көп болды ма?",
+                "en": "A: I watched fireworks yesterday.\nB: Were there many people?"
+              },
+              "audioUrl": "/audio/ja/3f9a13686085.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jsd-hana",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "はな + ひ (цветок + огонь) =",
+                "kk": "はな + ひ (гүл + от) =",
+                "en": "はな + ひ (flower + fire) ="
+              },
+              "explanation": {
+                "ru": "Ряд は озвончается в ば: はなび, фейерверк.",
+                "kk": "は қатары ば-ға ұяңдайды: はなび, отшашу.",
+                "en": "The は row voices to ば: はなび, fireworks."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "はなび",
+                    "kk": "はなび",
+                    "en": "はなび"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "はなひ",
+                    "kk": "はなひ",
+                    "en": "はなひ"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "はなぴ",
+                    "kk": "はなぴ",
+                    "en": "はなぴ"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-dana",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "ほん + たな (книга + полка) =",
+                "kk": "ほん + たな (кітап + сөре) =",
+                "en": "ほん + たな (book + shelf) ="
+              },
+              "explanation": {
+                "ru": "た → だ: ほんだな, книжная полка.",
+                "kk": "た → だ: ほんだな, кітап сөресі.",
+                "en": "た → だ: ほんだな, bookshelf."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "ほんたな",
+                    "kk": "ほんたな",
+                    "en": "ほんたな"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "ほんなな",
+                    "kk": "ほんなな",
+                    "en": "ほんなな"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "ほんだな",
+                    "kk": "ほんだな",
+                    "en": "ほんだな"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-sara",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "はい + さら (пепел + тарелка) =",
+                "kk": "はい + さら (күл + тәрелке) =",
+                "en": "はい + さら (ash + plate) ="
+              },
+              "explanation": {
+                "ru": "さ → ざ: はいざら, пепельница.",
+                "kk": "さ → ざ: はいざら, күлсалғыш.",
+                "en": "さ → ざ: はいざら, ashtray."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "はいざら",
+                    "kk": "はいざら",
+                    "en": "はいざら"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "はいさら",
+                    "kk": "はいさら",
+                    "en": "はいさら"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "はいだら",
+                    "kk": "はいだら",
+                    "en": "はいだら"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-kaze",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Почему はる + かぜ даёт はるかぜ, а не はるがぜ?",
+                "kk": "Неге はる + かぜ — はるがぜ емес, はるかぜ?",
+                "en": "Why is はる + かぜ はるかぜ and not はるがぜ?"
+              },
+              "explanation": {
+                "ru": "Это закон Лаймана: второй звонкий не появляется.",
+                "kk": "Бұл — Лайман заңы: екінші ұяң пайда болмайды.",
+                "en": "This is Lyman’s law: a second voiced sound does not appear."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "потому что слово короткое",
+                    "kk": "өйткені сөз қысқа",
+                    "en": "because the word is short"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "во второй части уже есть звонкий ぜ",
+                    "kk": "екінші бөлікте ұяң ぜ бар",
+                    "en": "the second part already has voiced ぜ"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "потому что это заимствование",
+                    "kk": "өйткені бұл — кірме сөз",
+                    "en": "because it is a loanword"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-blood",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как пишется «кровь из носа» (はな + ち)?",
+                "kk": "«Мұрыннан қан кету» (はな + ち) қалай жазылады?",
+                "en": "How do you write “nosebleed” (はな + ち)?"
+              },
+              "explanation": {
+                "ru": "Сохраняется исходный знак ち с точками: ぢ.",
+                "kk": "Бастапқы ち таңбасы нүктелермен сақталады: ぢ.",
+                "en": "The original ち is kept, with dots: ぢ."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "はなじ",
+                    "kk": "はなじ",
+                    "en": "はなじ"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "はなち",
+                    "kk": "はなち",
+                    "en": "はなち"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "はなぢ",
+                    "kk": "はなぢ",
+                    "en": "はなぢ"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-listen",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "手紙",
+                "kk": "手紙",
+                "en": "手紙"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/7be4bae4a437.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "бумага",
+                    "kk": "қағаз",
+                    "en": "paper"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "рука",
+                    "kk": "қол",
+                    "en": "a hand"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "письмо",
+                    "kk": "хат",
+                    "en": "a letter"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsd-write",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите каной: «книжная полка».",
+                "kk": "Канамен жазыңыз: «кітап сөресі».",
+                "en": "Write in kana: “bookshelf”."
+              },
+              "explanation": {
+                "ru": "本棚 ほんだな",
+                "kk": "本棚 ほんだな",
+                "en": "本棚 ほんだな"
+              },
+              "kind": "input",
+              "accepted": [
+                "ほんだな",
+                "本棚"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-sounds-counters",
+      "draft": {
+        "title": {
+          "ru": "Звуки при счёте: いっぽん, さんぼん",
+          "kk": "Санағандағы дыбыстар: いっぽん, さんぼん",
+          "en": "Sounds when counting: いっぽん, さんぼん"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: считать предметы и называть минуты без ошибок в чтении.",
+                "kk": "Мақсат: заттарды санау және минуттарды қатесіз айту.",
+                "en": "Goal: count things and say minutes with the right sounds."
+              },
+              "hanzi": "鉛筆が三本あります。",
+              "pinyin": "えんぴつが さんぼん あります。",
+              "translation": {
+                "ru": "Есть три карандаша.",
+                "kk": "Үш қарындаш бар.",
+                "en": "There are three pencils."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "〜本",
+                  "pinyin": "〜ほん",
+                  "translation": {
+                    "ru": "… длинных предметов",
+                    "kk": "… ұзын зат",
+                    "en": "… long things"
+                  }
+                },
+                {
+                  "hanzi": "〜匹",
+                  "pinyin": "〜ひき",
+                  "translation": {
+                    "ru": "… небольших животных",
+                    "kk": "… кішкентай жануар",
+                    "en": "… small animals"
+                  }
+                },
+                {
+                  "hanzi": "〜杯",
+                  "pinyin": "〜はい",
+                  "translation": {
+                    "ru": "… чашек, стаканов",
+                    "kk": "… кесе, стақан",
+                    "en": "… cups, glasses"
+                  }
+                },
+                {
+                  "hanzi": "〜分",
+                  "pinyin": "〜ふん",
+                  "translation": {
+                    "ru": "… минут",
+                    "kk": "… минут",
+                    "en": "… minutes"
+                  }
+                },
+                {
+                  "hanzi": "〜冊",
+                  "pinyin": "〜さつ",
+                  "translation": {
+                    "ru": "… книг",
+                    "kk": "… кітап",
+                    "en": "… books"
+                  }
+                },
+                {
+                  "hanzi": "〜階",
+                  "pinyin": "〜かい",
+                  "translation": {
+                    "ru": "…-й этаж",
+                    "kk": "…-қабат",
+                    "en": "… floor"
+                  }
+                },
+                {
+                  "hanzi": "〜回",
+                  "pinyin": "〜かい",
+                  "translation": {
+                    "ru": "… раз",
+                    "kk": "… рет",
+                    "en": "… times"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Как меняются звуки при счёте",
+                "kk": "Санағанда дыбыстар қалай өзгереді",
+                "en": "Sound changes when counting"
+              },
+              "text": {
+                "ru": "1・6・8・10 → っ ・ 3 → ば/が\n\nЧисла и счётные слова сливаются. После 1, 6, 8, 10 перед «х» появляется っ и «п»: いっぽん, ろっぽん, はっぽん, じゅっぽん. После 3 звук звонкий: さんぼん. Остальные без изменений: にほん, よんほん, ごほん. С минутами: いっぷん, さんぷん, よんぷん, ろっぷん. Перед «к» и «с» меняются 1, 8, 10: いっかい, いっさつ, 6 — только перед «к»: ろっかい.",
+                "kk": "1・6・8・10 → っ ・ 3 → ば/が\n\nСандар мен санау сөздері бірігіп кетеді. 1, 6, 8, 10 кейін «х» алдында っ және «п» пайда болады: いっぽん, ろっぽん, はっぽん, じゅっぽん. 3 кейін дыбыс ұяңдайды: さんぼん. Қалғандары өзгермейді: にほん, よんほん, ごほん. Минутпен: いっぷん, さんぷん, よんぷん, ろっぷん. «к» мен «с» алдында 1, 8, 10 өзгереді: いっかい, いっさつ, 6 — тек «к» алдында: ろっかい.",
+                "en": "1・6・8・10 → っ ・ 3 → ば/が\n\nNumbers and counters fuse. After 1, 6, 8, 10 an h-sound becomes っ + p: いっぽん, ろっぽん, はっぽん, じゅっぽん. After 3 it is voiced: さんぼん. The rest stay the same: にほん, よんほん, ごほん. Minutes: いっぷん, さんぷん, よんぷん, ろっぷん. Before k and s the numbers 1, 8, 10 change: いっかい, いっさつ; 6 changes only before k: ろっかい."
+              },
+              "hanzi": "一本\n三本\n六分",
+              "pinyin": "いっぽん\nさんぼん\nろっぷん",
+              "translation": {
+                "ru": "один (длинный предмет)\nтри (длинных предмета)\nшесть минут",
+                "kk": "бір (ұзын зат)\nүш (ұзын зат)\nалты минут",
+                "en": "one (long thing)\nthree (long things)\nsix minutes"
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A：猫が何匹いますか。\nB：三匹います。\nA：犬もいますか。\nB：はい、一匹います。",
+              "pinyin": "A：ねこが なんびき いますか。\nB：さんびき います。\nA：いぬも いますか。\nB：はい、いっぴき います。",
+              "translation": {
+                "ru": "A: Сколько у вас кошек?\nB: Три.\nA: И собака есть?\nB: Да, одна.",
+                "kk": "A: Неше мысығыңыз бар?\nB: Үшеу.\nA: Ит те бар ма?\nB: Иә, біреу.",
+                "en": "A: How many cats do you have?\nB: Three.\nA: A dog too?\nB: Yes, one."
+              },
+              "audioUrl": "/audio/ja/26d18bb70600.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jsc-ippon",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 一本?",
+                "kk": "一本 қалай оқылады?",
+                "en": "How is 一本 read?"
+              },
+              "explanation": {
+                "ru": "После 1 перед «х»: っ + п.",
+                "kk": "1-ден кейін «х» алдында: っ + п.",
+                "en": "After 1 before h: っ + p."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "いちぼん",
+                    "kk": "いちぼん",
+                    "en": "いちぼん"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "いっぽん",
+                    "kk": "いっぽん",
+                    "en": "いっぽん"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "いちほん",
+                    "kk": "いちほん",
+                    "en": "いちほん"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-sanbon",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 三本?",
+                "kk": "三本 қалай оқылады?",
+                "en": "How is 三本 read?"
+              },
+              "explanation": {
+                "ru": "После 3 звук звонкий: さんぼん.",
+                "kk": "3-тен кейін дыбыс ұяңдайды: さんぼん.",
+                "en": "After 3 the sound is voiced: さんぼん."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "さんほん",
+                    "kk": "さんほん",
+                    "en": "さんほん"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "さんぽん",
+                    "kk": "さんぽん",
+                    "en": "さんぽん"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "さんぼん",
+                    "kk": "さんぼん",
+                    "en": "さんぼん"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-ropp",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 六分 (6 минут)?",
+                "kk": "六分 (6 минут) қалай оқылады?",
+                "en": "How is 六分 (6 minutes) read?"
+              },
+              "explanation": {
+                "ru": "6 + ふん = ろっぷん.",
+                "kk": "6 + ふん = ろっぷん.",
+                "en": "6 + ふん = ろっぷん."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "ろっぷん",
+                    "kk": "ろっぷん",
+                    "en": "ろっぷん"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "ろくふん",
+                    "kk": "ろくふん",
+                    "en": "ろくふん"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "ろくぶん",
+                    "kk": "ろくぶん",
+                    "en": "ろくぶん"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-nihon",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Что не меняется?",
+                "kk": "Қайсысы өзгермейді?",
+                "en": "Which one does not change?"
+              },
+              "explanation": {
+                "ru": "После 2, 4, 5, 7, 9 счётное слово 本 звучит ほん.",
+                "kk": "2, 4, 5, 7, 9 кейін 本 — ほん.",
+                "en": "After 2, 4, 5, 7 and 9 the counter 本 stays ほん."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "二本 にほん",
+                    "kk": "二本 にほん",
+                    "en": "二本 にほん"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "八本 はっぽん",
+                    "kk": "八本 はっぽん",
+                    "en": "八本 はっぽん"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "十本 じゅっぽん",
+                    "kk": "十本 じゅっぽん",
+                    "en": "十本 じゅっぽん"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-listen",
+              "topic": "numbers",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Сколько кошек?",
+                "kk": "Неше мысық бар?",
+                "en": "How many cats are there?"
+              },
+              "explanation": {
+                "ru": "A：猫が何匹いますか。\nB：六匹います。",
+                "kk": "A：猫が何匹いますか。\nB：六匹います。",
+                "en": "A：猫が何匹いますか。\nB：六匹います。"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/39108e3aecf3.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "6",
+                    "kk": "6",
+                    "en": "6"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "1",
+                    "kk": "1",
+                    "en": "1"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "3",
+                    "kk": "3",
+                    "en": "3"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "8",
+                    "kk": "8",
+                    "en": "8"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-listen2",
+              "topic": "numbers",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Сколько минут?",
+                "kk": "Неше минут?",
+                "en": "How many minutes?"
+              },
+              "explanation": {
+                "ru": "八分",
+                "kk": "八分",
+                "en": "八分"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/b31453b3628f.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "6",
+                    "kk": "6",
+                    "en": "6"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "10",
+                    "kk": "10",
+                    "en": "10"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "8",
+                    "kk": "8",
+                    "en": "8"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "1",
+                    "kk": "1",
+                    "en": "1"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsc-write",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите по-японски: «три карандаша (только число и счётное слово, каной)».",
+                "kk": "Жапонша жазыңыз: «үш қарындаш (тек сан мен санау сөзі, канамен)».",
+                "en": "Write in Japanese: «three pencils (only the number and counter, in kana)»."
+              },
+              "explanation": {
+                "ru": "さんぼん",
+                "kk": "さんぼん",
+                "en": "さんぼん"
+              },
+              "kind": "input",
+              "accepted": [
+                "さんぼん",
+                "三本"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-sounds-kanji",
+      "draft": {
+        "title": {
+          "ru": "Чтения кандзи и высота голоса",
+          "kk": "Кандзи оқылуы және дауыс биіктігі",
+          "en": "Kanji readings and pitch"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понять, почему у 山 два чтения, и услышать разницу между はし и はし.",
+                "kk": "Мақсат: 山 таңбасының неге екі оқылуы бар екенін түсіну және はし мен はし айырмасын есту.",
+                "en": "Goal: see why 山 has two readings and hear the difference between はし and はし."
+              },
+              "hanzi": "山田さんは火山を見ました。",
+              "pinyin": "やまださんは かざんを みました。",
+              "translation": {
+                "ru": "Ямада видел вулкан.",
+                "kk": "Ямада жанартау көрді.",
+                "en": "Yamada saw a volcano."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "箸",
+                  "pinyin": "はし",
+                  "translation": {
+                    "ru": "палочки для еды",
+                    "kk": "ас таяқшалары",
+                    "en": "chopsticks"
+                  }
+                },
+                {
+                  "hanzi": "橋",
+                  "pinyin": "はし",
+                  "translation": {
+                    "ru": "мост",
+                    "kk": "көпір",
+                    "en": "bridge"
+                  }
+                },
+                {
+                  "hanzi": "山",
+                  "pinyin": "やま",
+                  "translation": {
+                    "ru": "гора",
+                    "kk": "тау",
+                    "en": "mountain"
+                  }
+                },
+                {
+                  "hanzi": "食べる",
+                  "pinyin": "たべる",
+                  "translation": {
+                    "ru": "есть",
+                    "kk": "жеу",
+                    "en": "to eat"
+                  }
+                },
+                {
+                  "hanzi": "食堂",
+                  "pinyin": "しょくどう",
+                  "translation": {
+                    "ru": "столовая",
+                    "kk": "асхана",
+                    "en": "canteen"
+                  }
+                },
+                {
+                  "hanzi": "飴",
+                  "pinyin": "あめ",
+                  "translation": {
+                    "ru": "леденец",
+                    "kk": "кәмпит",
+                    "en": "candy"
+                  }
+                },
+                {
+                  "hanzi": "雨",
+                  "pinyin": "あめ",
+                  "translation": {
+                    "ru": "дождь",
+                    "kk": "жаңбыр",
+                    "en": "rain"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Онные и кунные чтения",
+                "kk": "Он және кун оқылулары",
+                "en": "On and kun readings"
+              },
+              "text": {
+                "ru": "山: やま (кун) ・ サン (он)\n\nУ большинства кандзи два вида чтений. Кунное — исконно японское, обычно когда знак стоит один или с хвостиком каны: 山 やま, 食べる たべる. Онное пришло из китайского и звучит в сочетаниях из двух кандзи: 火山 かざん, 食堂 しょくどう. Поэтому онные чтения похожи на пиньинь: 山 サン — shān. Исключений много, учите чтение вместе со словом.",
+                "kk": "山: やま (кун) ・ サン (он)\n\nКөп кандзидің екі түрлі оқылуы бар. Кун — төл жапон оқылуы, әдетте таңба жалғыз тұрғанда немесе кана жалғанғанда: 山 やま, 食べる たべる. Он қытай тілінен келген, екі кандзиден тұратын сөздерде айтылады: 火山 かざん, 食堂 しょくどう. Сондықтан он оқылулары пиньиньге ұқсайды: 山 サン — shān. Ерекшелік көп, оқылуын сөзбен бірге жаттаңыз.",
+                "en": "山: やま (кун) ・ サン (он)\n\nMost kanji have two kinds of reading. Kun is native Japanese, usual when the sign stands alone or carries kana: 山 やま, 食べる たべる. On came from Chinese and is used in two-kanji words: 火山 かざん, 食堂 しょくどう. That is why on readings resemble pinyin: 山 サン, shān. There are many exceptions, so learn the reading with the word."
+              },
+              "hanzi": "山\n火山",
+              "pinyin": "やま\nかざん",
+              "translation": {
+                "ru": "гора (кунное)\nвулкан (онное)",
+                "kk": "тау (кун)\nжанартау (он)",
+                "en": "mountain (kun)\nvolcano (on)"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Высотное ударение",
+                "kk": "Биіктік екпіні",
+                "en": "Pitch accent"
+              },
+              "text": {
+                "ru": "箸 は↓し ・ 橋 は↑し\n\nВ японском нет тонов, как в китайском, и нет силы удара, как в русском: слоги отличаются высотой. В токийской речи 箸 はし (палочки) — первая мора выше второй, 橋 はし (мост) — вторая выше первой. Все моры произносят с одинаковой силой и длиной. По контексту вас поймут и с ошибкой, поэтому просто подражайте записи.",
+                "kk": "箸 は↓し ・ 橋 は↑し\n\nЖапон тілінде қытайдағыдай тон да, орыс тіліндегідей күшті екпін де жоқ: буындар биіктігімен ерекшеленеді. Токио сөйлеуінде 箸 はし (таяқша) — бірінші мора биік, 橋 はし (көпір) — екінші мора биік. Барлық мора бірдей күшпен және ұзақтықпен айтылады. Қате болса да, мәнмәтіннен түсінеді, сондықтан жазбаға еліктеңіз.",
+                "en": "箸 は↓し ・ 橋 は↑し\n\nJapanese has neither Chinese-style tones nor English-style stress: syllables differ in pitch. In Tokyo speech 箸 はし (chopsticks) is high then low, 橋 はし (bridge) is low then high. Every beat has the same strength and length. Context will save you if you slip, so simply imitate the recording."
+              },
+              "hanzi": "箸\n橋",
+              "pinyin": "はし\nはし",
+              "translation": {
+                "ru": "палочки: высокая, низкая\nмост: низкая, высокая",
+                "kk": "таяқша: биік, төмен\nкөпір: төмен, биік",
+                "en": "chopsticks: high, low\nbridge: low, high"
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A：箸はどこですか。\nB：机の上にあります。\nA：橋はどこですか。\nB：駅の近くにあります。",
+              "pinyin": "A：はしは どこですか。\nB：つくえの うえに あります。\nA：はしは どこですか。\nB：えきの ちかくに あります。",
+              "translation": {
+                "ru": "A: Где палочки?\nB: На столе.\nA: А где мост?\nB: Рядом со станцией.",
+                "kk": "A: Таяқша қайда?\nB: Үстелде.\nA: Ал көпір қайда?\nB: Бекетке жақын.",
+                "en": "A: Where are the chopsticks?\nB: On the desk.\nA: And where is the bridge?\nB: Near the station."
+              },
+              "audioUrl": "/audio/ja/ad8cb943cf42.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jsk-kun",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 食 в слове 食べる?",
+                "kk": "食べる сөзінде 食 қалай оқылады?",
+                "en": "How is 食 read in 食べる?"
+              },
+              "explanation": {
+                "ru": "Знак с хвостиком каны читается по-японски (кун): たべる.",
+                "kk": "Кана жалғанған таңба жапонша (кун) оқылады: たべる.",
+                "en": "A sign with kana attached takes the native (kun) reading: たべる."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "しょく",
+                    "kk": "しょく",
+                    "en": "しょく"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "しょう",
+                    "kk": "しょう",
+                    "en": "しょう"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "た",
+                    "kk": "た",
+                    "en": "た"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsk-on",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 食 в слове 食堂?",
+                "kk": "食堂 сөзінде 食 қалай оқылады?",
+                "en": "How is 食 read in 食堂?"
+              },
+              "explanation": {
+                "ru": "Два кандзи подряд — обычно онное чтение: しょくどう.",
+                "kk": "Қатар тұрған екі кандзи — әдетте он оқылуы: しょくどう.",
+                "en": "Two kanji together usually take the on reading: しょくどう."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "た",
+                    "kk": "た",
+                    "en": "た"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "く",
+                    "kk": "く",
+                    "en": "く"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "しょく",
+                    "kk": "しょく",
+                    "en": "しょく"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsk-origin",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какое чтение 山 родственно китайскому shān?",
+                "kk": "山 таңбасының қай оқылуы қытайдың shān сөзіне туыс?",
+                "en": "Which reading of 山 is related to Chinese shān?"
+              },
+              "explanation": {
+                "ru": "Онные чтения пришли из китайского: サン — shān.",
+                "kk": "Он оқылулары қытайдан келген: サン — shān.",
+                "en": "On readings came from Chinese: サン, shān."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "やま",
+                    "kk": "やま",
+                    "en": "やま"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "サン",
+                    "kk": "サン",
+                    "en": "サン"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsk-hashi",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте высоту: сначала высоко, потом низко. Что это?",
+                "kk": "Биіктігін тыңдаңыз: алдымен биік, содан кейін төмен. Бұл не?",
+                "en": "Listen to the pitch: high, then low. What is it?"
+              },
+              "explanation": {
+                "ru": "箸",
+                "kk": "箸",
+                "en": "箸"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/346b71e01d28.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "палочки",
+                    "kk": "таяқша",
+                    "en": "chopsticks"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "мост",
+                    "kk": "көпір",
+                    "en": "bridge"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsk-ame",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "О чём говорят?",
+                "kk": "Не туралы айтып тұр?",
+                "en": "What are they talking about?"
+              },
+              "explanation": {
+                "ru": "A：外は雨ですか。\nB：はい、雨です。",
+                "kk": "A：外は雨ですか。\nB：はい、雨です。",
+                "en": "A：外は雨ですか。\nB：はい、雨です。"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/a571f8d5065f.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "о дожде",
+                    "kk": "жаңбыр туралы",
+                    "en": "rain"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "о леденцах",
+                    "kk": "кәмпит туралы",
+                    "en": "candy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "о реке",
+                    "kk": "өзен туралы",
+                    "en": "a river"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jsk-write",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите каной: «столовая».",
+                "kk": "Канамен жазыңыз: «асхана».",
+                "en": "Write in kana: “canteen”."
+              },
+              "explanation": {
+                "ru": "食堂 しょくどう",
+                "kk": "食堂 しょくどう",
+                "en": "食堂 しょくどう"
+              },
+              "kind": "input",
+              "accepted": [
+                "しょくどう",
+                "食堂"
+              ]
+            },
+            {
+              "id": "jsk-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "箸 — палочки для еды, 橋 — мост, 山 — гора, 食べる — есть.",
+                "kk": "箸 — ас таяқшалары, 橋 — көпір, 山 — тау, 食べる — жеу.",
+                "en": "箸 — chopsticks, 橋 — bridge, 山 — mountain, 食べる — to eat."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "箸",
+                    "kk": "箸",
+                    "en": "箸"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "橋",
+                    "kk": "橋",
+                    "en": "橋"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "山",
+                    "kk": "山",
+                    "en": "山"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "食べる",
+                    "kk": "食べる",
+                    "en": "食べる"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "мост",
+                    "kk": "көпір",
+                    "en": "bridge"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "гора",
+                    "kk": "тау",
+                    "en": "mountain"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "есть",
+                    "kk": "жеу",
+                    "en": "to eat"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "палочки для еды",
+                    "kk": "ас таяқшалары",
+                    "en": "chopsticks"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ja-sounds-test",
+      "draft": {
+        "title": {
+          "ru": "Тест: правила чтения",
+          "kk": "Тест: оқу ережелері",
+          "en": "Test: reading rules"
+        },
+        "minutes": 10,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Десять заданий по всем правилам звуков. Нужно 80% верных ответов.",
+                "kk": "Дыбыс ережелерінің бәрі бойынша он тапсырма. 80% дұрыс жауап керек.",
+                "en": "Ten tasks on all the sound rules. You need 80%."
+              },
+              "hanzi": "一本、二本、三本",
+              "pinyin": "いっぽん、にほん、さんぼん",
+              "translation": {
+                "ru": "один, два, три (длинных предмета)",
+                "kk": "бір, екі, үш (ұзын зат)",
+                "en": "one, two, three (long things)"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jst-1",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается を?",
+                "kk": "を қалай оқылады?",
+                "en": "How is を read?"
+              },
+              "explanation": {
+                "ru": "を — частица, читается o.",
+                "kk": "を — шылау, o деп оқылады.",
+                "en": "を is a particle read o."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "wo",
+                    "kk": "wo",
+                    "en": "wo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "e",
+                    "kk": "e",
+                    "en": "e"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "o",
+                    "kk": "o",
+                    "en": "o"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "こんにちは: последний знак читается",
+                "kk": "こんにちは: соңғы таңба қалай оқылады?",
+                "en": "こんにちは: the last sign is read"
+              },
+              "explanation": {
+                "ru": "Бывшая частица темы: wa.",
+                "kk": "Бұрынғы тақырып шылауы: wa.",
+                "en": "A former topic particle: wa."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "na",
+                    "kk": "na",
+                    "en": "na"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "ha",
+                    "kk": "ha",
+                    "en": "ha"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "て + かみ =",
+                "kk": "て + かみ =",
+                "en": "て + かみ ="
+              },
+              "explanation": {
+                "ru": "Рэндаку: か → が.",
+                "kk": "Рэндаку: か → が.",
+                "en": "Rendaku: か → が."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "てかみ",
+                    "kk": "てかみ",
+                    "en": "てかみ"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "てばみ",
+                    "kk": "てばみ",
+                    "en": "てばみ"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "てがみ",
+                    "kk": "てがみ",
+                    "en": "てがみ"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-4",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 八本?",
+                "kk": "八本 қалай оқылады?",
+                "en": "How is 八本 read?"
+              },
+              "explanation": {
+                "ru": "8 + ほん = はっぽん.",
+                "kk": "8 + ほん = はっぽん.",
+                "en": "8 + ほん = はっぽん."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "はちほん",
+                    "kk": "はちほん",
+                    "en": "はちほん"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "はちぼん",
+                    "kk": "はちぼん",
+                    "en": "はちぼん"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "はっぽん",
+                    "kk": "はっぽん",
+                    "en": "はっぽん"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-5",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 三匹?",
+                "kk": "三匹 қалай оқылады?",
+                "en": "How is 三匹 read?"
+              },
+              "explanation": {
+                "ru": "После 3 — звонкий: びき.",
+                "kk": "3-тен кейін — ұяң: びき.",
+                "en": "After 3 it is voiced: びき."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "さんびき",
+                    "kk": "さんびき",
+                    "en": "さんびき"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "さんひき",
+                    "kk": "さんひき",
+                    "en": "さんひき"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "さんぴき",
+                    "kk": "さんぴき",
+                    "en": "さんぴき"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Сколько мор в слове きって?",
+                "kk": "きって сөзінде неше мора бар?",
+                "en": "How many beats are in きって?"
+              },
+              "explanation": {
+                "ru": "き・っ・て.",
+                "kk": "き・っ・て.",
+                "en": "き・っ・て."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "4",
+                    "kk": "4",
+                    "en": "4"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "3",
+                    "kk": "3",
+                    "en": "3"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "2",
+                    "kk": "2",
+                    "en": "2"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-7",
+              "topic": "family",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Кого назвали?",
+                "kk": "Кімді атады?",
+                "en": "Who was named?"
+              },
+              "explanation": {
+                "ru": "おじいさん",
+                "kk": "おじいさん",
+                "en": "おじいさん"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/298b52765135.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "дядя",
+                    "kk": "аға",
+                    "en": "uncle"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "тётя",
+                    "kk": "тәте",
+                    "en": "aunt"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "дедушка",
+                    "kk": "ата",
+                    "en": "grandfather"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-8",
+              "topic": "numbers",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Сколько карандашей просят?",
+                "kk": "Неше қарындаш сұрады?",
+                "en": "How many pencils are asked for?"
+              },
+              "explanation": {
+                "ru": "鉛筆を一本ください。",
+                "kk": "鉛筆を一本ください。",
+                "en": "鉛筆を一本ください。"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ja/590e52c604d4.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "3",
+                    "kk": "3",
+                    "en": "3"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "6",
+                    "kk": "6",
+                    "en": "6"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "1",
+                    "kk": "1",
+                    "en": "1"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "jst-9",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите слово каной.",
+                "kk": "Тыңдап, сөзді канамен жазыңыз.",
+                "en": "Listen and write the word in kana."
+              },
+              "explanation": {
+                "ru": "雑誌 ざっし — журнал",
+                "kk": "雑誌 ざっし — журнал",
+                "en": "雑誌 ざっし — magazine"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "ざっし",
+                "雑誌"
+              ],
+              "audioUrl": "/audio/ja/959910e8fc49.mp3",
+              "sourceUrl": "https://github.com/tsukumijima/pyopenjtalk-plus",
+              "author": "HTS Voice “Mei”, Nagoya Institute of Technology · Open JTalk",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            {
+              "id": "jst-10",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите каной: «школа».",
+                "kk": "Канамен жазыңыз: «мектеп».",
+                "en": "Write in kana: “school”."
+              },
+              "explanation": {
+                "ru": "学校 がっこう",
+                "kk": "学校 がっこう",
+                "en": "学校 がっこう"
+              },
+              "kind": "input",
+              "accepted": [
+                "がっこう",
+                "学校"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

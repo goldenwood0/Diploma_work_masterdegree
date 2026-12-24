@@ -1,6 +1,7 @@
-// Loads a generated HSK 1 module (docs/hsk1-content/moduleN.json) into ZhPath through the running API,
+// Loads a generated module (docs/hsk1-content/moduleN.json, docs/hsk2-content/moduleN.json) into ZhPath through the running API,
 // with the same validation, audit log and lesson chaining as the admin UI. New lessons are appended to
-// the HSK 1 unit after its last lesson and unlock one after another. Lessons whose address already
+// the module's unit (`unitId` in the file, the HSK 1 unit by default) after its last lesson and unlock
+// one after another. Lessons whose address already
 // exists are skipped, so the script can be run again safely.
 // Usage (API running, an ADMIN account; the password is read from the environment, never printed):
 //   $env:ZHPATH_ADMIN_EMAIL='admin@…'; $env:ZHPATH_ADMIN_PASSWORD='…'
@@ -31,9 +32,10 @@ async function call(method, path, body) {
 const module = JSON.parse(readFileSync(file, 'utf8'));
 await call('POST', '/auth/login', { email, password });
 const { lessons: existing } = await call('GET', '/content/lessons');
-// All HSK 1 lessons live in the unit of the first lesson; new ones are appended after the last one.
-const anchor = existing.find(lesson => lesson.slug === 'hsk1-greetings');
-if (!anchor) throw new Error('Lesson hsk1-greetings not found: run the seed first.');
+// HSK 1 files have no unitId: their lessons live in the unit of the first lesson.
+const unitId = module.unitId ?? existing.find(lesson => lesson.slug === 'hsk1-greetings')?.unitId;
+const { units } = await call('GET', '/content/units');
+if (!units.some(unit => unit.id === unitId)) throw new Error(`Unit ${unitId ?? 'of hsk1-greetings'} not found: run the seed first.`);
 for (const { slug, draft } of module.lessons) {
   const found = existing.find(lesson => lesson.slug === slug);
   if (found && !update) { console.log(`${slug}: already exists, skipped`); continue; }
@@ -49,7 +51,7 @@ for (const { slug, draft } of module.lessons) {
     console.log(`${slug}: updated${publish ? ' and published' : ' as a working copy'}`);
     continue;
   }
-  const { id } = await call('POST', '/content/lessons', { unitId: anchor.unitId, slug, title: draft.title, minutes: draft.minutes });
+  const { id } = await call('POST', '/content/lessons', { unitId, slug, title: draft.title, minutes: draft.minutes });
   let { version } = await call('PATCH', `/content/lessons/${id}`, { version: 0, title: draft.title, minutes: draft.minutes, blocks: draft.blocks, ...(draft.quiz ? { quiz: draft.quiz } : {}) });
   if (publish) {
     ({ version } = await call('POST', `/content/lessons/${id}/state`, { version, state: 'REVIEW' }));

@@ -1027,3 +1027,40 @@ test('reminders honor opt-in, verification, onboarding, completed daily goal and
   await worker.processUser(users[0], new Date(+next + 60000)); assert.equal(count, 1);
   assert.equal((await db.reminderDelivery.findFirstOrThrow({ where: { userId: users[0] }, orderBy: { attemptedAt: 'desc' } })).status, 'FAILED');
 });
+
+test('course languages keep the catalog, dictionary, cards and daily limit apart', async () => {
+  const ja = `${fixture}-ja`;
+  const post = (path: string, body: object) => api.post(`/api/reviews${path}`).set('Cookie', session).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const learn = (body: object, cookie = session) => api.patch('/api/profile/learning-language').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  try {
+    await db.lessonBlock.update({ where: { id: blocks[0] }, data: { kind: 'vocabulary', content: { words: [{ hanzi: '龘', pinyin: 'dá', translation: title }] } } });
+    await db.curriculum.create({ data: { id: ja, language: 'ja', title, levels: { create: { id: ja, number: 1, units: { create: { id: ja, title, position: 0 } } } } } });
+    const lesson = await db.lesson.create({ data: { slug: ja, unitId: ja, position: 0, title, published: true, blocks: { create: { position: 0, kind: 'vocabulary', content: { title, words: [{ hanzi: '龘', pinyin: 'とう', translation: title }] } } } }, include: { blocks: true } });
+    const slugs = async (cookie = session) => (await get('catalog', cookie).expect(200)).body.curricula.map((c: any) => c.id);
+    const keys = async () => (await api.get('/api/reviews/vocabulary').set('Cookie', session).expect(200)).body.words.map((w: any) => w.key);
+    // Chinese is the default, also for an account without saved settings.
+    assert.ok((await slugs()).includes(fixture)); assert.ok(!(await slugs()).includes(ja));
+    assert.ok((await keys()).includes('龘|dá')); assert.ok(!(await keys()).includes('龘|とう'));
+    await post('/vocabulary/knowledge', { key: '龘|とう', known: false }).expect(404);
+    await post('/vocabulary/knowledge', { key: '龘|dá', known: false }).expect(200);
+
+    await learn({ learningLanguage: 'fr' }).expect(400);
+    assert.equal((await learn({ learningLanguage: 'ja' }).expect(200)).body.user.settings.learningLanguage, 'ja');
+    assert.deepEqual((await slugs()).includes(fixture), false); assert.ok((await slugs()).includes(ja));
+    assert.ok((await slugs(other)).includes(fixture));
+    assert.ok((await keys()).includes('龘|とう')); assert.ok(!(await keys()).includes('龘|dá'));
+    // A lesson opened by its address names its own language whatever the learner's setting is.
+    assert.equal((await get(`lessons/${ja}`).expect(200)).body.language, 'ja');
+    assert.equal((await get(`lessons/${first}`).expect(200)).body.language, 'zh');
+    await put(ja, { blockId: lesson.blocks[0].id, revision: 1 }).expect(200);
+    const queue = (await api.get('/api/reviews').set('Cookie', session).expect(200)).body;
+    assert.deepEqual(queue.cards.map((c: any) => [c.wordKey, c.language]), [['龘|とう', 'ja']]);
+    await post(`/${queue.cards[0].id}/rate`, { version: 0, rating: 'good', requestId: randomUUID() }).expect(200);
+    assert.equal((await api.get('/api/reviews/summary').set('Cookie', session)).body.remainingNew, 9);
+
+    await learn({ learningLanguage: 'zh' }).expect(200);
+    const back = (await api.get('/api/reviews').set('Cookie', session).expect(200)).body;
+    assert.deepEqual(back.cards.map((c: any) => c.wordKey), ['龘|dá']);
+    assert.equal(back.remainingNew, 10); assert.equal(back.history.length, 0);
+  } finally { await db.curriculum.deleteMany({ where: { id: ja } }); }
+});
