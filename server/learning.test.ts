@@ -1126,3 +1126,50 @@ test('course languages keep the catalog, dictionary, cards and daily limit apart
     assert.equal(back.remainingNew, 10); assert.equal(back.history.length, 0);
   } finally { await db.curriculum.deleteMany({ where: { id: ja } }); }
 });
+
+test('a card link is opt-in, hides the account and makes friends only by consent', async () => {
+  const call = (method: 'post' | 'put' | 'delete', path: string, body?: object, cookie = session) => api[method](`/api/learning/card${path}`).set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const nick = (nickname: string, cookie: string) => call('put', '', { nickname, avatar: 'fox', photo: null }, cookie).expect(200);
+  await call('post', '/link').expect(400); // No card yet.
+  await nick('Лиса', session);
+  assert.equal((await get('card').expect(200)).body.shareToken, null);
+  const token = (await call('post', '/link').expect(200)).body.shareToken;
+  assert.match(token, /^[a-f0-9]{32}$/);
+  assert.equal((await call('post', '/link').expect(200)).body.shareToken, token);
+  await db.studyActivity.create({ data: { userId: users[0] } });
+
+  const shared = (await api.get(`/api/cards/${token}`).expect(200)).body;
+  assert.deepEqual(Object.keys(shared).sort(), ['courses', 'date', 'points', 'profile', 'streak']);
+  assert.deepEqual(shared.profile, { nickname: 'Лиса', avatar: 'fox', photo: null });
+  assert.equal(shared.streak, 1); assert.equal(shared.points.level, 1);
+  for (const secret of [users[0], '@example.test', token]) assert.ok(!JSON.stringify(shared).includes(secret));
+  await api.get(`/api/cards/${'0'.repeat(32)}`).expect(404);
+  await api.get('/api/cards/null').expect(404);
+
+  await api.get(`/api/learning/card/compare/${token}`).expect(401);
+  assert.equal((await get(`card/compare/${token}`).expect(200)).body.relation, 'self');
+  const before = (await get(`card/compare/${token}`, other).expect(200)).body;
+  assert.equal(before.relation, 'none'); assert.equal(before.mine.profile, null); assert.equal(before.mine.streak, 0); assert.equal(before.theirs.streak, 1);
+  await call('post', '/friends', { token }).expect(400); // Own card.
+  await call('post', '/friends', { token }, other).expect(400); // A friend needs a card first.
+  await nick('Друг', other);
+  await call('post', '/friends', { token }, other).expect(200);
+  await call('post', '/friends', { token }, other).expect(200);
+  assert.equal(await db.cardFriendship.count({ where: { OR: [{ firstId: users[0] }, { secondId: users[0] }] } }), 1);
+  assert.equal((await get(`card/compare/${token}`, other)).body.relation, 'friend');
+  const mine = (await get('card/friends').expect(200)).body;
+  assert.equal(mine.me.profile.nickname, 'Лиса'); assert.deepEqual(mine.friends.map((f: any) => f.profile.nickname), ['Друг']);
+  assert.ok(!JSON.stringify(mine).includes('@example.test') && !users.some(id => JSON.stringify(mine).includes(id)));
+  const theirs = (await get('card/friends', other).expect(200)).body;
+  assert.equal(theirs.friends[0].streak, 1);
+
+  // Switching the link off closes the page but keeps friends; a new link is different.
+  await call('delete', '/link').expect(200);
+  await api.get(`/api/cards/${token}`).expect(404);
+  await call('post', '/friends', { token }, other).expect(404);
+  assert.equal((await get('card/friends')).body.friends.length, 1);
+  assert.notEqual((await call('post', '/link')).body.shareToken, token);
+  await call('delete', `/friends/${mine.friends[0].id}`, undefined, other).expect(200);
+  await call('delete', `/friends/${mine.friends[0].id}`).expect(404);
+  assert.equal((await get('card/friends')).body.friends.length, 0);
+});
