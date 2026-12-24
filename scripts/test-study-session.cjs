@@ -60,4 +60,15 @@ for (const file of fs.readdirSync(folder).filter(name => /^[a-z]{2}\.json$/.test
 }
 const zh = read(`${folder}zh.json`);
 for (const file of ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json']) for (const lesson of read(file).lessons) for (const block of lesson.draft.blocks) if (block.kind === 'vocabulary') for (const word of block.content.words) assert.ok(zh[word.hanzi]?.hint && zh[word.hanzi].image, `HSK 1 word without a hint or picture: ${word.hanzi}`);
+
+// Recordings of native speakers: every listed file exists, every file is listed, and 切る and 着る are different words.
+for (const language of ['zh', 'ja']) {
+  const voices = read(`src/content/voices/${language}.json`); const folder = `public/audio/words/${language}/`;
+  for (const [word, name] of Object.entries(voices)) assert.ok(fs.existsSync(`${folder}${name}.mp3`), `No recording: ${word}`);
+  const listed = new Set(Object.values(voices)); for (const file of fs.readdirSync(folder)) assert.ok(listed.has(file.slice(0, -4)), `Unlisted recording: ${file}`);
+}
+const ja = read('src/content/voices/ja.json'); assert.ok(ja['着る|きる'] && ja['切る|きる'] && ja['着る|きる'] !== ja['切る|きる']);
+const { videoQuery } = load('src/app/youglish.ts');
+assert.deepEqual(['着る', '〜人', '~kurai', '除了……以外'].map(videoQuery), ['着る', '人', 'kurai', '除了']);
+
 console.log(`Study session order, card fronts, answer options, voices, ${count} memory entries and ${Object.keys(images).length} pictures checked.`);

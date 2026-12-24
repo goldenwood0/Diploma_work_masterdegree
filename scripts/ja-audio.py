@@ -30,6 +30,12 @@ def loose(text):
     return text.replace("は", "わ").replace("へ", "え")
 
 
+def save(parts, rate, target):
+    data = np.concatenate([np.zeros(int(rate * 0.15)), *parts])
+    soundfile.write("/tmp/ja-audio.wav", (data / max(1.0, np.abs(data).max()) * 0.9 * 32767).astype(np.int16), rate)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/ja-audio.wav", "-ac", "1", "-ar", "24000", "-b:a", "40k", str(target)], check=True)
+
+
 by_reading = []
 out.mkdir(parents=True, exist_ok=True)
 for name, lines in recordings.items():
@@ -46,12 +52,21 @@ for name, lines in recordings.items():
         wave, rate = pyopenjtalk.tts(text, speed=0.9, half_tone=-5.0 if line["speaker"] == "B" else 0.0)
         parts += [np.asarray(wave, dtype=np.float64), np.zeros(int(rate * 0.45))]
     if parts:
-        data = np.concatenate([np.zeros(int(rate * 0.15)), *parts])
-        soundfile.write("/tmp/ja-audio.wav", (data / max(1.0, np.abs(data).max()) * 0.9 * 32767).astype(np.int16), rate)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/ja-audio.wav", "-ac", "1", "-ar", "24000", "-b:a", "40k", str(target)], check=True)
+        save(parts, rate, target)
 for old in out.glob("*.mp3"):
     if old.stem not in recordings:
         old.unlink()
+
+# One recording per syllable for the kana table: hiragana and katakana with one sound share a file.
+# Katakana is voiced, because the engine could take は or へ for a particle.
+kana = out / "kana"
+kana.mkdir(exist_ok=True)
+for rows in json.loads((root / "src/content/kana.json").read_text("utf-8")).values():
+    for sign, romaji in (cell for row in rows for cell in row if cell):
+        target = kana / f"{romaji}.mp3"
+        if not target.exists():
+            wave, rate = pyopenjtalk.tts("".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in sign), speed=0.8)
+            save([np.asarray(wave, dtype=np.float64), np.zeros(int(rate * 0.2))], rate, target)
 print(f"{len(recordings)} recordings; voiced by the written reading:")
 for item in by_reading:
     print(" ", *item, sep=" | ")

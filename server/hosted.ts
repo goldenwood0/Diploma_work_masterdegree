@@ -14,7 +14,8 @@ export function serveHostedSite(app: NestExpressApplication) {
   // The hosting proxy ends TLS; trust only its own (last) hop, so visitors cannot fake their address.
   app.set('trust proxy', 1);
   // Lesson audio comes from Wikimedia and other https sources; voice recordings are blob: URLs.
-  app.use(helmet({ contentSecurityPolicy: { directives: { 'media-src': ["'self'", 'blob:', 'https:'] } } }));
+  // Videos with native speakers are shown by the YouGlish widget: its script and its frame.
+  app.use(helmet({ contentSecurityPolicy: { directives: { 'media-src': ["'self'", 'blob:', 'https:'], 'script-src': ["'self'", 'https://youglish.com'], 'frame-src': ["'self'", 'https://youglish.com'] } } }));
   app.useStaticAssets(fileURLToPath(new URL('../dist', import.meta.url)), {
     setHeaders: (res, path) => { res.setHeader('Cache-Control', /[\\/]assets[\\/]/.test(path) ? 'public, max-age=31536000, immutable' : 'no-cache'); },
   });

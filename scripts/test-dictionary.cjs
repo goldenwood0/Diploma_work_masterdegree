@@ -30,6 +30,9 @@ const page = load('src/pages/Dictionary.tsx', {
   '../components/Cognate': { __esModule: true, default: () => null },
   '../components/study/WordPicture': { __esModule: true, default: () => null },
   '../components/study/PictureCredits': { __esModule: true, default: () => null },
+  '../components/study/ListenButton': { __esModule: true, default: () => null },
+  '../components/study/VoiceCredits': { __esModule: true, default: () => null },
+  '../content/voices': { useRecordings: () => () => undefined },
   '../content/memory': { useMemory: () => ({}) },
   '../components/CharacterPractice': { __esModule: true, default: () => React.createElement('div', { 'data-writing': true }) },
 }).default;

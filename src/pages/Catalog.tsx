@@ -154,7 +154,7 @@ export default function Catalog({
         <p className="text-muted-foreground tablet:text-lg">
           {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана и JLPT N5. Материалы проходят методическую проверку.")}
         </p>
-        {course.language === "ja" && <a href="#/rules" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a>}
+        {course.language === "ja" && <div className="flex flex-wrap gap-2 pt-1"><a href="#/kana" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
       <LanguageIntroLink />
 
