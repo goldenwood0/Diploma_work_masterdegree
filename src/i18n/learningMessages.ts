@@ -592,4 +592,5 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Прогресс повторения": {"en": "Review progress", "kk": "Қайталау барысы"},
   "Клавиши: пробел — ответ, 1–4 — оценка.": {"en": "Keys: Space shows the answer, 1–4 rate it.", "kk": "Пернелер: бос орын — жауап, 1–4 — баға."},
   "Учить": {"en": "Study", "kk": "Үйрену"},
+  "Это образ для запоминания, а не история иероглифа.": {"en": "This is an image to help you remember, not the history of the character.", "kk": "Бұл — есте сақтауға арналған бейне, иероглифтің тарихы емес."},
 }

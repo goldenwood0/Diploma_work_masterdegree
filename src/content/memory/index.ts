@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import images from './images.json';
 
 type Text = { ru: string; kk: string; en: string };
-export type Memory = { image?: string; parts?: { text: string; meaning: Text }[]; hint?: Text };
+export type Memory = { image?: string; parts?: { text: string; meaning: Text; image?: string }[]; hint?: Text };
 export type Picture = { src: string; kind: 'photo' | 'drawing'; author?: string; source?: string };
 
 // One file per language (zh.json, ja.json…), found by its name. Keys are words, images are concepts shared by all languages.
@@ -27,7 +27,7 @@ export function useMemory(language: string): Record<string, Memory> {
   }, [language]);
   return state.language === language ? state.words : none;
 }
-export function pictureOf(memory?: Memory): Picture | undefined {
+export function pictureOf(memory?: { image?: string }): Picture | undefined {
   const image = memory?.image && (images as Record<string, Omit<Picture, 'src'>>)[memory.image];
   return image ? { ...image, src: `${import.meta.env.BASE_URL}words/${memory.image}.webp` } : undefined;
 }

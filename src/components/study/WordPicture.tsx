@@ -1,8 +1,8 @@
-import { pictureOf, type Memory } from '../../content/memory';
+import { pictureOf } from '../../content/memory';
 import { useLanguage } from '../../i18n/LanguageProvider';
 
 // The translation is always next to the picture, so the picture itself is decorative for screen readers.
-export default function WordPicture({ memory, size = 'large', credit = true }: { memory?: Memory; size?: 'large' | 'medium' | 'small'; credit?: boolean }) {
+export default function WordPicture({ memory, size = 'large', credit = true }: { memory?: { image?: string }; size?: 'large' | 'medium' | 'small'; credit?: boolean }) {
   const { t } = useLanguage();
   const picture = pictureOf(memory);
   if (!picture) return null;

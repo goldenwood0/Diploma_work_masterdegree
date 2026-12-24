@@ -56,7 +56,7 @@ for (const file of fs.readdirSync(folder).filter(name => /^[a-z]{2}\.json$/.test
   count++;
   if (memory.image) assert.ok(images[memory.image], `${file}: ${word} uses unknown picture ${memory.image}`);
   if (memory.hint) assert.ok(complete(memory.hint), `${file}: ${word} hint`);
-  for (const part of memory.parts ?? []) assert.ok(part.text && complete(part.meaning), `${file}: ${word} parts`);
+  for (const part of memory.parts ?? []) assert.ok((!part.image || images[part.image]) && part.text && complete(part.meaning), `${file}: ${word} parts`);
 }
 const zh = read(`${folder}zh.json`);
 for (const file of ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json']) for (const lesson of read(file).lessons) for (const block of lesson.draft.blocks) if (block.kind === 'vocabulary') for (const word of block.content.words) assert.ok(zh[word.hanzi]?.hint && zh[word.hanzi].image, `HSK 1 word without a hint or picture: ${word.hanzi}`);
