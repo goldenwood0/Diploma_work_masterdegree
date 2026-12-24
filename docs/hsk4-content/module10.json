@@ -1,0 +1,2876 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk4-main",
+  "lessons": [
+    {
+      "slug": "hsk4-methods",
+      "draft": {
+        "title": {
+          "ru": "Как учиться лучше",
+          "kk": "Қалай жақсы оқуға болады",
+          "en": "How to study better"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать трудность в учёбе и дать совет по методу.",
+                "kk": "Мақсат: оқудағы қиындықты сипаттау және тәсіл туралы кеңес беру.",
+                "en": "Goal: describe a study problem and give advice on method."
+              },
+              "hanzi": "这个方法效果很好。",
+              "pinyin": "Zhège fāngfǎ xiàoguǒ hěn hǎo.",
+              "translation": {
+                "ru": "Этот метод даёт хороший эффект.",
+                "kk": "Бұл тәсілдің нәтижесі жақсы.",
+                "en": "This method works well."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "方法",
+                  "pinyin": "fāngfǎ",
+                  "translation": {
+                    "ru": "метод, способ",
+                    "kk": "әдіс, тәсіл",
+                    "en": "method"
+                  }
+                },
+                {
+                  "hanzi": "能力",
+                  "pinyin": "nénglì",
+                  "translation": {
+                    "ru": "способность, умение",
+                    "kk": "қабілет",
+                    "en": "ability"
+                  }
+                },
+                {
+                  "hanzi": "知识",
+                  "pinyin": "zhīshi",
+                  "translation": {
+                    "ru": "знания",
+                    "kk": "білім",
+                    "en": "knowledge"
+                  }
+                },
+                {
+                  "hanzi": "积累",
+                  "pinyin": "jīlěi",
+                  "translation": {
+                    "ru": "накапливать",
+                    "kk": "жинақтау",
+                    "en": "to accumulate"
+                  }
+                },
+                {
+                  "hanzi": "总结",
+                  "pinyin": "zǒngjié",
+                  "translation": {
+                    "ru": "подводить итоги, итог",
+                    "kk": "қорытындылау, қорытынды",
+                    "en": "to sum up, summary"
+                  }
+                },
+                {
+                  "hanzi": "重点",
+                  "pinyin": "zhòngdiǎn",
+                  "translation": {
+                    "ru": "главное, суть",
+                    "kk": "негізгі нәрсе",
+                    "en": "main point"
+                  }
+                },
+                {
+                  "hanzi": "丰富",
+                  "pinyin": "fēngfù",
+                  "translation": {
+                    "ru": "богатый (содержанием), обогащать",
+                    "kk": "мол, байыту",
+                    "en": "rich, to enrich"
+                  }
+                },
+                {
+                  "hanzi": "效果",
+                  "pinyin": "xiàoguǒ",
+                  "translation": {
+                    "ru": "эффект, результат",
+                    "kk": "әсер, нәтиже",
+                    "en": "effect"
+                  }
+                },
+                {
+                  "hanzi": "增加",
+                  "pinyin": "zēngjiā",
+                  "translation": {
+                    "ru": "увеличивать",
+                    "kk": "көбейту",
+                    "en": "to increase"
+                  }
+                },
+                {
+                  "hanzi": "困难",
+                  "pinyin": "kùnnan",
+                  "translation": {
+                    "ru": "трудность, трудный",
+                    "kk": "қиындық, қиын",
+                    "en": "difficulty, difficult"
+                  }
+                },
+                {
+                  "hanzi": "解释",
+                  "pinyin": "jiěshì",
+                  "translation": {
+                    "ru": "объяснять (смысл, причину)",
+                    "kk": "түсіндіру (мағына, себеп)",
+                    "en": "to explain"
+                  }
+                },
+                {
+                  "hanzi": "说明",
+                  "pinyin": "shuōmíng",
+                  "translation": {
+                    "ru": "разъяснять; показывать, что",
+                    "kk": "баяндап түсіндіру; көрсету",
+                    "en": "to state clearly; to show that"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "通过 + способ и глагол + 不住",
+                "kk": "通过 + тәсіл және етістік + 不住",
+                "en": "通过 + means and verb + 不住"
+              },
+              "text": {
+                "ru": "通过 + способ — «посредством»: 通过阅读积累词语. Глагол + 住 — удержать: 记住 — запомнить, 记不住 — не запоминается. 解释 — растолковать смысл или причину: 解释词语的意思; 说明 — изложить, а с фактом — «это говорит о том, что»: 这说明你努力了. 增加 — о количестве, 提高 — об уровне.",
+                "kk": "通过 + тәсіл — «арқылы»: 通过阅读积累词语. Етістік + 住 — ұстап қалу: 记住 — есте сақтау, 记不住 — есте қалмау. 解释 — мағынаны не себепті түсіндіру: 解释词语的意思; 说明 — баяндау, ал дерекпен «бұл … көрсетеді»: 这说明你努力了. 增加 — мөлшер туралы, 提高 — деңгей туралы.",
+                "en": "通过 + means is “through”: 通过阅读积累词语. Verb + 住 is to hold on to: 记住, to memorise, 记不住, can’t memorise. 解释 is to explain a meaning or reason: 解释词语的意思; 说明 is to set out, and with a fact “this shows that”: 这说明你努力了. 增加 is about quantity, 提高 about level."
+              },
+              "hanzi": "怎么提高阅读能力？　通过多看书，慢慢积累知识。",
+              "pinyin": "Zěnme tígāo yuèdú nénglì?　Tōngguò duō kàn shū, mànmàn jīlěi zhīshi.",
+              "translation": {
+                "ru": "Как научиться лучше читать?　Много читая и постепенно накапливая знания.",
+                "kk": "Оқу қабілетін қалай арттыруға болады?　Кітапты көп оқып, білімді біртіндеп жинақтау арқылы.",
+                "en": "How do I improve my reading?　By reading a lot and gradually building up knowledge."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：老师，我学了很长时间，可是效果不好，怎么办？\nB：你先说明一下，遇到了什么困难。\nA：新词语太多，我记不住。\nB：别只增加数量，要找重点。每天学十个，周末做一次总结。\nA：方法就这么简单吗？\nB：知识是慢慢积累的。你还可以用自己的话解释新词语，这样能提高说话的能力。\nA：也要多看书吧？\nB：当然！看得多，你的语言就丰富了。",
+              "pinyin": "A: Lǎoshī, wǒ xuéle hěn cháng shíjiān, kěshì xiàoguǒ bù hǎo, zěnme bàn?\nB: Nǐ xiān shuōmíng yíxià, yùdào le shénme kùnnan.\nA: Xīn cíyǔ tài duō, wǒ jì bu zhù.\nB: Bié zhǐ zēngjiā shùliàng, yào zhǎo zhòngdiǎn. Měi tiān xué shí ge, zhōumò zuò yí cì zǒngjié.\nA: Fāngfǎ jiù zhème jiǎndān ma?\nB: Zhīshi shì mànmàn jīlěi de. Nǐ hái kěyǐ yòng zìjǐ de huà jiěshì xīn cíyǔ, zhèyàng néng tígāo shuō huà de nénglì.\nA: Yě yào duō kàn shū ba?\nB: Dāngrán! Kàn de duō, nǐ de yǔyán jiù fēngfù le.",
+              "translation": {
+                "ru": "A: Учитель, я долго учусь, а эффекта мало. Что делать?\nB: Сначала расскажи, с какими трудностями ты столкнулся.\nA: Новых слов слишком много, не могу запомнить.\nB: Не гонись за количеством, выделяй главное. Учи по десять в день, а в выходные подводи итог.\nA: И это весь метод?\nB: Знания накапливаются постепенно. Ещё объясняй новые слова своими словами, так научишься лучше говорить.\nA: И читать надо больше?\nB: Конечно! Чем больше читаешь, тем богаче речь.",
+                "kk": "A: Мұғалім, көп уақыт оқыдым, бірақ нәтижесі нашар, не істеймін?\nB: Алдымен қандай қиындыққа тап болғаныңды айтып бер.\nA: Жаңа сөз тым көп, есте сақтай алмаймын.\nB: Санын ғана көбейте берме, негізгісін тап. Күніне он сөз үйрен, демалыста қорытынды жаса.\nA: Тәсіл осынша қарапайым ба?\nB: Білім біртіндеп жиналады. Жаңа сөздерді өз сөзіңмен түсіндіріп көр, сонда сөйлеу қабілетің артады.\nA: Кітапты да көп оқу керек пе?\nB: Әрине! Көп оқысаң, тілің байи түседі.",
+                "en": "A: Teacher, I’ve studied for a long time but it isn’t working well, what should I do?\nB: First tell me what difficulties you’ve met.\nA: There are too many new words, I can’t memorise them.\nB: Don’t just increase the number, find the main points. Learn ten a day and sum up at the weekend.\nA: Is the method that simple?\nB: Knowledge builds up slowly. You can also explain new words in your own words, that improves your speaking.\nA: And I should read more, right?\nB: Of course! The more you read, the richer your language becomes."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "methods-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "知识 — знания; 能力 — способность, умение; 重点 — главное, суть; 困难 — трудность, трудный.",
+                "kk": "知识 — білім; 能力 — қабілет; 重点 — негізгі нәрсе; 困难 — қиындық, қиын.",
+                "en": "知识 — knowledge; 能力 — ability; 重点 — main point; 困难 — difficulty, difficult."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "知识",
+                    "kk": "知识",
+                    "en": "知识"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "能力",
+                    "kk": "能力",
+                    "en": "能力"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "重点",
+                    "kk": "重点",
+                    "en": "重点"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "困难",
+                    "kk": "困难",
+                    "en": "困难"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "способность, умение",
+                    "kk": "қабілет",
+                    "en": "ability"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "главное, суть",
+                    "kk": "негізгі нәрсе",
+                    "en": "main point"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "трудность, трудный",
+                    "kk": "қиындық, қиын",
+                    "en": "difficulty, difficult"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "знания",
+                    "kk": "білім",
+                    "en": "knowledge"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "methods-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не могу запомнить этот номер»?",
+                "kk": "«Мен бұл нөмірді есте сақтай алмаймын» қалай айтылады?",
+                "en": "How do you say “I can’t memorise this number”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 不住 — не удаётся удержать.",
+                "kk": "Етістік + 不住 — ұстап қала алмау.",
+                "en": "Verb + 不住: can’t hold on to."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不记住这个号码了。",
+                    "kk": "我不记住这个号码了。",
+                    "en": "我不记住这个号码了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我记住不这个号码。",
+                    "kk": "我记住不这个号码。",
+                    "en": "我记住不这个号码。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我记不住这个号码。",
+                    "kk": "我记不住这个号码。",
+                    "en": "我记不住这个号码。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "methods-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учитель объяснил нам это слово».",
+                "kk": "«Мұғалім бізге бұл сөзді түсіндірді» сөйлемін құрастырыңыз.",
+                "en": "Build “The teacher explained this word to us”."
+              },
+              "explanation": {
+                "ru": "给 + кому + 解释 + что.",
+                "kk": "给 + кімге + 解释 + не.",
+                "en": "给 + person + 解释 + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这个词",
+                    "kk": "这个词",
+                    "en": "这个词"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "解释了",
+                    "kk": "解释了",
+                    "en": "解释了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "给我们",
+                    "kk": "给我们",
+                    "en": "给我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "methods-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Через общение мы лучше поняли друг друга»: ___交流，我们更了解了。",
+                "kk": "«Пікір алмасу арқылы біз бір-бірімізді жақсырақ түсіндік»: ___交流，我们更了解了。",
+                "en": "“Through talking we got to know each other better”: ___交流，我们更了解了。"
+              },
+              "explanation": {
+                "ru": "通过 + способ.",
+                "kk": "通过 + тәсіл.",
+                "en": "通过 + means."
+              },
+              "kind": "gap",
+              "accepted": [
+                "通过"
+              ]
+            },
+            {
+              "id": "methods-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «метод, способ».",
+                "kk": "Иероглифпен жазыңыз: «әдіс, тәсіл».",
+                "en": "Write in Chinese characters: “method”."
+              },
+              "explanation": {
+                "ru": "方法 (fāngfǎ) — метод, способ.",
+                "kk": "方法 (fāngfǎ) — әдіс, тәсіл.",
+                "en": "方法 (fāngfǎ) — method."
+              },
+              "kind": "input",
+              "accepted": [
+                "方法"
+              ]
+            },
+            {
+              "id": "methods-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个方法很简单，可是要每天坚持才有效果。 Что нужно для эффекта?",
+                "kk": "A: 这个方法很简单，可是要每天坚持才有效果。 Нәтиже үшін не керек?",
+                "en": "A: 这个方法很简单，可是要每天坚持才有效果。 What does it take to work?"
+              },
+              "explanation": {
+                "ru": "要每天坚持 — нужно продолжать каждый день.",
+                "kk": "要每天坚持 — күн сайын жалғастыру керек.",
+                "en": "要每天坚持: you have to keep it up daily."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Заниматься каждый день",
+                    "kk": "Күн сайын айналысу",
+                    "en": "Doing it every day"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Много денег",
+                    "kk": "Көп ақша",
+                    "en": "A lot of money"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Хороший учитель",
+                    "kk": "Жақсы мұғалім",
+                    "en": "A good teacher"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-career",
+      "draft": {
+        "title": {
+          "ru": "Профессия мечты",
+          "kk": "Арман мамандық",
+          "en": "A dream career"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о мечте, трудностях на пути и успехе.",
+                "kk": "Мақсат: арман, жолдағы қиындықтар және жетістік туралы айту.",
+                "en": "Goal: talk about a dream, difficulties on the way and success."
+              },
+              "hanzi": "我想成为律师。",
+              "pinyin": "Wǒ xiǎng chéngwéi lǜshī.",
+              "translation": {
+                "ru": "Я хочу стать юристом.",
+                "kk": "Мен заңгер болғым келеді.",
+                "en": "I want to become a lawyer."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "律师",
+                  "pinyin": "lǜshī",
+                  "translation": {
+                    "ru": "юрист, адвокат",
+                    "kk": "заңгер, адвокат",
+                    "en": "lawyer"
+                  }
+                },
+                {
+                  "hanzi": "记者",
+                  "pinyin": "jìzhě",
+                  "translation": {
+                    "ru": "журналист",
+                    "kk": "журналист",
+                    "en": "journalist"
+                  }
+                },
+                {
+                  "hanzi": "警察",
+                  "pinyin": "jǐngchá",
+                  "translation": {
+                    "ru": "полицейский",
+                    "kk": "полиция қызметкері",
+                    "en": "police officer"
+                  }
+                },
+                {
+                  "hanzi": "理想",
+                  "pinyin": "lǐxiǎng",
+                  "translation": {
+                    "ru": "мечта, идеал",
+                    "kk": "арман, мұрат",
+                    "en": "ideal, dream"
+                  }
+                },
+                {
+                  "hanzi": "成为",
+                  "pinyin": "chéngwéi",
+                  "translation": {
+                    "ru": "стать (кем-то)",
+                    "kk": "(біреу) болу",
+                    "en": "to become"
+                  }
+                },
+                {
+                  "hanzi": "压力",
+                  "pinyin": "yālì",
+                  "translation": {
+                    "ru": "давление, стресс",
+                    "kk": "қысым, стресс",
+                    "en": "pressure, stress"
+                  }
+                },
+                {
+                  "hanzi": "放弃",
+                  "pinyin": "fàngqì",
+                  "translation": {
+                    "ru": "сдаваться, отказываться от",
+                    "kk": "бас тарту, берілу",
+                    "en": "to give up"
+                  }
+                },
+                {
+                  "hanzi": "失败",
+                  "pinyin": "shībài",
+                  "translation": {
+                    "ru": "потерпеть неудачу",
+                    "kk": "сәтсіздікке ұшырау",
+                    "en": "to fail"
+                  }
+                },
+                {
+                  "hanzi": "成功",
+                  "pinyin": "chénggōng",
+                  "translation": {
+                    "ru": "добиться успеха, успех",
+                    "kk": "табысқа жету, жетістік",
+                    "en": "to succeed, success"
+                  }
+                },
+                {
+                  "hanzi": "获得",
+                  "pinyin": "huòdé",
+                  "translation": {
+                    "ru": "получить, добиться",
+                    "kk": "алу, қол жеткізу",
+                    "en": "to obtain, to win"
+                  }
+                },
+                {
+                  "hanzi": "信心",
+                  "pinyin": "xìnxīn",
+                  "translation": {
+                    "ru": "уверенность",
+                    "kk": "сенім",
+                    "en": "confidence"
+                  }
+                },
+                {
+                  "hanzi": "责任",
+                  "pinyin": "zérèn",
+                  "translation": {
+                    "ru": "ответственность",
+                    "kk": "жауапкершілік",
+                    "en": "responsibility"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "成为 и 差点儿, 对…有信心",
+                "kk": "成为 және 差点儿, 对…有信心",
+                "en": "成为 and 差点儿, 对…有信心"
+              },
+              "text": {
+                "ru": "成为 + кто — «стать»: 成为一名好律师; просто о работе говорят 当: 我想当记者. 差点儿 + глагол — «чуть не»: 我差点儿放弃了 — чуть не сдался (но не сдался). Верить в себя — 对自己有信心. 自信 — признак «уверенный», 信心 — предмет «уверенность». 获得 — о наградах, опыте, успехе.",
+                "kk": "成为 + кім — «болып шығу»: 成为一名好律师; жай жұмыс туралы 当 дейді: 我想当记者. 差点儿 + етістік — «…а жаздау»: 我差点儿放弃了 — берілуге шақ қалдым (бірақ берілмедім). Өзіне сену — 对自己有信心. 自信 — «сенімді» сын есімі, 信心 — «сенім» зат есімі. 获得 — марапат, тәжірибе, жетістік туралы.",
+                "en": "成为 + who is “to become”: 成为一名好律师; for simply doing a job use 当: 我想当记者. 差点儿 + verb is “almost”: 我差点儿放弃了, I almost gave up (but didn’t). To believe in yourself: 对自己有信心. 自信 is the adjective confident, 信心 the noun confidence. 获得 is for prizes, experience and success."
+              },
+              "hanzi": "考试前你有信心吗？　有，我差点儿放弃，可是朋友鼓励了我。",
+              "pinyin": "Kǎoshì qián nǐ yǒu xìnxīn ma?　Yǒu, wǒ chàdiǎnr fàngqì, kěshì péngyou gǔlì le wǒ.",
+              "translation": {
+                "ru": "Ты был уверен в себе перед экзаменом?　Да, я чуть не сдался, но друг меня подбодрил.",
+                "kk": "Емтихан алдында сенімің болды ма?　Болды, берілуге шақ қалдым, бірақ досым жігерлендірді.",
+                "en": "Were you confident before the exam?　Yes, I almost gave up, but a friend encouraged me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你小时候的理想是什么？\nB：我想当警察。你呢？\nA：我想成为记者，可是现在我是律师。\nB：当律师压力很大吧？\nA：对，责任也很大。第一年我失败了很多次，差点儿放弃。\nB：那你后来是怎么成功的？\nA：朋友们一直支持我，我慢慢地有了信心。去年我还获得了奖金。\nB：祝贺你！不怕失败的人才能成功。",
+              "pinyin": "A: Nǐ xiǎoshíhou de lǐxiǎng shì shénme?\nB: Wǒ xiǎng dāng jǐngchá. Nǐ ne?\nA: Wǒ xiǎng chéngwéi jìzhě, kěshì xiànzài wǒ shì lǜshī.\nB: Dāng lǜshī yālì hěn dà ba?\nA: Duì, zérèn yě hěn dà. Dì-yī nián wǒ shībài le hěn duō cì, chàdiǎnr fàngqì.\nB: Nà nǐ hòulái shì zěnme chénggōng de?\nA: Péngyoumen yìzhí zhīchí wǒ, wǒ mànmàn de yǒule xìnxīn. Qùnián wǒ hái huòdé le jiǎngjīn.\nB: Zhùhè nǐ! Bú pà shībài de rén cái néng chénggōng.",
+              "translation": {
+                "ru": "A: О чём ты мечтал в детстве?\nB: Хотел быть полицейским. А ты?\nA: Я хотел стать журналистом, а сейчас я юрист.\nB: У юристов, наверное, большой стресс?\nA: Да, и ответственность большая. В первый год у меня было много неудач, я чуть не сдался.\nB: Как же ты потом добился успеха?\nA: Друзья всё время поддерживали, и постепенно появилась уверенность. В прошлом году я даже получил премию.\nB: Поздравляю! Успеха добивается тот, кто не боится неудач.",
+                "kk": "A: Бала кезіңде не армандадың?\nB: Полиция қызметкері болғым келді. Ал сен?\nA: Журналист болғым келген, бірақ қазір заңгермін.\nB: Заңгердің қысымы үлкен шығар?\nA: Иә, жауапкершілігі де үлкен. Алғашқы жылы көп сәтсіздікке ұшырап, берілуге шақ қалдым.\nB: Кейін қалай жетістікке жеттің?\nA: Достарым үнемі қолдады, біртіндеп сенім пайда болды. Былтыр тіпті сыйақы алдым.\nB: Құттықтаймын! Сәтсіздіктен қорықпаған адам ғана жетістікке жетеді.",
+                "en": "A: What was your dream as a child?\nB: I wanted to be a police officer. And you?\nA: I wanted to become a journalist, but now I’m a lawyer.\nB: Being a lawyer must be stressful?\nA: Yes, and it’s a big responsibility. In the first year I failed many times and almost gave up.\nB: Then how did you succeed?\nA: My friends always supported me and I slowly gained confidence. Last year I even won a bonus.\nB: Congratulations! Only people who aren’t afraid of failure succeed."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "career-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "记者 — журналист; 警察 — полицейский; 压力 — давление, стресс; 责任 — ответственность.",
+                "kk": "记者 — журналист; 警察 — полиция қызметкері; 压力 — қысым, стресс; 责任 — жауапкершілік.",
+                "en": "记者 — journalist; 警察 — police officer; 压力 — pressure, stress; 责任 — responsibility."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "记者",
+                    "kk": "记者",
+                    "en": "记者"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "警察",
+                    "kk": "警察",
+                    "en": "警察"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "压力",
+                    "kk": "压力",
+                    "en": "压力"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "责任",
+                    "kk": "责任",
+                    "en": "责任"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "полицейский",
+                    "kk": "полиция қызметкері",
+                    "en": "police officer"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "давление, стресс",
+                    "kk": "қысым, стресс",
+                    "en": "pressure, stress"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ответственность",
+                    "kk": "жауапкершілік",
+                    "en": "responsibility"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "журналист",
+                    "kk": "журналист",
+                    "en": "journalist"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "career-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "我差点儿迟到了. Опоздал ли говорящий?",
+                "kk": "我差点儿迟到了. Сөйлеуші кешікті ме?",
+                "en": "我差点儿迟到了. Was the speaker late?"
+              },
+              "explanation": {
+                "ru": "差点儿 — «чуть не»: этого не случилось.",
+                "kk": "差点儿 — «шақ қалды»: ол болған жоқ.",
+                "en": "差点儿: almost, it did not happen."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Да",
+                    "kk": "Иә",
+                    "en": "Yes"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Нет, но почти",
+                    "kk": "Жоқ, бірақ шақ қалды",
+                    "en": "No, but almost"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Неизвестно",
+                    "kk": "Белгісіз",
+                    "en": "Unknown"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "career-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я верю в себя».",
+                "kk": "«Мен өзіме сенемін» сөйлемін құрастырыңыз.",
+                "en": "Build “I have confidence in myself”."
+              },
+              "explanation": {
+                "ru": "对 + кто + 有信心.",
+                "kk": "对 + кім + 有信心.",
+                "en": "对 + person + 有信心."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "信心",
+                    "kk": "信心",
+                    "en": "信心"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很有",
+                    "kk": "很有",
+                    "en": "很有"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "对自己",
+                    "kk": "对自己",
+                    "en": "对自己"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "career-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он стал известным писателем»: 他___了著名的作家。",
+                "kk": "«Ол әйгілі жазушы болды»: 他___了著名的作家。",
+                "en": "“He became a famous writer”: 他___了著名的作家。"
+              },
+              "explanation": {
+                "ru": "成为 + кто — стать кем-то.",
+                "kk": "成为 + кім — біреу болып шығу.",
+                "en": "成为 + who: to become."
+              },
+              "kind": "gap",
+              "accepted": [
+                "成为"
+              ]
+            },
+            {
+              "id": "career-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «добиться успеха, успех».",
+                "kk": "Иероглифпен жазыңыз: «табысқа жету, жетістік».",
+                "en": "Write in Chinese characters: “to succeed, success”."
+              },
+              "explanation": {
+                "ru": "成功 (chénggōng) — добиться успеха, успех.",
+                "kk": "成功 (chénggōng) — табысқа жету, жетістік.",
+                "en": "成功 (chénggōng) — to succeed, success."
+              },
+              "kind": "input",
+              "accepted": [
+                "成功"
+              ]
+            },
+            {
+              "id": "career-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我失败过三次，可是从来没想过放弃。 Что сказал A?",
+                "kk": "A: 我失败过三次，可是从来没想过放弃。 A не айтты?",
+                "en": "A: 我失败过三次，可是从来没想过放弃。 What did A say?"
+              },
+              "explanation": {
+                "ru": "从来没想过放弃 — ни разу не думал сдаться.",
+                "kk": "从来没想过放弃 — берілуді ешқашан ойламаған.",
+                "en": "从来没想过放弃: never thought of giving up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он сдался",
+                    "kk": "Берілді",
+                    "en": "He gave up"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он сразу победил",
+                    "kk": "Бірден жеңді",
+                    "en": "He won at once"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он не думал сдаваться",
+                    "kk": "Берілуді ойлаған жоқ",
+                    "en": "He never thought of giving up"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-rest",
+      "draft": {
+        "title": {
+          "ru": "Отдых",
+          "kk": "Демалыс",
+          "en": "Taking a break"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, как вы отдыхаете, и противопоставить себя другу.",
+                "kk": "Мақсат: қалай демалатыныңызды айту және өзіңізді досыңызбен салыстыру.",
+                "en": "Goal: say how you relax and contrast yourself with a friend."
+              },
+              "hanzi": "周末我想放松一下。",
+              "pinyin": "Zhōumò wǒ xiǎng fàngsōng yíxià.",
+              "translation": {
+                "ru": "В выходные я хочу расслабиться.",
+                "kk": "Демалыста сәл тынығып алғым келеді.",
+                "en": "I want to relax at the weekend."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "放松",
+                  "pinyin": "fàngsōng",
+                  "translation": {
+                    "ru": "расслабляться",
+                    "kk": "босаңсу, тынығу",
+                    "en": "to relax"
+                  }
+                },
+                {
+                  "hanzi": "轻松",
+                  "pinyin": "qīngsōng",
+                  "translation": {
+                    "ru": "лёгкий, непринуждённый",
+                    "kk": "жеңіл, еркін",
+                    "en": "relaxed, easy"
+                  }
+                },
+                {
+                  "hanzi": "无聊",
+                  "pinyin": "wúliáo",
+                  "translation": {
+                    "ru": "скучный, скучно",
+                    "kk": "іш пыстыратын",
+                    "en": "boring, bored"
+                  }
+                },
+                {
+                  "hanzi": "梦",
+                  "pinyin": "mèng",
+                  "translation": {
+                    "ru": "сон, мечта",
+                    "kk": "түс, арман",
+                    "en": "dream"
+                  }
+                },
+                {
+                  "hanzi": "回忆",
+                  "pinyin": "huíyì",
+                  "translation": {
+                    "ru": "вспоминать, воспоминание",
+                    "kk": "еске алу, естелік",
+                    "en": "to recall, memory"
+                  }
+                },
+                {
+                  "hanzi": "生活",
+                  "pinyin": "shēnghuó",
+                  "translation": {
+                    "ru": "жизнь (повседневная), жить",
+                    "kk": "тұрмыс, өмір сүру",
+                    "en": "life, to live"
+                  }
+                },
+                {
+                  "hanzi": "讨厌",
+                  "pinyin": "tǎoyàn",
+                  "translation": {
+                    "ru": "терпеть не мочь, противный",
+                    "kk": "жек көру, жағымсыз",
+                    "en": "to dislike, annoying"
+                  }
+                },
+                {
+                  "hanzi": "只要",
+                  "pinyin": "zhǐyào",
+                  "translation": {
+                    "ru": "если только, стоит лишь",
+                    "kk": "…са болды",
+                    "en": "as long as"
+                  }
+                },
+                {
+                  "hanzi": "而",
+                  "pinyin": "ér",
+                  "translation": {
+                    "ru": "а, но (книжное)",
+                    "kk": "ал (кітаби)",
+                    "en": "while, but (formal)"
+                  }
+                },
+                {
+                  "hanzi": "却",
+                  "pinyin": "què",
+                  "translation": {
+                    "ru": "однако, а вот",
+                    "kk": "алайда, бірақ",
+                    "en": "yet, but"
+                  }
+                },
+                {
+                  "hanzi": "偶尔",
+                  "pinyin": "ǒu’ěr",
+                  "translation": {
+                    "ru": "изредка",
+                    "kk": "анда-санда",
+                    "en": "occasionally"
+                  }
+                },
+                {
+                  "hanzi": "往往",
+                  "pinyin": "wǎngwǎng",
+                  "translation": {
+                    "ru": "обычно, зачастую",
+                    "kk": "көбіне",
+                    "en": "often, tend to"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "只要…就…, 而 и 却",
+                "kk": "只要…就…, 而 және 却",
+                "en": "只要…就…, 而 and 却"
+              },
+              "text": {
+                "ru": "只要…就… — достаточного условия хватает: 只要努力，就能学会. Сравните 只有…才… — другого пути нет. 而 соединяет две противоположные части: 他喜欢安静，而我喜欢热闹. 却 стоит после подлежащего, перед глаголом: 他很有钱，却不快乐. 往往 — о закономерности в прошлом и настоящем, не о будущем.",
+                "kk": "只要…就… — сол шарт жеткілікті: 只要努力，就能学会. Салыстырыңыз: 只有…才… — басқа жол жоқ. 而 екі қарама-қарсы бөлікті қосады: 他喜欢安静，而我喜欢热闹. 却 бастауыштан кейін, етістіктің алдында тұрады: 他很有钱，却不快乐. 往往 — өткен мен қазіргі заңдылық туралы, болашақ туралы емес.",
+                "en": "只要…就…: the condition is enough: 只要努力，就能学会. Compare 只有…才…, there is no other way. 而 joins two contrasting parts: 他喜欢安静，而我喜欢热闹. 却 goes after the subject and before the verb: 他很有钱，却不快乐. 往往 is about a regular pattern, not about the future."
+              },
+              "hanzi": "你觉得一个人在家无聊吗？　只要有书，就不无聊。",
+              "pinyin": "Nǐ juéde yí ge rén zài jiā wúliáo ma?　Zhǐyào yǒu shū, jiù bù wúliáo.",
+              "translation": {
+                "ru": "Тебе скучно дома одному?　Если есть книга, то не скучно.",
+                "kk": "Үйде жалғыз іш пыса ма?　Кітап болса, іш пыспайды.",
+                "en": "Do you get bored at home alone?　Not as long as I have a book."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：周末你怎么放松？\nB：我往往在家睡觉，偶尔出去散散步。\nA：不觉得无聊吗？\nB：不会。平时工作太忙，周末轻松一下多好！昨天我还做了一个有趣的梦。\nA：什么梦？\nB：我梦见了小时候的生活，那是最美丽的回忆。\nA：你喜欢安静，而我讨厌一个人在家。\nB：是啊，我们的性格相反，却是好朋友。\nA：只要你有时间，咱们就一起去爬山吧！",
+              "pinyin": "A: Zhōumò nǐ zěnme fàngsōng?\nB: Wǒ wǎngwǎng zài jiā shuì jiào, ǒu’ěr chūqu sànsan bù.\nA: Bù juéde wúliáo ma?\nB: Bú huì. Píngshí gōngzuò tài máng, zhōumò qīngsōng yíxià duō hǎo! Zuótiān wǒ hái zuòle yí ge yǒuqù de mèng.\nA: Shénme mèng?\nB: Wǒ mèngjiàn le xiǎoshíhou de shēnghuó, nà shì zuì měilì de huíyì.\nA: Nǐ xǐhuan ānjìng, ér wǒ tǎoyàn yí ge rén zài jiā.\nB: Shì a, wǒmen de xìnggé xiāngfǎn, què shì hǎo péngyou.\nA: Zhǐyào nǐ yǒu shíjiān, zánmen jiù yìqǐ qù pá shān ba!",
+              "translation": {
+                "ru": "A: Как ты расслабляешься в выходные?\nB: Обычно сплю дома, изредка выхожу прогуляться.\nA: Не скучно?\nB: Нет. В будни много работы, так хорошо отдохнуть в выходные! А вчера мне приснился забавный сон.\nA: Какой?\nB: Мне снилась жизнь в детстве, это самые прекрасные воспоминания.\nA: Ты любишь тишину, а я терпеть не могу сидеть дома один.\nB: Да, характеры у нас противоположные, а всё-таки мы друзья.\nA: Как только у тебя будет время, пойдём вместе в горы!",
+                "kk": "A: Демалыста қалай тынығасың?\nB: Көбіне үйде ұйықтаймын, анда-санда серуендеуге шығамын.\nA: Ішің пыспай ма?\nB: Жоқ. Жұмыс күндері тым көп еңбек етемін, демалыста тыныққан қандай жақсы! Кеше қызық түс көрдім.\nA: Қандай түс?\nB: Түсімде балалық шағымды көрдім, ол — ең әдемі естелік.\nA: Сен тыныштықты ұнатасың, ал мен үйде жалғыз отырғанды жек көремін.\nB: Иә, мінезіміз қарама-қарсы, бірақ доспыз.\nA: Уақытың болса болды, бірге тауға шығайық!",
+                "en": "A: How do you relax at the weekend?\nB: I often sleep at home, and occasionally go out for a walk.\nA: Don’t you get bored?\nB: No. Work is so busy on weekdays, it’s nice to take it easy at the weekend! Yesterday I even had a funny dream.\nA: What dream?\nB: I dreamt about my life as a child, those are my most beautiful memories.\nA: You like peace and quiet, while I hate being at home alone.\nB: Yes, our characters are opposite, and yet we’re good friends.\nA: As long as you have time, let’s go hiking together!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "rest-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "无聊 — скучный, скучно; 梦 — сон, мечта; 回忆 — вспоминать, воспоминание; 讨厌 — терпеть не мочь, противный.",
+                "kk": "无聊 — іш пыстыратын; 梦 — түс, арман; 回忆 — еске алу, естелік; 讨厌 — жек көру, жағымсыз.",
+                "en": "无聊 — boring, bored; 梦 — dream; 回忆 — to recall, memory; 讨厌 — to dislike, annoying."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "无聊",
+                    "kk": "无聊",
+                    "en": "无聊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "梦",
+                    "kk": "梦",
+                    "en": "梦"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "回忆",
+                    "kk": "回忆",
+                    "en": "回忆"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "讨厌",
+                    "kk": "讨厌",
+                    "en": "讨厌"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сон, мечта",
+                    "kk": "түс, арман",
+                    "en": "dream"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вспоминать, воспоминание",
+                    "kk": "еске алу, естелік",
+                    "en": "to recall, memory"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "терпеть не мочь, противный",
+                    "kk": "жек көру, жағымсыз",
+                    "en": "to dislike, annoying"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "скучный, скучно",
+                    "kk": "іш пыстыратын",
+                    "en": "boring, bored"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "rest-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 只要明天不下雨，我们___去公园。",
+                "kk": "Толықтырыңыз: 只要明天不下雨，我们___去公园。",
+                "en": "Complete: 只要明天不下雨，我们___去公园。"
+              },
+              "explanation": {
+                "ru": "只要 работает в паре с 就, а 只有 — с 才.",
+                "kk": "只要 сөзінің жұбы — 就, 只有 сөзінікі — 才.",
+                "en": "只要 pairs with 就, 只有 with 才."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "就",
+                    "kk": "就",
+                    "en": "就"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "才",
+                    "kk": "才",
+                    "en": "才"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "却",
+                    "kk": "却",
+                    "en": "却"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "rest-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "他很累, но отдыхать не хочет. Соберите вторую часть.",
+                "kk": "他很累, бірақ демалғысы келмейді. Екінші бөлігін құрастырыңыз.",
+                "en": "他很累, yet he doesn’t want to rest. Build the second part."
+              },
+              "explanation": {
+                "ru": "却 стоит после подлежащего.",
+                "kk": "却 бастауыштан кейін тұрады.",
+                "en": "却 goes after the subject."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "休息",
+                    "kk": "休息",
+                    "en": "休息"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不想",
+                    "kk": "不想",
+                    "en": "不想"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "却",
+                    "kk": "却",
+                    "en": "却"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "rest-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я изредка смотрю телевизор»: 我___看电视。",
+                "kk": "«Мен анда-санда теледидар көремін»: 我___看电视。",
+                "en": "“I occasionally watch TV”: 我___看电视。"
+              },
+              "explanation": {
+                "ru": "偶尔 — редко, время от времени.",
+                "kk": "偶尔 — сирек, анда-санда.",
+                "en": "偶尔: rarely, from time to time."
+              },
+              "kind": "gap",
+              "accepted": [
+                "偶尔",
+                "有时候"
+              ]
+            },
+            {
+              "id": "rest-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «жизнь (повседневная), жить».",
+                "kk": "Иероглифпен жазыңыз: «тұрмыс, өмір сүру».",
+                "en": "Write in Chinese characters: “life, to live”."
+              },
+              "explanation": {
+                "ru": "生活 (shēnghuó) — жизнь (повседневная), жить.",
+                "kk": "生活 (shēnghuó) — тұрмыс, өмір сүру.",
+                "en": "生活 (shēnghuó) — life, to live."
+              },
+              "kind": "input",
+              "accepted": [
+                "生活"
+              ]
+            },
+            {
+              "id": "rest-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 弟弟觉得数学很轻松，而我觉得很难。 Кому трудно?",
+                "kk": "A: 弟弟觉得数学很轻松，而我觉得很难。 Кімге қиын?",
+                "en": "A: 弟弟觉得数学很轻松，而我觉得很难。 Who finds it hard?"
+              },
+              "explanation": {
+                "ru": "而我觉得很难 — а мне трудно.",
+                "kk": "而我觉得很难 — ал маған қиын.",
+                "en": "而我觉得很难: while I find it hard."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Брату",
+                    "kk": "Ініге",
+                    "en": "The brother"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Самому A",
+                    "kk": "A-ның өзіне",
+                    "en": "A"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Обоим",
+                    "kk": "Екеуіне де",
+                    "en": "Both"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-opinion",
+      "draft": {
+        "title": {
+          "ru": "Кто был прав?",
+          "kk": "Кім дұрыс айтты?",
+          "en": "Who was right?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: выяснить недоразумение, возразить и предложить выход.",
+                "kk": "Мақсат: түсініспеушілікті анықтау, қарсы айту және шешім ұсыну.",
+                "en": "Goal: clear up a mix-up, object and suggest a way out."
+              },
+              "hanzi": "我以为你忘了！",
+              "pinyin": "Wǒ yǐwéi nǐ wàng le!",
+              "translation": {
+                "ru": "Я думал, ты забыл!",
+                "kk": "Мен сені ұмытып кетті деп ойладым!",
+                "en": "I thought you’d forgotten!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "主意",
+                  "pinyin": "zhǔyi",
+                  "translation": {
+                    "ru": "идея",
+                    "kk": "ой, идея",
+                    "en": "idea"
+                  }
+                },
+                {
+                  "hanzi": "其次",
+                  "pinyin": "qícì",
+                  "translation": {
+                    "ru": "во-вторых",
+                    "kk": "екіншіден",
+                    "en": "secondly"
+                  }
+                },
+                {
+                  "hanzi": "首先",
+                  "pinyin": "shǒuxiān",
+                  "translation": {
+                    "ru": "во-первых, прежде всего",
+                    "kk": "біріншіден, ең алдымен",
+                    "en": "firstly"
+                  }
+                },
+                {
+                  "hanzi": "其中",
+                  "pinyin": "qízhōng",
+                  "translation": {
+                    "ru": "среди них",
+                    "kk": "солардың ішінде",
+                    "en": "among them"
+                  }
+                },
+                {
+                  "hanzi": "以为",
+                  "pinyin": "yǐwéi",
+                  "translation": {
+                    "ru": "думать (ошибочно)",
+                    "kk": "(қате) ойлау",
+                    "en": "to think (wrongly)"
+                  }
+                },
+                {
+                  "hanzi": "原来",
+                  "pinyin": "yuánlái",
+                  "translation": {
+                    "ru": "оказывается; раньше",
+                    "kk": "сөйтсе; бұрын",
+                    "en": "it turns out; originally"
+                  }
+                },
+                {
+                  "hanzi": "本来",
+                  "pinyin": "běnlái",
+                  "translation": {
+                    "ru": "изначально, вообще-то",
+                    "kk": "әуелде, негізі",
+                    "en": "originally"
+                  }
+                },
+                {
+                  "hanzi": "到底",
+                  "pinyin": "dàodǐ",
+                  "translation": {
+                    "ru": "в конце концов, всё-таки",
+                    "kk": "ақыр соңында, шынында",
+                    "en": "after all, on earth"
+                  }
+                },
+                {
+                  "hanzi": "究竟",
+                  "pinyin": "jiūjìng",
+                  "translation": {
+                    "ru": "в конце концов (книжное)",
+                    "kk": "түптеп келгенде (кітаби)",
+                    "en": "after all (formal)"
+                  }
+                },
+                {
+                  "hanzi": "难道",
+                  "pinyin": "nándào",
+                  "translation": {
+                    "ru": "неужели, разве",
+                    "kk": "шынымен бе, … ме екен",
+                    "en": "surely not…?"
+                  }
+                },
+                {
+                  "hanzi": "恐怕",
+                  "pinyin": "kǒngpà",
+                  "translation": {
+                    "ru": "боюсь, что",
+                    "kk": "… ма деп қорқамын",
+                    "en": "I’m afraid that"
+                  }
+                },
+                {
+                  "hanzi": "可惜",
+                  "pinyin": "kěxī",
+                  "translation": {
+                    "ru": "жаль",
+                    "kk": "өкінішті",
+                    "en": "it’s a pity"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "以为 и 认为, 到底 и 难道…吗",
+                "kk": "以为 және 认为, 到底 және 难道…吗",
+                "en": "以为 and 认为, 到底 and 难道…吗"
+              },
+              "text": {
+                "ru": "以为 — думал, но ошибся: 我以为今天是星期五; 认为 — считаю всерьёз. 到底 и 究竟 усиливают вопрос с вопросительным словом, 吗 с ними не ставят: 你到底去不去？ 难道…吗 — вопрос, который ждёт «нет»: 难道你不知道吗？ 本来 — как было задумано, 原来 — как выяснилось: 原来是你！",
+                "kk": "以为 — ойладым, бірақ қателестім: 我以为今天是星期五; 认为 — шын көзқарас. 到底 мен 究竟 сұраулы сөзі бар сұрақты күшейтеді, олармен 吗 қойылмайды: 你到底去不去？ 难道…吗 — «жоқ» деген жауап күтетін сұрақ: 难道你不知道吗？ 本来 — әуелде ойлағандай, 原来 — кейін анықталғандай: 原来是你！",
+                "en": "以为 is to think something and be wrong: 我以为今天是星期五; 认为 is a real opinion. 到底 and 究竟 strengthen a question that has a question word, with no 吗: 你到底去不去？ 难道…吗 expects the answer “no”: 难道你不知道吗？ 本来 is how it was meant to be, 原来 how it turned out: 原来是你！"
+              },
+              "hanzi": "你到底喜欢哪一个？　本来喜欢蓝的，可惜卖完了。",
+              "pinyin": "Nǐ dàodǐ xǐhuan nǎ yí ge?　Běnlái xǐhuan lán de, kěxī màiwán le.",
+              "translation": {
+                "ru": "Так какой тебе всё-таки нравится?　Вообще-то синий, но, жаль, его раскупили.",
+                "kk": "Саған шынында қайсысы ұнайды?　Әуелде көгі ұнаған, өкінішке қарай, сатылып кетіпті.",
+                "en": "Which one do you actually like?　I liked the blue one, it’s a pity it’s sold out."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你到底去哪儿了？我们等了你一个小时！\nB：我本来想坐地铁，可是坐错了方向。\nA：我以为你忘了呢！\nB：难道我是这样的人吗？大家都来了吗？\nA：一共来了八个人，其中三个已经走了。\nB：太可惜了！\nA：电影恐怕也开始了。现在究竟怎么办？\nB：我有个好主意。首先，我请大家吃饭；其次，咱们看下一场。\nA：原来你都想好了！",
+              "pinyin": "A: Nǐ dàodǐ qù nǎr le? Wǒmen děngle nǐ yí ge xiǎoshí!\nB: Wǒ běnlái xiǎng zuò dìtiě, kěshì zuò cuò le fāngxiàng.\nA: Wǒ yǐwéi nǐ wàng le ne!\nB: Nándào wǒ shì zhèyàng de rén ma? Dàjiā dōu lái le ma?\nA: Yígòng láile bā ge rén, qízhōng sān ge yǐjīng zǒu le.\nB: Tài kěxī le!\nA: Diànyǐng kǒngpà yě kāishǐ le. Xiànzài jiūjìng zěnme bàn?\nB: Wǒ yǒu ge hǎo zhǔyi. Shǒuxiān, wǒ qǐng dàjiā chī fàn; qícì, zánmen kàn xià yì chǎng.\nA: Yuánlái nǐ dōu xiǎnghǎo le!",
+              "translation": {
+                "ru": "A: Где же ты всё-таки был? Мы ждали тебя целый час!\nB: Я хотел доехать на метро, но сел не в ту сторону.\nA: А я думал, ты забыл!\nB: Разве я такой человек? Все пришли?\nA: Всего пришло восемь человек, трое из них уже ушли.\nB: Как жаль!\nA: Боюсь, и фильм уже начался. Что же теперь делать?\nB: У меня хорошая идея. Во-первых, я угощаю всех обедом, во-вторых, идём на следующий сеанс.\nA: Оказывается, ты уже всё продумал!",
+                "kk": "A: Шынында қайда болдың? Сені бір сағат күттік!\nB: Әуелде метромен келмек едім, бірақ басқа бағытқа отырып кетіппін.\nA: Мен сені ұмытып кетті деп ойладым!\nB: Мен сондай адаммын ба? Бәрі келді ме?\nA: Барлығы сегіз адам келді, оның үшеуі кетіп қалды.\nB: Қандай өкінішті!\nA: Кино да басталып кетті ме деп қорқамын. Енді не істейміз?\nB: Жақсы ойым бар. Біріншіден, бәріңе тамақ алып беремін, екіншіден, келесі сеансты көреміз.\nA: Сөйтсе, бәрін ойлап қойыпсың ғой!",
+                "en": "A: Where on earth have you been? We waited an hour for you!\nB: I meant to take the metro, but I went in the wrong direction.\nA: I thought you’d forgotten!\nB: Am I really that kind of person? Is everyone here?\nA: Eight people came, three of them have already left.\nB: What a pity!\nA: I’m afraid the film has started too. What do we do now?\nB: I have a good idea. Firstly, I’ll treat everyone to a meal; secondly, we’ll watch the next showing.\nA: So you’ve already thought it all out!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "opinion-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "首先 — во-первых, прежде всего; 其次 — во-вторых; 其中 — среди них; 可惜 — жаль.",
+                "kk": "首先 — біріншіден, ең алдымен; 其次 — екіншіден; 其中 — солардың ішінде; 可惜 — өкінішті.",
+                "en": "首先 — firstly; 其次 — secondly; 其中 — among them; 可惜 — it’s a pity."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "首先",
+                    "kk": "首先",
+                    "en": "首先"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "其次",
+                    "kk": "其次",
+                    "en": "其次"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "其中",
+                    "kk": "其中",
+                    "en": "其中"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "可惜",
+                    "kk": "可惜",
+                    "en": "可惜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "во-вторых",
+                    "kk": "екіншіден",
+                    "en": "secondly"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "среди них",
+                    "kk": "солардың ішінде",
+                    "en": "among them"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "жаль",
+                    "kk": "өкінішті",
+                    "en": "it’s a pity"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "во-первых, прежде всего",
+                    "kk": "біріншіден, ең алдымен",
+                    "en": "firstly"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "opinion-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Я думал, что магазин закрыт, а он открыт. Что выбрать: 我___商店关门了。",
+                "kk": "Дүкен жабық деп ойладым, ал ол ашық екен: 我___商店关门了。",
+                "en": "I thought the shop was closed, but it was open: 我___商店关门了。"
+              },
+              "explanation": {
+                "ru": "Ошибочная мысль — 以为.",
+                "kk": "Қате ой — 以为.",
+                "en": "A mistaken belief takes 以为."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "认为",
+                    "kk": "认为",
+                    "en": "认为"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "以为",
+                    "kk": "以为",
+                    "en": "以为"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "原来",
+                    "kk": "原来",
+                    "en": "原来"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "opinion-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Неужели ты забыл моё имя?».",
+                "kk": "«Менің атымды шынымен ұмыттың ба?» сөйлемін құрастырыңыз.",
+                "en": "Build “Have you really forgotten my name?”"
+              },
+              "explanation": {
+                "ru": "难道 + фраза + 吗.",
+                "kk": "难道 + сөйлем + 吗.",
+                "en": "难道 + clause + 吗."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "吗",
+                    "kk": "吗",
+                    "en": "吗"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "名字",
+                    "kk": "名字",
+                    "en": "名字"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我的",
+                    "kk": "我的",
+                    "en": "我的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "忘了",
+                    "kk": "忘了",
+                    "en": "忘了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "难道你",
+                    "kk": "难道你",
+                    "en": "难道你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "opinion-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Боюсь, завтра будет дождь»: 明天___会下雨。",
+                "kk": "«Ертең жаңбыр жауа ма деп қорқамын»: 明天___会下雨。",
+                "en": "“I’m afraid it will rain tomorrow”: 明天___会下雨。"
+              },
+              "explanation": {
+                "ru": "恐怕 — опасение, предположение о плохом.",
+                "kk": "恐怕 — жаман нәрсе туралы болжам.",
+                "en": "恐怕: a guess about something unwelcome."
+              },
+              "kind": "gap",
+              "accepted": [
+                "恐怕"
+              ]
+            },
+            {
+              "id": "opinion-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «идея».",
+                "kk": "Иероглифпен жазыңыз: «ой, идея».",
+                "en": "Write in Chinese characters: “idea”."
+              },
+              "explanation": {
+                "ru": "主意 (zhǔyi) — идея.",
+                "kk": "主意 (zhǔyi) — ой, идея.",
+                "en": "主意 (zhǔyi) — idea."
+              },
+              "kind": "input",
+              "accepted": [
+                "主意"
+              ]
+            },
+            {
+              "id": "opinion-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们班有二十个人，其中八个是女生。 Сколько в группе мужчин?",
+                "kk": "A: 我们班有二十个人，其中八个是女生。 Топта неше ұл бар?",
+                "en": "A: 我们班有二十个人，其中八个是女生。 How many men are in the class?"
+              },
+              "explanation": {
+                "ru": "20 − 8 = 12.",
+                "kk": "20 − 8 = 12.",
+                "en": "20 − 8 = 12."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Восемь",
+                    "kk": "Сегіз",
+                    "en": "Eight"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Двадцать",
+                    "kk": "Жиырма",
+                    "en": "Twenty"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Двенадцать",
+                    "kk": "Он екі",
+                    "en": "Twelve"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-summary",
+      "draft": {
+        "title": {
+          "ru": "Итоги",
+          "kk": "Қорытынды",
+          "en": "Looking back"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: подвести итоги учёбы, сравнить себя с прошлым годом и рассказать о планах.",
+                "kk": "Мақсат: оқуды қорытындылау, өзіңізді былтырғымен салыстыру және жоспар айту.",
+                "en": "Goal: sum up your studies, compare yourself with last year and share plans."
+              },
+              "hanzi": "你的中文确实提高了。",
+              "pinyin": "Nǐ de Zhōngwén quèshí tígāo le.",
+              "translation": {
+                "ru": "Твой китайский действительно стал лучше.",
+                "kk": "Қытай тілің шынымен жақсарды.",
+                "en": "Your Chinese really has improved."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "不过",
+                  "pinyin": "búguò",
+                  "translation": {
+                    "ru": "однако, но",
+                    "kk": "дегенмен",
+                    "en": "however"
+                  }
+                },
+                {
+                  "hanzi": "干",
+                  "pinyin": "gàn",
+                  "translation": {
+                    "ru": "делать, заниматься",
+                    "kk": "істеу",
+                    "en": "to do"
+                  }
+                },
+                {
+                  "hanzi": "确实",
+                  "pinyin": "quèshí",
+                  "translation": {
+                    "ru": "действительно",
+                    "kk": "шынымен",
+                    "en": "indeed"
+                  }
+                },
+                {
+                  "hanzi": "所有",
+                  "pinyin": "suǒyǒu",
+                  "translation": {
+                    "ru": "все (перед существительным)",
+                    "kk": "барлық (зат есім алдында)",
+                    "en": "all (before a noun)"
+                  }
+                },
+                {
+                  "hanzi": "完全",
+                  "pinyin": "wánquán",
+                  "translation": {
+                    "ru": "полностью",
+                    "kk": "толығымен",
+                    "en": "completely"
+                  }
+                },
+                {
+                  "hanzi": "无",
+                  "pinyin": "wú",
+                  "translation": {
+                    "ru": "не иметь, без (книжное)",
+                    "kk": "жоқ, …сыз (кітаби)",
+                    "en": "without, no (formal)"
+                  }
+                },
+                {
+                  "hanzi": "一切",
+                  "pinyin": "yíqiè",
+                  "translation": {
+                    "ru": "всё",
+                    "kk": "бәрі",
+                    "en": "everything"
+                  }
+                },
+                {
+                  "hanzi": "以",
+                  "pinyin": "yǐ",
+                  "translation": {
+                    "ru": "посредством, в качестве (以…为…)",
+                    "kk": "арқылы, ретінде (以…为…)",
+                    "en": "by means of, as (以…为…)"
+                  }
+                },
+                {
+                  "hanzi": "尤其",
+                  "pinyin": "yóuqí",
+                  "translation": {
+                    "ru": "особенно",
+                    "kk": "әсіресе",
+                    "en": "especially"
+                  }
+                },
+                {
+                  "hanzi": "与",
+                  "pinyin": "yǔ",
+                  "translation": {
+                    "ru": "и, с (книжное)",
+                    "kk": "және, …мен (кітаби)",
+                    "en": "and, with (formal)"
+                  }
+                },
+                {
+                  "hanzi": "转",
+                  "pinyin": "zhuǎn",
+                  "translation": {
+                    "ru": "переводиться, поворачивать",
+                    "kk": "ауысу, бұрылу",
+                    "en": "to transfer, to turn"
+                  }
+                },
+                {
+                  "hanzi": "省",
+                  "pinyin": "shěng",
+                  "translation": {
+                    "ru": "экономить; провинция",
+                    "kk": "үнемдеу; провинция",
+                    "en": "to save; province"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "所有 и 一切, 以…为…, 尤其是",
+                "kk": "所有 және 一切, 以…为…, 尤其是",
+                "en": "所有 and 一切, 以…为…, 尤其是"
+              },
+              "text": {
+                "ru": "所有的 + существительное + 都: 所有的词语都学过了. 一切 — «всё вообще», может стоять одно: 一切都好. 以 A 为 B — «считать A за B»: 以学习为乐 — находить радость в учёбе. 尤其是 выделяет из ряда: 我喜欢水果，尤其是葡萄. 与 — книжное 跟. 干 gàn — разговорное «делать»: 你干什么？",
+                "kk": "所有的 + зат есім + 都: 所有的词语都学过了. 一切 — «жалпы бәрі», жеке тұра алады: 一切都好. 以 A 为 B — «A-ны B деп білу»: 以学习为乐 — оқудан қуаныш табу. 尤其是 қатардан ерекшелейді: 我喜欢水果，尤其是葡萄. 与 — 跟 сөзінің кітаби түрі. 干 gàn — ауызекі «істеу»: 你干什么？",
+                "en": "所有的 + noun + 都: 所有的词语都学过了. 一切 is “everything” and can stand alone: 一切都好. 以 A 为 B is “to take A as B”: 以学习为乐, to find joy in studying. 尤其是 singles something out: 我喜欢水果，尤其是葡萄. 与 is a formal 跟. 干 gàn is a colloquial “to do”: 你干什么？"
+              },
+              "hanzi": "所有的课你都喜欢吗？　都喜欢，尤其是旅行的那几课。",
+              "pinyin": "Suǒyǒu de kè nǐ dōu xǐhuan ma?　Dōu xǐhuan, yóuqí shì lǚxíng de nà jǐ kè.",
+              "translation": {
+                "ru": "Тебе понравились все уроки?　Все, особенно те, что о путешествиях.",
+                "kk": "Барлық сабақ ұнады ма?　Бәрі ұнады, әсіресе саяхат туралылары.",
+                "en": "Did you like all the lessons?　All of them, especially the ones about travel."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：时间过得真快，咱们把这本书学完了！\nB：是啊，所有的词语都学过了，不过我还没完全记住。\nA：没关系，一切都要慢慢来。与去年比，你的中文确实提高了。\nB：谢谢！我觉得阅读容易，尤其是短文章，可是语法还有点儿难。\nA：接着你打算干什么？\nB：我想转到中文专业，继续学习。\nA：太好了！学习无止境，要以学习为乐。\nB：你说得对！走，咱们去吃饭吧，坐地铁又快又省钱！",
+              "pinyin": "A: Shíjiān guò de zhēn kuài, zánmen bǎ zhè běn shū xuéwán le!\nB: Shì a, suǒyǒu de cíyǔ dōu xué guo le, búguò wǒ hái méi wánquán jìzhù.\nA: Méi guānxi, yíqiè dōu yào mànmàn lái. Yǔ qùnián bǐ, nǐ de Zhōngwén quèshí tígāo le.\nB: Xièxie! Wǒ juéde yuèdú róngyì, yóuqí shì duǎn wénzhāng, kěshì yǔfǎ hái yǒudiǎnr nán.\nA: Jiēzhe nǐ dǎsuàn gàn shénme?\nB: Wǒ xiǎng zhuǎndào Zhōngwén zhuānyè, jìxù xuéxí.\nA: Tài hǎo le! Xuéxí wú zhǐjìng, yào yǐ xuéxí wéi lè.\nB: Nǐ shuō de duì! Zǒu, zánmen qù chī fàn ba, zuò dìtiě yòu kuài yòu shěng qián!",
+              "translation": {
+                "ru": "A: Как быстро летит время, мы закончили эту книгу!\nB: Да, все слова пройдены, но я ещё не всё до конца запомнил.\nA: Ничего, всё приходит постепенно. По сравнению с прошлым годом твой китайский действительно стал лучше.\nB: Спасибо! Читать мне легко, особенно короткие тексты, а грамматика ещё трудновата.\nA: Чем собираешься заняться дальше?\nB: Хочу перевестись на китайское отделение и учиться дальше.\nA: Отлично! Учёбе нет предела, пусть она будет в радость.\nB: Ты прав! Пойдём поедим, на метро и быстро, и дёшево!",
+                "kk": "A: Уақыт қандай тез өтеді, бұл кітапты бітірдік!\nB: Иә, барлық сөзді өттік, дегенмен әлі толық жаттап болған жоқпын.\nA: Оқасы жоқ, бәрі біртіндеп келеді. Былтырғымен салыстырғанда қытай тілің шынымен жақсарды.\nB: Рақмет! Оқу маған оңай, әсіресе қысқа мәтіндер, ал грамматика әлі қиындау.\nA: Ары қарай немен айналыспақсың?\nB: Қытай тілі мамандығына ауысып, оқуды жалғастырғым келеді.\nA: Тамаша! Оқудың шегі жоқ, оқудан қуаныш табу керек.\nB: Дұрыс айтасың! Жүр, тамақ ішейік, метромен әрі жылдам, әрі арзан!",
+                "en": "A: Time flies, we’ve finished this book!\nB: Yes, we’ve covered all the words, but I haven’t completely memorised them yet.\nA: Don’t worry, everything takes time. Compared with last year, your Chinese really has improved.\nB: Thank you! I find reading easy, especially short texts, but grammar is still a bit hard.\nA: What are you planning to do next?\nB: I want to transfer to the Chinese department and go on studying.\nA: Great! There’s no end to learning, so take pleasure in it.\nB: You’re right! Come on, let’s go and eat, the metro is quick and saves money!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "summary-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "完全 — полностью; 一切 — всё; 省 — экономить; провинция; 转 — переводиться, поворачивать.",
+                "kk": "完全 — толығымен; 一切 — бәрі; 省 — үнемдеу; провинция; 转 — ауысу, бұрылу.",
+                "en": "完全 — completely; 一切 — everything; 省 — to save; province; 转 — to transfer, to turn."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "完全",
+                    "kk": "完全",
+                    "en": "完全"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "一切",
+                    "kk": "一切",
+                    "en": "一切"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "省",
+                    "kk": "省",
+                    "en": "省"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "转",
+                    "kk": "转",
+                    "en": "转"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "всё",
+                    "kk": "бәрі",
+                    "en": "everything"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "экономить; провинция",
+                    "kk": "үнемдеу; провинция",
+                    "en": "to save; province"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "переводиться, поворачивать",
+                    "kk": "ауысу, бұрылу",
+                    "en": "to transfer, to turn"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "полностью",
+                    "kk": "толығымен",
+                    "en": "completely"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "summary-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 我喜欢运动，___是网球。",
+                "kk": "Толықтырыңыз: 我喜欢运动，___是网球。",
+                "en": "Complete: 我喜欢运动，___是网球。"
+              },
+              "explanation": {
+                "ru": "尤其是 выделяет одно из ряда.",
+                "kk": "尤其是 қатардан біреуін ерекшелейді.",
+                "en": "尤其是 singles one thing out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一切",
+                    "kk": "一切",
+                    "en": "一切"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "不过",
+                    "kk": "不过",
+                    "en": "不过"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "尤其",
+                    "kk": "尤其",
+                    "en": "尤其"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "summary-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Все ученики пришли».",
+                "kk": "«Барлық оқушы келді» сөйлемін құрастырыңыз.",
+                "en": "Build “All the students have come”."
+              },
+              "explanation": {
+                "ru": "所有的 + существительное + 都.",
+                "kk": "所有的 + зат есім + 都.",
+                "en": "所有的 + noun + 都."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "来了",
+                    "kk": "来了",
+                    "en": "来了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "都",
+                    "kk": "都",
+                    "en": "都"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "学生",
+                    "kk": "学生",
+                    "en": "学生"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "所有的",
+                    "kk": "所有的",
+                    "en": "所有的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "summary-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Квартира хорошая, но дорогая»: 房子很好，___有点儿贵。",
+                "kk": "«Пәтер жақсы, дегенмен қымбаттау»: 房子很好，___有点儿贵。",
+                "en": "“The flat is nice, but a bit expensive”: 房子很好，___有点儿贵。"
+              },
+              "explanation": {
+                "ru": "不过 — мягкое «но».",
+                "kk": "不过 — жұмсақ «бірақ».",
+                "en": "不过: a softer “but”."
+              },
+              "kind": "gap",
+              "accepted": [
+                "不过",
+                "但是",
+                "可是",
+                "就是"
+              ]
+            },
+            {
+              "id": "summary-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «действительно».",
+                "kk": "Иероглифпен жазыңыз: «шынымен».",
+                "en": "Write in Chinese characters: “indeed”."
+              },
+              "explanation": {
+                "ru": "确实 (quèshí) — действительно.",
+                "kk": "确实 (quèshí) — шынымен.",
+                "en": "确实 (quèshí) — indeed."
+              },
+              "kind": "input",
+              "accepted": [
+                "确实"
+              ]
+            },
+            {
+              "id": "summary-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我本来学经济，去年转到了中文专业。 Что A изучает сейчас?",
+                "kk": "A: 我本来学经济，去年转到了中文专业。 A қазір не оқиды?",
+                "en": "A: 我本来学经济，去年转到了中文专业。 What does A study now?"
+              },
+              "explanation": {
+                "ru": "转到了中文专业 — перевёлся на китайский.",
+                "kk": "转到了中文专业 — қытай тіліне ауысты.",
+                "en": "转到了中文专业: transferred to Chinese."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Китайский",
+                    "kk": "Қытай тілі",
+                    "en": "Chinese"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Экономику",
+                    "kk": "Экономика",
+                    "en": "Economics"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Математику",
+                    "kk": "Математика",
+                    "en": "Maths"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk4-module10-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 4, модуль 10",
+          "kk": "Қорытынды тест: HSK 4, 10-модуль",
+          "en": "Final quiz: HSK 4, module 10"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 46–50 раздела HSK 4: учёба, профессия, отдых, мнения и итоги. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 4.",
+                "kk": "Тестте HSK 4 бөлімінің 46–50 сабақтары бойынша 10 тапсырма бар: оқу, мамандық, демалыс, пікірлер және қорытынды. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 4 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 46–50 of the HSK 4 section: studying, careers, rest, opinions and looking back. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 4 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "methods-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не могу запомнить этот номер»?",
+                "kk": "«Мен бұл нөмірді есте сақтай алмаймын» қалай айтылады?",
+                "en": "How do you say “I can’t memorise this number”?"
+              },
+              "explanation": {
+                "ru": "Глагол + 不住 — не удаётся удержать.",
+                "kk": "Етістік + 不住 — ұстап қала алмау.",
+                "en": "Verb + 不住: can’t hold on to."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不记住这个号码了。",
+                    "kk": "我不记住这个号码了。",
+                    "en": "我不记住这个号码了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我记住不这个号码。",
+                    "kk": "我记住不这个号码。",
+                    "en": "我记住不这个号码。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我记不住这个号码。",
+                    "kk": "我记不住这个号码。",
+                    "en": "我记不住这个号码。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "methods-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учитель объяснил нам это слово».",
+                "kk": "«Мұғалім бізге бұл сөзді түсіндірді» сөйлемін құрастырыңыз.",
+                "en": "Build “The teacher explained this word to us”."
+              },
+              "explanation": {
+                "ru": "给 + кому + 解释 + что.",
+                "kk": "给 + кімге + 解释 + не.",
+                "en": "给 + person + 解释 + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这个词",
+                    "kk": "这个词",
+                    "en": "这个词"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "解释了",
+                    "kk": "解释了",
+                    "en": "解释了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "给我们",
+                    "kk": "给我们",
+                    "en": "给我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "career-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он стал известным писателем»: 他___了著名的作家。",
+                "kk": "«Ол әйгілі жазушы болды»: 他___了著名的作家。",
+                "en": "“He became a famous writer”: 他___了著名的作家。"
+              },
+              "explanation": {
+                "ru": "成为 + кто — стать кем-то.",
+                "kk": "成为 + кім — біреу болып шығу.",
+                "en": "成为 + who: to become."
+              },
+              "kind": "gap",
+              "accepted": [
+                "成为"
+              ]
+            },
+            {
+              "id": "career-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我失败过三次，可是从来没想过放弃。 Что сказал A?",
+                "kk": "A: 我失败过三次，可是从来没想过放弃。 A не айтты?",
+                "en": "A: 我失败过三次，可是从来没想过放弃。 What did A say?"
+              },
+              "explanation": {
+                "ru": "从来没想过放弃 — ни разу не думал сдаться.",
+                "kk": "从来没想过放弃 — берілуді ешқашан ойламаған.",
+                "en": "从来没想过放弃: never thought of giving up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он сдался",
+                    "kk": "Берілді",
+                    "en": "He gave up"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он сразу победил",
+                    "kk": "Бірден жеңді",
+                    "en": "He won at once"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он не думал сдаваться",
+                    "kk": "Берілуді ойлаған жоқ",
+                    "en": "He never thought of giving up"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "rest-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "无聊 — скучный, скучно; 梦 — сон, мечта; 回忆 — вспоминать, воспоминание; 讨厌 — терпеть не мочь, противный.",
+                "kk": "无聊 — іш пыстыратын; 梦 — түс, арман; 回忆 — еске алу, естелік; 讨厌 — жек көру, жағымсыз.",
+                "en": "无聊 — boring, bored; 梦 — dream; 回忆 — to recall, memory; 讨厌 — to dislike, annoying."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "无聊",
+                    "kk": "无聊",
+                    "en": "无聊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "梦",
+                    "kk": "梦",
+                    "en": "梦"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "回忆",
+                    "kk": "回忆",
+                    "en": "回忆"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "讨厌",
+                    "kk": "讨厌",
+                    "en": "讨厌"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сон, мечта",
+                    "kk": "түс, арман",
+                    "en": "dream"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вспоминать, воспоминание",
+                    "kk": "еске алу, естелік",
+                    "en": "to recall, memory"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "терпеть не мочь, противный",
+                    "kk": "жек көру, жағымсыз",
+                    "en": "to dislike, annoying"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "скучный, скучно",
+                    "kk": "іш пыстыратын",
+                    "en": "boring, bored"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "rest-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дополните: 只要明天不下雨，我们___去公园。",
+                "kk": "Толықтырыңыз: 只要明天不下雨，我们___去公园。",
+                "en": "Complete: 只要明天不下雨，我们___去公园。"
+              },
+              "explanation": {
+                "ru": "只要 работает в паре с 就, а 只有 — с 才.",
+                "kk": "只要 сөзінің жұбы — 就, 只有 сөзінікі — 才.",
+                "en": "只要 pairs with 就, 只有 with 才."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "就",
+                    "kk": "就",
+                    "en": "就"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "才",
+                    "kk": "才",
+                    "en": "才"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "却",
+                    "kk": "却",
+                    "en": "却"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "opinion-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Неужели ты забыл моё имя?».",
+                "kk": "«Менің атымды шынымен ұмыттың ба?» сөйлемін құрастырыңыз.",
+                "en": "Build “Have you really forgotten my name?”"
+              },
+              "explanation": {
+                "ru": "难道 + фраза + 吗.",
+                "kk": "难道 + сөйлем + 吗.",
+                "en": "难道 + clause + 吗."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "吗",
+                    "kk": "吗",
+                    "en": "吗"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "名字",
+                    "kk": "名字",
+                    "en": "名字"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我的",
+                    "kk": "我的",
+                    "en": "我的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "忘了",
+                    "kk": "忘了",
+                    "en": "忘了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "难道你",
+                    "kk": "难道你",
+                    "en": "难道你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "opinion-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Боюсь, завтра будет дождь»: 明天___会下雨。",
+                "kk": "«Ертең жаңбыр жауа ма деп қорқамын»: 明天___会下雨。",
+                "en": "“I’m afraid it will rain tomorrow”: 明天___会下雨。"
+              },
+              "explanation": {
+                "ru": "恐怕 — опасение, предположение о плохом.",
+                "kk": "恐怕 — жаман нәрсе туралы болжам.",
+                "en": "恐怕: a guess about something unwelcome."
+              },
+              "kind": "gap",
+              "accepted": [
+                "恐怕"
+              ]
+            },
+            {
+              "id": "summary-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我本来学经济，去年转到了中文专业。 Что A изучает сейчас?",
+                "kk": "A: 我本来学经济，去年转到了中文专业。 A қазір не оқиды?",
+                "en": "A: 我本来学经济，去年转到了中文专业。 What does A study now?"
+              },
+              "explanation": {
+                "ru": "转到了中文专业 — перевёлся на китайский.",
+                "kk": "转到了中文专业 — қытай тіліне ауысты.",
+                "en": "转到了中文专业: transferred to Chinese."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Китайский",
+                    "kk": "Қытай тілі",
+                    "en": "Chinese"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Экономику",
+                    "kk": "Экономика",
+                    "en": "Economics"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Математику",
+                    "kk": "Математика",
+                    "en": "Maths"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "summary-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «действительно».",
+                "kk": "Иероглифпен жазыңыз: «шынымен».",
+                "en": "Write in Chinese characters: “indeed”."
+              },
+              "explanation": {
+                "ru": "确实 (quèshí) — действительно.",
+                "kk": "确实 (quèshí) — шынымен.",
+                "en": "确实 (quèshí) — indeed."
+              },
+              "kind": "input",
+              "accepted": [
+                "确实"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
