@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } 
 import { useLanguage } from "../i18n/LanguageProvider"
 import { levelLabel, useCourse, type CourseLanguage } from "../app/course"
 import useCatalog from "../app/useCatalog"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 import type { Screen } from "../app/routes"
 import type { CatalogData } from "../api/learning"
 
@@ -155,6 +156,7 @@ export default function Catalog({
         </p>
         {course.language === "ja" && <a href="#/rules" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a>}
       </div>
+      <LanguageIntroLink />
 
       {error ? (
         <div role="alert" className="space-y-2">

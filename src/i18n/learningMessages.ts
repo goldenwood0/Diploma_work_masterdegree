@@ -1,4 +1,17 @@
 export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
+  // Introduction to the language of the course.
+  "Введение в китайский язык": { en: "Introduction to Chinese", kk: "Қытай тіліне кіріспе" },
+  "Введение в японский язык": { en: "Introduction to Japanese", kk: "Жапон тіліне кіріспе" },
+  "Зачем его учить, четыре тона и краткая история.": { en: "Why learn it, the four tones and a short history.", kk: "Оны не үшін үйрену керек, төрт тон және қысқаша тарихы." },
+  "Зачем его учить, три вида письма и краткая история.": { en: "Why learn it, the three scripts and a short history.", kk: "Оны не үшін үйрену керек, жазудың үш түрі және қысқаша тарихы." },
+  "Зачем его учить": { en: "Why learn it", kk: "Оны не үшін үйрену керек" },
+  "Что важно знать сразу": { en: "What to know from the start", kk: "Бірден білу керек нәрселер" },
+  "Краткая история": { en: "A short history", kk: "Қысқаша тарихы" },
+  "Послушать": { en: "Listen", kk: "Тыңдау" },
+  "Подробнее: правила звуков, чтения и грамматики": { en: "More: rules of sounds, reading and grammar", kk: "Толығырақ: дыбыстар, оқу және грамматика ережелері" },
+  "Перейти к урокам": { en: "Go to the lessons", kk: "Сабақтарға өту" },
+  "Откроется в новой вкладке": { en: "Opens in a new tab", kk: "Жаңа қойындыда ашылады" },
+  "На этом устройстве нет голоса для этого языка, поэтому кнопки «Послушать» скрыты.": { en: "This device has no voice for this language, so the Listen buttons are hidden.", kk: "Бұл құрылғыда осы тілге арналған дауыс жоқ, сондықтан «Тыңдау» түймелері жасырылған." },
   // Second course language (Japanese).
   "Правила": { en: "Rules", kk: "Ережелер" },
   "Справочник правил пока есть только для японского. Переключите язык в шапке, чтобы открыть его.": { en: "The rules reference is only available for Japanese so far. Switch the language in the header to open it.", kk: "Ережелер анықтамалығы әзірге тек жапон тіліне арналған. Ашу үшін жоғарғы жақтан тілді ауыстырыңыз." },

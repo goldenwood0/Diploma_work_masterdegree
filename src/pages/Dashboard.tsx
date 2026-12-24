@@ -4,6 +4,7 @@ import useStudyDashboard from "../app/useStudyDashboard"
 import studyRecommendation from "../app/studyRecommendation"
 import { useLanguage } from "../i18n/LanguageProvider"
 import { useCourse } from "../app/course"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 
 export default function Dashboard({
   name,
@@ -141,6 +142,7 @@ export default function Dashboard({
             </div>}
           </section>
           </div>
+          {completed === 0 && <LanguageIntroLink />}
           <section aria-labelledby="next-step-title" className="space-y-4">
             <h2 id="next-step-title" className="text-2xl font-bold text-dark-green">{t("Выберите следующий шаг")}</h2>
             <div className="grid gap-4 tablet:grid-cols-2 tablet:gap-5 desktop:gap-6">
