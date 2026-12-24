@@ -1,6 +1,6 @@
 import HskBadge from '../components/HskBadge';
 import { useEffect, useRef, useState } from "react"
-import { ArrowLeft, CheckCircle2 } from "lucide-react"
+import { ArrowLeft, CheckCircle2, Volume2 } from "lucide-react"
 import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/learning"
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
@@ -13,6 +13,9 @@ import ListenButton from "../components/study/ListenButton"
 import { useMemory } from "../content/memory"
 import { useRecordings } from "../content/voices"
 import LessonAudio from "../components/LessonAudio"
+import KanaGrid from "../components/KanaGrid"
+import KanaTableButton from "../components/KanaTableButton"
+import { isSyllable, kanaRows, playSyllable } from "../app/kanaTable"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
 import PronunciationCheck from "../components/PronunciationCheck"
@@ -119,6 +122,7 @@ export default function Lesson({
     }
   }
   const block = lesson?.blocks[index]
+  const signs = lesson?.language === "ja" && block?.kind === "reading" ? kanaRows(block.content.hanzi, block.content.pinyin) : null
   return (
     <CourseProvider language={lesson?.language ?? "zh"}>
     <section className="max-w-3xl mx-auto space-y-6">
@@ -151,6 +155,7 @@ export default function Lesson({
           <h1 className="text-3xl font-bold text-dark-green">
             {lesson.title[language]}
           </h1>
+          {lesson.language === "ja" && lesson.quiz?.kind !== "module" && <KanaTableButton katakana={slug.startsWith("ja-katakana")} />}
           {index === 0 && !lesson.progress.completedAt && <LessonWarmup />}
           <div>
             <div className="flex justify-between text-sm mb-2">
@@ -218,7 +223,9 @@ export default function Lesson({
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
-                    <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>
+                    {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
+                      className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 text-primary hover:border-primary"><Volume2 size={20} aria-hidden="true" />{t("Послушать")}</button>
+                      : <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>}
                     <Cognate word={word} />
                     <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
                   </div>
@@ -231,7 +238,10 @@ export default function Lesson({
                   {block.content.text[explanationLanguage]}
                 </p>
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
-                  <p
+                  {signs ? <>
+                    <p className="text-sm">{t("Каждый знак читается отдельно. Нажмите на него, чтобы услышать.")}</p>
+                    <KanaGrid rows={signs} />
+                  </> : <><p
                     lang={courses[lesson.language].lang}
                     className="text-3xl sc-text whitespace-pre-line leading-relaxed"
                   >
@@ -239,7 +249,7 @@ export default function Lesson({
                   </p>
                   <p className="text-primary whitespace-pre-line">
                     {block.content.pinyin}
-                  </p>
+                  </p></>}
                   <p className="whitespace-pre-line">
                     {block.content.translation[explanationLanguage]}
                   </p>

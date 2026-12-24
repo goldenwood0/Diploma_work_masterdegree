@@ -750,4 +750,13 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Клавиши: пробел — ответ, 1–4 — оценка.": {"en": "Keys: Space shows the answer, 1–4 rate it.", "kk": "Пернелер: бос орын — жауап, 1–4 — баға."},
   "Учить": {"en": "Study", "kk": "Үйрену"},
   "Это образ для запоминания, а не история иероглифа.": {"en": "This is an image to help you remember, not the history of the character.", "kk": "Бұл — есте сақтауға арналған бейне, иероглифтің тарихы емес."},
+  "Таблица каны": {"en": "Kana table", "kk": "Кана кестесі"},
+  "Таблица каны: хирагана и катакана со звуком": {"en": "Kana table: hiragana and katakana with sound", "kk": "Кана кестесі: дыбысы бар хирагана мен катакана"},
+  "Основные знаки": {"en": "Basic signs", "kk": "Негізгі таңбалар"},
+  "Звонкие и ряд «па»": {"en": "Voiced signs and the “pa” row", "kk": "Ұяң буындар және «па» қатары"},
+  "Сочетания с маленькими ゃ, ゅ, ょ": {"en": "Combinations with small ゃ, ゅ, ょ", "kk": "Кіші ゃ, ゅ, ょ бар тіркестер"},
+  "Для заимствованных слов": {"en": "For borrowed words", "kk": "Кірме сөздерге арналған"},
+  "Один знак — один слог, чтение подписано под ним. Нажмите на знак, чтобы услышать его.": {"en": "One sign is one syllable, with its reading below. Tap a sign to hear it.", "kk": "Бір таңба — бір буын, оқылуы астында жазылған. Тыңдау үшін таңбаны басыңыз."},
+  "Каждый знак читается отдельно. Нажмите на него, чтобы услышать.": {"en": "Each sign is read separately. Tap it to hear the sound.", "kk": "Әр таңба бөлек оқылады. Тыңдау үшін оны басыңыз."},
+  "Речь распознаёт браузер: звук может уходить на серверы его разработчика (Google или Apple). ZhPath запись не получает и не хранит. Оценка примерная: распознавание может не заметить небольшую ошибку.": {"en": "Your browser recognises the speech: the sound may go to its developer's servers (Google or Apple). ZhPath does not receive or keep the recording. The result is approximate: recognition may miss a small mistake.", "kk": "Сөзді браузер таниды: дыбыс оның әзірлеушісінің серверлеріне (Google немесе Apple) жіберілуі мүмкін. ZhPath жазбаны алмайды және сақтамайды. Баға шамамен берілген: тану шағын қатені байқамауы мүмкін."},
 }
