@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif:wght@600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif:wght@600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 @import "./themes.css";
 
@@ -11,6 +11,7 @@
   --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
+  --font-ja: 'Noto Sans JP', var(--font-sans);
   --radius-lg: 0.5rem;
   --radius-xl: 1rem;
   --radius-2xl: 1.5rem;
@@ -90,6 +91,10 @@ body {
 
 .sc-text {
   font-family: var(--font-sc);
+}
+/* Many characters share a code point but are drawn differently in Japanese (直, 今, 语/語). */
+:lang(ja) {
+  font-family: var(--font-ja);
 }
 
 /* Measured navigation height includes wrapped labels and the device safe area. */

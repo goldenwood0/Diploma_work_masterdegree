@@ -12,7 +12,7 @@ import { TutorController } from './tutor.controller.js';
 import { TutorService, redact } from './tutor.service.js';
 import { QuizChecks } from './quiz-checks.js';
 import { gradeOne, questionsSchema } from './quiz.js';
-import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, japaneseChatInstructions, japaneseTutorInstructions, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
 
 const localized = { ru: 'Приветствие', kk: 'Сәлемдесу', en: 'Greeting' };
 function fixture(provider?: TutorProvider) {
@@ -220,7 +220,7 @@ test('chat mode: free conversation about Chinese without any lesson data, own se
   assert.equal(data.history.length, 2);
   assert.doesNotMatch(JSON.stringify(data), /abc123|a@b\.co|PRIVATE|你好/);
   // No lesson, progress or quiz data is read for chat.
-  assert.deepEqual(f.queries.map(q => Object.keys(q.select ?? {}).sort().join()), ['explanationLanguage,startLevel']);
+  assert.deepEqual(f.queries.map(q => Object.keys(q.select ?? {}).sort().join()), ['explanationLanguage,learningLanguage,startLevel']);
   // The rule that keeps chat on Chinese is part of its own fixed system instructions.
   assert.match(chatInstructions, /Talk only about the Chinese language/);
   for (const bad of [{ mode: 'chat', text: '' }, { mode: 'chat', text: 'hi', lessonSlug: 'lesson' }, { mode: 'explain' }, { mode: 'chat', text: 'hi', questionId: 'q1' }])
@@ -261,4 +261,22 @@ test('a failed provider call is retried once, a second failure is a provider err
   calls = 0;
   const broken = fixture({ kind: 'test', async generate() { calls++; throw new Error('length'); } });
   await assert.rejects(broken.service.ask('alice', input(), signal()), (e: any) => e.getStatus() === 502); assert.equal(calls, 2);
+});
+
+test('Japanese course: own instructions and level, no pinyin checks; Chinese stays as it was', async () => {
+  let calls = 0; const seen: TutorEnvelope[] = [];
+  const f = fixture({ kind: 'test', async generate(e) { calls++; seen.push(e); return { text: 'Say arigatō (arigatō).' }; } });
+  (f.lesson as any).unit = { level: { number: 1, curriculum: { language: 'ja' } } };
+  await f.service.ask('alice', input(), signal());
+  assert.equal(calls, 1); assert.equal(seen[0].system, japaneseTutorInstructions);
+  assert.equal(seen[0].data.course, 'JLPT N5'); assert.equal(seen[0].data.level, 1);
+  (f.lesson as any).unit.level.number = 0;
+  await f.service.ask('alice', input(), signal()); assert.equal(seen[1].data.course, 'Kana');
+  // Free chat follows the learner's current course, a lesson follows its own language.
+  (f.db.userSettings as any).findUnique = async () => ({ startLevel: 4, explanationLanguage: 'ru', learningLanguage: 'ja' });
+  await f.service.ask('alice', tutorInput.parse({ mode: 'chat', text: 'Спасибо?' }), signal());
+  assert.equal(seen[2].system, japaneseChatInstructions); assert.equal(seen[2].data.level, 1);
+  (f.lesson as any).unit.level = { number: 1, curriculum: { language: 'zh' } };
+  await f.service.ask('alice', input(), signal());
+  assert.equal(seen[3].system, tutorInstructions); assert.equal(seen[3].data.course, undefined); assert.equal(seen[3].data.level, 4);
 });

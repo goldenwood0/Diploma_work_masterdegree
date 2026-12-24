@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { draftAction, listContent, listUnits, createContent, getContent, updateContent, type ContentLesson, type ContentDetail, type ContentBlock, type ContentUnit } from '../api/content';
 import { ApiError } from '../api/client';
 import { useLanguage } from '../i18n/LanguageProvider';
+import { levelLabel } from '../app/course';
 import ContentBlocksEditor, { TranslationFields, emptyTranslation } from '../components/ContentBlocksEditor';
 import ContentQuizEditor from '../components/ContentQuizEditor';
 import type { EditorQuiz } from '../api/contentQuiz';
@@ -81,7 +82,7 @@ export default function ContentAdmin({ role }: { role: string }) {
     {loading && <p role="status">{t('Загрузка…')}</p>}
     {!loading && (detail || creating) && <><p>{t(stateLabels[state!])}{detail && <> · {t('Версия')} {detail.editVersion}</>}</p>{dirty && <p role="status">{t('Есть несохранённые изменения.')}</p>}
       <form className="space-y-4 bg-card border border-border rounded-2xl p-6" onSubmit={e => { e.preventDefault(); void save(); }}><fieldset disabled={busy || state !== 'DRAFT'} className="space-y-4">
-        {creating && <><label className="block">{t('Раздел')}<select required className="block w-full border border-border rounded-lg p-3" value={unitId} onChange={e => setUnitId(e.target.value)}>{units.map(unit => <option key={unit.id} value={unit.id}>{unit.level.curriculum.title[language]} · HSK {unit.level.number} · {unit.title[language]}</option>)}</select></label><label className="block">{t('Адрес урока')}<input required minLength={3} maxLength={100} pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="hsk1-new-lesson" className="block w-full border border-border rounded-lg p-3" value={slug} onChange={e => setSlug(e.target.value)} /></label><p>{t('Урок добавится в конец раздела после предыдущего урока.')}</p></>}
+        {creating && <><label className="block">{t('Раздел')}<select required className="block w-full border border-border rounded-lg p-3" value={unitId} onChange={e => setUnitId(e.target.value)}>{units.map(unit => <option key={unit.id} value={unit.id}>{unit.level.curriculum.title[language]} · {t(levelLabel(unit.level.curriculum.language, unit.level.number))} · {unit.title[language]}</option>)}</select></label><label className="block">{t('Адрес урока')}<input required minLength={3} maxLength={100} pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="hsk1-new-lesson" className="block w-full border border-border rounded-lg p-3" value={slug} onChange={e => setSlug(e.target.value)} /></label><p>{t('Урок добавится в конец раздела после предыдущего урока.')}</p></>}
         <TranslationFields label={t('Название урока')} maxLength={200} value={title} onChange={setTitle} />
         <label className="block">{t('Длительность, мин')}<input type="number" min={1} max={120} required value={minutes} onChange={e => setMinutes(Number(e.target.value))} className="block border border-border rounded-lg p-3" /></label>
         {!creating && <><ContentBlocksEditor blocks={blocks} onChange={setBlocks} /><ContentQuizEditor quiz={quiz} onChange={setQuiz} /></>}

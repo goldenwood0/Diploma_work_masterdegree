@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react"
 import { getStrokes, hasStrokes, type StrokeData } from "../api/strokes"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 
 export default function StrokeOrder({ character }: { character: string }) {
   const { t } = useLanguage()
+  const course = useCourse()
   const [data, setData] = useState<StrokeData | null>(null)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -11,11 +13,11 @@ export default function StrokeOrder({ character }: { character: string }) {
   const [playing, setPlaying] = useState(false)
   useEffect(() => {
     const controller = new AbortController()
-    getStrokes(character, controller.signal).then((value) => {
+    getStrokes(character, controller.signal, course.language).then((value) => {
       if (!controller.signal.aborted) setData(value)
     }).catch(() => { if (!controller.signal.aborted) setError(true) })
     return () => controller.abort()
-  }, [character, attempt])
+  }, [character, attempt, course.language])
   useEffect(() => {
     if (!playing || !data) return
     const timer = window.setTimeout(() => {
@@ -30,12 +32,12 @@ export default function StrokeOrder({ character }: { character: string }) {
     return () => document.removeEventListener("visibilitychange", pause)
   }, [])
   const button = "rounded-xl border border-border px-4 py-3 disabled:opacity-40"
-  if (!hasStrokes(character)) return <p className="text-sm">{t("Порядок черт для этого иероглифа пока не добавлен. Используйте свободное письмо ниже.")}</p>
+  if (!hasStrokes(character, course.language)) return <p className="text-sm">{t("Порядок черт для этого иероглифа пока не добавлен. Используйте свободное письмо ниже.")}</p>
   if (error) return <div role="alert"><p>{t("Не удалось загрузить порядок черт.")}</p><button className={button} onClick={() => { setError(false); setAttempt((value) => value + 1) }}>{t("Повторить")}</button></div>
   if (!data) return <p role="status">{t("Загрузка порядка черт…")}</p>
   const median = step ? data.medians[step - 1] : null
   return <section className="rounded-xl bg-secondary/50 p-3 space-y-3" aria-label={t("Порядок черт")}>
-    <h4 className="font-semibold">{t("Порядок черт")}: <span lang="zh-CN">{character}</span></h4>
+    <h4 className="font-semibold">{t("Порядок черт")}: <span lang={course.lang}>{character}</span></h4>
     <svg viewBox="0 0 1024 1024" className="w-full max-w-80 mx-auto bg-white rounded-xl border border-border" role="img" aria-label={`${t("Черта")}: ${step} / ${data.strokes.length}`}>
       <path d="M512 0V1024M0 512H1024" stroke="#d1d5db" strokeDasharray="16 16"/>
       <g transform="scale(1,-1) translate(0,-900)">
@@ -58,6 +60,6 @@ export default function StrokeOrder({ character }: { character: string }) {
       }}>{t(playing ? "Пауза показа" : "Показать по порядку")}</button>
       <button className={button} disabled={!step && !playing} onClick={() => { setPlaying(false); setStep(0) }}>{t("Сначала")}</button>
     </div>
-    <p className="text-xs text-foreground/65">Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore · <a className="underline" href="/strokes/NOTICE.txt" target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
+    <p className="text-xs text-foreground/65">{course.language === "ja" ? "AnimCJK · © 2016–2026 FM-SH, © 1999 Arphic Technology" : "Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore"} · <a className="underline" href={course.language === "ja" ? "/strokes/ja/NOTICE.txt" : "/strokes/NOTICE.txt"} target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
   </section>
 }

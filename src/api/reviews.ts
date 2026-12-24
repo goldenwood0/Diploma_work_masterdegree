@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { request } from './client';
-const card = z.object({ id: z.string(), content: z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }) }), favorite: z.boolean(), note: z.string(), dueAt: z.string(), interval: z.number(), repetitions: z.number(), version: z.number() });
+const card = z.object({ id: z.string(), content: z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }), cognate: z.object({ hanzi: z.string(), pinyin: z.string(), meaning: z.object({ ru: z.string(), kk: z.string(), en: z.string() }).optional() }).optional() }), favorite: z.boolean(), note: z.string(), dueAt: z.string(), interval: z.number(), repetitions: z.number(), version: z.number() });
 const schema = z.object({ cards: z.array(card), queue: z.array(z.string()), newLimit: z.number(), remainingNew: z.number(), reviewedToday: z.number(), timezone: z.string(), serverNow: z.string(), history: z.array(z.object({ id: z.string(), cardId: z.string(), rating: z.string(), createdAt: z.string(), result: z.object({ dueAt: z.string(), interval: z.number(), version: z.number() }) })) });
 export type ReviewData = z.infer<typeof schema>;
 export type Card = z.infer<typeof card>;

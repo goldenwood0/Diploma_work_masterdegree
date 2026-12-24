@@ -5,7 +5,7 @@ const localized = z.object({ ru: z.string(), kk: z.string(), en: z.string() });
 const option = z.object({ id: z.string(), text: localized });
 const common = { id: z.string(), topic: z.enum(["greetings", "introductions", "courtesy", "numbers", "countries", "age", "family", "dates", "food", "shopping", "places", "time", "study", "hobbies", "weather", "transport", "home", "people"]).optional(), skill: z.enum(["vocabulary", "grammar", "reading", "listening", "writing"]).optional(), prompt: localized };
 const question = z.discriminatedUnion('kind', [
-  z.object({ ...common, kind: z.literal('choice'), options: z.array(option) }),
+  z.object({ ...common, kind: z.literal('choice'), audioUrl: audioUrlSchema.optional(), options: z.array(option) }),
   z.object({ ...common, kind: z.literal('match'), left: z.array(option), right: z.array(option) }),
   z.object({ ...common, kind: z.literal('order'), options: z.array(option) }),
   z.object({ ...common, kind: z.literal('gap') }),

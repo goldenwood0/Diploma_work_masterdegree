@@ -2,9 +2,11 @@ import { useEffect, useRef, useState, type PointerEvent } from "react"
 import { getStrokes, hasStrokes, type StrokeData } from "../api/strokes"
 import { matchStroke, medianPoints, type StrokePoint } from "../app/strokeMatching"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useCourse } from "../app/course"
 
 export default function GuidedWriting({ character }: { character: string }) {
   const { t } = useLanguage()
+  const course = useCourse()
   const [data, setData] = useState<StrokeData | null>(null)
   const [error, setError] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -17,10 +19,10 @@ export default function GuidedWriting({ character }: { character: string }) {
   const svg = useRef<SVGSVGElement>(null)
   useEffect(() => {
     const controller = new AbortController()
-    getStrokes(character, controller.signal).then(value => { if (!controller.signal.aborted) setData(value) })
+    getStrokes(character, controller.signal, course.language).then(value => { if (!controller.signal.aborted) setData(value) })
       .catch(() => { if (!controller.signal.aborted) setError(true) })
     return () => controller.abort()
-  }, [character, attempt])
+  }, [character, attempt, course.language])
   function cancel() {
     const id = active.current
     active.current = null
@@ -32,13 +34,13 @@ export default function GuidedWriting({ character }: { character: string }) {
     const rect = event.currentTarget.getBoundingClientRect()
     return { x: Math.max(0, Math.min(300, (event.clientX-rect.left) / rect.width * 300)), y: Math.max(0, Math.min(300, (event.clientY-rect.top) / rect.height * 300)) }
   }
-  if (!hasStrokes(character)) return null
+  if (!hasStrokes(character, course.language)) return null
   if (error) return <div role="alert"><p>{t("Не удалось загрузить порядок черт.")}</p><button className="underline py-3" onClick={() => { setError(false); setAttempt(n=>n+1) }}>{t("Повторить")}</button></div>
   if (!data) return <p role="status">{t("Загрузка порядка черт…")}</p>
   const complete = step === data.strokes.length
   const expected = complete ? [] : medianPoints(data.medians[step])
   return <section className="rounded-xl border border-border p-3 space-y-3" aria-label={t("Письмо по чертам")}>
-    <h4 className="font-semibold">{t("Письмо по чертам")}: <span lang="zh-CN">{character}</span></h4>
+    <h4 className="font-semibold">{t("Письмо по чертам")}: <span lang={course.lang}>{character}</span></h4>
     <p>{t("Пишите по одной черте: от круга к квадрату. После отпускания указателя тренажёр проверит текущую черту.")}</p>
     <label className="flex gap-3 items-center"><input type="checkbox" checked={hint} onChange={event=>setHint(event.target.checked)}/>{t("Подсказка текущей черты")}</label>
     <svg ref={svg} viewBox="0 0 300 300" role="img" aria-label={`${t("Письмо по чертам")}: ${character}, ${step} / ${data.strokes.length}`}

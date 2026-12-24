@@ -18,7 +18,7 @@ function CheckResult({ checked, onExplain }: { checked: Checked; onExplain?: () 
       {checked.correct ? <CircleCheck size={24} aria-hidden="true" /> : <CircleX size={24} aria-hidden="true" />}{t(checked.correct ? 'Верно!' : 'Неверно')}
     </p>
     {!checked.correct && <p><span className="font-semibold">{t('Правильный ответ')}:</span> {expectedText(checked.expected, lang)}</p>}
-    <p className="text-foreground/80">{checked.explanation[lang]}</p>
+    <p className="whitespace-pre-line text-foreground/80">{checked.explanation[lang]}</p>
     {!checked.correct && onExplain && <button type="button" onClick={onExplain} className="flex min-h-11 items-center gap-2 rounded-xl bg-accent px-4 font-bold text-accent-foreground hover:bg-accent/85">
       <Sparkles size={20} aria-hidden="true" />{t('Объясни ошибку')}</button>}
   </div>;
