@@ -281,9 +281,9 @@ export default function Catalog({
 
 function Segments({ done, total, light = false }: { done: number; total: number; light?: boolean }) {
   return (
-    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1.5">
+    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1">
       {Array.from({ length: total }, (_, i) => (
-        <span key={i} className={`h-2 min-w-2 flex-1 rounded-full ${i < done ? (light ? "bg-primary-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
+        <span key={i} className={`h-2 min-w-0 flex-1 rounded-full ${i < done ? (light ? "bg-primary-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
       ))}
     </span>
   )
