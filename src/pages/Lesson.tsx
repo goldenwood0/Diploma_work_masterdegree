@@ -9,7 +9,9 @@ import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses } from "../app/course"
 import Cognate from "../components/Cognate"
 import WordPicture from "../components/study/WordPicture"
+import ListenButton from "../components/study/ListenButton"
 import { useMemory } from "../content/memory"
+import { useRecordings } from "../content/voices"
 import LessonAudio from "../components/LessonAudio"
 import KanaGrid from "../components/KanaGrid"
 import KanaTableButton from "../components/KanaTableButton"
@@ -36,6 +38,7 @@ export default function Lesson({
   const { t, language, explanationLanguage } = useLanguage()
   const [lesson, setLesson] = useState<LessonData | null>(null)
   const memories = useMemory(lesson?.language ?? "zh")
+  const recordingOf = useRecordings(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
   const [error, setError] = useState("")
   const [saving, setSaving] = useState(false)
@@ -220,8 +223,9 @@ export default function Lesson({
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
-                    {lesson.language === "ja" && isSyllable(word.hanzi) && <button type="button" onClick={() => playSyllable(word.hanzi)}
-                      className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 text-primary hover:border-primary"><Volume2 size={20} aria-hidden="true" />{t("Послушать")}</button>}
+                    {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
+                      className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 text-primary hover:border-primary"><Volume2 size={20} aria-hidden="true" />{t("Послушать")}</button>
+                      : <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>}
                     <Cognate word={word} />
                     <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
                   </div>

@@ -9,6 +9,16 @@ export function pickVoice<T extends { lang: string }>(voices: T[], language: str
   return voices.find(voice => normal(voice) === tag) ?? voices.find(voice => normal(voice).startsWith(language) && !normal(voice).endsWith('-hk'));
 }
 const synth = () => typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : undefined;
+let recorded: HTMLAudioElement | undefined;
+export function stopSound() { recorded?.pause(); recorded = undefined; synth()?.cancel(); }
+// A native speaker when there is a recording, otherwise (or when the file does not load) the voice of the device.
+export function play(text: string, language: string, recording?: string) {
+  stopSound();
+  if (!recording) return speak(text, language);
+  const sound = recorded = new Audio(recording);
+  // A newer sound stops this one, and the browser may forbid sound before the first tap: neither is a reason for the robot.
+  sound.play().catch((error: unknown) => { if (recorded === sound && !(error instanceof DOMException && ['AbortError', 'NotAllowedError'].includes(error.name))) speak(text, language); });
+}
 export function speak(text: string, language: string) {
   const engine = synth(); const voice = engine && pickVoice(engine.getVoices(), language);
   if (!engine || !voice) return;
