@@ -14,7 +14,7 @@ export const messages: Record<string, { en: string; kk: string }> = {
   "Нет китайской клавиатуры? Наберите пиньинь": { en: "No Chinese keyboard? Type pinyin", kk: "Қытай пернетақтасы жоқ па? Пиньиньмен теріңіз" },
   "Пиньинь без тонов": { en: "Pinyin without tones", kk: "Тонсыз пиньинь" },
   "Подходящие иероглифы": { en: "Matching characters", kk: "Сәйкес иероглифтер" },
-  "Такого слова нет в уроках HSK 1. Проверьте пиньинь.": { en: "This word is not in the HSK 1 lessons. Check the pinyin.", kk: "Бұл сөз HSK 1 сабақтарында жоқ. Пиньиньді тексеріңіз." },
+  "Такого слова нет в уроках. Проверьте пиньинь.": { en: "This word is not in the lessons. Check the pinyin.", kk: "Бұл сөз сабақтарда жоқ. Пиньиньді тексеріңіз." },
   "Стереть последний иероглиф": { en: "Delete last character", kk: "Соңғы иероглифті өшіру" },
   "Нажмите на слово — оно добавится в ответ. Можно также включить китайскую раскладку: Windows — «Microsoft Pinyin», Android — Gboard «Китайский (пиньинь)», iPhone — «Китайская, упрощённая (пиньинь)».": { en: "Tap a word to add it to your answer. You can also turn on a Chinese keyboard: Windows — “Microsoft Pinyin”, Android — Gboard “Chinese (Pinyin)”, iPhone — “Chinese, Simplified (Pinyin)”.", kk: "Сөзді басыңыз — ол жауапқа қосылады. Қытай пернетақтасын да қосуға болады: Windows — «Microsoft Pinyin», Android — Gboard «Қытай (пиньинь)», iPhone — «Қытай, жеңілдетілген (пиньинь)»." },
   "Следующий урок": { en: "Next lesson", kk: "Келесі сабақ" },

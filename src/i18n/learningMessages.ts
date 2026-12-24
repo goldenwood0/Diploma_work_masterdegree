@@ -1,6 +1,6 @@
 export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Пилотный модуль завершён.": { en: "Pilot module completed.", kk: "Пилоттық модуль аяқталды." },
-  "Результат сохранён. Это итог пилотного модуля, а не всего HSK 1. Следующий шаг — повторение изученных слов.": { en: "Your result is saved. This completes the pilot module, not the whole HSK 1 level. Next, review the words you have learned.", kk: "Нәтиже сақталды. Бұл бүкіл HSK 1 деңгейінің емес, пилоттық модульдің қорытындысы. Келесі қадам — үйренген сөздерді қайталау." },
+  "Результат сохранён. Это итог модуля, а не всего уровня HSK. Следующий шаг — повторение изученных слов.": { en: "Your result is saved. This completes the module, not the whole HSK level. Next, review the words you have learned.", kk: "Нәтиже сақталды. Бұл бүкіл HSK деңгейінің емес, модульдің қорытындысы. Келесі қадам — үйренген сөздерді қайталау." },
   "Результат сохранён. Откройте каталог, чтобы перейти к следующему уроку, или повторите изученные слова.": { en: "Your result is saved. Open the catalog for the next lesson, or review the words you have learned.", kk: "Нәтиже сақталды. Келесі сабаққа өту үшін каталогты ашыңыз немесе үйренген сөздерді қайталаңыз." },
   "Повторить слова": { en: "Review words", kk: "Сөздерді қайталау" },
   "Открыть каталог": { en: "Open catalog", kk: "Каталогты ашу" },
@@ -63,6 +63,7 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Транспорт и звонки": { en: "Transport and calls", kk: "Көлік және қоңыраулар" },
   "Дом и вещи": { en: "Home and things", kk: "Үй және заттар" },
   "Работа и вежливость": { en: "Work and courtesy", kk: "Жұмыс және сыпайылық" },
+  "Здоровье": { en: "Health", kk: "Денсаулық" },
   "Лексика": { en: "Vocabulary", kk: "Лексика" },
   "Грамматика": { en: "Grammar", kk: "Грамматика" },
   "Чтение": { en: "Reading", kk: "Оқу" },
@@ -401,9 +402,9 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   'Сначала прочитайте все блоки урока.': { en: 'Read all lesson blocks first.', kk: 'Алдымен сабақтың барлық блогын оқыңыз.' },
   'Тест недоступен.': { en: 'Test unavailable.', kk: 'Тест қолжетімсіз.' },
   'Этот запрос уже содержит другой ответ.': { en: 'This request was already used for a different answer.', kk: 'Бұл сұрау басқа жауап үшін қолданылған.' },
-  "Пилотный модуль HSK 1. Материалы проходят методическую проверку.": {
-    en: "HSK 1 pilot module. Materials are pending educational review.",
-    kk: "HSK 1 пилоттық модулі. Материалдар әдістемелік тексеруді күтуде.",
+  "Пилотный курс HSK. Материалы проходят методическую проверку.": {
+    en: "HSK pilot course. Materials are pending educational review.",
+    kk: "HSK пилоттық курсы. Материалдар әдістемелік тексеруді күтуде.",
   },
   "Не удалось загрузить учебные данные.": {
     en: "Could not load learning materials.",

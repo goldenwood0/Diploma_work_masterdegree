@@ -130,7 +130,11 @@ export default function Catalog({
       onStatus={setStatus}
     />
   )
-  const lessonNumber = (lesson: Lesson) => all.findIndex((item) => item.lesson.id === lesson.id) + 1
+  // Numbering restarts in every HSK level.
+  const lessonNumber = (lesson: Lesson) => {
+    const level = all.find((item) => item.lesson.id === lesson.id)?.level
+    return all.filter((item) => item.level === level).findIndex((item) => item.lesson.id === lesson.id) + 1
+  }
   let shown = 0
 
   return (
@@ -143,7 +147,7 @@ export default function Catalog({
         </nav>
         <h1 className="text-3xl font-bold text-dark-green tablet:text-4xl">{t("Курсы")}</h1>
         <p className="text-muted-foreground tablet:text-lg">
-          {t("Пилотный модуль HSK 1. Материалы проходят методическую проверку.")}
+          {t("Пилотный курс HSK. Материалы проходят методическую проверку.")}
         </p>
       </div>
 

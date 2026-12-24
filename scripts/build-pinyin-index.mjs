@@ -1,9 +1,9 @@
-// Builds src/api/pinyinIndex.json: words of the published HSK 1 module with toneless pinyin keys.
+// Builds src/api/pinyinIndex.json: words of the HSK 1 and HSK 2 lessons with toneless pinyin keys.
 // The quiz uses it as a tiny built-in "pinyin keyboard" for learners without a Chinese layout.
 // Run: node scripts/build-pinyin-index.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const sources = ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json'];
+const sources = ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json', 'docs/hsk2-content/module1.json'];
 const onlyHanzi = /^\p{Script=Han}+$/u;
 export const pinyinKey = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ü/g, 'u').replace(/v/g, 'u').replace(/[^a-z]/g, '');
 

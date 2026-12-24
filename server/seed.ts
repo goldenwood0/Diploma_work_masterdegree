@@ -216,6 +216,17 @@ try {
         title: l("Первое знакомство", "Алғашқы танысу", "First introductions"),
       },
     })
+    // HSK 2 lessons are loaded from docs/hsk2-content; the seed only creates their unit.
+    await tx.courseUnit.upsert({
+      where: { id: "hsk2-main" },
+      update: {},
+      create: {
+        id: "hsk2-main",
+        levelId: "hsk-2",
+        position: 0,
+        title: l("Повседневная жизнь", "Күнделікті өмір", "Everyday life"),
+      },
+    })
     let prerequisiteId: string | null = null
     for (const [position, lesson] of lessons.entries()) {
       const stored: { id: string } = await tx.lesson.upsert({

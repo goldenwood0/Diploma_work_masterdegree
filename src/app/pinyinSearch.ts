@@ -8,7 +8,7 @@ export function pinyinKey(text: string) {
   return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ü/g, 'u').replace(/v/g, 'u').replace(/[^a-z]/g, '');
 }
 
-/** Words of the HSK 1 module for typed pinyin: exact matches first, then words that start with it. */
+/** Words of the lessons for typed pinyin: exact matches first, then words that start with it. */
 export function searchPinyin(query: string, limit = 8): PinyinEntry[] {
   const key = pinyinKey(query);
   if (!key) return [];
