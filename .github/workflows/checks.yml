@@ -41,10 +41,12 @@ jobs:
       - run: pnpm test:i18n
       - run: pnpm test:pinyin
       - run: pnpm test:theme
+      - run: pnpm test:study
       - run: pnpm test:japanese
       - run: pnpm test:csv
       - run: pnpm test:excel
       - run: pnpm test:voice
+      - run: pnpm test:pronunciation
       - run: pnpm test:strokes
       - run: pnpm test:stroke-matching
       - run: pnpm server:build

@@ -5,10 +5,16 @@ import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/le
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses } from "../app/course"
 import Cognate from "../components/Cognate"
+import WordPicture from "../components/study/WordPicture"
+import { useMemory } from "../content/memory"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
+import PhrasePractice from "../components/PhrasePractice"
+import PronunciationCheck from "../components/PronunciationCheck"
+import SpeechNotice from "../components/SpeechNotice"
 import CharacterPractice from "../components/CharacterPractice"
 import StudyTimeTracker from "../components/StudyTimeTracker"
 import LessonWarmup from "../components/LessonWarmup"
@@ -26,6 +32,7 @@ export default function Lesson({
 }) {
   const { t, language, explanationLanguage } = useLanguage()
   const [lesson, setLesson] = useState<LessonData | null>(null)
+  const memories = useMemory(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
   const [error, setError] = useState("")
   const [saving, setSaving] = useState(false)
@@ -200,13 +207,16 @@ export default function Lesson({
             {block.kind === "vocabulary" && (
               <div className="grid sm:grid-cols-2 gap-4">
                 {block.content.words.map((word) => (
-                  <div key={word.hanzi} className="bg-secondary rounded-xl p-5">
-                    <p lang={courses[lesson.language].lang} className="text-4xl sc-text">
+                  <div key={word.hanzi} className="flex flex-col gap-3 rounded-xl bg-secondary p-5">
+                    <WordPicture memory={memories[word.hanzi]} />
+                    <div><p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
+                    {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
                     <Cognate word={word} />
+                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
                   </div>
                 ))}
               </div>
@@ -230,9 +240,11 @@ export default function Lesson({
                     {block.content.translation[explanationLanguage]}
                   </p>
                 </div>
+                <PhrasePractice text={block.content.hanzi} reading={block.content.pinyin} />
               </>
             )}
             {block.kind === "audio" && <LessonAudio content={block.content} />}
+            {block.kind === "vocabulary" && block.content.words.some((word) => canCheck(word.hanzi, courses[lesson.language].lang as SpeechLang)) && <SpeechNotice />}
             {block.kind === "vocabulary" && <CharacterPractice text={block.content.words.map((word) => word.hanzi).join("")} />}
           </article>
           {lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length && index === lesson.blocks.length - 1 && <QuizPanel key={`${lesson.id}-${lesson.revision}`} slug={slug} userId={userId} next={nextLesson ? { href: `#/lessons/${encodeURIComponent(nextLesson.slug)}`, title: nextLesson.title[language] } : undefined} onReviewMistakes={onReviewMistakes} onPassed={at => setLesson(current => current ? { ...current, progress: { ...current.progress, completedAt: current.progress.completedAt ?? at } } : current)} />}

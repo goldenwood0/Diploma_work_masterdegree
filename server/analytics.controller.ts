@@ -49,7 +49,7 @@ export class AnalyticsController {
       // Points: best attempt of each quiz on any version, plus whether it was ever passed.
       this.db.$queryRaw<Array<{ best: number; passed: boolean }>>`
         SELECT MAX(score)::int AS best, BOOL_OR(passed) AS passed FROM "QuizAttempt" WHERE "userId" = ${userId} GROUP BY "quizId"`,
-      this.db.reviewEvent.count({ where: { userId } }),
+      this.db.reviewEvent.count({ where: { userId, rating: { not: 'again' } } }),
     ])
     const today = localDay(now, timezone)
     const dailyTime = timeByDay(timeEntries.flatMap(entry => entry.segments as Segment[]), timezone)
