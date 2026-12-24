@@ -23,6 +23,8 @@ const Lesson = load('src/pages/Lesson.tsx', {
   '../api/client': { ApiError: Error },
   '../i18n/LanguageProvider': { useLanguage: () => ({ language: lang, explanationLanguage: lang, t: key => lang === 'ru' ? key : messages[key]?.[lang] || key }) },
   '../components/study/WordPicture': { __esModule: true, default: () => null },
+  '../components/study/ListenButton': { __esModule: true, default: () => null },
+  '../content/voices': { useRecordings: () => () => undefined },
   '../content/memory': { useMemory: () => ({}) },
   '../components/LessonAudio': { __esModule: true, default: () => null },
   '../components/CharacterPractice': { __esModule: true, default: () => null },

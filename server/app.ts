@@ -26,6 +26,7 @@ import { TutorService } from './tutor.service.js';
 import { QuizChecks } from './quiz-checks.js';
 import { TUTOR_PROVIDER } from './tutor-provider.js';
 import { createTutorProvider } from './tutor-openai.js';
+import { createPhotoCheck, PHOTO_CHECK } from './photo-check.js';
 
 @Controller('health')
 class HealthController {
@@ -34,7 +35,7 @@ class HealthController {
 
 @Module({
   controllers: [TutorController, StudyTimeController, AnalyticsController, LevelCardController, SharedCardController, MediaController, AuthController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
-  providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider, inject: [Database] }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
+  providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider, inject: [Database] }, { provide: PHOTO_CHECK, useFactory: createPhotoCheck, inject: [Database] }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
 })
 class AppModule {}
 

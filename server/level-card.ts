@@ -1,11 +1,14 @@
 import { z } from 'zod';
 import { toCourseLanguage } from './course-language.js';
+import { isOffensiveName } from './names.js';
 import { isKnown, wordSchema } from './review.service.js';
 
 export const avatars = ['panda', 'dragon', 'tiger', 'fox', 'cat', 'rabbit', 'monkey', 'owl'] as const;
+// Ready-made scenes drawn by the browser (src/app/cardScenes.ts); an own picture cannot be uploaded.
+export const backgrounds = ['classic', 'dawn', 'night', 'sakura', 'waves', 'lanterns', 'bamboo', 'steppe'] as const;
 // The browser crops and re-encodes the photo, so location and camera data never reach the server.
 export const maxPhotoBytes = 60_000;
-const jpegPrefix = 'data:image/jpeg;base64,';
+export const jpegPrefix = 'data:image/jpeg;base64,';
 const photo = z.string().max(jpegPrefix.length + Math.ceil(maxPhotoBytes / 3) * 4).refine(value => {
   if (!value.startsWith(jpegPrefix)) return false;
   const encoded = value.slice(jpegPrefix.length);
@@ -17,7 +20,17 @@ export const levelCardSchema = z.object({
   nickname: z.string().trim().min(1).max(24).refine(value => !/\p{C}/u.test(value) && !/\S+@\S+\.\S+/.test(value)),
   avatar: z.enum(avatars),
   photo: photo.nullable(),
+  background: z.enum(backgrounds).optional(),
 }).strict();
+
+type SavedProfile = { nickname: string; avatar: string; photo: string | null; photoCheckedAt: Date | null; background: string };
+export const ownProfile = ({ photoCheckedAt: _, ...profile }: SavedProfile) => profile;
+// Cards saved before the checks existed: other people do not see a rude nickname or an unchecked photo.
+export const hiddenParts = (saved: SavedProfile) => ({ nickname: isOffensiveName(saved.nickname), photo: !!saved.photo && !saved.photoCheckedAt });
+export function publicProfile(saved: SavedProfile) {
+  const hidden = hiddenParts(saved);
+  return { ...ownProfile(saved), ...(hidden.nickname ? { nickname: '' } : {}), ...(hidden.photo ? { photo: null } : {}) };
+}
 
 // A word counts as known when the learner marked it, passed the word test,
 // or the last review put it off for at least this many days.

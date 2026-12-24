@@ -1,4 +1,5 @@
 import type { CardProfile } from '../api/levelCard';
+import { drawScene, scenes } from './cardScenes';
 
 // The preview on the page and the saved PNG are the same canvas, so a friend sees exactly what the learner saw.
 export const cardWidth = 1080;
@@ -67,21 +68,27 @@ export async function drawLevelCard(canvas: HTMLCanvasElement, card: CardContent
     ctx.beginPath(); ctx.roundRect(x, y, width, height, radius); ctx.fillStyle = color; ctx.fill();
   }
 
-  ctx.fillStyle = green; ctx.fillRect(0, 0, cardWidth, cardHeight);
-  // 学 means "to learn" in both Chinese and Japanese.
-  ctx.globalAlpha = 0.05;
-  text('学', 1130, 800, 860, cream, { align: 'right', font: hanzi });
-  ctx.globalAlpha = 1;
+  const scene = scenes[card.profile.background];
+  ctx.fillStyle = scene.base; ctx.fillRect(0, 0, cardWidth, cardHeight);
+  const classic = card.profile.background === 'classic';
+  // The other scenes end above the results, so the sun or the moon stands beside the nickname, not behind the level.
+  const sceneHeight = classic ? 700 : 500;
+  drawScene(ctx, card.profile.background, cardWidth, sceneHeight);
+  if (!classic) {
+    // Darker towards the text, so the nickname and the level stay readable on every scene.
+    ctx.globalAlpha = 0.5; ctx.fillStyle = scene.base; ctx.fillRect(0, 0, cardWidth, sceneHeight); ctx.globalAlpha = 1;
+  }
 
   panel(72, 64, 72, 72, 18, lime);
   text('中', 108, 118, 48, green, { align: 'center', font: hanzi });
   text('ZhPath', 164, 116, 44, cream);
-  text(card.heading, 1008, 114, 32, sage, { weight: 500, align: 'right', max: 480 });
+  const soft = classic ? sage : cream;
+  text(card.heading, 1008, 114, 32, soft, { weight: 500, align: 'right', max: 480 });
 
   // The ring around the avatar shows how close the next level is.
   const cx = 238, cy = 372, radius = 142;
   ctx.lineWidth = 16; ctx.lineCap = 'round';
-  ctx.strokeStyle = '#2F6A50'; ctx.beginPath(); ctx.arc(cx, cy, radius + 22, 0, Math.PI * 2); ctx.stroke();
+  ctx.strokeStyle = scene.line; ctx.beginPath(); ctx.arc(cx, cy, radius + 22, 0, Math.PI * 2); ctx.stroke();
   if (card.levelProgress > 0) {
     ctx.strokeStyle = lime; ctx.beginPath();
     ctx.arc(cx, cy, radius + 22, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, card.levelProgress)); ctx.stroke();
@@ -100,7 +107,7 @@ export async function drawLevelCard(canvas: HTMLCanvasElement, card: CardContent
 
   text(card.profile.nickname, 452, 318, 68, cream, { max: 556 });
   text(card.level, 452, 420, 84, lime, { max: 556 });
-  text(card.points, 452, 480, 36, sage, { weight: 500, max: 556 });
+  text(card.points, 452, 480, 36, soft, { weight: 500, max: 556 });
 
   const top = 612, bottom = 1130;
   panel(48, top, 984, bottom - top, 48, cream);

@@ -1,9 +1,8 @@
 import { useSimple } from "../app/appearance";
 import CourseText from "../components/CourseText";
-import ListenButton from "../components/study/ListenButton";
 import HskBadge from '../components/HskBadge';
 import { useEffect, useRef, useState } from "react"
-import { ArrowLeft, CheckCircle2 } from "lucide-react"
+import { ArrowLeft, CheckCircle2, Volume2 } from "lucide-react"
 import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/learning"
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
@@ -12,8 +11,13 @@ import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses, readingLang } from "../app/course"
 import Cognate from "../components/Cognate"
 import WordPicture from "../components/study/WordPicture"
+import ListenButton from "../components/study/ListenButton"
 import { useMemory } from "../content/memory"
+import { useRecordings } from "../content/voices"
 import LessonAudio from "../components/LessonAudio"
+import KanaGrid from "../components/KanaGrid"
+import KanaTableButton from "../components/KanaTableButton"
+import { isSyllable, kanaRows, playSyllable } from "../app/kanaTable"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
 import PronunciationCheck from "../components/PronunciationCheck"
@@ -36,6 +40,7 @@ export default function Lesson({
   const { t, language, explanationLanguage } = useLanguage()
   const [lesson, setLesson] = useState<LessonData | null>(null)
   const memories = useMemory(lesson?.language ?? "zh")
+  const recordingOf = useRecordings(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
   // "Simple screen": one word at a time, the same two buttons lead through words and blocks.
   const simple = useSimple()
@@ -124,6 +129,7 @@ export default function Lesson({
     }
   }
   const block = lesson?.blocks[index]
+  const signs = lesson?.language === "ja" && block?.kind === "reading" ? kanaRows(block.content.hanzi, block.content.pinyin) : null
   const words = block?.kind === "vocabulary" ? block.content.words : []
   const word = step.block === index ? Math.min(step.word, Math.max(0, words.length - 1)) : 0
   const moreWords = simple && word < words.length - 1
@@ -169,6 +175,7 @@ export default function Lesson({
           <h1 className="text-3xl font-bold text-dark-green">
             {lesson.title[language]}
           </h1>
+          {!simple && lesson.language === "ja" && lesson.quiz?.kind !== "module" && <KanaTableButton katakana={slug.startsWith("ja-katakana")} />}
           {!simple && index === 0 && !lesson.progress.completedAt && <LessonWarmup />}
           <div>
             <div className="flex justify-between text-sm mb-2">
@@ -237,7 +244,10 @@ export default function Lesson({
                     <HskBadge word={word.hanzi} /><p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p><CourseText text={word.translation[explanationLanguage]} /></p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground"><CourseText text={memories[word.hanzi].hint?.[explanationLanguage] ?? ""} /></p>}
-                    {simple ? <div className="mt-3"><ListenButton text={word.hanzi} language={lesson.language} /></div> : <><Cognate word={word} />
+                    {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
+                      className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 text-primary hover:border-primary"><Volume2 size={20} aria-hidden="true" />{t("Послушать")}</button>
+                      : <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>}
+                    {!simple && <><Cognate word={word} />
                     <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></>}</div>
                   </div>
                 ))}
@@ -249,7 +259,10 @@ export default function Lesson({
                   <CourseText text={block.content.text[explanationLanguage]} />
                 </p>
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
-                  <p
+                  {signs ? <>
+                    <p className="text-sm">{t("Каждый знак читается отдельно. Нажмите на него, чтобы услышать.")}</p>
+                    <KanaGrid rows={signs} />
+                  </> : <><p
                     lang={courses[lesson.language].lang}
                     className="text-3xl sc-text whitespace-pre-line leading-relaxed"
                   >
@@ -257,7 +270,7 @@ export default function Lesson({
                   </p>
                   <p lang={readingLang(lesson.language, block.content.pinyin)} className="text-primary whitespace-pre-line">
                     {block.content.pinyin}
-                  </p>
+                  </p></>}
                   <p className="whitespace-pre-line">
                     <CourseText text={block.content.translation[explanationLanguage]} />
                   </p>

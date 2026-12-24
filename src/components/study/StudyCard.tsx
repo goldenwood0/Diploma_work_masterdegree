@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSimple } from '../../app/appearance';
 import { readingLang } from '../../app/course';
 import { choicesFor, type Front } from '../../app/studySession';
-import { languageTag, speak } from '../../app/speech';
+import { languageTag, play, stopSound } from '../../app/speech';
 import type { Card, Rating } from '../../api/reviews';
 import type { Memory } from '../../content/memory';
 import { useLanguage } from '../../i18n/LanguageProvider';
@@ -12,6 +12,7 @@ import Cognate from '../Cognate';
 import HskBadge from '../HskBadge';
 import ListenButton from './ListenButton';
 import MemoryHint from './MemoryHint';
+import NativeVideos from './NativeVideos';
 import WordPicture from './WordPicture';
 import { ratingLabels } from './ratings';
 
@@ -32,7 +33,7 @@ function Writing({ text }: { text: string }) {
 }
 
 // Mount with a new key for every showing: the answer is closed again and the options are new.
-export default function StudyCard({ card, cards, front, memory, busy, onRate, onNote }: { card: Card; cards: Card[]; front: Front; memory?: Memory; busy: boolean; onRate: (rating: Rating) => void; onNote: (note: string) => void }) {
+export default function StudyCard({ card, cards, front, memory, recording, busy, onRate, onNote }: { card: Card; cards: Card[]; front: Front; memory?: Memory; recording?: string; busy: boolean; onRate: (rating: Rating) => void; onNote: (note: string) => void }) {
   const { t, explanationLanguage: lang } = useLanguage();
   const [revealed, setRevealed] = useState(false);
   const [clue, setClue] = useState(false);
@@ -45,7 +46,7 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
   const options = useMemo(() => front === 'choice' ? choicesFor(card, cards, lang) : [], []);
   const suggested: Rating | null = chosen === null ? null : chosen === card.id ? 'good' : 'again';
   // The previous rating was a tap, so the browser allows sound here.
-  useEffect(() => { if (front === 'audio') speak(hanzi, card.language); }, []);
+  useEffect(() => { if (front === 'audio') play(hanzi, card.language, recording); return stopSound; }, []);
   function reveal(option: string | null = null) { setChosen(option); setRevealed(true); }
   useEffect(() => { if (!revealed) return;
     answer.current?.focus({ preventScroll: true });
@@ -70,7 +71,7 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
   const interval = (rating: Rating) => { const days = card.next?.[rating]; return days === undefined ? '' : days ? `${days} ${t('дн.')}` : `10 ${t('мин.')}`; };
   return <article className="space-y-5 rounded-3xl border border-border bg-card p-5 text-center shadow-sm sm:p-8">
     {!revealed ? <div className="flex min-h-72 flex-col items-center justify-center gap-6">
-      {front === 'audio' ? <ListenButton text={hanzi} language={card.language} large /> : front === 'meaning' ? <><WordPicture memory={memory} /><p className="text-3xl"><CourseText text={translation[lang]} /></p></> : front === 'reading' ? <p lang={reading} className="text-4xl">{pinyin}</p> : word}
+      {front === 'audio' ? <ListenButton text={hanzi} language={card.language} recording={recording} large /> : front === 'meaning' ? <><WordPicture memory={memory} /><p className="text-3xl"><CourseText text={translation[lang]} /></p></> : front === 'reading' ? <p lang={reading} className="text-4xl">{pinyin}</p> : word}
       {clue && front !== 'meaning' && <WordPicture memory={memory} />}
       {options.length > 0 ? <><p className="text-muted-foreground">{t('Что значит это слово?')}</p><div className="grid w-full gap-3 sm:grid-cols-2">{options.map((option, index) => <button type="button" key={option.id} onClick={() => reveal(option.id)} className="min-h-14 rounded-xl border border-border px-4 py-3 text-left hover:bg-secondary"><span className="mr-2 text-muted-foreground" aria-hidden="true">{index + 1}</span><CourseText text={option.content.translation[lang]} /></button>)}</div></>
         : <><p className="text-muted-foreground">{t(front === 'meaning' ? 'Вспомните слово и как оно читается.' : 'Вспомните значение, затем откройте ответ.')}</p>
@@ -81,9 +82,10 @@ export default function StudyCard({ card, cards, front, memory, busy, onRate, on
     </div> : <div ref={answer} tabIndex={-1} className="study-answer space-y-5">
       {chosen !== null && <p role="status" className={`font-semibold ${chosen === card.id ? 'text-primary' : 'text-danger'}`}>{chosen === card.id ? `✓ ${t('Верно')}` : `✕ ${t('Вы выбрали')}: ${cards.find(option => option.id === chosen)?.content.translation[lang]}`}</p>}
       <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"><WordPicture memory={memory} size="medium" /><div className="flex flex-col items-center gap-2">{word}<p lang={reading} className="text-xl text-primary">{pinyin}</p><p className="text-xl"><CourseText text={translation[lang]} /></p>
-        <div className="flex flex-wrap items-center justify-center gap-3"><HskBadge word={hanzi} /><ListenButton text={hanzi} language={card.language} /></div></div></div>
+        <div className="flex flex-wrap items-center justify-center gap-3"><HskBadge word={hanzi} /><ListenButton text={hanzi} language={card.language} recording={recording} /></div></div></div>
       {!simple && <><Cognate word={card.content} />
       <MemoryHint card={card} memory={memory} onNote={onNote} />
+      <NativeVideos word={hanzi} reading={pinyin} meaning={translation[lang]} language={card.language} />
       <Writing text={hanzi} /></>}
       <div role="group" aria-label={t('Насколько хорошо вы знаете слово?')} className="study-ratings sticky -mx-2 space-y-2 rounded-2xl bg-card p-2">
         <p className="font-medium max-sm:text-sm">{t('Насколько хорошо вы знаете слово?')}</p>

@@ -1,17 +1,28 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { authAction, type Account } from '../api/auth';
+import type { CardProfile } from '../api/levelCard';
+import { blankProfile } from '../app/levelCard';
+import type { OwnCard } from '../app/useCardProfile';
 import ProfileForm from '../components/ProfileForm';
 import { useLanguage } from '../i18n/LanguageProvider';
 import AccessibilityLink from '../components/AccessibilityLink';
 import AppearancePicker from '../components/AppearancePicker';
 import CardFriends from '../components/CardFriends';
 import LevelCard from '../components/LevelCard';
+import ProfileEditor, { type EditorPart } from '../components/ProfileEditor';
+import ProfileHeader from '../components/ProfileHeader';
 import ProgressSection from '../components/ProgressSection';
 
-export default function Profile({ account, onSignedOut, onSaved }: { account: Account; onSignedOut: () => Promise<void>; onSaved: (account: Account) => void }) {
+export default function Profile({ account, card, onSignedOut, onSaved }: { account: Account; card: OwnCard; onSignedOut: () => Promise<void>; onSaved: (account: Account) => void }) {
   const { t } = useLanguage();
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [editing, setEditing] = useState<{ part: EditorPart; draft: CardProfile } | null>(null);
+  const profile = editing?.draft ?? card.value?.profile ?? blankProfile;
+  const top = useRef<HTMLDivElement>(null);
+  // The closed form leaves the page shorter: go back to the header, where the result is visible.
+  function close() { setEditing(null); top.current?.focus({ preventScroll: true }); top.current?.scrollIntoView(); }
+  const edit = (part: EditorPart) => setEditing({ part, draft: profile });
   async function logout(all: boolean) {
     setBusy(true); setError('');
     try { await authAction(all ? 'logout-all' : 'logout'); await onSignedOut(); }
@@ -19,12 +30,15 @@ export default function Profile({ account, onSignedOut, onSaved }: { account: Ac
     finally { setBusy(false); }
   }
   return <div className="max-w-3xl mx-auto space-y-8 pb-20">
-    <header className="bg-card border rounded-3xl p-6 flex gap-5 items-center">
-      <div className="size-16 rounded-full bg-accent text-accent-foreground flex items-center justify-center text-2xl shrink-0">{account.name.charAt(0)}</div>
-      <div className="min-w-0"><h1 className="text-2xl font-bold break-words">{account.name}</h1><p className="break-all text-muted-foreground">{account.email}</p><p className="text-sm text-primary mt-2">{t('Email подтверждён')}</p></div>
-    </header>
-    <LevelCard />
-    <CardFriends />
+    <div ref={top} tabIndex={-1} className="scroll-mt-24 outline-none">
+    <ProfileHeader account={account} profile={profile} hidden={card.value?.hidden ?? null} ready={!!card.value} onEdit={edit}>
+      {card.error && <div role="alert" className="space-y-2 border-t border-border p-5"><p>{t(card.error)}</p><button type="button" className="min-h-11 underline" onClick={card.reload}>{t('Повторить загрузку')}</button></div>}
+      {editing && <ProfileEditor draft={editing.draft} part={editing.part} savedPhoto={card.value?.profile?.photo ?? null}
+        onChange={draft => setEditing(value => value && { ...value, draft })} onSaved={own => { card.accept(own); close(); }} onCancel={close} />}
+    </ProfileHeader>
+    </div>
+    <LevelCard profile={profile} saved={!!card.value?.profile} onEdit={() => edit('avatar')} />
+    <CardFriends own={card.value?.profile ?? null} />
     <ProgressSection />
     <section aria-labelledby="settings-title" className="space-y-4">
       <h2 id="settings-title" className="text-2xl font-bold text-dark-green">{t('Настройки')}</h2>

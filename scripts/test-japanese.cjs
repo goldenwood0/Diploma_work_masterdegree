@@ -6,7 +6,7 @@ const vm = require('node:vm');
 const ts = require('typescript');
 function load(file, modules = {}) {
   const scope = { exports: {}, require: name => { const key = Object.keys(modules).find(k => name.endsWith(k)); if (key) return modules[key]; throw new Error(name); } };
-  vm.runInNewContext(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText, scope);
+  vm.runInNewContext(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText.replaceAll('import.meta.env.BASE_URL', '"/"'), scope);
   return scope.exports;
 }
 const { toKana } = load('src/app/kana.ts');
@@ -48,5 +48,18 @@ for (const [c, n] of [['あ', 3], ['お', 3], ['ぬ', 2], ['の', 1], ['め', 2]
 const { rules, groups } = JSON.parse(fs.readFileSync('src/content/rules/ja.json', 'utf8'));
 for (const rule of rules) { assert.ok(slugs.has(rule.lesson), `Rule ${rule.id} has no lesson`); assert.ok(groups.some(g => g.id === rule.group)); }
 assert.equal(new Set(rules.map(rule => rule.id)).size, rules.length);
+// Kana table: a recording for every syllable, romaji as the learner types it, and rows of signs in lessons split one by one.
+const { kanaTable, kanaRows, toKatakana } = load('src/app/kanaTable.ts', { 'kana.json': require('../src/content/kana.json'), './speech': {} });
+const cells = Object.values(kanaTable).flat(2).filter(Boolean);
+for (const [sign, romaji] of cells) assert.ok(fs.existsSync(`public/audio/ja/kana/${romaji}.mp3`), `No recording of ${sign}`);
+for (const [sign, romaji] of Object.values(kanaTable.basic).flat().filter(Boolean)) if (sign !== 'を') assert.equal(toKana(romaji).kana, sign);
+assert.equal(kanaTable.basic.flat().filter(Boolean).length, 46); assert.equal(toKatakana('きゃ'), 'キャ');
+const read = (hanzi, pinyin) => JSON.stringify(kanaRows(hanzi, pinyin));
+assert.equal(read('あいうえお', 'a i u e o'), JSON.stringify([[['あ', 'a'], ['い', 'i'], ['う', 'u'], ['え', 'e'], ['お', 'o']]]));
+for (const [word, reading] of [['おばさん', 'obasan'], ['アンナ', 'anna'], ['ケーキ', 'kēki']]) assert.equal(read(word, reading), 'null');
+let rows = 0;
+for (const { lessons } of files) for (const { slug, draft } of lessons) for (const { kind, content } of draft.blocks)
+  if (kind === 'reading' && /^[ぁ-ヿ\s]+$/.test(content.hanzi) && content.pinyin.trim().includes(' ')) { rows++; assert.ok(kanaRows(content.hanzi, content.pinyin), `${slug}: signs and readings differ`); }
+console.log(`${cells.length} syllables with sound, ${rows} kana blocks shown sign by sign.`);
 console.log(`${rules.length} rules, ${listening} listening tasks, ${audio.size} recordings.`);
 console.log(`Japanese: ${words} words, ${answers} typed answers, stroke data for ${characters.size} characters checked.`);

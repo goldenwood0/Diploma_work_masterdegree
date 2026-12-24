@@ -9,6 +9,7 @@ import StudyTimeTracker from '../components/StudyTimeTracker';
 import CharacterPractice from '../components/CharacterPractice';
 import StudySession from '../components/study/StudySession';
 import PictureCredits from '../components/study/PictureCredits';
+import VoiceCredits from '../components/study/VoiceCredits';
 import WordPicture from '../components/study/WordPicture';
 import { ratingLabels } from '../components/study/ratings';
 import { advance } from '../app/studySession';
@@ -93,7 +94,7 @@ export default function Reviews() {
       <StudySession data={data} answers={answers} busy={busy} date={date} onRate={rating => void rate(rating)} onNote={(id, note) => update(id, { note })} onReload={() => setReload(n => n + 1)} /></>}
     {data && tab === 'cards' && <><label className="block">{t('Поиск слова')}<input type="search" value={search} onChange={e => setSearch(e.target.value)} className="block w-full border border-border rounded-xl p-3 mt-2" /></label><label className="flex min-h-11 cursor-pointer items-center gap-2"><input type="checkbox" className="size-5 accent-primary" checked={favorites} onChange={e => setFavorites(e.target.checked)} />{t('Только избранное')}</label>
       {filtered.length === 0 && <p>{t('Слова не найдены.')}</p>}<div className="grid sm:grid-cols-2 gap-4">{filtered.map(c => <DictionaryCard key={c.id} card={c} memory={memories[c.content.hanzi]} onChange={value => update(value.id, { note: value.note, favorite: value.favorite })} />)}</div>
-      <details className="border border-border rounded-xl p-4"><summary className="cursor-pointer py-2.5">{t('Последние 30 повторений')}</summary><ul className="space-y-2 mt-4">{data.history.map(e => <li key={e.id}>{data.cards.find(c => c.id === e.cardId)?.content.hanzi} · {label(e.rating)} · {date(e.createdAt)} → {date(e.result.dueAt)}</li>)}</ul></details><PictureCredits />
+      <details className="border border-border rounded-xl p-4"><summary className="cursor-pointer py-2.5">{t('Последние 30 повторений')}</summary><ul className="space-y-2 mt-4">{data.history.map(e => <li key={e.id}>{data.cards.find(c => c.id === e.cardId)?.content.hanzi} · {label(e.rating)} · {date(e.createdAt)} → {date(e.result.dueAt)}</li>)}</ul></details><PictureCredits /><VoiceCredits />
     </>}
     {data && data.cards.length > 0 && !error && <StudyTimeTracker source="reviews" />}
   </section>;

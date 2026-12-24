@@ -60,6 +60,11 @@ export class OpenAiTutorProvider implements TutorProvider {
     return { text, ...(parsed.usage ? { usage: { inputTokens: parsed.usage.input_tokens, outputTokens: parsed.usage.output_tokens } } : {}) };
   }
 }
+// One spending limit for everything Claude does on the site: tutor answers and photo checks.
+export function claudeBudget(reserveCents: number, db?: Database) {
+  if (!isHosted()) return new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget-claude.json', import.meta.url))), { model: CLAUDE_MODEL, reserveCents });
+  return db && new DatabaseTutorBudget(db, { id: 'claude', reserveCents, limitCents: getConfig().ZHPATH_TUTOR_BUDGET_CENTS });
+}
 export function createTutorProvider(db?: Database): TutorProvider {
   // Fail closed until server-side activation is explicitly configured. Never VITE_*.
   if (process.env.ZHPATH_TUTOR_ENABLED !== 'true') return unconfiguredProvider;
@@ -70,11 +75,8 @@ export function createTutorProvider(db?: Database): TutorProvider {
   }
   if (choice === 'claude') {
     if (!process.env.ANTHROPIC_API_KEY) return unconfiguredProvider;
-    if (isHosted()) {
-      if (!db) return unconfiguredProvider;
-      return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new DatabaseTutorBudget(db, { id: 'claude', reserveCents: CLAUDE_RESERVE_CENTS, limitCents: getConfig().ZHPATH_TUTOR_BUDGET_CENTS }));
-    }
-    return new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget-claude.json', import.meta.url))), { model: CLAUDE_MODEL, reserveCents: CLAUDE_RESERVE_CENTS }));
+    const budget = claudeBudget(CLAUDE_RESERVE_CENTS, db);
+    return budget ? new ClaudeTutorProvider(process.env.ANTHROPIC_API_KEY, budget) : unconfiguredProvider;
   }
   if (choice !== 'openai' || !process.env.OPENAI_API_KEY) return unconfiguredProvider;
   return new OpenAiTutorProvider(process.env.OPENAI_API_KEY, new TutorBudget(resolve(fileURLToPath(new URL('../logs/tutor-budget.json', import.meta.url)))));
