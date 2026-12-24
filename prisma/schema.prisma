@@ -47,7 +47,23 @@ model LevelCard {
   nickname  String
   avatar    String
   photo     String?
+  // Set only while the owner keeps the card link on; anyone with the link sees the card.
+  shareToken String? @unique
   updatedAt DateTime @updatedAt
+  friendsFirst  CardFriendship[] @relation("FriendFirst")
+  friendsSecond CardFriendship[] @relation("FriendSecond")
+}
+
+// Two learners who agreed to see each other's level cards; firstId < secondId, so a pair is stored once.
+model CardFriendship {
+  id        String @id @default(uuid())
+  firstId   String
+  first     LevelCard @relation("FriendFirst", fields: [firstId], references: [userId], onDelete: Cascade)
+  secondId  String
+  second    LevelCard @relation("FriendSecond", fields: [secondId], references: [userId], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  @@unique([firstId, secondId])
+  @@index([secondId])
 }
 
 model ReminderDelivery {

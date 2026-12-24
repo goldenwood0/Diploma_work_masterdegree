@@ -1,17 +1,16 @@
 import { Download, ImagePlus, Pencil, Share2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
 import { ApiError } from '../api/client';
-import { avatars, getLevelCard, saveLevelCard, type CardProfile, type LevelCardData } from '../api/levelCard';
-import { getStats, type LearningStats } from '../api/stats';
-import { levelLabel } from '../app/course';
-import { avatarStyle, cardFile, cardHeight, cardWidth, drawLevelCard, preparePhoto, type CardContent } from '../app/levelCardImage';
+import { avatars, getLevelCard, saveLevelCard, type CardProfile } from '../api/levelCard';
+import { blankProfile, cardContent } from '../app/levelCard';
+import { avatarStyle, cardFile, preparePhoto } from '../app/levelCardImage';
+import CardLink from './CardLink';
+import LevelCardCanvas from './LevelCardCanvas';
 import { useLanguage } from '../i18n/LanguageProvider';
-
-const blank: CardProfile = { nickname: '', avatar: 'panda', photo: null };
 
 export default function LevelCard() {
   const { t, language } = useLanguage();
-  const [data, setData] = useState<{ card: LevelCardData; stats: LearningStats } | null>(null);
+  const [data, setData] = useState<Awaited<ReturnType<typeof getLevelCard>> | null>(null);
   const [draft, setDraft] = useState<CardProfile | null>(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -21,50 +20,17 @@ export default function LevelCard() {
   useEffect(() => {
     const controller = new AbortController();
     setError('');
-    Promise.all([getLevelCard(controller.signal), getStats(controller.signal)])
-      .then(([card, stats]) => {
+    getLevelCard(controller.signal)
+      .then(card => {
         if (controller.signal.aborted) return;
-        setData({ card, stats });
-        if (!card.profile) setDraft(blank);
+        setData(card);
+        if (!card.profile) setDraft(blankProfile);
       })
       .catch(err => { if (!controller.signal.aborted) setError(err instanceof ApiError ? err.message : 'Не удалось загрузить учебные данные.'); });
     return () => controller.abort();
   }, [attempt]);
 
-  const content = useMemo<CardContent | null>(() => {
-    if (!data) return null;
-    const { card, stats } = data;
-    const profile = draft ?? card.profile ?? blank;
-    const started = card.courses.filter(course => course.knownWords > 0 || course.completedLessons > 0);
-    const courses = (started.length ? started : card.courses.slice(0, 1)).slice(0, 3);
-    return {
-      profile: { ...profile, nickname: profile.nickname.trim() || t('Ваш ник') },
-      heading: t('Карточка уровня'),
-      level: `${t('Уровень')} ${stats.points.level}`,
-      levelProgress: stats.points.levelXp / stats.points.nextLevelXp,
-      points: `${t('Очки')}: ${stats.points.xp}`,
-      wordsLabel: t('слов знаю'),
-      courses: courses.map(course => ({
-        name: course.title[language].split(' · ')[0],
-        level: course.courseLevel === null ? '' : t(levelLabel(course.language, course.courseLevel)),
-        words: course.knownWords, total: course.totalWords,
-        totalLabel: `${t('Слов в курсе')}: ${course.totalWords}`,
-      })),
-      footer: [
-        { label: t('Дней подряд'), value: String(stats.streak) },
-        { label: t('Пройдено уроков'), value: String(card.courses.reduce((sum, course) => sum + course.completedLessons, 0)) },
-      ],
-      // Digits read the same in all three languages; some browsers have no Kazakh month names.
-      date: new Intl.DateTimeFormat('ru', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: stats.timezone }).format(new Date(stats.serverNow)),
-    };
-  }, [data, draft, language, t]);
-
-  useEffect(() => {
-    if (!content || !canvas.current) return;
-    let current = true;
-    void drawLevelCard(canvas.current, content, () => current);
-    return () => { current = false; };
-  }, [content]);
+  const content = useMemo(() => data && cardContent(data, draft ?? data.profile ?? blankProfile, t, language), [data, draft, language, t]);
 
   async function pickPhoto(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
@@ -80,7 +46,7 @@ export default function LevelCard() {
     setBusy(true); setError('');
     try {
       const profile = await saveLevelCard({ ...draft, nickname: draft.nickname.trim() });
-      setData(value => value && { ...value, card: { ...value.card, profile } });
+      setData(value => value && { ...value, profile });
       setDraft(null);
     } catch (err) { setError(err instanceof ApiError ? err.message : 'Не удалось сохранить карточку.'); }
     finally { setBusy(false); }
@@ -114,8 +80,7 @@ export default function LevelCard() {
     {!data && !error && <p role="status">{t('Загрузка…')}</p>}
     {!data && error && <div role="alert" className="space-y-2"><p>{t(error)}</p><button type="button" className="min-h-11 underline" onClick={() => setAttempt(n => n + 1)}>{t('Повторить загрузку')}</button></div>}
     {data && content && <div className="grid items-start gap-6 rounded-3xl border border-border bg-card p-5 tablet:grid-cols-2 tablet:p-6">
-      <canvas ref={canvas} width={cardWidth} height={cardHeight} role="img" className="w-full rounded-2xl"
-        aria-label={[content.profile.nickname, content.level, content.points, ...content.courses.map(c => `${c.name}, ${c.level}, ${content.wordsLabel}: ${c.words}`), ...content.footer.map(f => `${f.label}: ${f.value}`)].join('. ')} />
+      <LevelCardCanvas ref={canvas} content={content} />
       <div className="min-w-0 space-y-4">
         {error && <p role="alert" className="rounded-xl bg-danger-soft p-3 text-danger">{t(error)}</p>}
         {draft ? <form onSubmit={event => void save(event)} className="space-y-5">
@@ -142,16 +107,17 @@ export default function LevelCard() {
           </label>
           <div className="flex flex-wrap gap-3">
             <button disabled={busy} className={primary}>{t(busy ? 'Сохранение…' : 'Сохранить карточку')}</button>
-            {data.card.profile && <button type="button" disabled={busy} className={secondary} onClick={() => { setDraft(null); setError(''); }}>{t('Отмена')}</button>}
+            {data.profile && <button type="button" disabled={busy} className={secondary} onClick={() => { setDraft(null); setError(''); }}>{t('Отмена')}</button>}
           </div>
         </form> : <>
           <p>{t('Отправьте карточку другу и сравните, кто знает больше слов.')}</p>
           <div className="flex flex-wrap gap-3">
             {canShare && <button type="button" className={primary} onClick={() => void share()}><Share2 size={20} aria-hidden="true" />{t('Поделиться')}</button>}
             <button type="button" className={canShare ? secondary : primary} onClick={() => void download()}><Download size={20} aria-hidden="true" />{t('Скачать картинку')}</button>
-            <button type="button" className={secondary} onClick={() => setDraft(data.card.profile ?? blank)}><Pencil size={20} aria-hidden="true" />{t('Изменить')}</button>
+            <button type="button" className={secondary} onClick={() => setDraft(data.profile ?? blankProfile)}><Pencil size={20} aria-hidden="true" />{t('Изменить')}</button>
           </div>
           <p className="text-sm text-muted-foreground">{t('Слово считается выученным, если вы отметили его как известное, прошли по нему тест или повторение отложено на 4 дня и больше.')}</p>
+          <CardLink token={data.shareToken} onChange={shareToken => setData(value => value && { ...value, shareToken })} />
         </>}
       </div>
     </div>}
