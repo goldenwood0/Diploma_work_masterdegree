@@ -135,7 +135,7 @@ export default function Dashboard({
               <div role="progressbar" aria-label={t("До следующего уровня")} aria-valuemin={0} aria-valuemax={data.stats.points.nextLevelXp} aria-valuenow={data.stats.points.levelXp} className="h-2 rounded-full bg-secondary">
                 <div className="h-2 rounded-full bg-accent" style={{ width: `${Math.round(data.stats.points.levelXp / data.stats.points.nextLevelXp * 100)}%` }} />
               </div>
-              <p className="text-sm text-muted-foreground">{t("Очки: 10 за верный ответ в лучшей попытке теста, 20 за зачёт, 1 за повторение карточки.")}</p>
+              <p className="text-sm text-muted-foreground">{t("Очки: 10 за верный ответ в лучшей попытке теста, 20 за зачёт, 1 за карточку, которую вы вспомнили.")}</p>
             </div>}
           </section>
           </div>

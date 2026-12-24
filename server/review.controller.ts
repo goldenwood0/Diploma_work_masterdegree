@@ -7,7 +7,7 @@ import { Database } from './database.js';
 import { SessionGuard, type AuthRequest } from './security.js';
 import { parse } from './validation.js';
 import { digest } from './passwords.js';
-import { collectWords, ratingSchema, schedule, publishedWords, isKnown, wordSchema } from './review.service.js';
+import { collectWords, canRate, nextIntervals, ratingSchema, schedule, publishedWords, isKnown, wordSchema } from './review.service.js';
 
 @Controller('reviews')
 @UseGuards(SessionGuard)
@@ -103,7 +103,7 @@ export class ReviewController {
   async list(@Req() req: AuthRequest) {
     const state = await this.queueState(req);
     const history = await this.db.reviewEvent.findMany({ where: { userId: req.session!.user.id }, orderBy: { createdAt: "desc" }, take: 30, select: { id: true, cardId: true, rating: true, createdAt: true, result: true } });
-    return { ...state, history };
+    return { ...state, cards: state.cards.map(card => ({ ...card, next: nextIntervals(card.interval) })), history };
   }
   @Get("summary")
   async summary(@Req() req: AuthRequest) {
@@ -150,7 +150,7 @@ export class ReviewController {
         if (!card) throw new NotFoundException('Карточка недоступна.');
         if (isKnown(card.content)) throw new ConflictException('Очередь изменилась. Обновите карточки.');
         const now = new Date();
-        if (card.version !== input.version || card.dueAt > now) throw new ConflictException('Очередь изменилась. Обновите карточки.');
+        if (card.version !== input.version || !canRate(card, now)) throw new ConflictException('Очередь изменилась. Обновите карточки.');
         if (!card.version) {
           const timezone = req.session!.user.settings?.timezone ?? 'UTC';
           const day = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: timezone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
@@ -159,7 +159,7 @@ export class ReviewController {
         }
         const next = schedule(card.interval, card.repetitions, input.rating, now);
         const updated = await db.reviewCard.update({ where: { id }, data: { ...next, version: { increment: 1 } } });
-        const result = { dueAt: updated.dueAt.toISOString(), interval: updated.interval, version: updated.version };
+        const result = { dueAt: updated.dueAt.toISOString(), interval: updated.interval, version: updated.version, repetitions: updated.repetitions, next: nextIntervals(updated.interval) };
         await db.reviewEvent.create({ data: { userId, cardId: id, requestId: input.requestId, requestHash: hash, rating: input.rating, result } });
         return result;
       }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });

@@ -26,6 +26,9 @@ const page = load('src/pages/Dictionary.tsx', {
   '../i18n/LanguageProvider': language,
   '../api/vocabulary': { normalizeSearch, loadVocabulary: async () => [{ ...word }], markKnowledge: async (_, known) => { writes++; word.known = known; word.inReviews = true; } },
   '../components/HskBadge': hsk,
+  '../components/study/WordPicture': { __esModule: true, default: () => null },
+  '../components/study/PictureCredits': { __esModule: true, default: () => null },
+  '../content/memory': { useMemory: () => ({}) },
   '../components/CharacterPractice': { __esModule: true, default: () => React.createElement('div', { 'data-writing': true }) },
 }).default;
 (async () => {

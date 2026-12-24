@@ -27,7 +27,8 @@
     "test:stroke-matching": "node scripts/test-stroke-matching.cjs",
     "test:csv": "node scripts/test-vocabulary-csv.cjs",
     "test:i18n": "node scripts/check-i18n.cjs",
-    "test:pinyin": "node scripts/test-pinyin-helper.cjs"
+    "test:pinyin": "node scripts/test-pinyin-helper.cjs",
+    "test:study": "node scripts/test-study-session.cjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

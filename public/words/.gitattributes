@@ -1,0 +1,2 @@
+# Small web pictures (2 MB in total) stay in plain git: a checkout or ZIP without LFS must still show them.
+*.webp -filter -diff -merge -text

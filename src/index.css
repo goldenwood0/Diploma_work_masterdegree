@@ -135,3 +135,12 @@ html {
     env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
 }
 
+
+/* Card ratings stay above the phone bottom navigation. */
+.study-ratings {
+  bottom: var(--mobile-nav-height, 0px);
+}
+/* The opened answer takes focus only so that screen readers read it. */
+.study-answer:focus-visible {
+  outline: none;
+}
