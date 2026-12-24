@@ -3,6 +3,7 @@ import { authAction, type Account } from '../api/auth';
 import ProfileForm from '../components/ProfileForm';
 import { useLanguage } from '../i18n/LanguageProvider';
 import AppearancePicker from '../components/AppearancePicker';
+import LevelCard from '../components/LevelCard';
 import ProgressSection from '../components/ProgressSection';
 
 export default function Profile({ account, onSignedOut, onSaved }: { account: Account; onSignedOut: () => Promise<void>; onSaved: (account: Account) => void }) {
@@ -20,6 +21,7 @@ export default function Profile({ account, onSignedOut, onSaved }: { account: Ac
       <div className="size-16 rounded-full bg-accent text-accent-foreground flex items-center justify-center text-2xl shrink-0">{account.name.charAt(0)}</div>
       <div className="min-w-0"><h1 className="text-2xl font-bold break-words">{account.name}</h1><p className="break-all text-muted-foreground">{account.email}</p><p className="text-sm text-primary mt-2">{t('Email подтверждён')}</p></div>
     </header>
+    <LevelCard />
     <ProgressSection />
     <section aria-labelledby="settings-title" className="space-y-4">
       <h2 id="settings-title" className="text-2xl font-bold text-dark-green">{t('Настройки')}</h2>
