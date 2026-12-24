@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { authAction, type Account } from '../api/auth';
 import ProfileForm from '../components/ProfileForm';
 import { useLanguage } from '../i18n/LanguageProvider';
-import ThemeSelect from '../components/ThemeSelect';
+import AppearancePicker from '../components/AppearancePicker';
 import LevelCard from '../components/LevelCard';
 import ProgressSection from '../components/ProgressSection';
 
@@ -18,14 +18,17 @@ export default function Profile({ account, onSignedOut, onSaved }: { account: Ac
   }
   return <div className="max-w-3xl mx-auto space-y-8 pb-20">
     <header className="bg-card border rounded-3xl p-6 flex gap-5 items-center">
-      <div className="size-16 rounded-full bg-coral text-white flex items-center justify-center text-2xl shrink-0">{account.name.charAt(0)}</div>
+      <div className="size-16 rounded-full bg-accent text-accent-foreground flex items-center justify-center text-2xl shrink-0">{account.name.charAt(0)}</div>
       <div className="min-w-0"><h1 className="text-2xl font-bold break-words">{account.name}</h1><p className="break-all text-muted-foreground">{account.email}</p><p className="text-sm text-primary mt-2">{t('Email подтверждён')}</p></div>
     </header>
     <LevelCard />
     <ProgressSection />
     <section aria-labelledby="settings-title" className="space-y-4">
       <h2 id="settings-title" className="text-2xl font-bold text-dark-green">{t('Настройки')}</h2>
-      <ThemeSelect />
+      <section aria-labelledby="appearance-title" className="rounded-3xl border border-border bg-card p-6 space-y-5">
+        <h3 id="appearance-title" className="text-xl font-bold">{t('Оформление')}</h3>
+        <AppearancePicker />
+      </section>
       <ProfileForm account={account} onSaved={onSaved} />
     </section>
     <section className="bg-card rounded-3xl border p-6 space-y-4">
