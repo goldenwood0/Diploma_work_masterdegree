@@ -39,11 +39,11 @@ export default function StrokeOrder({ character }: { character: string }) {
     <svg viewBox="0 0 1024 1024" className="w-full max-w-80 mx-auto bg-white rounded-xl border border-border" role="img" aria-label={`${t("Черта")}: ${step} / ${data.strokes.length}`}>
       <path d="M512 0V1024M0 512H1024" stroke="#d1d5db" strokeDasharray="16 16"/>
       <g transform="scale(1,-1) translate(0,-900)">
-        {data.strokes.map((path, index) => <path key={index} d={path} fill={index === step - 1 ? "#b34121" : index < step ? "#164934" : "#e5e7eb"}/>)}
+        {data.strokes.map((path, index) => <path key={index} d={path} fill={index === step - 1 ? "#b34121" : index < step ? "var(--color-ink)" : "#e5e7eb"}/>)}
         {median && <>
           <polyline points={median.map((point) => point.join(",")).join(" ")} fill="none" stroke="white" strokeWidth="7" strokeDasharray="12 9"/>
-          <circle cx={median[0][0]} cy={median[0][1]} r="16" fill="white" stroke="#164934" strokeWidth="6"/>
-          <rect x={median[median.length - 1][0] - 12} y={median[median.length - 1][1] - 12} width="24" height="24" fill="white" stroke="#164934" strokeWidth="6"/>
+          <circle cx={median[0][0]} cy={median[0][1]} r="16" fill="white" stroke="var(--color-ink)" strokeWidth="6"/>
+          <rect x={median[median.length - 1][0] - 12} y={median[median.length - 1][1] - 12} width="24" height="24" fill="white" stroke="var(--color-ink)" strokeWidth="6"/>
         </>}
       </g>
     </svg>

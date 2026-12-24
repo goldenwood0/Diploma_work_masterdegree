@@ -105,7 +105,7 @@ export default function CharacterPractice({ text }: { text: string }) {
         viewBox="0 0 300 300"
         role="img"
         aria-label={`${t("Поле для письма")}: ${characters[selected]}`}
-        className="w-full max-w-80 aspect-square touch-none select-none rounded-xl border border-border bg-white text-[#164934] mx-auto"
+        className="w-full max-w-80 aspect-square touch-none select-none rounded-xl border border-border bg-white text-ink mx-auto"
         onPointerDown={(event) => {
           if (
             pointer.current !== null ||

@@ -1,6 +1,7 @@
 import { ChevronDown, Search, Sparkles } from 'lucide-react';
 import { forwardRef, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLanguage } from '../i18n/LanguageProvider';
+import AppearanceMenu from './AppearanceMenu';
 import type { Screen } from '../app/routes';
 
 type Page = 'dashboard' | 'catalog' | 'reviews' | 'dictionary';
@@ -66,13 +67,14 @@ const AppHeader = forwardRef<HTMLElement, {
           </label>
         </form>
 
-        <div className="ml-auto flex shrink-0 items-center gap-2 tablet:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-1 tablet:ml-0 tablet:gap-2">
           <button type="button" aria-label={t('Поиск уроков')} onClick={() => { window.location.hash = '/courses?focus=search'; }}
             className="flex size-11 items-center justify-center rounded-full text-foreground hover:bg-secondary tablet:hidden">
             <Search size={24} aria-hidden="true" />
           </button>
+          <AppearanceMenu />
           <button type="button" aria-label={t('Открыть ИИ-помощника')} title={t('Открыть ИИ-помощника')} aria-haspopup="dialog" aria-expanded={aiOpen} onClick={onOpenAi}
-            className="flex size-11 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors hover:bg-secondary">
+            className="flex size-11 items-center justify-center rounded-full bg-accent text-accent-foreground transition-colors hover:bg-accent/85">
             <Sparkles size={22} aria-hidden="true" />
           </button>
           <button type="button" aria-label={t('Профиль')} title={t('Профиль')} aria-current={current === 'profile' ? 'page' : undefined} onClick={() => onNavigate('profile')}

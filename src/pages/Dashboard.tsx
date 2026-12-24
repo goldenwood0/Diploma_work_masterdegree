@@ -67,10 +67,10 @@ export default function Dashboard({
           {/* ПР5 home: dark "continue" card with the daily goal beside it on desktop. */}
           <div className="grid gap-4 desktop:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] desktop:gap-6">
           <section
-            className="bg-primary text-primary-foreground rounded-2xl p-5 tablet:p-8 space-y-4"
+            className="hero-pattern bg-primary text-primary-foreground rounded-2xl p-5 tablet:p-8 space-y-4"
             aria-labelledby="next-action-title"
           >
-            <h2 id="next-action-title" className="text-sm font-bold uppercase tracking-wide text-accent">
+            <h2 id="next-action-title" className="text-sm font-bold uppercase tracking-wide text-primary-accent">
               {t("Следующее учебное действие")}
             </h2>
             <p className="text-2xl tablet:text-3xl font-bold leading-snug">{actionText[action.kind]}</p>
@@ -104,7 +104,7 @@ export default function Dashboard({
                     ? onNavigate("lesson", action.lesson.slug)
                     : onNavigate("catalog")
               }
-              className="inline-flex w-full tablet:w-auto min-h-14 items-center justify-center gap-3 rounded-xl bg-card text-dark-green px-6 py-3 text-lg font-bold hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent transition-colors"
+              className="inline-flex w-full tablet:w-auto min-h-14 items-center justify-center gap-3 rounded-xl bg-card text-dark-green px-6 py-3 text-lg font-bold hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-accent transition-colors"
             >
               {t(
                 action.kind === "reviews"

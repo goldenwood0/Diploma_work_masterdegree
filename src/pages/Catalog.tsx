@@ -178,8 +178,8 @@ export default function Catalog({
 
           <div className="min-w-0 space-y-6">
             {next && (
-              <div className="space-y-3 rounded-2xl bg-primary p-5 text-primary-foreground tablet:hidden">
-                <p className="text-sm font-bold uppercase tracking-wide text-accent">{t("Продолжить обучение")}</p>
+              <div className="space-y-3 hero-pattern rounded-2xl bg-primary p-5 text-primary-foreground tablet:hidden">
+                <p className="text-sm font-bold uppercase tracking-wide text-primary-accent">{t("Продолжить обучение")}</p>
                 <p className="text-2xl font-bold">{next.title[language]}</p>
                 <p>HSK {all.find((item) => item.lesson === next)?.level.number} · {next.minutes} {t("мин")} · {next.progress.nextBlock}/{next.blockCount} {t("блоков")}</p>
                 <div className="flex items-center justify-between gap-3 text-sm">
@@ -283,7 +283,7 @@ function Segments({ done, total, light = false }: { done: number; total: number;
   return (
     <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1.5">
       {Array.from({ length: total }, (_, i) => (
-        <span key={i} className={`h-2 min-w-2 flex-1 rounded-full ${i < done ? (light ? "bg-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
+        <span key={i} className={`h-2 min-w-2 flex-1 rounded-full ${i < done ? (light ? "bg-primary-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
       ))}
     </span>
   )
@@ -418,7 +418,7 @@ function FilterSheet({ count, onClose, onReset, searchRef, children }: {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
   return (
-    <div className="fixed inset-0 z-50 flex justify-end bg-dark-green/40 desktop:hidden" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex justify-end bg-black/40 desktop:hidden" onClick={onClose}>
       <div role="dialog" aria-modal="true" aria-labelledby="filters-title" onClick={(event) => event.stopPropagation()}
         className="flex h-full w-full flex-col bg-card tablet:max-w-md">
         <div className="flex items-center justify-between border-b border-border px-4 py-3 tablet:px-6">

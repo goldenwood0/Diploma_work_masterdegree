@@ -63,14 +63,14 @@ export default function GuidedWriting({ character }: { character: string }) {
       onLostPointerCapture={cancel}>
       <path d="M150 0V300M0 150H300" stroke="#d1d5db" strokeDasharray="5 5"/>
       <g transform="scale(.29296875,-.29296875) translate(0,-900)">
-        {data.strokes.map((path,index)=><path key={index} d={path} fill={index<step ? "#164934" : hint && index===step ? "#f0c6b5" : "#f3f4f6"}/>)}
+        {data.strokes.map((path,index)=><path key={index} d={path} fill={index<step ? "var(--color-ink)" : hint && index===step ? "#f0c6b5" : "#f3f4f6"}/>)}
       </g>
       {hint && !complete && <>
         <polyline points={expected.map(p=>`${p.x},${p.y}`).join(" ")} fill="none" stroke="#b34121" strokeWidth="2" strokeDasharray="4 3"/>
-        <circle cx={expected[0].x} cy={expected[0].y} r="4" fill="white" stroke="#164934"/>
-        <rect x={expected[expected.length-1].x-3} y={expected[expected.length-1].y-3} width="6" height="6" fill="white" stroke="#164934"/>
+        <circle cx={expected[0].x} cy={expected[0].y} r="4" fill="white" stroke="var(--color-ink)"/>
+        <rect x={expected[expected.length-1].x-3} y={expected[expected.length-1].y-3} width="6" height="6" fill="white" stroke="var(--color-ink)"/>
       </>}
-      <polyline points={drawing.map(p=>`${p.x},${p.y}`).join(" ")} fill="none" stroke="#164934" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/>
+      <polyline points={drawing.map(p=>`${p.x},${p.y}`).join(" ")} fill="none" stroke="var(--color-ink)" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>
     <p>{t("Принято черт")}: {step} / {data.strokes.length}</p>
     <p role="status">{t(complete ? "Все черты пройдены. Сравните результат с образцом." : feedback)}</p>

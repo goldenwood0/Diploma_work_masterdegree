@@ -27,6 +27,7 @@
     "test:stroke-matching": "node scripts/test-stroke-matching.cjs",
     "test:csv": "node scripts/test-vocabulary-csv.cjs",
     "test:i18n": "node scripts/check-i18n.cjs",
+    "test:theme": "node scripts/test-theme.cjs",
     "test:pinyin": "node scripts/test-pinyin-helper.cjs"
   },
   "dependencies": {
