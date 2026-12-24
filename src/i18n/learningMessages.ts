@@ -1,5 +1,18 @@
 export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   // Second course language (Japanese).
+  "Выберите знак и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.": { en: "Choose a character and write it with a mouse, finger or stylus. Hide the model to write from memory.", kk: "Таңбаны таңдап, тінтуірмен, саусақпен немесе стилуспен жазыңыз. Жатқа жазу үшін үлгіні жасырыңыз." },
+  "Знак для практики": { en: "Character to practise", kk: "Жаттығуға арналған таңба" },
+  "Можно также написать знак на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.": { en: "You can also write the character on paper and compare it with the model. The drawing and the mark are not kept after you leave this block.", kk: "Таңбаны қағазға жазып, үлгімен салыстыруға да болады. Блоктан шыққанда сурет пен белгі сақталмайды." },
+  "Нет японской клавиатуры? Наберите латиницей": { en: "No Japanese keyboard? Type in Latin letters", kk: "Жапон пернетақтасы жоқ па? Латын әріптерімен теріңіз" },
+  "Азбука": { en: "Script", kk: "Әліпби" },
+  "Хирагана": { en: "Hiragana", kk: "Хирагана" },
+  "Катакана": { en: "Katakana", kk: "Катакана" },
+  "Чтение латиницей": { en: "Reading in Latin letters", kk: "Латынша оқылуы" },
+  "Добавить в ответ": { en: "Add to the answer", kk: "Жауапқа қосу" },
+  "Стереть последний знак": { en: "Delete last character", kk: "Соңғы таңбаны өшіру" },
+  "Долгое «о» набирайте как ou, удвоение — двумя согласными (kitte), долготу в катакане — чертой (ke-ki). Можно также включить японскую раскладку на компьютере или телефоне.": { en: "Type long “o” as ou, double consonants twice (kitte) and long vowels in katakana with a dash (ke-ki). You can also turn on a Japanese layout on your computer or phone.", kk: "Созылыңқы «о» дыбысын ou деп, қосарлануды екі дауыссызбен (kitte), катаканадағы созылыңқылықты сызықшамен (ke-ki) теріңіз. Компьютерде немесе телефонда жапон пернетақтасын да қосуға болады." },
+  "Ложный друг. По-китайски": { en: "False friend. In Chinese", kk: "Жалған дос. Қытайша" },
+  "В китайском": { en: "In Chinese", kk: "Қытай тілінде" },
   "Кана": { en: "Kana", kk: "Кана" },
   "Китайский": { en: "Chinese", kk: "Қытай тілі" },
   "Японский": { en: "Japanese", kk: "Жапон тілі" },

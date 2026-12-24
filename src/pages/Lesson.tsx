@@ -6,6 +6,7 @@ import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
 import { CourseProvider, courses } from "../app/course"
+import Cognate from "../components/Cognate"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
 import CharacterPractice from "../components/CharacterPractice"
@@ -205,6 +206,7 @@ export default function Lesson({
                     </p>
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
+                    <Cognate word={word} />
                   </div>
                 ))}
               </div>

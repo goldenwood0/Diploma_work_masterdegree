@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { loadVocabulary, markKnowledge, normalizeSearch, type VocabularyWord } from '../api/vocabulary';
 import { useLanguage } from '../i18n/LanguageProvider';
 import { useCourse } from '../app/course';
+import Cognate from '../components/Cognate';
 import CharacterPractice from '../components/CharacterPractice';
 import HskBadge, { hskLevel } from '../components/HskBadge';
 function Entry({ word, onChange }: { word: VocabularyWord; onChange: (word: VocabularyWord) => void }) {
@@ -19,7 +20,7 @@ function Entry({ word, onChange }: { word: VocabularyWord; onChange: (word: Voca
   }
   return <article className={`min-w-0 rounded-2xl border p-5 space-y-3 ${word.known ? 'border-primary bg-secondary' : 'border-border bg-card'}`}>
     <div className="flex flex-wrap items-center justify-between gap-2"><HskBadge word={word.content.hanzi} />{word.known && <span className="font-semibold text-primary">✓ {t('Уже знаю')}</span>}</div>
-    <h2 lang={course.lang} className="text-3xl">{word.content.hanzi}</h2><p className="text-primary">{word.content.pinyin}</p><p>{word.content.translation[explanationLanguage]}</p>
+    <h2 lang={course.lang} className="text-3xl">{word.content.hanzi}</h2><p className="text-primary">{word.content.pinyin}</p><p>{word.content.translation[explanationLanguage]}</p><Cognate word={word.content} />
     <button aria-pressed={word.known} disabled={busy} onClick={() => void change()} className="min-h-11 rounded-xl border border-primary px-4 py-2 text-primary disabled:opacity-50">{t(word.known ? 'Вернуть в изучение' : 'Уже знаю')}</button>
     {!word.inReviews && <button disabled={busy} onClick={() => void change(false)} className="ml-2 min-h-11 rounded-xl bg-primary px-4 py-2 text-primary-foreground disabled:opacity-50">{t('Добавить в повторение')}</button>}
     {word.inReviews && !word.known && <p className="text-sm text-muted-foreground">{t('В личном повторении')}</p>}

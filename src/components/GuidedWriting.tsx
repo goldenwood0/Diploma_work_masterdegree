@@ -19,10 +19,10 @@ export default function GuidedWriting({ character }: { character: string }) {
   const svg = useRef<SVGSVGElement>(null)
   useEffect(() => {
     const controller = new AbortController()
-    getStrokes(character, controller.signal).then(value => { if (!controller.signal.aborted) setData(value) })
+    getStrokes(character, controller.signal, course.language).then(value => { if (!controller.signal.aborted) setData(value) })
       .catch(() => { if (!controller.signal.aborted) setError(true) })
     return () => controller.abort()
-  }, [character, attempt])
+  }, [character, attempt, course.language])
   function cancel() {
     const id = active.current
     active.current = null
@@ -34,7 +34,7 @@ export default function GuidedWriting({ character }: { character: string }) {
     const rect = event.currentTarget.getBoundingClientRect()
     return { x: Math.max(0, Math.min(300, (event.clientX-rect.left) / rect.width * 300)), y: Math.max(0, Math.min(300, (event.clientY-rect.top) / rect.height * 300)) }
   }
-  if (!hasStrokes(character)) return null
+  if (!hasStrokes(character, course.language)) return null
   if (error) return <div role="alert"><p>{t("Не удалось загрузить порядок черт.")}</p><button className="underline py-3" onClick={() => { setError(false); setAttempt(n=>n+1) }}>{t("Повторить")}</button></div>
   if (!data) return <p role="status">{t("Загрузка порядка черт…")}</p>
   const complete = step === data.strokes.length

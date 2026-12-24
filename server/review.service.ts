@@ -1,7 +1,8 @@
 import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
 import { toCourseLanguage, type CourseLanguage } from './course-language.js';
-export const wordSchema = z.object({ hanzi: z.string(), pinyin: z.string(), translation: z.object({ ru: z.string(), kk: z.string(), en: z.string() }) });
+const text = z.object({ ru: z.string(), kk: z.string(), en: z.string() });
+export const wordSchema = z.object({ hanzi: z.string(), pinyin: z.string(), translation: text, cognate: z.object({ hanzi: z.string(), pinyin: z.string(), meaning: text.optional() }).optional() });
 export function isKnown(content: unknown): boolean {
   const knowledge = z.object({ knowledge: z.object({ status: z.enum(['known', 'learning']) }) }).safeParse(content);
   if (knowledge.success) return knowledge.data.knowledge.status === 'known';
@@ -30,7 +31,8 @@ export async function collectWords(db: Prisma.TransactionClient, userId: string)
     for (const block of lesson.blocks) {
       const content = z.object({ words: z.array(wordSchema) }).safeParse(block.content);
       if (!content.success) continue;
-      for (const word of content.data.words) await db.reviewCard.upsert({ where: { userId_wordKey: { userId, wordKey: `${word.hanzi}|${word.pinyin}` } }, update: {}, create: { userId, wordKey: `${word.hanzi}|${word.pinyin}`, language, content: word } });
+      // Two parallel requests may collect the same words: existing cards are skipped, not an error.
+      await db.reviewCard.createMany({ data: content.data.words.map(word => ({ userId, wordKey: `${word.hanzi}|${word.pinyin}`, language, content: word })), skipDuplicates: true });
     }
   }
 }

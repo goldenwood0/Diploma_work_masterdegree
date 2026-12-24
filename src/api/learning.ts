@@ -41,11 +41,13 @@ const catalogSchema = z.object({
   ),
 })
 const phrase = { hanzi: z.string(), pinyin: z.string(), translation: localized }
+// The Chinese word with the same characters (Japanese course); `meaning` marks a false friend.
+const cognate = z.object({ hanzi: z.string(), pinyin: z.string(), meaning: localized.optional() })
 const block = z.discriminatedUnion("kind", [
   z.object({
     id: z.string(),
     kind: z.literal("vocabulary"),
-    content: z.object({ title: localized, words: z.array(z.object(phrase)) }),
+    content: z.object({ title: localized, words: z.array(z.object({ ...phrase, cognate: cognate.optional() })) }),
   }),
   z.object({
     id: z.string(),

@@ -13,11 +13,11 @@ export default function StrokeOrder({ character }: { character: string }) {
   const [playing, setPlaying] = useState(false)
   useEffect(() => {
     const controller = new AbortController()
-    getStrokes(character, controller.signal).then((value) => {
+    getStrokes(character, controller.signal, course.language).then((value) => {
       if (!controller.signal.aborted) setData(value)
     }).catch(() => { if (!controller.signal.aborted) setError(true) })
     return () => controller.abort()
-  }, [character, attempt])
+  }, [character, attempt, course.language])
   useEffect(() => {
     if (!playing || !data) return
     const timer = window.setTimeout(() => {
@@ -32,7 +32,7 @@ export default function StrokeOrder({ character }: { character: string }) {
     return () => document.removeEventListener("visibilitychange", pause)
   }, [])
   const button = "rounded-xl border border-border px-4 py-3 disabled:opacity-40"
-  if (!hasStrokes(character)) return <p className="text-sm">{t("Порядок черт для этого иероглифа пока не добавлен. Используйте свободное письмо ниже.")}</p>
+  if (!hasStrokes(character, course.language)) return <p className="text-sm">{t("Порядок черт для этого иероглифа пока не добавлен. Используйте свободное письмо ниже.")}</p>
   if (error) return <div role="alert"><p>{t("Не удалось загрузить порядок черт.")}</p><button className={button} onClick={() => { setError(false); setAttempt((value) => value + 1) }}>{t("Повторить")}</button></div>
   if (!data) return <p role="status">{t("Загрузка порядка черт…")}</p>
   const median = step ? data.medians[step - 1] : null
@@ -60,6 +60,6 @@ export default function StrokeOrder({ character }: { character: string }) {
       }}>{t(playing ? "Пауза показа" : "Показать по порядку")}</button>
       <button className={button} disabled={!step && !playing} onClick={() => { setPlaying(false); setStep(0) }}>{t("Сначала")}</button>
     </div>
-    <p className="text-xs text-foreground/65">Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore · <a className="underline" href="/strokes/NOTICE.txt" target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
+    <p className="text-xs text-foreground/65">{course.language === "ja" ? "AnimCJK · © 2016–2026 FM-SH, © 1999 Arphic Technology" : "Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore"} · <a className="underline" href={course.language === "ja" ? "/strokes/ja/NOTICE.txt" : "/strokes/NOTICE.txt"} target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
   </section>
 }
