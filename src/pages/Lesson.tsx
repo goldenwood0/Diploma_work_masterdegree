@@ -213,7 +213,7 @@ export default function Lesson({
             )}
             {block.kind === "reading" && (
               <>
-                <p className="leading-relaxed">
+                <p className="whitespace-pre-line leading-relaxed">
                   {block.content.text[explanationLanguage]}
                 </p>
                 <div className="bg-secondary rounded-xl p-5 space-y-3">

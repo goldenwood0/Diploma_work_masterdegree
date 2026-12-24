@@ -1,0 +1,8 @@
+Japanese recordings of ZhPath lessons: synthesised speech, not a human speaker.
+
+Voice: HTS Voice "Mei", Copyright (c) 2009-2013 Nagoya Institute of Technology,
+Department of Computer Science (MMDAgent Project Team, http://www.mmdagent.jp/),
+Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Engine: Open JTalk through pyopenjtalk-plus, https://github.com/tsukumijima/pyopenjtalk-plus
+Texts are our own (docs/ja-content/recordings.json); files are made by scripts/ja-audio.py.
+Changes to the voice output: speed 0.9, lower pitch for speaker B, pauses between lines, MP3.

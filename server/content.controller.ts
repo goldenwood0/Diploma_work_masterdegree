@@ -111,7 +111,7 @@ export class ContentController {
   }
   private async validateDraftMedia(db: Prisma.TransactionClient, draft: z.infer<typeof draftSchema>) {
     for (const value of [...draft.blocks.map(b => b.content), ...(draft.quiz?.questions ?? [])]) {
-      if (!('audioUrl' in value) || !localAudio.test(value.audioUrl)) continue;
+      if (!('audioUrl' in value) || !value.audioUrl || !localAudio.test(value.audioUrl)) continue;
       if (!await db.mediaAsset.findUnique({ where: { id: value.audioUrl.split('/')[3] } })) throw new ConflictException('Указанный файл отсутствует в медиатеке.');
     }
   }
