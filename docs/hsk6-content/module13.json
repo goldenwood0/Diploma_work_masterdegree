@@ -1,0 +1,2876 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-energy",
+      "draft": {
+        "title": {
+          "ru": "Энергия",
+          "kk": "Энергия",
+          "en": "Energy"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить об энергии и ресурсах.",
+                "kk": "Мақсат: энергия мен ресурс туралы айту.",
+                "en": "Goal: talk about energy and resources."
+              },
+              "hanzi": "水沸腾了，可以泡茶了。",
+              "pinyin": "Shuǐ fèiténg le, kěyǐ pào chá le.",
+              "translation": {
+                "ru": "Вода закипела, можно заваривать чай.",
+                "kk": "Су қайнады, шай демдеуге болады.",
+                "en": "The water is boiling, we can make tea."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "能量",
+                  "pinyin": "néngliàng",
+                  "translation": {
+                    "ru": "энергия",
+                    "kk": "энергия",
+                    "en": "energy"
+                  }
+                },
+                {
+                  "hanzi": "动力",
+                  "pinyin": "dònglì",
+                  "translation": {
+                    "ru": "движущая сила, стимул",
+                    "kk": "қозғаушы күш, ынта",
+                    "en": "motive power, motivation"
+                  }
+                },
+                {
+                  "hanzi": "矿产",
+                  "pinyin": "kuàngchǎn",
+                  "translation": {
+                    "ru": "полезные ископаемые",
+                    "kk": "пайдалы қазба",
+                    "en": "mineral resources"
+                  }
+                },
+                {
+                  "hanzi": "开采",
+                  "pinyin": "kāicǎi",
+                  "translation": {
+                    "ru": "добывать (руду, нефть)",
+                    "kk": "өндіру (кен, мұнай)",
+                    "en": "to extract, to mine"
+                  }
+                },
+                {
+                  "hanzi": "勘探",
+                  "pinyin": "kāntàn",
+                  "translation": {
+                    "ru": "вести разведку недр",
+                    "kk": "барлау (жер қойнауын)",
+                    "en": "to prospect"
+                  }
+                },
+                {
+                  "hanzi": "储备",
+                  "pinyin": "chǔbèi",
+                  "translation": {
+                    "ru": "запас, запасать",
+                    "kk": "қор, қорға жинау",
+                    "en": "reserve, to store"
+                  }
+                },
+                {
+                  "hanzi": "石油",
+                  "pinyin": "shíyóu",
+                  "translation": {
+                    "ru": "нефть",
+                    "kk": "мұнай",
+                    "en": "petroleum"
+                  }
+                },
+                {
+                  "hanzi": "消耗",
+                  "pinyin": "xiāohào",
+                  "translation": {
+                    "ru": "расходовать",
+                    "kk": "жұмсау, тұтыну",
+                    "en": "to consume"
+                  }
+                },
+                {
+                  "hanzi": "耗费",
+                  "pinyin": "hàofèi",
+                  "translation": {
+                    "ru": "тратить (время, деньги)",
+                    "kk": "шығындау",
+                    "en": "to expend"
+                  }
+                },
+                {
+                  "hanzi": "沸腾",
+                  "pinyin": "fèiténg",
+                  "translation": {
+                    "ru": "кипеть",
+                    "kk": "қайнау",
+                    "en": "to boil"
+                  }
+                },
+                {
+                  "hanzi": "火焰",
+                  "pinyin": "huǒyàn",
+                  "translation": {
+                    "ru": "пламя",
+                    "kk": "жалын",
+                    "en": "flame"
+                  }
+                },
+                {
+                  "hanzi": "爆炸",
+                  "pinyin": "bàozhà",
+                  "translation": {
+                    "ru": "взорваться",
+                    "kk": "жарылу",
+                    "en": "to explode"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "消耗 / 耗费; 学习的动力",
+                "kk": "消耗 / 耗费; 学习的动力",
+                "en": "消耗 / 耗费; 学习的动力"
+              },
+              "text": {
+                "ru": "消耗 — энергию, силы, топливо: 消耗能量; 耗费 — время, деньги, труд, часто слишком много: 耗费时间. 动力 — и сила машины, и стимул: 学习的动力. 石油储备 — запасы нефти. 开采石油 — добывать, 勘探矿产 — искать. 爆炸 переносно: 信息爆炸, 人口爆炸. 热血沸腾 — кровь кипит от волнения.",
+                "kk": "消耗 — энергия, күш, отын: 消耗能量; 耗费 — уақыт, ақша, еңбек, көбіне артық: 耗费时间. 动力 — машина күші әрі ынта: 学习的动力. 石油储备 — мұнай қоры. 开采石油 — өндіру, 勘探矿产 — іздеу. 爆炸 ауыспалы: 信息爆炸, 人口爆炸. 热血沸腾 — қаны қайнау.",
+                "en": "消耗 is for energy, strength, fuel: 消耗能量; 耗费 for time, money, effort, often too much: 耗费时间. 动力 is a machine’s power and also motivation: 学习的动力. 石油储备 are oil reserves. 开采石油 is to extract, 勘探矿产 to prospect. 爆炸 figuratively: 信息爆炸, 人口爆炸. 热血沸腾 is one’s blood is up."
+              },
+              "hanzi": "家人的支持是我学习的动力。",
+              "pinyin": "Jiārén de zhīchí shì wǒ xuéxí de dònglì.",
+              "translation": {
+                "ru": "Поддержка семьи придаёт мне сил учиться.",
+                "kk": "Отбасымның қолдауы — оқуыма күш.",
+                "en": "My family’s support is my motivation to study."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在什么公司工作？\nB：石油公司，我们负责勘探和开采矿产。\nA：石油还够用多久？\nB：储备越来越少，人们的消耗却越来越大。\nA：听说有个地方发生了爆炸？\nB：对，火焰很高！为了安全，我们耗费了很多时间检查。\nA：工作这么累，你的动力是什么？\nB：早上水一沸腾，喝杯热茶，我就又有能量了！",
+              "pinyin": "A: Nǐ zài shénme gōngsī gōngzuò?\nB: Shíyóu gōngsī, wǒmen fùzé kāntàn hé kāicǎi kuàngchǎn.\nA: Shíyóu hái gòu yòng duō jiǔ?\nB: Chǔbèi yuè lái yuè shǎo, rénmen de xiāohào què yuè lái yuè dà.\nA: Tīngshuō yǒu ge dìfang fāshēng le bàozhà?\nB: Duì, huǒyàn hěn gāo! Wèile ānquán, wǒmen hàofèi le hěn duō shíjiān jiǎnchá.\nA: Gōngzuò zhème lèi, nǐ de dònglì shì shénme?\nB: Zǎoshang shuǐ yí fèiténg, hē bēi rè chá, wǒ jiù yòu yǒu néngliàng le!",
+              "translation": {
+                "ru": "A: Где ты работаешь?\nB: В нефтяной компании, мы ищем и добываем полезные ископаемые.\nA: На сколько ещё хватит нефти?\nB: Запасов всё меньше, а расход всё больше.\nA: Говорят, где-то был взрыв?\nB: Да, пламя было высокое! Мы потратили много времени на проверку безопасности.\nA: Работа тяжёлая. Что даёт тебе силы?\nB: Утром закипит вода, выпью горячего чая, и снова полон энергии!",
+                "kk": "A: Қандай компанияда істейсің?\nB: Мұнай компаниясында, пайдалы қазбаны барлап, өндіреміз.\nA: Мұнай қанша уақытқа жетеді?\nB: Қор азайып, тұтыну көбейіп барады.\nA: Бір жерде жарылыс болды дейді ғой?\nB: Иә, жалын биік болды! Қауіпсіздік үшін тексеруге көп уақыт кетті.\nA: Жұмысың ауыр, саған не күш береді?\nB: Таңертең су қайнап, ыстық шай ішсем, қайтадан энергияға толамын!",
+                "en": "A: Where do you work?\nB: An oil company. We prospect for and extract minerals.\nA: How long will the oil last?\nB: Reserves keep shrinking while consumption keeps growing.\nA: I heard there was an explosion somewhere?\nB: Yes, the flames were high! We spent a lot of time on safety checks.\nA: Such tiring work. What motivates you?\nB: In the morning, once the water boils and I’ve had hot tea, I’m full of energy again!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "energy-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "石油 — нефть; 火焰 — пламя; 沸腾 — кипеть; 爆炸 — взорваться.",
+                "kk": "石油 — мұнай; 火焰 — жалын; 沸腾 — қайнау; 爆炸 — жарылу.",
+                "en": "石油 — petroleum; 火焰 — flame; 沸腾 — to boil; 爆炸 — to explode."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "石油",
+                    "kk": "石油",
+                    "en": "石油"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "火焰",
+                    "kk": "火焰",
+                    "en": "火焰"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "沸腾",
+                    "kk": "沸腾",
+                    "en": "沸腾"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "爆炸",
+                    "kk": "爆炸",
+                    "en": "爆炸"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "пламя",
+                    "kk": "жалын",
+                    "en": "flame"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "кипеть",
+                    "kk": "қайнау",
+                    "en": "to boil"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "взорваться",
+                    "kk": "жарылу",
+                    "en": "to explode"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "нефть",
+                    "kk": "мұнай",
+                    "en": "petroleum"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "energy-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Стимул к учёбе»:",
+                "kk": "«Оқуға ынта»:",
+                "en": "“Motivation to study”:"
+              },
+              "explanation": {
+                "ru": "动力 — то, что движет.",
+                "kk": "动力 — қозғаушы күш.",
+                "en": "动力: what drives you."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "学习的石油",
+                    "kk": "学习的石油",
+                    "en": "学习的石油"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "学习的动力",
+                    "kk": "学习的动力",
+                    "en": "学习的动力"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "学习的储备",
+                    "kk": "学习的储备",
+                    "en": "学习的储备"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "energy-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Бег расходует много энергии».",
+                "kk": "«Жүгіру көп энергия жұмсайды» сөйлемін құрастырыңыз.",
+                "en": "Build “Running uses a lot of energy”."
+              },
+              "explanation": {
+                "ru": "消耗 + 能量.",
+                "kk": "消耗 + 能量.",
+                "en": "消耗 + 能量."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "能量",
+                    "kk": "能量",
+                    "en": "能量"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很多",
+                    "kk": "很多",
+                    "en": "很多"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "会消耗",
+                    "kk": "会消耗",
+                    "en": "会消耗"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "跑步",
+                    "kk": "跑步",
+                    "en": "跑步"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "energy-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Вода закипела»: 水___了。",
+                "kk": "«Су қайнады»: 水___了。",
+                "en": "“The water is boiling”: 水___了。"
+              },
+              "explanation": {
+                "ru": "沸腾 — кипеть.",
+                "kk": "沸腾 — қайнау.",
+                "en": "沸腾: to boil."
+              },
+              "kind": "gap",
+              "accepted": [
+                "沸腾",
+                "开"
+              ]
+            },
+            {
+              "id": "energy-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «энергия».",
+                "kk": "Иероглифпен жазыңыз: «энергия».",
+                "en": "Write in Chinese characters: “energy”."
+              },
+              "explanation": {
+                "ru": "能量 (néngliàng) — энергия.",
+                "kk": "能量 (néngliàng) — энергия.",
+                "en": "能量 (néngliàng) — energy."
+              },
+              "kind": "input",
+              "accepted": [
+                "能量"
+              ]
+            },
+            {
+              "id": "energy-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这件事耗费了我一整天。 Что имеют в виду?",
+                "kk": "A: 这件事耗费了我一整天。 Не айтқысы келді?",
+                "en": "A: 这件事耗费了我一整天。 What is meant?"
+              },
+              "explanation": {
+                "ru": "耗费 — тратить.",
+                "kk": "耗费 — жұмсау.",
+                "en": "耗费: to use up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дело принесло деньги",
+                    "kk": "Іс ақша әкелді",
+                    "en": "It made money"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Дело отменили",
+                    "kk": "Іс болмады",
+                    "en": "It was cancelled"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На дело ушёл весь день",
+                    "kk": "Іске күні бойы кетті",
+                    "en": "It took the whole day"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-physics",
+      "draft": {
+        "title": {
+          "ru": "Физика",
+          "kk": "Физика",
+          "en": "Physics"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать простые термины физики.",
+                "kk": "Мақсат: физиканың қарапайым терминдерін түсіну.",
+                "en": "Goal: understand simple physics terms."
+              },
+              "hanzi": "这两条线互相平行。",
+              "pinyin": "Zhè liǎng tiáo xiàn hùxiāng píngxíng.",
+              "translation": {
+                "ru": "Эти две линии параллельны.",
+                "kk": "Бұл екі сызық параллель.",
+                "en": "These two lines are parallel."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "辐射",
+                  "pinyin": "fúshè",
+                  "translation": {
+                    "ru": "излучение",
+                    "kk": "сәулелену",
+                    "en": "radiation"
+                  }
+                },
+                {
+                  "hanzi": "反射",
+                  "pinyin": "fǎnshè",
+                  "translation": {
+                    "ru": "отражать",
+                    "kk": "шағылысу",
+                    "en": "to reflect"
+                  }
+                },
+                {
+                  "hanzi": "摩擦",
+                  "pinyin": "mócā",
+                  "translation": {
+                    "ru": "трение; трения",
+                    "kk": "үйкеліс; келіспеушілік",
+                    "en": "friction"
+                  }
+                },
+                {
+                  "hanzi": "频率",
+                  "pinyin": "pínlǜ",
+                  "translation": {
+                    "ru": "частота",
+                    "kk": "жиілік",
+                    "en": "frequency"
+                  }
+                },
+                {
+                  "hanzi": "压缩",
+                  "pinyin": "yāsuō",
+                  "translation": {
+                    "ru": "сжимать",
+                    "kk": "сығу",
+                    "en": "to compress"
+                  }
+                },
+                {
+                  "hanzi": "杠杆",
+                  "pinyin": "gànggǎn",
+                  "translation": {
+                    "ru": "рычаг",
+                    "kk": "иінтірек",
+                    "en": "lever"
+                  }
+                },
+                {
+                  "hanzi": "垂直",
+                  "pinyin": "chuízhí",
+                  "translation": {
+                    "ru": "перпендикулярный",
+                    "kk": "перпендикуляр",
+                    "en": "perpendicular"
+                  }
+                },
+                {
+                  "hanzi": "平行",
+                  "pinyin": "píngxíng",
+                  "translation": {
+                    "ru": "параллельный",
+                    "kk": "параллель",
+                    "en": "parallel"
+                  }
+                },
+                {
+                  "hanzi": "直径",
+                  "pinyin": "zhíjìng",
+                  "translation": {
+                    "ru": "диаметр",
+                    "kk": "диаметр",
+                    "en": "diameter"
+                  }
+                },
+                {
+                  "hanzi": "密度",
+                  "pinyin": "mìdù",
+                  "translation": {
+                    "ru": "плотность",
+                    "kk": "тығыздық",
+                    "en": "density"
+                  }
+                },
+                {
+                  "hanzi": "体积",
+                  "pinyin": "tǐjī",
+                  "translation": {
+                    "ru": "объём",
+                    "kk": "көлем",
+                    "en": "volume"
+                  }
+                },
+                {
+                  "hanzi": "纵横",
+                  "pinyin": "zònghéng",
+                  "translation": {
+                    "ru": "вдоль и поперёк",
+                    "kk": "ұзына бойы мен көлденеңінен",
+                    "en": "vertically and horizontally, criss-cross"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "A 跟 B 平行 / 垂直; 直径 + число",
+                "kk": "A 跟 B 平行 / 垂直; 直径 + сан",
+                "en": "A 跟 B 平行 / 垂直; 直径 + number"
+              },
+              "text": {
+                "ru": "这条路跟那条路平行 — дороги параллельны. 直径三米 — диаметр три метра. 体积大, 密度小 — большой объём, малая плотность. 压缩文件 — сжать файл, 压缩时间 — сократить время. 发生摩擦 говорят и о людях: 两国之间的摩擦. 说话的频率 — как часто. 纵横 — о дорогах и реках, идущих во все стороны.",
+                "kk": "这条路跟那条路平行 — жолдар параллель. 直径三米 — диаметрі үш метр. 体积大, 密度小 — көлемі үлкен, тығыздығы аз. 压缩文件 — файлды сығу, 压缩时间 — уақытты қысқарту. 发生摩擦 адамдарға да: 两国之间的摩擦. 说话的频率 — қаншалық жиі. 纵横 — жан-жаққа тараған жол мен өзен.",
+                "en": "这条路跟那条路平行 is the roads run parallel. 直径三米 is three metres across. 体积大, 密度小 is large in volume, low in density. 压缩文件 is to compress a file, 压缩时间 to cut the time. 发生摩擦 is also of people: 两国之间的摩擦. 说话的频率 is how often. 纵横 describes roads or rivers running every way."
+              },
+              "hanzi": "请把文件压缩以后发给我。",
+              "pinyin": "Qǐng bǎ wénjiàn yāsuō yǐhòu fā gěi wǒ.",
+              "translation": {
+                "ru": "Сожми файл и пришли мне.",
+                "kk": "Файлды сығып, маған жіберіңіз.",
+                "en": "Please compress the file and send it to me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：明天考物理，帮我复习吧！\nB：好。为什么冬天搓手会热？\nA：因为摩擦！\nB：对。镜子为什么能看到人？\nA：因为反射光。那木头为什么能在水上漂？\nB：它的密度比水小，跟体积没关系。\nA：老人怎么能抬起大石头呢？\nB：用杠杆。再问你，这两条线是平行还是垂直？\nA：垂直！那个圆的直径是十厘米。\nB：不错！记住：太阳有辐射，声音有频率，空气可以压缩。\nA：我脑子里的线已经纵横交错了！",
+              "pinyin": "A: Míngtiān kǎo wùlǐ, bāng wǒ fùxí ba!\nB: Hǎo. Wèi shénme dōngtiān cuō shǒu huì rè?\nA: Yīnwèi mócā!\nB: Duì. Jìngzi wèi shénme néng kàndào rén?\nA: Yīnwèi fǎnshè guāng. Nà mùtou wèi shénme néng zài shuǐ shang piāo?\nB: Tā de mìdù bǐ shuǐ xiǎo, gēn tǐjī méi guānxi.\nA: Lǎorén zěnme néng tái qǐ dà shítou ne?\nB: Yòng gànggǎn. Zài wèn nǐ, zhè liǎng tiáo xiàn shì píngxíng háishi chuízhí?\nA: Chuízhí! Nàge yuán de zhíjìng shì shí límǐ.\nB: Búcuò! Jìzhù: tàiyáng yǒu fúshè, shēngyīn yǒu pínlǜ, kōngqì kěyǐ yāsuō.\nA: Wǒ nǎozi li de xiàn yǐjīng zònghéng jiāocuò le!",
+              "translation": {
+                "ru": "A: Завтра физика, помоги повторить!\nB: Давай. Почему руки греются, если их тереть?\nA: Из-за трения!\nB: Верно. А почему мы видим себя в зеркале?\nA: Оно отражает свет. А почему дерево плавает?\nB: Его плотность меньше, чем у воды, а объём ни при чём.\nA: Как старик может поднять большой камень?\nB: Рычагом. Ещё вопрос: эти линии параллельны или перпендикулярны?\nA: Перпендикулярны! А диаметр того круга десять сантиметров.\nB: Неплохо! Запомни: у солнца есть излучение, у звука частота, а воздух можно сжать.\nA: У меня в голове линии уже вдоль и поперёк!",
+                "kk": "A: Ертең физика, қайталауға көмектесші!\nB: Жарайды. Қысты күні қолды уқаласақ неге жылынады?\nA: Үйкелістен!\nB: Дұрыс. Айнадан неге өзімізді көреміз?\nA: Жарық шағылысады. Ағаш неге суда қалқиды?\nB: Тығыздығы судан аз, көлеміне байланысты емес.\nA: Қарт үлкен тасты қалай көтереді?\nB: Иінтірекпен. Мына екі сызық параллель ме, перпендикуляр ма?\nA: Перпендикуляр! Анау шеңбердің диаметрі он сантиметр.\nB: Жақсы! Есте сақта: күнде сәулелену, дыбыста жиілік бар, ауаны сығуға болады.\nA: Басымда сызықтар айқыш-ұйқыш болды!",
+                "en": "A: Physics exam tomorrow, help me revise!\nB: OK. Why do hands warm up when you rub them in winter?\nA: Friction!\nB: Right. Why can you see yourself in a mirror?\nA: It reflects light. And why does wood float?\nB: Its density is lower than water’s; volume doesn’t matter.\nA: How can an old man lift a big rock?\nB: With a lever. Now, are these two lines parallel or perpendicular?\nA: Perpendicular! And that circle’s diameter is ten centimetres.\nB: Not bad! Remember: the sun has radiation, sound has frequency, air can be compressed.\nA: The lines in my head are already criss-crossed!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "physics-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "摩擦 — трение; трения; 平行 — параллельный; 直径 — диаметр; 反射 — отражать.",
+                "kk": "摩擦 — үйкеліс; келіспеушілік; 平行 — параллель; 直径 — диаметр; 反射 — шағылысу.",
+                "en": "摩擦 — friction; 平行 — parallel; 直径 — diameter; 反射 — to reflect."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "摩擦",
+                    "kk": "摩擦",
+                    "en": "摩擦"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "平行",
+                    "kk": "平行",
+                    "en": "平行"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "直径",
+                    "kk": "直径",
+                    "en": "直径"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "反射",
+                    "kk": "反射",
+                    "en": "反射"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "параллельный",
+                    "kk": "параллель",
+                    "en": "parallel"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "диаметр",
+                    "kk": "диаметр",
+                    "en": "diameter"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "отражать",
+                    "kk": "шағылысу",
+                    "en": "to reflect"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "трение; трения",
+                    "kk": "үйкеліс; келіспеушілік",
+                    "en": "friction"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "physics-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Почему дерево плавает? Его … меньше.",
+                "kk": "Ағаш неге батпайды? Оның … аз.",
+                "en": "Why does wood float? Its … is lower."
+              },
+              "explanation": {
+                "ru": "密度 — плотность.",
+                "kk": "密度 — тығыздық.",
+                "en": "密度: density."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "密度",
+                    "kk": "密度",
+                    "en": "密度"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "频率",
+                    "kk": "频率",
+                    "en": "频率"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "直径",
+                    "kk": "直径",
+                    "en": "直径"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "physics-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эти две дороги параллельны».",
+                "kk": "«Бұл екі жол параллель» сөйлемін құрастырыңыз.",
+                "en": "Build “This road runs parallel to that one”."
+              },
+              "explanation": {
+                "ru": "A 跟 B 平行.",
+                "kk": "A 跟 B 平行.",
+                "en": "A 跟 B 平行."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "平行",
+                    "kk": "平行",
+                    "en": "平行"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "那条路",
+                    "kk": "那条路",
+                    "en": "那条路"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟",
+                    "kk": "跟",
+                    "en": "跟"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这条路",
+                    "kk": "这条路",
+                    "en": "这条路"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "physics-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сжать файл»: ___文件。",
+                "kk": "«Файлды сығу»: ___文件。",
+                "en": "“To compress a file”: ___文件。"
+              },
+              "explanation": {
+                "ru": "压缩 — сжимать.",
+                "kk": "压缩 — сығу.",
+                "en": "压缩: to compress."
+              },
+              "kind": "gap",
+              "accepted": [
+                "压缩"
+              ]
+            },
+            {
+              "id": "physics-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «объём».",
+                "kk": "Иероглифпен жазыңыз: «көлем».",
+                "en": "Write in Chinese characters: “volume”."
+              },
+              "explanation": {
+                "ru": "体积 (tǐjī) — объём.",
+                "kk": "体积 (tǐjī) — көлем.",
+                "en": "体积 (tǐjī) — volume."
+              },
+              "kind": "input",
+              "accepted": [
+                "体积"
+              ]
+            },
+            {
+              "id": "physics-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 两家公司最近有些摩擦。 Что между компаниями?",
+                "kk": "A: 两家公司最近有些摩擦。 Компаниялар арасында не бар?",
+                "en": "A: 两家公司最近有些摩擦。 What is there between the firms?"
+              },
+              "explanation": {
+                "ru": "摩擦 переносно — трения.",
+                "kk": "摩擦 ауыспалы — келіспеушілік.",
+                "en": "摩擦 figuratively: friction."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дружба",
+                    "kk": "Достық",
+                    "en": "Friendship"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Разногласия",
+                    "kk": "Келіспеушілік",
+                    "en": "Friction"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Договор",
+                    "kk": "Келісімшарт",
+                    "en": "A contract"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-shapes",
+      "draft": {
+        "title": {
+          "ru": "Геометрия",
+          "kk": "Геометрия",
+          "en": "Shapes"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать форму и расположение.",
+                "kk": "Мақсат: пішін мен орналасуды сипаттау.",
+                "en": "Goal: describe shape and position."
+              },
+              "hanzi": "桌子的中央放着一束花。",
+              "pinyin": "Zhuōzi de zhōngyāng fàngzhe yí shù huā.",
+              "translation": {
+                "ru": "В центре стола стоит букет.",
+                "kk": "Үстелдің ортасында гүл шоғы тұр.",
+                "en": "There is a bunch of flowers in the centre of the table."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "立方",
+                  "pinyin": "lìfāng",
+                  "translation": {
+                    "ru": "куб; кубический метр",
+                    "kk": "куб; текше метр",
+                    "en": "cube; cubic"
+                  }
+                },
+                {
+                  "hanzi": "立体",
+                  "pinyin": "lìtǐ",
+                  "translation": {
+                    "ru": "объёмный, трёхмерный",
+                    "kk": "көлемді, үш өлшемді",
+                    "en": "three-dimensional"
+                  }
+                },
+                {
+                  "hanzi": "椭圆",
+                  "pinyin": "tuǒyuán",
+                  "translation": {
+                    "ru": "овал",
+                    "kk": "сопақ",
+                    "en": "oval"
+                  }
+                },
+                {
+                  "hanzi": "平面",
+                  "pinyin": "píngmiàn",
+                  "translation": {
+                    "ru": "плоскость",
+                    "kk": "жазықтық",
+                    "en": "plane, flat surface"
+                  }
+                },
+                {
+                  "hanzi": "凹凸",
+                  "pinyin": "āotū",
+                  "translation": {
+                    "ru": "неровный (вогнутый и выпуклый)",
+                    "kk": "ойлы-қырлы",
+                    "en": "bumpy, concave and convex"
+                  }
+                },
+                {
+                  "hanzi": "角落",
+                  "pinyin": "jiǎoluò",
+                  "translation": {
+                    "ru": "угол, уголок",
+                    "kk": "бұрыш",
+                    "en": "corner"
+                  }
+                },
+                {
+                  "hanzi": "交叉",
+                  "pinyin": "jiāochā",
+                  "translation": {
+                    "ru": "пересекаться",
+                    "kk": "қиылысу",
+                    "en": "to cross, to intersect"
+                  }
+                },
+                {
+                  "hanzi": "边缘",
+                  "pinyin": "biānyuán",
+                  "translation": {
+                    "ru": "край, грань",
+                    "kk": "шет, жиек",
+                    "en": "edge"
+                  }
+                },
+                {
+                  "hanzi": "中央",
+                  "pinyin": "zhōngyāng",
+                  "translation": {
+                    "ru": "центр; центральный (о власти)",
+                    "kk": "орта; орталық (билік)",
+                    "en": "centre; central"
+                  }
+                },
+                {
+                  "hanzi": "侧面",
+                  "pinyin": "cèmiàn",
+                  "translation": {
+                    "ru": "боковая сторона, профиль",
+                    "kk": "бүйір жағы",
+                    "en": "side"
+                  }
+                },
+                {
+                  "hanzi": "反面",
+                  "pinyin": "fǎnmiàn",
+                  "translation": {
+                    "ru": "обратная сторона",
+                    "kk": "теріс жағы",
+                    "en": "reverse side"
+                  }
+                },
+                {
+                  "hanzi": "正负",
+                  "pinyin": "zhèngfù",
+                  "translation": {
+                    "ru": "плюс и минус",
+                    "kk": "оң және теріс",
+                    "en": "positive and negative"
+                  }
+                },
+                {
+                  "hanzi": "轮廓",
+                  "pinyin": "lúnkuò",
+                  "translation": {
+                    "ru": "контур, очертания",
+                    "kk": "сұлба",
+                    "en": "outline"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Место + глагол + 着; 从侧面看",
+                "kk": "Орын + етістік + 着; 从侧面看",
+                "en": "Place + verb + 着; 从侧面看"
+              },
+              "text": {
+                "ru": "在边缘 — на краю, 在角落里 — в углу (落 здесь luò), 在中央 — в центре. 从侧面看 — если смотреть сбоку. 正面 ↔ 反面: 写在反面. 反面人物 — отрицательный герой. 平面 ↔ 立体: 立体电影 — 3D-фильм. 地面凹凸不平 — неровная земля. 两条路交叉 — дороги пересекаются. 三立方米 — три кубометра.",
+                "kk": "在边缘 — шетінде, 在角落里 — бұрышта (落 мұнда luò), 在中央 — ортада. 从侧面看 — бүйірінен қарасақ. 正面 ↔ 反面: 写在反面. 反面人物 — жағымсыз кейіпкер. 平面 ↔ 立体: 立体电影 — 3D фильм. 地面凹凸不平 — жері ойлы-қырлы. 两条路交叉 — жолдар қиылысады. 三立方米 — үш текше метр.",
+                "en": "在边缘 is on the edge, 在角落里 in the corner (落 is luò), 在中央 in the centre. 从侧面看 is seen from the side. 正面 ↔ 反面: 写在反面. 反面人物 is a villain. 平面 ↔ 立体: 立体电影 is a 3D film. 地面凹凸不平 is bumpy ground. 两条路交叉 is two roads cross. 三立方米 is three cubic metres."
+              },
+              "hanzi": "请把答案写在纸的反面。",
+              "pinyin": "Qǐng bǎ dá’àn xiě zài zhǐ de fǎnmiàn.",
+              "translation": {
+                "ru": "Напишите ответ на обороте листа.",
+                "kk": "Жауапты қағаздың артқы бетіне жазыңыз.",
+                "en": "Please write the answer on the back of the paper."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你画的是什么？只有一个轮廓。\nB：一座立体的建筑！从侧面看是椭圆的，中央有个小广场。\nA：角落里这些凹凸的线呢？\nB：是石头路，两条路在这儿交叉。\nA：平面图在哪儿？\nB：在反面，翻过来看。\nA：房子边缘离河太近了吧？这里的正负号也写错了。\nB：啊，真的！应该是一百立方米。谢谢你！",
+              "pinyin": "A: Nǐ huà de shì shénme? Zhǐ yǒu yí ge lúnkuò.\nB: Yí zuò lìtǐ de jiànzhù! Cóng cèmiàn kàn shì tuǒyuán de, zhōngyāng yǒu ge xiǎo guǎngchǎng.\nA: Jiǎoluò li zhèxiē āotū de xiàn ne?\nB: Shì shítou lù, liǎng tiáo lù zài zhèr jiāochā.\nA: Píngmiàntú zài nǎr?\nB: Zài fǎnmiàn, fān guòlai kàn.\nA: Fángzi biānyuán lí hé tài jìn le ba? Zhèlǐ de zhèngfù hào yě xiě cuò le.\nB: À, zhēn de! Yīnggāi shì yìbǎi lìfāngmǐ. Xièxie nǐ!",
+              "translation": {
+                "ru": "A: Что ты рисуешь? Тут только контур.\nB: Объёмное здание! Сбоку оно овальное, а в центре маленькая площадь.\nA: А эти неровные линии в углу?\nB: Каменные дороги, здесь они пересекаются.\nA: Где план?\nB: На обороте, переверни.\nA: Край дома не слишком близко к реке? И знаки плюс и минус перепутаны.\nB: Ой, правда! Должно быть сто кубометров. Спасибо!",
+                "kk": "A: Не салып жатырсың? Тек сұлба ғой.\nB: Көлемді ғимарат! Бүйірінен сопақ, ортасында шағын алаң бар.\nA: Бұрыштағы ойлы-қырлы сызықтар ше?\nB: Тас жолдар, екеуі осында қиылысады.\nA: Жоспары қайда?\nB: Артында, аударып қара.\nA: Үйдің шеті өзенге тым жақын емес пе? Оң-теріс таңбасы да қате.\nB: Ой, рас! Жүз текше метр болуы керек. Рақмет!",
+                "en": "A: What are you drawing? There’s only an outline.\nB: A three-dimensional building! Seen from the side it’s oval, with a small square in the centre.\nA: And these bumpy lines in the corner?\nB: Stone roads; the two cross here.\nA: Where’s the floor plan?\nB: On the back, turn it over.\nA: Isn’t the edge of the house too near the river? And the plus and minus signs are wrong.\nB: Oh, you’re right! It should be a hundred cubic metres. Thank you!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "shapes-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "椭圆 — овал; 角落 — угол, уголок; 边缘 — край, грань; 轮廓 — контур, очертания.",
+                "kk": "椭圆 — сопақ; 角落 — бұрыш; 边缘 — шет, жиек; 轮廓 — сұлба.",
+                "en": "椭圆 — oval; 角落 — corner; 边缘 — edge; 轮廓 — outline."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "椭圆",
+                    "kk": "椭圆",
+                    "en": "椭圆"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "角落",
+                    "kk": "角落",
+                    "en": "角落"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "边缘",
+                    "kk": "边缘",
+                    "en": "边缘"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "轮廓",
+                    "kk": "轮廓",
+                    "en": "轮廓"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "угол, уголок",
+                    "kk": "бұрыш",
+                    "en": "corner"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "край, грань",
+                    "kk": "шет, жиек",
+                    "en": "edge"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "контур, очертания",
+                    "kk": "сұлба",
+                    "en": "outline"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "овал",
+                    "kk": "сопақ",
+                    "en": "oval"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "shapes-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Если смотреть сбоку»:",
+                "kk": "«Бүйірінен қарасақ»:",
+                "en": "“Seen from the side”:"
+              },
+              "explanation": {
+                "ru": "侧面 — бок.",
+                "kk": "侧面 — бүйір.",
+                "en": "侧面: side."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "从反面看",
+                    "kk": "从反面看",
+                    "en": "从反面看"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "从中央看",
+                    "kk": "从中央看",
+                    "en": "从中央看"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "从侧面看",
+                    "kk": "从侧面看",
+                    "en": "从侧面看"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "shapes-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Две линии здесь пересекаются».",
+                "kk": "«Екі сызық осы жерде қиылысады» сөйлемін құрастырыңыз.",
+                "en": "Build “The two lines cross here”."
+              },
+              "explanation": {
+                "ru": "Место — перед глаголом.",
+                "kk": "Орын — етістік алдында.",
+                "en": "Place comes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "交叉",
+                    "kk": "交叉",
+                    "en": "交叉"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "在这儿",
+                    "kk": "在这儿",
+                    "en": "在这儿"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "线",
+                    "kk": "线",
+                    "en": "线"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "两条",
+                    "kk": "两条",
+                    "en": "两条"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "shapes-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Кот спит в углу»: 猫在___里睡觉。",
+                "kk": "«Мысық бұрышта ұйықтап жатыр»: 猫在___里睡觉。",
+                "en": "“The cat is asleep in the corner”: 猫在___里睡觉。"
+              },
+              "explanation": {
+                "ru": "角落 — уголок.",
+                "kk": "角落 — бұрыш.",
+                "en": "角落: corner."
+              },
+              "kind": "gap",
+              "accepted": [
+                "角落"
+              ]
+            },
+            {
+              "id": "shapes-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «центр; центральный (о власти)».",
+                "kk": "Иероглифпен жазыңыз: «орта; орталық (билік)».",
+                "en": "Write in Chinese characters: “centre; central”."
+              },
+              "explanation": {
+                "ru": "中央 (zhōngyāng) — центр; центральный (о власти).",
+                "kk": "中央 (zhōngyāng) — орта; орталық (билік).",
+                "en": "中央 (zhōngyāng) — centre; central."
+              },
+              "kind": "input",
+              "accepted": [
+                "中央"
+              ]
+            },
+            {
+              "id": "shapes-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他在电影里演一个反面人物。 Кого он играет?",
+                "kk": "A: 他在电影里演一个反面人物。 Ол кімді ойнайды?",
+                "en": "A: 他在电影里演一个反面人物。 Whom does he play?"
+              },
+              "explanation": {
+                "ru": "反面人物 — отрицательный герой.",
+                "kk": "反面人物 — жағымсыз кейіпкер.",
+                "en": "反面人物: villain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Злодея",
+                    "kk": "Жағымсыз кейіпкер",
+                    "en": "A villain"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Героя",
+                    "kk": "Батыр",
+                    "en": "A hero"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Врача",
+                    "kk": "Дәрігер",
+                    "en": "A doctor"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-quantities",
+      "draft": {
+        "title": {
+          "ru": "Количество",
+          "kk": "Мөлшер",
+          "en": "Quantities"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: называть суммы, меры и примерное число.",
+                "kk": "Мақсат: сома, өлшем және шамамен санды айту.",
+                "en": "Goal: give totals, measures and rough numbers."
+              },
+              "hanzi": "来的人不止一百个。",
+              "pinyin": "Lái de rén bùzhǐ yìbǎi ge.",
+              "translation": {
+                "ru": "Пришло больше ста человек.",
+                "kk": "Жүзден астам адам келді.",
+                "en": "More than a hundred people came."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "数额",
+                  "pinyin": "shù’é",
+                  "translation": {
+                    "ru": "сумма",
+                    "kk": "сома",
+                    "en": "amount"
+                  }
+                },
+                {
+                  "hanzi": "若干",
+                  "pinyin": "ruògān",
+                  "translation": {
+                    "ru": "несколько, некоторое количество",
+                    "kk": "бірнеше, бірқатар",
+                    "en": "a certain number of"
+                  }
+                },
+                {
+                  "hanzi": "总和",
+                  "pinyin": "zǒnghé",
+                  "translation": {
+                    "ru": "общая сумма",
+                    "kk": "жалпы қосынды",
+                    "en": "sum total"
+                  }
+                },
+                {
+                  "hanzi": "共计",
+                  "pinyin": "gòngjì",
+                  "translation": {
+                    "ru": "итого",
+                    "kk": "барлығы",
+                    "en": "to amount to in total"
+                  }
+                },
+                {
+                  "hanzi": "大体",
+                  "pinyin": "dàtǐ",
+                  "translation": {
+                    "ru": "в целом",
+                    "kk": "негізінен",
+                    "en": "on the whole"
+                  }
+                },
+                {
+                  "hanzi": "大致",
+                  "pinyin": "dàzhì",
+                  "translation": {
+                    "ru": "приблизительно",
+                    "kk": "шамамен",
+                    "en": "roughly"
+                  }
+                },
+                {
+                  "hanzi": "分量",
+                  "pinyin": "fènliàng",
+                  "translation": {
+                    "ru": "вес, порция; весомость",
+                    "kk": "салмақ, мөлшер",
+                    "en": "weight, portion"
+                  }
+                },
+                {
+                  "hanzi": "毫米",
+                  "pinyin": "háomǐ",
+                  "translation": {
+                    "ru": "миллиметр",
+                    "kk": "миллиметр",
+                    "en": "millimetre"
+                  }
+                },
+                {
+                  "hanzi": "磅",
+                  "pinyin": "bàng",
+                  "translation": {
+                    "ru": "фунт",
+                    "kk": "фунт",
+                    "en": "pound"
+                  }
+                },
+                {
+                  "hanzi": "粒",
+                  "pinyin": "lì",
+                  "translation": {
+                    "ru": "счётное слово для зёрен",
+                    "kk": "дәнге есептік сөз",
+                    "en": "measure word for grains"
+                  }
+                },
+                {
+                  "hanzi": "枚",
+                  "pinyin": "méi",
+                  "translation": {
+                    "ru": "счётное слово для монет, медалей",
+                    "kk": "тиын, медальға есептік сөз",
+                    "en": "measure word for coins, medals"
+                  }
+                },
+                {
+                  "hanzi": "番",
+                  "pinyin": "fān",
+                  "translation": {
+                    "ru": "раз; вид (счётное слово)",
+                    "kk": "рет; түр (есептік сөз)",
+                    "en": "time, kind (measure word)"
+                  }
+                },
+                {
+                  "hanzi": "不止",
+                  "pinyin": "bùzhǐ",
+                  "translation": {
+                    "ru": "больше чем; не переставая",
+                    "kk": "…дан астам; тоқтаусыз",
+                    "en": "more than; without end"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "不止 + число; 翻一番",
+                "kk": "不止 + сан; 翻一番",
+                "en": "不止 + number; 翻一番"
+              },
+              "text": {
+                "ru": "不止 перед числом — «больше чем»: 不止一次; после глагола — «без остановки»: 大笑不止. 翻一番 — удвоиться. 一粒米 — рисинка, 一枚金牌 — золотая медаль, 一番话 — речь, слова. 若干 — книжное «несколько»: 若干问题. 共计三千元 — итого три тысячи. 大致 чаще о времени и числе, 大体 — о мнении: 大体同意. 说话有分量 — его слово весит много.",
+                "kk": "不止 сан алдында — «…дан астам»: 不止一次; етістіктен кейін — «тоқтаусыз»: 大笑不止. 翻一番 — екі еселену. 一粒米 — бір дән күріш, 一枚金牌 — алтын медаль, 一番话 — айтқан сөз. 若干 — кітаби «бірнеше»: 若干问题. 共计三千元 — барлығы үш мың. 大致 көбіне уақыт пен санға, 大体 — пікірге: 大体同意. 说话有分量 — сөзі салмақты.",
+                "en": "不止 before a number is “more than”: 不止一次; after a verb “without stopping”: 大笑不止. 翻一番 is to double. 一粒米 is a grain of rice, 一枚金牌 a gold medal, 一番话 a speech. 若干 is formal for “several”: 若干问题. 共计三千元 is three thousand in all. 大致 is more for time and number, 大体 for opinion: 大体同意. 说话有分量 is his words carry weight."
+              },
+              "hanzi": "公司的收入翻了一番。",
+              "pinyin": "Gōngsī de shōurù fān le yì fān.",
+              "translation": {
+                "ru": "Доходы компании удвоились.",
+                "kk": "Компанияның табысы екі еселенді.",
+                "en": "The company’s income doubled."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这次活动一共花了多少钱？\nB：共计三千元，数额不大。\nA：来了多少人？\nB：大致八十个，不止去年的两倍！\nA：礼物呢？\nB：每人一枚纪念币，还有若干小礼物。\nA：午饭分量够吗？\nB：够，一粒米都没剩！大体上大家都很满意。\nA：经理怎么说？\nB：他说了一番话，很有分量。对了，这个盒子重两磅，厚五毫米，能寄吗？\nA：能，把几个盒子的重量加起来，看看总和。",
+              "pinyin": "A: Zhè cì huódòng yígòng huā le duōshao qián?\nB: Gòngjì sānqiān yuán, shù’é bú dà.\nA: Lái le duōshao rén?\nB: Dàzhì bāshí ge, bùzhǐ qùnián de liǎng bèi!\nA: Lǐwù ne?\nB: Měi rén yì méi jìniànbì, hái yǒu ruògān xiǎo lǐwù.\nA: Wǔfàn fènliàng gòu ma?\nB: Gòu, yí lì mǐ dōu méi shèng! Dàtǐ shang dàjiā dōu hěn mǎnyì.\nA: Jīnglǐ zěnme shuō?\nB: Tā shuō le yì fān huà, hěn yǒu fènliàng. Duì le, zhège hézi zhòng liǎng bàng, hòu wǔ háomǐ, néng jì ma?\nA: Néng, bǎ jǐ ge hézi de zhòngliàng jiā qǐlai, kànkan zǒnghé.",
+              "translation": {
+                "ru": "A: Сколько потратили на мероприятие?\nB: Итого три тысячи юаней, сумма небольшая.\nA: Сколько пришло людей?\nB: Примерно восемьдесят, больше чем вдвое против прошлого года!\nA: А подарки?\nB: Каждому памятная монета и ещё несколько мелочей.\nA: Обеда хватило?\nB: Да, ни рисинки не осталось! В целом все довольны.\nA: Что сказал менеджер?\nB: Произнёс весомую речь. Кстати, коробка весит два фунта и толщиной пять миллиметров. Можно отправить?\nA: Можно. Сложи вес всех коробок и посмотри общую сумму.",
+                "kk": "A: Шараға қанша ақша кетті?\nB: Барлығы үш мың юань, сома үлкен емес.\nA: Қанша адам келді?\nB: Шамамен сексен, былтырғыдан екі еседен астам!\nA: Сыйлық ше?\nB: Әрқайсысына бір естелік тиын және бірнеше ұсақ сыйлық.\nA: Түскі ас жетті ме?\nB: Жетті, бір дән күріш қалмады! Негізінен бәрі риза.\nA: Менеджер не деді?\nB: Салмақты сөз айтты. Айтпақшы, қорап екі фунт, қалыңдығы бес миллиметр, жіберуге бола ма?\nA: Болады, қораптардың салмағын қосып, жалпысын қара.",
+                "en": "A: How much did the event cost?\nB: Three thousand yuan in all, not a large amount.\nA: How many came?\nB: Roughly eighty, more than twice last year!\nA: And gifts?\nB: A commemorative coin each, plus a number of small presents.\nA: Were the lunch portions enough?\nB: Yes, not a grain of rice was left! On the whole everyone was pleased.\nA: What did the manager say?\nB: He gave a weighty speech. By the way, this box weighs two pounds and is five millimetres thick. Can it be posted?\nA: Yes, add up the weights of the boxes and see the total."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "quantities-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "数额 — сумма; 毫米 — миллиметр; 共计 — итого; 不止 — больше чем; не переставая.",
+                "kk": "数额 — сома; 毫米 — миллиметр; 共计 — барлығы; 不止 — …дан астам; тоқтаусыз.",
+                "en": "数额 — amount; 毫米 — millimetre; 共计 — to amount to in total; 不止 — more than; without end."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "数额",
+                    "kk": "数额",
+                    "en": "数额"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "毫米",
+                    "kk": "毫米",
+                    "en": "毫米"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "共计",
+                    "kk": "共计",
+                    "en": "共计"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "不止",
+                    "kk": "不止",
+                    "en": "不止"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "миллиметр",
+                    "kk": "миллиметр",
+                    "en": "millimetre"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "итого",
+                    "kk": "барлығы",
+                    "en": "to amount to in total"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "больше чем; не переставая",
+                    "kk": "…дан астам; тоқтаусыз",
+                    "en": "more than; without end"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сумма",
+                    "kk": "сома",
+                    "en": "amount"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "quantities-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одна золотая медаль»:",
+                "kk": "«Бір алтын медаль»:",
+                "en": "“One gold medal”:"
+              },
+              "explanation": {
+                "ru": "枚 — медали и монеты.",
+                "kk": "枚 — медаль мен тиын.",
+                "en": "枚: medals and coins."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一粒金牌",
+                    "kk": "一粒金牌",
+                    "en": "一粒金牌"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一枚金牌",
+                    "kk": "一枚金牌",
+                    "en": "一枚金牌"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一番金牌",
+                    "kk": "一番金牌",
+                    "en": "一番金牌"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "quantities-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я говорил ему не один раз».",
+                "kk": "«Мен оған сан рет айттым» сөйлемін құрастырыңыз.",
+                "en": "Build “I’ve told him more than once”."
+              },
+              "explanation": {
+                "ru": "不止 + число.",
+                "kk": "不止 + сан.",
+                "en": "不止 + number."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一次",
+                    "kk": "一次",
+                    "en": "一次"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不止",
+                    "kk": "不止",
+                    "en": "不止"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟他说过",
+                    "kk": "跟他说过",
+                    "en": "跟他说过"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "quantities-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Продажи удвоились»: 销售翻了一___。",
+                "kk": "«Сату екі еселенді»: 销售翻了一___。",
+                "en": "“Sales doubled”: 销售翻了一___。"
+              },
+              "explanation": {
+                "ru": "翻一番 — удвоиться.",
+                "kk": "翻一番 — екі еселену.",
+                "en": "翻一番: to double."
+              },
+              "kind": "gap",
+              "accepted": [
+                "番",
+                "倍"
+              ]
+            },
+            {
+              "id": "quantities-input",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «несколько, некоторое количество».",
+                "kk": "Иероглифпен жазыңыз: «бірнеше, бірқатар».",
+                "en": "Write in Chinese characters: “a certain number of”."
+              },
+              "explanation": {
+                "ru": "若干 (ruògān) — несколько, некоторое количество.",
+                "kk": "若干 (ruògān) — бірнеше, бірқатар.",
+                "en": "若干 (ruògān) — a certain number of."
+              },
+              "kind": "input",
+              "accepted": [
+                "若干"
+              ]
+            },
+            {
+              "id": "quantities-reading",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我大体同意你的意见。 Что думает говорящий?",
+                "kk": "A: 我大体同意你的意见。 Айтушы не ойлайды?",
+                "en": "A: 我大体同意你的意见。 What does the speaker think?"
+              },
+              "explanation": {
+                "ru": "大体 — в целом.",
+                "kk": "大体 — негізінен.",
+                "en": "大体: on the whole."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Полностью против",
+                    "kk": "Мүлде қарсы",
+                    "en": "Totally against"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Не понял",
+                    "kk": "Түсінбеді",
+                    "en": "Didn’t understand"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В целом согласен",
+                    "kk": "Негізінен келіседі",
+                    "en": "Agrees on the whole"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-transport",
+      "draft": {
+        "title": {
+          "ru": "Транспорт",
+          "kk": "Көлік",
+          "en": "Transport"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о судах, мостах и машинах.",
+                "kk": "Мақсат: кеме, көпір, көлік туралы айту.",
+                "en": "Goal: talk about ships, bridges and cars."
+              },
+              "hanzi": "一艘轮船正驶向港口。",
+              "pinyin": "Yì sōu lúnchuán zhèng shǐ xiàng gǎngkǒu.",
+              "translation": {
+                "ru": "К порту идёт теплоход.",
+                "kk": "Кеме портқа қарай келеді.",
+                "en": "A ship is heading for the port."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "轮船",
+                  "pinyin": "lúnchuán",
+                  "translation": {
+                    "ru": "теплоход, пароход",
+                    "kk": "кеме",
+                    "en": "steamship"
+                  }
+                },
+                {
+                  "hanzi": "船舶",
+                  "pinyin": "chuánbó",
+                  "translation": {
+                    "ru": "суда (собир.)",
+                    "kk": "кемелер (жалпы)",
+                    "en": "shipping, vessels"
+                  }
+                },
+                {
+                  "hanzi": "舱",
+                  "pinyin": "cāng",
+                  "translation": {
+                    "ru": "каюта, салон, трюм",
+                    "kk": "каюта, салон",
+                    "en": "cabin, hold"
+                  }
+                },
+                {
+                  "hanzi": "桨",
+                  "pinyin": "jiǎng",
+                  "translation": {
+                    "ru": "весло",
+                    "kk": "ескек",
+                    "en": "oar"
+                  }
+                },
+                {
+                  "hanzi": "航行",
+                  "pinyin": "hángxíng",
+                  "translation": {
+                    "ru": "плыть, идти курсом",
+                    "kk": "жүзу",
+                    "en": "to sail"
+                  }
+                },
+                {
+                  "hanzi": "舰艇",
+                  "pinyin": "jiàntǐng",
+                  "translation": {
+                    "ru": "военные корабли",
+                    "kk": "әскери кеме",
+                    "en": "naval vessels"
+                  }
+                },
+                {
+                  "hanzi": "艘",
+                  "pinyin": "sōu",
+                  "translation": {
+                    "ru": "счётное слово для кораблей",
+                    "kk": "кемеге есептік сөз",
+                    "en": "measure word for ships"
+                  }
+                },
+                {
+                  "hanzi": "立交桥",
+                  "pinyin": "lìjiāoqiáo",
+                  "translation": {
+                    "ru": "путепровод, развязка",
+                    "kk": "жол айрығы көпірі",
+                    "en": "overpass, flyover"
+                  }
+                },
+                {
+                  "hanzi": "桥梁",
+                  "pinyin": "qiáoliáng",
+                  "translation": {
+                    "ru": "мост (книжн.)",
+                    "kk": "көпір (кітаби)",
+                    "en": "bridge (formal)"
+                  }
+                },
+                {
+                  "hanzi": "隧道",
+                  "pinyin": "suìdào",
+                  "translation": {
+                    "ru": "тоннель",
+                    "kk": "туннель",
+                    "en": "tunnel"
+                  }
+                },
+                {
+                  "hanzi": "轮胎",
+                  "pinyin": "lúntāi",
+                  "translation": {
+                    "ru": "шина",
+                    "kk": "доңғалақ шинасы",
+                    "en": "tyre"
+                  }
+                },
+                {
+                  "hanzi": "引擎",
+                  "pinyin": "yǐnqíng",
+                  "translation": {
+                    "ru": "двигатель",
+                    "kk": "қозғалтқыш",
+                    "en": "engine"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "一艘 / 一辆 / 一架; 穿过隧道",
+                "kk": "一艘 / 一辆 / 一架; 穿过隧道",
+                "en": "一艘 / 一辆 / 一架; 穿过隧道"
+              },
+              "text": {
+                "ru": "Счётные слова: 一艘船, 一辆车, 一架飞机. 船舶 и 桥梁 собирательные, с числом говорят 船 и 桥. 穿过隧道 — проехать тоннель, 上立交桥 — заехать на развязку. 经济舱 / 头等舱 — эконом- и первый класс. 划桨 — грести. 换轮胎 — менять шину. 友谊的桥梁 — мост дружбы.",
+                "kk": "Есептік сөздер: 一艘船, 一辆车, 一架飞机. 船舶 мен 桥梁 — жинақтаушы, санмен 船, 桥. 穿过隧道 — туннельден өту, 上立交桥 — айрыққа шығу. 经济舱 / 头等舱 — эконом және бірінші класс. 划桨 — ескек есу. 换轮胎 — шина ауыстыру. 友谊的桥梁 — достық көпірі.",
+                "en": "Measure words: 一艘船, 一辆车, 一架飞机. 船舶 and 桥梁 are collective; with numbers use 船 and 桥. 穿过隧道 is to go through a tunnel, 上立交桥 to take the flyover. 经济舱 / 头等舱 are economy and first class. 划桨 is to row. 换轮胎 is to change a tyre. 友谊的桥梁 is a bridge of friendship."
+              },
+              "hanzi": "火车穿过了一条长长的隧道。",
+              "pinyin": "Huǒchē chuānguò le yì tiáo chángcháng de suìdào.",
+              "translation": {
+                "ru": "Поезд проехал длинный тоннель.",
+                "kk": "Пойыз ұзын туннельден өтті.",
+                "en": "The train went through a long tunnel."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：怎么去海边最快？\nB：先上立交桥，再穿过隧道，半小时就到。\nA：糟糕，引擎声音不对，轮胎也没气了！\nB：别急，我来换。\nA：到了！看，那么多船舶！\nB：左边那艘是轮船，右边灰色的是舰艇。\nA：轮船在海上航行，晚上睡哪儿？\nB：睡船舱里。我们也可以租条小船，一人一把桨。\nA：远处的桥梁真长啊，咱们划过去吧！",
+              "pinyin": "A: Zěnme qù hǎibiān zuì kuài?\nB: Xiān shàng lìjiāoqiáo, zài chuānguò suìdào, bàn xiǎoshí jiù dào.\nA: Zāogāo, yǐnqíng shēngyīn bú duì, lúntāi yě méi qì le!\nB: Bié jí, wǒ lái huàn.\nA: Dào le! Kàn, nàme duō chuánbó!\nB: Zuǒbian nà sōu shì lúnchuán, yòubian huīsè de shì jiàntǐng.\nA: Lúnchuán zài hǎishàng hángxíng, wǎnshang shuì nǎr?\nB: Shuì chuáncāng li. Wǒmen yě kěyǐ zū tiáo xiǎochuán, yì rén yì bǎ jiǎng.\nA: Yuǎnchù de qiáoliáng zhēn cháng a, zánmen huá guòqu ba!",
+              "translation": {
+                "ru": "A: Как быстрее доехать до моря?\nB: Сначала на развязку, потом через тоннель, полчаса и мы там.\nA: Плохо дело: двигатель шумит и колесо спустило!\nB: Спокойно, я поменяю.\nA: Приехали! Смотри, сколько судов!\nB: Слева теплоход, а серые справа — военные корабли.\nA: Где спят на теплоходе?\nB: В каютах. А мы можем взять лодку, каждому по веслу.\nA: Какой длинный мост вдали, давай доплывём!",
+                "kk": "A: Теңізге қалай тез жетеміз?\nB: Алдымен жол айрығына шығып, туннельден өтсек, жарты сағатта жетеміз.\nA: Әттең, қозғалтқыштың дыбысы дұрыс емес, шина да жарылды!\nB: Абыржыма, ауыстырамын.\nA: Жеттік! Қара, кеме қандай көп!\nB: Сол жақтағы — жолаушы кемесі, оң жақтағы сұрлар — әскери кеме.\nA: Кемеде түнде қайда ұйықтайды?\nB: Каютада. Біз де қайық жалдайық, әрқайсымызға бір ескек.\nA: Анау көпір ұзын екен, соған дейін есейік!",
+                "en": "A: What’s the quickest way to the sea?\nB: Take the flyover, then the tunnel, half an hour in all.\nA: Oh no, the engine sounds wrong and a tyre is flat!\nB: Don’t worry, I’ll change it.\nA: We’re here! Look at all those vessels!\nB: The one on the left is a steamer, the grey ones on the right are naval ships.\nA: Where do people sleep on a voyage?\nB: In cabins. We can hire a small boat too, one oar each.\nA: That bridge in the distance is so long, let’s row over!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "transport-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "隧道 — тоннель; 轮胎 — шина; 桨 — весло; 引擎 — двигатель.",
+                "kk": "隧道 — туннель; 轮胎 — доңғалақ шинасы; 桨 — ескек; 引擎 — қозғалтқыш.",
+                "en": "隧道 — tunnel; 轮胎 — tyre; 桨 — oar; 引擎 — engine."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "隧道",
+                    "kk": "隧道",
+                    "en": "隧道"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "轮胎",
+                    "kk": "轮胎",
+                    "en": "轮胎"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "桨",
+                    "kk": "桨",
+                    "en": "桨"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "引擎",
+                    "kk": "引擎",
+                    "en": "引擎"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "шина",
+                    "kk": "доңғалақ шинасы",
+                    "en": "tyre"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "весло",
+                    "kk": "ескек",
+                    "en": "oar"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "двигатель",
+                    "kk": "қозғалтқыш",
+                    "en": "engine"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "тоннель",
+                    "kk": "туннель",
+                    "en": "tunnel"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "transport-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово у корабля?",
+                "kk": "Кемеге қай есептік сөз?",
+                "en": "Which measure word is for ships?"
+              },
+              "explanation": {
+                "ru": "一艘船.",
+                "kk": "一艘船.",
+                "en": "一艘船."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "艘",
+                    "kk": "艘",
+                    "en": "艘"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "架",
+                    "kk": "架",
+                    "en": "架"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "辆",
+                    "kk": "辆",
+                    "en": "辆"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "transport-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Корабль плывёт по морю».",
+                "kk": "«Кеме теңізде жүзіп барады» сөйлемін құрастырыңыз.",
+                "en": "Build “A big ship is sailing on the sea”."
+              },
+              "explanation": {
+                "ru": "在 + место + 航行.",
+                "kk": "在 + орын + 航行.",
+                "en": "在 + place + 航行."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "航行",
+                    "kk": "航行",
+                    "en": "航行"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "在海上",
+                    "kk": "在海上",
+                    "en": "在海上"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "大船",
+                    "kk": "大船",
+                    "en": "大船"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "一艘",
+                    "kk": "一艘",
+                    "en": "一艘"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "transport-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Поезд едет через тоннель»: 火车正在过___。",
+                "kk": "«Пойыз туннельден өтіп барады»: 火车正在过___。",
+                "en": "“The train is going through a tunnel”: 火车正在过___。"
+              },
+              "explanation": {
+                "ru": "隧道 — тоннель.",
+                "kk": "隧道 — туннель.",
+                "en": "隧道: tunnel."
+              },
+              "kind": "gap",
+              "accepted": [
+                "隧道",
+                "桥"
+              ]
+            },
+            {
+              "id": "transport-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «теплоход, пароход».",
+                "kk": "Иероглифпен жазыңыз: «кеме».",
+                "en": "Write in Chinese characters: “steamship”."
+              },
+              "explanation": {
+                "ru": "轮船 (lúnchuán) — теплоход, пароход.",
+                "kk": "轮船 (lúnchuán) — кеме.",
+                "en": "轮船 (lúnchuán) — steamship."
+              },
+              "kind": "input",
+              "accepted": [
+                "轮船"
+              ]
+            },
+            {
+              "id": "transport-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 您要经济舱还是头等舱？ Где задают вопрос?",
+                "kk": "A: 您要经济舱还是头等舱？ Бұл сұрақ қайда қойылады?",
+                "en": "A: 您要经济舱还是头等舱？ Where is this asked?"
+              },
+              "explanation": {
+                "ru": "舱 — салон самолёта.",
+                "kk": "舱 — ұшақ салоны.",
+                "en": "舱: cabin."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В ресторане",
+                    "kk": "Мейрамханада",
+                    "en": "In a restaurant"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "При покупке авиабилета",
+                    "kk": "Ұшақ билетін алғанда",
+                    "en": "When buying a plane ticket"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В гостинице",
+                    "kk": "Қонақүйде",
+                    "en": "In a hotel"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module13-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 13",
+          "kk": "Қорытынды тест: HSK 6, 13-модуль",
+          "en": "Final quiz: HSK 6, module 13"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 61–65 раздела HSK 6: энергия, физика, формы, количество и транспорт. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 61–65 сабақтары бойынша 10 тапсырма бар: энергия, физика, пішін, мөлшер және көлік. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 61–65 of the HSK 6 section: energy, physics, shapes, quantities and transport. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "energy-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Стимул к учёбе»:",
+                "kk": "«Оқуға ынта»:",
+                "en": "“Motivation to study”:"
+              },
+              "explanation": {
+                "ru": "动力 — то, что движет.",
+                "kk": "动力 — қозғаушы күш.",
+                "en": "动力: what drives you."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "学习的石油",
+                    "kk": "学习的石油",
+                    "en": "学习的石油"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "学习的动力",
+                    "kk": "学习的动力",
+                    "en": "学习的动力"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "学习的储备",
+                    "kk": "学习的储备",
+                    "en": "学习的储备"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "energy-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Бег расходует много энергии».",
+                "kk": "«Жүгіру көп энергия жұмсайды» сөйлемін құрастырыңыз.",
+                "en": "Build “Running uses a lot of energy”."
+              },
+              "explanation": {
+                "ru": "消耗 + 能量.",
+                "kk": "消耗 + 能量.",
+                "en": "消耗 + 能量."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "能量",
+                    "kk": "能量",
+                    "en": "能量"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很多",
+                    "kk": "很多",
+                    "en": "很多"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "会消耗",
+                    "kk": "会消耗",
+                    "en": "会消耗"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "跑步",
+                    "kk": "跑步",
+                    "en": "跑步"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "physics-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сжать файл»: ___文件。",
+                "kk": "«Файлды сығу»: ___文件。",
+                "en": "“To compress a file”: ___文件。"
+              },
+              "explanation": {
+                "ru": "压缩 — сжимать.",
+                "kk": "压缩 — сығу.",
+                "en": "压缩: to compress."
+              },
+              "kind": "gap",
+              "accepted": [
+                "压缩"
+              ]
+            },
+            {
+              "id": "physics-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 两家公司最近有些摩擦。 Что между компаниями?",
+                "kk": "A: 两家公司最近有些摩擦。 Компаниялар арасында не бар?",
+                "en": "A: 两家公司最近有些摩擦。 What is there between the firms?"
+              },
+              "explanation": {
+                "ru": "摩擦 переносно — трения.",
+                "kk": "摩擦 ауыспалы — келіспеушілік.",
+                "en": "摩擦 figuratively: friction."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дружба",
+                    "kk": "Достық",
+                    "en": "Friendship"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Разногласия",
+                    "kk": "Келіспеушілік",
+                    "en": "Friction"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Договор",
+                    "kk": "Келісімшарт",
+                    "en": "A contract"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "shapes-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "椭圆 — овал; 角落 — угол, уголок; 边缘 — край, грань; 轮廓 — контур, очертания.",
+                "kk": "椭圆 — сопақ; 角落 — бұрыш; 边缘 — шет, жиек; 轮廓 — сұлба.",
+                "en": "椭圆 — oval; 角落 — corner; 边缘 — edge; 轮廓 — outline."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "椭圆",
+                    "kk": "椭圆",
+                    "en": "椭圆"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "角落",
+                    "kk": "角落",
+                    "en": "角落"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "边缘",
+                    "kk": "边缘",
+                    "en": "边缘"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "轮廓",
+                    "kk": "轮廓",
+                    "en": "轮廓"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "угол, уголок",
+                    "kk": "бұрыш",
+                    "en": "corner"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "край, грань",
+                    "kk": "шет, жиек",
+                    "en": "edge"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "контур, очертания",
+                    "kk": "сұлба",
+                    "en": "outline"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "овал",
+                    "kk": "сопақ",
+                    "en": "oval"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "shapes-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Если смотреть сбоку»:",
+                "kk": "«Бүйірінен қарасақ»:",
+                "en": "“Seen from the side”:"
+              },
+              "explanation": {
+                "ru": "侧面 — бок.",
+                "kk": "侧面 — бүйір.",
+                "en": "侧面: side."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "从反面看",
+                    "kk": "从反面看",
+                    "en": "从反面看"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "从中央看",
+                    "kk": "从中央看",
+                    "en": "从中央看"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "从侧面看",
+                    "kk": "从侧面看",
+                    "en": "从侧面看"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "quantities-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я говорил ему не один раз».",
+                "kk": "«Мен оған сан рет айттым» сөйлемін құрастырыңыз.",
+                "en": "Build “I’ve told him more than once”."
+              },
+              "explanation": {
+                "ru": "不止 + число.",
+                "kk": "不止 + сан.",
+                "en": "不止 + number."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一次",
+                    "kk": "一次",
+                    "en": "一次"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不止",
+                    "kk": "不止",
+                    "en": "不止"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟他说过",
+                    "kk": "跟他说过",
+                    "en": "跟他说过"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "quantities-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Продажи удвоились»: 销售翻了一___。",
+                "kk": "«Сату екі еселенді»: 销售翻了一___。",
+                "en": "“Sales doubled”: 销售翻了一___。"
+              },
+              "explanation": {
+                "ru": "翻一番 — удвоиться.",
+                "kk": "翻一番 — екі еселену.",
+                "en": "翻一番: to double."
+              },
+              "kind": "gap",
+              "accepted": [
+                "番",
+                "倍"
+              ]
+            },
+            {
+              "id": "transport-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 您要经济舱还是头等舱？ Где задают вопрос?",
+                "kk": "A: 您要经济舱还是头等舱？ Бұл сұрақ қайда қойылады?",
+                "en": "A: 您要经济舱还是头等舱？ Where is this asked?"
+              },
+              "explanation": {
+                "ru": "舱 — салон самолёта.",
+                "kk": "舱 — ұшақ салоны.",
+                "en": "舱: cabin."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В ресторане",
+                    "kk": "Мейрамханада",
+                    "en": "In a restaurant"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "При покупке авиабилета",
+                    "kk": "Ұшақ билетін алғанда",
+                    "en": "When buying a plane ticket"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В гостинице",
+                    "kk": "Қонақүйде",
+                    "en": "In a hotel"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "transport-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «теплоход, пароход».",
+                "kk": "Иероглифпен жазыңыз: «кеме».",
+                "en": "Write in Chinese characters: “steamship”."
+              },
+              "explanation": {
+                "ru": "轮船 (lúnchuán) — теплоход, пароход.",
+                "kk": "轮船 (lúnchuán) — кеме.",
+                "en": "轮船 (lúnchuán) — steamship."
+              },
+              "kind": "input",
+              "accepted": [
+                "轮船"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
