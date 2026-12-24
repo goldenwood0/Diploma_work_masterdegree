@@ -1027,3 +1027,41 @@ test('reminders honor opt-in, verification, onboarding, completed daily goal and
   await worker.processUser(users[0], new Date(+next + 60000)); assert.equal(count, 1);
   assert.equal((await db.reminderDelivery.findFirstOrThrow({ where: { userId: users[0] }, orderBy: { attemptedAt: 'desc' } })).status, 'FAILED');
 });
+
+test('level card counts known words per curriculum and keeps account data private', async () => {
+  await api.get('/api/learning/card').expect(401);
+  const word = (hanzi: string) => ({ hanzi, pinyin: `${fixture}-${hanzi}`, translation: title });
+  const words = ['龘', '龖', '靐', '齉'].map(word);
+  await db.lessonBlock.update({ where: { id: blocks[0] }, data: { kind: 'vocabulary', content: { words } } });
+  const read = async (cookie = session) => (await get('card', cookie).expect(200)).body;
+  const course = (body: any) => body.courses.find((item: any) => item.id === fixture);
+  const empty = await read();
+  assert.equal(empty.profile, null);
+  assert.deepEqual(course(empty), { id: fixture, title, courseLevel: 1, knownWords: 0, totalWords: 4, completedLessons: 0, totalLessons: 2 });
+  const add = (value: ReturnType<typeof word>, interval: number, content: object = value) =>
+    db.reviewCard.create({ data: { userId: users[0], wordKey: `${value.hanzi}|${value.pinyin}`, content, interval } });
+  await add(words[0], 4);
+  await add(words[1], 3);
+  await add(words[2], 0, { ...words[2], knowledge: { status: 'known', source: 'manual' } });
+  await add(word('爨'), 30); // Not in this curriculum.
+  const lesson = await db.lesson.findUniqueOrThrow({ where: { slug: first } });
+  await db.lessonProgress.create({ data: { userId: users[0], lessonId: lesson.id, revision: 1, nextBlock: 3, completedAt: new Date() } });
+  const learned = course(await read());
+  assert.equal(learned.knownWords, 2); assert.equal(learned.completedLessons, 1);
+  assert.equal(course(await read(other)).knownWords, 0);
+  // Level 0 is an alphabet: its signs are not counted as words.
+  await db.courseLevel.update({ where: { id: fixture }, data: { number: 0 } });
+  const alphabet = course(await read());
+  assert.equal(alphabet.courseLevel, 0); assert.equal(alphabet.knownWords, 0); assert.equal(alphabet.totalWords, 0);
+
+  const save = (body: object, cookie = session) => api.put('/api/learning/card').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const photo = `data:image/jpeg;base64,${Buffer.from([0xff, 0xd8, 0xff, 0xd9]).toString('base64')}`;
+  await save({ nickname: '  Дракон  ', avatar: 'dragon', photo: null }).expect(200);
+  await save({ nickname: 'Дракон', avatar: 'dragon', photo }).expect(200);
+  for (const bad of [{ nickname: 'me@example.test' }, { nickname: ' ' }, { nickname: 'x'.repeat(25) }, { avatar: 'unknown' }, { photo: 'data:image/svg+xml;base64,PHN2Zz4=' }, { photo: 'https://example.test/a.jpg' }, { photo: `data:image/jpeg;base64,${Buffer.alloc(61_000, 0xff).toString('base64')}` }])
+    await save({ nickname: 'Дракон', avatar: 'dragon', photo: null, ...bad }).expect(400);
+  const saved = await read();
+  assert.deepEqual(saved.profile, { nickname: 'Дракон', avatar: 'dragon', photo });
+  assert.ok(!JSON.stringify(saved).includes('@example.test'));
+  assert.equal((await read(other)).profile, null);
+});

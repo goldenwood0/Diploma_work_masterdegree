@@ -37,6 +37,17 @@ model User {
   studyActivities StudyActivity[]
   studyTimeEntries StudyTimeEntry[]
   reminderDeliveries ReminderDelivery[]
+  levelCard       LevelCard?
+}
+
+// Shareable level card: a public nickname and avatar, separate from the account name and email.
+model LevelCard {
+  userId    String @id
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nickname  String
+  avatar    String
+  photo     String?
+  updatedAt DateTime @updatedAt
 }
 
 model ReminderDelivery {
