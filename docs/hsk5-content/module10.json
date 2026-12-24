@@ -1,0 +1,2854 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-bank",
+      "draft": {
+        "title": {
+          "ru": "В банке",
+          "kk": "Банкте",
+          "en": "At the bank"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: открыть счёт и обменять деньги.",
+                "kk": "Мақсат: шот ашу және ақша айырбастау.",
+                "en": "Goal: open an account and exchange money."
+              },
+              "hanzi": "我想兑换人民币。",
+              "pinyin": "Wǒ xiǎng duìhuàn rénmínbì.",
+              "translation": {
+                "ru": "Я хочу обменять деньги на юани.",
+                "kk": "Ақшаны юаньға айырбастағым келеді.",
+                "en": "I’d like to change money into yuan."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "账户",
+                  "pinyin": "zhànghù",
+                  "translation": {
+                    "ru": "счёт (в банке)",
+                    "kk": "шот (банкте)",
+                    "en": "account"
+                  }
+                },
+                {
+                  "hanzi": "支票",
+                  "pinyin": "zhīpiào",
+                  "translation": {
+                    "ru": "чек (банковский)",
+                    "kk": "чек (банктік)",
+                    "en": "cheque"
+                  }
+                },
+                {
+                  "hanzi": "贷款",
+                  "pinyin": "dàikuǎn",
+                  "translation": {
+                    "ru": "кредит; брать кредит",
+                    "kk": "несие; несие алу",
+                    "en": "loan; to take a loan"
+                  }
+                },
+                {
+                  "hanzi": "利息",
+                  "pinyin": "lìxī",
+                  "translation": {
+                    "ru": "проценты (по вкладу, кредиту)",
+                    "kk": "пайыз (салым, несие)",
+                    "en": "interest"
+                  }
+                },
+                {
+                  "hanzi": "兑换",
+                  "pinyin": "duìhuàn",
+                  "translation": {
+                    "ru": "обменивать (валюту)",
+                    "kk": "айырбастау (валюта)",
+                    "en": "to exchange"
+                  }
+                },
+                {
+                  "hanzi": "汇率",
+                  "pinyin": "huìlǜ",
+                  "translation": {
+                    "ru": "курс валют",
+                    "kk": "валюта бағамы",
+                    "en": "exchange rate"
+                  }
+                },
+                {
+                  "hanzi": "人民币",
+                  "pinyin": "rénmínbì",
+                  "translation": {
+                    "ru": "юань, жэньминьби",
+                    "kk": "юань",
+                    "en": "renminbi, yuan"
+                  }
+                },
+                {
+                  "hanzi": "挣",
+                  "pinyin": "zhèng",
+                  "translation": {
+                    "ru": "зарабатывать",
+                    "kk": "ақша табу",
+                    "en": "to earn"
+                  }
+                },
+                {
+                  "hanzi": "资金",
+                  "pinyin": "zījīn",
+                  "translation": {
+                    "ru": "средства, капитал",
+                    "kk": "қаражат",
+                    "en": "funds"
+                  }
+                },
+                {
+                  "hanzi": "税",
+                  "pinyin": "shuì",
+                  "translation": {
+                    "ru": "налог",
+                    "kk": "салық",
+                    "en": "tax"
+                  }
+                },
+                {
+                  "hanzi": "柜台",
+                  "pinyin": "guìtái",
+                  "translation": {
+                    "ru": "стойка, окно (в банке), прилавок",
+                    "kk": "касса терезесі, сөре",
+                    "en": "counter"
+                  }
+                },
+                {
+                  "hanzi": "输入",
+                  "pinyin": "shūrù",
+                  "translation": {
+                    "ru": "вводить (данные)",
+                    "kk": "енгізу (дерек)",
+                    "en": "to enter, to input"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把 А 兑换成 Б и 向银行贷款",
+                "kk": "把 А 兑换成 Ә және 向银行贷款",
+                "en": "把 A 兑换成 B and 向银行贷款"
+              },
+              "text": {
+                "ru": "Обмен: 把 + что + (兑)换成 + что: 把美元换成人民币 — доллары на юани. Кредит берут «у банка»: 向银行贷款. 挣 — заработать трудом, 赚 — и прибыль от торговли. 汇率是多少? — какой курс? 输入密码 — введите пароль.",
+                "kk": "Айырбас: 把 + нені + (兑)换成 + неге: 把美元换成人民币 — долларды юаньға. Несиені «банктен» алады: 向银行贷款. 挣 — еңбекпен табу, 赚 — саудадан пайда табу да. 汇率是多少? — бағам қанша? 输入密码 — құпиясөзді енгізіңіз.",
+                "en": "Exchange: 把 + what + (兑)换成 + what: 把美元换成人民币, dollars into yuan. You borrow “from” a bank: 向银行贷款. 挣 is to earn by work, 赚 also to make a profit. 汇率是多少? What’s the rate? 输入密码: enter your password."
+              },
+              "hanzi": "请把这些美元换成人民币。",
+              "pinyin": "Qǐng bǎ zhèxiē měiyuán huànchéng rénmínbì.",
+              "translation": {
+                "ru": "Обменяйте, пожалуйста, эти доллары на юани.",
+                "kk": "Мына долларларды юаньға айырбастап беріңізші.",
+                "en": "Please change these dollars into yuan."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我想开一个账户，再兑换点儿人民币。\nB：请到三号柜台。您换多少？\nA：五百美元。今天的汇率是多少？\nB：一美元换七块一。请输入密码。\nA：好了。如果我想买房，可以向银行贷款吗？\nB：可以，利息不高。您每个月挣多少？\nA：交完税八千左右，不过我的资金不多。\nB：没问题，您填一下这张表。我们现在很少用支票了，都用手机。",
+              "pinyin": "A: Nín hǎo, wǒ xiǎng kāi yí ge zhànghù, zài duìhuàn diǎnr rénmínbì.\nB: Qǐng dào sān hào guìtái. Nín huàn duōshao?\nA: Wǔbǎi měiyuán. Jīntiān de huìlǜ shì duōshao?\nB: Yì měiyuán huàn qī kuài yī. Qǐng shūrù mìmǎ.\nA: Hǎo le. Rúguǒ wǒ xiǎng mǎi fáng, kěyǐ xiàng yínháng dàikuǎn ma?\nB: Kěyǐ, lìxī bù gāo. Nín měi ge yuè zhèng duōshao?\nA: Jiāowán shuì bāqiān zuǒyòu, búguò wǒ de zījīn bù duō.\nB: Méi wèntí, nín tián yíxià zhè zhāng biǎo. Wǒmen xiànzài hěn shǎo yòng zhīpiào le, dōu yòng shǒujī.",
+              "translation": {
+                "ru": "A: Здравствуйте, хочу открыть счёт и обменять деньги на юани.\nB: Пройдите к третьему окну. Сколько меняете?\nA: Пятьсот долларов. Какой сегодня курс?\nB: Семь и один за доллар. Введите пароль.\nA: Готово. А если я захочу купить квартиру, можно взять кредит?\nB: Можно, проценты невысокие. Сколько вы зарабатываете в месяц?\nA: После налогов около восьми тысяч, но накоплений немного.\nB: Ничего, заполните эту форму. Чеками сейчас почти не пользуются, всё через телефон.",
+                "kk": "A: Сәлеметсіз бе, шот ашып, юань айырбастағым келеді.\nB: Үшінші терезеге барыңыз. Қанша айырбастайсыз?\nA: Бес жүз доллар. Бүгінгі бағам қанша?\nB: Бір доллар — жеті юань бір цзяо. Құпиясөзді енгізіңіз.\nA: Болды. Пәтер алғым келсе, банктен несие алуға бола ма?\nB: Болады, пайызы жоғары емес. Айына қанша табасыз?\nA: Салықтан кейін сегіз мыңдай, бірақ қаражатым көп емес.\nB: Оқасы жоқ, мына нысанды толтырыңыз. Қазір чек сирек қолданылады, бәрі телефонмен.",
+                "en": "A: Hello, I’d like to open an account and change some money into yuan.\nB: Counter three, please. How much are you changing?\nA: Five hundred dollars. What’s today’s rate?\nB: Seven point one to the dollar. Please enter your password.\nA: Done. If I want to buy a flat, can I borrow from the bank?\nB: Yes, the interest isn’t high. How much do you earn a month?\nA: About eight thousand after tax, but I don’t have much in savings.\nB: No problem, fill in this form. We rarely use cheques now, everyone uses a phone."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "bank-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "账户 — счёт (в банке); 利息 — проценты (по вкладу, кредиту); 汇率 — курс валют; 税 — налог.",
+                "kk": "账户 — шот (банкте); 利息 — пайыз (салым, несие); 汇率 — валюта бағамы; 税 — салық.",
+                "en": "账户 — account; 利息 — interest; 汇率 — exchange rate; 税 — tax."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "账户",
+                    "kk": "账户",
+                    "en": "账户"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "利息",
+                    "kk": "利息",
+                    "en": "利息"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "汇率",
+                    "kk": "汇率",
+                    "en": "汇率"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "税",
+                    "kk": "税",
+                    "en": "税"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "проценты (по вкладу, кредиту)",
+                    "kk": "пайыз (салым, несие)",
+                    "en": "interest"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "курс валют",
+                    "kk": "валюта бағамы",
+                    "en": "exchange rate"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "налог",
+                    "kk": "салық",
+                    "en": "tax"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "счёт (в банке)",
+                    "kk": "шот (банкте)",
+                    "en": "account"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "bank-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «обменять доллары на юани»?",
+                "kk": "«Долларды юаньға айырбастау» қалай айтылады?",
+                "en": "How do you say “to change dollars into yuan”?"
+              },
+              "explanation": {
+                "ru": "把 + что + 换成 + на что.",
+                "kk": "把 + нені + 换成 + неге.",
+                "en": "把 + what + 换成 + into what."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把美元换成人民币",
+                    "kk": "把美元换成人民币",
+                    "en": "把美元换成人民币"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "把人民币换成美元",
+                    "kk": "把人民币换成美元",
+                    "en": "把人民币换成美元"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "美元把人民币换成",
+                    "kk": "美元把人民币换成",
+                    "en": "美元把人民币换成"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "bank-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он взял кредит в банке».",
+                "kk": "«Ол банктен несие алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He took a loan from the bank”."
+              },
+              "explanation": {
+                "ru": "向 + у кого + 贷款; 了 внутри глагола.",
+                "kk": "向 + кімнен + 贷款; 了 етістік ішінде.",
+                "en": "向 + lender + 贷款; 了 goes inside."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "贷了款",
+                    "kk": "贷了款",
+                    "en": "贷了款"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "银行",
+                    "kk": "银行",
+                    "en": "银行"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "向",
+                    "kk": "向",
+                    "en": "向"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "bank-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Введите пароль»: 请___密码。",
+                "kk": "«Құпиясөзді енгізіңіз»: 请___密码。",
+                "en": "“Please enter your password”: 请___密码。"
+              },
+              "explanation": {
+                "ru": "输入 — ввести данные.",
+                "kk": "输入 — дерек енгізу.",
+                "en": "输入: to enter data."
+              },
+              "kind": "gap",
+              "accepted": [
+                "输入"
+              ]
+            },
+            {
+              "id": "bank-input",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «кредит; брать кредит».",
+                "kk": "Иероглифпен жазыңыз: «несие; несие алу».",
+                "en": "Write in Chinese characters: “loan; to take a loan”."
+              },
+              "explanation": {
+                "ru": "贷款 (dàikuǎn) — кредит; брать кредит.",
+                "kk": "贷款 (dàikuǎn) — несие; несие алу.",
+                "en": "贷款 (dàikuǎn) — loan; to take a loan."
+              },
+              "kind": "input",
+              "accepted": [
+                "贷款"
+              ]
+            },
+            {
+              "id": "bank-reading",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他挣得不多，可是很会节约。 Что сказано о нём?",
+                "kk": "A: 他挣得不多，可是很会节约。 Ол туралы не айтылды?",
+                "en": "A: 他挣得不多，可是很会节约。 What is said about him?"
+              },
+              "explanation": {
+                "ru": "挣得不多 — мало зарабатывает.",
+                "kk": "挣得不多 — аз табады.",
+                "en": "挣得不多: doesn’t earn much."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Много зарабатывает",
+                    "kk": "Көп табады",
+                    "en": "He earns a lot"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Зарабатывает мало, но бережлив",
+                    "kk": "Аз табады, бірақ үнемшіл",
+                    "en": "He earns little but is thrifty"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Берёт кредиты",
+                    "kk": "Несие алады",
+                    "en": "He takes loans"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-bargains",
+      "draft": {
+        "title": {
+          "ru": "Торг уместен",
+          "kk": "Саудаласуға болады",
+          "en": "Haggling welcome"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: торговаться и попросить чек.",
+                "kk": "Мақсат: саудаласу және чек сұрау.",
+                "en": "Goal: haggle and ask for a receipt."
+              },
+              "hanzi": "能不能再优惠一点儿？",
+              "pinyin": "Néng bu néng zài yōuhuì yìdiǎnr?",
+              "translation": {
+                "ru": "Можно ещё немного дешевле?",
+                "kk": "Тағы сәл арзандатуға бола ма?",
+                "en": "Could you give me a slightly better price?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "讨价还价",
+                  "pinyin": "tǎojià huánjià",
+                  "translation": {
+                    "ru": "торговаться",
+                    "kk": "саудаласу",
+                    "en": "to haggle"
+                  }
+                },
+                {
+                  "hanzi": "优惠",
+                  "pinyin": "yōuhuì",
+                  "translation": {
+                    "ru": "скидка, льготный",
+                    "kk": "жеңілдік",
+                    "en": "discount, preferential"
+                  }
+                },
+                {
+                  "hanzi": "商品",
+                  "pinyin": "shāngpǐn",
+                  "translation": {
+                    "ru": "товар",
+                    "kk": "тауар",
+                    "en": "goods"
+                  }
+                },
+                {
+                  "hanzi": "名牌",
+                  "pinyin": "míngpái",
+                  "translation": {
+                    "ru": "известный бренд",
+                    "kk": "белгілі бренд",
+                    "en": "famous brand"
+                  }
+                },
+                {
+                  "hanzi": "发票",
+                  "pinyin": "fāpiào",
+                  "translation": {
+                    "ru": "счёт-фактура, официальный чек",
+                    "kk": "ресми чек, шот-фактура",
+                    "en": "official invoice"
+                  }
+                },
+                {
+                  "hanzi": "收据",
+                  "pinyin": "shōujù",
+                  "translation": {
+                    "ru": "квитанция, расписка",
+                    "kk": "түбіртек",
+                    "en": "receipt"
+                  }
+                },
+                {
+                  "hanzi": "结账",
+                  "pinyin": "jiézhàng",
+                  "translation": {
+                    "ru": "рассчитаться, оплатить счёт",
+                    "kk": "есеп айырысу",
+                    "en": "to pay the bill"
+                  }
+                },
+                {
+                  "hanzi": "高档",
+                  "pinyin": "gāodàng",
+                  "translation": {
+                    "ru": "дорогой, высшего класса (о товаре)",
+                    "kk": "қымбат, жоғары сапалы (тауар)",
+                    "en": "high-end"
+                  }
+                },
+                {
+                  "hanzi": "高级",
+                  "pinyin": "gāojí",
+                  "translation": {
+                    "ru": "высший, продвинутый (уровень)",
+                    "kk": "жоғары (деңгей)",
+                    "en": "advanced, senior"
+                  }
+                },
+                {
+                  "hanzi": "豪华",
+                  "pinyin": "háohuá",
+                  "translation": {
+                    "ru": "роскошный",
+                    "kk": "сәнді, сән-салтанатты",
+                    "en": "luxurious"
+                  }
+                },
+                {
+                  "hanzi": "实用",
+                  "pinyin": "shíyòng",
+                  "translation": {
+                    "ru": "практичный",
+                    "kk": "қолайлы, пайдалы",
+                    "en": "practical"
+                  }
+                },
+                {
+                  "hanzi": "吃亏",
+                  "pinyin": "chīkuī",
+                  "translation": {
+                    "ru": "остаться в проигрыше",
+                    "kk": "зиян шегу, ұтылу",
+                    "en": "to lose out"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Торг и 既…又…",
+                "kk": "Саудаласу және 既…又…",
+                "en": "Haggling and 既…又…"
+              },
+              "text": {
+                "ru": "既 А 又 Б — «и А, и Б» об одном предмете: 既好看又实用. Торг: 太贵了，便宜点儿吧! — 不能再低了. 高档 — о классе вещей и мест, 高级 — об уровне: 高级汉语, 高级经理. 发票 — документ для отчётности, 收据 — простая расписка. 吃亏 — отделяемое: 吃了亏.",
+                "kk": "既 А 又 Ә — бір зат туралы «әрі А, әрі Ә»: 既好看又实用. Саудаласу: 太贵了，便宜点儿吧! — 不能再低了. 高档 — зат пен орын санаты, 高级 — деңгей: 高级汉语, 高级经理. 发票 — есеп құжаты, 收据 — жай түбіртек. 吃亏 бөлінеді: 吃了亏.",
+                "en": "既 A 又 B is “both A and B” of one thing: 既好看又实用. Haggling: 太贵了，便宜点儿吧! — 不能再低了. 高档 is the class of goods or places, 高级 the level: 高级汉语, 高级经理. 发票 is an official document, 收据 a simple receipt. 吃亏 splits: 吃了亏."
+              },
+              "hanzi": "这个包既便宜又实用。",
+              "pinyin": "Zhège bāo jì piányi yòu shíyòng.",
+              "translation": {
+                "ru": "Эта сумка и недорогая, и практичная.",
+                "kk": "Бұл сөмке әрі арзан, әрі қолайлы.",
+                "en": "This bag is both cheap and practical."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这双皮鞋多少钱？\nB：八百。这是名牌，高档商品。\nA：太贵了！我不要豪华的，只要实用的。五百行不行？\nB：你真会讨价还价！七百，再低我就吃亏了。\nA：六百五，我买两双。\nB：好吧，给你优惠，两双一千三。\nA：在哪儿结账？我要发票。\nB：在前面。对不起，今天发票没有了，先给您一张收据，行吗？",
+              "pinyin": "A: Zhè shuāng píxié duōshao qián?\nB: Bābǎi. Zhè shì míngpái, gāodàng shāngpǐn.\nA: Tài guì le! Wǒ bú yào háohuá de, zhǐ yào shíyòng de. Wǔbǎi xíng bu xíng?\nB: Nǐ zhēn huì tǎojià huánjià! Qībǎi, zài dī wǒ jiù chīkuī le.\nA: Liùbǎi wǔ, wǒ mǎi liǎng shuāng.\nB: Hǎo ba, gěi nǐ yōuhuì, liǎng shuāng yìqiān sān.\nA: Zài nǎr jiézhàng? Wǒ yào fāpiào.\nB: Zài qiánmiàn. Duìbuqǐ, jīntiān fāpiào méiyǒu le, xiān gěi nín yì zhāng shōujù, xíng ma?",
+              "translation": {
+                "ru": "A: Сколько стоят эти туфли?\nB: Восемьсот. Это известный бренд, товар высшего класса.\nA: Дорого! Мне не нужна роскошь, нужно практичное. Пятьсот?\nB: Умеете торговаться! Семьсот, дешевле мне в убыток.\nA: Шестьсот пятьдесят, возьму две пары.\nB: Ладно, сделаю скидку: две пары за тысячу триста.\nA: Где оплатить? Мне нужен официальный чек.\nB: Там, впереди. Простите, чеки сегодня закончились, дам пока квитанцию, хорошо?",
+                "kk": "A: Мына туфли қанша тұрады?\nB: Сегіз жүз. Бұл белгілі бренд, жоғары сапалы тауар.\nA: Тым қымбат! Маған сәндісі емес, қолайлысы керек. Бес жүзге бересіз бе?\nB: Саудаласуға шебер екенсіз! Жеті жүз, одан төмен болса ұтыламын.\nA: Алты жүз елу, екі жұп аламын.\nB: Жарайды, жеңілдік жасайын, екі жұбы мың үш жүз.\nA: Қайда төлеймін? Маған ресми чек керек.\nB: Алдыңғы жақта. Кешіріңіз, бүгін чек бітіп қалды, әзірге түбіртек берейін, бола ма?",
+                "en": "A: How much are these leather shoes?\nB: Eight hundred. They’re a famous brand, high-end goods.\nA: Too expensive! I don’t need luxury, just something practical. Five hundred?\nB: You know how to haggle! Seven hundred, any lower and I lose out.\nA: Six fifty, and I’ll take two pairs.\nB: All right, a discount for you: two pairs for thirteen hundred.\nA: Where do I pay? I need an invoice.\nB: Over there. I’m sorry, we’ve run out of invoices today, may I give you a receipt for now?"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "bargains-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "商品 — товар; 发票 — счёт-фактура, официальный чек; 名牌 — известный бренд; 优惠 — скидка, льготный.",
+                "kk": "商品 — тауар; 发票 — ресми чек, шот-фактура; 名牌 — белгілі бренд; 优惠 — жеңілдік.",
+                "en": "商品 — goods; 发票 — official invoice; 名牌 — famous brand; 优惠 — discount, preferential."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "商品",
+                    "kk": "商品",
+                    "en": "商品"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "发票",
+                    "kk": "发票",
+                    "en": "发票"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "名牌",
+                    "kk": "名牌",
+                    "en": "名牌"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "优惠",
+                    "kk": "优惠",
+                    "en": "优惠"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "счёт-фактура, официальный чек",
+                    "kk": "ресми чек, шот-фактура",
+                    "en": "official invoice"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "известный бренд",
+                    "kk": "белгілі бренд",
+                    "en": "famous brand"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "скидка, льготный",
+                    "kk": "жеңілдік",
+                    "en": "discount, preferential"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "товар",
+                    "kk": "тауар",
+                    "en": "goods"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "bargains-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «и красивый, и практичный»?",
+                "kk": "«Әрі әдемі, әрі қолайлы» қалай айтылады?",
+                "en": "How do you say “both pretty and practical”?"
+              },
+              "explanation": {
+                "ru": "既 + первое + 又 + второе.",
+                "kk": "既 + біріншісі + 又 + екіншісі.",
+                "en": "既 + first + 又 + second."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "又好看既实用",
+                    "kk": "又好看既实用",
+                    "en": "又好看既实用"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "好看既又实用",
+                    "kk": "好看既又实用",
+                    "en": "好看既又实用"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "既好看又实用",
+                    "kk": "既好看又实用",
+                    "en": "既好看又实用"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "bargains-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дешевле я останусь в проигрыше».",
+                "kk": "«Одан арзан болса, мен ұтыламын» сөйлемін құрастырыңыз.",
+                "en": "Build “Any cheaper and I’ll lose out”."
+              },
+              "explanation": {
+                "ru": "再 + условие, … 就 + следствие.",
+                "kk": "再 + шарт, … 就 + салдар.",
+                "en": "再 + condition, … 就 + result."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "吃亏了",
+                    "kk": "吃亏了",
+                    "en": "吃亏了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "就",
+                    "kk": "就",
+                    "en": "就"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "再便宜，",
+                    "kk": "再便宜，",
+                    "en": "再便宜，"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "bargains-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Официант, счёт!»: 服务员，___！",
+                "kk": "«Даяшы, есеп!»: 服务员，___！",
+                "en": "“Waiter, the bill!”: 服务员，___！"
+              },
+              "explanation": {
+                "ru": "结账 — рассчитаться.",
+                "kk": "结账 — есеп айырысу.",
+                "en": "结账: to pay the bill."
+              },
+              "kind": "gap",
+              "accepted": [
+                "结账"
+              ]
+            },
+            {
+              "id": "bargains-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «рассчитаться, оплатить счёт».",
+                "kk": "Иероглифпен жазыңыз: «есеп айырысу».",
+                "en": "Write in Chinese characters: “to pay the bill”."
+              },
+              "explanation": {
+                "ru": "结账 (jiézhàng) — рассчитаться, оплатить счёт.",
+                "kk": "结账 (jiézhàng) — есеп айырысу.",
+                "en": "结账 (jiézhàng) — to pay the bill."
+              },
+              "kind": "input",
+              "accepted": [
+                "结账"
+              ]
+            },
+            {
+              "id": "bargains-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 名牌太贵，我买实用的就行。 Что важно для A?",
+                "kk": "A: 名牌太贵，我买实用的就行。 A үшін не маңызды?",
+                "en": "A: 名牌太贵，我买实用的就行。 What matters to A?"
+              },
+              "explanation": {
+                "ru": "实用的就行 — достаточно практичного.",
+                "kk": "实用的就行 — қолайлысы жетеді.",
+                "en": "实用的就行: practical is enough."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Практичность",
+                    "kk": "Қолайлылық",
+                    "en": "Practicality"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Известная марка",
+                    "kk": "Белгілі бренд",
+                    "en": "A famous brand"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Роскошный вид",
+                    "kk": "Сәнді түрі",
+                    "en": "A luxurious look"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-economy",
+      "draft": {
+        "title": {
+          "ru": "Экономика",
+          "kk": "Экономика",
+          "en": "The economy"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать об экономике города или страны.",
+                "kk": "Мақсат: қала не ел экономикасы туралы айту.",
+                "en": "Goal: talk about the economy of a city or country."
+              },
+              "hanzi": "我们国家的农业很重要。",
+              "pinyin": "Wǒmen guójiā de nóngyè hěn zhòngyào.",
+              "translation": {
+                "ru": "Сельское хозяйство очень важно для нашей страны.",
+                "kk": "Еліміз үшін ауыл шаруашылығы өте маңызды.",
+                "en": "Agriculture is very important in our country."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "商业",
+                  "pinyin": "shāngyè",
+                  "translation": {
+                    "ru": "торговля, коммерция",
+                    "kk": "сауда, коммерция",
+                    "en": "commerce"
+                  }
+                },
+                {
+                  "hanzi": "工业",
+                  "pinyin": "gōngyè",
+                  "translation": {
+                    "ru": "промышленность",
+                    "kk": "өнеркәсіп",
+                    "en": "industry"
+                  }
+                },
+                {
+                  "hanzi": "农业",
+                  "pinyin": "nóngyè",
+                  "translation": {
+                    "ru": "сельское хозяйство",
+                    "kk": "ауыл шаруашылығы",
+                    "en": "agriculture"
+                  }
+                },
+                {
+                  "hanzi": "企业",
+                  "pinyin": "qǐyè",
+                  "translation": {
+                    "ru": "предприятие",
+                    "kk": "кәсіпорын",
+                    "en": "enterprise"
+                  }
+                },
+                {
+                  "hanzi": "市场",
+                  "pinyin": "shìchǎng",
+                  "translation": {
+                    "ru": "рынок",
+                    "kk": "нарық",
+                    "en": "market"
+                  }
+                },
+                {
+                  "hanzi": "投资",
+                  "pinyin": "tóuzī",
+                  "translation": {
+                    "ru": "инвестировать, инвестиции",
+                    "kk": "инвестиция салу",
+                    "en": "to invest, investment"
+                  }
+                },
+                {
+                  "hanzi": "股票",
+                  "pinyin": "gǔpiào",
+                  "translation": {
+                    "ru": "акции",
+                    "kk": "акция",
+                    "en": "stocks, shares"
+                  }
+                },
+                {
+                  "hanzi": "进口",
+                  "pinyin": "jìnkǒu",
+                  "translation": {
+                    "ru": "импортировать",
+                    "kk": "импорттау",
+                    "en": "to import"
+                  }
+                },
+                {
+                  "hanzi": "出口",
+                  "pinyin": "chūkǒu",
+                  "translation": {
+                    "ru": "экспортировать; выход",
+                    "kk": "экспорттау; шығу",
+                    "en": "to export; exit"
+                  }
+                },
+                {
+                  "hanzi": "消费",
+                  "pinyin": "xiāofèi",
+                  "translation": {
+                    "ru": "потреблять, тратить",
+                    "kk": "тұтыну",
+                    "en": "to consume, to spend"
+                  }
+                },
+                {
+                  "hanzi": "生产",
+                  "pinyin": "shēngchǎn",
+                  "translation": {
+                    "ru": "производить",
+                    "kk": "өндіру",
+                    "en": "to produce"
+                  }
+                },
+                {
+                  "hanzi": "财产",
+                  "pinyin": "cáichǎn",
+                  "translation": {
+                    "ru": "имущество",
+                    "kk": "мүлік",
+                    "en": "property"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "从…进口, 向…出口 и 以…为主",
+                "kk": "从…进口, 向…出口 және 以…为主",
+                "en": "从…进口, 向…出口 and 以…为主"
+              },
+              "text": {
+                "ru": "Откуда ввозят: 从 + страна + 进口; куда вывозят: 向 + страна + 出口. Главное в хозяйстве: 以 + что + 为主: 以农业为主 — в основном сельское хозяйство. 投资 + куда: 投资工业 или 在…投资. 出口 — ещё и «выход» в метро. 市场 — и базар, и рынок в экономике.",
+                "kk": "Қайдан әкеледі: 从 + ел + 进口; қайда шығарады: 向 + ел + 出口. Негізгісі: 以 + не + 为主: 以农业为主 — негізінен ауыл шаруашылығы. 投资 + қайда: 投资工业 немесе 在…投资. 出口 — метродағы «шығу» да. 市场 — базар да, нарық та.",
+                "en": "Imported from: 从 + country + 进口; exported to: 向 + country + 出口. The mainstay: 以 + what + 为主: 以农业为主, mainly agriculture. 投资 + where: 投资工业 or 在…投资. 出口 is also a metro “exit”. 市场 is both a marketplace and the market in economics."
+              },
+              "hanzi": "我们从中国进口汽车，向中国出口牛肉。",
+              "pinyin": "Wǒmen cóng Zhōngguó jìnkǒu qìchē, xiàng Zhōngguó chūkǒu niúròu.",
+              "translation": {
+                "ru": "Мы ввозим из Китая машины, а вывозим в Китай говядину.",
+                "kk": "Біз Қытайдан көлік әкеліп, Қытайға сиыр етін шығарамыз.",
+                "en": "We import cars from China and export beef to China."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你家乡的经济怎么样？\nB：以前以农业为主，现在工业和商业发展得很快。\nA：有什么大企业吗？\nB：有一家生产汽车的，向很多国家出口。\nA：那你们从国外进口什么？\nB：主要是电脑和手机，市场很大，年轻人喜欢消费。\nA：你也投资吗？\nB：我买过股票，结果少了一半！现在我最大的财产就是这辆自行车。",
+              "pinyin": "A: Nǐ jiāxiāng de jīngjì zěnmeyàng?\nB: Yǐqián yǐ nóngyè wéi zhǔ, xiànzài gōngyè hé shāngyè fāzhǎn de hěn kuài.\nA: Yǒu shénme dà qǐyè ma?\nB: Yǒu yì jiā shēngchǎn qìchē de, xiàng hěn duō guójiā chūkǒu.\nA: Nà nǐmen cóng guówài jìnkǒu shénme?\nB: Zhǔyào shì diànnǎo hé shǒujī, shìchǎng hěn dà, niánqīngrén xǐhuan xiāofèi.\nA: Nǐ yě tóuzī ma?\nB: Wǒ mǎiguo gǔpiào, jiéguǒ shǎo le yíbàn! Xiànzài wǒ zuì dà de cáichǎn jiù shì zhè liàng zìxíngchē.",
+              "translation": {
+                "ru": "A: Как с экономикой в твоих родных местах?\nB: Раньше жили в основном сельским хозяйством, а теперь быстро растут промышленность и торговля.\nA: Есть крупные предприятия?\nB: Есть одно, выпускает машины и продаёт их во многие страны.\nA: А что вы ввозите из-за границы?\nB: В основном компьютеры и телефоны. Рынок большой, молодёжь любит тратить.\nA: Ты тоже инвестируешь?\nB: Покупал акции, и денег стало вдвое меньше! Теперь моё главное имущество — этот велосипед.",
+                "kk": "A: Туған жеріңнің экономикасы қалай?\nB: Бұрын негізінен ауыл шаруашылығы еді, қазір өнеркәсіп пен сауда тез дамып жатыр.\nA: Ірі кәсіпорын бар ма?\nB: Көлік шығаратын біреуі бар, көп елге экспорттайды.\nA: Ал шетелден не әкелесіңдер?\nB: Негізінен компьютер мен телефон. Нарық үлкен, жастар ақша жұмсағанды ұнатады.\nA: Сен де инвестиция саласың ба?\nB: Акция сатып алып едім, ақшам екі есе азайды! Қазір ең үлкен мүлкім — осы велосипед.",
+                "en": "A: How is the economy in your hometown?\nB: It used to be mainly agriculture, now industry and commerce are growing fast.\nA: Are there any big enterprises?\nB: One that makes cars and exports to many countries.\nA: And what do you import?\nB: Mostly computers and phones. The market is big, young people like spending.\nA: Do you invest too?\nB: I bought shares once and lost half! Now my biggest asset is this bicycle."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "economy-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "工业 — промышленность; 农业 — сельское хозяйство; 股票 — акции; 财产 — имущество.",
+                "kk": "工业 — өнеркәсіп; 农业 — ауыл шаруашылығы; 股票 — акция; 财产 — мүлік.",
+                "en": "工业 — industry; 农业 — agriculture; 股票 — stocks, shares; 财产 — property."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "工业",
+                    "kk": "工业",
+                    "en": "工业"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "农业",
+                    "kk": "农业",
+                    "en": "农业"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "股票",
+                    "kk": "股票",
+                    "en": "股票"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "财产",
+                    "kk": "财产",
+                    "en": "财产"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сельское хозяйство",
+                    "kk": "ауыл шаруашылығы",
+                    "en": "agriculture"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "акции",
+                    "kk": "акция",
+                    "en": "stocks, shares"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "имущество",
+                    "kk": "мүлік",
+                    "en": "property"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "промышленность",
+                    "kk": "өнеркәсіп",
+                    "en": "industry"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "economy-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «в основном сельское хозяйство»?",
+                "kk": "«Негізінен ауыл шаруашылығы» қалай айтылады?",
+                "en": "How do you say “mainly agriculture”?"
+              },
+              "explanation": {
+                "ru": "以 + что + 为主.",
+                "kk": "以 + не + 为主.",
+                "en": "以 + what + 为主."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "为主以农业",
+                    "kk": "为主以农业",
+                    "en": "为主以农业"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "以农业为主",
+                    "kk": "以农业为主",
+                    "en": "以农业为主"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "以为主农业",
+                    "kk": "以为主农业",
+                    "en": "以为主农业"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "economy-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы импортируем фрукты из Китая».",
+                "kk": "«Біз Қытайдан жеміс импорттаймыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We import fruit from China”."
+              },
+              "explanation": {
+                "ru": "从 + откуда + 进口 + что.",
+                "kk": "从 + қайдан + 进口 + не.",
+                "en": "从 + source + 进口 + goods."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "水果",
+                    "kk": "水果",
+                    "en": "水果"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "进口",
+                    "kk": "进口",
+                    "en": "进口"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "从中国",
+                    "kk": "从中国",
+                    "en": "从中国"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "economy-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Завод производит машины»: 这家企业___汽车。",
+                "kk": "«Бұл кәсіпорын көлік өндіреді»: 这家企业___汽车。",
+                "en": "“This enterprise produces cars”: 这家企业___汽车。"
+              },
+              "explanation": {
+                "ru": "生产 — производить.",
+                "kk": "生产 — өндіру.",
+                "en": "生产: to produce."
+              },
+              "kind": "gap",
+              "accepted": [
+                "生产"
+              ]
+            },
+            {
+              "id": "economy-input",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «рынок».",
+                "kk": "Иероглифпен жазыңыз: «нарық».",
+                "en": "Write in Chinese characters: “market”."
+              },
+              "explanation": {
+                "ru": "市场 (shìchǎng) — рынок.",
+                "kk": "市场 (shìchǎng) — нарық.",
+                "en": "市场 (shìchǎng) — market."
+              },
+              "kind": "input",
+              "accepted": [
+                "市场"
+              ]
+            },
+            {
+              "id": "economy-reading",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 地铁站的出口在哪儿？ Что ищет A?",
+                "kk": "A: 地铁站的出口在哪儿？ A не іздейді?",
+                "en": "A: 地铁站的出口在哪儿？ What is A looking for?"
+              },
+              "explanation": {
+                "ru": "出口 здесь — выход.",
+                "kk": "出口 мұнда — шығу.",
+                "en": "Here 出口 means exit."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Рынок",
+                    "kk": "Базар",
+                    "en": "A market"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Экспортную фирму",
+                    "kk": "Экспорттаушы компания",
+                    "en": "An export firm"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Выход из метро",
+                    "kk": "Метродан шығу",
+                    "en": "The metro exit"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-factory",
+      "draft": {
+        "title": {
+          "ru": "На заводе",
+          "kk": "Зауытта",
+          "en": "At the factory"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать, как делают вещь и из чего она состоит.",
+                "kk": "Мақсат: заттың қалай және неден жасалатынын сипаттау.",
+                "en": "Goal: describe how something is made and what it consists of."
+              },
+              "hanzi": "这台机器是中国制造的。",
+              "pinyin": "Zhè tái jīqì shì Zhōngguó zhìzào de.",
+              "translation": {
+                "ru": "Эта машина сделана в Китае.",
+                "kk": "Бұл машина Қытайда жасалған.",
+                "en": "This machine is made in China."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "产品",
+                  "pinyin": "chǎnpǐn",
+                  "translation": {
+                    "ru": "продукция, изделие",
+                    "kk": "өнім",
+                    "en": "product"
+                  }
+                },
+                {
+                  "hanzi": "原料",
+                  "pinyin": "yuánliào",
+                  "translation": {
+                    "ru": "сырьё",
+                    "kk": "шикізат",
+                    "en": "raw material"
+                  }
+                },
+                {
+                  "hanzi": "零件",
+                  "pinyin": "língjiàn",
+                  "translation": {
+                    "ru": "деталь, запчасть",
+                    "kk": "бөлшек",
+                    "en": "part, component"
+                  }
+                },
+                {
+                  "hanzi": "机器",
+                  "pinyin": "jīqì",
+                  "translation": {
+                    "ru": "машина, станок",
+                    "kk": "машина, станок",
+                    "en": "machine"
+                  }
+                },
+                {
+                  "hanzi": "工厂",
+                  "pinyin": "gōngchǎng",
+                  "translation": {
+                    "ru": "завод, фабрика",
+                    "kk": "зауыт, фабрика",
+                    "en": "factory"
+                  }
+                },
+                {
+                  "hanzi": "工人",
+                  "pinyin": "gōngrén",
+                  "translation": {
+                    "ru": "рабочий",
+                    "kk": "жұмысшы",
+                    "en": "worker"
+                  }
+                },
+                {
+                  "hanzi": "工程师",
+                  "pinyin": "gōngchéngshī",
+                  "translation": {
+                    "ru": "инженер",
+                    "kk": "инженер",
+                    "en": "engineer"
+                  }
+                },
+                {
+                  "hanzi": "制造",
+                  "pinyin": "zhìzào",
+                  "translation": {
+                    "ru": "производить, изготавливать (промышленно)",
+                    "kk": "шығару, жасау (өнеркәсіп)",
+                    "en": "to manufacture"
+                  }
+                },
+                {
+                  "hanzi": "制作",
+                  "pinyin": "zhìzuò",
+                  "translation": {
+                    "ru": "делать, мастерить",
+                    "kk": "жасау (қолмен, шығармашылық)",
+                    "en": "to make, to craft"
+                  }
+                },
+                {
+                  "hanzi": "成分",
+                  "pinyin": "chéngfèn",
+                  "translation": {
+                    "ru": "состав, компонент",
+                    "kk": "құрам",
+                    "en": "ingredient, composition"
+                  }
+                },
+                {
+                  "hanzi": "手工",
+                  "pinyin": "shǒugōng",
+                  "translation": {
+                    "ru": "ручная работа",
+                    "kk": "қол еңбегі",
+                    "en": "handwork"
+                  }
+                },
+                {
+                  "hanzi": "安装",
+                  "pinyin": "ānzhuāng",
+                  "translation": {
+                    "ru": "устанавливать, монтировать",
+                    "kk": "орнату",
+                    "en": "to install"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "制造 и 制作",
+                "kk": "制造 және 制作",
+                "en": "制造 and 制作"
+              },
+              "text": {
+                "ru": "制造 — массовое производство машин: 制造汽车; 制作 — делать руками или создавать: 制作蛋糕, 制作电影. Чьё производство: 中国制造. Происхождение: 是 + кто/где + глагол + 的. 安装 + в место: 把空调安装在墙上. 手工 ставят перед глаголом: 手工制作.",
+                "kk": "制造 — машинаны жаппай шығару: 制造汽车; 制作 — қолмен жасау не шығармашылық: 制作蛋糕, 制作电影. Қай жердікі: 中国制造. Шығу тегі: 是 + кім/қайда + етістік + 的. 安装 + орынға: 把空调安装在墙上. 手工 етістік алдында: 手工制作.",
+                "en": "制造 is mass production of machines: 制造汽车; 制作 is making by hand or creating: 制作蛋糕, 制作电影. Where from: 中国制造. Origin: 是 + who/where + verb + 的. 安装 + place: 把空调安装在墙上. 手工 goes before the verb: 手工制作."
+              },
+              "hanzi": "这个包是手工制作的，所以比较贵。",
+              "pinyin": "Zhège bāo shì shǒugōng zhìzuò de, suǒyǐ bǐjiào guì.",
+              "translation": {
+                "ru": "Эта сумка сделана вручную, поэтому довольно дорогая.",
+                "kk": "Бұл сөмке қолмен жасалған, сондықтан қымбаттау.",
+                "en": "This bag is handmade, so it’s rather expensive."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：欢迎参观我们的工厂！这里主要制造汽车零件。\nB：有多少工人？\nA：三百多个，还有二十位工程师。\nB：这些机器是自己安装的吗？\nA：对，都是工程师安装的。原料从这儿进去，产品从那边出来。\nB：真快！有没有手工制作的？\nA：很少，只有这种小零件要手工做。\nB：这是什么金属？成分是什么？\nA：主要是钢，还有一点儿别的。",
+              "pinyin": "A: Huānyíng cānguān wǒmen de gōngchǎng! Zhèlǐ zhǔyào zhìzào qìchē língjiàn.\nB: Yǒu duōshao gōngrén?\nA: Sānbǎi duō ge, hái yǒu èrshí wèi gōngchéngshī.\nB: Zhèxiē jīqì shì zìjǐ ānzhuāng de ma?\nA: Duì, dōu shì gōngchéngshī ānzhuāng de. Yuánliào cóng zhèr jìnqu, chǎnpǐn cóng nàbiān chūlai.\nB: Zhēn kuài! Yǒu méiyǒu shǒugōng zhìzuò de?\nA: Hěn shǎo, zhǐyǒu zhè zhǒng xiǎo língjiàn yào shǒugōng zuò.\nB: Zhè shì shénme jīnshǔ? Chéngfèn shì shénme?\nA: Zhǔyào shì gāng, hái yǒu yìdiǎnr bié de.",
+              "translation": {
+                "ru": "A: Добро пожаловать на наш завод! Здесь в основном делают детали для машин.\nB: Сколько тут рабочих?\nA: Больше трёхсот и ещё двадцать инженеров.\nB: Станки вы ставили сами?\nA: Да, их устанавливали инженеры. Сырьё входит здесь, а продукция выходит там.\nB: Как быстро! А что-нибудь делают вручную?\nA: Мало что, только вот такие мелкие детали.\nB: Что это за металл? Какой состав?\nA: В основном сталь и ещё немного другого.",
+                "kk": "A: Зауытымызға қош келдіңіз! Мұнда негізінен көлік бөлшектері жасалады.\nB: Қанша жұмысшы бар?\nA: Үш жүзден астам, тағы жиырма инженер.\nB: Бұл станоктарды өздеріңіз орнаттыңыздар ма?\nA: Иә, бәрін инженерлер орнатты. Шикізат мына жерден кіреді, өнім ана жақтан шығады.\nB: Қандай жылдам! Қолмен жасалатыны бар ма?\nA: Аз, тек мынадай ұсақ бөлшектер қолмен жасалады.\nB: Бұл қандай металл? Құрамы қандай?\nA: Негізінен болат, тағы аздап басқасы бар.",
+                "en": "A: Welcome to our factory! We mainly make car parts here.\nB: How many workers are there?\nA: Over three hundred, plus twenty engineers.\nB: Did you install these machines yourselves?\nA: Yes, the engineers installed them all. Raw materials go in here and products come out over there.\nB: So fast! Is anything made by hand?\nA: Very little, only small parts like this.\nB: What metal is this? What’s in it?\nA: Mostly steel, with a little of something else."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "factory-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "原料 — сырьё; 零件 — деталь, запчасть; 工人 — рабочий; 机器 — машина, станок.",
+                "kk": "原料 — шикізат; 零件 — бөлшек; 工人 — жұмысшы; 机器 — машина, станок.",
+                "en": "原料 — raw material; 零件 — part, component; 工人 — worker; 机器 — machine."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "原料",
+                    "kk": "原料",
+                    "en": "原料"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "零件",
+                    "kk": "零件",
+                    "en": "零件"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "工人",
+                    "kk": "工人",
+                    "en": "工人"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "机器",
+                    "kk": "机器",
+                    "en": "机器"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "деталь, запчасть",
+                    "kk": "бөлшек",
+                    "en": "part, component"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "рабочий",
+                    "kk": "жұмысшы",
+                    "en": "worker"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "машина, станок",
+                    "kk": "машина, станок",
+                    "en": "machine"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сырьё",
+                    "kk": "шикізат",
+                    "en": "raw material"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "factory-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое слово подходит для торта, сделанного дома?",
+                "kk": "Үйде жасалған тортқа қай сөз келеді?",
+                "en": "Which word fits a home-made cake?"
+              },
+              "explanation": {
+                "ru": "制作 — делать руками; 制造 — промышленно.",
+                "kk": "制作 — қолмен жасау; 制造 — өнеркәсіпте.",
+                "en": "制作: make by hand; 制造: manufacture."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "制作",
+                    "kk": "制作",
+                    "en": "制作"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "制造",
+                    "kk": "制造",
+                    "en": "制造"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "安装",
+                    "kk": "安装",
+                    "en": "安装"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "factory-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эту машину сделали в Китае».",
+                "kk": "«Бұл көлік Қытайда жасалған» сөйлемін құрастырыңыз.",
+                "en": "Build “This car was made in China”."
+              },
+              "explanation": {
+                "ru": "是 + где + глагол + 的.",
+                "kk": "是 + қайда + етістік + 的.",
+                "en": "是 + where + verb + 的."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "制造的",
+                    "kk": "制造的",
+                    "en": "制造的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "在中国",
+                    "kk": "在中国",
+                    "en": "在中国"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这辆车",
+                    "kk": "这辆车",
+                    "en": "这辆车"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "factory-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мастер установил кондиционер»: 师傅把空调___好了。",
+                "kk": "«Шебер кондиционерді орнатты»: 师傅把空调___好了。",
+                "en": "“The repairman installed the air conditioner”: 师傅把空调___好了。"
+              },
+              "explanation": {
+                "ru": "安装 — устанавливать технику.",
+                "kk": "安装 — техника орнату.",
+                "en": "安装: to install."
+              },
+              "kind": "gap",
+              "accepted": [
+                "安装"
+              ]
+            },
+            {
+              "id": "factory-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «завод, фабрика».",
+                "kk": "Иероглифпен жазыңыз: «зауыт, фабрика».",
+                "en": "Write in Chinese characters: “factory”."
+              },
+              "explanation": {
+                "ru": "工厂 (gōngchǎng) — завод, фабрика.",
+                "kk": "工厂 (gōngchǎng) — зауыт, фабрика.",
+                "en": "工厂 (gōngchǎng) — factory."
+              },
+              "kind": "input",
+              "accepted": [
+                "工厂"
+              ]
+            },
+            {
+              "id": "factory-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 买吃的以前，我先看成分。 На что смотрит A?",
+                "kk": "A: 买吃的以前，我先看成分。 A неге қарайды?",
+                "en": "A: 买吃的以前，我先看成分。 What does A check?"
+              },
+              "explanation": {
+                "ru": "成分 — состав.",
+                "kk": "成分 — құрам.",
+                "en": "成分: ingredients."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "На цену",
+                    "kk": "Бағасына",
+                    "en": "The price"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "На состав",
+                    "kk": "Құрамына",
+                    "en": "The ingredients"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На срок",
+                    "kk": "Мерзіміне",
+                    "en": "The date"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-sales",
+      "draft": {
+        "title": {
+          "ru": "Продажи",
+          "kk": "Сатылым",
+          "en": "Sales"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: порекомендовать товар и обсудить риск.",
+                "kk": "Мақсат: тауар ұсыну және тәуекелді талқылау.",
+                "en": "Goal: recommend a product and discuss risk."
+              },
+              "hanzi": "请给我推荐一本书。",
+              "pinyin": "Qǐng gěi wǒ tuījiàn yì běn shū.",
+              "translation": {
+                "ru": "Порекомендуйте мне книгу, пожалуйста.",
+                "kk": "Маған бір кітап ұсыныңызшы.",
+                "en": "Please recommend me a book."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "销售",
+                  "pinyin": "xiāoshòu",
+                  "translation": {
+                    "ru": "продавать, сбыт",
+                    "kk": "сату, өткізу",
+                    "en": "to sell, sales"
+                  }
+                },
+                {
+                  "hanzi": "推广",
+                  "pinyin": "tuīguǎng",
+                  "translation": {
+                    "ru": "продвигать, распространять",
+                    "kk": "ілгерілету, тарату",
+                    "en": "to promote, to spread"
+                  }
+                },
+                {
+                  "hanzi": "推荐",
+                  "pinyin": "tuījiàn",
+                  "translation": {
+                    "ru": "рекомендовать",
+                    "kk": "ұсыну, кеңес беру",
+                    "en": "to recommend"
+                  }
+                },
+                {
+                  "hanzi": "宣传",
+                  "pinyin": "xuānchuán",
+                  "translation": {
+                    "ru": "рекламировать, пропагандировать",
+                    "kk": "насихаттау, жарнамалау",
+                    "en": "to publicise"
+                  }
+                },
+                {
+                  "hanzi": "营业",
+                  "pinyin": "yíngyè",
+                  "translation": {
+                    "ru": "работать (о магазине)",
+                    "kk": "жұмыс істеу (дүкен)",
+                    "en": "to be open for business"
+                  }
+                },
+                {
+                  "hanzi": "经营",
+                  "pinyin": "jīngyíng",
+                  "translation": {
+                    "ru": "вести дело, управлять",
+                    "kk": "кәсіп жүргізу",
+                    "en": "to run (a business)"
+                  }
+                },
+                {
+                  "hanzi": "破产",
+                  "pinyin": "pòchǎn",
+                  "translation": {
+                    "ru": "обанкротиться",
+                    "kk": "банкрот болу",
+                    "en": "to go bankrupt"
+                  }
+                },
+                {
+                  "hanzi": "风险",
+                  "pinyin": "fēngxiǎn",
+                  "translation": {
+                    "ru": "риск",
+                    "kk": "тәуекел",
+                    "en": "risk"
+                  }
+                },
+                {
+                  "hanzi": "冒险",
+                  "pinyin": "màoxiǎn",
+                  "translation": {
+                    "ru": "рисковать",
+                    "kk": "тәуекелге бару",
+                    "en": "to take a risk"
+                  }
+                },
+                {
+                  "hanzi": "上当",
+                  "pinyin": "shàngdàng",
+                  "translation": {
+                    "ru": "попасться на обман",
+                    "kk": "алданып қалу",
+                    "en": "to be fooled"
+                  }
+                },
+                {
+                  "hanzi": "优势",
+                  "pinyin": "yōushì",
+                  "translation": {
+                    "ru": "преимущество",
+                    "kk": "артықшылық",
+                    "en": "advantage"
+                  }
+                },
+                {
+                  "hanzi": "扩大",
+                  "pinyin": "kuòdà",
+                  "translation": {
+                    "ru": "расширять",
+                    "kk": "кеңейту",
+                    "en": "to expand"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "有…的优势 и 冒…的风险",
+                "kk": "有…的优势 және 冒…的风险",
+                "en": "有…的优势 and 冒…的风险"
+              },
+              "text": {
+                "ru": "Преимущество: 我们有价格的优势. Рисковать: 冒险 или 冒很大的风险. Рекомендовать: 向/给 + кому + 推荐 + что. 营业时间 — часы работы. 上当 — отделяемое: 上了他的当 — попался на его уловку. 扩大 — о масштабе, 增加 — о числе.",
+                "kk": "Артықшылық: 我们有价格的优势. Тәуекел: 冒险 немесе 冒很大的风险. Ұсыну: 向/给 + кімге + 推荐 + не. 营业时间 — жұмыс уақыты. 上当 бөлінеді: 上了他的当 — оның айласына түсті. 扩大 — көлем, 增加 — сан туралы.",
+                "en": "Advantage: 我们有价格的优势. To take a risk: 冒险 or 冒很大的风险. To recommend: 向/给 + person + 推荐 + thing. 营业时间 is opening hours. 上当 splits: 上了他的当, fell for his trick. 扩大 is about scale, 增加 about number."
+              },
+              "hanzi": "我不想冒这么大的风险。",
+              "pinyin": "Wǒ bù xiǎng mào zhème dà de fēngxiǎn.",
+              "translation": {
+                "ru": "Я не хочу так сильно рисковать.",
+                "kk": "Мұндай үлкен тәуекелге барғым келмейді.",
+                "en": "I don’t want to take such a big risk."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的小店经营得怎么样？\nB：去年差点儿破产，今年销售好多了。\nA：你是怎么推广的？\nB：在网上宣传，老顾客也给我们推荐新顾客。\nA：你们的优势是什么？\nB：质量好，不骗人，顾客不会上当。营业时间也长，早上七点就开门。\nA：想不想扩大？再开一家？\nB：想，可是要贷款，风险太大，我不想冒险。",
+              "pinyin": "A: Nǐ de xiǎo diàn jīngyíng de zěnmeyàng?\nB: Qùnián chàdiǎnr pòchǎn, jīnnián xiāoshòu hǎo duō le.\nA: Nǐ shì zěnme tuīguǎng de?\nB: Zài wǎngshàng xuānchuán, lǎo gùkè yě gěi wǒmen tuījiàn xīn gùkè.\nA: Nǐmen de yōushì shì shénme?\nB: Zhìliàng hǎo, bú piàn rén, gùkè bú huì shàngdàng. Yíngyè shíjiān yě cháng, zǎoshang qī diǎn jiù kāi mén.\nA: Xiǎng bu xiǎng kuòdà? Zài kāi yì jiā?\nB: Xiǎng, kěshì yào dàikuǎn, fēngxiǎn tài dà, wǒ bù xiǎng màoxiǎn.",
+              "translation": {
+                "ru": "A: Как дела у твоего магазинчика?\nB: В прошлом году чуть не разорились, а в этом продажи намного лучше.\nA: Как ты его продвигал?\nB: Рекламировал в интернете, да и постоянные клиенты приводят новых.\nA: В чём ваше преимущество?\nB: Качество хорошее, никого не обманываем, покупатель не попадётся. И работаем долго, открываемся в семь утра.\nA: Не хочешь расшириться, открыть ещё один?\nB: Хочу, но нужен кредит, риск слишком большой, не хочу рисковать.",
+                "kk": "A: Дүкеніңнің жұмысы қалай?\nB: Былтыр банкрот бола жаздадым, биыл сатылым әлдеқайда жақсы.\nA: Қалай ілгерілеттің?\nB: Интернетте жарнамаладым, тұрақты клиенттер де жаңаларын ұсынады.\nA: Артықшылықтарың не?\nB: Сапасы жақсы, алдамаймыз, сатып алушы алданбайды. Жұмыс уақыты да ұзақ, таңғы жетіде ашамыз.\nA: Кеңейткің келмей ме? Тағы біреуін ашсаң ше?\nB: Келеді, бірақ несие керек, тәуекелі үлкен, тәуекелге барғым келмейді.",
+                "en": "A: How is your little shop doing?\nB: Last year we nearly went bankrupt, this year sales are much better.\nA: How did you promote it?\nB: I advertised online, and regular customers recommend us to new ones.\nA: What’s your advantage?\nB: Good quality and honesty, customers won’t be fooled. We’re open long hours too, from seven in the morning.\nA: Don’t you want to expand and open another?\nB: I do, but I’d need a loan. The risk is too big, I don’t want to take it."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "sales-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "销售 — продавать, сбыт; 风险 — риск; 优势 — преимущество; 破产 — обанкротиться.",
+                "kk": "销售 — сату, өткізу; 风险 — тәуекел; 优势 — артықшылық; 破产 — банкрот болу.",
+                "en": "销售 — to sell, sales; 风险 — risk; 优势 — advantage; 破产 — to go bankrupt."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "销售",
+                    "kk": "销售",
+                    "en": "销售"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "风险",
+                    "kk": "风险",
+                    "en": "风险"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "优势",
+                    "kk": "优势",
+                    "en": "优势"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "破产",
+                    "kk": "破产",
+                    "en": "破产"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "риск",
+                    "kk": "тәуекел",
+                    "en": "risk"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "преимущество",
+                    "kk": "артықшылық",
+                    "en": "advantage"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "обанкротиться",
+                    "kk": "банкрот болу",
+                    "en": "to go bankrupt"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "продавать, сбыт",
+                    "kk": "сату, өткізу",
+                    "en": "to sell, sales"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "sales-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я попался на его обман»?",
+                "kk": "«Мен оның алдауына түстім» қалай айтылады?",
+                "en": "How do you say “I fell for his trick”?"
+              },
+              "explanation": {
+                "ru": "上当 разделяется: 上了 + чей + 的当.",
+                "kk": "上当 бөлінеді: 上了 + кімнің + 的当.",
+                "en": "上当 splits: 上了 + whose + 的当."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我上当了他。",
+                    "kk": "我上当了他。",
+                    "en": "我上当了他。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我被他上当。",
+                    "kk": "我被他上当。",
+                    "en": "我被他上当。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我上了他的当。",
+                    "kk": "我上了他的当。",
+                    "en": "我上了他的当。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "sales-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Друг порекомендовал мне этот фильм».",
+                "kk": "«Досым маған бұл фильмді ұсынды» сөйлемін құрастырыңыз.",
+                "en": "Build “A friend recommended this film to me”."
+              },
+              "explanation": {
+                "ru": "给 + кому + 推荐 + что.",
+                "kk": "给 + кімге + 推荐 + не.",
+                "en": "给 + person + 推荐 + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这部电影",
+                    "kk": "这部电影",
+                    "en": "这部电影"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "推荐了",
+                    "kk": "推荐了",
+                    "en": "推荐了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "给我",
+                    "kk": "给我",
+                    "en": "给我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "朋友",
+                    "kk": "朋友",
+                    "en": "朋友"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "sales-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Магазин работает с 9 утра»: 商店早上九点开始___。",
+                "kk": "«Дүкен таңғы 9-дан жұмыс істейді»: 商店早上九点开始___。",
+                "en": "“The shop opens for business at nine”: 商店早上九点开始___。"
+              },
+              "explanation": {
+                "ru": "营业 — работать для посетителей.",
+                "kk": "营业 — келушілерге жұмыс істеу.",
+                "en": "营业: to be open."
+              },
+              "kind": "gap",
+              "accepted": [
+                "营业"
+              ]
+            },
+            {
+              "id": "sales-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «рекомендовать».",
+                "kk": "Иероглифпен жазыңыз: «ұсыну, кеңес беру».",
+                "en": "Write in Chinese characters: “to recommend”."
+              },
+              "explanation": {
+                "ru": "推荐 (tuījiàn) — рекомендовать.",
+                "kk": "推荐 (tuījiàn) — ұсыну, кеңес беру.",
+                "en": "推荐 (tuījiàn) — to recommend."
+              },
+              "kind": "input",
+              "accepted": [
+                "推荐"
+              ]
+            },
+            {
+              "id": "sales-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他很会经营，三年开了五家饭馆。 Что сказано о нём?",
+                "kk": "A: 他很会经营，三年开了五家饭馆。 Ол туралы не айтылды?",
+                "en": "A: 他很会经营，三年开了五家饭馆。 What is said about him?"
+              },
+              "explanation": {
+                "ru": "很会经营 — хорошо ведёт бизнес.",
+                "kk": "很会经营 — кәсіпті жақсы жүргізеді.",
+                "en": "很会经营: good at running a business."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он умело ведёт дело",
+                    "kk": "Кәсіпті шебер жүргізеді",
+                    "en": "He runs his business well"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он разорился",
+                    "kk": "Банкрот болды",
+                    "en": "He went bankrupt"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он повар",
+                    "kk": "Ол аспаз",
+                    "en": "He is a cook"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module10-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 10",
+          "kk": "Қорытынды тест: HSK 5, 10-модуль",
+          "en": "Final quiz: HSK 5, module 10"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 46–50 раздела HSK 5: банк, покупки, экономика, завод и продажи. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 46–50 сабақтары бойынша 10 тапсырма бар: банк, сатып алу, экономика, зауыт және сатылым. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 46–50 of the HSK 5 section: banks, bargains, the economy, factories and sales. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "bank-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «обменять доллары на юани»?",
+                "kk": "«Долларды юаньға айырбастау» қалай айтылады?",
+                "en": "How do you say “to change dollars into yuan”?"
+              },
+              "explanation": {
+                "ru": "把 + что + 换成 + на что.",
+                "kk": "把 + нені + 换成 + неге.",
+                "en": "把 + what + 换成 + into what."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把美元换成人民币",
+                    "kk": "把美元换成人民币",
+                    "en": "把美元换成人民币"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "把人民币换成美元",
+                    "kk": "把人民币换成美元",
+                    "en": "把人民币换成美元"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "美元把人民币换成",
+                    "kk": "美元把人民币换成",
+                    "en": "美元把人民币换成"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "bank-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он взял кредит в банке».",
+                "kk": "«Ол банктен несие алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He took a loan from the bank”."
+              },
+              "explanation": {
+                "ru": "向 + у кого + 贷款; 了 внутри глагола.",
+                "kk": "向 + кімнен + 贷款; 了 етістік ішінде.",
+                "en": "向 + lender + 贷款; 了 goes inside."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "贷了款",
+                    "kk": "贷了款",
+                    "en": "贷了款"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "银行",
+                    "kk": "银行",
+                    "en": "银行"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "向",
+                    "kk": "向",
+                    "en": "向"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "bargains-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Официант, счёт!»: 服务员，___！",
+                "kk": "«Даяшы, есеп!»: 服务员，___！",
+                "en": "“Waiter, the bill!”: 服务员，___！"
+              },
+              "explanation": {
+                "ru": "结账 — рассчитаться.",
+                "kk": "结账 — есеп айырысу.",
+                "en": "结账: to pay the bill."
+              },
+              "kind": "gap",
+              "accepted": [
+                "结账"
+              ]
+            },
+            {
+              "id": "bargains-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 名牌太贵，我买实用的就行。 Что важно для A?",
+                "kk": "A: 名牌太贵，我买实用的就行。 A үшін не маңызды?",
+                "en": "A: 名牌太贵，我买实用的就行。 What matters to A?"
+              },
+              "explanation": {
+                "ru": "实用的就行 — достаточно практичного.",
+                "kk": "实用的就行 — қолайлысы жетеді.",
+                "en": "实用的就行: practical is enough."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Практичность",
+                    "kk": "Қолайлылық",
+                    "en": "Practicality"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Известная марка",
+                    "kk": "Белгілі бренд",
+                    "en": "A famous brand"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Роскошный вид",
+                    "kk": "Сәнді түрі",
+                    "en": "A luxurious look"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "economy-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "工业 — промышленность; 农业 — сельское хозяйство; 股票 — акции; 财产 — имущество.",
+                "kk": "工业 — өнеркәсіп; 农业 — ауыл шаруашылығы; 股票 — акция; 财产 — мүлік.",
+                "en": "工业 — industry; 农业 — agriculture; 股票 — stocks, shares; 财产 — property."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "工业",
+                    "kk": "工业",
+                    "en": "工业"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "农业",
+                    "kk": "农业",
+                    "en": "农业"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "股票",
+                    "kk": "股票",
+                    "en": "股票"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "财产",
+                    "kk": "财产",
+                    "en": "财产"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сельское хозяйство",
+                    "kk": "ауыл шаруашылығы",
+                    "en": "agriculture"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "акции",
+                    "kk": "акция",
+                    "en": "stocks, shares"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "имущество",
+                    "kk": "мүлік",
+                    "en": "property"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "промышленность",
+                    "kk": "өнеркәсіп",
+                    "en": "industry"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "economy-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «в основном сельское хозяйство»?",
+                "kk": "«Негізінен ауыл шаруашылығы» қалай айтылады?",
+                "en": "How do you say “mainly agriculture”?"
+              },
+              "explanation": {
+                "ru": "以 + что + 为主.",
+                "kk": "以 + не + 为主.",
+                "en": "以 + what + 为主."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "为主以农业",
+                    "kk": "为主以农业",
+                    "en": "为主以农业"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "以农业为主",
+                    "kk": "以农业为主",
+                    "en": "以农业为主"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "以为主农业",
+                    "kk": "以为主农业",
+                    "en": "以为主农业"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "factory-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эту машину сделали в Китае».",
+                "kk": "«Бұл көлік Қытайда жасалған» сөйлемін құрастырыңыз.",
+                "en": "Build “This car was made in China”."
+              },
+              "explanation": {
+                "ru": "是 + где + глагол + 的.",
+                "kk": "是 + қайда + етістік + 的.",
+                "en": "是 + where + verb + 的."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "制造的",
+                    "kk": "制造的",
+                    "en": "制造的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "在中国",
+                    "kk": "在中国",
+                    "en": "在中国"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这辆车",
+                    "kk": "这辆车",
+                    "en": "这辆车"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "factory-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мастер установил кондиционер»: 师傅把空调___好了。",
+                "kk": "«Шебер кондиционерді орнатты»: 师傅把空调___好了。",
+                "en": "“The repairman installed the air conditioner”: 师傅把空调___好了。"
+              },
+              "explanation": {
+                "ru": "安装 — устанавливать технику.",
+                "kk": "安装 — техника орнату.",
+                "en": "安装: to install."
+              },
+              "kind": "gap",
+              "accepted": [
+                "安装"
+              ]
+            },
+            {
+              "id": "sales-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他很会经营，三年开了五家饭馆。 Что сказано о нём?",
+                "kk": "A: 他很会经营，三年开了五家饭馆。 Ол туралы не айтылды?",
+                "en": "A: 他很会经营，三年开了五家饭馆。 What is said about him?"
+              },
+              "explanation": {
+                "ru": "很会经营 — хорошо ведёт бизнес.",
+                "kk": "很会经营 — кәсіпті жақсы жүргізеді.",
+                "en": "很会经营: good at running a business."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он умело ведёт дело",
+                    "kk": "Кәсіпті шебер жүргізеді",
+                    "en": "He runs his business well"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он разорился",
+                    "kk": "Банкрот болды",
+                    "en": "He went bankrupt"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он повар",
+                    "kk": "Ол аспаз",
+                    "en": "He is a cook"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "sales-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «рекомендовать».",
+                "kk": "Иероглифпен жазыңыз: «ұсыну, кеңес беру».",
+                "en": "Write in Chinese characters: “to recommend”."
+              },
+              "explanation": {
+                "ru": "推荐 (tuījiàn) — рекомендовать.",
+                "kk": "推荐 (tuījiàn) — ұсыну, кеңес беру.",
+                "en": "推荐 (tuījiàn) — to recommend."
+              },
+              "kind": "input",
+              "accepted": [
+                "推荐"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
