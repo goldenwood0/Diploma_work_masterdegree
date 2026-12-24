@@ -1,0 +1,2854 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-tastes",
+      "draft": {
+        "title": {
+          "ru": "О вкусах",
+          "kk": "Талғам туралы",
+          "en": "Matters of taste"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, какую еду любишь, и сравнить вкусы.",
+                "kk": "Мақсат: қандай тамақты ұнататыныңды айту және дәмдерді салыстыру.",
+                "en": "Goal: say what food you like and compare tastes."
+              },
+              "hanzi": "我喜欢清淡的口味。",
+              "pinyin": "Wǒ xǐhuan qīngdàn de kǒuwèi.",
+              "translation": {
+                "ru": "Я люблю лёгкий, неострый вкус.",
+                "kk": "Мен жеңіл, тұзы аз дәмді ұнатамын.",
+                "en": "I like light flavours."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "点心",
+                  "pinyin": "diǎnxin",
+                  "translation": {
+                    "ru": "выпечка, закуски к чаю",
+                    "kk": "тәтті тағам, шайға арналған жеңіл ас",
+                    "en": "pastries, light snacks"
+                  }
+                },
+                {
+                  "hanzi": "冰激凌",
+                  "pinyin": "bīngjīlíng",
+                  "translation": {
+                    "ru": "мороженое",
+                    "kk": "балмұздақ",
+                    "en": "ice cream"
+                  }
+                },
+                {
+                  "hanzi": "零食",
+                  "pinyin": "língshí",
+                  "translation": {
+                    "ru": "снеки, перекус",
+                    "kk": "жеңіл тіскебасар",
+                    "en": "snacks"
+                  }
+                },
+                {
+                  "hanzi": "馒头",
+                  "pinyin": "mántou",
+                  "translation": {
+                    "ru": "паровая булочка",
+                    "kk": "буға піскен тоқаш",
+                    "en": "steamed bun"
+                  }
+                },
+                {
+                  "hanzi": "口味",
+                  "pinyin": "kǒuwèi",
+                  "translation": {
+                    "ru": "вкус (блюда), вкусы (предпочтения)",
+                    "kk": "дәм, талғам",
+                    "en": "flavour, taste"
+                  }
+                },
+                {
+                  "hanzi": "清淡",
+                  "pinyin": "qīngdàn",
+                  "translation": {
+                    "ru": "лёгкий, неострый (о еде)",
+                    "kk": "жеңіл, ащы емес (тамақ)",
+                    "en": "light (food)"
+                  }
+                },
+                {
+                  "hanzi": "淡",
+                  "pinyin": "dàn",
+                  "translation": {
+                    "ru": "слабый, пресный, бледный",
+                    "kk": "әлсіз, тұзы аз, ақшыл",
+                    "en": "weak, bland, pale"
+                  }
+                },
+                {
+                  "hanzi": "浓",
+                  "pinyin": "nóng",
+                  "translation": {
+                    "ru": "крепкий, густой",
+                    "kk": "қою, күшті",
+                    "en": "strong, thick"
+                  }
+                },
+                {
+                  "hanzi": "嫩",
+                  "pinyin": "nèn",
+                  "translation": {
+                    "ru": "нежный (о мясе)",
+                    "kk": "жұмсақ, балғын (ет)",
+                    "en": "tender"
+                  }
+                },
+                {
+                  "hanzi": "臭",
+                  "pinyin": "chòu",
+                  "translation": {
+                    "ru": "вонючий",
+                    "kk": "сасық",
+                    "en": "smelly"
+                  }
+                },
+                {
+                  "hanzi": "胃口",
+                  "pinyin": "wèikǒu",
+                  "translation": {
+                    "ru": "аппетит",
+                    "kk": "тәбет",
+                    "en": "appetite"
+                  }
+                },
+                {
+                  "hanzi": "营养",
+                  "pinyin": "yíngyǎng",
+                  "translation": {
+                    "ru": "питательные вещества, питание",
+                    "kk": "қоректік заттар, нәр",
+                    "en": "nutrition"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "看起来, 闻起来, 吃起来",
+                "kk": "看起来, 闻起来, 吃起来",
+                "en": "看起来, 闻起来, 吃起来"
+              },
+              "text": {
+                "ru": "Глагол чувства + 起来 — «на вид, на запах, на вкус»: 看起来很嫩 — на вид нежное, 吃起来有点儿淡 — на вкус пресновато. 对…没有胃口 — «нет аппетита». 淡 — мало соли или слабый чай, 清淡 — похвала: лёгкая еда. Антоним 淡 — 浓 (чай, вкус) или 咸 (соль).",
+                "kk": "Сезім етістігі + 起来 — «көрінісі, иісі, дәмі бойынша»: 看起来很嫩 — көрінісі жұмсақ, 吃起来有点儿淡 — тұзы аздау. 没有胃口 — тәбет жоқ. 淡 — тұзы аз не әлсіз шай, 清淡 — мақтау: жеңіл тамақ. 淡 сөзінің антонимі — 浓 (шай, дәм) немесе 咸 (тұз).",
+                "en": "A sense verb + 起来 is “it looks, smells, tastes”: 看起来很嫩, it looks tender, 吃起来有点儿淡, it tastes a bit bland. 没有胃口 is “no appetite”. 淡 means little salt or weak tea, 清淡 is praise: light food. The opposite of 淡 is 浓 (tea, flavour) or 咸 (salt)."
+              },
+              "hanzi": "这块肉看起来很嫩，吃起来有点儿淡。",
+              "pinyin": "Zhè kuài ròu kàn qǐlai hěn nèn, chī qǐlai yǒudiǎnr dàn.",
+              "translation": {
+                "ru": "Это мясо на вид нежное, а на вкус пресновато.",
+                "kk": "Бұл ет көрінісі жұмсақ, бірақ тұзы аздау.",
+                "en": "This meat looks tender but tastes a bit bland."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么只吃了半个馒头？没胃口吗？\nB：下午零食吃多了，还吃了两个冰激凌。\nA：零食没有营养！尝尝这个鱼，很嫩。\nB：味道不错，就是有点儿淡。\nA：我妈妈口味清淡，家里的菜都这样。\nB：我喜欢味道浓的，比如臭豆腐。\nA：臭豆腐？太臭了！\nB：味道臭，吃起来香。吃完饭喝杯浓茶，再来点儿点心吧。",
+              "pinyin": "A: Nǐ zěnme zhǐ chī le bàn ge mántou? Méi wèikǒu ma?\nB: Xiàwǔ língshí chī duō le, hái chī le liǎng ge bīngjīlíng.\nA: Língshí méiyǒu yíngyǎng! Chángchang zhège yú, hěn nèn.\nB: Wèidào búcuò, jiùshì yǒudiǎnr dàn.\nA: Wǒ māma kǒuwèi qīngdàn, jiā li de cài dōu zhèyàng.\nB: Wǒ xǐhuan wèidào nóng de, bǐrú chòu dòufu.\nA: Chòu dòufu? Tài chòu le!\nB: Wèidào chòu, chī qǐlai xiāng. Chī wán fàn hē bēi nóng chá, zài lái diǎnr diǎnxin ba.",
+              "translation": {
+                "ru": "A: Почему ты съел только полбулочки? Нет аппетита?\nB: Днём переел снеков, да ещё два мороженых съел.\nA: В снеках нет ничего питательного! Попробуй рыбу, она нежная.\nB: Вкусно, только пресновато.\nA: Мама любит лёгкую еду, у нас всё так готовят.\nB: А я люблю насыщенный вкус, например вонючий тофу.\nA: Вонючий тофу? Он ужасно пахнет!\nB: Запах неприятный, а на вкус отлично. После еды выпьем крепкого чая с выпечкой.",
+                "kk": "A: Неге тоқаштың жартысын ғана жедің? Тәбетің жоқ па?\nB: Түстен кейін тіскебасарды көп жеп қойдым, тағы екі балмұздақ жедім.\nA: Тіскебасарда нәр жоқ! Мына балықты татып көр, жұмсақ.\nB: Дәмі жақсы, тек тұзы аздау.\nA: Анам жеңіл тамақты ұнатады, үйдегі тағамның бәрі осындай.\nB: Мен дәмі қоюын ұнатамын, мысалы, сасық тофу.\nA: Сасық тофу ма? Тым сасық қой!\nB: Иісі жаман, бірақ жегенде дәмді. Тамақтан кейін қою шай ішіп, тәтті жейік.",
+                "en": "A: Why did you only eat half a bun? No appetite?\nB: I had too many snacks this afternoon, and two ice creams.\nA: Snacks have no nutrition! Try this fish, it’s tender.\nB: It’s good, just a bit bland.\nA: My mum likes light flavours, all our food is like this.\nB: I like strong flavours, like stinky tofu.\nA: Stinky tofu? It smells awful!\nB: It smells bad but tastes great. After the meal let’s have some strong tea and pastries."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "tastes-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "零食 — снеки, перекус; 胃口 — аппетит; 营养 — питательные вещества, питание; 点心 — выпечка, закуски к чаю.",
+                "kk": "零食 — жеңіл тіскебасар; 胃口 — тәбет; 营养 — қоректік заттар, нәр; 点心 — тәтті тағам, шайға арналған жеңіл ас.",
+                "en": "零食 — snacks; 胃口 — appetite; 营养 — nutrition; 点心 — pastries, light snacks."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "零食",
+                    "kk": "零食",
+                    "en": "零食"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "胃口",
+                    "kk": "胃口",
+                    "en": "胃口"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "营养",
+                    "kk": "营养",
+                    "en": "营养"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "点心",
+                    "kk": "点心",
+                    "en": "点心"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "аппетит",
+                    "kk": "тәбет",
+                    "en": "appetite"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "питательные вещества, питание",
+                    "kk": "қоректік заттар, нәр",
+                    "en": "nutrition"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "выпечка, закуски к чаю",
+                    "kk": "тәтті тағам, шайға арналған жеңіл ас",
+                    "en": "pastries, light snacks"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "снеки, перекус",
+                    "kk": "жеңіл тіскебасар",
+                    "en": "snacks"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "tastes-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «На вид очень вкусно»?",
+                "kk": "«Көрінісі өте дәмді» қалай айтылады?",
+                "en": "How do you say “It looks delicious”?"
+              },
+              "explanation": {
+                "ru": "看 + 起来 + оценка.",
+                "kk": "看 + 起来 + баға.",
+                "en": "看 + 起来 + judgement."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "起来看很好吃。",
+                    "kk": "起来看很好吃。",
+                    "en": "起来看很好吃。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "看很好吃起来。",
+                    "kk": "看很好吃起来。",
+                    "en": "看很好吃起来。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "看起来很好吃。",
+                    "kk": "看起来很好吃。",
+                    "en": "看起来很好吃。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "tastes-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Этот чай на вкус слишком крепкий».",
+                "kk": "«Бұл шай ішкенде тым қою» сөйлемін құрастырыңыз.",
+                "en": "Build “This tea tastes too strong”."
+              },
+              "explanation": {
+                "ru": "Глагол + 起来 + 太…了.",
+                "kk": "Етістік + 起来 + 太…了.",
+                "en": "Verb + 起来 + 太…了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "浓了",
+                    "kk": "浓了",
+                    "en": "浓了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "太",
+                    "kk": "太",
+                    "en": "太"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "喝起来",
+                    "kk": "喝起来",
+                    "en": "喝起来"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这杯茶",
+                    "kk": "这杯茶",
+                    "en": "这杯茶"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "tastes-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я болею, нет аппетита»: 我生病了，没有___。",
+                "kk": "«Ауырып тұрмын, тәбетім жоқ»: 我生病了，没有___。",
+                "en": "“I’m ill, I have no appetite”: 我生病了，没有___。"
+              },
+              "explanation": {
+                "ru": "没有胃口 — нет аппетита.",
+                "kk": "没有胃口 — тәбет жоқ.",
+                "en": "没有胃口: no appetite."
+              },
+              "kind": "gap",
+              "accepted": [
+                "胃口"
+              ]
+            },
+            {
+              "id": "tastes-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вкус (блюда), вкусы (предпочтения)».",
+                "kk": "Иероглифпен жазыңыз: «дәм, талғам».",
+                "en": "Write in Chinese characters: “flavour, taste”."
+              },
+              "explanation": {
+                "ru": "口味 (kǒuwèi) — вкус (блюда), вкусы (предпочтения).",
+                "kk": "口味 (kǒuwèi) — дәм, талғам.",
+                "en": "口味 (kǒuwèi) — flavour, taste."
+              },
+              "kind": "input",
+              "accepted": [
+                "口味"
+              ]
+            },
+            {
+              "id": "tastes-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 她口味清淡，不吃辣的。 Что ей подойдёт?",
+                "kk": "A: 她口味清淡，不吃辣的。 Оған не жарайды?",
+                "en": "A: 她口味清淡，不吃辣的。 What would suit her?"
+              },
+              "explanation": {
+                "ru": "口味清淡 — любит неострую, лёгкую еду.",
+                "kk": "口味清淡 — ащы емес, жеңіл тамақты ұнатады.",
+                "en": "口味清淡: likes light, mild food."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лёгкий овощной суп",
+                    "kk": "Жеңіл көкөніс сорпасы",
+                    "en": "A light vegetable soup"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Острый тофу",
+                    "kk": "Ащы тофу",
+                    "en": "Spicy tofu"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Перец с мясом",
+                    "kk": "Етті ащы бұрыш",
+                    "en": "Chillies with meat"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-body",
+      "draft": {
+        "title": {
+          "ru": "Тело",
+          "kk": "Дене",
+          "en": "The body"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать части тела и сказать, где болит.",
+                "kk": "Мақсат: дене мүшелерін атау және қай жері ауыратынын айту.",
+                "en": "Goal: name parts of the body and say where it hurts."
+              },
+              "hanzi": "我的脖子和肩膀很疼。",
+              "pinyin": "Wǒ de bózi hé jiānbǎng hěn téng.",
+              "translation": {
+                "ru": "У меня болят шея и плечи.",
+                "kk": "Мойным мен иығым ауырып тұр.",
+                "en": "My neck and shoulders hurt."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "脖子",
+                  "pinyin": "bózi",
+                  "translation": {
+                    "ru": "шея",
+                    "kk": "мойын",
+                    "en": "neck"
+                  }
+                },
+                {
+                  "hanzi": "肩膀",
+                  "pinyin": "jiānbǎng",
+                  "translation": {
+                    "ru": "плечо",
+                    "kk": "иық",
+                    "en": "shoulder"
+                  }
+                },
+                {
+                  "hanzi": "腰",
+                  "pinyin": "yāo",
+                  "translation": {
+                    "ru": "поясница, талия",
+                    "kk": "бел",
+                    "en": "waist, lower back"
+                  }
+                },
+                {
+                  "hanzi": "胸",
+                  "pinyin": "xiōng",
+                  "translation": {
+                    "ru": "грудь",
+                    "kk": "кеуде",
+                    "en": "chest"
+                  }
+                },
+                {
+                  "hanzi": "后背",
+                  "pinyin": "hòubèi",
+                  "translation": {
+                    "ru": "спина",
+                    "kk": "арқа",
+                    "en": "back"
+                  }
+                },
+                {
+                  "hanzi": "手指",
+                  "pinyin": "shǒuzhǐ",
+                  "translation": {
+                    "ru": "палец руки",
+                    "kk": "қол саусағы",
+                    "en": "finger"
+                  }
+                },
+                {
+                  "hanzi": "眉毛",
+                  "pinyin": "méimao",
+                  "translation": {
+                    "ru": "брови",
+                    "kk": "қас",
+                    "en": "eyebrow"
+                  }
+                },
+                {
+                  "hanzi": "嗓子",
+                  "pinyin": "sǎngzi",
+                  "translation": {
+                    "ru": "горло; голос",
+                    "kk": "тамақ; дауыс",
+                    "en": "throat; voice"
+                  }
+                },
+                {
+                  "hanzi": "牙齿",
+                  "pinyin": "yáchǐ",
+                  "translation": {
+                    "ru": "зубы",
+                    "kk": "тіс",
+                    "en": "teeth"
+                  }
+                },
+                {
+                  "hanzi": "胃",
+                  "pinyin": "wèi",
+                  "translation": {
+                    "ru": "желудок",
+                    "kk": "асқазан",
+                    "en": "stomach"
+                  }
+                },
+                {
+                  "hanzi": "心脏",
+                  "pinyin": "xīnzàng",
+                  "translation": {
+                    "ru": "сердце (орган)",
+                    "kk": "жүрек (мүше)",
+                    "en": "heart"
+                  }
+                },
+                {
+                  "hanzi": "血",
+                  "pinyin": "xiě",
+                  "translation": {
+                    "ru": "кровь",
+                    "kk": "қан",
+                    "en": "blood"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "一…就… и 哪儿都",
+                "kk": "一…就… және 哪儿都",
+                "en": "一…就… and 哪儿都"
+              },
+              "text": {
+                "ru": "一 + действие + 就 + следствие — «стоит…, как сразу…»: 我一坐久了，腰就疼 — стоит долго посидеть, как болит поясница. 哪儿都疼 — болит везде (вопросительное слово + 都). Порез пальца: 手指流血了. 血 в разговоре читается xiě, в сложных словах — xuè.",
+                "kk": "一 + әрекет + 就 + салдар — «…са болды, бірден…»: 我一坐久了，腰就疼 — ұзақ отырсам болды, белім ауырады. 哪儿都疼 — барлық жерім ауырады (сұрау сөзі + 都). Саусақ кесілсе: 手指流血了. 血 ауызекі тілде xiě, күрделі сөздерде xuè оқылады.",
+                "en": "一 + action + 就 + result is “as soon as”: 我一坐久了，腰就疼, whenever I sit too long my back aches. 哪儿都疼, it hurts everywhere (question word + 都). For a cut finger: 手指流血了. 血 is read xiě in speech and xuè in compounds."
+              },
+              "hanzi": "他一吃辣的，胃就不舒服。",
+              "pinyin": "Tā yì chī là de, wèi jiù bù shūfu.",
+              "translation": {
+                "ru": "Стоит ему съесть острое, как желудку плохо.",
+                "kk": "Ащы жесе болды, асқазаны мазалайды.",
+                "en": "As soon as he eats spicy food, his stomach is upset."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么了？哪儿不舒服？\nB：我哪儿都疼：脖子、肩膀、后背，还有腰。\nA：是不是坐太久了？\nB：对，我最近一工作就是十个小时。\nA：胸疼不疼？心脏没问题吧？\nB：心脏很好，就是嗓子有点儿干，胃也不太舒服。\nA：你要多喝水，按时吃饭。呀，你的手指流血了！\nB：没事，刚才切菜的时候不小心。",
+              "pinyin": "A: Nǐ zěnme le? Nǎr bù shūfu?\nB: Wǒ nǎr dōu téng: bózi, jiānbǎng, hòubèi, hái yǒu yāo.\nA: Shì bu shì zuò tài jiǔ le?\nB: Duì, wǒ zuìjìn yì gōngzuò jiù shì shí ge xiǎoshí.\nA: Xiōng téng bu téng? Xīnzàng méi wèntí ba?\nB: Xīnzàng hěn hǎo, jiùshì sǎngzi yǒudiǎnr gān, wèi yě bú tài shūfu.\nA: Nǐ yào duō hē shuǐ, ànshí chī fàn. Yā, nǐ de shǒuzhǐ liú xiě le!\nB: Méi shì, gāngcái qiē cài de shíhou bù xiǎoxīn.",
+              "translation": {
+                "ru": "A: Что с тобой? Где болит?\nB: Везде: шея, плечи, спина и поясница.\nA: Наверное, слишком долго сидел?\nB: Да, в последнее время как сяду работать, так на десять часов.\nA: Грудь не болит? С сердцем всё в порядке?\nB: Сердце в порядке, только в горле сухо и желудок побаливает.\nA: Пей больше воды и ешь вовремя. Ой, у тебя палец в крови!\nB: Ничего, неосторожно резал овощи.",
+                "kk": "A: Саған не болды? Қай жерің ауырады?\nB: Бәрі ауырады: мойным, иығым, арқам, белім.\nA: Тым ұзақ отырдың ба?\nB: Иә, соңғы кезде жұмысқа отырсам болды, он сағатқа созылады.\nA: Кеудең ауырмай ма? Жүрегің дұрыс па?\nB: Жүрегім жақсы, тек тамағым құрғап, асқазаным мазалап тұр.\nA: Суды көп іш, уақытында тамақтан. Ой, саусағың қанап тұр!\nB: Ештеңе етпейді, жаңа көкөніс турағанда абайламадым.",
+                "en": "A: What’s wrong? Where does it hurt?\nB: Everywhere: my neck, shoulders, back and waist.\nA: Have you been sitting too long?\nB: Yes, lately once I start working it’s ten hours.\nA: Does your chest hurt? Is your heart all right?\nB: My heart is fine, but my throat is dry and my stomach isn’t great.\nA: Drink more water and eat on time. Oh, your finger is bleeding!\nB: It’s nothing, I was careless cutting vegetables."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "body-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "肩膀 — плечо; 嗓子 — горло; голос; 牙齿 — зубы; 心脏 — сердце (орган).",
+                "kk": "肩膀 — иық; 嗓子 — тамақ; дауыс; 牙齿 — тіс; 心脏 — жүрек (мүше).",
+                "en": "肩膀 — shoulder; 嗓子 — throat; voice; 牙齿 — teeth; 心脏 — heart."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "肩膀",
+                    "kk": "肩膀",
+                    "en": "肩膀"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "嗓子",
+                    "kk": "嗓子",
+                    "en": "嗓子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "牙齿",
+                    "kk": "牙齿",
+                    "en": "牙齿"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "心脏",
+                    "kk": "心脏",
+                    "en": "心脏"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "горло; голос",
+                    "kk": "тамақ; дауыс",
+                    "en": "throat; voice"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "зубы",
+                    "kk": "тіс",
+                    "en": "teeth"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "сердце (орган)",
+                    "kk": "жүрек (мүше)",
+                    "en": "heart"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "плечо",
+                    "kk": "иық",
+                    "en": "shoulder"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "body-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «У меня болит всё»?",
+                "kk": "«Менің барлық жерім ауырады» қалай айтылады?",
+                "en": "How do you say “I hurt everywhere”?"
+              },
+              "explanation": {
+                "ru": "Вопросительное слово + 都 + глагол.",
+                "kk": "Сұрау сөзі + 都 + етістік.",
+                "en": "Question word + 都 + verb."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我哪儿疼都。",
+                    "kk": "我哪儿疼都。",
+                    "en": "我哪儿疼都。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我哪儿都疼。",
+                    "kk": "我哪儿都疼。",
+                    "en": "我哪儿都疼。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我都哪儿疼。",
+                    "kk": "我都哪儿疼。",
+                    "en": "我都哪儿疼。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "body-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Стоит мне устать, как болит спина».",
+                "kk": "«Шаршасам болды, арқам ауырады» сөйлемін құрастырыңыз.",
+                "en": "Build “As soon as I get tired, my back hurts”."
+              },
+              "explanation": {
+                "ru": "一 + причина, … 就 + следствие.",
+                "kk": "一 + себеп, … 就 + салдар.",
+                "en": "一 + trigger, … 就 + result."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "就疼",
+                    "kk": "就疼",
+                    "en": "就疼"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "后背",
+                    "kk": "后背",
+                    "en": "后背"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "一累，",
+                    "kk": "一累，",
+                    "en": "一累，"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "body-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Стоит выпить холодного, как болит желудок»: 我一喝冷的，胃___疼。",
+                "kk": "«Суық ішсем болды, асқазаным ауырады»: 我一喝冷的，胃___疼。",
+                "en": "“Whenever I drink something cold my stomach hurts”: 我一喝冷的，胃___疼。"
+              },
+              "explanation": {
+                "ru": "一…就… — как только, так сразу.",
+                "kk": "一…就… — …са болды, бірден.",
+                "en": "一…就…: as soon as."
+              },
+              "kind": "gap",
+              "accepted": [
+                "就"
+              ]
+            },
+            {
+              "id": "body-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «шея».",
+                "kk": "Иероглифпен жазыңыз: «мойын».",
+                "en": "Write in Chinese characters: “neck”."
+              },
+              "explanation": {
+                "ru": "脖子 (bózi) — шея.",
+                "kk": "脖子 (bózi) — мойын.",
+                "en": "脖子 (bózi) — neck."
+              },
+              "kind": "input",
+              "accepted": [
+                "脖子"
+              ]
+            },
+            {
+              "id": "body-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 医生，我的嗓子疼，说话很难受。 Что болит у A?",
+                "kk": "A: 医生，我的嗓子疼，说话很难受。 A-ның несі ауырады?",
+                "en": "A: 医生，我的嗓子疼，说话很难受。 What hurts?"
+              },
+              "explanation": {
+                "ru": "嗓子 — горло.",
+                "kk": "嗓子 — тамақ.",
+                "en": "嗓子: throat."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Зубы",
+                    "kk": "Тісі",
+                    "en": "Teeth"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Желудок",
+                    "kk": "Асқазаны",
+                    "en": "Stomach"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Горло",
+                    "kk": "Тамағы",
+                    "en": "Throat"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-illness",
+      "draft": {
+        "title": {
+          "ru": "Простуда",
+          "kk": "Суық тию",
+          "en": "Down with a cold"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать симптомы и дать совет, как не заболеть.",
+                "kk": "Мақсат: белгілерді сипаттау және ауырмау туралы кеңес беру.",
+                "en": "Goal: describe symptoms and advise how not to get ill."
+              },
+              "hanzi": "我着凉了，一直打喷嚏。",
+              "pinyin": "Wǒ zháoliáng le, yìzhí dǎ pēntì.",
+              "translation": {
+                "ru": "Я простыл и всё время чихаю.",
+                "kk": "Маған суық тиді, түшкіре беремін.",
+                "en": "I’ve caught a chill and keep sneezing."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "着凉",
+                  "pinyin": "zháoliáng",
+                  "translation": {
+                    "ru": "простыть",
+                    "kk": "суық тию",
+                    "en": "to catch a chill"
+                  }
+                },
+                {
+                  "hanzi": "打喷嚏",
+                  "pinyin": "dǎ pēntì",
+                  "translation": {
+                    "ru": "чихать",
+                    "kk": "түшкіру",
+                    "en": "to sneeze"
+                  }
+                },
+                {
+                  "hanzi": "痒",
+                  "pinyin": "yǎng",
+                  "translation": {
+                    "ru": "чесаться, зудеть",
+                    "kk": "қышу",
+                    "en": "to itch"
+                  }
+                },
+                {
+                  "hanzi": "过敏",
+                  "pinyin": "guòmǐn",
+                  "translation": {
+                    "ru": "аллергия",
+                    "kk": "аллергия",
+                    "en": "to be allergic, allergy"
+                  }
+                },
+                {
+                  "hanzi": "晕",
+                  "pinyin": "yūn",
+                  "translation": {
+                    "ru": "кружиться (о голове)",
+                    "kk": "бас айналу",
+                    "en": "dizzy"
+                  }
+                },
+                {
+                  "hanzi": "吐",
+                  "pinyin": "tù",
+                  "translation": {
+                    "ru": "рвать, тошнить",
+                    "kk": "құсу",
+                    "en": "to vomit"
+                  }
+                },
+                {
+                  "hanzi": "病毒",
+                  "pinyin": "bìngdú",
+                  "translation": {
+                    "ru": "вирус",
+                    "kk": "вирус",
+                    "en": "virus"
+                  }
+                },
+                {
+                  "hanzi": "传染",
+                  "pinyin": "chuánrǎn",
+                  "translation": {
+                    "ru": "заражать, передаваться",
+                    "kk": "жұқтыру, жұғу",
+                    "en": "to infect, to spread"
+                  }
+                },
+                {
+                  "hanzi": "失眠",
+                  "pinyin": "shīmián",
+                  "translation": {
+                    "ru": "страдать бессонницей",
+                    "kk": "ұйқысы қашу",
+                    "en": "to have insomnia"
+                  }
+                },
+                {
+                  "hanzi": "疲劳",
+                  "pinyin": "píláo",
+                  "translation": {
+                    "ru": "усталость, утомлённый",
+                    "kk": "шаршау, қажыған",
+                    "en": "fatigue, worn out"
+                  }
+                },
+                {
+                  "hanzi": "消化",
+                  "pinyin": "xiāohuà",
+                  "translation": {
+                    "ru": "переваривать",
+                    "kk": "қорыту (ас)",
+                    "en": "to digest"
+                  }
+                },
+                {
+                  "hanzi": "预防",
+                  "pinyin": "yùfáng",
+                  "translation": {
+                    "ru": "предупреждать, профилактика",
+                    "kk": "алдын алу",
+                    "en": "to prevent"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把…传染给, 对…过敏",
+                "kk": "把…传染给, 对…过敏",
+                "en": "把…传染给, 对…过敏"
+              },
+              "text": {
+                "ru": "Заразить кого-то: 把感冒传染给我. Аллергия на что-то: 对 + причина + 过敏: 我对花生过敏. Рвать читается tù (吐了), а «выплюнуть» — tǔ. 头晕 — кружится голова. 疲劳 — книжнее, чем 累: 眼睛疲劳.",
+                "kk": "Біреуге жұқтыру: 把感冒传染给我. Бір нәрсеге аллергия: 对 + себеп + 过敏: 我对花生过敏. «Құсу» tù оқылады (吐了), «түкіру» — tǔ. 头晕 — бас айналу. 疲劳 — 累 сөзінен кітаби: 眼睛疲劳.",
+                "en": "To pass an illness on: 把感冒传染给我. To be allergic: 对 + cause + 过敏: 我对花生过敏. “To vomit” is read tù (吐了), “to spit out” is tǔ. 头晕 is feeling dizzy. 疲劳 is more formal than 累: 眼睛疲劳."
+              },
+              "hanzi": "我对海鲜过敏，一吃就痒。",
+              "pinyin": "Wǒ duì hǎixiān guòmǐn, yì chī jiù yǎng.",
+              "translation": {
+                "ru": "У меня аллергия на морепродукты: поем — и всё чешется.",
+                "kk": "Теңіз өнімдеріне аллергиям бар, жесем болды, қышып кетеді.",
+                "en": "I’m allergic to seafood; as soon as I eat it I itch."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你一直打喷嚏，是过敏还是着凉了？\nB：可能是着凉了。昨天头很晕，还吐了一次。\nA：你离我远点儿，别把病毒传染给我！\nB：放心，我坐在窗户旁边。\nA：最近睡得好吗？\nB：不好，经常失眠，白天特别疲劳。\nA：那要早点儿休息，吃容易消化的东西。\nB：对，预防比吃药重要。",
+              "pinyin": "A: Nǐ yìzhí dǎ pēntì, shì guòmǐn háishi zháoliáng le?\nB: Kěnéng shì zháoliáng le. Zuótiān tóu hěn yūn, hái tù le yí cì.\nA: Nǐ lí wǒ yuǎn diǎnr, bié bǎ bìngdú chuánrǎn gěi wǒ!\nB: Fàngxīn, wǒ zuò zài chuānghu pángbiān.\nA: Zuìjìn shuì de hǎo ma?\nB: Bù hǎo, jīngcháng shīmián, báitiān tèbié píláo.\nA: Nà yào zǎo diǎnr xiūxi, chī róngyì xiāohuà de dōngxi.\nB: Duì, yùfáng bǐ chī yào zhòngyào.",
+              "translation": {
+                "ru": "A: Ты всё чихаешь. Это аллергия или простуда?\nB: Наверное, простыл. Вчера сильно кружилась голова, и один раз стошнило.\nA: Держись подальше, не зарази меня вирусом!\nB: Не бойся, я сяду у окна.\nA: Ты хорошо спишь последнее время?\nB: Нет, часто бессонница, а днём очень вялый.\nA: Тогда ложись пораньше и ешь то, что легко переваривается.\nB: Да, профилактика важнее лекарств.",
+                "kk": "A: Түшкіре бересің, аллергия ма, әлде суық тиді ме?\nB: Суық тиген шығар. Кеше басым қатты айналып, бір рет құсып тастадым.\nA: Менен алысырақ тұр, вирусыңды жұқтырма!\nB: Алаңдама, терезенің жанында отырмын.\nA: Соңғы кезде ұйқың жақсы ма?\nB: Жоқ, жиі ұйқым қашады, күндіз қатты шаршаймын.\nA: Онда ерте жат, жеңіл қорытылатын тамақ же.\nB: Иә, алдын алу дәрі ішкеннен маңызды.",
+                "en": "A: You keep sneezing. Is it an allergy or a chill?\nB: Probably a chill. Yesterday I was very dizzy and was sick once.\nA: Keep away from me, don’t give me your virus!\nB: Don’t worry, I’m sitting by the window.\nA: Have you been sleeping well?\nB: No, I often can’t sleep, and I’m worn out in the daytime.\nA: Then go to bed earlier and eat things that are easy to digest.\nB: Right, prevention matters more than medicine."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "illness-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "病毒 — вирус; 失眠 — страдать бессонницей; 消化 — переваривать; 预防 — предупреждать, профилактика.",
+                "kk": "病毒 — вирус; 失眠 — ұйқысы қашу; 消化 — қорыту (ас); 预防 — алдын алу.",
+                "en": "病毒 — virus; 失眠 — to have insomnia; 消化 — to digest; 预防 — to prevent."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "病毒",
+                    "kk": "病毒",
+                    "en": "病毒"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "失眠",
+                    "kk": "失眠",
+                    "en": "失眠"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "消化",
+                    "kk": "消化",
+                    "en": "消化"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "预防",
+                    "kk": "预防",
+                    "en": "预防"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "страдать бессонницей",
+                    "kk": "ұйқысы қашу",
+                    "en": "to have insomnia"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "переваривать",
+                    "kk": "қорыту (ас)",
+                    "en": "to digest"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "предупреждать, профилактика",
+                    "kk": "алдын алу",
+                    "en": "to prevent"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вирус",
+                    "kk": "вирус",
+                    "en": "virus"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "illness-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «У меня аллергия на арахис»?",
+                "kk": "«Менің жержаңғаққа аллергиям бар» қалай айтылады?",
+                "en": "How do you say “I’m allergic to peanuts”?"
+              },
+              "explanation": {
+                "ru": "对 + причина + 过敏.",
+                "kk": "对 + себеп + 过敏.",
+                "en": "对 + cause + 过敏."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我对花生过敏。",
+                    "kk": "我对花生过敏。",
+                    "en": "我对花生过敏。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我过敏花生。",
+                    "kk": "我过敏花生。",
+                    "en": "我过敏花生。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "花生对我过敏。",
+                    "kk": "花生对我过敏。",
+                    "en": "花生对我过敏。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "illness-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Не зарази меня простудой».",
+                "kk": "«Маған тұмауыңды жұқтырма» сөйлемін құрастырыңыз.",
+                "en": "Build “Don’t pass your cold on to me”."
+              },
+              "explanation": {
+                "ru": "把 + болезнь + 传染给 + кому.",
+                "kk": "把 + ауру + 传染给 + кімге.",
+                "en": "把 + illness + 传染给 + person."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "给我",
+                    "kk": "给我",
+                    "en": "给我"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "传染",
+                    "kk": "传染",
+                    "en": "传染"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把感冒",
+                    "kk": "把感冒",
+                    "en": "把感冒"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "别",
+                    "kk": "别",
+                    "en": "别"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "illness-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У меня кружится голова»: 我头很___。",
+                "kk": "«Менің басым айналып тұр»: 我头很___。",
+                "en": "“I feel dizzy”: 我头很___。"
+              },
+              "explanation": {
+                "ru": "头晕 — голова кружится.",
+                "kk": "头晕 — бас айналу.",
+                "en": "头晕: dizzy."
+              },
+              "kind": "gap",
+              "accepted": [
+                "晕"
+              ]
+            },
+            {
+              "id": "illness-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «аллергия».",
+                "kk": "Иероглифпен жазыңыз: «аллергия».",
+                "en": "Write in Chinese characters: “to be allergic, allergy”."
+              },
+              "explanation": {
+                "ru": "过敏 (guòmǐn) — аллергия.",
+                "kk": "过敏 (guòmǐn) — аллергия.",
+                "en": "过敏 (guòmǐn) — to be allergic, allergy."
+              },
+              "kind": "input",
+              "accepted": [
+                "过敏"
+              ]
+            },
+            {
+              "id": "illness-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我昨晚又失眠了，三点才睡着。 Что случилось с A?",
+                "kk": "A: 我昨晚又失眠了，三点才睡着。 A-ға не болды?",
+                "en": "A: 我昨晚又失眠了，三点才睡着。 What happened to A?"
+              },
+              "explanation": {
+                "ru": "失眠 — бессонница; 三点才睡着 — уснул только в три.",
+                "kk": "失眠 — ұйқысыздық; 三点才睡着 — үште ғана ұйықтады.",
+                "en": "失眠: insomnia; 三点才睡着: only fell asleep at three."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Проспал работу",
+                    "kk": "Жұмысқа ұйықтап қалды",
+                    "en": "Overslept"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Долго не мог уснуть",
+                    "kk": "Ұзақ ұйықтай алмады",
+                    "en": "Couldn’t get to sleep"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Простудился",
+                    "kk": "Суық тиді",
+                    "en": "Caught a cold"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-hospital",
+      "draft": {
+        "title": {
+          "ru": "В больнице",
+          "kk": "Ауруханада",
+          "en": "At the hospital"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: записаться к врачу и понять назначение.",
+                "kk": "Мақсат: дәрігерге жазылу және тағайындауын түсіну.",
+                "en": "Goal: register to see a doctor and follow the advice."
+              },
+              "hanzi": "我想挂号看内科。",
+              "pinyin": "Wǒ xiǎng guàhào kàn nèikē.",
+              "translation": {
+                "ru": "Я хочу записаться к терапевту.",
+                "kk": "Терапевтке жазылғым келеді.",
+                "en": "I’d like to register for internal medicine."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "挂号",
+                  "pinyin": "guàhào",
+                  "translation": {
+                    "ru": "записаться к врачу, взять талон",
+                    "kk": "дәрігерге жазылу, талон алу",
+                    "en": "to register (at a hospital)"
+                  }
+                },
+                {
+                  "hanzi": "急诊",
+                  "pinyin": "jízhěn",
+                  "translation": {
+                    "ru": "неотложное отделение",
+                    "kk": "жедел жәрдем бөлімі",
+                    "en": "emergency department"
+                  }
+                },
+                {
+                  "hanzi": "内科",
+                  "pinyin": "nèikē",
+                  "translation": {
+                    "ru": "отделение терапии",
+                    "kk": "терапия бөлімі",
+                    "en": "internal medicine"
+                  }
+                },
+                {
+                  "hanzi": "诊断",
+                  "pinyin": "zhěnduàn",
+                  "translation": {
+                    "ru": "диагноз; ставить диагноз",
+                    "kk": "диагноз; диагноз қою",
+                    "en": "diagnosis; to diagnose"
+                  }
+                },
+                {
+                  "hanzi": "治疗",
+                  "pinyin": "zhìliáo",
+                  "translation": {
+                    "ru": "лечить, лечение",
+                    "kk": "емдеу, ем",
+                    "en": "to treat, treatment"
+                  }
+                },
+                {
+                  "hanzi": "手术",
+                  "pinyin": "shǒushù",
+                  "translation": {
+                    "ru": "операция",
+                    "kk": "операция",
+                    "en": "operation"
+                  }
+                },
+                {
+                  "hanzi": "救护车",
+                  "pinyin": "jiùhùchē",
+                  "translation": {
+                    "ru": "скорая помощь (машина)",
+                    "kk": "жедел жәрдем көлігі",
+                    "en": "ambulance"
+                  }
+                },
+                {
+                  "hanzi": "救",
+                  "pinyin": "jiù",
+                  "translation": {
+                    "ru": "спасать",
+                    "kk": "құтқару",
+                    "en": "to save"
+                  }
+                },
+                {
+                  "hanzi": "受伤",
+                  "pinyin": "shòushāng",
+                  "translation": {
+                    "ru": "получить травму",
+                    "kk": "жарақат алу",
+                    "en": "to be injured"
+                  }
+                },
+                {
+                  "hanzi": "恢复",
+                  "pinyin": "huīfù",
+                  "translation": {
+                    "ru": "восстановиться",
+                    "kk": "қалпына келу",
+                    "en": "to recover"
+                  }
+                },
+                {
+                  "hanzi": "怀孕",
+                  "pinyin": "huáiyùn",
+                  "translation": {
+                    "ru": "быть беременной",
+                    "kk": "жүкті болу",
+                    "en": "to be pregnant"
+                  }
+                },
+                {
+                  "hanzi": "缓解",
+                  "pinyin": "huǎnjiě",
+                  "translation": {
+                    "ru": "облегчить, смягчить",
+                    "kk": "жеңілдету, басу",
+                    "en": "to ease"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "受 + существительное и 恢复得",
+                "kk": "受 + зат есім және 恢复得",
+                "en": "受 + noun and 恢复得"
+              },
+              "text": {
+                "ru": "受 — «испытать на себе»: 受伤 — получить травму, 受影响 — попасть под влияние. Отделяемый глагол: 受了伤, 受过伤. О выздоровлении: 恢复得很快 — быстро восстановился. 看急诊 — обратиться в неотложку, 做手术 — и делать операцию, и перенести её.",
+                "kk": "受 — «басынан өткеру»: 受伤 — жарақат алу, 受影响 — әсеріне ұшырау. Бөлінетін етістік: 受了伤, 受过伤. Жазылу туралы: 恢复得很快 — тез қалпына келді. 看急诊 — жедел бөлімге бару, 做手术 — операция жасау да, жасату да.",
+                "en": "受 is “to undergo”: 受伤, to be injured, 受影响, to be affected. It splits: 受了伤, 受过伤. For recovery: 恢复得很快, recovered quickly. 看急诊 is to go to emergency, 做手术 both to perform and to have an operation."
+              },
+              "hanzi": "他受了伤，不过恢复得很快。",
+              "pinyin": "Tā shòu le shāng, búguò huīfù de hěn kuài.",
+              "translation": {
+                "ru": "Он получил травму, но быстро поправился.",
+                "kk": "Ол жарақат алды, бірақ тез жазылды.",
+                "en": "He was injured but recovered quickly."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我要挂号。我爸爸受伤了，流了很多血。\nB：别着急，这种情况要看急诊，不用去内科。\nA：是救护车把他送来的。要做手术吗？\nB：医生诊断以后才知道。\nA：（两个小时以后）大夫，他怎么样？\nB：手术很顺利，再治疗一个礼拜就能回家。\nA：太谢谢您了，是您救了他！他说还很疼。\nB：这个药能缓解疼的感觉。他身体好，会恢复得很快。",
+              "pinyin": "A: Nín hǎo, wǒ yào guàhào. Wǒ bàba shòushāng le, liú le hěn duō xiě.\nB: Bié zháojí, zhè zhǒng qíngkuàng yào kàn jízhěn, búyòng qù nèikē.\nA: Shì jiùhùchē bǎ tā sònglái de. Yào zuò shǒushù ma?\nB: Yīshēng zhěnduàn yǐhòu cái zhīdào.\nA: (Liǎng ge xiǎoshí yǐhòu) Dàifu, tā zěnmeyàng?\nB: Shǒushù hěn shùnlì, zài zhìliáo yí ge lǐbài jiù néng huí jiā.\nA: Tài xièxie nín le, shì nín jiù le tā! Tā shuō hái hěn téng.\nB: Zhège yào néng huǎnjiě téng de gǎnjué. Tā shēntǐ hǎo, huì huīfù de hěn kuài.",
+              "translation": {
+                "ru": "A: Здравствуйте, мне нужен талон к врачу. Мой отец получил травму, потерял много крови.\nB: Не волнуйтесь, с этим нужно в неотложное отделение, а не к терапевту.\nA: Его привезла скорая. Нужна операция?\nB: Это будет ясно после диагноза.\nA: (Через два часа) Доктор, как он?\nB: Операция прошла хорошо, ещё неделя лечения — и домой.\nA: Огромное спасибо, вы спасли его! Он говорит, что ещё болит.\nB: Это лекарство облегчит боль. Здоровье у него крепкое, он быстро поправится.",
+                "kk": "A: Сәлеметсіз бе, дәрігерге жазылғым келеді. Әкем жарақат алды, көп қан кетті.\nB: Сабыр етіңіз, мұндайда терапияға емес, жедел бөлімге бару керек.\nA: Оны жедел жәрдем әкелді. Операция керек пе?\nB: Дәрігер диагноз қойғаннан кейін белгілі болады.\nA: (Екі сағаттан соң) Дәрігер, ол қалай?\nB: Операция сәтті өтті, тағы бір апта емделсе, үйге қайтады.\nA: Көп рақмет, оны сіз құтқардыңыз! Әлі ауырады дейді.\nB: Бұл дәрі ауырғанын басады. Денсаулығы мықты, тез қалпына келеді.",
+                "en": "A: Hello, I need to register. My father is injured and has lost a lot of blood.\nB: Don’t panic, this is for emergency, not internal medicine.\nA: The ambulance brought him. Does he need an operation?\nB: We’ll know after the doctor’s diagnosis.\nA: (Two hours later) Doctor, how is he?\nB: The operation went well. One more week of treatment and he can go home.\nA: Thank you so much, you saved him! He says it still hurts.\nB: This medicine will ease the pain. He’s strong, he’ll recover quickly."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hospital-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "急诊 — неотложное отделение; 手术 — операция; 救护车 — скорая помощь (машина); 治疗 — лечить, лечение.",
+                "kk": "急诊 — жедел жәрдем бөлімі; 手术 — операция; 救护车 — жедел жәрдем көлігі; 治疗 — емдеу, ем.",
+                "en": "急诊 — emergency department; 手术 — operation; 救护车 — ambulance; 治疗 — to treat, treatment."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "急诊",
+                    "kk": "急诊",
+                    "en": "急诊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "手术",
+                    "kk": "手术",
+                    "en": "手术"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "救护车",
+                    "kk": "救护车",
+                    "en": "救护车"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "治疗",
+                    "kk": "治疗",
+                    "en": "治疗"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "операция",
+                    "kk": "операция",
+                    "en": "operation"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "скорая помощь (машина)",
+                    "kk": "жедел жәрдем көлігі",
+                    "en": "ambulance"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "лечить, лечение",
+                    "kk": "емдеу, ем",
+                    "en": "to treat, treatment"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "неотложное отделение",
+                    "kk": "жедел жәрдем бөлімі",
+                    "en": "emergency department"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hospital-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он быстро восстановился»?",
+                "kk": "«Ол тез қалпына келді» қалай айтылады?",
+                "en": "How do you say “He recovered quickly”?"
+              },
+              "explanation": {
+                "ru": "恢复 + 得 + 很快.",
+                "kk": "恢复 + 得 + 很快.",
+                "en": "恢复 + 得 + 很快."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他很快得恢复。",
+                    "kk": "他很快得恢复。",
+                    "en": "他很快得恢复。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他恢复很快得。",
+                    "kk": "他恢复很快得。",
+                    "en": "他恢复很快得。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他恢复得很快。",
+                    "kk": "他恢复得很快。",
+                    "en": "他恢复得很快。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hospital-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Скорая отвезла его в больницу».",
+                "kk": "«Жедел жәрдем оны ауруханаға апарды» сөйлемін құрастырыңыз.",
+                "en": "Build “The ambulance took him to hospital”."
+              },
+              "explanation": {
+                "ru": "Кто + 把 + кого + 送到 + куда.",
+                "kk": "Кім + 把 + кімді + 送到 + қайда.",
+                "en": "Who + 把 + whom + 送到 + where."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "医院",
+                    "kk": "医院",
+                    "en": "医院"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "送到了",
+                    "kk": "送到了",
+                    "en": "送到了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把他",
+                    "kk": "把他",
+                    "en": "把他"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "救护车",
+                    "kk": "救护车",
+                    "en": "救护车"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hospital-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Перед приёмом нужно взять талон»: 看病以前要先___。",
+                "kk": "«Дәрігерге кірмес бұрын талон алу керек»: 看病以前要先___。",
+                "en": "“Before seeing a doctor you must register”: 看病以前要先___。"
+              },
+              "explanation": {
+                "ru": "挂号 — взять талон к врачу.",
+                "kk": "挂号 — дәрігерге талон алу.",
+                "en": "挂号: to register."
+              },
+              "kind": "gap",
+              "accepted": [
+                "挂号"
+              ]
+            },
+            {
+              "id": "hospital-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «получить травму».",
+                "kk": "Иероглифпен жазыңыз: «жарақат алу».",
+                "en": "Write in Chinese characters: “to be injured”."
+              },
+              "explanation": {
+                "ru": "受伤 (shòushāng) — получить травму.",
+                "kk": "受伤 (shòushāng) — жарақат алу.",
+                "en": "受伤 (shòushāng) — to be injured."
+              },
+              "kind": "input",
+              "accepted": [
+                "受伤"
+              ]
+            },
+            {
+              "id": "hospital-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 她怀孕了，不能随便吃药。 Почему ей нельзя пить любые лекарства?",
+                "kk": "A: 她怀孕了，不能随便吃药。 Неге оған кез келген дәріні ішуге болмайды?",
+                "en": "A: 她怀孕了，不能随便吃药。 Why can’t she take just any medicine?"
+              },
+              "explanation": {
+                "ru": "怀孕 — быть беременной.",
+                "kk": "怀孕 — жүкті болу.",
+                "en": "怀孕: to be pregnant."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она беременна",
+                    "kk": "Ол жүкті",
+                    "en": "She is pregnant"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Она уже здорова",
+                    "kk": "Ол сауығып кеткен",
+                    "en": "She is well now"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "У неё аллергия",
+                    "kk": "Аллергиясы бар",
+                    "en": "She has an allergy"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-fitness",
+      "draft": {
+        "title": {
+          "ru": "В форме",
+          "kk": "Бабында",
+          "en": "In good shape"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать упражнение по шагам и рассказать о тренировках.",
+                "kk": "Мақсат: жаттығуды қадамдап сипаттау және жаттығулар туралы айту.",
+                "en": "Goal: describe an exercise step by step and talk about training."
+              },
+              "hanzi": "我每天早上打太极拳。",
+              "pinyin": "Wǒ měi tiān zǎoshang dǎ tàijíquán.",
+              "translation": {
+                "ru": "Я каждое утро занимаюсь тайцзицюань.",
+                "kk": "Мен күн сайын таңертең тайцзицюаньмен айналысамын.",
+                "en": "I do tai chi every morning."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "健身",
+                  "pinyin": "jiànshēn",
+                  "translation": {
+                    "ru": "заниматься фитнесом",
+                    "kk": "фитнеспен айналысу",
+                    "en": "to work out"
+                  }
+                },
+                {
+                  "hanzi": "太极拳",
+                  "pinyin": "tàijíquán",
+                  "translation": {
+                    "ru": "тайцзицюань",
+                    "kk": "тайцзицюань",
+                    "en": "tai chi"
+                  }
+                },
+                {
+                  "hanzi": "武术",
+                  "pinyin": "wǔshù",
+                  "translation": {
+                    "ru": "ушу, боевые искусства",
+                    "kk": "ушу, жекпе-жек өнері",
+                    "en": "martial arts"
+                  }
+                },
+                {
+                  "hanzi": "肌肉",
+                  "pinyin": "jīròu",
+                  "translation": {
+                    "ru": "мышцы",
+                    "kk": "бұлшықет",
+                    "en": "muscle"
+                  }
+                },
+                {
+                  "hanzi": "骨头",
+                  "pinyin": "gǔtou",
+                  "translation": {
+                    "ru": "кость",
+                    "kk": "сүйек",
+                    "en": "bone"
+                  }
+                },
+                {
+                  "hanzi": "脑袋",
+                  "pinyin": "nǎodai",
+                  "translation": {
+                    "ru": "голова (разг.)",
+                    "kk": "бас (ауызекі)",
+                    "en": "head (informal)"
+                  }
+                },
+                {
+                  "hanzi": "姿势",
+                  "pinyin": "zīshì",
+                  "translation": {
+                    "ru": "поза, осанка",
+                    "kk": "дене қалпы",
+                    "en": "posture"
+                  }
+                },
+                {
+                  "hanzi": "呼吸",
+                  "pinyin": "hūxī",
+                  "translation": {
+                    "ru": "дышать, дыхание",
+                    "kk": "тыныс алу",
+                    "en": "to breathe, breath"
+                  }
+                },
+                {
+                  "hanzi": "摇",
+                  "pinyin": "yáo",
+                  "translation": {
+                    "ru": "качать, мотать",
+                    "kk": "шайқау, тербету",
+                    "en": "to shake"
+                  }
+                },
+                {
+                  "hanzi": "伸",
+                  "pinyin": "shēn",
+                  "translation": {
+                    "ru": "вытягивать, протягивать",
+                    "kk": "созу, ұсыну",
+                    "en": "to stretch out"
+                  }
+                },
+                {
+                  "hanzi": "蹲",
+                  "pinyin": "dūn",
+                  "translation": {
+                    "ru": "сидеть на корточках",
+                    "kk": "жүрелеп отыру",
+                    "en": "to squat"
+                  }
+                },
+                {
+                  "hanzi": "歇",
+                  "pinyin": "xiē",
+                  "translation": {
+                    "ru": "передохнуть",
+                    "kk": "тынығу, дем алу",
+                    "en": "to take a rest"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глагол + 下去 / 下来 / 起来",
+                "kk": "Етістік + 下去 / 下来 / 起来",
+                "en": "Verb + 下去 / 下来 / 起来"
+              },
+              "text": {
+                "ru": "Направление движения тела: 蹲下去 — присесть, 站起来 — встать, 坐下来 — сесть. В переносном смысле 坚持下去 — продолжать и дальше, 瘦下来 — постепенно похудеть. Короткий отдых: 歇一会儿; 摇头 — качать головой «нет».",
+                "kk": "Дене қозғалысының бағыты: 蹲下去 — жүрелей отыру, 站起来 — тұру, 坐下来 — отыру. Ауыспалы мағынада 坚持下去 — әрі қарай жалғастыру, 瘦下来 — біртіндеп арықтау. Қысқа демалыс: 歇一会儿; 摇头 — «жоқ» деп бас шайқау.",
+                "en": "Direction of the body: 蹲下去, squat down, 站起来, stand up, 坐下来, sit down. Figuratively 坚持下去 is to keep going, 瘦下来 to slim down gradually. A short rest is 歇一会儿; 摇头 is to shake one’s head for “no”."
+              },
+              "hanzi": "慢慢蹲下去，再站起来。",
+              "pinyin": "Mànmàn dūn xiàqu, zài zhàn qǐlai.",
+              "translation": {
+                "ru": "Медленно присядь, потом встань.",
+                "kk": "Баяу жүрелей отыр, сосын тұр.",
+                "en": "Squat down slowly, then stand up."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：师傅，我想健身，可是我的肌肉没有力气，能学武术吗？\nB：先学太极拳吧，对骨头和肌肉都好。\nA：好。第一个动作怎么做？\nB：站好，胳膊伸出去，慢慢呼吸。\nA：脑袋要动吗？\nB：别摇脑袋，姿势最重要。现在蹲下去，再站起来。\nA：累死我了！能歇一会儿吗？\nB：歇五分钟吧。坚持下去，一个月以后你就不觉得累了。",
+              "pinyin": "A: Shīfu, wǒ xiǎng jiànshēn, kěshì wǒ de jīròu méiyǒu lìqi, néng xué wǔshù ma?\nB: Xiān xué tàijíquán ba, duì gǔtou hé jīròu dōu hǎo.\nA: Hǎo. Dì yī ge dòngzuò zěnme zuò?\nB: Zhànhǎo, gēbo shēn chūqu, mànmàn hūxī.\nA: Nǎodai yào dòng ma?\nB: Bié yáo nǎodai, zīshì zuì zhòngyào. Xiànzài dūn xiàqu, zài zhàn qǐlai.\nA: Lèi sǐ wǒ le! Néng xiē yíhuìr ma?\nB: Xiē wǔ fēnzhōng ba. Jiānchí xiàqu, yí ge yuè yǐhòu nǐ jiù bù juéde lèi le.",
+              "translation": {
+                "ru": "A: Мастер, хочу заняться спортом, но мышцы слабые. Можно мне учиться ушу?\nB: Начни с тайцзицюань, это полезно и костям, и мышцам.\nA: Хорошо. Как делать первое движение?\nB: Встань ровно, вытяни руки, дыши медленно.\nA: Головой двигать?\nB: Не качай головой, главное — осанка. Теперь присядь и встань.\nA: Я выдохся! Можно передохнуть?\nB: Отдохни пять минут. Продолжай, и через месяц уже не будешь уставать.",
+                "kk": "A: Ұстаз, спортпен айналысқым келеді, бірақ бұлшықетім әлсіз. Ушу үйренуге бола ма?\nB: Алдымен тайцзицюань үйрен, сүйекке де, бұлшықетке де пайдалы.\nA: Жақсы. Бірінші қимылды қалай жасайды?\nB: Түзу тұр, қолыңды соз, баяу тыныс ал.\nA: Басты қозғау керек пе?\nB: Басыңды шайқама, ең маңыздысы — дене қалпы. Енді жүрелей отырып, қайта тұр.\nA: Әбден шаршадым! Сәл тынықсам бола ма?\nB: Бес минут тынық. Жалғастыра бер, бір айдан кейін шаршамайтын боласың.",
+                "en": "A: Master, I want to get fit, but my muscles are weak. Can I learn martial arts?\nB: Start with tai chi, it’s good for bones and muscles.\nA: All right. How do I do the first movement?\nB: Stand properly, stretch out your arms, breathe slowly.\nA: Should my head move?\nB: Don’t shake your head, posture matters most. Now squat down, then stand up.\nA: I’m exhausted! Can I take a break?\nB: Rest for five minutes. Keep it up, and in a month you won’t feel tired."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "fitness-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "肌肉 — мышцы; 骨头 — кость; 姿势 — поза, осанка; 武术 — ушу, боевые искусства.",
+                "kk": "肌肉 — бұлшықет; 骨头 — сүйек; 姿势 — дене қалпы; 武术 — ушу, жекпе-жек өнері.",
+                "en": "肌肉 — muscle; 骨头 — bone; 姿势 — posture; 武术 — martial arts."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "肌肉",
+                    "kk": "肌肉",
+                    "en": "肌肉"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "骨头",
+                    "kk": "骨头",
+                    "en": "骨头"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "姿势",
+                    "kk": "姿势",
+                    "en": "姿势"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "武术",
+                    "kk": "武术",
+                    "en": "武术"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "кость",
+                    "kk": "сүйек",
+                    "en": "bone"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "поза, осанка",
+                    "kk": "дене қалпы",
+                    "en": "posture"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ушу, боевые искусства",
+                    "kk": "ушу, жекпе-жек өнері",
+                    "en": "martial arts"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мышцы",
+                    "kk": "бұлшықет",
+                    "en": "muscle"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "fitness-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Продолжай, не бросай»?",
+                "kk": "«Жалғастыра бер, тастама» қалай айтылады?",
+                "en": "How do you say “Keep going, don’t stop”?"
+              },
+              "explanation": {
+                "ru": "坚持下去 — продолжать дальше.",
+                "kk": "坚持下去 — әрі қарай жалғастыру.",
+                "en": "坚持下去: to keep going."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "坚持起来，别停。",
+                    "kk": "坚持起来，别停。",
+                    "en": "坚持起来，别停。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "坚持下去，别停。",
+                    "kk": "坚持下去，别停。",
+                    "en": "坚持下去，别停。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "坚持过去，别停。",
+                    "kk": "坚持过去，别停。",
+                    "en": "坚持过去，别停。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "fitness-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы немного отдохнём и продолжим».",
+                "kk": "«Сәл тынығып, жалғастырамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We’ll rest a while and then go on”."
+              },
+              "explanation": {
+                "ru": "Первое действие + 再 + второе.",
+                "kk": "Бірінші әрекет + 再 + екіншісі.",
+                "en": "First action + 再 + second action."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "继续",
+                    "kk": "继续",
+                    "en": "继续"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "再",
+                    "kk": "再",
+                    "en": "再"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "歇一会儿",
+                    "kk": "歇一会儿",
+                    "en": "歇一会儿"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "fitness-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он присел и смотрит на цветы»: 他___下来看花。",
+                "kk": "«Ол жүрелей отырып, гүлге қарап отыр»: 他___下来看花。",
+                "en": "“He squatted down to look at the flowers”: 他___下来看花。"
+              },
+              "explanation": {
+                "ru": "蹲下来 — присесть на корточки.",
+                "kk": "蹲下来 — жүрелей отыру.",
+                "en": "蹲下来: to squat down."
+              },
+              "kind": "gap",
+              "accepted": [
+                "蹲"
+              ]
+            },
+            {
+              "id": "fitness-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «дышать, дыхание».",
+                "kk": "Иероглифпен жазыңыз: «тыныс алу».",
+                "en": "Write in Chinese characters: “to breathe, breath”."
+              },
+              "explanation": {
+                "ru": "呼吸 (hūxī) — дышать, дыхание.",
+                "kk": "呼吸 (hūxī) — тыныс алу.",
+                "en": "呼吸 (hūxī) — to breathe, breath."
+              },
+              "kind": "input",
+              "accepted": [
+                "呼吸"
+              ]
+            },
+            {
+              "id": "fitness-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 你要不要一起去？ B: （摇头） Что ответил B?",
+                "kk": "A: 你要不要一起去？ B: （摇头） B не деп жауап берді?",
+                "en": "A: 你要不要一起去？ B: （摇头） What did B answer?"
+              },
+              "explanation": {
+                "ru": "摇头 — покачать головой: «нет».",
+                "kk": "摇头 — бас шайқау: «жоқ».",
+                "en": "摇头: to shake one’s head, “no”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Да",
+                    "kk": "Иә",
+                    "en": "Yes"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "«Может быть»",
+                    "kk": "«Мүмкін»",
+                    "en": "“Maybe”"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет",
+                    "kk": "Жоқ",
+                    "en": "No"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module2-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 2",
+          "kk": "Қорытынды тест: HSK 5, 2-модуль",
+          "en": "Final quiz: HSK 5, module 2"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 6–10 раздела HSK 5: вкусы, тело, простуда, больница и спорт. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 6–10 сабақтары бойынша 10 тапсырма бар: дәм, дене, суық тию, аурухана және спорт. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 6–10 of the HSK 5 section: tastes, the body, colds, the hospital and exercise. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "tastes-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «На вид очень вкусно»?",
+                "kk": "«Көрінісі өте дәмді» қалай айтылады?",
+                "en": "How do you say “It looks delicious”?"
+              },
+              "explanation": {
+                "ru": "看 + 起来 + оценка.",
+                "kk": "看 + 起来 + баға.",
+                "en": "看 + 起来 + judgement."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "起来看很好吃。",
+                    "kk": "起来看很好吃。",
+                    "en": "起来看很好吃。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "看很好吃起来。",
+                    "kk": "看很好吃起来。",
+                    "en": "看很好吃起来。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "看起来很好吃。",
+                    "kk": "看起来很好吃。",
+                    "en": "看起来很好吃。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "tastes-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Этот чай на вкус слишком крепкий».",
+                "kk": "«Бұл шай ішкенде тым қою» сөйлемін құрастырыңыз.",
+                "en": "Build “This tea tastes too strong”."
+              },
+              "explanation": {
+                "ru": "Глагол + 起来 + 太…了.",
+                "kk": "Етістік + 起来 + 太…了.",
+                "en": "Verb + 起来 + 太…了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "浓了",
+                    "kk": "浓了",
+                    "en": "浓了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "太",
+                    "kk": "太",
+                    "en": "太"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "喝起来",
+                    "kk": "喝起来",
+                    "en": "喝起来"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这杯茶",
+                    "kk": "这杯茶",
+                    "en": "这杯茶"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "body-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Стоит выпить холодного, как болит желудок»: 我一喝冷的，胃___疼。",
+                "kk": "«Суық ішсем болды, асқазаным ауырады»: 我一喝冷的，胃___疼。",
+                "en": "“Whenever I drink something cold my stomach hurts”: 我一喝冷的，胃___疼。"
+              },
+              "explanation": {
+                "ru": "一…就… — как только, так сразу.",
+                "kk": "一…就… — …са болды, бірден.",
+                "en": "一…就…: as soon as."
+              },
+              "kind": "gap",
+              "accepted": [
+                "就"
+              ]
+            },
+            {
+              "id": "body-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 医生，我的嗓子疼，说话很难受。 Что болит у A?",
+                "kk": "A: 医生，我的嗓子疼，说话很难受。 A-ның несі ауырады?",
+                "en": "A: 医生，我的嗓子疼，说话很难受。 What hurts?"
+              },
+              "explanation": {
+                "ru": "嗓子 — горло.",
+                "kk": "嗓子 — тамақ.",
+                "en": "嗓子: throat."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Зубы",
+                    "kk": "Тісі",
+                    "en": "Teeth"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Желудок",
+                    "kk": "Асқазаны",
+                    "en": "Stomach"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Горло",
+                    "kk": "Тамағы",
+                    "en": "Throat"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "illness-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "病毒 — вирус; 失眠 — страдать бессонницей; 消化 — переваривать; 预防 — предупреждать, профилактика.",
+                "kk": "病毒 — вирус; 失眠 — ұйқысы қашу; 消化 — қорыту (ас); 预防 — алдын алу.",
+                "en": "病毒 — virus; 失眠 — to have insomnia; 消化 — to digest; 预防 — to prevent."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "病毒",
+                    "kk": "病毒",
+                    "en": "病毒"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "失眠",
+                    "kk": "失眠",
+                    "en": "失眠"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "消化",
+                    "kk": "消化",
+                    "en": "消化"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "预防",
+                    "kk": "预防",
+                    "en": "预防"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "страдать бессонницей",
+                    "kk": "ұйқысы қашу",
+                    "en": "to have insomnia"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "переваривать",
+                    "kk": "қорыту (ас)",
+                    "en": "to digest"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "предупреждать, профилактика",
+                    "kk": "алдын алу",
+                    "en": "to prevent"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вирус",
+                    "kk": "вирус",
+                    "en": "virus"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "illness-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «У меня аллергия на арахис»?",
+                "kk": "«Менің жержаңғаққа аллергиям бар» қалай айтылады?",
+                "en": "How do you say “I’m allergic to peanuts”?"
+              },
+              "explanation": {
+                "ru": "对 + причина + 过敏.",
+                "kk": "对 + себеп + 过敏.",
+                "en": "对 + cause + 过敏."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我对花生过敏。",
+                    "kk": "我对花生过敏。",
+                    "en": "我对花生过敏。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我过敏花生。",
+                    "kk": "我过敏花生。",
+                    "en": "我过敏花生。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "花生对我过敏。",
+                    "kk": "花生对我过敏。",
+                    "en": "花生对我过敏。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hospital-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Скорая отвезла его в больницу».",
+                "kk": "«Жедел жәрдем оны ауруханаға апарды» сөйлемін құрастырыңыз.",
+                "en": "Build “The ambulance took him to hospital”."
+              },
+              "explanation": {
+                "ru": "Кто + 把 + кого + 送到 + куда.",
+                "kk": "Кім + 把 + кімді + 送到 + қайда.",
+                "en": "Who + 把 + whom + 送到 + where."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "医院",
+                    "kk": "医院",
+                    "en": "医院"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "送到了",
+                    "kk": "送到了",
+                    "en": "送到了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把他",
+                    "kk": "把他",
+                    "en": "把他"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "救护车",
+                    "kk": "救护车",
+                    "en": "救护车"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hospital-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Перед приёмом нужно взять талон»: 看病以前要先___。",
+                "kk": "«Дәрігерге кірмес бұрын талон алу керек»: 看病以前要先___。",
+                "en": "“Before seeing a doctor you must register”: 看病以前要先___。"
+              },
+              "explanation": {
+                "ru": "挂号 — взять талон к врачу.",
+                "kk": "挂号 — дәрігерге талон алу.",
+                "en": "挂号: to register."
+              },
+              "kind": "gap",
+              "accepted": [
+                "挂号"
+              ]
+            },
+            {
+              "id": "fitness-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 你要不要一起去？ B: （摇头） Что ответил B?",
+                "kk": "A: 你要不要一起去？ B: （摇头） B не деп жауап берді?",
+                "en": "A: 你要不要一起去？ B: （摇头） What did B answer?"
+              },
+              "explanation": {
+                "ru": "摇头 — покачать головой: «нет».",
+                "kk": "摇头 — бас шайқау: «жоқ».",
+                "en": "摇头: to shake one’s head, “no”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Да",
+                    "kk": "Иә",
+                    "en": "Yes"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "«Может быть»",
+                    "kk": "«Мүмкін»",
+                    "en": "“Maybe”"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет",
+                    "kk": "Жоқ",
+                    "en": "No"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "fitness-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «дышать, дыхание».",
+                "kk": "Иероглифпен жазыңыз: «тыныс алу».",
+                "en": "Write in Chinese characters: “to breathe, breath”."
+              },
+              "explanation": {
+                "ru": "呼吸 (hūxī) — дышать, дыхание.",
+                "kk": "呼吸 (hūxī) — тыныс алу.",
+                "en": "呼吸 (hūxī) — to breathe, breath."
+              },
+              "kind": "input",
+              "accepted": [
+                "呼吸"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
