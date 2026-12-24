@@ -84,6 +84,8 @@ export default function LanguageIntro({ onNavigate }: { onNavigate: (screen: Scr
           {sources(item.sources)}
         </li>)}
       </ul>
+      {course.language === 'ja' && <a href="#/rules" className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card p-5 font-bold text-primary hover:border-primary">
+        <span className="min-w-0 flex-1">{t('Подробнее: правила звуков, чтения и грамматики')}</span><ArrowRight size={20} className="shrink-0" aria-hidden="true" /></a>}
     </Section>
 
     <Section id="intro-history" title={t('Краткая история')}>

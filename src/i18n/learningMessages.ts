@@ -8,6 +8,7 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Что важно знать сразу": { en: "What to know from the start", kk: "Бірден білу керек нәрселер" },
   "Краткая история": { en: "A short history", kk: "Қысқаша тарихы" },
   "Послушать": { en: "Listen", kk: "Тыңдау" },
+  "Подробнее: правила звуков, чтения и грамматики": { en: "More: rules of sounds, reading and grammar", kk: "Толығырақ: дыбыстар, оқу және грамматика ережелері" },
   "Перейти к урокам": { en: "Go to the lessons", kk: "Сабақтарға өту" },
   "Откроется в новой вкладке": { en: "Opens in a new tab", kk: "Жаңа қойындыда ашылады" },
   "На этом устройстве нет голоса для этого языка, поэтому кнопки «Послушать» скрыты.": { en: "This device has no voice for this language, so the Listen buttons are hidden.", kk: "Бұл құрылғыда осы тілге арналған дауыс жоқ, сондықтан «Тыңдау» түймелері жасырылған." },
