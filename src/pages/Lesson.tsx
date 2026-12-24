@@ -5,10 +5,14 @@ import { completeBlock, getCatalog, getLesson, type LessonData } from "../api/le
 import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses } from "../app/course"
 import Cognate from "../components/Cognate"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
+import PhrasePractice from "../components/PhrasePractice"
+import PronunciationCheck from "../components/PronunciationCheck"
+import SpeechNotice from "../components/SpeechNotice"
 import CharacterPractice from "../components/CharacterPractice"
 import StudyTimeTracker from "../components/StudyTimeTracker"
 import LessonWarmup from "../components/LessonWarmup"
@@ -207,6 +211,7 @@ export default function Lesson({
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
                     <Cognate word={word} />
+                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div>
                   </div>
                 ))}
               </div>
@@ -230,9 +235,11 @@ export default function Lesson({
                     {block.content.translation[explanationLanguage]}
                   </p>
                 </div>
+                <PhrasePractice text={block.content.hanzi} reading={block.content.pinyin} />
               </>
             )}
             {block.kind === "audio" && <LessonAudio content={block.content} />}
+            {block.kind === "vocabulary" && block.content.words.some((word) => canCheck(word.hanzi, courses[lesson.language].lang as SpeechLang)) && <SpeechNotice />}
             {block.kind === "vocabulary" && <CharacterPractice text={block.content.words.map((word) => word.hanzi).join("")} />}
           </article>
           {lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length && index === lesson.blocks.length - 1 && <QuizPanel key={`${lesson.id}-${lesson.revision}`} slug={slug} userId={userId} next={nextLesson ? { href: `#/lessons/${encodeURIComponent(nextLesson.slug)}`, title: nextLesson.title[language] } : undefined} onReviewMistakes={onReviewMistakes} onPassed={at => setLesson(current => current ? { ...current, progress: { ...current.progress, completedAt: current.progress.completedAt ?? at } } : current)} />}

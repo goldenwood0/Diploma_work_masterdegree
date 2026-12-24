@@ -1,6 +1,9 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { canCheck, splitPhrases, type SpeechLang } from "../app/pronunciation"
+import PronunciationCheck from "./PronunciationCheck"
+import SpeechNotice from "./SpeechNotice"
 import { useCourse } from "../app/course"
 import { isSiteAudio } from "../api/media"
 import VoicePractice from "./VoicePractice"
@@ -15,6 +18,10 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
   const [translation, setTranslation] = useState(false)
   const [error, setError] = useState(false)
   const [capturing, setCapturing] = useState(false)
+  const phrases = splitPhrases(content.hanzi, content.pinyin).filter((phrase) =>
+    canCheck(phrase.text, course.lang as SpeechLang),
+  )
+  const [checking, setChecking] = useState(false)
   return (
     <div className="space-y-5">
       <audio
@@ -27,7 +34,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         aria-label={content.title[explanationLanguage]}
         onError={() => setError(true)}
         onPlay={() => {
-          if (capturing) ref.current?.pause()
+          if (capturing || checking) ref.current?.pause()
         }}
         onLoadedMetadata={() => {
           setError(false)
@@ -113,7 +120,33 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         </a>{" "}
         · {t(isSiteAudio(content.audioUrl) ? "Синтезированный голос" : "Запись без изменений")}
       </p>
-      <VoicePractice reference={ref} onCaptureChange={setCapturing} />
+      {phrases.length > 0 && <section
+        aria-label={t("Проверка произношения")}
+        className="space-y-4 rounded-2xl border border-border bg-secondary/40 p-5"
+      >
+        <h3 className="text-lg font-semibold">{t("Проверка произношения")}</h3>
+        <p>{t("Прослушайте образец, скажите фразу, и сайт покажет, что получилось.")}</p>
+        {phrases.map((phrase) => (
+          <div key={phrase.text} className="space-y-2">
+            {phrases.length > 1 && (
+              <p lang={course.lang} className="sc-text text-xl">
+                {phrase.text}
+              </p>
+            )}
+            <PronunciationCheck
+              text={phrase.text}
+              reading={phrase.reading}
+              disabled={capturing}
+              onActiveChange={(active) => {
+                if (active) ref.current?.pause()
+                setChecking(active)
+              }}
+            />
+          </div>
+        ))}
+        <SpeechNotice />
+      </section>}
+      <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />
     </div>
   )
 }
