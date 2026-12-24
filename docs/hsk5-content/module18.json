@@ -1,0 +1,2845 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-requests",
+      "draft": {
+        "title": {
+          "ru": "Просьбы и вопросы",
+          "kk": "Өтініш пен сұрақ",
+          "en": "Requests and enquiries"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: навести справки, попросить и навестить.",
+                "kk": "Мақсат: сұрастыру, өтіну және хал білу.",
+                "en": "Goal: enquire, ask a favour and pay a visit."
+              },
+              "hanzi": "我想跟您打听一件事。",
+              "pinyin": "Wǒ xiǎng gēn nín dǎtīng yí jiàn shì.",
+              "translation": {
+                "ru": "Хочу у вас кое-что узнать.",
+                "kk": "Сізден бір нәрсе сұрайын деп едім.",
+                "en": "I’d like to ask you about something."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "请求",
+                  "pinyin": "qǐngqiú",
+                  "translation": {
+                    "ru": "просить; просьба",
+                    "kk": "өтіну; өтініш",
+                    "en": "to request; request"
+                  }
+                },
+                {
+                  "hanzi": "征求",
+                  "pinyin": "zhēngqiú",
+                  "translation": {
+                    "ru": "спрашивать (мнение)",
+                    "kk": "сұрау (пікір)",
+                    "en": "to seek (opinions)"
+                  }
+                },
+                {
+                  "hanzi": "询问",
+                  "pinyin": "xúnwèn",
+                  "translation": {
+                    "ru": "спрашивать, запрашивать",
+                    "kk": "сұрау",
+                    "en": "to enquire"
+                  }
+                },
+                {
+                  "hanzi": "咨询",
+                  "pinyin": "zīxún",
+                  "translation": {
+                    "ru": "консультироваться",
+                    "kk": "кеңес алу",
+                    "en": "to consult"
+                  }
+                },
+                {
+                  "hanzi": "打听",
+                  "pinyin": "dǎting",
+                  "translation": {
+                    "ru": "разузнавать",
+                    "kk": "сұрастыру",
+                    "en": "to ask about"
+                  }
+                },
+                {
+                  "hanzi": "答应",
+                  "pinyin": "dāying",
+                  "translation": {
+                    "ru": "согласиться, пообещать",
+                    "kk": "келісу, уәде беру",
+                    "en": "to agree, to promise"
+                  }
+                },
+                {
+                  "hanzi": "期待",
+                  "pinyin": "qīdài",
+                  "translation": {
+                    "ru": "ждать с надеждой",
+                    "kk": "асыға күту",
+                    "en": "to look forward to"
+                  }
+                },
+                {
+                  "hanzi": "寻找",
+                  "pinyin": "xúnzhǎo",
+                  "translation": {
+                    "ru": "искать",
+                    "kk": "іздеу",
+                    "en": "to search for"
+                  }
+                },
+                {
+                  "hanzi": "命令",
+                  "pinyin": "mìnglìng",
+                  "translation": {
+                    "ru": "приказ; приказывать",
+                    "kk": "бұйрық; бұйыру",
+                    "en": "order; to order"
+                  }
+                },
+                {
+                  "hanzi": "催",
+                  "pinyin": "cuī",
+                  "translation": {
+                    "ru": "торопить",
+                    "kk": "асықтыру",
+                    "en": "to urge, to hurry"
+                  }
+                },
+                {
+                  "hanzi": "等待",
+                  "pinyin": "děngdài",
+                  "translation": {
+                    "ru": "ожидать",
+                    "kk": "күту",
+                    "en": "to wait for"
+                  }
+                },
+                {
+                  "hanzi": "看望",
+                  "pinyin": "kànwàng",
+                  "translation": {
+                    "ru": "навещать",
+                    "kk": "халін білуге бару",
+                    "en": "to visit, to call on"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "打听, 询问, 咨询, 征求",
+                "kk": "打听, 询问, 咨询, 征求",
+                "en": "打听, 询问, 咨询, 征求"
+              },
+              "text": {
+                "ru": "打听 — разузнать новости, разговорное: 跟他打听一件事. 询问 — официально спросить. 咨询 — получить совет специалиста: 咨询医生. 征求 + 意见 — узнать мнение: 征求大家的意见. 答应 + что сделать: 他答应帮我. 看望 — навестить старших и больных: 看望老师. 催 + кого + глагол: 妈妈催我睡觉.",
+                "kk": "打听 — ауызекі сұрастыру: 跟他打听一件事. 询问 — ресми сұрау. 咨询 — маманнан кеңес алу: 咨询医生. 征求 + 意见 — пікір сұрау: 征求大家的意见. 答应 + не істеуге: 他答应帮我. 看望 — үлкендер мен науқасқа бару: 看望老师. 催 + кімді + етістік: 妈妈催我睡觉.",
+                "en": "打听 is to find out, colloquial: 跟他打听一件事. 询问 is a formal enquiry. 咨询 is to get expert advice: 咨询医生. 征求 + 意见 asks for opinions: 征求大家的意见. 答应 + to do: 他答应帮我. 看望 is to visit elders and the sick: 看望老师. 催 + whom + verb: 妈妈催我睡觉."
+              },
+              "hanzi": "他答应周末陪我去看望奶奶。",
+              "pinyin": "Tā dāying zhōumò péi wǒ qù kànwàng nǎinai.",
+              "translation": {
+                "ru": "Он пообещал в выходные навестить со мной бабушку.",
+                "kk": "Ол демалыста менімен бірге әжеме баруға уәде берді.",
+                "en": "He promised to go with me to visit Grandma at the weekend."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我有一个请求：周末陪我去看望张老师，好吗？\nB：我答应你！他身体怎么样？\nA：我向他的邻居打听过，说好多了。\nB：带什么礼物？要不要征求一下大家的意见？\nA：我咨询过医生，水果最好。\nB：好。老师一定很期待见到我们。\nA：几点出发？别让我一直等待！\nB：别催我！你这不是询问，是命令！对了，我还得寻找我的钥匙……",
+              "pinyin": "A: Wǒ yǒu yí ge qǐngqiú: zhōumò péi wǒ qù kànwàng Zhāng lǎoshī, hǎo ma?\nB: Wǒ dāying nǐ! Tā shēntǐ zěnmeyàng?\nA: Wǒ xiàng tā de línjū dǎtingguo, shuō hǎo duō le.\nB: Dài shénme lǐwù? Yào bu yào zhēngqiú yíxià dàjiā de yìjiàn?\nA: Wǒ zīxúnguo yīshēng, shuǐguǒ zuì hǎo.\nB: Hǎo. Lǎoshī yídìng hěn qīdài jiàn dào wǒmen.\nA: Jǐ diǎn chūfā? Bié ràng wǒ yìzhí děngdài!\nB: Bié cuī wǒ! Nǐ zhè bú shì xúnwèn, shì mìnglìng! Duì le, wǒ hái děi xúnzhǎo wǒ de yàoshi……",
+              "translation": {
+                "ru": "A: У меня просьба: сходишь со мной в выходные к учителю Чжану?\nB: Обещаю! Как он себя чувствует?\nA: Я узнавал у соседа, говорит, гораздо лучше.\nB: Что подарим? Спросим мнение остальных?\nA: Я советовался с врачом: лучше всего фрукты.\nB: Хорошо. Учитель наверняка очень ждёт нас.\nA: Во сколько выходим? Не заставляй меня ждать!\nB: Не торопи! Это не вопрос, а приказ! Кстати, мне ещё надо найти ключи…",
+                "kk": "A: Бір өтінішім бар: демалыста Чжан мұғалімге бірге барасың ба?\nB: Уәде беремін! Халі қалай?\nA: Көршісінен сұрастырдым, әлдеқайда жақсы дейді.\nB: Не сыйлаймыз? Басқалардың пікірін сұраймыз ба?\nA: Дәрігермен кеңестім: жеміс дұрыс.\nB: Жақсы. Мұғалім бізді асыға күтіп жүрген шығар.\nA: Сағат нешеде шығамыз? Мені күттірме!\nB: Асықтырма! Бұл сұрақ емес, бұйрық қой! Айтпақшы, кілтімді іздеуім керек…",
+                "en": "A: I have a request: will you come with me to visit Mr Zhang, our teacher, at the weekend?\nB: I promise! How is he?\nA: I asked his neighbour, who says he’s much better.\nB: What present shall we take? Should we ask everyone’s opinion?\nA: I consulted a doctor, fruit is best.\nB: Good. He must be looking forward to seeing us.\nA: What time do we leave? Don’t keep me waiting!\nB: Don’t rush me! That’s not a question, that’s an order! Oh, and I still have to look for my keys…"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "requests-match",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "打听 — разузнавать; 答应 — согласиться, пообещать; 命令 — приказ; приказывать; 寻找 — искать.",
+                "kk": "打听 — сұрастыру; 答应 — келісу, уәде беру; 命令 — бұйрық; бұйыру; 寻找 — іздеу.",
+                "en": "打听 — to ask about; 答应 — to agree, to promise; 命令 — order; to order; 寻找 — to search for."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "打听",
+                    "kk": "打听",
+                    "en": "打听"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "答应",
+                    "kk": "答应",
+                    "en": "答应"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "命令",
+                    "kk": "命令",
+                    "en": "命令"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "寻找",
+                    "kk": "寻找",
+                    "en": "寻找"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "согласиться, пообещать",
+                    "kk": "келісу, уәде беру",
+                    "en": "to agree, to promise"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "приказ; приказывать",
+                    "kk": "бұйрық; бұйыру",
+                    "en": "order; to order"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "искать",
+                    "kk": "іздеу",
+                    "en": "to search for"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "разузнавать",
+                    "kk": "сұрастыру",
+                    "en": "to ask about"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "requests-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит: ___大家的意见?",
+                "kk": "Қайсысы сәйкес: ___大家的意见?",
+                "en": "Which fits: ___大家的意见?"
+              },
+              "explanation": {
+                "ru": "征求意见 — спрашивать мнение.",
+                "kk": "征求意见 — пікір сұрау.",
+                "en": "征求意见: to ask for opinions."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "征求",
+                    "kk": "征求",
+                    "en": "征求"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "看望",
+                    "kk": "看望",
+                    "en": "看望"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "催",
+                    "kk": "催",
+                    "en": "催"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "requests-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мама торопит меня вставать».",
+                "kk": "«Анам мені тұруға асықтырып жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Mum is hurrying me to get up”."
+              },
+              "explanation": {
+                "ru": "催 + кого + глагол.",
+                "kk": "催 + кімді + етістік.",
+                "en": "催 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "起床",
+                    "kk": "起床",
+                    "en": "起床"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在催",
+                    "kk": "在催",
+                    "en": "在催"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "requests-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мы навестили больного друга»: 我们去医院___了朋友。",
+                "kk": "«Ауырған досымыздың халін білдік»: 我们去医院___了朋友。",
+                "en": "“We visited a friend in hospital”: 我们去医院___了朋友。"
+              },
+              "explanation": {
+                "ru": "看望 — навестить.",
+                "kk": "看望 — халін білу.",
+                "en": "看望: to pay a visit."
+              },
+              "kind": "gap",
+              "accepted": [
+                "看望"
+              ]
+            },
+            {
+              "id": "requests-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «ждать с надеждой».",
+                "kk": "Иероглифпен жазыңыз: «асыға күту».",
+                "en": "Write in Chinese characters: “to look forward to”."
+              },
+              "explanation": {
+                "ru": "期待 (qīdài) — ждать с надеждой.",
+                "kk": "期待 (qīdài) — асыға күту.",
+                "en": "期待 (qīdài) — to look forward to."
+              },
+              "kind": "input",
+              "accepted": [
+                "期待"
+              ]
+            },
+            {
+              "id": "requests-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他答应明天还我书。 Что он сделает завтра?",
+                "kk": "A: 他答应明天还我书。 Ол ертең не істейді?",
+                "en": "A: 他答应明天还我书。 What will he do tomorrow?"
+              },
+              "explanation": {
+                "ru": "还 (huán) — вернуть.",
+                "kk": "还 (huán) — қайтару.",
+                "en": "还 (huán): to give back."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Возьмёт книгу",
+                    "kk": "Кітап алады",
+                    "en": "Borrow a book"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вернёт книгу",
+                    "kk": "Кітапты қайтарады",
+                    "en": "Return the book"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Купит книгу",
+                    "kk": "Кітап сатып алады",
+                    "en": "Buy a book"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-training",
+      "draft": {
+        "title": {
+          "ru": "Учиться на практике",
+          "kk": "Іс жүзінде үйрену",
+          "en": "Learning by doing"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, как получают навык.",
+                "kk": "Мақсат: дағдының қалай қалыптасатынын айту.",
+                "en": "Goal: say how a skill is learned."
+              },
+              "hanzi": "谢谢您的耐心指导。",
+              "pinyin": "Xièxie nín de nàixīn zhǐdǎo.",
+              "translation": {
+                "ru": "Спасибо за ваше терпеливое руководство.",
+                "kk": "Шыдаммен жөн сілтегеніңізге рақмет.",
+                "en": "Thank you for your patient guidance."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "指导",
+                  "pinyin": "zhǐdǎo",
+                  "translation": {
+                    "ru": "руководить, наставлять",
+                    "kk": "жетекшілік ету, бағыт беру",
+                    "en": "to guide"
+                  }
+                },
+                {
+                  "hanzi": "指挥",
+                  "pinyin": "zhǐhuī",
+                  "translation": {
+                    "ru": "командовать; дирижёр",
+                    "kk": "басқару; дирижёр",
+                    "en": "to command; conductor"
+                  }
+                },
+                {
+                  "hanzi": "培训",
+                  "pinyin": "péixùn",
+                  "translation": {
+                    "ru": "обучать (на курсах)",
+                    "kk": "курста оқыту",
+                    "en": "to train"
+                  }
+                },
+                {
+                  "hanzi": "培养",
+                  "pinyin": "péiyǎng",
+                  "translation": {
+                    "ru": "воспитывать, развивать",
+                    "kk": "тәрбиелеу, дамыту",
+                    "en": "to foster"
+                  }
+                },
+                {
+                  "hanzi": "教训",
+                  "pinyin": "jiàoxùn",
+                  "translation": {
+                    "ru": "урок (из ошибки); отчитать",
+                    "kk": "сабақ (қатеден); ұрысу",
+                    "en": "lesson (learned); to lecture"
+                  }
+                },
+                {
+                  "hanzi": "模仿",
+                  "pinyin": "mófǎng",
+                  "translation": {
+                    "ru": "подражать",
+                    "kk": "еліктеу",
+                    "en": "to imitate"
+                  }
+                },
+                {
+                  "hanzi": "参考",
+                  "pinyin": "cānkǎo",
+                  "translation": {
+                    "ru": "справляться, использовать как справку",
+                    "kk": "сүйену, қарап алу",
+                    "en": "to consult, to refer to"
+                  }
+                },
+                {
+                  "hanzi": "参与",
+                  "pinyin": "cānyù",
+                  "translation": {
+                    "ru": "участвовать",
+                    "kk": "қатысу",
+                    "en": "to take part in"
+                  }
+                },
+                {
+                  "hanzi": "体验",
+                  "pinyin": "tǐyàn",
+                  "translation": {
+                    "ru": "испытать на себе",
+                    "kk": "өз басынан өткеру",
+                    "en": "to experience"
+                  }
+                },
+                {
+                  "hanzi": "实践",
+                  "pinyin": "shíjiàn",
+                  "translation": {
+                    "ru": "практика; применять на деле",
+                    "kk": "тәжірибе; іске асыру",
+                    "en": "practice; to put into practice"
+                  }
+                },
+                {
+                  "hanzi": "体现",
+                  "pinyin": "tǐxiàn",
+                  "translation": {
+                    "ru": "воплощать, отражать",
+                    "kk": "көрсету, бейнелеу",
+                    "en": "to embody, to reflect"
+                  }
+                },
+                {
+                  "hanzi": "常识",
+                  "pinyin": "chángshí",
+                  "translation": {
+                    "ru": "элементарные знания",
+                    "kk": "қарапайым білім",
+                    "en": "common knowledge"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "培训 и 培养, 参加 и 参与",
+                "kk": "培训 және 培养, 参加 және 参与",
+                "en": "培训 and 培养, 参加 and 参与"
+              },
+              "text": {
+                "ru": "培训 — короткий курс для работы, 培养 — долгое воспитание: 培养人才, 培养兴趣. 参加 — прийти и быть участником: 参加考试; 参与 — вносить своё: 参与讨论. 体验 — попробовать самому: 体验生活. 在…指导下 — «под руководством». 从…中吸取教训 — извлечь урок.",
+                "kk": "培训 — жұмысқа арналған қысқа курс, 培养 — ұзақ тәрбие: 培养兴趣. 参加 — қатысушы болу: 参加考试; 参与 — үлес қосып қатысу: 参与讨论. 体验 — өзің көру: 体验生活. 在…指导下 — «жетекшілігімен». 从…中吸取教训 — сабақ алу.",
+                "en": "培训 is a short course for work, 培养 long-term fostering: 培养兴趣. 参加 is to attend: 参加考试; 参与 to contribute: 参与讨论. 体验 is to try for yourself: 体验生活. 在…指导下 is “under the guidance of”. 从…中吸取教训 is to learn a lesson."
+              },
+              "hanzi": "在老师的指导下，他进步很快。",
+              "pinyin": "Zài lǎoshī de zhǐdǎo xià, tā jìnbù hěn kuài.",
+              "translation": {
+                "ru": "Под руководством учителя он быстро продвигается.",
+                "kk": "Мұғалімнің жетекшілігімен ол тез алға басып келеді.",
+                "en": "Under the teacher’s guidance he is progressing fast."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：培训班怎么样？有老师指导吗？\nB：有。老师说，先模仿，再实践。\nA：只看参考书不行吗？\nB：不行，一定要自己参与，自己体验。上次我没试就做，结果全错了！\nA：这是个好教训。\nB：对，安全常识也很重要。\nA：学校就是要培养这样的人。\nB：昨天我还指挥了一个小组，大家的能力都体现出来了！",
+              "pinyin": "A: Péixùn bān zěnmeyàng? Yǒu lǎoshī zhǐdǎo ma?\nB: Yǒu. Lǎoshī shuō, xiān mófǎng, zài shíjiàn.\nA: Zhǐ kàn cānkǎo shū bùxíng ma?\nB: Bùxíng, yídìng yào zìjǐ cānyù, zìjǐ tǐyàn. Shàng cì wǒ méi shì jiù zuò, jiéguǒ quán cuò le!\nA: Zhè shì ge hǎo jiàoxùn.\nB: Duì, ānquán chángshí yě hěn zhòngyào.\nA: Xuéxiào jiù shì yào péiyǎng zhèyàng de rén.\nB: Zuótiān wǒ hái zhǐhuī le yí ge xiǎozǔ, dàjiā de nénglì dōu tǐxiàn chūlai le!",
+              "translation": {
+                "ru": "A: Как курсы? Есть наставник?\nB: Есть. Учитель говорит: сначала подражай, потом практикуй.\nA: А только читать пособия нельзя?\nB: Нет, надо самому участвовать и пробовать. В прошлый раз я начал без пробы, и всё вышло неверно!\nA: Хороший урок.\nB: Да, и азы безопасности тоже важны.\nA: Именно таких людей школа и должна воспитывать.\nB: Вчера я ещё и руководил группой, и способности каждого проявились!",
+                "kk": "A: Курс қалай? Жетекші мұғалім бар ма?\nB: Бар. Мұғалім: алдымен елікте, сосын іс жүзінде жаса дейді.\nA: Тек анықтамалық оқу жетпей ме?\nB: Жоқ, міндетті түрде өзің қатысып, өзің көруің керек. Өткенде байқап көрмей істеп едім, бәрі қате шықты!\nA: Жақсы сабақ болыпты.\nB: Иә, қауіпсіздік туралы қарапайым білім де маңызды.\nA: Мектеп дәл осындай адамдарды тәрбиелеуі керек.\nB: Кеше тіпті бір топты басқардым, әркімнің қабілеті көрінді!",
+                "en": "A: How’s the training course? Is there a teacher to guide you?\nB: Yes. The teacher says to imitate first, then practise.\nA: Isn’t reading reference books enough?\nB: No, you must take part and experience it yourself. Last time I started without trying it out, and it was all wrong!\nA: That’s a good lesson.\nB: Yes, and basic safety knowledge matters too.\nA: That’s exactly the kind of person a school should foster.\nB: Yesterday I even led a group, and everyone’s abilities showed!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "training-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "模仿 — подражать; 实践 — практика; применять на деле; 指挥 — командовать; дирижёр; 参与 — участвовать.",
+                "kk": "模仿 — еліктеу; 实践 — тәжірибе; іске асыру; 指挥 — басқару; дирижёр; 参与 — қатысу.",
+                "en": "模仿 — to imitate; 实践 — practice; to put into practice; 指挥 — to command; conductor; 参与 — to take part in."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "模仿",
+                    "kk": "模仿",
+                    "en": "模仿"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "实践",
+                    "kk": "实践",
+                    "en": "实践"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "指挥",
+                    "kk": "指挥",
+                    "en": "指挥"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "参与",
+                    "kk": "参与",
+                    "en": "参与"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "практика; применять на деле",
+                    "kk": "тәжірибе; іске асыру",
+                    "en": "practice; to put into practice"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "командовать; дирижёр",
+                    "kk": "басқару; дирижёр",
+                    "en": "to command; conductor"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "участвовать",
+                    "kk": "қатысу",
+                    "en": "to take part in"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "подражать",
+                    "kk": "еліктеу",
+                    "en": "to imitate"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "training-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Развивать у ребёнка интерес к чтению»: ___孩子的阅读兴趣",
+                "kk": "«Баланың оқуға қызығушылығын дамыту»: ___孩子的阅读兴趣",
+                "en": "“Foster a child’s interest in reading”: ___孩子的阅读兴趣"
+              },
+              "explanation": {
+                "ru": "培养兴趣 — развивать интерес.",
+                "kk": "培养兴趣 — қызығушылықты дамыту.",
+                "en": "培养兴趣: to foster an interest."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "培训",
+                    "kk": "培训",
+                    "en": "培训"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "指挥",
+                    "kk": "指挥",
+                    "en": "指挥"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "培养",
+                    "kk": "培养",
+                    "en": "培养"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "training-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ребёнок любит подражать взрослым».",
+                "kk": "«Бала үлкендерге еліктегенді ұнатады» сөйлемін құрастырыңыз.",
+                "en": "Build “The child likes to imitate grown-ups”."
+              },
+              "explanation": {
+                "ru": "模仿 + кого.",
+                "kk": "模仿 + кімге.",
+                "en": "模仿 + whom."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "大人",
+                    "kk": "大人",
+                    "en": "大人"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "模仿",
+                    "kk": "模仿",
+                    "en": "模仿"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "喜欢",
+                    "kk": "喜欢",
+                    "en": "喜欢"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "孩子",
+                    "kk": "孩子",
+                    "en": "孩子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "training-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это элементарные знания»: 这是___。",
+                "kk": "«Бұл — қарапайым білім»: 这是___。",
+                "en": "“This is common knowledge”: 这是___。"
+              },
+              "explanation": {
+                "ru": "常识 — то, что знают все.",
+                "kk": "常识 — бәрі білетін нәрсе.",
+                "en": "常识: what everyone knows."
+              },
+              "kind": "gap",
+              "accepted": [
+                "常识"
+              ]
+            },
+            {
+              "id": "training-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «обучать (на курсах)».",
+                "kk": "Иероглифпен жазыңыз: «курста оқыту».",
+                "en": "Write in Chinese characters: “to train”."
+              },
+              "explanation": {
+                "ru": "培训 (péixùn) — обучать (на курсах).",
+                "kk": "培训 (péixùn) — курста оқыту.",
+                "en": "培训 (péixùn) — to train."
+              },
+              "kind": "input",
+              "accepted": [
+                "培训"
+              ]
+            },
+            {
+              "id": "training-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们应该从失败中吸取教训。 О чём говорят?",
+                "kk": "A: 我们应该从失败中吸取教训。 Не туралы?",
+                "en": "A: 我们应该从失败中吸取教训。 What is being said?"
+              },
+              "explanation": {
+                "ru": "吸取教训 — извлечь урок.",
+                "kk": "吸取教训 — сабақ алу.",
+                "en": "吸取教训: to learn a lesson."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учиться на неудачах",
+                    "kk": "Сәтсіздіктен сабақ алу",
+                    "en": "Learn from failure"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Забыть о неудачах",
+                    "kk": "Сәтсіздікті ұмыту",
+                    "en": "Forget failure"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ругать за неудачи",
+                    "kk": "Сәтсіздік үшін ұрысу",
+                    "en": "Scold for failure"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-duty",
+      "draft": {
+        "title": {
+          "ru": "Ответственность",
+          "kk": "Жауапкершілік",
+          "en": "Responsibility"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: взять на себя дело и решить проблему.",
+                "kk": "Мақсат: істі мойнына алып, мәселені шешу.",
+                "en": "Goal: take on a task and deal with a problem."
+              },
+              "hanzi": "我会尽力处理这个问题。",
+              "pinyin": "Wǒ huì jìnlì chǔlǐ zhège wèntí.",
+              "translation": {
+                "ru": "Я сделаю всё возможное, чтобы решить этот вопрос.",
+                "kk": "Бұл мәселені шешуге барымды саламын.",
+                "en": "I’ll do my best to handle this problem."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "承担",
+                  "pinyin": "chéngdān",
+                  "translation": {
+                    "ru": "брать на себя",
+                    "kk": "мойнына алу",
+                    "en": "to take on"
+                  }
+                },
+                {
+                  "hanzi": "承受",
+                  "pinyin": "chéngshòu",
+                  "translation": {
+                    "ru": "выдерживать",
+                    "kk": "көтеру, төзу",
+                    "en": "to bear"
+                  }
+                },
+                {
+                  "hanzi": "担任",
+                  "pinyin": "dānrèn",
+                  "translation": {
+                    "ru": "занимать должность",
+                    "kk": "қызметін атқару",
+                    "en": "to hold the post of"
+                  }
+                },
+                {
+                  "hanzi": "应付",
+                  "pinyin": "yìngfu",
+                  "translation": {
+                    "ru": "справляться; делать для вида",
+                    "kk": "еңсеру; көзбояушылықпен істеу",
+                    "en": "to cope with; to do half-heartedly"
+                  }
+                },
+                {
+                  "hanzi": "处理",
+                  "pinyin": "chǔlǐ",
+                  "translation": {
+                    "ru": "решать, обрабатывать",
+                    "kk": "шешу, өңдеу",
+                    "en": "to handle"
+                  }
+                },
+                {
+                  "hanzi": "赔偿",
+                  "pinyin": "péicháng",
+                  "translation": {
+                    "ru": "возмещать; компенсация",
+                    "kk": "өтеу; өтемақы",
+                    "en": "to compensate; compensation"
+                  }
+                },
+                {
+                  "hanzi": "后果",
+                  "pinyin": "hòuguǒ",
+                  "translation": {
+                    "ru": "последствия (плохие)",
+                    "kk": "салдар (жаман)",
+                    "en": "consequence (bad)"
+                  }
+                },
+                {
+                  "hanzi": "艰巨",
+                  "pinyin": "jiānjù",
+                  "translation": {
+                    "ru": "тяжёлый (о задаче)",
+                    "kk": "ауыр (міндет)",
+                    "en": "arduous (of a task)"
+                  }
+                },
+                {
+                  "hanzi": "艰苦",
+                  "pinyin": "jiānkǔ",
+                  "translation": {
+                    "ru": "трудный (об условиях)",
+                    "kk": "қиын (жағдай)",
+                    "en": "hard (of conditions)"
+                  }
+                },
+                {
+                  "hanzi": "代表",
+                  "pinyin": "dàibiǎo",
+                  "translation": {
+                    "ru": "представлять; представитель",
+                    "kk": "атынан болу; өкіл",
+                    "en": "to represent; representative"
+                  }
+                },
+                {
+                  "hanzi": "尽力",
+                  "pinyin": "jìnlì",
+                  "translation": {
+                    "ru": "стараться изо всех сил",
+                    "kk": "барын салу",
+                    "en": "to do one’s best"
+                  }
+                },
+                {
+                  "hanzi": "亲自",
+                  "pinyin": "qīnzì",
+                  "translation": {
+                    "ru": "лично",
+                    "kk": "өзі, жеке",
+                    "en": "in person"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "承担 / 承受, 艰巨 / 艰苦",
+                "kk": "承担 / 承受, 艰巨 / 艰苦",
+                "en": "承担 / 承受, 艰巨 / 艰苦"
+              },
+              "text": {
+                "ru": "承担 + 责任 / 费用 — взять на себя добровольно; 承受 + 压力 / 痛苦 — выдержать. 艰巨的任务 — задача, 艰苦的生活 — жизнь. 担任 + должность: 担任班长. 代表 + кого + глагол: 代表公司发言. 后果 — только плохое: 严重的后果. 亲自 + глагол: 亲自处理.",
+                "kk": "承担 + 责任 / 费用 — өз еркімен мойнына алу; 承受 + 压力 / 痛苦 — көтеру. 艰巨的任务 — міндет, 艰苦的生活 — өмір. 担任 + қызмет: 担任班长. 代表 + кімнің атынан + етістік: 代表公司发言. 后果 — тек жаман: 严重的后果. 亲自 + етістік: 亲自处理.",
+                "en": "承担 + 责任 / 费用 is to take on willingly; 承受 + 压力 / 痛苦 to bear. 艰巨的任务 is for tasks, 艰苦的生活 for life. 担任 + post: 担任班长. 代表 + whom + verb: 代表公司发言. 后果 is only bad: 严重的后果. 亲自 + verb: 亲自处理."
+              },
+              "hanzi": "经理亲自向顾客道歉。",
+              "pinyin": "Jīnglǐ qīnzì xiàng gùkè dàoqiàn.",
+              "translation": {
+                "ru": "Менеджер лично извинился перед покупателем.",
+                "kk": "Менеджер сатып алушыдан өзі кешірім сұрады.",
+                "en": "The manager apologised to the customer in person."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您担任经理多长时间了？\nB：两年。刚开始条件很艰苦，压力大得难以承受。\nA：现在的任务也很艰巨吧？\nB：是，不过我能应付。\nA：昨天商品坏了，是怎么处理的？\nB：我代表公司承担责任，亲自去道歉，赔偿了顾客的损失。\nA：不处理会有什么后果？\nB：顾客就不会再来了。我们只有尽力，才能让人放心。",
+              "pinyin": "A: Nín dānrèn jīnglǐ duō cháng shíjiān le?\nB: Liǎng nián. Gāng kāishǐ tiáojiàn hěn jiānkǔ, yālì dà de nányǐ chéngshòu.\nA: Xiànzài de rènwu yě hěn jiānjù ba?\nB: Shì, búguò wǒ néng yìngfu.\nA: Zuótiān shāngpǐn huài le, shì zěnme chǔlǐ de?\nB: Wǒ dàibiǎo gōngsī chéngdān zérèn, qīnzì qù dàoqiàn, péicháng le gùkè de sǔnshī.\nA: Bù chǔlǐ huì yǒu shénme hòuguǒ?\nB: Gùkè jiù bú huì zài lái le. Wǒmen zhǐyǒu jìnlì, cái néng ràng rén fàngxīn.",
+              "translation": {
+                "ru": "A: Давно вы на должности менеджера?\nB: Два года. Вначале условия были тяжёлые, давление едва можно было выдержать.\nA: И сейчас задачи непростые?\nB: Да, но я справляюсь.\nA: Вчера товар оказался испорченным. Как решили вопрос?\nB: Я от имени компании взял ответственность, лично извинился и возместил убыток.\nA: А если ничего не делать, какие последствия?\nB: Покупатели больше не придут. Только если очень стараться, люди будут спокойны.",
+                "kk": "A: Менеджер болғаныңызға қанша уақыт?\nB: Екі жыл. Басында жағдай қиын, қысым көтергісіз еді.\nA: Қазір де міндет ауыр шығар?\nB: Иә, бірақ еңсеремін.\nA: Кеше тауар бұзылып шықты, қалай шештіңіздер?\nB: Компания атынан жауапкершілікті алып, өзім барып кешірім сұрап, шығынын өтедім.\nA: Шешпесе, салдары қандай?\nB: Сатып алушы қайта келмейді. Барымызды салсақ қана адамдар сенеді.",
+                "en": "A: How long have you been manager?\nB: Two years. At first conditions were hard and the pressure was almost unbearable.\nA: Your tasks must be arduous now too.\nB: Yes, but I can cope.\nA: Yesterday some goods were faulty. How did you handle it?\nB: On behalf of the company I took responsibility, apologised in person and compensated the customer’s loss.\nA: What would the consequences be if you didn’t?\nB: The customer would never come back. Only by doing our best can we put people at ease."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "duty-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "承担 — брать на себя; 赔偿 — возмещать; компенсация; 后果 — последствия (плохие); 代表 — представлять; представитель.",
+                "kk": "承担 — мойнына алу; 赔偿 — өтеу; өтемақы; 后果 — салдар (жаман); 代表 — атынан болу; өкіл.",
+                "en": "承担 — to take on; 赔偿 — to compensate; compensation; 后果 — consequence (bad); 代表 — to represent; representative."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "承担",
+                    "kk": "承担",
+                    "en": "承担"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "赔偿",
+                    "kk": "赔偿",
+                    "en": "赔偿"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "后果",
+                    "kk": "后果",
+                    "en": "后果"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "代表",
+                    "kk": "代表",
+                    "en": "代表"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возмещать; компенсация",
+                    "kk": "өтеу; өтемақы",
+                    "en": "to compensate; compensation"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "последствия (плохие)",
+                    "kk": "салдар (жаман)",
+                    "en": "consequence (bad)"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "представлять; представитель",
+                    "kk": "атынан болу; өкіл",
+                    "en": "to represent; representative"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "брать на себя",
+                    "kk": "мойнына алу",
+                    "en": "to take on"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "duty-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит: ___的任务?",
+                "kk": "Қайсысы сәйкес: ___的任务?",
+                "en": "Which fits: ___的任务?"
+              },
+              "explanation": {
+                "ru": "Задача — 艰巨, условия — 艰苦.",
+                "kk": "Міндет — 艰巨, жағдай — 艰苦.",
+                "en": "Tasks are 艰巨, conditions 艰苦."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "亲自",
+                    "kk": "亲自",
+                    "en": "亲自"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "艰巨",
+                    "kk": "艰巨",
+                    "en": "艰巨"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "后果",
+                    "kk": "后果",
+                    "en": "后果"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "duty-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он лично приготовил еду».",
+                "kk": "«Ол тамақты өзі дайындады» сөйлемін құрастырыңыз.",
+                "en": "Build “He cooked the meal himself”."
+              },
+              "explanation": {
+                "ru": "亲自 перед глаголом.",
+                "kk": "亲自 етістік алдында.",
+                "en": "亲自 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "饭",
+                    "kk": "饭",
+                    "en": "饭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "做了",
+                    "kk": "做了",
+                    "en": "做了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "亲自",
+                    "kk": "亲自",
+                    "en": "亲自"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "duty-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Она занимает должность директора»: 她___校长。",
+                "kk": "«Ол директор қызметін атқарады»: 她___校长。",
+                "en": "“She holds the post of headteacher”: 她___校长。"
+              },
+              "explanation": {
+                "ru": "担任 + должность.",
+                "kk": "担任 + қызмет.",
+                "en": "担任 + post."
+              },
+              "kind": "gap",
+              "accepted": [
+                "担任"
+              ]
+            },
+            {
+              "id": "duty-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «решать, обрабатывать».",
+                "kk": "Иероглифпен жазыңыз: «шешу, өңдеу».",
+                "en": "Write in Chinese characters: “to handle”."
+              },
+              "explanation": {
+                "ru": "处理 (chǔlǐ) — решать, обрабатывать.",
+                "kk": "处理 (chǔlǐ) — шешу, өңдеу.",
+                "en": "处理 (chǔlǐ) — to handle."
+              },
+              "kind": "input",
+              "accepted": [
+                "处理"
+              ]
+            },
+            {
+              "id": "duty-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 你撞坏了我的车，要赔偿。 Чего хочет человек?",
+                "kk": "A: 你撞坏了我的车，要赔偿。 Адам не қалайды?",
+                "en": "A: 你撞坏了我的车，要赔偿。 What does the person want?"
+              },
+              "explanation": {
+                "ru": "赔偿 — возместить.",
+                "kk": "赔偿 — өтеу.",
+                "en": "赔偿: to compensate."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Извинений",
+                    "kk": "Кешірім",
+                    "en": "An apology"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Новую работу",
+                    "kk": "Жаңа жұмыс",
+                    "en": "A new job"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Возмещения ущерба",
+                    "kk": "Шығынды өтеуді",
+                    "en": "Compensation"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-caution",
+      "draft": {
+        "title": {
+          "ru": "Осторожно!",
+          "kk": "Абайла!",
+          "en": "Take care!"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: предупредить об опасности.",
+                "kk": "Мақсат: қауіп туралы ескерту.",
+                "en": "Goal: warn someone of danger."
+              },
+              "hanzi": "当心！地上很滑。",
+              "pinyin": "Dāngxīn! Dìshang hěn huá.",
+              "translation": {
+                "ru": "Осторожно! На полу скользко.",
+                "kk": "Абайла! Еден тайғақ.",
+                "en": "Careful! The floor is slippery."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "当心",
+                  "pinyin": "dāngxīn",
+                  "translation": {
+                    "ru": "осторожно, беречься",
+                    "kk": "абайлау",
+                    "en": "to be careful"
+                  }
+                },
+                {
+                  "hanzi": "妨碍",
+                  "pinyin": "fáng’ài",
+                  "translation": {
+                    "ru": "мешать",
+                    "kk": "кедергі жасау",
+                    "en": "to hinder"
+                  }
+                },
+                {
+                  "hanzi": "威胁",
+                  "pinyin": "wēixié",
+                  "translation": {
+                    "ru": "угрожать; угроза",
+                    "kk": "қауіп төндіру; қатер",
+                    "en": "to threaten; threat"
+                  }
+                },
+                {
+                  "hanzi": "阻止",
+                  "pinyin": "zǔzhǐ",
+                  "translation": {
+                    "ru": "остановить, не дать",
+                    "kk": "тоқтату, жібермеу",
+                    "en": "to stop, to prevent"
+                  }
+                },
+                {
+                  "hanzi": "伤害",
+                  "pinyin": "shānghài",
+                  "translation": {
+                    "ru": "ранить, вредить",
+                    "kk": "зиян келтіру, жаралау",
+                    "en": "to hurt, to harm"
+                  }
+                },
+                {
+                  "hanzi": "忽视",
+                  "pinyin": "hūshì",
+                  "translation": {
+                    "ru": "пренебрегать",
+                    "kk": "назардан тыс қалдыру",
+                    "en": "to ignore, to overlook"
+                  }
+                },
+                {
+                  "hanzi": "限制",
+                  "pinyin": "xiànzhì",
+                  "translation": {
+                    "ru": "ограничивать; ограничение",
+                    "kk": "шектеу",
+                    "en": "to limit; limit"
+                  }
+                },
+                {
+                  "hanzi": "保险",
+                  "pinyin": "bǎoxiǎn",
+                  "translation": {
+                    "ru": "страховка; надёжный",
+                    "kk": "сақтандыру; сенімді",
+                    "en": "insurance; safe"
+                  }
+                },
+                {
+                  "hanzi": "谨慎",
+                  "pinyin": "jǐnshèn",
+                  "translation": {
+                    "ru": "осмотрительный",
+                    "kk": "сақ, абай",
+                    "en": "prudent"
+                  }
+                },
+                {
+                  "hanzi": "可靠",
+                  "pinyin": "kěkào",
+                  "translation": {
+                    "ru": "надёжный",
+                    "kk": "сенімді",
+                    "en": "reliable"
+                  }
+                },
+                {
+                  "hanzi": "注册",
+                  "pinyin": "zhùcè",
+                  "translation": {
+                    "ru": "регистрироваться",
+                    "kk": "тіркелу",
+                    "en": "to register"
+                  }
+                },
+                {
+                  "hanzi": "假装",
+                  "pinyin": "jiǎzhuāng",
+                  "translation": {
+                    "ru": "притворяться",
+                    "kk": "болып көріну",
+                    "en": "to pretend"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "当心 + опасность, 对…造成威胁",
+                "kk": "当心 + қауіп, 对…造成威胁",
+                "en": "当心 + danger, 对…造成威胁"
+              },
+              "text": {
+                "ru": "当心 + чего: 当心感冒, 当心车! Мешать: 妨碍别人休息. Угроза чему-то: 对健康造成威胁. Остановить: 阻止他离开. Причинить боль словами: 伤害别人的感情. Страховка: 买保险. 假装 + глагол: 假装没看见 — сделать вид, что не заметил. 限制 + количество: 限制人数.",
+                "kk": "当心 + неден: 当心感冒, 当心车! Кедергі: 妨碍别人休息. Қатер: 对健康造成威胁. Тоқтату: 阻止他离开. Сөзбен жаралау: 伤害别人的感情. Сақтандыру: 买保险. 假装 + етістік: 假装没看见 — көрмегенсу. 限制 + мөлшер: 限制人数.",
+                "en": "当心 + what: 当心感冒, 当心车! To disturb: 妨碍别人休息. A threat to: 对健康造成威胁. To stop someone: 阻止他离开. To hurt feelings: 伤害别人的感情. Insurance: 买保险. 假装 + verb: 假装没看见, pretend not to see. 限制 + amount: 限制人数."
+              },
+              "hanzi": "他假装没听见我的话。",
+              "pinyin": "Tā jiǎzhuāng méi tīngjiàn wǒ de huà.",
+              "translation": {
+                "ru": "Он сделал вид, что не слышал меня.",
+                "kk": "Ол сөзімді естімегенсіді.",
+                "en": "He pretended not to hear me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个网站要注册，还要写银行密码。\nB：当心！这种网站不可靠，可能会伤害你。\nA：可是上面写着“二十四小时内不注册，后果严重”！\nB：这是威胁！别忽视，也别害怕，假装没看见就行了。\nA：幸亏你阻止了我！\nB：上网要谨慎，我的手机限制了每天花的钱，比较保险。\nA：好办法！我也去改一下。\nB：你先写完作业吧，我不妨碍你了。",
+              "pinyin": "A: Zhège wǎngzhàn yào zhùcè, hái yào xiě yínháng mìmǎ.\nB: Dāngxīn! Zhè zhǒng wǎngzhàn bù kěkào, kěnéng huì shānghài nǐ.\nA: Kěshì shàngmiàn xiězhe “èrshísì xiǎoshí nèi bú zhùcè, hòuguǒ yánzhòng”!\nB: Zhè shì wēixié! Bié hūshì, yě bié hàipà, jiǎzhuāng méi kànjiàn jiù xíng le.\nA: Xìngkuī nǐ zǔzhǐ le wǒ!\nB: Shàngwǎng yào jǐnshèn, wǒ de shǒujī xiànzhì le měi tiān huā de qián, bǐjiào bǎoxiǎn.\nA: Hǎo bànfǎ! Wǒ yě qù gǎi yíxià.\nB: Nǐ xiān xiě wán zuòyè ba, wǒ bù fáng’ài nǐ le.",
+              "translation": {
+                "ru": "A: Этот сайт просит зарегистрироваться и ввести пароль от банка.\nB: Осторожно! Такие сайты ненадёжны и могут навредить.\nA: Но там написано: «Не зарегистрируетесь за сутки — последствия серьёзные»!\nB: Это угроза! Не отмахивайся, но и не пугайся: просто сделай вид, что не видел.\nA: Хорошо, что ты меня остановил!\nB: В интернете нужна осмотрительность. У меня в телефоне ограничены траты в день, так спокойнее.\nA: Отличный способ! Тоже настрою.\nB: Сначала закончи уроки, не буду мешать.",
+                "kk": "A: Бұл сайт тіркелуді және банк құпиясөзін сұрайды.\nB: Абайла! Мұндай сайттар сенімсіз, зиян келтіруі мүмкін.\nA: Бірақ «жиырма төрт сағатта тіркелмесеңіз, салдары ауыр» деп тұр!\nB: Бұл — қоқан-лоқы! Елемей де қойма, қорықпа да, көрмегенсісең болды.\nA: Мені тоқтатқаның жақсы болды!\nB: Интернетте сақ болу керек. Телефонымда күндік шығын шектелген, сенімдірек.\nA: Жақсы әдіс! Мен де өзгертейін.\nB: Алдымен сабағыңды бітір, кедергі жасамайын.",
+                "en": "A: This website wants me to register and enter my bank password.\nB: Careful! Sites like that aren’t reliable and could harm you.\nA: But it says “if you don’t register within 24 hours, there will be serious consequences”!\nB: That’s a threat! Don’t ignore the danger, but don’t panic either, just act as if you hadn’t seen it.\nA: Luckily you stopped me!\nB: Be prudent online. My phone limits what I can spend each day, it’s safer.\nA: Good idea! I’ll set that up too.\nB: Finish your homework first, I won’t disturb you."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "caution-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "妨碍 — мешать; 限制 — ограничивать; ограничение; 可靠 — надёжный; 注册 — регистрироваться.",
+                "kk": "妨碍 — кедергі жасау; 限制 — шектеу; 可靠 — сенімді; 注册 — тіркелу.",
+                "en": "妨碍 — to hinder; 限制 — to limit; limit; 可靠 — reliable; 注册 — to register."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "妨碍",
+                    "kk": "妨碍",
+                    "en": "妨碍"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "限制",
+                    "kk": "限制",
+                    "en": "限制"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "可靠",
+                    "kk": "可靠",
+                    "en": "可靠"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "注册",
+                    "kk": "注册",
+                    "en": "注册"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ограничивать; ограничение",
+                    "kk": "шектеу",
+                    "en": "to limit; limit"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "надёжный",
+                    "kk": "сенімді",
+                    "en": "reliable"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "регистрироваться",
+                    "kk": "тіркелу",
+                    "en": "to register"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мешать",
+                    "kk": "кедергі жасау",
+                    "en": "to hinder"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "caution-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он притворился спящим»:",
+                "kk": "«Ол ұйықтап жатқан болып көрінді»:",
+                "en": "“He pretended to be asleep”:"
+              },
+              "explanation": {
+                "ru": "假装 + действие или состояние.",
+                "kk": "假装 + әрекет не күй.",
+                "en": "假装 + action or state."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他假装睡着了",
+                    "kk": "他假装睡着了",
+                    "en": "他假装睡着了"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他忽视睡着了",
+                    "kk": "他忽视睡着了",
+                    "en": "他忽视睡着了"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他阻止睡着了",
+                    "kk": "他阻止睡着了",
+                    "en": "他阻止睡着了"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "caution-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Не мешай другим отдыхать».",
+                "kk": "«Басқалардың демалуына кедергі жасама» сөйлемін құрастырыңыз.",
+                "en": "Build “Don’t disturb others’ rest”."
+              },
+              "explanation": {
+                "ru": "妨碍 + кого + глагол.",
+                "kk": "妨碍 + кімге + етістік.",
+                "en": "妨碍 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "休息",
+                    "kk": "休息",
+                    "en": "休息"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "别人",
+                    "kk": "别人",
+                    "en": "别人"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "妨碍",
+                    "kk": "妨碍",
+                    "en": "妨碍"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "别",
+                    "kk": "别",
+                    "en": "别"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "caution-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Перед поездкой купи страховку»: 旅行前买份___。",
+                "kk": "«Саяхат алдында сақтандыру ал»: 旅行前买份___。",
+                "en": "“Buy insurance before the trip”: 旅行前买份___。"
+              },
+              "explanation": {
+                "ru": "买保险 — купить страховку.",
+                "kk": "买保险 — сақтандыру алу.",
+                "en": "买保险: to buy insurance."
+              },
+              "kind": "gap",
+              "accepted": [
+                "保险"
+              ]
+            },
+            {
+              "id": "caution-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «осторожно, беречься».",
+                "kk": "Иероглифпен жазыңыз: «абайлау».",
+                "en": "Write in Chinese characters: “to be careful”."
+              },
+              "explanation": {
+                "ru": "当心 (dāngxīn) — осторожно, беречься.",
+                "kk": "当心 (dāngxīn) — абайлау.",
+                "en": "当心 (dāngxīn) — to be careful."
+              },
+              "kind": "input",
+              "accepted": [
+                "当心"
+              ]
+            },
+            {
+              "id": "caution-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他是个很谨慎的人。 Какой он?",
+                "kk": "A: 他是个很谨慎的人。 Ол қандай?",
+                "en": "A: 他是个很谨慎的人。 What is he like?"
+              },
+              "explanation": {
+                "ru": "谨慎 — осмотрительный.",
+                "kk": "谨慎 — сақ.",
+                "en": "谨慎: prudent."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Шумный",
+                    "kk": "Шулы",
+                    "en": "Noisy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Осторожный",
+                    "kk": "Сақ",
+                    "en": "Cautious"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Рассеянный",
+                    "kk": "Аңқау",
+                    "en": "Absent-minded"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-compare",
+      "draft": {
+        "title": {
+          "ru": "Сравниваем",
+          "kk": "Салыстырамыз",
+          "en": "Comparing"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: найти сходства и различия.",
+                "kk": "Мақсат: ұқсастық пен айырмашылықты табу.",
+                "en": "Goal: find similarities and differences."
+              },
+              "hanzi": "这两种茶的差别很大。",
+              "pinyin": "Zhè liǎng zhǒng chá de chābié hěn dà.",
+              "translation": {
+                "ru": "Разница между этими двумя видами чая большая.",
+                "kk": "Бұл екі шайдың айырмашылығы үлкен.",
+                "en": "There is a big difference between these two teas."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "对比",
+                  "pinyin": "duìbǐ",
+                  "translation": {
+                    "ru": "сопоставлять; контраст",
+                    "kk": "салғастыру; қарама-қарсылық",
+                    "en": "to contrast; contrast"
+                  }
+                },
+                {
+                  "hanzi": "差别",
+                  "pinyin": "chābié",
+                  "translation": {
+                    "ru": "различие",
+                    "kk": "айырмашылық",
+                    "en": "difference"
+                  }
+                },
+                {
+                  "hanzi": "差距",
+                  "pinyin": "chājù",
+                  "translation": {
+                    "ru": "разрыв, отставание",
+                    "kk": "алшақтық",
+                    "en": "gap"
+                  }
+                },
+                {
+                  "hanzi": "相似",
+                  "pinyin": "xiāngsì",
+                  "translation": {
+                    "ru": "похожий",
+                    "kk": "ұқсас",
+                    "en": "similar"
+                  }
+                },
+                {
+                  "hanzi": "特征",
+                  "pinyin": "tèzhēng",
+                  "translation": {
+                    "ru": "признак",
+                    "kk": "белгі",
+                    "en": "characteristic"
+                  }
+                },
+                {
+                  "hanzi": "特色",
+                  "pinyin": "tèsè",
+                  "translation": {
+                    "ru": "особенность, изюминка",
+                    "kk": "ерекшелік",
+                    "en": "distinctive feature"
+                  }
+                },
+                {
+                  "hanzi": "特殊",
+                  "pinyin": "tèshū",
+                  "translation": {
+                    "ru": "особый",
+                    "kk": "ерекше",
+                    "en": "special"
+                  }
+                },
+                {
+                  "hanzi": "性质",
+                  "pinyin": "xìngzhì",
+                  "translation": {
+                    "ru": "свойство, характер",
+                    "kk": "қасиет, сипат",
+                    "en": "nature, property"
+                  }
+                },
+                {
+                  "hanzi": "类型",
+                  "pinyin": "lèixíng",
+                  "translation": {
+                    "ru": "тип",
+                    "kk": "түр, тип",
+                    "en": "type"
+                  }
+                },
+                {
+                  "hanzi": "种类",
+                  "pinyin": "zhǒnglèi",
+                  "translation": {
+                    "ru": "вид, разновидность",
+                    "kk": "түр",
+                    "en": "kind"
+                  }
+                },
+                {
+                  "hanzi": "个别",
+                  "pinyin": "gèbié",
+                  "translation": {
+                    "ru": "отдельный, единичный",
+                    "kk": "жеке, бірен-саран",
+                    "en": "individual, very few"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "跟…相似, 特点 / 特征 / 特色",
+                "kk": "跟…相似, 特点 / 特征 / 特色",
+                "en": "跟…相似, 特点 / 特征 / 特色"
+              },
+              "text": {
+                "ru": "A 跟 B 很相似 — A похож на B. 特征 — по чему узнают, часто внешнее; 特色 — чем гордятся: 有特色的饭馆; 特点 — любая особенность. 差别 — просто отличие, 差距 — разрыв в уровне. 特殊情况 — особый случай. 种类很多 — видов много. 个别人 — отдельные люди.",
+                "kk": "A 跟 B 很相似 — A B-ға ұқсас. 特征 — танытатын белгі, көбіне сыртқы; 特色 — мақтан ететін ерекшелік: 有特色的饭馆; 特点 — кез келген ерекшелік. 差别 — жай айырма, 差距 — деңгей алшақтығы. 特殊情况 — ерекше жағдай. 种类很多 — түрі көп. 个别人 — бірен-саран адам.",
+                "en": "A 跟 B 很相似: A is similar to B. 特征 is an identifying mark, often outward; 特色 something to be proud of: 有特色的饭馆; 特点 any feature. 差别 is a plain difference, 差距 a gap in level. 特殊情况 is a special case. 种类很多 means many kinds. 个别人 are a few individuals."
+              },
+              "hanzi": "我的看法跟你的很相似。",
+              "pinyin": "Wǒ de kànfǎ gēn nǐ de hěn xiāngsì.",
+              "translation": {
+                "ru": "Моё мнение очень похоже на твоё.",
+                "kk": "Менің пікірім сенікіне өте ұқсас.",
+                "en": "My view is very similar to yours."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你对比过这两家公司吗？\nB：对比过。它们的性质很相似，都做旅游。\nA：差别在哪儿？\nB：第一家种类多，什么类型的旅行都有。第二家有特色，只去农村。\nA：第二家的特征很明显，我喜欢。\nB：不过服务上还有差距，个别客人不满意。\nA：有特殊情况能退钱吗？\nB：两家都能。",
+              "pinyin": "A: Nǐ duìbǐguo zhè liǎng jiā gōngsī ma?\nB: Duìbǐguo. Tāmen de xìngzhì hěn xiāngsì, dōu zuò lǚyóu.\nA: Chābié zài nǎr?\nB: Dì yī jiā zhǒnglèi duō, shénme lèixíng de lǚxíng dōu yǒu. Dì èr jiā yǒu tèsè, zhǐ qù nóngcūn.\nA: Dì èr jiā de tèzhēng hěn míngxiǎn, wǒ xǐhuan.\nB: Búguò fúwù shang hái yǒu chājù, gèbié kèrén bù mǎnyì.\nA: Yǒu tèshū qíngkuàng néng tuì qián ma?\nB: Liǎng jiā dōu néng.",
+              "translation": {
+                "ru": "A: Ты сравнивал эти две компании?\nB: Да. По характеру они похожи: обе занимаются туризмом.\nA: А в чём разница?\nB: У первой много видов, есть поездки любого типа. У второй своя изюминка: только деревни.\nA: У второй ясные отличительные черты, мне нравится.\nB: Но в сервисе она отстаёт, отдельные клиенты недовольны.\nA: В особых случаях деньги возвращают?\nB: Обе возвращают.",
+                "kk": "A: Бұл екі компанияны салыстырдың ба?\nB: Иә. Сипаты ұқсас, екеуі де туризммен айналысады.\nA: Айырмашылығы неде?\nB: Біріншісінің түрі көп, кез келген сапар бар. Екіншісінің ерекшелігі бар: тек ауылдарға барады.\nA: Екіншісінің белгісі айқын, маған ұнайды.\nB: Бірақ қызметінде алшақтық бар, бірен-саран клиент риза емес.\nA: Ерекше жағдайда ақшаны қайтара ма?\nB: Екеуі де қайтарады.",
+                "en": "A: Have you compared these two companies?\nB: Yes. They’re similar in nature, both do tourism.\nA: What’s the difference?\nB: The first has many kinds, every type of trip. The second is distinctive, it only goes to the countryside.\nA: The second has very clear characteristics, I like it.\nB: But its service lags behind, a few individual customers aren’t happy.\nA: Do they refund you in special cases?\nB: Both do."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "compare-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "差别 — различие; 类型 — тип; 特殊 — особый; 相似 — похожий.",
+                "kk": "差别 — айырмашылық; 类型 — түр, тип; 特殊 — ерекше; 相似 — ұқсас.",
+                "en": "差别 — difference; 类型 — type; 特殊 — special; 相似 — similar."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "差别",
+                    "kk": "差别",
+                    "en": "差别"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "类型",
+                    "kk": "类型",
+                    "en": "类型"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "特殊",
+                    "kk": "特殊",
+                    "en": "特殊"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "相似",
+                    "kk": "相似",
+                    "en": "相似"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "тип",
+                    "kk": "түр, тип",
+                    "en": "type"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "особый",
+                    "kk": "ерекше",
+                    "en": "special"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "похожий",
+                    "kk": "ұқсас",
+                    "en": "similar"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "различие",
+                    "kk": "айырмашылық",
+                    "en": "difference"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "compare-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Разрыв в уровне между двумя командами — это",
+                "kk": "Екі команда деңгейінің алшақтығы —",
+                "en": "The gap in level between two teams is"
+              },
+              "explanation": {
+                "ru": "差距 — насколько отстаёт.",
+                "kk": "差距 — қаншалықты артта.",
+                "en": "差距: how far behind."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "种类",
+                    "kk": "种类",
+                    "en": "种类"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "性质",
+                    "kk": "性质",
+                    "en": "性质"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "差距",
+                    "kk": "差距",
+                    "en": "差距"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "compare-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Характер у него похож на мой».",
+                "kk": "«Оның мінезі менікіне ұқсас» сөйлемін құрастырыңыз.",
+                "en": "Build “His personality is similar to mine”."
+              },
+              "explanation": {
+                "ru": "A 跟 B 很相似.",
+                "kk": "A 跟 B 很相似.",
+                "en": "A 跟 B 很相似."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "相似",
+                    "kk": "相似",
+                    "en": "相似"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟我的",
+                    "kk": "跟我的",
+                    "en": "跟我的"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他的性格",
+                    "kk": "他的性格",
+                    "en": "他的性格"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "compare-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Видов фруктов много»: 水果的___很多。",
+                "kk": "«Жемістің түрі көп»: 水果的___很多。",
+                "en": "“There are many kinds of fruit”: 水果的___很多。"
+              },
+              "explanation": {
+                "ru": "种类 — разновидность.",
+                "kk": "种类 — түр.",
+                "en": "种类: kind."
+              },
+              "kind": "gap",
+              "accepted": [
+                "种类"
+              ]
+            },
+            {
+              "id": "compare-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «особенность, изюминка».",
+                "kk": "Иероглифпен жазыңыз: «ерекшелік».",
+                "en": "Write in Chinese characters: “distinctive feature”."
+              },
+              "explanation": {
+                "ru": "特色 (tèsè) — особенность, изюминка.",
+                "kk": "特色 (tèsè) — ерекшелік.",
+                "en": "特色 (tèsè) — distinctive feature."
+              },
+              "kind": "input",
+              "accepted": [
+                "特色"
+              ]
+            },
+            {
+              "id": "compare-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 只有个别学生没来。 Сколько не пришло?",
+                "kk": "A: 只有个别学生没来。 Қанша адам келмеді?",
+                "en": "A: 只有个别学生没来。 How many were absent?"
+              },
+              "explanation": {
+                "ru": "个别 — единичные случаи.",
+                "kk": "个别 — бірен-саран.",
+                "en": "个别: a very few."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Один-два человека",
+                    "kk": "Бірен-саран",
+                    "en": "One or two"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Половина",
+                    "kk": "Жартысы",
+                    "en": "Half"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Никто не пришёл",
+                    "kk": "Ешкім келмеді",
+                    "en": "Nobody came"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module18-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 18",
+          "kk": "Қорытынды тест: HSK 5, 18-модуль",
+          "en": "Final quiz: HSK 5, module 18"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 86–90 раздела HSK 5: просьбы, практика, ответственность, осторожность и сравнение. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 86–90 сабақтары бойынша 10 тапсырма бар: өтініш, тәжірибе, жауапкершілік, сақтық және салыстыру. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 86–90 of the HSK 5 section: requests, practice, duty, caution and comparison. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "requests-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит: ___大家的意见?",
+                "kk": "Қайсысы сәйкес: ___大家的意见?",
+                "en": "Which fits: ___大家的意见?"
+              },
+              "explanation": {
+                "ru": "征求意见 — спрашивать мнение.",
+                "kk": "征求意见 — пікір сұрау.",
+                "en": "征求意见: to ask for opinions."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "征求",
+                    "kk": "征求",
+                    "en": "征求"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "看望",
+                    "kk": "看望",
+                    "en": "看望"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "催",
+                    "kk": "催",
+                    "en": "催"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "requests-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мама торопит меня вставать».",
+                "kk": "«Анам мені тұруға асықтырып жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Mum is hurrying me to get up”."
+              },
+              "explanation": {
+                "ru": "催 + кого + глагол.",
+                "kk": "催 + кімді + етістік.",
+                "en": "催 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "起床",
+                    "kk": "起床",
+                    "en": "起床"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在催",
+                    "kk": "在催",
+                    "en": "在催"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "training-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это элементарные знания»: 这是___。",
+                "kk": "«Бұл — қарапайым білім»: 这是___。",
+                "en": "“This is common knowledge”: 这是___。"
+              },
+              "explanation": {
+                "ru": "常识 — то, что знают все.",
+                "kk": "常识 — бәрі білетін нәрсе.",
+                "en": "常识: what everyone knows."
+              },
+              "kind": "gap",
+              "accepted": [
+                "常识"
+              ]
+            },
+            {
+              "id": "training-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们应该从失败中吸取教训。 О чём говорят?",
+                "kk": "A: 我们应该从失败中吸取教训。 Не туралы?",
+                "en": "A: 我们应该从失败中吸取教训。 What is being said?"
+              },
+              "explanation": {
+                "ru": "吸取教训 — извлечь урок.",
+                "kk": "吸取教训 — сабақ алу.",
+                "en": "吸取教训: to learn a lesson."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учиться на неудачах",
+                    "kk": "Сәтсіздіктен сабақ алу",
+                    "en": "Learn from failure"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Забыть о неудачах",
+                    "kk": "Сәтсіздікті ұмыту",
+                    "en": "Forget failure"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ругать за неудачи",
+                    "kk": "Сәтсіздік үшін ұрысу",
+                    "en": "Scold for failure"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "duty-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "承担 — брать на себя; 赔偿 — возмещать; компенсация; 后果 — последствия (плохие); 代表 — представлять; представитель.",
+                "kk": "承担 — мойнына алу; 赔偿 — өтеу; өтемақы; 后果 — салдар (жаман); 代表 — атынан болу; өкіл.",
+                "en": "承担 — to take on; 赔偿 — to compensate; compensation; 后果 — consequence (bad); 代表 — to represent; representative."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "承担",
+                    "kk": "承担",
+                    "en": "承担"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "赔偿",
+                    "kk": "赔偿",
+                    "en": "赔偿"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "后果",
+                    "kk": "后果",
+                    "en": "后果"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "代表",
+                    "kk": "代表",
+                    "en": "代表"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возмещать; компенсация",
+                    "kk": "өтеу; өтемақы",
+                    "en": "to compensate; compensation"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "последствия (плохие)",
+                    "kk": "салдар (жаман)",
+                    "en": "consequence (bad)"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "представлять; представитель",
+                    "kk": "атынан болу; өкіл",
+                    "en": "to represent; representative"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "брать на себя",
+                    "kk": "мойнына алу",
+                    "en": "to take on"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "duty-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит: ___的任务?",
+                "kk": "Қайсысы сәйкес: ___的任务?",
+                "en": "Which fits: ___的任务?"
+              },
+              "explanation": {
+                "ru": "Задача — 艰巨, условия — 艰苦.",
+                "kk": "Міндет — 艰巨, жағдай — 艰苦.",
+                "en": "Tasks are 艰巨, conditions 艰苦."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "亲自",
+                    "kk": "亲自",
+                    "en": "亲自"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "艰巨",
+                    "kk": "艰巨",
+                    "en": "艰巨"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "后果",
+                    "kk": "后果",
+                    "en": "后果"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "caution-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Не мешай другим отдыхать».",
+                "kk": "«Басқалардың демалуына кедергі жасама» сөйлемін құрастырыңыз.",
+                "en": "Build “Don’t disturb others’ rest”."
+              },
+              "explanation": {
+                "ru": "妨碍 + кого + глагол.",
+                "kk": "妨碍 + кімге + етістік.",
+                "en": "妨碍 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "休息",
+                    "kk": "休息",
+                    "en": "休息"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "别人",
+                    "kk": "别人",
+                    "en": "别人"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "妨碍",
+                    "kk": "妨碍",
+                    "en": "妨碍"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "别",
+                    "kk": "别",
+                    "en": "别"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "caution-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Перед поездкой купи страховку»: 旅行前买份___。",
+                "kk": "«Саяхат алдында сақтандыру ал»: 旅行前买份___。",
+                "en": "“Buy insurance before the trip”: 旅行前买份___。"
+              },
+              "explanation": {
+                "ru": "买保险 — купить страховку.",
+                "kk": "买保险 — сақтандыру алу.",
+                "en": "买保险: to buy insurance."
+              },
+              "kind": "gap",
+              "accepted": [
+                "保险"
+              ]
+            },
+            {
+              "id": "compare-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 只有个别学生没来。 Сколько не пришло?",
+                "kk": "A: 只有个别学生没来。 Қанша адам келмеді?",
+                "en": "A: 只有个别学生没来。 How many were absent?"
+              },
+              "explanation": {
+                "ru": "个别 — единичные случаи.",
+                "kk": "个别 — бірен-саран.",
+                "en": "个别: a very few."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Один-два человека",
+                    "kk": "Бірен-саран",
+                    "en": "One or two"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Половина",
+                    "kk": "Жартысы",
+                    "en": "Half"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Никто не пришёл",
+                    "kk": "Ешкім келмеді",
+                    "en": "Nobody came"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "compare-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «особенность, изюминка».",
+                "kk": "Иероглифпен жазыңыз: «ерекшелік».",
+                "en": "Write in Chinese characters: “distinctive feature”."
+              },
+              "explanation": {
+                "ru": "特色 (tèsè) — особенность, изюминка.",
+                "kk": "特色 (tèsè) — ерекшелік.",
+                "en": "特色 (tèsè) — distinctive feature."
+              },
+              "kind": "input",
+              "accepted": [
+                "特色"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
