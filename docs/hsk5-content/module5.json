@@ -1,0 +1,2862 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-kin",
+      "draft": {
+        "title": {
+          "ru": "Большая семья",
+          "kk": "Үлкен отбасы",
+          "en": "A big family"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать родственников и рассказать о родных местах.",
+                "kk": "Мақсат: туыстарды атау және туған жер туралы айту.",
+                "en": "Goal: name relatives and talk about your hometown."
+              },
+              "hanzi": "我很怀念家乡的生活。",
+              "pinyin": "Wǒ hěn huáiniàn jiāxiāng de shēnghuó.",
+              "translation": {
+                "ru": "Я скучаю по жизни в родных местах.",
+                "kk": "Туған жердегі өмірді сағынамын.",
+                "en": "I miss life in my hometown."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "姑姑",
+                  "pinyin": "gūgu",
+                  "translation": {
+                    "ru": "тётя (сестра отца)",
+                    "kk": "әпке (әкенің әпке-қарындасы)",
+                    "en": "aunt (father’s sister)"
+                  }
+                },
+                {
+                  "hanzi": "舅舅",
+                  "pinyin": "jiùjiu",
+                  "translation": {
+                    "ru": "дядя (брат матери)",
+                    "kk": "нағашы аға",
+                    "en": "uncle (mother’s brother)"
+                  }
+                },
+                {
+                  "hanzi": "外公",
+                  "pinyin": "wàigōng",
+                  "translation": {
+                    "ru": "дедушка по матери",
+                    "kk": "нағашы ата",
+                    "en": "maternal grandfather"
+                  }
+                },
+                {
+                  "hanzi": "姥姥",
+                  "pinyin": "lǎolao",
+                  "translation": {
+                    "ru": "бабушка по матери",
+                    "kk": "нағашы әже",
+                    "en": "maternal grandmother"
+                  }
+                },
+                {
+                  "hanzi": "兄弟",
+                  "pinyin": "xiōngdì",
+                  "translation": {
+                    "ru": "братья",
+                    "kk": "ағайынды",
+                    "en": "brothers"
+                  }
+                },
+                {
+                  "hanzi": "长辈",
+                  "pinyin": "zhǎngbèi",
+                  "translation": {
+                    "ru": "старшие (в семье)",
+                    "kk": "үлкендер",
+                    "en": "elders"
+                  }
+                },
+                {
+                  "hanzi": "太太",
+                  "pinyin": "tàitai",
+                  "translation": {
+                    "ru": "госпожа, супруга",
+                    "kk": "ханым, жұбай",
+                    "en": "Mrs, wife"
+                  }
+                },
+                {
+                  "hanzi": "老婆",
+                  "pinyin": "lǎopo",
+                  "translation": {
+                    "ru": "жена (разг.)",
+                    "kk": "әйелі (ауызекі)",
+                    "en": "wife (informal)"
+                  }
+                },
+                {
+                  "hanzi": "家庭",
+                  "pinyin": "jiātíng",
+                  "translation": {
+                    "ru": "семья (как единица)",
+                    "kk": "отбасы",
+                    "en": "family, household"
+                  }
+                },
+                {
+                  "hanzi": "宝贝",
+                  "pinyin": "bǎobèi",
+                  "translation": {
+                    "ru": "сокровище, малыш",
+                    "kk": "қымбаттым, бөпе",
+                    "en": "treasure, baby"
+                  }
+                },
+                {
+                  "hanzi": "家乡",
+                  "pinyin": "jiāxiāng",
+                  "translation": {
+                    "ru": "родные места",
+                    "kk": "туған жер",
+                    "en": "hometown"
+                  }
+                },
+                {
+                  "hanzi": "怀念",
+                  "pinyin": "huáiniàn",
+                  "translation": {
+                    "ru": "с теплотой вспоминать, скучать",
+                    "kk": "сағынып еске алу",
+                    "en": "to cherish the memory of"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Родство по отцу и по матери",
+                "kk": "Әке және ана жағынан туыстық",
+                "en": "Father’s side and mother’s side"
+              },
+              "text": {
+                "ru": "Китайцы различают линии: 爷爷, 奶奶 и 姑姑 — со стороны отца, 外公, 姥姥 и 舅舅 — со стороны матери. 外公 чаще говорят на юге, 姥姥 — на севере. 太太 — вежливо, 老婆 — по-домашнему, 妻子 — нейтрально. 家庭 — семья как понятие: 家庭生活, 一个大家庭.",
+                "kk": "Қытайлар екі жақты ажыратады: 爷爷, 奶奶 және 姑姑 — әке жағы, 外公, 姥姥 және 舅舅 — ана жағы. 外公 көбіне оңтүстікте, 姥姥 солтүстікте айтылады. 太太 — сыпайы, 老婆 — үйреншікті, 妻子 — бейтарап. 家庭 — ұғым ретіндегі отбасы: 家庭生活, 一个大家庭.",
+                "en": "Chinese keeps the two sides apart: 爷爷, 奶奶 and 姑姑 are the father’s side, 外公, 姥姥 and 舅舅 the mother’s. 外公 is more common in the south, 姥姥 in the north. 太太 is polite, 老婆 informal, 妻子 neutral. 家庭 is family as a concept: 家庭生活, 一个大家庭."
+              },
+              "hanzi": "舅舅是妈妈的哥哥或者弟弟。",
+              "pinyin": "Jiùjiu shì māma de gēge huòzhě dìdi.",
+              "translation": {
+                "ru": "«Цзюцзю» — это старший или младший брат мамы.",
+                "kk": "«Цзюцзю» — анаңның ағасы не інісі.",
+                "en": "“Jiujiu” is your mother’s elder or younger brother."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这张照片是在你家乡照的吗？\nB：对，这是我姥姥和外公，中间的小宝贝是我。\nA：真可爱！旁边这两位呢？\nB：是我的两个舅舅，他们兄弟俩长得特别像。\nA：这位漂亮的太太是谁？\nB：是大舅舅的老婆。姑姑没来，她住在国外。\nA：你们真是一个大家庭！\nB：是啊，每年春节都去看长辈。我很怀念那时候的生活。",
+              "pinyin": "A: Zhè zhāng zhàopiàn shì zài nǐ jiāxiāng zhào de ma?\nB: Duì, zhè shì wǒ lǎolao hé wàigōng, zhōngjiān de xiǎo bǎobèi shì wǒ.\nA: Zhēn kě’ài! Pángbiān zhè liǎng wèi ne?\nB: Shì wǒ de liǎng ge jiùjiu, tāmen xiōngdì liǎ zhǎng de tèbié xiàng.\nA: Zhè wèi piàoliang de tàitai shì shéi?\nB: Shì dà jiùjiu de lǎopo. Gūgu méi lái, tā zhù zài guówài.\nA: Nǐmen zhēn shì yí ge dà jiātíng!\nB: Shì a, měi nián Chūnjié dōu qù kàn zhǎngbèi. Wǒ hěn huáiniàn nà shíhou de shēnghuó.",
+              "translation": {
+                "ru": "A: Эта фотография сделана в твоих родных местах?\nB: Да, это мои бабушка и дедушка по маме, а малыш посередине — я.\nA: Какой милый! А эти двое рядом?\nB: Мои дяди, братья очень похожи друг на друга.\nA: А кто эта красивая дама?\nB: Жена старшего дяди. Тёти нет, она живёт за границей.\nA: У вас и правда большая семья!\nB: Да, каждый Праздник весны навещали старших. Я часто вспоминаю то время.",
+                "kk": "A: Бұл сурет туған жеріңде түсірілген бе?\nB: Иә, бұл нағашы әжем мен атам, ортадағы бөпе — мен.\nA: Қандай сүйкімді! Жанындағы екеуі кім?\nB: Екі нағашы ағам, ағайындылар қатты ұқсайды.\nA: Мына әдемі ханым кім?\nB: Үлкен нағашымның әйелі. Әпкем келмеген, ол шетелде тұрады.\nA: Шынымен үлкен отбасы екенсіңдер!\nB: Иә, жыл сайын Көктем мерекесінде үлкендерге барамыз. Сол кездегі өмірді сағынамын.",
+                "en": "A: Was this photo taken in your hometown?\nB: Yes, these are my grandma and grandpa on Mum’s side, and the little treasure in the middle is me.\nA: So cute! And the two next to them?\nB: My two uncles, the brothers look very much alike.\nA: Who is this beautiful lady?\nB: My elder uncle’s wife. My aunt isn’t there, she lives abroad.\nA: You really are a big family!\nB: Yes, every Spring Festival we visit our elders. I miss the life we had then."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "kin-match",
+              "topic": "family",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "姑姑 — тётя (сестра отца); 舅舅 — дядя (брат матери); 长辈 — старшие (в семье); 家乡 — родные места.",
+                "kk": "姑姑 — әпке (әкенің әпке-қарындасы); 舅舅 — нағашы аға; 长辈 — үлкендер; 家乡 — туған жер.",
+                "en": "姑姑 — aunt (father’s sister); 舅舅 — uncle (mother’s brother); 长辈 — elders; 家乡 — hometown."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "姑姑",
+                    "kk": "姑姑",
+                    "en": "姑姑"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "舅舅",
+                    "kk": "舅舅",
+                    "en": "舅舅"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "长辈",
+                    "kk": "长辈",
+                    "en": "长辈"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "家乡",
+                    "kk": "家乡",
+                    "en": "家乡"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "дядя (брат матери)",
+                    "kk": "нағашы аға",
+                    "en": "uncle (mother’s brother)"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "старшие (в семье)",
+                    "kk": "үлкендер",
+                    "en": "elders"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "родные места",
+                    "kk": "туған жер",
+                    "en": "hometown"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "тётя (сестра отца)",
+                    "kk": "әпке (әкенің әпке-қарындасы)",
+                    "en": "aunt (father’s sister)"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "kin-grammar",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Кто такой 外公?",
+                "kk": "外公 кім?",
+                "en": "Who is 外公?"
+              },
+              "explanation": {
+                "ru": "外 — линия матери.",
+                "kk": "外 — ана жағы.",
+                "en": "外 marks the mother’s side."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Отец папы",
+                    "kk": "Әкенің әкесі",
+                    "en": "Father’s father"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отец мамы",
+                    "kk": "Ананың әкесі",
+                    "en": "Mother’s father"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Брат мамы",
+                    "kk": "Ананың інісі",
+                    "en": "Mother’s brother"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "kin-order",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я часто вспоминаю жизнь в родных местах».",
+                "kk": "«Туған жердегі өмірді жиі сағынамын» сөйлемін құрастырыңыз.",
+                "en": "Build “I often miss the life in my hometown”."
+              },
+              "explanation": {
+                "ru": "怀念 + что: определение с 的 перед словом.",
+                "kk": "怀念 + не: анықтауыш 的 арқылы алдында.",
+                "en": "怀念 + object: the modifier with 的 comes first."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "生活",
+                    "kk": "生活",
+                    "en": "生活"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "家乡的",
+                    "kk": "家乡的",
+                    "en": "家乡的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "常常怀念",
+                    "kk": "常常怀念",
+                    "en": "常常怀念"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "kin-gap",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Брата моей мамы я зову дядей»: 妈妈的哥哥，我叫他___。",
+                "kk": "«Анамның ағасын мен нағашы аға деймін»: 妈妈的哥哥，我叫他___。",
+                "en": "“I call my mother’s brother uncle”: 妈妈的哥哥，我叫他___。"
+              },
+              "explanation": {
+                "ru": "Брат матери — 舅舅.",
+                "kk": "Ананың ағасы — 舅舅.",
+                "en": "Mother’s brother: 舅舅."
+              },
+              "kind": "gap",
+              "accepted": [
+                "舅舅"
+              ]
+            },
+            {
+              "id": "kin-input",
+              "topic": "family",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «семья (как единица)».",
+                "kk": "Иероглифпен жазыңыз: «отбасы».",
+                "en": "Write in Chinese characters: “family, household”."
+              },
+              "explanation": {
+                "ru": "家庭 (jiātíng) — семья (как единица).",
+                "kk": "家庭 (jiātíng) — отбасы.",
+                "en": "家庭 (jiātíng) — family, household."
+              },
+              "kind": "input",
+              "accepted": [
+                "家庭"
+              ]
+            },
+            {
+              "id": "kin-reading",
+              "topic": "family",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我姑姑一家明天来看爷爷。 Кто приедет?",
+                "kk": "A: 我姑姑一家明天来看爷爷。 Кім келеді?",
+                "en": "A: 我姑姑一家明天来看爷爷。 Who is coming?"
+              },
+              "explanation": {
+                "ru": "姑姑一家 — тётя со всей семьёй.",
+                "kk": "姑姑一家 — әпкесі бүкіл отбасымен.",
+                "en": "姑姑一家: the aunt and her whole family."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Брат мамы",
+                    "kk": "Ананың ағасы",
+                    "en": "Mum’s brother"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Дедушка",
+                    "kk": "Атасы",
+                    "en": "Grandpa"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Папина сестра с семьёй",
+                    "kk": "Әкенің әпкесі отбасымен",
+                    "en": "Dad’s sister and her family"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-wedding",
+      "draft": {
+        "title": {
+          "ru": "Свадьба",
+          "kk": "Үйлену тойы",
+          "en": "A wedding"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: поздравить молодожёнов и рассказать историю пары.",
+                "kk": "Мақсат: жас жұбайларды құттықтау және жұптың тарихын айту.",
+                "en": "Goal: congratulate newlyweds and tell a couple’s story."
+              },
+              "hanzi": "祝福你们，永远幸福！",
+              "pinyin": "Zhùfú nǐmen, yǒngyuǎn xìngfú!",
+              "translation": {
+                "ru": "Поздравляем, будьте всегда счастливы!",
+                "kk": "Құттықтаймыз, мәңгі бақытты болыңдар!",
+                "en": "Our best wishes, be happy forever!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "恋爱",
+                  "pinyin": "liàn’ài",
+                  "translation": {
+                    "ru": "любовь, встречаться",
+                    "kk": "махаббат, жүру",
+                    "en": "love, to be in love"
+                  }
+                },
+                {
+                  "hanzi": "婚礼",
+                  "pinyin": "hūnlǐ",
+                  "translation": {
+                    "ru": "свадебная церемония",
+                    "kk": "үйлену тойы",
+                    "en": "wedding"
+                  }
+                },
+                {
+                  "hanzi": "婚姻",
+                  "pinyin": "hūnyīn",
+                  "translation": {
+                    "ru": "брак",
+                    "kk": "неке",
+                    "en": "marriage"
+                  }
+                },
+                {
+                  "hanzi": "娶",
+                  "pinyin": "qǔ",
+                  "translation": {
+                    "ru": "взять в жёны",
+                    "kk": "әйел алу",
+                    "en": "to marry (a woman)"
+                  }
+                },
+                {
+                  "hanzi": "嫁",
+                  "pinyin": "jià",
+                  "translation": {
+                    "ru": "выйти замуж",
+                    "kk": "тұрмысқа шығу",
+                    "en": "to marry (a man)"
+                  }
+                },
+                {
+                  "hanzi": "戒指",
+                  "pinyin": "jièzhi",
+                  "translation": {
+                    "ru": "кольцо",
+                    "kk": "сақина",
+                    "en": "ring"
+                  }
+                },
+                {
+                  "hanzi": "离婚",
+                  "pinyin": "líhūn",
+                  "translation": {
+                    "ru": "развестись",
+                    "kk": "ажырасу",
+                    "en": "to divorce"
+                  }
+                },
+                {
+                  "hanzi": "分手",
+                  "pinyin": "fēnshǒu",
+                  "translation": {
+                    "ru": "расстаться",
+                    "kk": "айырылысу",
+                    "en": "to break up"
+                  }
+                },
+                {
+                  "hanzi": "祝福",
+                  "pinyin": "zhùfú",
+                  "translation": {
+                    "ru": "желать счастья, пожелание",
+                    "kk": "бата беру, тілек",
+                    "en": "to wish well, blessing"
+                  }
+                },
+                {
+                  "hanzi": "拥抱",
+                  "pinyin": "yōngbào",
+                  "translation": {
+                    "ru": "обнимать",
+                    "kk": "құшақтау",
+                    "en": "to hug"
+                  }
+                },
+                {
+                  "hanzi": "吻",
+                  "pinyin": "wěn",
+                  "translation": {
+                    "ru": "целовать, поцелуй",
+                    "kk": "сүю, сүйіс",
+                    "en": "to kiss, kiss"
+                  }
+                },
+                {
+                  "hanzi": "宴会",
+                  "pinyin": "yànhuì",
+                  "translation": {
+                    "ru": "банкет",
+                    "kk": "банкет, дастарқан",
+                    "en": "banquet"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "娶, 嫁给 и 跟…结婚",
+                "kk": "娶, 嫁给 және 跟…结婚",
+                "en": "娶, 嫁给 and 跟…结婚"
+              },
+              "text": {
+                "ru": "Мужчина 娶 жену: 他娶了小月. Женщина 嫁给 мужа: 她嫁给了他. Для обоих — 跟…结婚. Отделяемые глаголы: 离婚 (离了婚), 分手 (分了手), 结婚 (结了婚); после них нет дополнения. 谈恋爱 — встречаться, 谈了三年恋爱.",
+                "kk": "Ер адам 娶: 他娶了小月. Әйел 嫁给: 她嫁给了他. Екеуіне де — 跟…结婚. Бөлінетін етістіктер: 离婚 (离了婚), 分手 (分了手), 结婚 (结了婚); олардан кейін толықтауыш болмайды. 谈恋爱 — жүру, 谈了三年恋爱.",
+                "en": "A man 娶 a wife: 他娶了小月. A woman 嫁给 a husband: 她嫁给了他. For both, 跟…结婚. Separable verbs: 离婚 (离了婚), 分手 (分了手), 结婚 (结了婚); they take no object. 谈恋爱 is to be dating: 谈了三年恋爱."
+              },
+              "hanzi": "他们谈了三年恋爱，今年结婚了。",
+              "pinyin": "Tāmen tán le sān nián liàn’ài, jīnnián jiéhūn le.",
+              "translation": {
+                "ru": "Они встречались три года и в этом году поженились.",
+                "kk": "Олар үш жыл жүріп, биыл үйленді.",
+                "en": "They dated for three years and got married this year."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：小月终于要嫁给小张了！婚礼在哪儿举行？\nB：在海边，晚上还有宴会。\nA：他们恋爱多久了？我记得他们分过手。\nB：是啊，分手两年以后又在一起了。小张送戒指那天，小月哭了。\nA：真浪漫！我爸妈离婚了，所以我以前不太相信婚姻。\nB：现在呢？\nA：看见他们拥抱的样子，我又相信了。\nB：我们一起祝福他们吧！希望他们永远幸福。",
+              "pinyin": "A: Xiǎo Yuè zhōngyú yào jiàgěi Xiǎo Zhāng le! Hūnlǐ zài nǎr jǔxíng?\nB: Zài hǎi biān, wǎnshang hái yǒu yànhuì.\nA: Tāmen liàn’ài duō jiǔ le? Wǒ jìde tāmen fēnguo shǒu.\nB: Shì a, fēnshǒu liǎng nián yǐhòu yòu zài yìqǐ le. Xiǎo Zhāng sòng jièzhi nà tiān, Xiǎo Yuè kū le.\nA: Zhēn làngmàn! Wǒ bàmā líhūn le, suǒyǐ wǒ yǐqián bú tài xiāngxìn hūnyīn.\nB: Xiànzài ne?\nA: Kànjiàn tāmen yōngbào de yàngzi, wǒ yòu xiāngxìn le.\nB: Wǒmen yìqǐ zhùfú tāmen ba! Xīwàng tāmen yǒngyuǎn xìngfú.",
+              "translation": {
+                "ru": "A: Сяо Юэ наконец-то выходит за Сяо Чжана! Где свадьба?\nB: На берегу моря, а вечером банкет.\nA: Сколько они встречались? Помню, они расставались.\nB: Да, расстались, а через два года снова сошлись. В день, когда Сяо Чжан подарил кольцо, Сяо Юэ расплакалась.\nA: Как романтично! Мои родители развелись, поэтому раньше я не очень верил в брак.\nB: А теперь?\nA: Увидел, как они обнимаются, и снова поверил.\nB: Давай пожелаем им счастья! Пусть будут счастливы всегда.",
+                "kk": "A: Сяо Юэ ақыры Сяо Чжанға тұрмысқа шығады екен! Той қайда өтеді?\nB: Теңіз жағасында, кешке дастарқан жайылады.\nA: Олар қанша жүрді? Айырылысқандары есімде.\nB: Иә, айырылысып, екі жылдан кейін қайта қосылды. Сяо Чжан сақина сыйлаған күні Сяо Юэ жылап жіберді.\nA: Қандай романтика! Ата-анам ажырасқан, сондықтан бұрын некеге онша сенбейтінмін.\nB: Енді ше?\nA: Олардың құшақтасқанын көріп, қайта сендім.\nB: Бірге тілек айтайық! Мәңгі бақытты болсын.",
+                "en": "A: Xiao Yue is finally marrying Xiao Zhang! Where is the wedding?\nB: By the sea, and there’s a banquet in the evening.\nA: How long have they been in love? I remember they broke up once.\nB: Yes, and two years later they got back together. The day Xiao Zhang gave her the ring, Xiao Yue cried.\nA: How romantic! My parents divorced, so I didn’t really believe in marriage.\nB: And now?\nA: Seeing them hug, I believe in it again.\nB: Let’s wish them well! May they always be happy."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "wedding-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "婚礼 — свадебная церемония; 戒指 — кольцо; 拥抱 — обнимать; 分手 — расстаться.",
+                "kk": "婚礼 — үйлену тойы; 戒指 — сақина; 拥抱 — құшақтау; 分手 — айырылысу.",
+                "en": "婚礼 — wedding; 戒指 — ring; 拥抱 — to hug; 分手 — to break up."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "婚礼",
+                    "kk": "婚礼",
+                    "en": "婚礼"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "戒指",
+                    "kk": "戒指",
+                    "en": "戒指"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "拥抱",
+                    "kk": "拥抱",
+                    "en": "拥抱"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "分手",
+                    "kk": "分手",
+                    "en": "分手"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "кольцо",
+                    "kk": "сақина",
+                    "en": "ring"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "обнимать",
+                    "kk": "құшақтау",
+                    "en": "to hug"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "расстаться",
+                    "kk": "айырылысу",
+                    "en": "to break up"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "свадебная церемония",
+                    "kk": "үйлену тойы",
+                    "en": "wedding"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "wedding-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Она вышла за него замуж»?",
+                "kk": "«Ол оған тұрмысқа шықты» қалай айтылады?",
+                "en": "How do you say “She married him”?"
+              },
+              "explanation": {
+                "ru": "Женщина 嫁给 мужчину.",
+                "kk": "Әйел 嫁给 дейді.",
+                "en": "A woman 嫁给 a man."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "她嫁给了他。",
+                    "kk": "她嫁给了他。",
+                    "en": "她嫁给了他。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "她娶了他。",
+                    "kk": "她娶了他。",
+                    "en": "她娶了他。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "她结婚了他。",
+                    "kk": "她结婚了他。",
+                    "en": "她结婚了他。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "wedding-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они встречались два года».",
+                "kk": "«Олар екі жыл жүрді» сөйлемін құрастырыңыз.",
+                "en": "Build “They dated for two years”."
+              },
+              "explanation": {
+                "ru": "Срок стоит внутри 谈恋爱.",
+                "kk": "Мерзім 谈恋爱 ішінде тұрады.",
+                "en": "The duration goes inside 谈恋爱."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "恋爱",
+                    "kk": "恋爱",
+                    "en": "恋爱"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "两年",
+                    "kk": "两年",
+                    "en": "两年"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "谈了",
+                    "kk": "谈了",
+                    "en": "谈了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们",
+                    "kk": "他们",
+                    "en": "他们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "wedding-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он хочет жениться на ней»: 他想___她结婚。",
+                "kk": "«Ол онымен үйленгісі келеді»: 他想___她结婚。",
+                "en": "“He wants to marry her”: 他想___她结婚。"
+              },
+              "explanation": {
+                "ru": "跟 / 和 + кто + 结婚.",
+                "kk": "跟 / 和 + кім + 结婚.",
+                "en": "跟 / 和 + person + 结婚."
+              },
+              "kind": "gap",
+              "accepted": [
+                "跟",
+                "和",
+                "与"
+              ]
+            },
+            {
+              "id": "wedding-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «развестись».",
+                "kk": "Иероглифпен жазыңыз: «ажырасу».",
+                "en": "Write in Chinese characters: “to divorce”."
+              },
+              "explanation": {
+                "ru": "离婚 (líhūn) — развестись.",
+                "kk": "离婚 (líhūn) — ажырасу.",
+                "en": "离婚 (líhūn) — to divorce."
+              },
+              "kind": "input",
+              "accepted": [
+                "离婚"
+              ]
+            },
+            {
+              "id": "wedding-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他们没离婚，只是最近常吵架。 Что с этой парой?",
+                "kk": "A: 他们没离婚，只是最近常吵架。 Бұл жұпқа не болған?",
+                "en": "A: 他们没离婚，只是最近常吵架。 What about this couple?"
+              },
+              "explanation": {
+                "ru": "没离婚 — не развелись; 常吵架 — часто ссорятся.",
+                "kk": "没离婚 — ажыраспаған; 常吵架 — жиі ұрысады.",
+                "en": "没离婚: not divorced; 常吵架: often row."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Они развелись",
+                    "kk": "Ажырасқан",
+                    "en": "They divorced"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Они часто ссорятся",
+                    "kk": "Жиі ұрысады",
+                    "en": "They often row"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Они ещё не женаты",
+                    "kk": "Әлі үйленбеген",
+                    "en": "They aren’t married yet"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-lifestages",
+      "draft": {
+        "title": {
+          "ru": "Возрасты жизни",
+          "kk": "Өмір кезеңдері",
+          "en": "Stages of life"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о прожитых годах и планах на будущее.",
+                "kk": "Мақсат: өткен жылдар мен болашақ жоспар туралы айту.",
+                "en": "Goal: talk about past years and plans for the future."
+              },
+              "hanzi": "他在这儿工作了一辈子。",
+              "pinyin": "Tā zài zhèr gōngzuò le yíbèizi.",
+              "translation": {
+                "ru": "Он проработал здесь всю жизнь.",
+                "kk": "Ол мұнда өмір бойы жұмыс істеді.",
+                "en": "He worked here all his life."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "人生",
+                  "pinyin": "rénshēng",
+                  "translation": {
+                    "ru": "жизнь (человека)",
+                    "kk": "өмір (адам өмірі)",
+                    "en": "human life"
+                  }
+                },
+                {
+                  "hanzi": "一辈子",
+                  "pinyin": "yíbèizi",
+                  "translation": {
+                    "ru": "вся жизнь",
+                    "kk": "өмір бойы",
+                    "en": "all one’s life"
+                  }
+                },
+                {
+                  "hanzi": "年纪",
+                  "pinyin": "niánjì",
+                  "translation": {
+                    "ru": "возраст",
+                    "kk": "жас",
+                    "en": "age"
+                  }
+                },
+                {
+                  "hanzi": "青春",
+                  "pinyin": "qīngchūn",
+                  "translation": {
+                    "ru": "юность",
+                    "kk": "жастық шақ",
+                    "en": "youth"
+                  }
+                },
+                {
+                  "hanzi": "青少年",
+                  "pinyin": "qīngshàonián",
+                  "translation": {
+                    "ru": "подростки, молодёжь",
+                    "kk": "жасөспірімдер",
+                    "en": "teenagers"
+                  }
+                },
+                {
+                  "hanzi": "成长",
+                  "pinyin": "chéngzhǎng",
+                  "translation": {
+                    "ru": "расти, взросление",
+                    "kk": "өсу, есею",
+                    "en": "to grow up"
+                  }
+                },
+                {
+                  "hanzi": "成熟",
+                  "pinyin": "chéngshú",
+                  "translation": {
+                    "ru": "зрелый",
+                    "kk": "есейген, піскен",
+                    "en": "mature"
+                  }
+                },
+                {
+                  "hanzi": "寿命",
+                  "pinyin": "shòumìng",
+                  "translation": {
+                    "ru": "продолжительность жизни",
+                    "kk": "өмір ұзақтығы",
+                    "en": "lifespan"
+                  }
+                },
+                {
+                  "hanzi": "去世",
+                  "pinyin": "qùshì",
+                  "translation": {
+                    "ru": "скончаться",
+                    "kk": "қайтыс болу",
+                    "en": "to pass away"
+                  }
+                },
+                {
+                  "hanzi": "度过",
+                  "pinyin": "dùguò",
+                  "translation": {
+                    "ru": "провести, прожить (время)",
+                    "kk": "өткізу (уақыт)",
+                    "en": "to spend, to get through"
+                  }
+                },
+                {
+                  "hanzi": "退休",
+                  "pinyin": "tuìxiū",
+                  "translation": {
+                    "ru": "выйти на пенсию",
+                    "kk": "зейнетке шығу",
+                    "en": "to retire"
+                  }
+                },
+                {
+                  "hanzi": "未来",
+                  "pinyin": "wèilái",
+                  "translation": {
+                    "ru": "будущее",
+                    "kk": "болашақ",
+                    "en": "the future"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "在…中 и 多大年纪",
+                "kk": "在…中 және 多大年纪",
+                "en": "在…中 and 多大年纪"
+              },
+              "text": {
+                "ru": "在 + существительное + 中 — «в ходе, в»: 在成长中, 在人生中. Пожилого человека спрашивают 您多大年纪了?, ребёнка — 你几岁了? 去世 — мягкое «умер». 度过 + время: 度过了愉快的假期. 未来 — далёкое будущее, 将来 — «когда-нибудь потом».",
+                "kk": "在 + зат есім + 中 — «барысында, ішінде»: 在成长中, 在人生中. Қарт кісіден 您多大年纪了?, баладан 你几岁了? деп сұрайды. 去世 — «қайтыс болды» деген жұмсақ сөз. 度过 + уақыт: 度过了愉快的假期. 未来 — алыс болашақ, 将来 — «кейін бір кезде».",
+                "en": "在 + noun + 中 is “in the course of, in”: 在成长中, 在人生中. Ask an older person 您多大年纪了?, a child 你几岁了? 去世 is a gentle “died”. 度过 + time: 度过了愉快的假期. 未来 is the future at large, 将来 “some day later”."
+              },
+              "hanzi": "在成长中，每个人都会遇到困难。",
+              "pinyin": "Zài chéngzhǎng zhōng, měi ge rén dōu huì yùdào kùnnan.",
+              "translation": {
+                "ru": "Взрослея, каждый сталкивается с трудностями.",
+                "kk": "Есею барысында әркім қиындыққа кездеседі.",
+                "en": "As we grow up, everyone meets difficulties."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：爷爷，您今年多大年纪了？\nB：八十五了，退休二十多年了。\nA：您的青春是怎么度过的？\nB：我年轻的时候是老师，一辈子没离开过家乡。\nA：您觉得人生中什么最重要？\nB：健康和家人。你奶奶去世以后，我才真正明白。\nA：现在人的寿命越来越长了，您要注意身体。\nB：好！你们青少年要慢慢成长，等你成熟了，未来就是你们的。",
+              "pinyin": "A: Yéye, nín jīnnián duō dà niánjì le?\nB: Bāshíwǔ le, tuìxiū èrshí duō nián le.\nA: Nín de qīngchūn shì zěnme dùguò de?\nB: Wǒ niánqīng de shíhou shì lǎoshī, yíbèizi méi líkāiguo jiāxiāng.\nA: Nín juéde rénshēng zhōng shénme zuì zhòngyào?\nB: Jiànkāng hé jiārén. Nǐ nǎinai qùshì yǐhòu, wǒ cái zhēnzhèng míngbai.\nA: Xiànzài rén de shòumìng yuè lái yuè cháng le, nín yào zhùyì shēntǐ.\nB: Hǎo! Nǐmen qīngshàonián yào mànmàn chéngzhǎng, děng nǐ chéngshú le, wèilái jiù shì nǐmen de.",
+              "translation": {
+                "ru": "A: Дедушка, сколько вам лет?\nB: Восемьдесят пять, уже больше двадцати лет на пенсии.\nA: Как прошла ваша юность?\nB: В молодости я был учителем и всю жизнь не уезжал из родных мест.\nA: Что, по-вашему, самое важное в жизни?\nB: Здоровье и семья. По-настоящему я это понял, когда не стало твоей бабушки.\nA: Люди теперь живут всё дольше, берегите здоровье.\nB: Хорошо! А вы, молодёжь, взрослейте не спеша. Станете зрелыми, и будущее ваше.",
+                "kk": "A: Ата, биыл неше жасқа келдіңіз?\nB: Сексен беске, зейнетке шыққаныма жиырма жылдан асты.\nA: Жастық шағыңыз қалай өтті?\nB: Жас кезімде мұғалім болдым, өмір бойы туған жерімнен кеткен жоқпын.\nA: Өмірде ең маңыздысы не деп ойлайсыз?\nB: Денсаулық пен отбасы. Әжең қайтыс болғаннан кейін мұны шын түсіндім.\nA: Қазір адамдардың өмірі ұзарып келеді, денсаулығыңызды күтіңіз.\nB: Жақсы! Сендер, жастар, асықпай есейіңдер. Есейгенде болашақ — сендердікі.",
+                "en": "A: Grandpa, how old are you this year?\nB: Eighty-five, and I’ve been retired for over twenty years.\nA: How did you spend your youth?\nB: I was a teacher when I was young, and I never left my hometown all my life.\nA: What do you think matters most in life?\nB: Health and family. I only really understood that after your grandma passed away.\nA: People live longer and longer now, do take care of yourself.\nB: I will! You young people should grow up slowly. When you’re mature, the future is yours."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "lifestages-match",
+              "topic": "age",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "青春 — юность; 寿命 — продолжительность жизни; 人生 — жизнь (человека); 未来 — будущее.",
+                "kk": "青春 — жастық шақ; 寿命 — өмір ұзақтығы; 人生 — өмір (адам өмірі); 未来 — болашақ.",
+                "en": "青春 — youth; 寿命 — lifespan; 人生 — human life; 未来 — the future."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "青春",
+                    "kk": "青春",
+                    "en": "青春"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "寿命",
+                    "kk": "寿命",
+                    "en": "寿命"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "人生",
+                    "kk": "人生",
+                    "en": "人生"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "未来",
+                    "kk": "未来",
+                    "en": "未来"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "продолжительность жизни",
+                    "kk": "өмір ұзақтығы",
+                    "en": "lifespan"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "жизнь (человека)",
+                    "kk": "өмір (адам өмірі)",
+                    "en": "human life"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "будущее",
+                    "kk": "болашақ",
+                    "en": "the future"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "юность",
+                    "kk": "жастық шақ",
+                    "en": "youth"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "lifestages-grammar",
+              "topic": "age",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как вежливо спросить возраст у пожилого человека?",
+                "kk": "Қарт кісінің жасын қалай сыпайы сұрайды?",
+                "en": "How do you politely ask an old person’s age?"
+              },
+              "explanation": {
+                "ru": "多大年纪 — вежливо о возрасте старших.",
+                "kk": "多大年纪 — үлкендердің жасы туралы сыпайы.",
+                "en": "多大年纪: polite for older people."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "你几岁了？",
+                    "kk": "你几岁了？",
+                    "en": "你几岁了？"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "你是几岁的？",
+                    "kk": "你是几岁的？",
+                    "en": "你是几岁的？"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "您多大年纪了？",
+                    "kk": "您多大年纪了？",
+                    "en": "您多大年纪了？"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "lifestages-order",
+              "topic": "age",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы вместе провели приятные каникулы».",
+                "kk": "«Біз бірге көңілді демалыс өткіздік» сөйлемін құрастырыңыз.",
+                "en": "Build “We spent a pleasant holiday together”."
+              },
+              "explanation": {
+                "ru": "度过 + 了 + время.",
+                "kk": "度过 + 了 + уақыт.",
+                "en": "度过 + 了 + time."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "愉快的假期",
+                    "kk": "愉快的假期",
+                    "en": "愉快的假期"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "度过了",
+                    "kk": "度过了",
+                    "en": "度过了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "一起",
+                    "kk": "一起",
+                    "en": "一起"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "lifestages-gap",
+              "topic": "age",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он всю жизнь был врачом»: 他当了___大夫。",
+                "kk": "«Ол өмір бойы дәрігер болды»: 他当了___大夫。",
+                "en": "“He was a doctor all his life”: 他当了___大夫。"
+              },
+              "explanation": {
+                "ru": "一辈子 — вся жизнь, стоит после глагола.",
+                "kk": "一辈子 — өмір бойы, етістіктен кейін тұрады.",
+                "en": "一辈子: all one’s life, after the verb."
+              },
+              "kind": "gap",
+              "accepted": [
+                "一辈子"
+              ]
+            },
+            {
+              "id": "lifestages-input",
+              "topic": "age",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «выйти на пенсию».",
+                "kk": "Иероглифпен жазыңыз: «зейнетке шығу».",
+                "en": "Write in Chinese characters: “to retire”."
+              },
+              "explanation": {
+                "ru": "退休 (tuìxiū) — выйти на пенсию.",
+                "kk": "退休 (tuìxiū) — зейнетке шығу.",
+                "en": "退休 (tuìxiū) — to retire."
+              },
+              "kind": "input",
+              "accepted": [
+                "退休"
+              ]
+            },
+            {
+              "id": "lifestages-reading",
+              "topic": "age",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他虽然年纪小，可是很成熟。 Какой он?",
+                "kk": "A: 他虽然年纪小，可是很成熟。 Ол қандай?",
+                "en": "A: 他虽然年纪小，可是很成熟。 What is he like?"
+              },
+              "explanation": {
+                "ru": "年纪小 — мало лет; 成熟 — зрелый.",
+                "kk": "年纪小 — жасы кіші; 成熟 — есейген.",
+                "en": "年纪小: young; 成熟: mature."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Молодой, но зрелый",
+                    "kk": "Жас, бірақ есейген",
+                    "en": "Young but mature"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Старый и опытный",
+                    "kk": "Кәрі әрі тәжірибелі",
+                    "en": "Old and experienced"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Молодой и наивный",
+                    "kk": "Жас әрі аңғал",
+                    "en": "Young and naive"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-festivals",
+      "draft": {
+        "title": {
+          "ru": "Праздники Китая",
+          "kk": "Қытай мерекелері",
+          "en": "Chinese festivals"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о празднике и поздравить с ним.",
+                "kk": "Мақсат: мереке туралы айту және құттықтау.",
+                "en": "Goal: talk about a festival and give good wishes."
+              },
+              "hanzi": "恭喜恭喜！",
+              "pinyin": "Gōngxǐ gōngxǐ!",
+              "translation": {
+                "ru": "Поздравляем!",
+                "kk": "Құттықтаймыз!",
+                "en": "Congratulations!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "除夕",
+                  "pinyin": "chúxī",
+                  "translation": {
+                    "ru": "канун Нового года (по лунному календарю)",
+                    "kk": "Ай күнтізбесі бойынша Жаңа жыл қарсаңы",
+                    "en": "Lunar New Year’s Eve"
+                  }
+                },
+                {
+                  "hanzi": "元旦",
+                  "pinyin": "Yuándàn",
+                  "translation": {
+                    "ru": "1 января, Новый год",
+                    "kk": "1 қаңтар, Жаңа жыл",
+                    "en": "New Year’s Day"
+                  }
+                },
+                {
+                  "hanzi": "国庆节",
+                  "pinyin": "Guóqìngjié",
+                  "translation": {
+                    "ru": "День образования государства",
+                    "kk": "Мемлекет құрылған күн",
+                    "en": "National Day"
+                  }
+                },
+                {
+                  "hanzi": "鞭炮",
+                  "pinyin": "biānpào",
+                  "translation": {
+                    "ru": "петарды",
+                    "kk": "петарда",
+                    "en": "firecrackers"
+                  }
+                },
+                {
+                  "hanzi": "庆祝",
+                  "pinyin": "qìngzhù",
+                  "translation": {
+                    "ru": "праздновать",
+                    "kk": "тойлау",
+                    "en": "to celebrate"
+                  }
+                },
+                {
+                  "hanzi": "恭喜",
+                  "pinyin": "gōngxǐ",
+                  "translation": {
+                    "ru": "поздравлять",
+                    "kk": "құттықтау",
+                    "en": "to congratulate"
+                  }
+                },
+                {
+                  "hanzi": "传统",
+                  "pinyin": "chuántǒng",
+                  "translation": {
+                    "ru": "традиция, традиционный",
+                    "kk": "дәстүр, дәстүрлі",
+                    "en": "tradition, traditional"
+                  }
+                },
+                {
+                  "hanzi": "风俗",
+                  "pinyin": "fēngsú",
+                  "translation": {
+                    "ru": "обычай",
+                    "kk": "салт",
+                    "en": "custom"
+                  }
+                },
+                {
+                  "hanzi": "迎接",
+                  "pinyin": "yíngjiē",
+                  "translation": {
+                    "ru": "встречать",
+                    "kk": "қарсы алу",
+                    "en": "to welcome, to meet"
+                  }
+                },
+                {
+                  "hanzi": "热烈",
+                  "pinyin": "rèliè",
+                  "translation": {
+                    "ru": "горячий, бурный",
+                    "kk": "қызу, ыстық ықыласты",
+                    "en": "warm, enthusiastic"
+                  }
+                },
+                {
+                  "hanzi": "气氛",
+                  "pinyin": "qìfēn",
+                  "translation": {
+                    "ru": "атмосфера",
+                    "kk": "ахуал, көңіл күй",
+                    "en": "atmosphere"
+                  }
+                },
+                {
+                  "hanzi": "嘉宾",
+                  "pinyin": "jiābīn",
+                  "translation": {
+                    "ru": "почётный гость",
+                    "kk": "құрметті қонақ",
+                    "en": "honoured guest"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "按照…的风俗 и 为了迎接",
+                "kk": "按照…的风俗 және 为了迎接",
+                "en": "按照…的风俗 and 为了迎接"
+              },
+              "text": {
+                "ru": "按照 + чей + 风俗 — «по обычаю»: 按照中国的风俗，过年要吃饺子. Цель: 为了迎接新年，大家打扫房间. 庆祝 + событие: 庆祝生日. 祝贺 и 恭喜 — человеку: 恭喜你！ 放鞭炮 — запускать петарды. 元旦 — 1 января, 除夕 — вечер перед 春节.",
+                "kk": "按照 + кімнің + 风俗 — «салты бойынша»: 按照中国的风俗，过年要吃饺子. Мақсат: 为了迎接新年，大家打扫房间. 庆祝 + оқиға: 庆祝生日. 祝贺 мен 恭喜 адамға айтылады: 恭喜你！ 放鞭炮 — петарда ату. 元旦 — 1 қаңтар, 除夕 — 春节 алдындағы кеш.",
+                "en": "按照 + whose + 风俗 is “by custom”: 按照中国的风俗，过年要吃饺子. Purpose: 为了迎接新年，大家打扫房间. 庆祝 takes an event: 庆祝生日. 祝贺 and 恭喜 are said to a person: 恭喜你！ 放鞭炮 is to set off firecrackers. 元旦 is January 1, 除夕 the evening before 春节."
+              },
+              "hanzi": "按照传统，除夕全家一起吃饭。",
+              "pinyin": "Ànzhào chuántǒng, chúxī quánjiā yìqǐ chī fàn.",
+              "translation": {
+                "ru": "По традиции в канун Нового года вся семья ужинает вместе.",
+                "kk": "Дәстүр бойынша Жаңа жыл қарсаңында бүкіл отбасы бірге тамақтанады.",
+                "en": "By tradition the whole family eats together on New Year’s Eve."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：中国人怎么迎接新年？\nB：除夕全家一起吃饺子，以前还放鞭炮，气氛特别热烈。\nA：现在不放了吗？\nB：很多城市为了保护环境，不允许放了。\nA：元旦和春节，哪个更重要？\nB：当然是春节，这是最重要的传统节日，风俗也最多。见面要说“新年快乐”。\nA：国庆节呢？\nB：十月一号，大家放假庆祝，电视上有晚会，还请来很多嘉宾。",
+              "pinyin": "A: Zhōngguórén zěnme yíngjiē xīnnián?\nB: Chúxī quánjiā yìqǐ chī jiǎozi, yǐqián hái fàng biānpào, qìfēn tèbié rèliè.\nA: Xiànzài bú fàng le ma?\nB: Hěn duō chéngshì wèile bǎohù huánjìng, bù yǔnxǔ fàng le.\nA: Yuándàn hé Chūnjié, nǎ ge gèng zhòngyào?\nB: Dāngrán shì Chūnjié, zhè shì zuì zhòngyào de chuántǒng jiérì, fēngsú yě zuì duō. Jiànmiàn yào shuō “Xīnnián kuàilè”.\nA: Guóqìngjié ne?\nB: Shíyuè yī hào, dàjiā fàngjià qìngzhù, diànshì shang yǒu wǎnhuì, hái qǐnglái hěn duō jiābīn.",
+              "translation": {
+                "ru": "A: Как китайцы встречают Новый год?\nB: Накануне вся семья ест пельмени, раньше ещё запускали петарды, было очень весело.\nA: А теперь не запускают?\nB: Во многих городах запретили ради защиты природы.\nA: Что важнее: 1 января или Праздник весны?\nB: Конечно, Праздник весны. Это главный традиционный праздник, и обычаев больше всего. При встрече говорят «С Новым годом».\nA: А День образования государства?\nB: Первого октября все отдыхают и празднуют, по телевизору показывают концерт с почётными гостями.",
+                "kk": "A: Қытайлар Жаңа жылды қалай қарсы алады?\nB: Қарсаңында бүкіл отбасы тұшпара жейді, бұрын петарда ататын, көңілді болатын.\nA: Қазір атпай ма?\nB: Көп қалада қоршаған ортаны қорғау үшін тыйым салынған.\nA: 1 қаңтар мен Көктем мерекесінің қайсысы маңызды?\nB: Әрине, Көктем мерекесі. Бұл ең басты дәстүрлі мереке, салты да ең көп. Кездескенде «Жаңа жыл құтты болсын» дейді.\nA: Мемлекет құрылған күн ше?\nB: Бірінші қазанда бәрі демалып тойлайды, теледидарда концерт көрсетіліп, құрметті қонақтар шақырылады.",
+                "en": "A: How do the Chinese welcome the New Year?\nB: On New Year’s Eve the whole family eats dumplings. They used to set off firecrackers, and the atmosphere was really lively.\nA: Don’t they any more?\nB: Many cities have banned them to protect the environment.\nA: Which matters more, January 1 or the Spring Festival?\nB: The Spring Festival, of course. It’s the most important traditional festival, with the most customs. When people meet they say “Happy New Year”.\nA: And National Day?\nB: On October 1 everyone has the day off to celebrate, and there’s a TV gala with many honoured guests."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "festivals-match",
+              "topic": "dates",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "鞭炮 — петарды; 传统 — традиция, традиционный; 风俗 — обычай; 气氛 — атмосфера.",
+                "kk": "鞭炮 — петарда; 传统 — дәстүр, дәстүрлі; 风俗 — салт; 气氛 — ахуал, көңіл күй.",
+                "en": "鞭炮 — firecrackers; 传统 — tradition, traditional; 风俗 — custom; 气氛 — atmosphere."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "鞭炮",
+                    "kk": "鞭炮",
+                    "en": "鞭炮"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "传统",
+                    "kk": "传统",
+                    "en": "传统"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "风俗",
+                    "kk": "风俗",
+                    "en": "风俗"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "气氛",
+                    "kk": "气氛",
+                    "en": "气氛"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "традиция, традиционный",
+                    "kk": "дәстүр, дәстүрлі",
+                    "en": "tradition, traditional"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "обычай",
+                    "kk": "салт",
+                    "en": "custom"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "атмосфера",
+                    "kk": "ахуал, көңіл күй",
+                    "en": "atmosphere"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "петарды",
+                    "kk": "петарда",
+                    "en": "firecrackers"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "festivals-grammar",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Когда бывает 元旦?",
+                "kk": "元旦 қашан болады?",
+                "en": "When is 元旦?"
+              },
+              "explanation": {
+                "ru": "元旦 — 1 января, 国庆节 — 1 октября.",
+                "kk": "元旦 — 1 қаңтар, 国庆节 — 1 қазан.",
+                "en": "元旦 is January 1, 国庆节 October 1."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "1 октября",
+                    "kk": "1 қазан",
+                    "en": "October 1"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "1 января",
+                    "kk": "1 қаңтар",
+                    "en": "January 1"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вечером перед Праздником весны",
+                    "kk": "Көктем мерекесі қарсаңында",
+                    "en": "The eve of the Spring Festival"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "festivals-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «По обычаю едят пельмени».",
+                "kk": "«Салт бойынша тұшпара жеу керек» сөйлемін құрастырыңыз.",
+                "en": "Build “By custom you have to eat dumplings”."
+              },
+              "explanation": {
+                "ru": "按照 + обычай, затем действие.",
+                "kk": "按照 + салт, содан соң әрекет.",
+                "en": "按照 + custom, then the action."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "饺子",
+                    "kk": "饺子",
+                    "en": "饺子"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "要吃",
+                    "kk": "要吃",
+                    "en": "要吃"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "风俗，",
+                    "kk": "风俗，",
+                    "en": "风俗，"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "按照",
+                    "kk": "按照",
+                    "en": "按照"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "festivals-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Чтобы встретить Новый год, все убирают дом»: ___迎接新年，大家打扫房间。",
+                "kk": "«Жаңа жылды қарсы алу үшін бәрі үй жинайды»: ___迎接新年，大家打扫房间。",
+                "en": "“To welcome the New Year everyone cleans the house”: ___迎接新年，大家打扫房间。"
+              },
+              "explanation": {
+                "ru": "为了 + цель.",
+                "kk": "为了 + мақсат.",
+                "en": "为了 + purpose."
+              },
+              "kind": "gap",
+              "accepted": [
+                "为了",
+                "为"
+              ]
+            },
+            {
+              "id": "festivals-input",
+              "topic": "dates",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «праздновать».",
+                "kk": "Иероглифпен жазыңыз: «тойлау».",
+                "en": "Write in Chinese characters: “to celebrate”."
+              },
+              "explanation": {
+                "ru": "庆祝 (qìngzhù) — праздновать.",
+                "kk": "庆祝 (qìngzhù) — тойлау.",
+                "en": "庆祝 (qìngzhù) — to celebrate."
+              },
+              "kind": "input",
+              "accepted": [
+                "庆祝"
+              ]
+            },
+            {
+              "id": "festivals-reading",
+              "topic": "dates",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 恭喜你！听说你通过考试了。 Почему A поздравляет?",
+                "kk": "A: 恭喜你！听说你通过考试了。 A неге құттықтайды?",
+                "en": "A: 恭喜你！听说你通过考试了。 Why is A offering congratulations?"
+              },
+              "explanation": {
+                "ru": "通过考试 — сдать экзамен.",
+                "kk": "通过考试 — емтиханнан өту.",
+                "en": "通过考试: to pass an exam."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Наступил Новый год",
+                    "kk": "Жаңа жыл келді",
+                    "en": "It’s New Year"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "У собеседника свадьба",
+                    "kk": "Әңгімелесушінің тойы",
+                    "en": "The other person is getting married"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Собеседник сдал экзамен",
+                    "kk": "Әңгімелесуші емтихан тапсырды",
+                    "en": "The other person passed an exam"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-hosting",
+      "draft": {
+        "title": {
+          "ru": "Гости в доме",
+          "kk": "Үйге қонақ келді",
+          "en": "Guests at home"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: принять гостя, вежливо отказаться и попрощаться.",
+                "kk": "Мақсат: қонақ қабылдау, сыпайы бас тарту және қоштасу.",
+                "en": "Goal: host a guest, decline politely and say goodbye."
+              },
+              "hanzi": "谢谢您的热情招待！",
+              "pinyin": "Xièxie nín de rèqíng zhāodài!",
+              "translation": {
+                "ru": "Спасибо за тёплый приём!",
+                "kk": "Жылы қабылдағаныңызға рақмет!",
+                "en": "Thank you for your warm hospitality!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "接待",
+                  "pinyin": "jiēdài",
+                  "translation": {
+                    "ru": "принимать (посетителей)",
+                    "kk": "қабылдау (келушілерді)",
+                    "en": "to receive (visitors)"
+                  }
+                },
+                {
+                  "hanzi": "招待",
+                  "pinyin": "zhāodài",
+                  "translation": {
+                    "ru": "угощать, принимать гостей",
+                    "kk": "сыйлау, қонақ күту",
+                    "en": "to entertain guests"
+                  }
+                },
+                {
+                  "hanzi": "主人",
+                  "pinyin": "zhǔrén",
+                  "translation": {
+                    "ru": "хозяин",
+                    "kk": "үй иесі",
+                    "en": "host, owner"
+                  }
+                },
+                {
+                  "hanzi": "酒吧",
+                  "pinyin": "jiǔbā",
+                  "translation": {
+                    "ru": "бар",
+                    "kk": "бар",
+                    "en": "bar"
+                  }
+                },
+                {
+                  "hanzi": "醉",
+                  "pinyin": "zuì",
+                  "translation": {
+                    "ru": "опьянеть",
+                    "kk": "мас болу",
+                    "en": "drunk"
+                  }
+                },
+                {
+                  "hanzi": "推辞",
+                  "pinyin": "tuīcí",
+                  "translation": {
+                    "ru": "отказываться (от предложенного)",
+                    "kk": "бас тарту",
+                    "en": "to decline"
+                  }
+                },
+                {
+                  "hanzi": "告别",
+                  "pinyin": "gàobié",
+                  "translation": {
+                    "ru": "прощаться",
+                    "kk": "қоштасу",
+                    "en": "to say goodbye"
+                  }
+                },
+                {
+                  "hanzi": "劳驾",
+                  "pinyin": "láojià",
+                  "translation": {
+                    "ru": "будьте добры, извините",
+                    "kk": "кешіріңіз, өтінемін",
+                    "en": "excuse me, may I trouble you"
+                  }
+                },
+                {
+                  "hanzi": "尽量",
+                  "pinyin": "jǐnliàng",
+                  "translation": {
+                    "ru": "по возможности",
+                    "kk": "мүмкіндігінше",
+                    "en": "as far as possible"
+                  }
+                },
+                {
+                  "hanzi": "临时",
+                  "pinyin": "línshí",
+                  "translation": {
+                    "ru": "временный; в последний момент",
+                    "kk": "уақытша; соңғы сәтте",
+                    "en": "temporary; at the last moment"
+                  }
+                },
+                {
+                  "hanzi": "随身",
+                  "pinyin": "suíshēn",
+                  "translation": {
+                    "ru": "(иметь) при себе",
+                    "kk": "өзімен бірге",
+                    "en": "(to have) on one"
+                  }
+                },
+                {
+                  "hanzi": "万一",
+                  "pinyin": "wànyī",
+                  "translation": {
+                    "ru": "вдруг, в случае если",
+                    "kk": "егер, бір жағдай болса",
+                    "en": "just in case"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "万一…就… и 尽量",
+                "kk": "万一…就… және 尽量",
+                "en": "万一…就… and 尽量"
+              },
+              "text": {
+                "ru": "万一 — «если вдруг» о маловероятном и обычно неприятном: 万一下雨，就打车. 尽量 + глагол — «насколько возможно»: 尽量早点儿来. 劳驾 — вежливое «извините» с просьбой (север Китая): 劳驾，让一下. 临时 — решено на ходу: 临时有事.",
+                "kk": "万一 — ықтималдығы аз, көбіне жағымсыз жағдай туралы «егер»: 万一下雨，就打车. 尽量 + етістік — «мүмкіндігінше»: 尽量早点儿来. 劳驾 — өтініш алдындағы сыпайы «кешіріңіз» (Қытайдың солтүстігі): 劳驾，让一下. 临时 — күтпеген жерден: 临时有事.",
+                "en": "万一 is “if by any chance”, for something unlikely and usually bad: 万一下雨，就打车. 尽量 + verb is “as far as possible”: 尽量早点儿来. 劳驾 is a polite “excuse me” with a request (northern China): 劳驾，让一下. 临时 is at short notice: 临时有事."
+              },
+              "hanzi": "万一我来不了，就给你打电话。",
+              "pinyin": "Wànyī wǒ lái bu liǎo, jiù gěi nǐ dǎ diànhuà.",
+              "translation": {
+                "ru": "Если вдруг не смогу прийти, я тебе позвоню.",
+                "kk": "Егер келе алмасам, саған қоңырау шаламын.",
+                "en": "If by any chance I can’t come, I’ll call you."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：别客气，再喝一杯！今天我是主人，得好好招待你们。\nB：真的不能喝了，再喝就醉了。\nA：别推辞，这酒是我随身带回来的。\nB：那我尽量少喝。你昨天不是去酒吧了吗？\nA：没去成，公司临时来了客人，我去接待他们了。\nB：时间不早了，我得跟你告别了。\nA：我送你。带上伞，万一下雨呢。\nB：劳驾，帮我拿一下大衣。谢谢你的招待！",
+              "pinyin": "A: Bié kèqi, zài hē yì bēi! Jīntiān wǒ shì zhǔrén, děi hǎohāo zhāodài nǐmen.\nB: Zhēn de bù néng hē le, zài hē jiù zuì le.\nA: Bié tuīcí, zhè jiǔ shì wǒ suíshēn dài huílai de.\nB: Nà wǒ jǐnliàng shǎo hē. Nǐ zuótiān bú shì qù jiǔbā le ma?\nA: Méi qùchéng, gōngsī línshí lái le kèrén, wǒ qù jiēdài tāmen le.\nB: Shíjiān bù zǎo le, wǒ děi gēn nǐ gàobié le.\nA: Wǒ sòng nǐ. Dàishang sǎn, wànyī xià yǔ ne.\nB: Láojià, bāng wǒ ná yíxià dàyī. Xièxie nǐ de zhāodài!",
+              "translation": {
+                "ru": "A: Не стесняйся, ещё по одной! Сегодня я хозяин и должен вас угостить как следует.\nB: Правда, больше нельзя, а то опьянею.\nA: Не отказывайся, это вино я сам вёз с собой.\nB: Тогда постараюсь пить поменьше. Ты вчера разве не ходил в бар?\nA: Не вышло: на работу неожиданно приехали гости, я их принимал.\nB: Уже поздно, пора прощаться.\nA: Я провожу. Возьми зонт, вдруг дождь.\nB: Будь добр, подай пальто. Спасибо за угощение!",
+                "kk": "A: Ұялма, тағы бір бокал! Бүгін үй иесі менмін, сендерді жақсылап күтуім керек.\nB: Шынымен болды, тағы ішсем мас боламын.\nA: Бас тартпа, бұл шарапты өзіммен бірге әкелдім.\nB: Онда мүмкіндігінше аз ішейін. Кеше барға барған жоқсың ба?\nA: Бара алмадым, жұмысқа күтпеген қонақтар келіп, соларды қабылдадым.\nB: Кеш болды, қоштасайын.\nA: Шығарып салайын. Қолшатыр ал, жаңбыр жауып кетсе ше.\nB: Өтінемін, пальтомды алып берші. Күткеніңе рақмет!",
+                "en": "A: Don’t be shy, have another glass! I’m the host today, I have to treat you well.\nB: Really, I can’t, one more and I’ll be drunk.\nA: Don’t refuse, I carried this wine back myself.\nB: Then I’ll drink as little as I can. Didn’t you go to a bar yesterday?\nA: I couldn’t: guests came to the office unexpectedly and I had to receive them.\nB: It’s getting late, I must say goodbye.\nA: I’ll see you out. Take an umbrella in case it rains.\nB: Would you pass me my coat, please? Thanks for having me!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hosting-match",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "主人 — хозяин; 酒吧 — бар; 推辞 — отказываться (от предложенного); 临时 — временный; в последний момент.",
+                "kk": "主人 — үй иесі; 酒吧 — бар; 推辞 — бас тарту; 临时 — уақытша; соңғы сәтте.",
+                "en": "主人 — host, owner; 酒吧 — bar; 推辞 — to decline; 临时 — temporary; at the last moment."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "主人",
+                    "kk": "主人",
+                    "en": "主人"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "酒吧",
+                    "kk": "酒吧",
+                    "en": "酒吧"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "推辞",
+                    "kk": "推辞",
+                    "en": "推辞"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "临时",
+                    "kk": "临时",
+                    "en": "临时"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "бар",
+                    "kk": "бар",
+                    "en": "bar"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "отказываться (от предложенного)",
+                    "kk": "бас тарту",
+                    "en": "to decline"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "временный; в последний момент",
+                    "kk": "уақытша; соңғы сәтте",
+                    "en": "temporary; at the last moment"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "хозяин",
+                    "kk": "үй иесі",
+                    "en": "host, owner"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hosting-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Выберите верное: «Если вдруг опоздаем, поедем на такси».",
+                "kk": "Дұрысын таңдаңыз: «Егер кешігіп қалсақ, таксимен барамыз».",
+                "en": "Choose the right one: “If we happen to be late, we’ll take a taxi”."
+              },
+              "explanation": {
+                "ru": "万一 + условие, … 就 + действие.",
+                "kk": "万一 + шарт, … 就 + әрекет.",
+                "en": "万一 + condition, … 就 + action."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "万一迟到，我们就打车。",
+                    "kk": "万一迟到，我们就打车。",
+                    "en": "万一迟到，我们就打车。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "迟到万一，我们就打车。",
+                    "kk": "迟到万一，我们就打车。",
+                    "en": "迟到万一，我们就打车。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我们就打车万一迟到。",
+                    "kk": "我们就打车万一迟到。",
+                    "en": "我们就打车万一迟到。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hosting-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Пожалуйста, приходи по возможности раньше».",
+                "kk": "«Мүмкіндігінше ертерек келші» сөйлемін құрастырыңыз.",
+                "en": "Build “Please come as early as possible”."
+              },
+              "explanation": {
+                "ru": "尽量 стоит перед тем, что нужно сделать.",
+                "kk": "尽量 істелетін әрекеттің алдында тұрады.",
+                "en": "尽量 goes before what is to be done."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "来",
+                    "kk": "来",
+                    "en": "来"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "早点儿",
+                    "kk": "早点儿",
+                    "en": "早点儿"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "尽量",
+                    "kk": "尽量",
+                    "en": "尽量"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请你",
+                    "kk": "请你",
+                    "en": "请你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hosting-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Возьми зонт, вдруг пойдёт дождь»: 带上伞吧，___下雨呢？",
+                "kk": "«Қолшатыр ал, жаңбыр жауып кетсе ше»: 带上伞吧，___下雨呢？",
+                "en": "“Take an umbrella, in case it rains”: 带上伞吧，___下雨呢？"
+              },
+              "explanation": {
+                "ru": "万一 — вдруг случится; 如果 и 要是 тоже верны.",
+                "kk": "万一 — болып қалса; 如果 мен 要是 де дұрыс.",
+                "en": "万一: just in case; 如果 and 要是 also work."
+              },
+              "kind": "gap",
+              "accepted": [
+                "万一",
+                "如果",
+                "要是"
+              ]
+            },
+            {
+              "id": "hosting-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «прощаться».",
+                "kk": "Иероглифпен жазыңыз: «қоштасу».",
+                "en": "Write in Chinese characters: “to say goodbye”."
+              },
+              "explanation": {
+                "ru": "告别 (gàobié) — прощаться.",
+                "kk": "告别 (gàobié) — қоштасу.",
+                "en": "告别 (gàobié) — to say goodbye."
+              },
+              "kind": "input",
+              "accepted": [
+                "告别"
+              ]
+            },
+            {
+              "id": "hosting-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 对不起，我临时有事，去不了了。 Что случилось?",
+                "kk": "A: 对不起，我临时有事，去不了了。 Не болды?",
+                "en": "A: 对不起，我临时有事，去不了了。 What happened?"
+              },
+              "explanation": {
+                "ru": "临时有事 — внезапно появилось дело.",
+                "kk": "临时有事 — күтпеген шаруа шықты.",
+                "en": "临时有事: something came up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "A забыл о встрече",
+                    "kk": "A кездесуді ұмытты",
+                    "en": "A forgot the meeting"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "У A внезапно появилось дело",
+                    "kk": "A-ның күтпеген шаруасы шықты",
+                    "en": "Something came up for A"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "A уже в пути",
+                    "kk": "A жолда келе жатыр",
+                    "en": "A is on the way"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module5-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 5",
+          "kk": "Қорытынды тест: HSK 5, 5-модуль",
+          "en": "Final quiz: HSK 5, module 5"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 21–25 раздела HSK 5: родные, свадьба, возраст, праздники и гости. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 21–25 сабақтары бойынша 10 тапсырма бар: туыстар, той, жас, мерекелер және қонақтар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 21–25 of the HSK 5 section: relatives, weddings, age, festivals and guests. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "kin-grammar",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Кто такой 外公?",
+                "kk": "外公 кім?",
+                "en": "Who is 外公?"
+              },
+              "explanation": {
+                "ru": "外 — линия матери.",
+                "kk": "外 — ана жағы.",
+                "en": "外 marks the mother’s side."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Отец папы",
+                    "kk": "Әкенің әкесі",
+                    "en": "Father’s father"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отец мамы",
+                    "kk": "Ананың әкесі",
+                    "en": "Mother’s father"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Брат мамы",
+                    "kk": "Ананың інісі",
+                    "en": "Mother’s brother"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "kin-order",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я часто вспоминаю жизнь в родных местах».",
+                "kk": "«Туған жердегі өмірді жиі сағынамын» сөйлемін құрастырыңыз.",
+                "en": "Build “I often miss the life in my hometown”."
+              },
+              "explanation": {
+                "ru": "怀念 + что: определение с 的 перед словом.",
+                "kk": "怀念 + не: анықтауыш 的 арқылы алдында.",
+                "en": "怀念 + object: the modifier with 的 comes first."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "生活",
+                    "kk": "生活",
+                    "en": "生活"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "家乡的",
+                    "kk": "家乡的",
+                    "en": "家乡的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "常常怀念",
+                    "kk": "常常怀念",
+                    "en": "常常怀念"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "wedding-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он хочет жениться на ней»: 他想___她结婚。",
+                "kk": "«Ол онымен үйленгісі келеді»: 他想___她结婚。",
+                "en": "“He wants to marry her”: 他想___她结婚。"
+              },
+              "explanation": {
+                "ru": "跟 / 和 + кто + 结婚.",
+                "kk": "跟 / 和 + кім + 结婚.",
+                "en": "跟 / 和 + person + 结婚."
+              },
+              "kind": "gap",
+              "accepted": [
+                "跟",
+                "和",
+                "与"
+              ]
+            },
+            {
+              "id": "wedding-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他们没离婚，只是最近常吵架。 Что с этой парой?",
+                "kk": "A: 他们没离婚，只是最近常吵架。 Бұл жұпқа не болған?",
+                "en": "A: 他们没离婚，只是最近常吵架。 What about this couple?"
+              },
+              "explanation": {
+                "ru": "没离婚 — не развелись; 常吵架 — часто ссорятся.",
+                "kk": "没离婚 — ажыраспаған; 常吵架 — жиі ұрысады.",
+                "en": "没离婚: not divorced; 常吵架: often row."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Они развелись",
+                    "kk": "Ажырасқан",
+                    "en": "They divorced"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Они часто ссорятся",
+                    "kk": "Жиі ұрысады",
+                    "en": "They often row"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Они ещё не женаты",
+                    "kk": "Әлі үйленбеген",
+                    "en": "They aren’t married yet"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "lifestages-match",
+              "topic": "age",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "青春 — юность; 寿命 — продолжительность жизни; 人生 — жизнь (человека); 未来 — будущее.",
+                "kk": "青春 — жастық шақ; 寿命 — өмір ұзақтығы; 人生 — өмір (адам өмірі); 未来 — болашақ.",
+                "en": "青春 — youth; 寿命 — lifespan; 人生 — human life; 未来 — the future."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "青春",
+                    "kk": "青春",
+                    "en": "青春"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "寿命",
+                    "kk": "寿命",
+                    "en": "寿命"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "人生",
+                    "kk": "人生",
+                    "en": "人生"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "未来",
+                    "kk": "未来",
+                    "en": "未来"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "продолжительность жизни",
+                    "kk": "өмір ұзақтығы",
+                    "en": "lifespan"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "жизнь (человека)",
+                    "kk": "өмір (адам өмірі)",
+                    "en": "human life"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "будущее",
+                    "kk": "болашақ",
+                    "en": "the future"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "юность",
+                    "kk": "жастық шақ",
+                    "en": "youth"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "lifestages-grammar",
+              "topic": "age",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как вежливо спросить возраст у пожилого человека?",
+                "kk": "Қарт кісінің жасын қалай сыпайы сұрайды?",
+                "en": "How do you politely ask an old person’s age?"
+              },
+              "explanation": {
+                "ru": "多大年纪 — вежливо о возрасте старших.",
+                "kk": "多大年纪 — үлкендердің жасы туралы сыпайы.",
+                "en": "多大年纪: polite for older people."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "你几岁了？",
+                    "kk": "你几岁了？",
+                    "en": "你几岁了？"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "你是几岁的？",
+                    "kk": "你是几岁的？",
+                    "en": "你是几岁的？"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "您多大年纪了？",
+                    "kk": "您多大年纪了？",
+                    "en": "您多大年纪了？"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "festivals-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «По обычаю едят пельмени».",
+                "kk": "«Салт бойынша тұшпара жеу керек» сөйлемін құрастырыңыз.",
+                "en": "Build “By custom you have to eat dumplings”."
+              },
+              "explanation": {
+                "ru": "按照 + обычай, затем действие.",
+                "kk": "按照 + салт, содан соң әрекет.",
+                "en": "按照 + custom, then the action."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "饺子",
+                    "kk": "饺子",
+                    "en": "饺子"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "要吃",
+                    "kk": "要吃",
+                    "en": "要吃"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "风俗，",
+                    "kk": "风俗，",
+                    "en": "风俗，"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "按照",
+                    "kk": "按照",
+                    "en": "按照"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "festivals-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Чтобы встретить Новый год, все убирают дом»: ___迎接新年，大家打扫房间。",
+                "kk": "«Жаңа жылды қарсы алу үшін бәрі үй жинайды»: ___迎接新年，大家打扫房间。",
+                "en": "“To welcome the New Year everyone cleans the house”: ___迎接新年，大家打扫房间。"
+              },
+              "explanation": {
+                "ru": "为了 + цель.",
+                "kk": "为了 + мақсат.",
+                "en": "为了 + purpose."
+              },
+              "kind": "gap",
+              "accepted": [
+                "为了",
+                "为"
+              ]
+            },
+            {
+              "id": "hosting-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 对不起，我临时有事，去不了了。 Что случилось?",
+                "kk": "A: 对不起，我临时有事，去不了了。 Не болды?",
+                "en": "A: 对不起，我临时有事，去不了了。 What happened?"
+              },
+              "explanation": {
+                "ru": "临时有事 — внезапно появилось дело.",
+                "kk": "临时有事 — күтпеген шаруа шықты.",
+                "en": "临时有事: something came up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "A забыл о встрече",
+                    "kk": "A кездесуді ұмытты",
+                    "en": "A forgot the meeting"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "У A внезапно появилось дело",
+                    "kk": "A-ның күтпеген шаруасы шықты",
+                    "en": "Something came up for A"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "A уже в пути",
+                    "kk": "A жолда келе жатыр",
+                    "en": "A is on the way"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hosting-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «прощаться».",
+                "kk": "Иероглифпен жазыңыз: «қоштасу».",
+                "en": "Write in Chinese characters: “to say goodbye”."
+              },
+              "explanation": {
+                "ru": "告别 (gàobié) — прощаться.",
+                "kk": "告别 (gàobié) — қоштасу.",
+                "en": "告别 (gàobié) — to say goodbye."
+              },
+              "kind": "input",
+              "accepted": [
+                "告别"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
