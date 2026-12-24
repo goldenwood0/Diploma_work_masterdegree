@@ -8,7 +8,7 @@
 
 1. Открыть <https://render.com/deploy?repo=https://github.com/goldenwood0/Diploma_work_masterdegree> и войти через GitHub.
 2. В поле `ANTHROPIC_API_KEY` вставить отдельный ключ Claude для сайта и подтвердить создание.
-3. Дождаться сборки. Первый запуск сам создаёт таблицы, два аккаунта и загружает курс.
+3. Дождаться сборки. Первый запуск сам создаёт таблицы, аккаунты и загружает курс.
 
 Пароли и код приглашения Render создаёт случайными: сервис `zhpath` → Environment.
 
@@ -16,6 +16,7 @@
 | --- | --- |
 | `STUDENT_PASSWORD` | пароль `student@zhpath.local` |
 | `ADMIN_PASSWORD` | пароль `admin@zhpath.local` |
+| `FRIEND1_PASSWORD`, `FRIEND2_PASSWORD` | пароли `friend1@zhpath.local` и `friend2@zhpath.local`, обычные ученики для друзей |
 | `ZHPATH_INVITE_CODE` | код для ссылки друзьям |
 | `ZHPATH_TUTOR_BUDGET_CENTS` | потолок расходов на ИИ, центы (200 = $2, не больше 500) |
 | `ZHPATH_TUTOR_DAILY_LIMIT` | запросов к ИИ на человека в сутки (по UTC) |

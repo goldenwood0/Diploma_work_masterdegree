@@ -45,3 +45,8 @@ services:
         generateValue: true
       - key: ADMIN_PASSWORD
         generateValue: true
+      # Student accounts for friends: friend1@zhpath.local and friend2@zhpath.local.
+      - key: FRIEND1_PASSWORD
+        generateValue: true
+      - key: FRIEND2_PASSWORD
+        generateValue: true
