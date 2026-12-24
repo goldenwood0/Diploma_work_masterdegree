@@ -1,0 +1,2856 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-weather",
+      "draft": {
+        "title": {
+          "ru": "Погода",
+          "kk": "Ауа райы",
+          "en": "Weather"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать погоду и понять прогноз.",
+                "kk": "Мақсат: ауа райын сипаттау және болжамды түсіну.",
+                "en": "Goal: describe the weather and follow a forecast."
+              },
+              "hanzi": "天气预报说傍晚有雨。",
+              "pinyin": "Tiānqì yùbào shuō bàngwǎn yǒu yǔ.",
+              "translation": {
+                "ru": "По прогнозу к вечеру дождь.",
+                "kk": "Болжам бойынша кешке қарай жаңбыр.",
+                "en": "The forecast says rain towards evening."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "预报",
+                  "pinyin": "yùbào",
+                  "translation": {
+                    "ru": "прогноз; прогнозировать",
+                    "kk": "болжам; болжау",
+                    "en": "forecast; to forecast"
+                  }
+                },
+                {
+                  "hanzi": "雷",
+                  "pinyin": "léi",
+                  "translation": {
+                    "ru": "гром",
+                    "kk": "күн күркіреу",
+                    "en": "thunder"
+                  }
+                },
+                {
+                  "hanzi": "闪电",
+                  "pinyin": "shǎndiàn",
+                  "translation": {
+                    "ru": "молния",
+                    "kk": "найзағай",
+                    "en": "lightning"
+                  }
+                },
+                {
+                  "hanzi": "彩虹",
+                  "pinyin": "cǎihóng",
+                  "translation": {
+                    "ru": "радуга",
+                    "kk": "кемпірқосақ",
+                    "en": "rainbow"
+                  }
+                },
+                {
+                  "hanzi": "雾",
+                  "pinyin": "wù",
+                  "translation": {
+                    "ru": "туман",
+                    "kk": "тұман",
+                    "en": "fog"
+                  }
+                },
+                {
+                  "hanzi": "潮湿",
+                  "pinyin": "cháoshī",
+                  "translation": {
+                    "ru": "сырой",
+                    "kk": "дымқыл, ылғал",
+                    "en": "damp"
+                  }
+                },
+                {
+                  "hanzi": "湿润",
+                  "pinyin": "shīrùn",
+                  "translation": {
+                    "ru": "влажный (приятно)",
+                    "kk": "ылғалды (жағымды)",
+                    "en": "moist"
+                  }
+                },
+                {
+                  "hanzi": "干燥",
+                  "pinyin": "gānzào",
+                  "translation": {
+                    "ru": "сухой",
+                    "kk": "құрғақ",
+                    "en": "dry"
+                  }
+                },
+                {
+                  "hanzi": "冻",
+                  "pinyin": "dòng",
+                  "translation": {
+                    "ru": "замерзать",
+                    "kk": "тоңу, қату",
+                    "en": "to freeze"
+                  }
+                },
+                {
+                  "hanzi": "滴",
+                  "pinyin": "dī",
+                  "translation": {
+                    "ru": "капля; капать",
+                    "kk": "тамшы; таму",
+                    "en": "drop; to drip"
+                  }
+                },
+                {
+                  "hanzi": "傍晚",
+                  "pinyin": "bàngwǎn",
+                  "translation": {
+                    "ru": "ранний вечер, сумерки",
+                    "kk": "кешқұрым, іңір",
+                    "en": "early evening"
+                  }
+                },
+                {
+                  "hanzi": "天空",
+                  "pinyin": "tiānkōng",
+                  "translation": {
+                    "ru": "небо",
+                    "kk": "аспан",
+                    "en": "sky"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Явления природы: 打雷, 下雾, 出彩虹",
+                "kk": "Табиғат құбылыстары: 打雷, 下雾, 出彩虹",
+                "en": "Natural events: 打雷, 下雾, 出彩虹"
+              },
+              "text": {
+                "ru": "О погоде говорят без подлежащего: 下雨了, 打雷了, 下雾了. 出现 + явление: 天空出现了彩虹. 潮湿 — неприятная сырость (о комнате), 湿润 — приятная влажность (о климате, коже), 干燥 — противоположность обоих. 冻死了 — «окоченел», преувеличение.",
+                "kk": "Ауа райы бастауышсыз айтылады: 下雨了, 打雷了, 下雾了. 出现 + құбылыс: 天空出现了彩虹. 潮湿 — жағымсыз дымқыл (бөлме), 湿润 — жағымды ылғал (климат, тері), 干燥 — екеуіне де қарсы. 冻死了 — «әбден тоңдым» деп асыра айту.",
+                "en": "Weather has no subject: 下雨了, 打雷了, 下雾了. 出现 + phenomenon: 天空出现了彩虹. 潮湿 is unpleasant damp (a room), 湿润 pleasant moisture (climate, skin), 干燥 the opposite of both. 冻死了 is an exaggerated “I’m frozen”."
+              },
+              "hanzi": "雨停了，天空出现了彩虹。",
+              "pinyin": "Yǔ tíng le, tiānkōng chūxiàn le cǎihóng.",
+              "translation": {
+                "ru": "Дождь кончился, и в небе появилась радуга.",
+                "kk": "Жаңбыр тоқтап, аспанда кемпірқосақ пайда болды.",
+                "en": "The rain stopped and a rainbow appeared in the sky."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你听，打雷了！快回家吧。\nB：天气预报说傍晚才下雨，怎么现在就有闪电了？\nA：预报不一定准。几滴雨已经落在我头上了。\nB：我喜欢雨，空气湿润，很舒服。北方太干燥了。\nA：我受不了潮湿，衣服总是不干。冬天还有大雾。\nB：北方的冬天能把人冻死！\nA：看，雨停了，天空有彩虹！\nB：真美，快照一张。",
+              "pinyin": "A: Nǐ tīng, dǎ léi le! Kuài huí jiā ba.\nB: Tiānqì yùbào shuō bàngwǎn cái xià yǔ, zěnme xiànzài jiù yǒu shǎndiàn le?\nA: Yùbào bù yídìng zhǔn. Jǐ dī yǔ yǐjīng luò zài wǒ tóu shang le.\nB: Wǒ xǐhuan yǔ, kōngqì shīrùn, hěn shūfu. Běifāng tài gānzào le.\nA: Wǒ shòu bu liǎo cháoshī, yīfu zǒngshì bù gān. Dōngtiān hái yǒu dà wù.\nB: Běifāng de dōngtiān néng bǎ rén dòngsǐ!\nA: Kàn, yǔ tíng le, tiānkōng yǒu cǎihóng!\nB: Zhēn měi, kuài zhào yì zhāng.",
+              "translation": {
+                "ru": "A: Слышишь, гром! Скорее домой.\nB: По прогнозу дождь только к вечеру, почему уже молния?\nA: Прогноз не всегда точен. Мне на голову уже упало несколько капель.\nB: Я люблю дождь: воздух влажный, приятно. На севере слишком сухо.\nA: А я не выношу сырости: одежда никак не сохнет. А зимой ещё и туман.\nB: Зимой на севере можно насмерть замёрзнуть!\nA: Смотри, дождь кончился, в небе радуга!\nB: Как красиво, скорее фотографируй.",
+                "kk": "A: Естіп тұрсың ба, күн күркіреді! Тез үйге қайтайық.\nB: Болжамда жаңбыр тек кешке деген, неге қазір найзағай?\nA: Болжам әрқашан дәл бола бермейді. Басыма бірнеше тамшы тиді.\nB: Мен жаңбырды ұнатамын, ауа ылғалды, жайлы. Солтүстік тым құрғақ.\nA: Мен дымқылға шыдамаймын, киім кеппейді. Қыста тұман да болады.\nB: Солтүстіктің қысында қатып қаласың!\nA: Қара, жаңбыр тоқтады, аспанда кемпірқосақ!\nB: Қандай әдемі, тез суретке түсір.",
+                "en": "A: Listen, thunder! Let’s hurry home.\nB: The forecast said rain only towards evening, why is there lightning already?\nA: Forecasts aren’t always right. A few drops have already fallen on my head.\nB: I like rain: the air is moist and pleasant. The north is too dry.\nA: I can’t stand the damp, clothes never dry. And there’s thick fog in winter.\nB: Winter in the north can freeze you to death!\nA: Look, the rain has stopped and there’s a rainbow in the sky!\nB: Beautiful, take a picture quickly."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "weather-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "雷 — гром; 彩虹 — радуга; 雾 — туман; 天空 — небо.",
+                "kk": "雷 — күн күркіреу; 彩虹 — кемпірқосақ; 雾 — тұман; 天空 — аспан.",
+                "en": "雷 — thunder; 彩虹 — rainbow; 雾 — fog; 天空 — sky."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "雷",
+                    "kk": "雷",
+                    "en": "雷"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "彩虹",
+                    "kk": "彩虹",
+                    "en": "彩虹"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "雾",
+                    "kk": "雾",
+                    "en": "雾"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "天空",
+                    "kk": "天空",
+                    "en": "天空"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "радуга",
+                    "kk": "кемпірқосақ",
+                    "en": "rainbow"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "туман",
+                    "kk": "тұман",
+                    "en": "fog"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "небо",
+                    "kk": "аспан",
+                    "en": "sky"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "гром",
+                    "kk": "күн күркіреу",
+                    "en": "thunder"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "weather-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что сказать о комнате, где не сохнет бельё?",
+                "kk": "Кір кеппейтін бөлме туралы не дейді?",
+                "en": "What do you say of a room where laundry won’t dry?"
+              },
+              "explanation": {
+                "ru": "潮湿 — неприятная сырость; 湿润 — о климате и коже.",
+                "kk": "潮湿 — жағымсыз дымқыл; 湿润 — климат пен тері туралы.",
+                "en": "潮湿 is unpleasant damp; 湿润 is for climate and skin."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "房间很潮湿。",
+                    "kk": "房间很潮湿。",
+                    "en": "房间很潮湿。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "房间很干燥。",
+                    "kk": "房间很干燥。",
+                    "en": "房间很干燥。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "房间很湿润。",
+                    "kk": "房间很湿润。",
+                    "en": "房间很湿润。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "weather-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В небе появилась красивая радуга».",
+                "kk": "«Аспанда әдемі кемпірқосақ пайда болды» сөйлемін құрастырыңыз.",
+                "en": "Build “A beautiful rainbow appeared in the sky”."
+              },
+              "explanation": {
+                "ru": "Место + 出现了 + явление.",
+                "kk": "Орын + 出现了 + құбылыс.",
+                "en": "Place + 出现了 + phenomenon."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "彩虹",
+                    "kk": "彩虹",
+                    "en": "彩虹"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "美丽的",
+                    "kk": "美丽的",
+                    "en": "美丽的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "出现了",
+                    "kk": "出现了",
+                    "en": "出现了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "天空",
+                    "kk": "天空",
+                    "en": "天空"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "weather-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«По прогнозу завтра туман»: 天气___说明天有雾。",
+                "kk": "«Болжам бойынша ертең тұман»: 天气___说明天有雾。",
+                "en": "“The forecast says fog tomorrow”: 天气___说明天有雾。"
+              },
+              "explanation": {
+                "ru": "天气预报 — прогноз погоды.",
+                "kk": "天气预报 — ауа райы болжамы.",
+                "en": "天气预报: weather forecast."
+              },
+              "kind": "gap",
+              "accepted": [
+                "预报"
+              ]
+            },
+            {
+              "id": "weather-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «молния».",
+                "kk": "Иероглифпен жазыңыз: «найзағай».",
+                "en": "Write in Chinese characters: “lightning”."
+              },
+              "explanation": {
+                "ru": "闪电 (shǎndiàn) — молния.",
+                "kk": "闪电 (shǎndiàn) — найзағай.",
+                "en": "闪电 (shǎndiàn) — lightning."
+              },
+              "kind": "input",
+              "accepted": [
+                "闪电"
+              ]
+            },
+            {
+              "id": "weather-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这儿的冬天很干燥，要多喝水。 Какая здесь зима?",
+                "kk": "A: 这儿的冬天很干燥，要多喝水。 Мұнда қыс қандай?",
+                "en": "A: 这儿的冬天很干燥，要多喝水。 What is winter like here?"
+              },
+              "explanation": {
+                "ru": "干燥 — сухой.",
+                "kk": "干燥 — құрғақ.",
+                "en": "干燥: dry."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сырая",
+                    "kk": "Дымқыл",
+                    "en": "Damp"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Сухая",
+                    "kk": "Құрғақ",
+                    "en": "Dry"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Туманная",
+                    "kk": "Тұманды",
+                    "en": "Foggy"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-animals",
+      "draft": {
+        "title": {
+          "ru": "Животные",
+          "kk": "Жануарлар",
+          "en": "Animals"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о домашних и диких животных.",
+                "kk": "Мақсат: үй және жабайы жануарлар туралы айту.",
+                "en": "Goal: talk about pets and wild animals."
+              },
+              "hanzi": "你养宠物吗？",
+              "pinyin": "Nǐ yǎng chǒngwù ma?",
+              "translation": {
+                "ru": "Ты держишь домашних животных?",
+                "kk": "Үй жануарын ұстайсың ба?",
+                "en": "Do you keep a pet?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "宠物",
+                  "pinyin": "chǒngwù",
+                  "translation": {
+                    "ru": "домашний питомец",
+                    "kk": "үй жануары",
+                    "en": "pet"
+                  }
+                },
+                {
+                  "hanzi": "大象",
+                  "pinyin": "dàxiàng",
+                  "translation": {
+                    "ru": "слон",
+                    "kk": "піл",
+                    "en": "elephant"
+                  }
+                },
+                {
+                  "hanzi": "狮子",
+                  "pinyin": "shīzi",
+                  "translation": {
+                    "ru": "лев",
+                    "kk": "арыстан",
+                    "en": "lion"
+                  }
+                },
+                {
+                  "hanzi": "猴子",
+                  "pinyin": "hóuzi",
+                  "translation": {
+                    "ru": "обезьяна",
+                    "kk": "маймыл",
+                    "en": "monkey"
+                  }
+                },
+                {
+                  "hanzi": "老鼠",
+                  "pinyin": "lǎoshǔ",
+                  "translation": {
+                    "ru": "мышь, крыса",
+                    "kk": "тышқан",
+                    "en": "mouse, rat"
+                  }
+                },
+                {
+                  "hanzi": "兔子",
+                  "pinyin": "tùzi",
+                  "translation": {
+                    "ru": "кролик, заяц",
+                    "kk": "қоян",
+                    "en": "rabbit"
+                  }
+                },
+                {
+                  "hanzi": "蛇",
+                  "pinyin": "shé",
+                  "translation": {
+                    "ru": "змея",
+                    "kk": "жылан",
+                    "en": "snake"
+                  }
+                },
+                {
+                  "hanzi": "猪",
+                  "pinyin": "zhū",
+                  "translation": {
+                    "ru": "свинья",
+                    "kk": "шошқа",
+                    "en": "pig"
+                  }
+                },
+                {
+                  "hanzi": "龙",
+                  "pinyin": "lóng",
+                  "translation": {
+                    "ru": "дракон",
+                    "kk": "айдаһар",
+                    "en": "dragon"
+                  }
+                },
+                {
+                  "hanzi": "尾巴",
+                  "pinyin": "wěiba",
+                  "translation": {
+                    "ru": "хвост",
+                    "kk": "құйрық",
+                    "en": "tail"
+                  }
+                },
+                {
+                  "hanzi": "翅膀",
+                  "pinyin": "chìbǎng",
+                  "translation": {
+                    "ru": "крыло",
+                    "kk": "қанат",
+                    "en": "wing"
+                  }
+                },
+                {
+                  "hanzi": "匹",
+                  "pinyin": "pǐ",
+                  "translation": {
+                    "ru": "счётное слово для лошадей",
+                    "kk": "жылқыға арналған есептік сөз",
+                    "en": "measure word for horses"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Счётные слова: 只, 头, 条, 匹",
+                "kk": "Есептік сөздер: 只, 头, 条, 匹",
+                "en": "Measure words: 只, 头, 条, 匹"
+              },
+              "text": {
+                "ru": "只 — большинство животных и парные части: 一只兔子, 一只翅膀. 头 — крупный скот и слоны: 一头大象, 一头猪. 条 — длинные: 一条蛇, 一条龙, 一条尾巴. 匹 — лошади: 一匹马. Спросить: 你最喜欢什么动物？",
+                "kk": "只 — көп жануар және жұп мүше: 一只兔子, 一只翅膀. 头 — ірі мал мен піл: 一头大象, 一头猪. 条 — ұзын: 一条蛇, 一条龙, 一条尾巴. 匹 — жылқы: 一匹马. Сұрау: 你最喜欢什么动物？",
+                "en": "只 is for most animals and one of a pair: 一只兔子, 一只翅膀. 头 is for large livestock and elephants: 一头大象, 一头猪. 条 is for long things: 一条蛇, 一条龙, 一条尾巴. 匹 is for horses: 一匹马. To ask: 你最喜欢什么动物？"
+              },
+              "hanzi": "那匹马的尾巴是黑色的。",
+              "pinyin": "Nà pǐ mǎ de wěiba shì hēisè de.",
+              "translation": {
+                "ru": "У той лошади чёрный хвост.",
+                "kk": "Ана жылқының құйрығы қара.",
+                "en": "That horse has a black tail."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你家有宠物吗？\nB：有一只兔子，短短的尾巴，特别可爱。\nA：我弟弟想养蛇，把妈妈吓坏了！\nB：蛇吃老鼠，也有用。周末去动物园吧，那儿有狮子和大象。\nA：我最喜欢猴子，它们又聪明又调皮。\nB：去年我在农村还见过一匹白马，旁边有几头猪。\nA：中国人说的龙，真有吗？\nB：没有，龙是古代人想出来的，没有翅膀，可是会飞。",
+              "pinyin": "A: Nǐ jiā yǒu chǒngwù ma?\nB: Yǒu yì zhī tùzi, duǎnduǎn de wěiba, tèbié kě’ài.\nA: Wǒ dìdi xiǎng yǎng shé, bǎ māma xiàhuài le!\nB: Shé chī lǎoshǔ, yě yǒu yòng. Zhōumò qù dòngwùyuán ba, nàr yǒu shīzi hé dàxiàng.\nA: Wǒ zuì xǐhuan hóuzi, tāmen yòu cōngming yòu tiáopí.\nB: Qùnián wǒ zài nóngcūn hái jiànguo yì pǐ bái mǎ, pángbiān yǒu jǐ tóu zhū.\nA: Zhōngguórén shuō de lóng, zhēn yǒu ma?\nB: Méiyǒu, lóng shì gǔdài rén xiǎng chūlai de, méiyǒu chìbǎng, kěshì huì fēi.",
+              "translation": {
+                "ru": "A: У вас дома есть питомец?\nB: Есть кролик с коротеньким хвостом, очень милый.\nA: Мой брат хочет завести змею, мама в ужасе!\nB: Змеи едят мышей, тоже польза. Пойдём в выходные в зоопарк, там львы и слоны.\nA: Я больше всего люблю обезьян, они умные и озорные.\nB: В прошлом году в деревне я видел белую лошадь, а рядом свиней.\nA: А драконы, о которых говорят китайцы, бывают?\nB: Нет, драконов придумали в древности. Крыльев у них нет, а летать умеют.",
+                "kk": "A: Үйіңде жануар бар ма?\nB: Қоян бар, құйрығы қып-қысқа, өте сүйкімді.\nA: Інім жылан асырағысы келеді, анам шошып кетті!\nB: Жылан тышқан жейді, пайдасы бар. Демалыста хайуанаттар бағына барайық, онда арыстан мен піл бар.\nA: Маған маймыл ұнайды, олар ақылды әрі тентек.\nB: Былтыр ауылда ақ жылқы көрдім, жанында бірнеше шошқа болды.\nA: Қытайлар айтатын айдаһар шынымен бар ма?\nB: Жоқ, айдаһарды ежелгі адамдар ойлап тапқан. Қанаты жоқ, бірақ ұша алады.",
+                "en": "A: Do you have a pet at home?\nB: A rabbit with a short little tail, really cute.\nA: My brother wants to keep a snake, he scared Mum silly!\nB: Snakes eat mice, that’s useful too. Let’s go to the zoo at the weekend, there are lions and elephants.\nA: I like monkeys best, they’re clever and mischievous.\nB: Last year in the countryside I saw a white horse, with some pigs beside it.\nA: Are the dragons the Chinese talk about real?\nB: No, people made them up in ancient times. They have no wings, yet they can fly."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "animals-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "猴子 — обезьяна; 蛇 — змея; 兔子 — кролик, заяц; 翅膀 — крыло.",
+                "kk": "猴子 — маймыл; 蛇 — жылан; 兔子 — қоян; 翅膀 — қанат.",
+                "en": "猴子 — monkey; 蛇 — snake; 兔子 — rabbit; 翅膀 — wing."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "猴子",
+                    "kk": "猴子",
+                    "en": "猴子"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "蛇",
+                    "kk": "蛇",
+                    "en": "蛇"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "兔子",
+                    "kk": "兔子",
+                    "en": "兔子"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "翅膀",
+                    "kk": "翅膀",
+                    "en": "翅膀"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "змея",
+                    "kk": "жылан",
+                    "en": "snake"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "кролик, заяц",
+                    "kk": "қоян",
+                    "en": "rabbit"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "крыло",
+                    "kk": "қанат",
+                    "en": "wing"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "обезьяна",
+                    "kk": "маймыл",
+                    "en": "monkey"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "animals-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово у лошади?",
+                "kk": "Жылқыға қай есептік сөз қолданылады?",
+                "en": "Which measure word goes with a horse?"
+              },
+              "explanation": {
+                "ru": "Лошадь — 匹.",
+                "kk": "Жылқы — 匹.",
+                "en": "Horses take 匹."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一条马",
+                    "kk": "一条马",
+                    "en": "一条马"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一匹马",
+                    "kk": "一匹马",
+                    "en": "一匹马"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一头马",
+                    "kk": "一头马",
+                    "en": "一头马"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "animals-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «У кролика очень короткий хвост».",
+                "kk": "«Қоянның құйрығы өте қысқа» сөйлемін құрастырыңыз.",
+                "en": "Build “A rabbit’s tail is very short”."
+              },
+              "explanation": {
+                "ru": "Чей + 的 + часть тела + признак.",
+                "kk": "Кімнің + 的 + мүше + белгі.",
+                "en": "Owner + 的 + part + quality."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "短",
+                    "kk": "短",
+                    "en": "短"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "尾巴",
+                    "kk": "尾巴",
+                    "en": "尾巴"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "兔子的",
+                    "kk": "兔子的",
+                    "en": "兔子的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "animals-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«На дереве обезьяна»: 树上有一___猴子。",
+                "kk": "«Ағашта бір маймыл бар»: 树上有一___猴子。",
+                "en": "“There’s a monkey in the tree”: 树上有一___猴子。"
+              },
+              "explanation": {
+                "ru": "Обезьяна — 只.",
+                "kk": "Маймыл — 只.",
+                "en": "Monkeys take 只."
+              },
+              "kind": "gap",
+              "accepted": [
+                "只",
+                "个"
+              ]
+            },
+            {
+              "id": "animals-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «слон».",
+                "kk": "Иероглифпен жазыңыз: «піл».",
+                "en": "Write in Chinese characters: “elephant”."
+              },
+              "explanation": {
+                "ru": "大象 (dàxiàng) — слон.",
+                "kk": "大象 (dàxiàng) — піл.",
+                "en": "大象 (dàxiàng) — elephant."
+              },
+              "kind": "input",
+              "accepted": [
+                "大象"
+              ]
+            },
+            {
+              "id": "animals-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我家的宠物会飞，还会说话。 Кто это может быть?",
+                "kk": "A: 我家的宠物会飞，还会说话。 Бұл кім болуы мүмкін?",
+                "en": "A: 我家的宠物会飞，还会说话。 What could it be?"
+              },
+              "explanation": {
+                "ru": "会飞 — умеет летать.",
+                "kk": "会飞 — ұша алады.",
+                "en": "会飞: it can fly."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Кролик",
+                    "kk": "Қоян",
+                    "en": "A rabbit"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Змея",
+                    "kk": "Жылан",
+                    "en": "A snake"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Птица",
+                    "kk": "Құс",
+                    "en": "A bird"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-garden",
+      "draft": {
+        "title": {
+          "ru": "В саду",
+          "kk": "Бақта",
+          "en": "In the garden"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать сад и рассказать, как ухаживать за растениями.",
+                "kk": "Мақсат: бақты сипаттау және өсімдік күту туралы айту.",
+                "en": "Goal: describe a garden and how to look after plants."
+              },
+              "hanzi": "别忘了给花浇水。",
+              "pinyin": "Bié wàng le gěi huā jiāo shuǐ.",
+              "translation": {
+                "ru": "Не забудь полить цветы.",
+                "kk": "Гүлге су құюды ұмытпа.",
+                "en": "Don’t forget to water the flowers."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "蝴蝶",
+                  "pinyin": "húdié",
+                  "translation": {
+                    "ru": "бабочка",
+                    "kk": "көбелек",
+                    "en": "butterfly"
+                  }
+                },
+                {
+                  "hanzi": "蜜蜂",
+                  "pinyin": "mìfēng",
+                  "translation": {
+                    "ru": "пчела",
+                    "kk": "ара",
+                    "en": "bee"
+                  }
+                },
+                {
+                  "hanzi": "昆虫",
+                  "pinyin": "kūnchóng",
+                  "translation": {
+                    "ru": "насекомое",
+                    "kk": "жәндік",
+                    "en": "insect"
+                  }
+                },
+                {
+                  "hanzi": "竹子",
+                  "pinyin": "zhúzi",
+                  "translation": {
+                    "ru": "бамбук",
+                    "kk": "бамбук",
+                    "en": "bamboo"
+                  }
+                },
+                {
+                  "hanzi": "果实",
+                  "pinyin": "guǒshí",
+                  "translation": {
+                    "ru": "плод",
+                    "kk": "жеміс",
+                    "en": "fruit (of a plant)"
+                  }
+                },
+                {
+                  "hanzi": "朵",
+                  "pinyin": "duǒ",
+                  "translation": {
+                    "ru": "счётное слово для цветов и облаков",
+                    "kk": "гүл мен бұлтқа арналған есептік сөз",
+                    "en": "measure word for flowers and clouds"
+                  }
+                },
+                {
+                  "hanzi": "根",
+                  "pinyin": "gēn",
+                  "translation": {
+                    "ru": "корень; счётное слово для длинного и тонкого",
+                    "kk": "тамыр; ұзын жіңішке затқа есептік сөз",
+                    "en": "root; measure word for long thin things"
+                  }
+                },
+                {
+                  "hanzi": "浇",
+                  "pinyin": "jiāo",
+                  "translation": {
+                    "ru": "поливать",
+                    "kk": "суару",
+                    "en": "to water"
+                  }
+                },
+                {
+                  "hanzi": "摘",
+                  "pinyin": "zhāi",
+                  "translation": {
+                    "ru": "срывать",
+                    "kk": "үзу, теру",
+                    "en": "to pick"
+                  }
+                },
+                {
+                  "hanzi": "池塘",
+                  "pinyin": "chítáng",
+                  "translation": {
+                    "ru": "пруд",
+                    "kk": "тоған",
+                    "en": "pond"
+                  }
+                },
+                {
+                  "hanzi": "生长",
+                  "pinyin": "shēngzhǎng",
+                  "translation": {
+                    "ru": "расти (о растениях)",
+                    "kk": "өсу (өсімдік)",
+                    "en": "to grow"
+                  }
+                },
+                {
+                  "hanzi": "木头",
+                  "pinyin": "mùtou",
+                  "translation": {
+                    "ru": "дерево (материал)",
+                    "kk": "ағаш (материал)",
+                    "en": "wood"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "给…浇水 и 朵/根/棵",
+                "kk": "给…浇水 және 朵/根/棵",
+                "en": "给…浇水 and 朵/根/棵"
+              },
+              "text": {
+                "ru": "Полить: 给 + растение + 浇水. Счётные слова: 一朵花, 一朵云; 一根竹子, 一根木头; 一棵树. Повтор «один за другим»: 一朵一朵的花. 生长 — о растениях и организме, 成长 — о людях и характере. 长 читается zhǎng — «расти».",
+                "kk": "Суару: 给 + өсімдік + 浇水. Есептік сөздер: 一朵花, 一朵云; 一根竹子, 一根木头; 一棵树. «Бірінен соң бірі» қайталау: 一朵一朵的花. 生长 — өсімдік пен ағза, 成长 — адам мен мінез туралы. 长 zhǎng оқылады — «өсу».",
+                "en": "To water: 给 + plant + 浇水. Measure words: 一朵花, 一朵云; 一根竹子, 一根木头; 一棵树. Repetition for “one after another”: 一朵一朵的花. 生长 is for plants and organisms, 成长 for people and character. 长 is read zhǎng, “to grow”."
+              },
+              "hanzi": "这朵花真香，别摘！",
+              "pinyin": "Zhè duǒ huā zhēn xiāng, bié zhāi!",
+              "translation": {
+                "ru": "Этот цветок так пахнет, не срывай!",
+                "kk": "Бұл гүлдің иісі қандай, үзбе!",
+                "en": "This flower smells lovely, don’t pick it!"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：爷爷，我来帮您浇花！\nB：好啊。看，这几朵开得最漂亮，蜜蜂和蝴蝶都来了。\nA：我怕昆虫……可以摘一朵吗？\nB：别摘，让它在根上生长，以后会有果实的。\nA：池塘旁边的是什么？\nB：那是竹子，长得很快，一个月就比你高了。\nA：这把椅子也是您做的？\nB：对，用木头和几根竹子做的。坐下歇一会儿吧！",
+              "pinyin": "A: Yéye, wǒ lái bāng nín jiāo huā!\nB: Hǎo a. Kàn, zhè jǐ duǒ kāi de zuì piàoliang, mìfēng hé húdié dōu lái le.\nA: Wǒ pà kūnchóng…… Kěyǐ zhāi yì duǒ ma?\nB: Bié zhāi, ràng tā zài gēn shang shēngzhǎng, yǐhòu huì yǒu guǒshí de.\nA: Chítáng pángbiān de shì shénme?\nB: Nà shì zhúzi, zhǎng de hěn kuài, yí ge yuè jiù bǐ nǐ gāo le.\nA: Zhè bǎ yǐzi yě shì nín zuò de?\nB: Duì, yòng mùtou hé jǐ gēn zhúzi zuò de. Zuòxià xiē yíhuìr ba!",
+              "translation": {
+                "ru": "A: Дедушка, я помогу вам полить цветы!\nB: Хорошо. Смотри, эти расцвели красивее всех, и пчёлы, и бабочки прилетели.\nA: Я боюсь насекомых… Можно сорвать один?\nB: Не рви, пусть растёт на корню, потом будут плоды.\nA: А что это у пруда?\nB: Это бамбук. Растёт быстро: через месяц будет выше тебя.\nA: И этот стул вы сделали?\nB: Да, из дерева и нескольких стеблей бамбука. Садись, передохни!",
+                "kk": "A: Ата, гүл суаруға көмектесейін!\nB: Жақсы. Қара, мына гүлдер ең әдемі ашылды, ара мен көбелек те келді.\nA: Мен жәндіктен қорқамын… Біреуін үзуге бола ма?\nB: Үзбе, тамырында өссін, кейін жеміс береді.\nA: Тоғанның жанындағы не?\nB: Ол бамбук, тез өседі, бір айда сенен биік болады.\nA: Мына орындықты да сіз жасадыңыз ба?\nB: Иә, ағаш пен бірнеше бамбуктан. Отыр, сәл тынық!",
+                "en": "A: Grandpa, let me help you water the flowers!\nB: Good. Look, these ones are the prettiest, the bees and butterflies have come.\nA: I’m afraid of insects… May I pick one?\nB: Don’t, let it grow on its roots, it will bear fruit later.\nA: What’s that by the pond?\nB: That’s bamboo. It grows fast, in a month it’ll be taller than you.\nA: Did you make this chair too?\nB: Yes, from wood and a few bamboo stems. Sit down and rest a while!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "garden-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "蝴蝶 — бабочка; 蜜蜂 — пчела; 池塘 — пруд; 果实 — плод.",
+                "kk": "蝴蝶 — көбелек; 蜜蜂 — ара; 池塘 — тоған; 果实 — жеміс.",
+                "en": "蝴蝶 — butterfly; 蜜蜂 — bee; 池塘 — pond; 果实 — fruit (of a plant)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "蝴蝶",
+                    "kk": "蝴蝶",
+                    "en": "蝴蝶"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "蜜蜂",
+                    "kk": "蜜蜂",
+                    "en": "蜜蜂"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "池塘",
+                    "kk": "池塘",
+                    "en": "池塘"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "果实",
+                    "kk": "果实",
+                    "en": "果实"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "пчела",
+                    "kk": "ара",
+                    "en": "bee"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "пруд",
+                    "kk": "тоған",
+                    "en": "pond"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "плод",
+                    "kk": "жеміс",
+                    "en": "fruit (of a plant)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бабочка",
+                    "kk": "көбелек",
+                    "en": "butterfly"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "garden-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «поливать цветы»?",
+                "kk": "«Гүлге су құю» қалай айтылады?",
+                "en": "How do you say “to water flowers”?"
+              },
+              "explanation": {
+                "ru": "给 + растение + 浇水.",
+                "kk": "给 + өсімдік + 浇水.",
+                "en": "给 + plant + 浇水."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "浇花给水",
+                    "kk": "浇花给水",
+                    "en": "浇花给水"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "花浇给水",
+                    "kk": "花浇给水",
+                    "en": "花浇给水"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "给花浇水",
+                    "kk": "给花浇水",
+                    "en": "给花浇水"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "garden-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «У пруда растёт бамбук».",
+                "kk": "«Тоғанның жанында бамбук өсіп тұр» сөйлемін құрастырыңыз.",
+                "en": "Build “Bamboo grows by the pond”."
+              },
+              "explanation": {
+                "ru": "Место + глагол + 着 + что.",
+                "kk": "Орын + етістік + 着 + не.",
+                "en": "Place + verb + 着 + thing."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "竹子",
+                    "kk": "竹子",
+                    "en": "竹子"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "着",
+                    "kk": "着",
+                    "en": "着"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "生长",
+                    "kk": "生长",
+                    "en": "生长"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "池塘旁边",
+                    "kk": "池塘旁边",
+                    "en": "池塘旁边"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "garden-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Она купила цветок»: 她买了一___花。",
+                "kk": "«Ол бір гүл сатып алды»: 她买了一___花。",
+                "en": "“She bought one flower”: 她买了一___花。"
+              },
+              "explanation": {
+                "ru": "Цветок — 朵.",
+                "kk": "Гүл — 朵.",
+                "en": "A flower takes 朵."
+              },
+              "kind": "gap",
+              "accepted": [
+                "朵"
+              ]
+            },
+            {
+              "id": "garden-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «бамбук».",
+                "kk": "Иероглифпен жазыңыз: «бамбук».",
+                "en": "Write in Chinese characters: “bamboo”."
+              },
+              "explanation": {
+                "ru": "竹子 (zhúzi) — бамбук.",
+                "kk": "竹子 (zhúzi) — бамбук.",
+                "en": "竹子 (zhúzi) — bamboo."
+              },
+              "kind": "input",
+              "accepted": [
+                "竹子"
+              ]
+            },
+            {
+              "id": "garden-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 花园里的花只能看，不能摘。 Что нельзя?",
+                "kk": "A: 花园里的花只能看，不能摘。 Не істеуге болмайды?",
+                "en": "A: 花园里的花只能看，不能摘。 What is not allowed?"
+              },
+              "explanation": {
+                "ru": "不能摘 — нельзя рвать.",
+                "kk": "不能摘 — үзуге болмайды.",
+                "en": "不能摘: no picking."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Срывать цветы",
+                    "kk": "Гүл үзу",
+                    "en": "Picking flowers"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Смотреть на цветы",
+                    "kk": "Гүлге қарау",
+                    "en": "Looking at flowers"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Гулять в саду",
+                    "kk": "Бақта серуендеу",
+                    "en": "Walking in the garden"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-disaster",
+      "draft": {
+        "title": {
+          "ru": "Стихийные бедствия",
+          "kk": "Табиғи апаттар",
+          "en": "Natural disasters"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понять, что делать при землетрясении и пожаре.",
+                "kk": "Мақсат: жер сілкінісі мен өртте не істеу керегін түсіну.",
+                "en": "Goal: know what to do in an earthquake or a fire."
+              },
+              "hanzi": "着火了，快打119！",
+              "pinyin": "Zháohuǒ le, kuài dǎ yāo yāo jiǔ!",
+              "translation": {
+                "ru": "Пожар, скорее звоните 119!",
+                "kk": "Өрт шықты, тез 119-ға қоңырау шалыңдар!",
+                "en": "Fire! Quick, call 119!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "地震",
+                  "pinyin": "dìzhèn",
+                  "translation": {
+                    "ru": "землетрясение",
+                    "kk": "жер сілкінісі",
+                    "en": "earthquake"
+                  }
+                },
+                {
+                  "hanzi": "灾害",
+                  "pinyin": "zāihài",
+                  "translation": {
+                    "ru": "бедствие",
+                    "kk": "апат",
+                    "en": "disaster"
+                  }
+                },
+                {
+                  "hanzi": "着火",
+                  "pinyin": "zháohuǒ",
+                  "translation": {
+                    "ru": "загореться",
+                    "kk": "өрт шығу",
+                    "en": "to catch fire"
+                  }
+                },
+                {
+                  "hanzi": "危害",
+                  "pinyin": "wēihài",
+                  "translation": {
+                    "ru": "вред; вредить",
+                    "kk": "зиян; зиян келтіру",
+                    "en": "harm; to harm"
+                  }
+                },
+                {
+                  "hanzi": "逃",
+                  "pinyin": "táo",
+                  "translation": {
+                    "ru": "убегать, спасаться",
+                    "kk": "қашу",
+                    "en": "to flee"
+                  }
+                },
+                {
+                  "hanzi": "抢",
+                  "pinyin": "qiǎng",
+                  "translation": {
+                    "ru": "хватать, отнимать",
+                    "kk": "тартып алу, таласу",
+                    "en": "to grab, to rob"
+                  }
+                },
+                {
+                  "hanzi": "破坏",
+                  "pinyin": "pòhuài",
+                  "translation": {
+                    "ru": "разрушать",
+                    "kk": "қирату, бұзу",
+                    "en": "to destroy, to damage"
+                  }
+                },
+                {
+                  "hanzi": "损失",
+                  "pinyin": "sǔnshī",
+                  "translation": {
+                    "ru": "потеря, убыток; потерять",
+                    "kk": "шығын; шығынға ұшырау",
+                    "en": "loss; to lose"
+                  }
+                },
+                {
+                  "hanzi": "避免",
+                  "pinyin": "bìmiǎn",
+                  "translation": {
+                    "ru": "избежать",
+                    "kk": "болдырмау",
+                    "en": "to avoid"
+                  }
+                },
+                {
+                  "hanzi": "石头",
+                  "pinyin": "shítou",
+                  "translation": {
+                    "ru": "камень",
+                    "kk": "тас",
+                    "en": "stone"
+                  }
+                },
+                {
+                  "hanzi": "滑",
+                  "pinyin": "huá",
+                  "translation": {
+                    "ru": "скользкий; скользить",
+                    "kk": "тайғақ; тайғанау",
+                    "en": "slippery; to slide"
+                  }
+                },
+                {
+                  "hanzi": "紧急",
+                  "pinyin": "jǐnjí",
+                  "translation": {
+                    "ru": "срочный, экстренный",
+                    "kk": "шұғыл, төтенше",
+                    "en": "urgent, emergency"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "避免 + глагол и 受到损失",
+                "kk": "避免 + етістік және 受到损失",
+                "en": "避免 + verb and 受到损失"
+              },
+              "text": {
+                "ru": "避免 + нежелательное: 避免受伤 — чтобы не пострадать. 受到 + 损失/破坏/影响 — «понести, подвергнуться». 紧急情况 — чрезвычайная ситуация. 逃出来 — выбежать наружу, 逃走 — сбежать. 危害 — вред здоровью и обществу, 破坏 — разрушение предметов и природы.",
+                "kk": "避免 + жағымсыз нәрсе: 避免受伤 — жарақат алмау үшін. 受到 + 损失/破坏/影响 — «ұшырау». 紧急情况 — төтенше жағдай. 逃出来 — сыртқа қашып шығу, 逃走 — қашып кету. 危害 — денсаулық пен қоғамға зиян, 破坏 — зат пен табиғатты қирату.",
+                "en": "避免 + something unwanted: 避免受伤, to avoid injury. 受到 + 损失/破坏/影响 is “to suffer”. 紧急情况 is an emergency. 逃出来 is to escape outside, 逃走 to run away. 危害 is harm to health and society, 破坏 damage to things and nature."
+              },
+              "hanzi": "地震时别坐电梯，避免危险。",
+              "pinyin": "Dìzhèn shí bié zuò diàntī, bìmiǎn wēixiǎn.",
+              "translation": {
+                "ru": "Во время землетрясения не пользуйся лифтом, чтобы избежать опасности.",
+                "kk": "Жер сілкінгенде қауіптен сақтану үшін лифтіге мінбе.",
+                "en": "In an earthquake don’t use the lift, to avoid danger."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：昨天的地震你有感觉吗？\nB：有！当时我在五楼，赶紧从楼梯逃了出来，差点儿滑倒。\nA：新闻说很多房子受到了破坏，损失很大。\nB：山上的石头也掉下来了，还有一家饭馆着火了。\nA：这样的灾害很难避免，可是可以减少危害。\nB：对，紧急情况下别抢着跑，也别回去拿东西。\nA：我们学校明天要练习怎么逃出来。\nB：好主意，每个人都应该学。",
+              "pinyin": "A: Zuótiān de dìzhèn nǐ yǒu gǎnjué ma?\nB: Yǒu! Dāngshí wǒ zài wǔ lóu, gǎnjǐn cóng lóutī táo le chūlai, chàdiǎnr huádǎo.\nA: Xīnwén shuō hěn duō fángzi shòudào le pòhuài, sǔnshī hěn dà.\nB: Shān shang de shítou yě diào xiàlai le, hái yǒu yì jiā fànguǎn zháohuǒ le.\nA: Zhèyàng de zāihài hěn nán bìmiǎn, kěshì kěyǐ jiǎnshǎo wēihài.\nB: Duì, jǐnjí qíngkuàng xià bié qiǎngzhe pǎo, yě bié huíqu ná dōngxi.\nA: Wǒmen xuéxiào míngtiān yào liànxí zěnme táo chūlai.\nB: Hǎo zhǔyi, měi ge rén dōu yīnggāi xué.",
+              "translation": {
+                "ru": "A: Ты вчера почувствовал землетрясение?\nB: Да! Я был на пятом этаже и сразу побежал вниз по лестнице, чуть не поскользнулся.\nA: В новостях говорят, что разрушено много домов, ущерб большой.\nB: С горы скатились камни, и ещё загорелся ресторан.\nA: Такие бедствия трудно предотвратить, но вред можно уменьшить.\nB: Да. В чрезвычайной ситуации не надо бежать наперегонки и возвращаться за вещами.\nA: У нас в школе завтра учения по эвакуации.\nB: Хорошая мысль, этому должен учиться каждый.",
+                "kk": "A: Кешегі жер сілкінісін сездің бе?\nB: Иә! Бесінші қабатта едім, баспалдақпен тез қашып шықтым, тайып құлай жаздадым.\nA: Жаңалықта көп үй қирады, шығын үлкен дейді.\nB: Таудан тастар да құлады, тағы бір асхана өртенді.\nA: Мұндай апатты болдырмау қиын, бірақ зиянын азайтуға болады.\nB: Дұрыс, төтенше жағдайда таласып жүгірме, зат алуға қайтпа.\nA: Мектебімізде ертең қашып шығу жаттығуы болады.\nB: Жақсы ой, оны әркім үйренуі керек.",
+                "en": "A: Did you feel yesterday’s earthquake?\nB: Yes! I was on the fifth floor and ran straight down the stairs, I nearly slipped.\nA: The news says many houses were damaged, the losses are great.\nB: Stones fell from the mountain too, and a restaurant caught fire.\nA: Disasters like this are hard to avoid, but the harm can be reduced.\nB: Right. In an emergency don’t push to get out first, and don’t go back for your things.\nA: Our school is practising how to escape tomorrow.\nB: Good idea, everyone should learn it."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "disaster-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "灾害 — бедствие; 损失 — потеря, убыток; потерять; 石头 — камень; 破坏 — разрушать.",
+                "kk": "灾害 — апат; 损失 — шығын; шығынға ұшырау; 石头 — тас; 破坏 — қирату, бұзу.",
+                "en": "灾害 — disaster; 损失 — loss; to lose; 石头 — stone; 破坏 — to destroy, to damage."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "灾害",
+                    "kk": "灾害",
+                    "en": "灾害"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "损失",
+                    "kk": "损失",
+                    "en": "损失"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "石头",
+                    "kk": "石头",
+                    "en": "石头"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "破坏",
+                    "kk": "破坏",
+                    "en": "破坏"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "потеря, убыток; потерять",
+                    "kk": "шығын; шығынға ұшырау",
+                    "en": "loss; to lose"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "камень",
+                    "kk": "тас",
+                    "en": "stone"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "разрушать",
+                    "kk": "қирату, бұзу",
+                    "en": "to destroy, to damage"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бедствие",
+                    "kk": "апат",
+                    "en": "disaster"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "disaster-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «чтобы избежать травмы»?",
+                "kk": "«Жарақат алмас үшін» қалай айтылады?",
+                "en": "How do you say “to avoid injury”?"
+              },
+              "explanation": {
+                "ru": "避免 + нежелательное, без отрицания.",
+                "kk": "避免 + жағымсыз нәрсе, болымсыздықсыз.",
+                "en": "避免 + the unwanted thing, no negative."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "避免受伤",
+                    "kk": "避免受伤",
+                    "en": "避免受伤"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "受伤避免",
+                    "kk": "受伤避免",
+                    "en": "受伤避免"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "避免别受伤",
+                    "kk": "避免别受伤",
+                    "en": "避免别受伤"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "disaster-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дома сильно разрушены».",
+                "kk": "«Үйлер қатты қирады» сөйлемін құрастырыңыз.",
+                "en": "Build “The houses suffered serious damage”."
+              },
+              "explanation": {
+                "ru": "受到 + 了 + определение + 破坏.",
+                "kk": "受到 + 了 + анықтауыш + 破坏.",
+                "en": "受到 + 了 + modifier + 破坏."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "破坏",
+                    "kk": "破坏",
+                    "en": "破坏"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "严重的",
+                    "kk": "严重的",
+                    "en": "严重的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "受到了",
+                    "kk": "受到了",
+                    "en": "受到了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "房子",
+                    "kk": "房子",
+                    "en": "房子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "disaster-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Осторожно, пол скользкий»: 小心，地上很___。",
+                "kk": "«Абайла, еден тайғақ»: 小心，地上很___。",
+                "en": "“Careful, the floor is slippery”: 小心，地上很___。"
+              },
+              "explanation": {
+                "ru": "滑 — скользкий.",
+                "kk": "滑 — тайғақ.",
+                "en": "滑: slippery."
+              },
+              "kind": "gap",
+              "accepted": [
+                "滑"
+              ]
+            },
+            {
+              "id": "disaster-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «землетрясение».",
+                "kk": "Иероглифпен жазыңыз: «жер сілкінісі».",
+                "en": "Write in Chinese characters: “earthquake”."
+              },
+              "explanation": {
+                "ru": "地震 (dìzhèn) — землетрясение.",
+                "kk": "地震 (dìzhèn) — жер сілкінісі.",
+                "en": "地震 (dìzhèn) — earthquake."
+              },
+              "kind": "input",
+              "accepted": [
+                "地震"
+              ]
+            },
+            {
+              "id": "disaster-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 着火的时候，别坐电梯，走楼梯。 Как надо выходить при пожаре?",
+                "kk": "A: 着火的时候，别坐电梯，走楼梯。 Өртте қалай шығу керек?",
+                "en": "A: 着火的时候，别坐电梯，走楼梯。 How should you leave in a fire?"
+              },
+              "explanation": {
+                "ru": "走楼梯 — идти по лестнице.",
+                "kk": "走楼梯 — баспалдақпен жүру.",
+                "en": "走楼梯: take the stairs."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "На лифте",
+                    "kk": "Лифтімен",
+                    "en": "By lift"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "По лестнице",
+                    "kk": "Баспалдақпен",
+                    "en": "By the stairs"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Через окно",
+                    "kk": "Терезеден",
+                    "en": "Through the window"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-resources",
+      "draft": {
+        "title": {
+          "ru": "Природные ресурсы",
+          "kk": "Табиғи ресурстар",
+          "en": "Natural resources"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о богатствах земли и их использовании.",
+                "kk": "Мақсат: жер байлығы мен оны пайдалану туралы айту.",
+                "en": "Goal: talk about the earth’s riches and their use."
+              },
+              "hanzi": "我们应该节约能源。",
+              "pinyin": "Wǒmen yīnggāi jiéyuē néngyuán.",
+              "translation": {
+                "ru": "Мы должны экономить энергию.",
+                "kk": "Біз энергияны үнемдеуіміз керек.",
+                "en": "We should save energy."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "资源",
+                  "pinyin": "zīyuán",
+                  "translation": {
+                    "ru": "ресурсы",
+                    "kk": "ресурс",
+                    "en": "resources"
+                  }
+                },
+                {
+                  "hanzi": "能源",
+                  "pinyin": "néngyuán",
+                  "translation": {
+                    "ru": "энергия, энергоресурсы",
+                    "kk": "энергия көздері",
+                    "en": "energy sources"
+                  }
+                },
+                {
+                  "hanzi": "煤炭",
+                  "pinyin": "méitàn",
+                  "translation": {
+                    "ru": "каменный уголь",
+                    "kk": "тас көмір",
+                    "en": "coal"
+                  }
+                },
+                {
+                  "hanzi": "燃烧",
+                  "pinyin": "ránshāo",
+                  "translation": {
+                    "ru": "гореть",
+                    "kk": "жану",
+                    "en": "to burn"
+                  }
+                },
+                {
+                  "hanzi": "黄金",
+                  "pinyin": "huángjīn",
+                  "translation": {
+                    "ru": "золото",
+                    "kk": "алтын",
+                    "en": "gold"
+                  }
+                },
+                {
+                  "hanzi": "金属",
+                  "pinyin": "jīnshǔ",
+                  "translation": {
+                    "ru": "металл",
+                    "kk": "металл",
+                    "en": "metal"
+                  }
+                },
+                {
+                  "hanzi": "银",
+                  "pinyin": "yín",
+                  "translation": {
+                    "ru": "серебро",
+                    "kk": "күміс",
+                    "en": "silver"
+                  }
+                },
+                {
+                  "hanzi": "钢铁",
+                  "pinyin": "gāngtiě",
+                  "translation": {
+                    "ru": "сталь и чугун",
+                    "kk": "болат пен шойын",
+                    "en": "iron and steel"
+                  }
+                },
+                {
+                  "hanzi": "灰",
+                  "pinyin": "huī",
+                  "translation": {
+                    "ru": "пепел, пыль; серый",
+                    "kk": "күл, шаң; сұр",
+                    "en": "ash, dust; grey"
+                  }
+                },
+                {
+                  "hanzi": "土地",
+                  "pinyin": "tǔdì",
+                  "translation": {
+                    "ru": "земля (участок, почва)",
+                    "kk": "жер (алқап, топырақ)",
+                    "en": "land"
+                  }
+                },
+                {
+                  "hanzi": "开发",
+                  "pinyin": "kāifā",
+                  "translation": {
+                    "ru": "осваивать, разрабатывать",
+                    "kk": "игеру, әзірлеу",
+                    "en": "to develop, to exploit"
+                  }
+                },
+                {
+                  "hanzi": "利用",
+                  "pinyin": "lìyòng",
+                  "translation": {
+                    "ru": "использовать (с толком)",
+                    "kk": "пайдалану",
+                    "en": "to make use of"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "利用 и 使用; 用…来…",
+                "kk": "利用 және 使用; 用…来…",
+                "en": "利用 and 使用; 用…来…"
+              },
+              "text": {
+                "ru": "利用 — извлечь пользу из ресурса, времени, возможности: 利用阳光发电. 使用 — просто пользоваться вещью: 使用电脑. Средство и цель: 用 + чем + 来 + что делать: 用煤炭来发电. 开发 — и недра, и новые товары.",
+                "kk": "利用 — ресурстан, уақыттан, мүмкіндіктен пайда алу: 利用阳光发电. 使用 — затты жай қолдану: 使用电脑. Құрал мен мақсат: 用 + немен + 来 + не істеу: 用煤炭来发电. 开发 — жер байлығын да, жаңа өнімді де.",
+                "en": "利用 is to get benefit from a resource, time or chance: 利用阳光发电. 使用 is simply to use a thing: 使用电脑. Means and purpose: 用 + means + 来 + action: 用煤炭来发电. 开发 is for both natural wealth and new products."
+              },
+              "hanzi": "很多地方利用阳光来发电。",
+              "pinyin": "Hěn duō dìfang lìyòng yángguāng lái fā diàn.",
+              "translation": {
+                "ru": "Во многих местах электричество получают от солнца.",
+                "kk": "Көп жерде электр қуатын күн сәулесінен алады.",
+                "en": "Many places use sunlight to generate electricity."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你们国家有什么资源？\nB：资源很丰富：煤炭、黄金、银，还有别的金属。\nA：钢铁也不少吧？\nB：对。土地也很大，不过还有很多地方没有开发。\nA：煤炭燃烧的时候会污染空气，到处是灰。\nB：是啊，所以现在开始利用阳光和风了，这是干净的能源。\nA：阳光用不完，煤炭总有一天会用完。\nB：所以我们要节约，不能浪费。",
+              "pinyin": "A: Nǐmen guójiā yǒu shénme zīyuán?\nB: Zīyuán hěn fēngfù: méitàn, huángjīn, yín, hái yǒu bié de jīnshǔ.\nA: Gāngtiě yě bù shǎo ba?\nB: Duì. Tǔdì yě hěn dà, búguò hái yǒu hěn duō dìfang méiyǒu kāifā.\nA: Méitàn ránshāo de shíhou huì wūrǎn kōngqì, dàochù shì huī.\nB: Shì a, suǒyǐ xiànzài kāishǐ lìyòng yángguāng hé fēng le, zhè shì gānjìng de néngyuán.\nA: Yángguāng yòng bu wán, méitàn zǒng yǒu yì tiān huì yòngwán.\nB: Suǒyǐ wǒmen yào jiéyuē, bù néng làngfèi.",
+              "translation": {
+                "ru": "A: Какие ресурсы есть в вашей стране?\nB: Ресурсы богатые: уголь, золото, серебро и другие металлы.\nA: Стали, наверное, тоже немало?\nB: Да. И земли много, но немало мест ещё не освоено.\nA: Когда уголь горит, он загрязняет воздух, кругом пепел.\nB: Верно, поэтому теперь начали использовать солнце и ветер, это чистая энергия.\nA: Солнечный свет не кончится, а уголь когда-нибудь закончится.\nB: Поэтому надо экономить, а не тратить впустую.",
+                "kk": "A: Еліңізде қандай ресурстар бар?\nB: Ресурс мол: көмір, алтын, күміс және басқа металдар.\nA: Болат та аз емес шығар?\nB: Иә. Жер де көп, бірақ игерілмеген жерлер әлі бар.\nA: Көмір жанғанда ауаны ластайды, айнала күл.\nB: Иә, сондықтан қазір күн мен желді пайдалана бастады, бұл таза энергия.\nA: Күн сәулесі таусылмайды, ал көмір бір күні бітеді.\nB: Сондықтан үнемдеу керек, ысырап етуге болмайды.",
+                "en": "A: What resources does your country have?\nB: Plenty: coal, gold, silver and other metals.\nA: And a good deal of steel, I suppose?\nB: Yes. There’s a lot of land too, though many places are still undeveloped.\nA: Burning coal pollutes the air, there’s ash everywhere.\nB: Yes, so now we’ve begun to use sun and wind, that’s clean energy.\nA: Sunlight never runs out, but one day the coal will.\nB: So we must save, not waste."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "resources-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "煤炭 — каменный уголь; 黄金 — золото; 银 — серебро; 土地 — земля (участок, почва).",
+                "kk": "煤炭 — тас көмір; 黄金 — алтын; 银 — күміс; 土地 — жер (алқап, топырақ).",
+                "en": "煤炭 — coal; 黄金 — gold; 银 — silver; 土地 — land."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "煤炭",
+                    "kk": "煤炭",
+                    "en": "煤炭"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "黄金",
+                    "kk": "黄金",
+                    "en": "黄金"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "银",
+                    "kk": "银",
+                    "en": "银"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "土地",
+                    "kk": "土地",
+                    "en": "土地"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "золото",
+                    "kk": "алтын",
+                    "en": "gold"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "серебро",
+                    "kk": "күміс",
+                    "en": "silver"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "земля (участок, почва)",
+                    "kk": "жер (алқап, топырақ)",
+                    "en": "land"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "каменный уголь",
+                    "kk": "тас көмір",
+                    "en": "coal"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "resources-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое слово подходит: «___阳光发电»?",
+                "kk": "Қай сөз келеді: «___阳光发电»?",
+                "en": "Which word fits: “___阳光发电”?"
+              },
+              "explanation": {
+                "ru": "利用 — извлекать пользу из ресурса.",
+                "kk": "利用 — ресурстан пайда алу.",
+                "en": "利用: to make use of a resource."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "燃烧",
+                    "kk": "燃烧",
+                    "en": "燃烧"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "破坏",
+                    "kk": "破坏",
+                    "en": "破坏"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "利用",
+                    "kk": "利用",
+                    "en": "利用"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "resources-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы не можем тратить ресурсы впустую».",
+                "kk": "«Біз ресурстарды ысырап ете алмаймыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We can’t waste resources”."
+              },
+              "explanation": {
+                "ru": "不能 + глагол + что.",
+                "kk": "不能 + етістік + не.",
+                "en": "不能 + verb + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "资源",
+                    "kk": "资源",
+                    "en": "资源"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "浪费",
+                    "kk": "浪费",
+                    "en": "浪费"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "不能",
+                    "kk": "不能",
+                    "en": "不能"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "resources-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Ложка сделана из металла»: 勺子是用___做的。",
+                "kk": "«Қасық металдан жасалған»: 勺子是用___做的。",
+                "en": "“The spoon is made of metal”: 勺子是用___做的。"
+              },
+              "explanation": {
+                "ru": "用 + материал + 做的.",
+                "kk": "用 + материал + 做的.",
+                "en": "用 + material + 做的."
+              },
+              "kind": "gap",
+              "accepted": [
+                "金属"
+              ]
+            },
+            {
+              "id": "resources-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «энергия, энергоресурсы».",
+                "kk": "Иероглифпен жазыңыз: «энергия көздері».",
+                "en": "Write in Chinese characters: “energy sources”."
+              },
+              "explanation": {
+                "ru": "能源 (néngyuán) — энергия, энергоресурсы.",
+                "kk": "能源 (néngyuán) — энергия көздері.",
+                "en": "能源 (néngyuán) — energy sources."
+              },
+              "kind": "input",
+              "accepted": [
+                "能源"
+              ]
+            },
+            {
+              "id": "resources-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个地区土地多，还没开发。 Что известно о районе?",
+                "kk": "A: 这个地区土地多，还没开发。 Аймақ туралы не белгілі?",
+                "en": "A: 这个地区土地多，还没开发。 What do we learn about the region?"
+              },
+              "explanation": {
+                "ru": "还没开发 — ещё не освоено.",
+                "kk": "还没开发 — әлі игерілмеген.",
+                "en": "还没开发: not yet developed."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Земли много, она не освоена",
+                    "kk": "Жер көп, игерілмеген",
+                    "en": "It has much undeveloped land"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Там добывают золото",
+                    "kk": "Онда алтын өндіріледі",
+                    "en": "Gold is mined there"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Земли мало",
+                    "kk": "Жер аз",
+                    "en": "It has little land"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module7-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 7",
+          "kk": "Қорытынды тест: HSK 5, 7-модуль",
+          "en": "Final quiz: HSK 5, module 7"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 31–35 раздела HSK 5: погода, животные, сад, бедствия и ресурсы. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 31–35 сабақтары бойынша 10 тапсырма бар: ауа райы, жануарлар, бақ, апаттар және ресурстар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 31–35 of the HSK 5 section: weather, animals, the garden, disasters and resources. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "weather-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что сказать о комнате, где не сохнет бельё?",
+                "kk": "Кір кеппейтін бөлме туралы не дейді?",
+                "en": "What do you say of a room where laundry won’t dry?"
+              },
+              "explanation": {
+                "ru": "潮湿 — неприятная сырость; 湿润 — о климате и коже.",
+                "kk": "潮湿 — жағымсыз дымқыл; 湿润 — климат пен тері туралы.",
+                "en": "潮湿 is unpleasant damp; 湿润 is for climate and skin."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "房间很潮湿。",
+                    "kk": "房间很潮湿。",
+                    "en": "房间很潮湿。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "房间很干燥。",
+                    "kk": "房间很干燥。",
+                    "en": "房间很干燥。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "房间很湿润。",
+                    "kk": "房间很湿润。",
+                    "en": "房间很湿润。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "weather-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В небе появилась красивая радуга».",
+                "kk": "«Аспанда әдемі кемпірқосақ пайда болды» сөйлемін құрастырыңыз.",
+                "en": "Build “A beautiful rainbow appeared in the sky”."
+              },
+              "explanation": {
+                "ru": "Место + 出现了 + явление.",
+                "kk": "Орын + 出现了 + құбылыс.",
+                "en": "Place + 出现了 + phenomenon."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "彩虹",
+                    "kk": "彩虹",
+                    "en": "彩虹"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "美丽的",
+                    "kk": "美丽的",
+                    "en": "美丽的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "出现了",
+                    "kk": "出现了",
+                    "en": "出现了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "天空",
+                    "kk": "天空",
+                    "en": "天空"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "animals-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«На дереве обезьяна»: 树上有一___猴子。",
+                "kk": "«Ағашта бір маймыл бар»: 树上有一___猴子。",
+                "en": "“There’s a monkey in the tree”: 树上有一___猴子。"
+              },
+              "explanation": {
+                "ru": "Обезьяна — 只.",
+                "kk": "Маймыл — 只.",
+                "en": "Monkeys take 只."
+              },
+              "kind": "gap",
+              "accepted": [
+                "只",
+                "个"
+              ]
+            },
+            {
+              "id": "animals-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我家的宠物会飞，还会说话。 Кто это может быть?",
+                "kk": "A: 我家的宠物会飞，还会说话。 Бұл кім болуы мүмкін?",
+                "en": "A: 我家的宠物会飞，还会说话。 What could it be?"
+              },
+              "explanation": {
+                "ru": "会飞 — умеет летать.",
+                "kk": "会飞 — ұша алады.",
+                "en": "会飞: it can fly."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Кролик",
+                    "kk": "Қоян",
+                    "en": "A rabbit"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Змея",
+                    "kk": "Жылан",
+                    "en": "A snake"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Птица",
+                    "kk": "Құс",
+                    "en": "A bird"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "garden-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "蝴蝶 — бабочка; 蜜蜂 — пчела; 池塘 — пруд; 果实 — плод.",
+                "kk": "蝴蝶 — көбелек; 蜜蜂 — ара; 池塘 — тоған; 果实 — жеміс.",
+                "en": "蝴蝶 — butterfly; 蜜蜂 — bee; 池塘 — pond; 果实 — fruit (of a plant)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "蝴蝶",
+                    "kk": "蝴蝶",
+                    "en": "蝴蝶"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "蜜蜂",
+                    "kk": "蜜蜂",
+                    "en": "蜜蜂"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "池塘",
+                    "kk": "池塘",
+                    "en": "池塘"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "果实",
+                    "kk": "果实",
+                    "en": "果实"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "пчела",
+                    "kk": "ара",
+                    "en": "bee"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "пруд",
+                    "kk": "тоған",
+                    "en": "pond"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "плод",
+                    "kk": "жеміс",
+                    "en": "fruit (of a plant)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бабочка",
+                    "kk": "көбелек",
+                    "en": "butterfly"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "garden-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «поливать цветы»?",
+                "kk": "«Гүлге су құю» қалай айтылады?",
+                "en": "How do you say “to water flowers”?"
+              },
+              "explanation": {
+                "ru": "给 + растение + 浇水.",
+                "kk": "给 + өсімдік + 浇水.",
+                "en": "给 + plant + 浇水."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "浇花给水",
+                    "kk": "浇花给水",
+                    "en": "浇花给水"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "花浇给水",
+                    "kk": "花浇给水",
+                    "en": "花浇给水"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "给花浇水",
+                    "kk": "给花浇水",
+                    "en": "给花浇水"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "disaster-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дома сильно разрушены».",
+                "kk": "«Үйлер қатты қирады» сөйлемін құрастырыңыз.",
+                "en": "Build “The houses suffered serious damage”."
+              },
+              "explanation": {
+                "ru": "受到 + 了 + определение + 破坏.",
+                "kk": "受到 + 了 + анықтауыш + 破坏.",
+                "en": "受到 + 了 + modifier + 破坏."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "破坏",
+                    "kk": "破坏",
+                    "en": "破坏"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "严重的",
+                    "kk": "严重的",
+                    "en": "严重的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "受到了",
+                    "kk": "受到了",
+                    "en": "受到了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "房子",
+                    "kk": "房子",
+                    "en": "房子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "disaster-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Осторожно, пол скользкий»: 小心，地上很___。",
+                "kk": "«Абайла, еден тайғақ»: 小心，地上很___。",
+                "en": "“Careful, the floor is slippery”: 小心，地上很___。"
+              },
+              "explanation": {
+                "ru": "滑 — скользкий.",
+                "kk": "滑 — тайғақ.",
+                "en": "滑: slippery."
+              },
+              "kind": "gap",
+              "accepted": [
+                "滑"
+              ]
+            },
+            {
+              "id": "resources-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个地区土地多，还没开发。 Что известно о районе?",
+                "kk": "A: 这个地区土地多，还没开发。 Аймақ туралы не белгілі?",
+                "en": "A: 这个地区土地多，还没开发。 What do we learn about the region?"
+              },
+              "explanation": {
+                "ru": "还没开发 — ещё не освоено.",
+                "kk": "还没开发 — әлі игерілмеген.",
+                "en": "还没开发: not yet developed."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Земли много, она не освоена",
+                    "kk": "Жер көп, игерілмеген",
+                    "en": "It has much undeveloped land"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Там добывают золото",
+                    "kk": "Онда алтын өндіріледі",
+                    "en": "Gold is mined there"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Земли мало",
+                    "kk": "Жер аз",
+                    "en": "It has little land"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "resources-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «энергия, энергоресурсы».",
+                "kk": "Иероглифпен жазыңыз: «энергия көздері».",
+                "en": "Write in Chinese characters: “energy sources”."
+              },
+              "explanation": {
+                "ru": "能源 (néngyuán) — энергия, энергоресурсы.",
+                "kk": "能源 (néngyuán) — энергия көздері.",
+                "en": "能源 (néngyuán) — energy sources."
+              },
+              "kind": "input",
+              "accepted": [
+                "能源"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
