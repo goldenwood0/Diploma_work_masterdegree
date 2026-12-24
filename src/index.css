@@ -158,3 +158,6 @@ html {
 .study-answer:focus-visible {
   outline: none;
 }
+
+/* The rating bar must not cover a playing video. */
+.study-answer:has(.native-videos) .study-ratings { position: static; }

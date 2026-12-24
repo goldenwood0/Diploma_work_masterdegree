@@ -20,8 +20,9 @@ const shared = {
   '../i18n/LanguageProvider': { useLanguage: () => ({ t: x => x, explanationLanguage: 'ru', language: 'ru' }) },
   '../api/client': { ApiError: Error },
   '../app/studySession': load('src/app/studySession.ts', {}),
-  '../app/speech': { languageTag: x => x, speak() {}, useVoice: () => false },
+  '../app/speech': { languageTag: x => x, play() {}, stopSound() {}, useVoice: () => false },
   '../content/memory': { useMemory: () => ({}) },
+  '../content/voices': { useRecordings: () => () => undefined },
   '../components/CharacterPractice': { __esModule: true, default: ({ text }) => React.createElement('div', { 'data-writing': text }, text) },
   '../components/HskBadge': empty,
   '../components/Cognate': empty,
@@ -31,10 +32,10 @@ const shared = {
 };
 const ratings = load('src/components/study/ratings.ts', {});
 const inner = Object.fromEntries(Object.entries(shared).map(([key, value]) => [`../${key}`, value]));
-const study = { ...inner, '../CharacterPractice': shared['../components/CharacterPractice'], '../HskBadge': empty, '../Cognate': empty, './ListenButton': empty, './MemoryHint': empty, './WordPicture': empty, './MatchGame': empty, './ratings': ratings };
+const study = { ...inner, '../CharacterPractice': shared['../components/CharacterPractice'], '../HskBadge': empty, '../Cognate': empty, './ListenButton': empty, './MemoryHint': empty, './NativeVideos': empty, './WordPicture': empty, './MatchGame': empty, './ratings': ratings };
 const StudyCard = load('src/components/study/StudyCard.tsx', study);
 const StudySession = load('src/components/study/StudySession.tsx', { ...study, './StudyCard': StudyCard });
-const Reviews = load('src/pages/Reviews.tsx', { ...shared, '../components/study/StudySession': StudySession, '../components/study/WordPicture': empty, '../components/study/PictureCredits': empty, '../components/study/ratings': ratings }).default;
+const Reviews = load('src/pages/Reviews.tsx', { ...shared, '../components/study/StudySession': StudySession, '../components/study/WordPicture': empty, '../components/study/PictureCredits': empty, '../components/study/VoiceCredits': empty, '../components/study/ratings': ratings }).default;
 const button = text => [...document.querySelectorAll('button')].find(b => b.textContent.startsWith(text));
 const click = text => React.act(async () => button(text).click());
 (async () => {

@@ -9,7 +9,9 @@ import { canCheck, type SpeechLang } from "../app/pronunciation"
 import { CourseProvider, courses } from "../app/course"
 import Cognate from "../components/Cognate"
 import WordPicture from "../components/study/WordPicture"
+import ListenButton from "../components/study/ListenButton"
 import { useMemory } from "../content/memory"
+import { useRecordings } from "../content/voices"
 import LessonAudio from "../components/LessonAudio"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
@@ -33,6 +35,7 @@ export default function Lesson({
   const { t, language, explanationLanguage } = useLanguage()
   const [lesson, setLesson] = useState<LessonData | null>(null)
   const memories = useMemory(lesson?.language ?? "zh")
+  const recordingOf = useRecordings(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
   const [error, setError] = useState("")
   const [saving, setSaving] = useState(false)
@@ -215,6 +218,7 @@ export default function Lesson({
                     <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
                     <p>{word.translation[explanationLanguage]}</p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
+                    <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>
                     <Cognate word={word} />
                     <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
                   </div>

@@ -5,10 +5,13 @@ import { useCourse } from '../app/course';
 import Cognate from '../components/Cognate';
 import CharacterPractice from '../components/CharacterPractice';
 import PictureCredits from '../components/study/PictureCredits';
+import ListenButton from '../components/study/ListenButton';
+import VoiceCredits from '../components/study/VoiceCredits';
 import WordPicture from '../components/study/WordPicture';
 import { useMemory, type Memory } from '../content/memory';
+import { useRecordings } from '../content/voices';
 import HskBadge, { hskLevel } from '../components/HskBadge';
-function Entry({ word, memory, onChange }: { word: VocabularyWord; memory?: Memory; onChange: (word: VocabularyWord) => void }) {
+function Entry({ word, memory, recording, onChange }: { word: VocabularyWord; memory?: Memory; recording?: string; onChange: (word: VocabularyWord) => void }) {
   const { t, explanationLanguage } = useLanguage();
   const course = useCourse();
   const [open, setOpen] = useState(false);
@@ -23,7 +26,7 @@ function Entry({ word, memory, onChange }: { word: VocabularyWord; memory?: Memo
   }
   return <article className={`min-w-0 rounded-2xl border p-5 space-y-3 ${word.known ? 'border-primary bg-secondary' : 'border-border bg-card'}`}>
     <div className="flex flex-wrap items-center justify-between gap-2"><HskBadge word={word.content.hanzi} />{word.known && <span className="font-semibold text-primary">✓ {t('Уже знаю')}</span>}</div>
-    <div className="flex items-start gap-4"><div className="min-w-0 flex-1"><h2 lang={course.lang} className="text-3xl">{word.content.hanzi}</h2><p className="text-primary">{word.content.pinyin}</p><p>{word.content.translation[explanationLanguage]}</p></div><WordPicture memory={memory} size="small" credit={false} /></div><Cognate word={word.content} />
+    <div className="flex items-start gap-4"><div className="min-w-0 flex-1"><h2 lang={course.lang} className="text-3xl">{word.content.hanzi}</h2><p className="text-primary">{word.content.pinyin}</p><p className="mb-2">{word.content.translation[explanationLanguage]}</p><ListenButton text={word.content.hanzi} language={course.language} recording={recording} /></div><WordPicture memory={memory} size="small" credit={false} /></div><Cognate word={word.content} />
     <button aria-pressed={word.known} disabled={busy} onClick={() => void change()} className="min-h-11 rounded-xl border border-primary px-4 py-2 text-primary disabled:opacity-50">{t(word.known ? 'Вернуть в изучение' : 'Уже знаю')}</button>
     {!word.inReviews && <button disabled={busy} onClick={() => void change(false)} className="ml-2 min-h-11 rounded-xl bg-primary px-4 py-2 text-primary-foreground disabled:opacity-50">{t('Добавить в повторение')}</button>}
     {word.inReviews && !word.known && <p className="text-sm text-muted-foreground">{t('В личном повторении')}</p>}
@@ -43,6 +46,7 @@ export default function Dictionary() {
   const [knowledge, setKnowledge] = useState('all');
   const [limit, setLimit] = useState(30);
   const memories = useMemory(course.language);
+  const recordingOf = useRecordings(course.language);
   useEffect(() => {
     const controller = new AbortController(); setLoading(true); setError(false);
     loadVocabulary(controller.signal).then(value => { if (!controller.signal.aborted) setWords(value); }).catch(() => { if (!controller.signal.aborted) setError(true); }).finally(() => { if (!controller.signal.aborted) setLoading(false); });
@@ -59,6 +63,6 @@ export default function Dictionary() {
     <div className="grid gap-4 sm:grid-cols-3"><label>{t('Поиск слова')}<input type="search" value={search} onChange={e => setSearch(e.target.value)} placeholder={course.language === 'zh' ? '你 · nǐ · ni3' : '学生 · がくせい'} className="mt-2 block w-full rounded-xl border border-border bg-card p-3" /></label>
       {course.language === 'zh' && <label>{t('Уровень HSK')}<select value={level} onChange={e => setLevel(e.target.value)} className="mt-2 block w-full rounded-xl border border-border bg-card p-3"><option value="all">{t('Все уровни')}</option>{[1,2,3,4,5,6].map(n => <option key={n} value={n}>HSK {n} · 2015</option>)}<option value="unknown">{t('HSK не указан')}</option></select></label>}
       <label>{t('Знание слов')}<select value={knowledge} onChange={e => setKnowledge(e.target.value)} className="mt-2 block w-full rounded-xl border border-border bg-card p-3"><option value="all">{t('Все слова')}</option><option value="known">{t('Уже знаю')}</option><option value="learning">{t('Ещё изучаю')}</option></select></label></div>
-    {loading ? <p role="status">{t('Загрузка…')}</p> : error ? <div role="alert"><p>{t('Не удалось загрузить карточки.')}</p><button className="underline" onClick={() => setRetry(n => n + 1)}>{t('Повторить')}</button></div> : <><p role="status">{t('Слов найдено')}: {filtered.length} · {t('Уже знаю')}: {words.filter(word => word.known).length}/{words.length}</p>{!filtered.length && <p>{t('Слова не найдены.')}</p>}<div className="grid gap-4 sm:grid-cols-2">{filtered.slice(0, limit).map(word => <Entry key={word.key} word={word} memory={memories[word.content.hanzi]} onChange={updated => setWords(current => current.map(old => old.key === updated.key ? updated : old))} />)}</div>{filtered.length > limit && <button className="rounded-xl border border-border px-4 py-3" onClick={() => setLimit(n => n + 30)}>{t('Показать ещё')}</button>}<PictureCredits /></>}
+    {loading ? <p role="status">{t('Загрузка…')}</p> : error ? <div role="alert"><p>{t('Не удалось загрузить карточки.')}</p><button className="underline" onClick={() => setRetry(n => n + 1)}>{t('Повторить')}</button></div> : <><p role="status">{t('Слов найдено')}: {filtered.length} · {t('Уже знаю')}: {words.filter(word => word.known).length}/{words.length}</p>{!filtered.length && <p>{t('Слова не найдены.')}</p>}<div className="grid gap-4 sm:grid-cols-2">{filtered.slice(0, limit).map(word => <Entry key={word.key} word={word} memory={memories[word.content.hanzi]} recording={recordingOf(word.content)} onChange={updated => setWords(current => current.map(old => old.key === updated.key ? updated : old))} />)}</div>{filtered.length > limit && <button className="rounded-xl border border-border px-4 py-3" onClick={() => setLimit(n => n + 30)}>{t('Показать ещё')}</button>}<PictureCredits /><VoiceCredits /></>}
   </section>;
 }
