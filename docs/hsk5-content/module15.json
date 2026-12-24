@@ -1,0 +1,2858 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-dates",
+      "draft": {
+        "title": {
+          "ru": "Даты и сроки",
+          "kk": "Күндер мен мерзімдер",
+          "en": "Dates and periods"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: точно сказать, когда и как долго.",
+                "kk": "Мақсат: қашан және қанша уақыт екенін дәл айту.",
+                "en": "Goal: say precisely when and for how long."
+              },
+              "hanzi": "三年以来，他一直在学汉语。",
+              "pinyin": "Sān nián yǐlái, tā yìzhí zài xué Hànyǔ.",
+              "translation": {
+                "ru": "Вот уже три года он учит китайский.",
+                "kk": "Үш жылдан бері ол қытай тілін оқып жүр.",
+                "en": "He has been learning Chinese for three years."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "日期",
+                  "pinyin": "rìqī",
+                  "translation": {
+                    "ru": "дата",
+                    "kk": "күні, дата",
+                    "en": "date"
+                  }
+                },
+                {
+                  "hanzi": "日历",
+                  "pinyin": "rìlì",
+                  "translation": {
+                    "ru": "календарь",
+                    "kk": "күнтізбе",
+                    "en": "calendar"
+                  }
+                },
+                {
+                  "hanzi": "日子",
+                  "pinyin": "rìzi",
+                  "translation": {
+                    "ru": "день; жизнь",
+                    "kk": "күн; тіршілік",
+                    "en": "day; life"
+                  }
+                },
+                {
+                  "hanzi": "时期",
+                  "pinyin": "shíqī",
+                  "translation": {
+                    "ru": "период, эпоха",
+                    "kk": "кезең, дәуір",
+                    "en": "period"
+                  }
+                },
+                {
+                  "hanzi": "时刻",
+                  "pinyin": "shíkè",
+                  "translation": {
+                    "ru": "момент",
+                    "kk": "сәт",
+                    "en": "moment"
+                  }
+                },
+                {
+                  "hanzi": "中旬",
+                  "pinyin": "zhōngxún",
+                  "translation": {
+                    "ru": "середина месяца",
+                    "kk": "ай ортасы",
+                    "en": "middle ten days of a month"
+                  }
+                },
+                {
+                  "hanzi": "阶段",
+                  "pinyin": "jiēduàn",
+                  "translation": {
+                    "ru": "этап",
+                    "kk": "кезең, саты",
+                    "en": "stage"
+                  }
+                },
+                {
+                  "hanzi": "期间",
+                  "pinyin": "qījiān",
+                  "translation": {
+                    "ru": "в течение, во время",
+                    "kk": "кезінде",
+                    "en": "during, period"
+                  }
+                },
+                {
+                  "hanzi": "从前",
+                  "pinyin": "cóngqián",
+                  "translation": {
+                    "ru": "раньше, когда-то",
+                    "kk": "бұрын",
+                    "en": "formerly, once"
+                  }
+                },
+                {
+                  "hanzi": "以来",
+                  "pinyin": "yǐlái",
+                  "translation": {
+                    "ru": "с тех пор, с (какого-то времени)",
+                    "kk": "…дан бері",
+                    "en": "since"
+                  }
+                },
+                {
+                  "hanzi": "目前",
+                  "pinyin": "mùqián",
+                  "translation": {
+                    "ru": "в настоящее время",
+                    "kk": "қазіргі уақытта",
+                    "en": "at present"
+                  }
+                },
+                {
+                  "hanzi": "至今",
+                  "pinyin": "zhìjīn",
+                  "translation": {
+                    "ru": "до сих пор",
+                    "kk": "осы күнге дейін",
+                    "en": "until now"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "…以来, 至今, …期间",
+                "kk": "…以来, 至今, …期间",
+                "en": "…以来, 至今, …期间"
+              },
+              "text": {
+                "ru": "以来 — после точки отсчёта или срока: 上大学以来, 三年以来. 至今 — перед глаголом: 至今没结婚. 期间 — внутри отрезка: 春节期间, 放假期间. Месяц делят на 上旬, 中旬 и 下旬. 时期 — длинная эпоха, 阶段 — шаг процесса, 时刻 — один момент.",
+                "kk": "以来 — бастапқы сәттен не мерзімнен кейін: 上大学以来, 三年以来. 至今 — етістік алдында: 至今没结婚. 期间 — аралық ішінде: 春节期间, 放假期间. Ай 上旬, 中旬, 下旬 деп бөлінеді. 时期 — ұзақ дәуір, 阶段 — үдеріс сатысы, 时刻 — бір сәт.",
+                "en": "以来 follows a starting point or a length of time: 上大学以来, 三年以来. 至今 goes before the verb: 至今没结婚. 期间 is within a span: 春节期间, 放假期间. A month divides into 上旬, 中旬 and 下旬. 时期 is a long period, 阶段 a stage, 时刻 a single moment."
+              },
+              "hanzi": "春节期间，很多商店不开门。",
+              "pinyin": "Chūnjié qījiān, hěn duō shāngdiàn bù kāimén.",
+              "translation": {
+                "ru": "Во время праздника Весны многие магазины закрыты.",
+                "kk": "Көктем мерекесі кезінде көп дүкен жабық.",
+                "en": "Many shops are closed during Spring Festival."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：结婚的日期定了吗？\nB：定了，十月中旬。你看，日历上写着呢！\nA：太好了，这是最幸福的时刻！\nB：目前还在准备阶段，每天都很忙。\nA：你们认识多久了？\nB：大学时期就认识了，至今八年。\nA：从前你说一个人的日子最自由！\nB：认识她以来，我的想法完全变了。对了，结婚期间你帮我照相吧！",
+              "pinyin": "A: Jiéhūn de rìqī dìng le ma?\nB: Dìng le, shí yuè zhōngxún. Nǐ kàn, rìlì shang xiězhe ne!\nA: Tài hǎo le, zhè shì zuì xìngfú de shíkè!\nB: Mùqián hái zài zhǔnbèi jiēduàn, měi tiān dōu hěn máng.\nA: Nǐmen rènshi duō jiǔ le?\nB: Dàxué shíqī jiù rènshi le, zhìjīn bā nián.\nA: Cóngqián nǐ shuō yí ge rén de rìzi zuì zìyóu!\nB: Rènshi tā yǐlái, wǒ de xiǎngfǎ wánquán biàn le. Duì le, jiéhūn qījiān nǐ bāng wǒ zhàoxiàng ba!",
+              "translation": {
+                "ru": "A: Дату свадьбы назначили?\nB: Да, середина октября. Смотри, в календаре записано!\nA: Чудесно, это самый счастливый момент!\nB: Пока ещё этап подготовки, каждый день дел полно.\nA: Сколько вы знакомы?\nB: Ещё с университета, уже восемь лет.\nA: А раньше говорил, что одному жить свободнее всего!\nB: С тех пор как я её встретил, всё изменилось. Кстати, поснимаешь на свадьбе?",
+                "kk": "A: Той күні белгіленді ме?\nB: Иә, қазанның ортасы. Қара, күнтізбеде жазулы!\nA: Керемет, бұл — ең бақытты сәт!\nB: Қазір әлі дайындық кезеңі, күнде қарбалас.\nA: Танысқандарыңа қанша болды?\nB: Университет кезінен, осы күнге дейін сегіз жыл.\nA: Бұрын жалғыз өмір еркін дейтінсің!\nB: Оны танығалы ойым мүлде өзгерді. Айтпақшы, тойда суретке түсіріп бересің бе?",
+                "en": "A: Is the wedding date set?\nB: Yes, the middle of October. Look, it’s on the calendar!\nA: Wonderful, that’s the happiest moment!\nB: For now we’re still at the preparation stage, busy every day.\nA: How long have you known each other?\nB: Since university, eight years up to now.\nA: You used to say that life alone was the freest!\nB: Since I met her, my thinking has changed completely. By the way, will you take photos during the wedding?"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "dates-match",
+              "topic": "dates",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "日历 — календарь; 阶段 — этап; 目前 — в настоящее время; 从前 — раньше, когда-то.",
+                "kk": "日历 — күнтізбе; 阶段 — кезең, саты; 目前 — қазіргі уақытта; 从前 — бұрын.",
+                "en": "日历 — calendar; 阶段 — stage; 目前 — at present; 从前 — formerly, once."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "日历",
+                    "kk": "日历",
+                    "en": "日历"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "阶段",
+                    "kk": "阶段",
+                    "en": "阶段"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "目前",
+                    "kk": "目前",
+                    "en": "目前"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "从前",
+                    "kk": "从前",
+                    "en": "从前"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "этап",
+                    "kk": "кезең, саты",
+                    "en": "stage"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "в настоящее время",
+                    "kk": "қазіргі уақытта",
+                    "en": "at present"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "раньше, когда-то",
+                    "kk": "бұрын",
+                    "en": "formerly, once"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "календарь",
+                    "kk": "күнтізбе",
+                    "en": "calendar"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "dates-grammar",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «с начала учёбы в университете»?",
+                "kk": "«Университетке түскеннен бері» қалай?",
+                "en": "How do you say “since starting university”?"
+              },
+              "explanation": {
+                "ru": "Событие + 以来.",
+                "kk": "Оқиға + 以来.",
+                "en": "Event + 以来."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "以来上大学",
+                    "kk": "以来上大学",
+                    "en": "以来上大学"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "上大学期间",
+                    "kk": "上大学期间",
+                    "en": "上大学期间"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "上大学以来",
+                    "kk": "上大学以来",
+                    "en": "上大学以来"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "dates-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он до сих пор не ответил».",
+                "kk": "«Ол осы күнге дейін жауап берген жоқ» сөйлемін құрастырыңыз.",
+                "en": "Build “He still hasn’t replied to this day”."
+              },
+              "explanation": {
+                "ru": "至今 стоит перед глаголом.",
+                "kk": "至今 етістік алдында.",
+                "en": "至今 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "回答",
+                    "kk": "回答",
+                    "en": "回答"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "没有",
+                    "kk": "没有",
+                    "en": "没有"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "至今",
+                    "kk": "至今",
+                    "en": "至今"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "dates-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В середине мая»: 五月___。",
+                "kk": "«Мамырдың ортасында»: 五月___。",
+                "en": "“In mid-May”: 五月___。"
+              },
+              "explanation": {
+                "ru": "中旬 — с 11-го по 20-е число.",
+                "kk": "中旬 — 11-і мен 20-сы аралығы.",
+                "en": "中旬: the 11th to the 20th."
+              },
+              "kind": "gap",
+              "accepted": [
+                "中旬"
+              ]
+            },
+            {
+              "id": "dates-input",
+              "topic": "dates",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «дата».",
+                "kk": "Иероглифпен жазыңыз: «күні, дата».",
+                "en": "Write in Chinese characters: “date”."
+              },
+              "explanation": {
+                "ru": "日期 (rìqī) — дата.",
+                "kk": "日期 (rìqī) — күні, дата.",
+                "en": "日期 (rìqī) — date."
+              },
+              "kind": "input",
+              "accepted": [
+                "日期"
+              ]
+            },
+            {
+              "id": "dates-reading",
+              "topic": "dates",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 考试期间不能用手机。 Когда нельзя пользоваться телефоном?",
+                "kk": "A: 考试期间不能用手机。 Телефонды қашан қолдануға болмайды?",
+                "en": "A: 考试期间不能用手机。 When are phones not allowed?"
+              },
+              "explanation": {
+                "ru": "期间 — в течение.",
+                "kk": "期间 — кезінде.",
+                "en": "期间: during."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Во время экзамена",
+                    "kk": "Емтихан кезінде",
+                    "en": "During the exam"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "До экзамена",
+                    "kk": "Емтиханға дейін",
+                    "en": "Before the exam"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "После экзамена",
+                    "kk": "Емтиханнан кейін",
+                    "en": "After the exam"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-timing",
+      "draft": {
+        "title": {
+          "ru": "Рано или поздно",
+          "kk": "Ерте ме, кеш пе",
+          "en": "Sooner or later"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, насколько быстро и как часто.",
+                "kk": "Мақсат: қаншалықты тез және жиі екенін айту.",
+                "en": "Goal: say how soon and how often."
+              },
+              "hanzi": "请尽快给我回信。",
+              "pinyin": "Qǐng jǐnkuài gěi wǒ huí xìn.",
+              "translation": {
+                "ru": "Ответьте мне, пожалуйста, как можно скорее.",
+                "kk": "Маған мүмкіндігінше тез жауап жазыңызшы.",
+                "en": "Please write back as soon as possible."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "曾经",
+                  "pinyin": "céngjīng",
+                  "translation": {
+                    "ru": "когда-то, некогда",
+                    "kk": "бір кезде",
+                    "en": "once, formerly"
+                  }
+                },
+                {
+                  "hanzi": "忽然",
+                  "pinyin": "hūrán",
+                  "translation": {
+                    "ru": "вдруг",
+                    "kk": "кенет",
+                    "en": "suddenly"
+                  }
+                },
+                {
+                  "hanzi": "立刻",
+                  "pinyin": "lìkè",
+                  "translation": {
+                    "ru": "сразу же",
+                    "kk": "дереу",
+                    "en": "at once"
+                  }
+                },
+                {
+                  "hanzi": "立即",
+                  "pinyin": "lìjí",
+                  "translation": {
+                    "ru": "немедленно (офиц.)",
+                    "kk": "дереу (ресми)",
+                    "en": "immediately"
+                  }
+                },
+                {
+                  "hanzi": "尽快",
+                  "pinyin": "jǐnkuài",
+                  "translation": {
+                    "ru": "как можно скорее",
+                    "kk": "мүмкіндігінше тез",
+                    "en": "as soon as possible"
+                  }
+                },
+                {
+                  "hanzi": "随时",
+                  "pinyin": "suíshí",
+                  "translation": {
+                    "ru": "в любое время",
+                    "kk": "кез келген уақытта",
+                    "en": "at any time"
+                  }
+                },
+                {
+                  "hanzi": "迟早",
+                  "pinyin": "chízǎo",
+                  "translation": {
+                    "ru": "рано или поздно",
+                    "kk": "ерте ме, кеш пе",
+                    "en": "sooner or later"
+                  }
+                },
+                {
+                  "hanzi": "从此",
+                  "pinyin": "cóngcǐ",
+                  "translation": {
+                    "ru": "с этого времени",
+                    "kk": "содан бері",
+                    "en": "from then on"
+                  }
+                },
+                {
+                  "hanzi": "再三",
+                  "pinyin": "zàisān",
+                  "translation": {
+                    "ru": "снова и снова",
+                    "kk": "қайта-қайта",
+                    "en": "over and over"
+                  }
+                },
+                {
+                  "hanzi": "一再",
+                  "pinyin": "yízài",
+                  "translation": {
+                    "ru": "раз за разом",
+                    "kk": "қайта-қайта, бірнеше рет",
+                    "en": "repeatedly"
+                  }
+                },
+                {
+                  "hanzi": "不断",
+                  "pinyin": "búduàn",
+                  "translation": {
+                    "ru": "постоянно, непрерывно",
+                    "kk": "үздіксіз",
+                    "en": "constantly"
+                  }
+                },
+                {
+                  "hanzi": "连续",
+                  "pinyin": "liánxù",
+                  "translation": {
+                    "ru": "подряд",
+                    "kk": "қатарынан",
+                    "en": "in a row"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "曾经, 连续 и 考虑再三",
+                "kk": "曾经, 连续 және 考虑再三",
+                "en": "曾经, 连续 and 考虑再三"
+              },
+              "text": {
+                "ru": "曾经 + глагол + 过: было и закончилось. 连续 + срок: 连续三天. 不断 — без остановки: 不断提高. 再三 может стоять и после глагола: 考虑再三; 一再 — только перед: 一再迟到. 立刻 — разговорнее, 立即 — в приказах и объявлениях. 随时 — когда угодно.",
+                "kk": "曾经 + етістік + 过: болған, енді жоқ. 连续 + мерзім: 连续三天. 不断 — тоқтаусыз: 不断提高. 再三 етістіктен кейін де тұрады: 考虑再三; 一再 — тек алдында: 一再迟到. 立刻 — ауызекі, 立即 — бұйрық пен хабарландыруда. 随时 — қалаған уақытта.",
+                "en": "曾经 + verb + 过: it was so and is over. 连续 + period: 连续三天. 不断 is non-stop: 不断提高. 再三 may also follow the verb: 考虑再三; 一再 only precedes it: 一再迟到. 立刻 is more colloquial, 立即 is for orders and notices. 随时 is whenever you like."
+              },
+              "hanzi": "我曾经在北京住过两年。",
+              "pinyin": "Wǒ céngjīng zài Běijīng zhùguo liǎng nián.",
+              "translation": {
+                "ru": "Когда-то я два года жил в Пекине.",
+                "kk": "Бір кезде Бейжіңде екі жыл тұрғанмын.",
+                "en": "I once lived in Beijing for two years."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你连续三天没来上班了，经理一再问你！\nB：对不起，我忽然发烧，忘了打电话。\nA：现在好了吗？\nB：好多了。我曾经一工作就忘了吃饭，大夫再三提醒我，这样迟早会生病。\nA：他说得对。你要尽快改变习惯。\nB：是，从此我要按时吃饭，不断锻炼。\nA：有事随时找我。\nB：谢谢！我立刻给经理写邮件。",
+              "pinyin": "A: Nǐ liánxù sān tiān méi lái shàngbān le, jīnglǐ yízài wèn nǐ!\nB: Duìbuqǐ, wǒ hūrán fāshāo, wàng le dǎ diànhuà.\nA: Xiànzài hǎo le ma?\nB: Hǎo duō le. Wǒ céngjīng yì gōngzuò jiù wàng le chīfàn, dàifu zàisān tíxǐng wǒ, zhèyàng chízǎo huì shēngbìng.\nA: Tā shuō de duì. Nǐ yào jǐnkuài gǎibiàn xíguàn.\nB: Shì, cóngcǐ wǒ yào ànshí chīfàn, búduàn duànliàn.\nA: Yǒu shì suíshí zhǎo wǒ.\nB: Xièxie! Wǒ lìkè gěi jīnglǐ xiě yóujiàn.",
+              "translation": {
+                "ru": "A: Тебя три дня подряд не было, начальник всё спрашивает!\nB: Прости, у меня вдруг поднялась температура, я забыл позвонить.\nA: Сейчас лучше?\nB: Гораздо. Раньше за работой я забывал поесть, и врач не раз предупреждал: рано или поздно заболеешь.\nA: Он прав. Надо поскорее менять привычки.\nB: Да, с этого дня буду есть вовремя и постоянно заниматься спортом.\nA: Если что, обращайся в любое время.\nB: Спасибо! Сейчас же напишу начальнику.",
+                "kk": "A: Қатарынан үш күн келмедің, бастық қайта-қайта сұрады!\nB: Кешір, кенет қызуым көтеріліп, қоңырау шалуды ұмытыппын.\nA: Қазір жақсысың ба?\nB: Әлдеқайда. Бір кезде жұмыс істесем, тамақты ұмытатынмын. Дәрігер ерте ме, кеш пе ауырасың деп талай ескертті.\nA: Дұрыс айтады. Әдетіңді тезірек өзгерт.\nB: Иә, енді уақытында тамақтанып, үздіксіз жаттығамын.\nA: Бірдеңе болса, кез келген уақытта хабарлас.\nB: Рақмет! Бастыққа дереу хат жазамын.",
+                "en": "A: You’ve been off for three days in a row, the manager keeps asking about you!\nB: Sorry, I suddenly had a fever and forgot to ring.\nA: Are you better now?\nB: Much better. I used to forget to eat once I started working, and the doctor warned me over and over that I’d fall ill sooner or later.\nA: He’s right. Change your habits as soon as you can.\nB: Yes, from now on I’ll eat on time and keep exercising.\nA: Come to me any time if you need anything.\nB: Thanks! I’ll email the manager at once."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "timing-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "忽然 — вдруг; 随时 — в любое время; 迟早 — рано или поздно; 连续 — подряд.",
+                "kk": "忽然 — кенет; 随时 — кез келген уақытта; 迟早 — ерте ме, кеш пе; 连续 — қатарынан.",
+                "en": "忽然 — suddenly; 随时 — at any time; 迟早 — sooner or later; 连续 — in a row."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "忽然",
+                    "kk": "忽然",
+                    "en": "忽然"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "随时",
+                    "kk": "随时",
+                    "en": "随时"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "迟早",
+                    "kk": "迟早",
+                    "en": "迟早"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "连续",
+                    "kk": "连续",
+                    "en": "连续"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "в любое время",
+                    "kk": "кез келген уақытта",
+                    "en": "at any time"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "рано или поздно",
+                    "kk": "ерте ме, кеш пе",
+                    "en": "sooner or later"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "подряд",
+                    "kk": "қатарынан",
+                    "en": "in a row"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вдруг",
+                    "kk": "кенет",
+                    "en": "suddenly"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "timing-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как правильно: «пять дней подряд»?",
+                "kk": "«Қатарынан бес күн» қалай дұрыс?",
+                "en": "Which is right for “five days in a row”?"
+              },
+              "explanation": {
+                "ru": "连续 + количество времени.",
+                "kk": "连续 + уақыт мөлшері.",
+                "en": "连续 + a length of time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "连续五天",
+                    "kk": "连续五天",
+                    "en": "连续五天"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "不断五天",
+                    "kk": "不断五天",
+                    "en": "不断五天"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一再五天",
+                    "kk": "一再五天",
+                    "en": "一再五天"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "timing-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он когда-то был учителем».",
+                "kk": "«Ол бір кезде мұғалім болған» сөйлемін құрастырыңыз.",
+                "en": "Build “He was once a teacher”."
+              },
+              "explanation": {
+                "ru": "曾经 + глагол + 过.",
+                "kk": "曾经 + етістік + 过.",
+                "en": "曾经 + verb + 过."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "当过",
+                    "kk": "当过",
+                    "en": "当过"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "曾经",
+                    "kk": "曾经",
+                    "en": "曾经"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "timing-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Можешь прийти в любое время»: 你可以___来。",
+                "kk": "«Кез келген уақытта келе аласың»: 你可以___来。",
+                "en": "“You can come at any time”: 你可以___来。"
+              },
+              "explanation": {
+                "ru": "随时 — когда угодно.",
+                "kk": "随时 — қалаған уақытта.",
+                "en": "随时: at any time."
+              },
+              "kind": "gap",
+              "accepted": [
+                "随时"
+              ]
+            },
+            {
+              "id": "timing-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «как можно скорее».",
+                "kk": "Иероглифпен жазыңыз: «мүмкіндігінше тез».",
+                "en": "Write in Chinese characters: “as soon as possible”."
+              },
+              "explanation": {
+                "ru": "尽快 (jǐnkuài) — как можно скорее.",
+                "kk": "尽快 (jǐnkuài) — мүмкіндігінше тез.",
+                "en": "尽快 (jǐnkuài) — as soon as possible."
+              },
+              "kind": "input",
+              "accepted": [
+                "尽快"
+              ]
+            },
+            {
+              "id": "timing-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他考虑再三，决定不买了。 Как он принял решение?",
+                "kk": "A: 他考虑再三，决定不买了。 Ол қалай шешті?",
+                "en": "A: 他考虑再三，决定不买了。 How did he decide?"
+              },
+              "explanation": {
+                "ru": "考虑再三 — много раз обдумать.",
+                "kk": "考虑再三 — қайта-қайта ойлану.",
+                "en": "考虑再三: to think over many times."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сразу",
+                    "kk": "Бірден",
+                    "en": "At once"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Долго обдумывал",
+                    "kk": "Ұзақ ойланып",
+                    "en": "After thinking it over and over"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Попросил друга решить",
+                    "kk": "Досына шештірді",
+                    "en": "He let a friend decide"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-process",
+      "draft": {
+        "title": {
+          "ru": "Шаг за шагом",
+          "kk": "Біртіндеп",
+          "en": "Step by step"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать, как идёт процесс.",
+                "kk": "Мақсат: үдерістің қалай жүретінін сипаттау.",
+                "en": "Goal: describe how a process unfolds."
+              },
+              "hanzi": "天逐渐暗了，客人陆续回家了。",
+              "pinyin": "Tiān zhújiàn àn le, kèrén lùxù huíjiā le.",
+              "translation": {
+                "ru": "Постепенно стемнело, гости один за другим ушли домой.",
+                "kk": "Біртіндеп қараңғы түсіп, қонақтар бірінен соң бірі үйіне қайтты.",
+                "en": "It gradually got dark and the guests went home one after another."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "陆续",
+                  "pinyin": "lùxù",
+                  "translation": {
+                    "ru": "один за другим",
+                    "kk": "бірінен соң бірі",
+                    "en": "one after another"
+                  }
+                },
+                {
+                  "hanzi": "逐渐",
+                  "pinyin": "zhújiàn",
+                  "translation": {
+                    "ru": "постепенно",
+                    "kk": "біртіндеп",
+                    "en": "gradually"
+                  }
+                },
+                {
+                  "hanzi": "轮流",
+                  "pinyin": "lúnliú",
+                  "translation": {
+                    "ru": "по очереди",
+                    "kk": "кезектесіп",
+                    "en": "in turns"
+                  }
+                },
+                {
+                  "hanzi": "反复",
+                  "pinyin": "fǎnfù",
+                  "translation": {
+                    "ru": "многократно, снова и снова",
+                    "kk": "қайталап, талай рет",
+                    "en": "again and again"
+                  }
+                },
+                {
+                  "hanzi": "重复",
+                  "pinyin": "chóngfù",
+                  "translation": {
+                    "ru": "повторять",
+                    "kk": "қайталау",
+                    "en": "to repeat"
+                  }
+                },
+                {
+                  "hanzi": "持续",
+                  "pinyin": "chíxù",
+                  "translation": {
+                    "ru": "продолжаться",
+                    "kk": "жалғасу, созылу",
+                    "en": "to continue, to last"
+                  }
+                },
+                {
+                  "hanzi": "延长",
+                  "pinyin": "yáncháng",
+                  "translation": {
+                    "ru": "продлить",
+                    "kk": "ұзарту",
+                    "en": "to extend"
+                  }
+                },
+                {
+                  "hanzi": "缩短",
+                  "pinyin": "suōduǎn",
+                  "translation": {
+                    "ru": "сократить",
+                    "kk": "қысқарту",
+                    "en": "to shorten"
+                  }
+                },
+                {
+                  "hanzi": "照常",
+                  "pinyin": "zhàocháng",
+                  "translation": {
+                    "ru": "как обычно",
+                    "kk": "әдеттегідей",
+                    "en": "as usual"
+                  }
+                },
+                {
+                  "hanzi": "事先",
+                  "pinyin": "shìxiān",
+                  "translation": {
+                    "ru": "заранее",
+                    "kk": "алдын ала",
+                    "en": "beforehand"
+                  }
+                },
+                {
+                  "hanzi": "暗",
+                  "pinyin": "àn",
+                  "translation": {
+                    "ru": "тёмный",
+                    "kk": "қараңғы",
+                    "en": "dark"
+                  }
+                },
+                {
+                  "hanzi": "顿",
+                  "pinyin": "dùn",
+                  "translation": {
+                    "ru": "счётное слово для еды и ругани",
+                    "kk": "тамақ пен ұрысуға есептік сөз",
+                    "en": "measure word for meals, scoldings"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "陆续, 轮流, 逐渐",
+                "kk": "陆续, 轮流, 逐渐",
+                "en": "陆续, 轮流, 逐渐"
+              },
+              "text": {
+                "ru": "Наречия процесса стоят перед глаголом. 陆续 — разные люди, один за другим; 轮流 — по очереди; 逐渐 — одно меняется понемногу. 反复 — много раз (反复练习), 重复 — сказать или сделать то же самое. 持续 + срок: 持续了三天. 一顿饭 — один приём пищи, 说了他一顿 — отчитал его.",
+                "kk": "Үдеріс үстеулері етістік алдында тұрады. 陆续 — әр адам бірінен соң бірі; 轮流 — кезекпен; 逐渐 — бір нәрсе біртіндеп өзгереді. 反复 — талай рет (反复练习), 重复 — дәл соны қайталау. 持续 + мерзім: 持续了三天. 一顿饭 — бір мезгіл тамақ, 说了他一顿 — оған ұрысты.",
+                "en": "Process adverbs precede the verb. 陆续 is different people one after another; 轮流 in turns; 逐渐 one thing changing little by little. 反复 is many times (反复练习), 重复 to say or do the same again. 持续 + period: 持续了三天. 一顿饭 is one meal, 说了他一顿 “gave him a telling-off”."
+              },
+              "hanzi": "大雨持续了整整三天。",
+              "pinyin": "Dàyǔ chíxù le zhěngzhěng sān tiān.",
+              "translation": {
+                "ru": "Ливень продолжался целых три дня.",
+                "kk": "Нөсер тура үш күнге созылды.",
+                "en": "The heavy rain lasted three whole days."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：会议延长了两个小时，大家都饿了！\nB：是啊，外面都暗了。经理把同样的话重复了三遍。\nA：事先说好六点结束的。\nB：我反复看时间，也没用。你看，人陆续走了。\nA：我请大家吃顿饭吧！\nB：好！以后我们轮流请客。\nA：明天还开会吗？\nB：照常开，不过经理说会逐渐缩短时间。",
+              "pinyin": "A: Huìyì yáncháng le liǎng ge xiǎoshí, dàjiā dōu è le!\nB: Shì a, wàimiàn dōu àn le. Jīnglǐ bǎ tóngyàng de huà chóngfù le sān biàn.\nA: Shìxiān shuō hǎo liù diǎn jiéshù de.\nB: Wǒ fǎnfù kàn shíjiān, yě méi yòng. Nǐ kàn, rén lùxù zǒu le.\nA: Wǒ qǐng dàjiā chī dùn fàn ba!\nB: Hǎo! Yǐhòu wǒmen lúnliú qǐngkè.\nA: Míngtiān hái kāihuì ma?\nB: Zhàocháng kāi, búguò jīnglǐ shuō huì zhújiàn suōduǎn shíjiān.",
+              "translation": {
+                "ru": "A: Собрание продлили на два часа, все проголодались!\nB: Да, на улице уже темно. Начальник трижды повторил одно и то же.\nA: Заранее договаривались закончить в шесть.\nB: Я то и дело смотрел на часы, без толку. Видишь, люди один за другим расходятся.\nA: Давайте я угощу всех ужином!\nB: Отлично! Дальше будем угощать по очереди.\nA: Завтра опять собрание?\nB: Как обычно, но начальник обещал постепенно сокращать время.",
+                "kk": "A: Жиналысты екі сағатқа ұзартты, бәрі ашықты!\nB: Иә, сырт қараңғы болып кетті. Бастық бір сөзді үш рет қайталады.\nA: Алдын ала алтыда бітеді деп келіскен едік.\nB: Уақытқа қайта-қайта қарадым, пайдасыз. Қара, адамдар бірінен соң бірі кетіп жатыр.\nA: Бәріңе тамақ алып берейін!\nB: Жақсы! Келешекте кезектесіп қонақ етейік.\nA: Ертең тағы жиналыс бар ма?\nB: Әдеттегідей, бірақ бастық уақытты біртіндеп қысқартамын деді.",
+                "en": "A: The meeting ran two hours over, everyone’s hungry!\nB: Yes, it’s already dark outside. The manager repeated the same thing three times.\nA: We’d agreed beforehand to finish at six.\nB: I kept checking the time, but it was no use. Look, people are leaving one after another.\nA: Let me treat everyone to a meal!\nB: Great! From now on we’ll take turns.\nA: Is there a meeting tomorrow too?\nB: As usual, but the manager says he’ll gradually shorten them."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "process-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "逐渐 — постепенно; 轮流 — по очереди; 缩短 — сократить; 照常 — как обычно.",
+                "kk": "逐渐 — біртіндеп; 轮流 — кезектесіп; 缩短 — қысқарту; 照常 — әдеттегідей.",
+                "en": "逐渐 — gradually; 轮流 — in turns; 缩短 — to shorten; 照常 — as usual."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "逐渐",
+                    "kk": "逐渐",
+                    "en": "逐渐"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "轮流",
+                    "kk": "轮流",
+                    "en": "轮流"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "缩短",
+                    "kk": "缩短",
+                    "en": "缩短"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "照常",
+                    "kk": "照常",
+                    "en": "照常"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "по очереди",
+                    "kk": "кезектесіп",
+                    "en": "in turns"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сократить",
+                    "kk": "қысқарту",
+                    "en": "to shorten"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "как обычно",
+                    "kk": "әдеттегідей",
+                    "en": "as usual"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "постепенно",
+                    "kk": "біртіндеп",
+                    "en": "gradually"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "process-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "吃一___饭。 Какое счётное слово?",
+                "kk": "吃一___饭。 Қай есептік сөз?",
+                "en": "吃一___饭。 Which measure word?"
+              },
+              "explanation": {
+                "ru": "Приём пищи — 顿.",
+                "kk": "Бір мезгіл тамақ — 顿.",
+                "en": "Meals take 顿."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "次",
+                    "kk": "次",
+                    "en": "次"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "顿",
+                    "kk": "顿",
+                    "en": "顿"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "遍",
+                    "kk": "遍",
+                    "en": "遍"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "process-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Гости приходят один за другим».",
+                "kk": "«Қонақтар бірінен соң бірі келді» сөйлемін құрастырыңыз.",
+                "en": "Build “The guests arrived one after another”."
+              },
+              "explanation": {
+                "ru": "陆续 перед глаголом.",
+                "kk": "陆续 етістік алдында.",
+                "en": "陆续 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "到",
+                    "kk": "到",
+                    "en": "到"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "陆续",
+                    "kk": "陆续",
+                    "en": "陆续"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "客人",
+                    "kk": "客人",
+                    "en": "客人"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "process-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Нужно предупредить заранее»: 要___告诉我。",
+                "kk": "«Маған алдын ала айту керек»: 要___告诉我。",
+                "en": "“You must tell me beforehand”: 要___告诉我。"
+              },
+              "explanation": {
+                "ru": "事先 — до события.",
+                "kk": "事先 — оқиғаға дейін.",
+                "en": "事先: before the event."
+              },
+              "kind": "gap",
+              "accepted": [
+                "事先",
+                "提前"
+              ]
+            },
+            {
+              "id": "process-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «повторять».",
+                "kk": "Иероглифпен жазыңыз: «қайталау».",
+                "en": "Write in Chinese characters: “to repeat”."
+              },
+              "explanation": {
+                "ru": "重复 (chóngfù) — повторять.",
+                "kk": "重复 (chóngfù) — қайталау.",
+                "en": "重复 (chóngfù) — to repeat."
+              },
+              "kind": "input",
+              "accepted": [
+                "重复"
+              ]
+            },
+            {
+              "id": "process-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 春节期间，本店照常营业。 Что с магазином?",
+                "kk": "A: 春节期间，本店照常营业。 Дүкен қалай?",
+                "en": "A: 春节期间，本店照常营业。 What about the shop?"
+              },
+              "explanation": {
+                "ru": "照常 — как обычно.",
+                "kk": "照常 — әдеттегідей.",
+                "en": "照常: as usual."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Закрыт",
+                    "kk": "Жабық",
+                    "en": "Closed"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Переехал",
+                    "kk": "Көшті",
+                    "en": "Moved"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Работает как обычно",
+                    "kk": "Әдеттегідей жұмыс істейді",
+                    "en": "Open as usual"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-degree",
+      "draft": {
+        "title": {
+          "ru": "Очень и слишком",
+          "kk": "Өте және тым",
+          "en": "Very and too much"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: передать разную степень признака.",
+                "kk": "Мақсат: белгінің дәрежесін жеткізу.",
+                "en": "Goal: express different degrees."
+              },
+              "hanzi": "今天热得不得了！",
+              "pinyin": "Jīntiān rè de bùdéliǎo!",
+              "translation": {
+                "ru": "Сегодня ужасно жарко!",
+                "kk": "Бүгін сұмдық ыстық!",
+                "en": "It’s terribly hot today!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "极其",
+                  "pinyin": "jíqí",
+                  "translation": {
+                    "ru": "крайне",
+                    "kk": "аса, тым",
+                    "en": "extremely"
+                  }
+                },
+                {
+                  "hanzi": "格外",
+                  "pinyin": "géwài",
+                  "translation": {
+                    "ru": "особенно",
+                    "kk": "ерекше",
+                    "en": "especially"
+                  }
+                },
+                {
+                  "hanzi": "绝对",
+                  "pinyin": "juéduì",
+                  "translation": {
+                    "ru": "абсолютно",
+                    "kk": "мүлде, сөзсіз",
+                    "en": "absolutely"
+                  }
+                },
+                {
+                  "hanzi": "彻底",
+                  "pinyin": "chèdǐ",
+                  "translation": {
+                    "ru": "полностью, до конца",
+                    "kk": "түбегейлі",
+                    "en": "thoroughly"
+                  }
+                },
+                {
+                  "hanzi": "过分",
+                  "pinyin": "guòfèn",
+                  "translation": {
+                    "ru": "чрезмерный, перебор",
+                    "kk": "шектен тыс",
+                    "en": "excessive, going too far"
+                  }
+                },
+                {
+                  "hanzi": "相当",
+                  "pinyin": "xiāngdāng",
+                  "translation": {
+                    "ru": "довольно, весьма",
+                    "kk": "едәуір",
+                    "en": "quite, rather"
+                  }
+                },
+                {
+                  "hanzi": "相对",
+                  "pinyin": "xiāngduì",
+                  "translation": {
+                    "ru": "относительно",
+                    "kk": "салыстырмалы түрде",
+                    "en": "relatively"
+                  }
+                },
+                {
+                  "hanzi": "基本",
+                  "pinyin": "jīběn",
+                  "translation": {
+                    "ru": "основной; в основном",
+                    "kk": "негізгі; негізінен",
+                    "en": "basic; basically"
+                  }
+                },
+                {
+                  "hanzi": "根本",
+                  "pinyin": "gēnběn",
+                  "translation": {
+                    "ru": "совсем (не); коренной",
+                    "kk": "мүлде; түбірлі",
+                    "en": "(not) at all; fundamental"
+                  }
+                },
+                {
+                  "hanzi": "丝毫",
+                  "pinyin": "sīháo",
+                  "translation": {
+                    "ru": "ни капли",
+                    "kk": "титтей де",
+                    "en": "(not) the slightest"
+                  }
+                },
+                {
+                  "hanzi": "总共",
+                  "pinyin": "zǒnggòng",
+                  "translation": {
+                    "ru": "итого",
+                    "kk": "барлығы",
+                    "en": "in total"
+                  }
+                },
+                {
+                  "hanzi": "不得了",
+                  "pinyin": "bùdéliǎo",
+                  "translation": {
+                    "ru": "ужасно, невероятно",
+                    "kk": "сұмдық, қатты",
+                    "en": "terribly, extremely"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "根本不, 丝毫不 и 得不得了",
+                "kk": "根本不, 丝毫不 және 得不得了",
+                "en": "根本不, 丝毫不 and 得不得了"
+              },
+              "text": {
+                "ru": "根本 и 丝毫 усиливают отрицание: 我根本不知道, 丝毫没有变化. Прилагательное + 得不得了: 高兴得不得了. Сила растёт так: 相对 → 相当 → 格外 → 极其. 基本上 — «в основном». 太过分了! — «это уже слишком!» 总共 + число: 总共五个人.",
+                "kk": "根本 мен 丝毫 болымсыздықты күшейтеді: 我根本不知道, 丝毫没有变化. Сын есім + 得不得了: 高兴得不得了. Күші артады: 相对 → 相当 → 格外 → 极其. 基本上 — «негізінен». 太过分了! — «бұл шектен шығу!» 总共 + сан: 总共五个人.",
+                "en": "根本 and 丝毫 strengthen a negative: 我根本不知道, 丝毫没有变化. Adjective + 得不得了: 高兴得不得了. Strength rises: 相对 → 相当 → 格外 → 极其. 基本上 is “basically”. 太过分了! is “that’s going too far!” 总共 + number: 总共五个人."
+              },
+              "hanzi": "我根本不认识这个人。",
+              "pinyin": "Wǒ gēnběn bú rènshi zhège rén.",
+              "translation": {
+                "ru": "Я этого человека вообще не знаю.",
+                "kk": "Мен бұл адамды мүлде танымаймын.",
+                "en": "I don’t know this person at all."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你总共花了多少钱？\nB：两千块。这条裙子格外漂亮！\nA：两千块？相当贵啊！\nB：跟别的比，相对便宜。我高兴得不得了！\nA：你基本每个星期都买新衣服，太过分了！\nB：我丝毫不觉得过分，这件衣服我绝对会常穿。\nA：上次那条你根本没穿过！\nB：好吧，从明天开始，我彻底不买了！",
+              "pinyin": "A: Nǐ zǒnggòng huā le duōshao qián?\nB: Liǎngqiān kuài. Zhè tiáo qúnzi géwài piàoliang!\nA: Liǎngqiān kuài? Xiāngdāng guì a!\nB: Gēn bié de bǐ, xiāngduì piányi. Wǒ gāoxìng de bùdéliǎo!\nA: Nǐ jīběn měi ge xīngqī dōu mǎi xīn yīfu, tài guòfèn le!\nB: Wǒ sīháo bù juéde guòfèn, zhè jiàn yīfu wǒ juéduì huì cháng chuān.\nA: Shàng cì nà tiáo nǐ gēnběn méi chuānguo!\nB: Hǎo ba, cóng míngtiān kāishǐ, wǒ chèdǐ bù mǎi le!",
+              "translation": {
+                "ru": "A: Сколько ты всего потратила?\nB: Две тысячи. Эта юбка особенно красивая!\nA: Две тысячи? Довольно дорого!\nB: По сравнению с другими относительно дёшево. Я ужасно рада!\nA: Ты почти каждую неделю покупаешь новую одежду, это уже слишком!\nB: Ничуть не слишком, эту вещь я точно буду носить часто.\nA: А ту, прошлую, ты вообще ни разу не надела!\nB: Ладно, с завтрашнего дня совсем перестану покупать!",
+                "kk": "A: Барлығы қанша жұмсадың?\nB: Екі мың. Бұл юбка ерекше әдемі!\nA: Екі мың? Едәуір қымбат қой!\nB: Басқалармен салыстырсаң, біршама арзан. Сұмдық қуаныштымын!\nA: Негізінен апта сайын жаңа киім аласың, бұл шектен шығу!\nB: Титтей де олай емес, мұны сөзсіз жиі киемін.\nA: Өткендегісін мүлде кимедің ғой!\nB: Жарайды, ертеңнен бастап алуды біржола доғарамын!",
+                "en": "A: How much did you spend in total?\nB: Two thousand. This skirt is especially pretty!\nA: Two thousand? That’s quite expensive!\nB: Compared with others it’s relatively cheap. I’m terribly happy!\nA: You buy new clothes basically every week, that’s going too far!\nB: I don’t think so in the slightest, I’ll absolutely wear it often.\nA: You never wore the last one at all!\nB: All right, from tomorrow I’ll stop buying altogether!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "degree-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "极其 — крайне; 相当 — довольно, весьма; 总共 — итого; 过分 — чрезмерный, перебор.",
+                "kk": "极其 — аса, тым; 相当 — едәуір; 总共 — барлығы; 过分 — шектен тыс.",
+                "en": "极其 — extremely; 相当 — quite, rather; 总共 — in total; 过分 — excessive, going too far."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "极其",
+                    "kk": "极其",
+                    "en": "极其"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "相当",
+                    "kk": "相当",
+                    "en": "相当"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "总共",
+                    "kk": "总共",
+                    "en": "总共"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "过分",
+                    "kk": "过分",
+                    "en": "过分"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "довольно, весьма",
+                    "kk": "едәуір",
+                    "en": "quite, rather"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "итого",
+                    "kk": "барлығы",
+                    "en": "in total"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "чрезмерный, перебор",
+                    "kk": "шектен тыс",
+                    "en": "excessive, going too far"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "крайне",
+                    "kk": "аса, тым",
+                    "en": "extremely"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "degree-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Выберите правильное предложение.",
+                "kk": "Дұрыс сөйлемді таңдаңыз.",
+                "en": "Choose the correct sentence."
+              },
+              "explanation": {
+                "ru": "根本 и 丝毫 требуют отрицания.",
+                "kk": "根本 мен 丝毫 болымсыздықпен қолданылады.",
+                "en": "根本 and 丝毫 need a negative."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我根本知道。",
+                    "kk": "我根本知道。",
+                    "en": "我根本知道。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我丝毫知道。",
+                    "kk": "我丝毫知道。",
+                    "en": "我丝毫知道。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我根本不知道。",
+                    "kk": "我根本不知道。",
+                    "en": "我根本不知道。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "degree-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он невероятно занят».",
+                "kk": "«Оның қолы сұмдық тимейді» сөйлемін құрастырыңыз.",
+                "en": "Build “He is terribly busy”."
+              },
+              "explanation": {
+                "ru": "Прилагательное + 得 + 不得了.",
+                "kk": "Сын есім + 得 + 不得了.",
+                "en": "Adjective + 得 + 不得了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "不得了",
+                    "kk": "不得了",
+                    "en": "不得了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "忙",
+                    "kk": "忙",
+                    "en": "忙"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "degree-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Всего десять человек»: ___十个人。",
+                "kk": "«Барлығы он адам»: ___十个人。",
+                "en": "“Ten people in total”: ___十个人。"
+              },
+              "explanation": {
+                "ru": "总共 + число.",
+                "kk": "总共 + сан.",
+                "en": "总共 + number."
+              },
+              "kind": "gap",
+              "accepted": [
+                "总共",
+                "一共"
+              ]
+            },
+            {
+              "id": "degree-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «абсолютно».",
+                "kk": "Иероглифпен жазыңыз: «мүлде, сөзсіз».",
+                "en": "Write in Chinese characters: “absolutely”."
+              },
+              "explanation": {
+                "ru": "绝对 (juéduì) — абсолютно.",
+                "kk": "绝对 (juéduì) — мүлде, сөзсіз.",
+                "en": "绝对 (juéduì) — absolutely."
+              },
+              "kind": "input",
+              "accepted": [
+                "绝对"
+              ]
+            },
+            {
+              "id": "degree-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他对结果丝毫不担心。 Как он себя чувствует?",
+                "kk": "A: 他对结果丝毫不担心。 Ол қандай күйде?",
+                "en": "A: 他对结果丝毫不担心。 How does he feel?"
+              },
+              "explanation": {
+                "ru": "丝毫不 — ни капли.",
+                "kk": "丝毫不 — титтей де емес.",
+                "en": "丝毫不: not in the least."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Совершенно спокоен",
+                    "kk": "Мүлде алаңдамайды",
+                    "en": "Not worried at all"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Немного волнуется",
+                    "kk": "Аздап алаңдайды",
+                    "en": "A bit worried"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень волнуется",
+                    "kk": "Қатты алаңдайды",
+                    "en": "Very worried"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-luck",
+      "draft": {
+        "title": {
+          "ru": "Случай и удача",
+          "kk": "Кездейсоқтық пен сәттілік",
+          "en": "Chance and luck"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о неожиданном событии.",
+                "kk": "Мақсат: күтпеген оқиғаны айту.",
+                "en": "Goal: tell about an unexpected event."
+              },
+              "hanzi": "真没想到，居然在这儿遇见你！",
+              "pinyin": "Zhēn méi xiǎngdào, jūrán zài zhèr yùjiàn nǐ!",
+              "translation": {
+                "ru": "Вот неожиданность, встретить тебя здесь!",
+                "kk": "Сені осында кездестіремін деп ойламаппын!",
+                "en": "I never thought I’d run into you here!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "偶然",
+                  "pinyin": "ǒurán",
+                  "translation": {
+                    "ru": "случайно; случайный",
+                    "kk": "кездейсоқ",
+                    "en": "by chance"
+                  }
+                },
+                {
+                  "hanzi": "居然",
+                  "pinyin": "jūrán",
+                  "translation": {
+                    "ru": "неожиданно, надо же",
+                    "kk": "тіпті, күтпегенде",
+                    "en": "unexpectedly"
+                  }
+                },
+                {
+                  "hanzi": "难免",
+                  "pinyin": "nánmiǎn",
+                  "translation": {
+                    "ru": "трудно избежать",
+                    "kk": "болмай қоймайды",
+                    "en": "hard to avoid"
+                  }
+                },
+                {
+                  "hanzi": "可见",
+                  "pinyin": "kějiàn",
+                  "translation": {
+                    "ru": "отсюда видно, что",
+                    "kk": "бұдан көрінетіні",
+                    "en": "it is thus clear that"
+                  }
+                },
+                {
+                  "hanzi": "幸运",
+                  "pinyin": "xìngyùn",
+                  "translation": {
+                    "ru": "везучий; удача",
+                    "kk": "бақытты, жолы болғыш",
+                    "en": "lucky; good luck"
+                  }
+                },
+                {
+                  "hanzi": "运气",
+                  "pinyin": "yùnqi",
+                  "translation": {
+                    "ru": "везение",
+                    "kk": "сәттілік",
+                    "en": "luck"
+                  }
+                },
+                {
+                  "hanzi": "命运",
+                  "pinyin": "mìngyùn",
+                  "translation": {
+                    "ru": "судьба",
+                    "kk": "тағдыр",
+                    "en": "fate"
+                  }
+                },
+                {
+                  "hanzi": "意外",
+                  "pinyin": "yìwài",
+                  "translation": {
+                    "ru": "неожиданность; несчастный случай",
+                    "kk": "күтпеген жайт; апат",
+                    "en": "unexpected; accident"
+                  }
+                },
+                {
+                  "hanzi": "奇迹",
+                  "pinyin": "qíjì",
+                  "translation": {
+                    "ru": "чудо",
+                    "kk": "ғажайып",
+                    "en": "miracle"
+                  }
+                },
+                {
+                  "hanzi": "神秘",
+                  "pinyin": "shénmì",
+                  "translation": {
+                    "ru": "таинственный",
+                    "kk": "құпия, жұмбақ",
+                    "en": "mysterious"
+                  }
+                },
+                {
+                  "hanzi": "据说",
+                  "pinyin": "jùshuō",
+                  "translation": {
+                    "ru": "говорят, что",
+                    "kk": "айтуларынша",
+                    "en": "it is said that"
+                  }
+                },
+                {
+                  "hanzi": "好奇",
+                  "pinyin": "hàoqí",
+                  "translation": {
+                    "ru": "любопытный",
+                    "kk": "қызыққыш",
+                    "en": "curious"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "居然, 难免, 可见",
+                "kk": "居然, 难免, 可见",
+                "en": "居然, 难免, 可见"
+              },
+              "text": {
+                "ru": "居然 — говорящий удивлён, стоит перед глаголом: 他居然忘了. 难免 — это естественно случается: 第一次难免会紧张. 可见 начинает вывод из сказанного. Везение: 运气好 / 不好; 幸运 — прилагательное: 幸运的人. 好 в 好奇 читается hào: 对…很好奇.",
+                "kk": "居然 — айтушы таңғалады, етістік алдында: 他居然忘了. 难免 — табиғи түрде болады: 第一次难免会紧张. 可见 айтылғаннан қорытынды бастайды. Сәттілік: 运气好 / 不好; 幸运 — сын есім: 幸运的人. 好奇 сөзінде 好 hào оқылады: 对…很好奇.",
+                "en": "居然 shows the speaker’s surprise, before the verb: 他居然忘了. 难免 is what naturally happens: 第一次难免会紧张. 可见 opens a conclusion. Luck: 运气好 / 不好; 幸运 is an adjective: 幸运的人. 好 in 好奇 is read hào: 对…很好奇."
+              },
+              "hanzi": "第一次表演，难免会紧张。",
+              "pinyin": "Dì yī cì biǎoyǎn, nánmiǎn huì jǐnzhāng.",
+              "translation": {
+                "ru": "На первом выступлении трудно не волноваться.",
+                "kk": "Алғашқы өнер көрсетуде қобалжымай қоймайсың.",
+                "en": "It’s hard not to be nervous at your first performance."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你和你先生是怎么认识的？我很好奇！\nB：很偶然。我丢了钱包，他居然找到了，还送到我家！\nA：真是奇迹！你的运气真好。\nB：是啊，那天我还以为出了什么意外呢。\nA：据说钱包里还有一张神秘的照片？\nB：没那么神秘，那是我小时候的照片，他至今还放在桌子上。\nA：可见这是命运！\nB：我也觉得自己很幸运。不过两个人在一起，难免也会吵架。",
+              "pinyin": "A: Nǐ hé nǐ xiānsheng shì zěnme rènshi de? Wǒ hěn hàoqí!\nB: Hěn ǒurán. Wǒ diū le qiánbāo, tā jūrán zhǎodào le, hái sòng dào wǒ jiā!\nA: Zhēn shì qíjì! Nǐ de yùnqi zhēn hǎo.\nB: Shì a, nà tiān wǒ hái yǐwéi chū le shénme yìwài ne.\nA: Jùshuō qiánbāo li hái yǒu yì zhāng shénmì de zhàopiàn?\nB: Méi nàme shénmì, nà shì wǒ xiǎoshíhou de zhàopiàn, tā zhìjīn hái fàng zài zhuōzi shang.\nA: Kějiàn zhè shì mìngyùn!\nB: Wǒ yě juéde zìjǐ hěn xìngyùn. Búguò liǎng ge rén zài yìqǐ, nánmiǎn yě huì chǎojià.",
+              "translation": {
+                "ru": "A: Как вы познакомились с мужем? Мне так любопытно!\nB: Случайно. Я потеряла кошелёк, а он, надо же, нашёл и принёс мне домой!\nA: Просто чудо! Тебе повезло.\nB: Да, а в тот день я думала, что случилось что-то плохое.\nA: Говорят, в кошельке было таинственное фото?\nB: Ничего таинственного, это моё детское фото, оно до сих пор стоит у него на столе.\nA: Значит, это судьба!\nB: Я и сама считаю себя везучей. Но когда люди вместе, без ссор не обойтись.",
+                "kk": "A: Күйеуіңмен қалай таныстың? Өте қызық!\nB: Кездейсоқ. Әмиянымды жоғалтып алдым, ол тауып, тіпті үйіме әкеліп берді!\nA: Нағыз ғажайып! Жолың болған екен.\nB: Иә, ол күні бір жамандық болды ма деп ойлағанмын.\nA: Әмиянда жұмбақ сурет болған дейді ғой?\nB: Жұмбағы жоқ, ол менің балалық суретім, әлі күнге үстелінде тұр.\nA: Демек, бұл — тағдыр!\nB: Өзімді бақытты санаймын. Бірақ бірге тұрғанда ұрыспай тұра алмайсың.",
+                "en": "A: How did you meet your husband? I’m so curious!\nB: By chance. I lost my wallet and, would you believe it, he found it and brought it to my home!\nA: A real miracle! You were so lucky.\nB: Yes, that day I’d thought something bad had happened.\nA: They say there was a mysterious photo in it?\nB: Not that mysterious, it was my childhood photo. He still keeps it on his desk.\nA: So it’s clearly fate!\nB: I do feel lucky. But when two people live together, quarrels are hard to avoid."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "luck-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "奇迹 — чудо; 命运 — судьба; 神秘 — таинственный; 据说 — говорят, что.",
+                "kk": "奇迹 — ғажайып; 命运 — тағдыр; 神秘 — құпия, жұмбақ; 据说 — айтуларынша.",
+                "en": "奇迹 — miracle; 命运 — fate; 神秘 — mysterious; 据说 — it is said that."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "奇迹",
+                    "kk": "奇迹",
+                    "en": "奇迹"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "命运",
+                    "kk": "命运",
+                    "en": "命运"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "神秘",
+                    "kk": "神秘",
+                    "en": "神秘"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "据说",
+                    "kk": "据说",
+                    "en": "据说"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "судьба",
+                    "kk": "тағдыр",
+                    "en": "fate"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "таинственный",
+                    "kk": "құпия, жұмбақ",
+                    "en": "mysterious"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "говорят, что",
+                    "kk": "айтуларынша",
+                    "en": "it is said that"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "чудо",
+                    "kk": "ғажайып",
+                    "en": "miracle"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "luck-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "这么重要的事，他___忘了！",
+                "kk": "这么重要的事，他___忘了！",
+                "en": "这么重要的事，他___忘了！"
+              },
+              "explanation": {
+                "ru": "居然 — удивление.",
+                "kk": "居然 — таңғалу.",
+                "en": "居然: surprise."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "据说",
+                    "kk": "据说",
+                    "en": "据说"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "居然",
+                    "kk": "居然",
+                    "en": "居然"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "可见",
+                    "kk": "可见",
+                    "en": "可见"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "luck-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Сегодня тебе очень повезло».",
+                "kk": "«Бүгін жолың өте болды» сөйлемін құрастырыңыз.",
+                "en": "Build “You’re very lucky today”."
+              },
+              "explanation": {
+                "ru": "运气 + 好 / 不好.",
+                "kk": "运气 + 好 / 不好.",
+                "en": "运气 + 好 / 不好."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "真好",
+                    "kk": "真好",
+                    "en": "真好"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "运气",
+                    "kk": "运气",
+                    "en": "运气"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "今天的",
+                    "kk": "今天的",
+                    "en": "今天的"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "你",
+                    "kk": "你",
+                    "en": "你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "luck-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Говорят, завтра будет снег»: ___明天会下雪。",
+                "kk": "«Айтуларынша, ертең қар жауады»: ___明天会下雪。",
+                "en": "“It’s said it’ll snow tomorrow”: ___明天会下雪。"
+              },
+              "explanation": {
+                "ru": "据说 — «говорят, что».",
+                "kk": "据说 — «айтуларынша».",
+                "en": "据说: “it’s said that”."
+              },
+              "kind": "gap",
+              "accepted": [
+                "据说",
+                "听说"
+              ]
+            },
+            {
+              "id": "luck-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «любопытный».",
+                "kk": "Иероглифпен жазыңыз: «қызыққыш».",
+                "en": "Write in Chinese characters: “curious”."
+              },
+              "explanation": {
+                "ru": "好奇 (hàoqí) — любопытный.",
+                "kk": "好奇 (hàoqí) — қызыққыш.",
+                "en": "好奇 (hàoqí) — curious."
+              },
+              "kind": "input",
+              "accepted": [
+                "好奇"
+              ]
+            },
+            {
+              "id": "luck-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们是偶然认识的。 Как они познакомились?",
+                "kk": "A: 我们是偶然认识的。 Олар қалай танысты?",
+                "en": "A: 我们是偶然认识的。 How did they meet?"
+              },
+              "explanation": {
+                "ru": "偶然 — случайно.",
+                "kk": "偶然 — кездейсоқ.",
+                "en": "偶然: by chance."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Их познакомили родители",
+                    "kk": "Ата-анасы таныстырды",
+                    "en": "Their parents introduced them"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вместе учились",
+                    "kk": "Бірге оқыды",
+                    "en": "They studied together"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Случайно",
+                    "kk": "Кездейсоқ",
+                    "en": "By chance"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module15-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 15",
+          "kk": "Қорытынды тест: HSK 5, 15-модуль",
+          "en": "Final quiz: HSK 5, module 15"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 71–75 раздела HSK 5: даты, время, процессы, степень и удача. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 71–75 сабақтары бойынша 10 тапсырма бар: күндер, уақыт, үдеріс, дәреже және сәттілік. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 71–75 of the HSK 5 section: dates, timing, processes, degree and luck. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "dates-grammar",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «с начала учёбы в университете»?",
+                "kk": "«Университетке түскеннен бері» қалай?",
+                "en": "How do you say “since starting university”?"
+              },
+              "explanation": {
+                "ru": "Событие + 以来.",
+                "kk": "Оқиға + 以来.",
+                "en": "Event + 以来."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "以来上大学",
+                    "kk": "以来上大学",
+                    "en": "以来上大学"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "上大学期间",
+                    "kk": "上大学期间",
+                    "en": "上大学期间"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "上大学以来",
+                    "kk": "上大学以来",
+                    "en": "上大学以来"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "dates-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он до сих пор не ответил».",
+                "kk": "«Ол осы күнге дейін жауап берген жоқ» сөйлемін құрастырыңыз.",
+                "en": "Build “He still hasn’t replied to this day”."
+              },
+              "explanation": {
+                "ru": "至今 стоит перед глаголом.",
+                "kk": "至今 етістік алдында.",
+                "en": "至今 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "回答",
+                    "kk": "回答",
+                    "en": "回答"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "没有",
+                    "kk": "没有",
+                    "en": "没有"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "至今",
+                    "kk": "至今",
+                    "en": "至今"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "timing-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Можешь прийти в любое время»: 你可以___来。",
+                "kk": "«Кез келген уақытта келе аласың»: 你可以___来。",
+                "en": "“You can come at any time”: 你可以___来。"
+              },
+              "explanation": {
+                "ru": "随时 — когда угодно.",
+                "kk": "随时 — қалаған уақытта.",
+                "en": "随时: at any time."
+              },
+              "kind": "gap",
+              "accepted": [
+                "随时"
+              ]
+            },
+            {
+              "id": "timing-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他考虑再三，决定不买了。 Как он принял решение?",
+                "kk": "A: 他考虑再三，决定不买了。 Ол қалай шешті?",
+                "en": "A: 他考虑再三，决定不买了。 How did he decide?"
+              },
+              "explanation": {
+                "ru": "考虑再三 — много раз обдумать.",
+                "kk": "考虑再三 — қайта-қайта ойлану.",
+                "en": "考虑再三: to think over many times."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сразу",
+                    "kk": "Бірден",
+                    "en": "At once"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Долго обдумывал",
+                    "kk": "Ұзақ ойланып",
+                    "en": "After thinking it over and over"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Попросил друга решить",
+                    "kk": "Досына шештірді",
+                    "en": "He let a friend decide"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "process-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "逐渐 — постепенно; 轮流 — по очереди; 缩短 — сократить; 照常 — как обычно.",
+                "kk": "逐渐 — біртіндеп; 轮流 — кезектесіп; 缩短 — қысқарту; 照常 — әдеттегідей.",
+                "en": "逐渐 — gradually; 轮流 — in turns; 缩短 — to shorten; 照常 — as usual."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "逐渐",
+                    "kk": "逐渐",
+                    "en": "逐渐"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "轮流",
+                    "kk": "轮流",
+                    "en": "轮流"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "缩短",
+                    "kk": "缩短",
+                    "en": "缩短"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "照常",
+                    "kk": "照常",
+                    "en": "照常"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "по очереди",
+                    "kk": "кезектесіп",
+                    "en": "in turns"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сократить",
+                    "kk": "қысқарту",
+                    "en": "to shorten"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "как обычно",
+                    "kk": "әдеттегідей",
+                    "en": "as usual"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "постепенно",
+                    "kk": "біртіндеп",
+                    "en": "gradually"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "process-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "吃一___饭。 Какое счётное слово?",
+                "kk": "吃一___饭。 Қай есептік сөз?",
+                "en": "吃一___饭。 Which measure word?"
+              },
+              "explanation": {
+                "ru": "Приём пищи — 顿.",
+                "kk": "Бір мезгіл тамақ — 顿.",
+                "en": "Meals take 顿."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "次",
+                    "kk": "次",
+                    "en": "次"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "顿",
+                    "kk": "顿",
+                    "en": "顿"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "遍",
+                    "kk": "遍",
+                    "en": "遍"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "degree-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он невероятно занят».",
+                "kk": "«Оның қолы сұмдық тимейді» сөйлемін құрастырыңыз.",
+                "en": "Build “He is terribly busy”."
+              },
+              "explanation": {
+                "ru": "Прилагательное + 得 + 不得了.",
+                "kk": "Сын есім + 得 + 不得了.",
+                "en": "Adjective + 得 + 不得了."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "不得了",
+                    "kk": "不得了",
+                    "en": "不得了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "忙",
+                    "kk": "忙",
+                    "en": "忙"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "degree-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Всего десять человек»: ___十个人。",
+                "kk": "«Барлығы он адам»: ___十个人。",
+                "en": "“Ten people in total”: ___十个人。"
+              },
+              "explanation": {
+                "ru": "总共 + число.",
+                "kk": "总共 + сан.",
+                "en": "总共 + number."
+              },
+              "kind": "gap",
+              "accepted": [
+                "总共",
+                "一共"
+              ]
+            },
+            {
+              "id": "luck-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们是偶然认识的。 Как они познакомились?",
+                "kk": "A: 我们是偶然认识的。 Олар қалай танысты?",
+                "en": "A: 我们是偶然认识的。 How did they meet?"
+              },
+              "explanation": {
+                "ru": "偶然 — случайно.",
+                "kk": "偶然 — кездейсоқ.",
+                "en": "偶然: by chance."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Их познакомили родители",
+                    "kk": "Ата-анасы таныстырды",
+                    "en": "Their parents introduced them"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вместе учились",
+                    "kk": "Бірге оқыды",
+                    "en": "They studied together"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Случайно",
+                    "kk": "Кездейсоқ",
+                    "en": "By chance"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "luck-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «любопытный».",
+                "kk": "Иероглифпен жазыңыз: «қызыққыш».",
+                "en": "Write in Chinese characters: “curious”."
+              },
+              "explanation": {
+                "ru": "好奇 (hàoqí) — любопытный.",
+                "kk": "好奇 (hàoqí) — қызыққыш.",
+                "en": "好奇 (hàoqí) — curious."
+              },
+              "kind": "input",
+              "accepted": [
+                "好奇"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
