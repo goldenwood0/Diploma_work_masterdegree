@@ -1,0 +1,2892 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-economy",
+      "draft": {
+        "title": {
+          "ru": "Экономика",
+          "kk": "Экономика",
+          "en": "The economy"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о доходах, расходах и спросе.",
+                "kk": "Мақсат: кіріс, шығыс және сұраныс туралы айту.",
+                "en": "Goal: talk about budgets, spending and demand."
+              },
+              "hanzi": "这种手机供不应求。",
+              "pinyin": "Zhè zhǒng shǒujī gōng bú yìng qiú.",
+              "translation": {
+                "ru": "Спрос на этот телефон превышает предложение.",
+                "kk": "Бұл телефонға сұраныс ұсыныстан көп.",
+                "en": "Demand for this phone exceeds supply."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "财政",
+                  "pinyin": "cáizhèng",
+                  "translation": {
+                    "ru": "государственные финансы",
+                    "kk": "мемлекет қаржысы",
+                    "en": "public finance"
+                  }
+                },
+                {
+                  "hanzi": "财务",
+                  "pinyin": "cáiwù",
+                  "translation": {
+                    "ru": "финансы (фирмы)",
+                    "kk": "қаржы (мекеме)",
+                    "en": "financial affairs (of a firm)"
+                  }
+                },
+                {
+                  "hanzi": "预算",
+                  "pinyin": "yùsuàn",
+                  "translation": {
+                    "ru": "бюджет, смета",
+                    "kk": "бюджет, смета",
+                    "en": "budget"
+                  }
+                },
+                {
+                  "hanzi": "开支",
+                  "pinyin": "kāizhī",
+                  "translation": {
+                    "ru": "расходы",
+                    "kk": "шығын, шығыс",
+                    "en": "expenses"
+                  }
+                },
+                {
+                  "hanzi": "经费",
+                  "pinyin": "jīngfèi",
+                  "translation": {
+                    "ru": "выделенные средства",
+                    "kk": "бөлінген қаржы",
+                    "en": "funds, outlay"
+                  }
+                },
+                {
+                  "hanzi": "支出",
+                  "pinyin": "zhīchū",
+                  "translation": {
+                    "ru": "расход, расходовать",
+                    "kk": "шығыс, жұмсау",
+                    "en": "expenditure, to pay out"
+                  }
+                },
+                {
+                  "hanzi": "基金",
+                  "pinyin": "jījīn",
+                  "translation": {
+                    "ru": "фонд",
+                    "kk": "қор",
+                    "en": "fund"
+                  }
+                },
+                {
+                  "hanzi": "需求",
+                  "pinyin": "xūqiú",
+                  "translation": {
+                    "ru": "спрос, потребность",
+                    "kk": "сұраныс",
+                    "en": "demand"
+                  }
+                },
+                {
+                  "hanzi": "供给",
+                  "pinyin": "gōngjǐ",
+                  "translation": {
+                    "ru": "снабжать, предложение",
+                    "kk": "қамтамасыз ету, ұсыныс",
+                    "en": "to supply, supply"
+                  }
+                },
+                {
+                  "hanzi": "供不应求",
+                  "pinyin": "gōng bú yìng qiú",
+                  "translation": {
+                    "ru": "спрос превышает предложение",
+                    "kk": "сұраныс ұсыныстан асады",
+                    "en": "demand exceeds supply"
+                  }
+                },
+                {
+                  "hanzi": "缓和",
+                  "pinyin": "huǎnhé",
+                  "translation": {
+                    "ru": "смягчить(ся)",
+                    "kk": "жұмсару, бәсеңдету",
+                    "en": "to ease"
+                  }
+                },
+                {
+                  "hanzi": "宏观",
+                  "pinyin": "hóngguān",
+                  "translation": {
+                    "ru": "макро-",
+                    "kk": "макро-",
+                    "en": "macro-"
+                  }
+                },
+                {
+                  "hanzi": "微观",
+                  "pinyin": "wēiguān",
+                  "translation": {
+                    "ru": "микро-",
+                    "kk": "микро-",
+                    "en": "micro-"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "从宏观上看; 减少开支",
+                "kk": "从宏观上看; 减少开支",
+                "en": "从宏观上看; 减少开支"
+              },
+              "text": {
+                "ru": "从宏观上看 — если смотреть в целом, 从微观上看 — в деталях. 财政 — о государстве (财政收入), 财务 — о фирме (财务部). 预算 — план, 支出 — уже потрачено, 开支 — текущие траты: 减少开支. 经费 — деньги на определённое дело: 教育经费. 需求 ↔ 供给 (читается gōngjǐ, не gěi). 满足需求 — удовлетворить спрос. 关系缓和了 — отношения потеплели.",
+                "kk": "从宏观上看 — жалпы қарасақ, 从微观上看 — егжей-тегжейлі. 财政 — мемлекет туралы (财政收入), 财务 — фирма туралы (财务部). 预算 — жоспар, 支出 — жұмсалған, 开支 — күнделікті шығын: 减少开支. 经费 — белгілі іске бөлінген ақша: 教育经费. 需求 ↔ 供给 (gōngjǐ деп оқылады). 满足需求 — сұранысты өтеу. 关系缓和了 — қатынас жылынды.",
+                "en": "从宏观上看 is seen as a whole, 从微观上看 in detail. 财政 is of the state (财政收入), 财务 of a firm (财务部). 预算 is planned, 支出 already spent, 开支 running costs: 减少开支. 经费 is money for a set purpose: 教育经费. 需求 ↔ 供给 (read gōngjǐ, not gěi). 满足需求 is to meet demand. 关系缓和了 is relations have eased."
+              },
+              "hanzi": "我们要减少不必要的开支。",
+              "pinyin": "Wǒmen yào jiǎnshǎo bú bìyào de kāizhī.",
+              "translation": {
+                "ru": "Нам надо сократить лишние расходы.",
+                "kk": "Қажетсіз шығынды азайтуымыз керек.",
+                "en": "We must cut unnecessary expenses."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：财务部说，今年的预算不够了。\nB：为什么？支出太多吗？\nA：对，研究经费比去年多了一倍。\nB：可是我们的产品供不应求啊！\nA：需求大，供给跟不上，得再建一个工厂。\nB：能申请国家的基金吗？今年财政支持小企业。\nA：可以试试。先减少日常开支，情况会缓和一些。\nB：从宏观上看，经济正在恢复；从微观上看，我们每一家都要努力。",
+              "pinyin": "A: Cáiwù bù shuō, jīnnián de yùsuàn bú gòu le.\nB: Wèi shénme? Zhīchū tài duō ma?\nA: Duì, yánjiū jīngfèi bǐ qùnián duō le yí bèi.\nB: Kěshì wǒmen de chǎnpǐn gōng bú yìng qiú a!\nA: Xūqiú dà, gōngjǐ gēn bu shàng, děi zài jiàn yí ge gōngchǎng.\nB: Néng shēnqǐng guójiā de jījīn ma? Jīnnián cáizhèng zhīchí xiǎo qǐyè.\nA: Kěyǐ shìshi. Xiān jiǎnshǎo rìcháng kāizhī, qíngkuàng huì huǎnhé yìxiē.\nB: Cóng hóngguān shang kàn, jīngjì zhèngzài huīfù; cóng wēiguān shang kàn, wǒmen měi yì jiā dōu yào nǔlì.",
+              "translation": {
+                "ru": "A: Финансовый отдел говорит, что бюджета на год не хватает.\nB: Почему? Большие расходы?\nA: Да, на исследования ушло вдвое больше, чем в прошлом году.\nB: Но ведь наш товар не успевают выпускать!\nA: Спрос большой, предложение отстаёт, нужен ещё один завод.\nB: Можно попросить средства госфонда? В этом году бюджет помогает малым предприятиям.\nA: Попробуем. Сначала урежем текущие расходы, станет легче.\nB: В целом экономика восстанавливается, а на своём уровне стараться должен каждый.",
+                "kk": "A: Қаржы бөлімі биылғы бюджет жетпейді дейді.\nB: Неге? Шығыс көп пе?\nA: Иә, зерттеуге былтырдан екі есе көп кетті.\nB: Бірақ өнімімізге сұраныс асып жатыр ғой!\nA: Сұраныс көп, ұсыныс жетпейді, тағы зауыт салу керек.\nB: Мемлекеттік қорға өтініш беруге бола ма? Биыл бюджет шағын кәсіпорындарды қолдайды.\nA: Көрейік. Алдымен күнделікті шығынды азайтсақ, жағдай жеңілдейді.\nB: Жалпы экономика қалпына келуде, ал әрқайсымыз өз деңгейімізде тырысуымыз керек.",
+                "en": "A: The finance department says this year’s budget has run short.\nB: Why? Too much spending?\nA: Yes, research funds doubled compared with last year.\nB: But our product can’t keep up with demand!\nA: Demand is high and supply lags, so we need another factory.\nB: Can we apply to the state fund? Public finance is backing small firms this year.\nA: Let’s try. If we cut daily expenses first, things will ease a bit.\nB: On the macro level the economy is recovering; on the micro level each of us must work hard."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "economy-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "预算 — бюджет, смета; 需求 — спрос, потребность; 基金 — фонд; 缓和 — смягчить(ся).",
+                "kk": "预算 — бюджет, смета; 需求 — сұраныс; 基金 — қор; 缓和 — жұмсару, бәсеңдету.",
+                "en": "预算 — budget; 需求 — demand; 基金 — fund; 缓和 — to ease."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "预算",
+                    "kk": "预算",
+                    "en": "预算"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "需求",
+                    "kk": "需求",
+                    "en": "需求"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "基金",
+                    "kk": "基金",
+                    "en": "基金"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "缓和",
+                    "kk": "缓和",
+                    "en": "缓和"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "спрос, потребность",
+                    "kk": "сұраныс",
+                    "en": "demand"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "фонд",
+                    "kk": "қор",
+                    "en": "fund"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "смягчить(ся)",
+                    "kk": "жұмсару, бәсеңдету",
+                    "en": "to ease"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бюджет, смета",
+                    "kk": "бюджет, смета",
+                    "en": "budget"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "economy-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Покупателей больше, чем товара:",
+                "kk": "Сатып алушы тауардан көп:",
+                "en": "There are more buyers than goods:"
+              },
+              "explanation": {
+                "ru": "供 — предложение, 求 — спрос.",
+                "kk": "供 — ұсыныс, 求 — сұраныс.",
+                "en": "供: supply, 求: demand."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "从宏观上看",
+                    "kk": "从宏观上看",
+                    "en": "从宏观上看"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "供不应求",
+                    "kk": "供不应求",
+                    "en": "供不应求"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "减少支出",
+                    "kk": "减少支出",
+                    "en": "减少支出"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "economy-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Отношения двух стран смягчились».",
+                "kk": "«Екі елдің қатынасы жұмсарды» сөйлемін құрастырыңыз.",
+                "en": "Build “Relations between the two countries have eased a lot”."
+              },
+              "explanation": {
+                "ru": "缓和了很多 — намного мягче.",
+                "kk": "缓和了很多 — едәуір жұмсарды.",
+                "en": "缓和了很多: eased a lot."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "很多",
+                    "kk": "很多",
+                    "en": "很多"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "缓和了",
+                    "kk": "缓和了",
+                    "en": "缓和了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "关系",
+                    "kk": "关系",
+                    "en": "关系"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "两国的",
+                    "kk": "两国的",
+                    "en": "两国的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "economy-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мы не превысили смету»: 没有超过___。",
+                "kk": "«Сметадан асқан жоқпыз»: 没有超过___。",
+                "en": "“We didn’t go over budget”: 没有超过___。"
+              },
+              "explanation": {
+                "ru": "预算 — смета.",
+                "kk": "预算 — смета.",
+                "en": "预算: budget."
+              },
+              "kind": "gap",
+              "accepted": [
+                "预算"
+              ]
+            },
+            {
+              "id": "economy-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «расходы».",
+                "kk": "Иероглифпен жазыңыз: «шығын, шығыс».",
+                "en": "Write in Chinese characters: “expenses”."
+              },
+              "explanation": {
+                "ru": "开支 (kāizhī) — расходы.",
+                "kk": "开支 (kāizhī) — шығын, шығыс.",
+                "en": "开支 (kāizhī) — expenses."
+              },
+              "kind": "input",
+              "accepted": [
+                "开支"
+              ]
+            },
+            {
+              "id": "economy-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个月的支出比收入多。 Что было в этом месяце?",
+                "kk": "A: 这个月的支出比收入多。 Бұл айда не болды?",
+                "en": "A: 这个月的支出比收入多。 What happened this month?"
+              },
+              "explanation": {
+                "ru": "支出 — расход.",
+                "kk": "支出 — шығыс.",
+                "en": "支出: spending."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Больше заработали",
+                    "kk": "Көбірек тапты",
+                    "en": "They earned more"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Ничего не покупали",
+                    "kk": "Ештеңе алмады",
+                    "en": "They bought nothing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Потратили больше, чем получили",
+                    "kk": "Табыстан көп жұмсады",
+                    "en": "They spent more than they earned"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-goods",
+      "draft": {
+        "title": {
+          "ru": "Товары",
+          "kk": "Тауарлар",
+          "en": "Goods"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: оценить товар: цену, качество, марку.",
+                "kk": "Мақсат: тауардың бағасын, сапасын, маркасын бағалау.",
+                "en": "Goal: judge goods by price, quality and brand."
+              },
+              "hanzi": "这家店的东西物美价廉。",
+              "pinyin": "Zhè jiā diàn de dōngxi wù měi jià lián.",
+              "translation": {
+                "ru": "В этом магазине всё хорошо и недорого.",
+                "kk": "Бұл дүкеннің заттары сапалы әрі арзан.",
+                "en": "This shop’s things are good and cheap."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "商标",
+                  "pinyin": "shāngbiāo",
+                  "translation": {
+                    "ru": "товарный знак",
+                    "kk": "тауар белгісі",
+                    "en": "trademark"
+                  }
+                },
+                {
+                  "hanzi": "畅销",
+                  "pinyin": "chàngxiāo",
+                  "translation": {
+                    "ru": "хорошо продаваться",
+                    "kk": "жақсы өту (тауар)",
+                    "en": "to sell well"
+                  }
+                },
+                {
+                  "hanzi": "批发",
+                  "pinyin": "pīfā",
+                  "translation": {
+                    "ru": "опт, оптом",
+                    "kk": "көтерме сауда",
+                    "en": "wholesale"
+                  }
+                },
+                {
+                  "hanzi": "推销",
+                  "pinyin": "tuīxiāo",
+                  "translation": {
+                    "ru": "продвигать товар",
+                    "kk": "тауарды өткізу, ұсыну",
+                    "en": "to promote sales"
+                  }
+                },
+                {
+                  "hanzi": "次品",
+                  "pinyin": "cìpǐn",
+                  "translation": {
+                    "ru": "брак (товар)",
+                    "kk": "ақаулы тауар",
+                    "en": "defective goods"
+                  }
+                },
+                {
+                  "hanzi": "品种",
+                  "pinyin": "pǐnzhǒng",
+                  "translation": {
+                    "ru": "сорт, вид",
+                    "kk": "сұрып, түр",
+                    "en": "variety, breed"
+                  }
+                },
+                {
+                  "hanzi": "昂贵",
+                  "pinyin": "ángguì",
+                  "translation": {
+                    "ru": "дорогой",
+                    "kk": "қымбат",
+                    "en": "costly"
+                  }
+                },
+                {
+                  "hanzi": "物美价廉",
+                  "pinyin": "wù měi jià lián",
+                  "translation": {
+                    "ru": "хороший и недорогой",
+                    "kk": "сапалы әрі арзан",
+                    "en": "good and inexpensive"
+                  }
+                },
+                {
+                  "hanzi": "实惠",
+                  "pinyin": "shíhuì",
+                  "translation": {
+                    "ru": "выгодный",
+                    "kk": "тиімді, қолайлы",
+                    "en": "good value"
+                  }
+                },
+                {
+                  "hanzi": "采购",
+                  "pinyin": "cǎigòu",
+                  "translation": {
+                    "ru": "закупать",
+                    "kk": "сатып алу (көтерме)",
+                    "en": "to purchase"
+                  }
+                },
+                {
+                  "hanzi": "成本",
+                  "pinyin": "chéngběn",
+                  "translation": {
+                    "ru": "себестоимость",
+                    "kk": "өзіндік құн",
+                    "en": "cost"
+                  }
+                },
+                {
+                  "hanzi": "成交",
+                  "pinyin": "chéngjiāo",
+                  "translation": {
+                    "ru": "заключить сделку",
+                    "kk": "келісімге келу (сауда)",
+                    "en": "to strike a deal"
+                  }
+                },
+                {
+                  "hanzi": "名副其实",
+                  "pinyin": "míng fù qí shí",
+                  "translation": {
+                    "ru": "соответствующий своему имени",
+                    "kk": "атына заты сай",
+                    "en": "worthy of the name"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "名副其实的…; 降低成本",
+                "kk": "名副其实的…; 降低成本",
+                "en": "名副其实的…; 降低成本"
+              },
+              "text": {
+                "ru": "名副其实的专家 — настоящий специалист, не только по названию. 降低成本 — снизить себестоимость. 向顾客推销商品 — предлагать товар покупателям. 批发价 — оптовая цена. 昂贵 — книжное 贵. 实惠 — выгодно по деньгам: 又好又实惠. 畅销书 — бестселлер. 成交！ — «По рукам!».",
+                "kk": "名副其实的专家 — нағыз маман. 降低成本 — өзіндік құнды төмендету. 向顾客推销商品 — сатып алушыға тауар ұсыну. 昂贵 — 贵 сөзінің кітаби түрі. 实惠 — ақшаға тиімді: 又好又实惠. 畅销书 — бестселлер. 批发价 — көтерме баға. 成交！ — «Келістік!».",
+                "en": "名副其实的专家 is a true expert, not in name only. 降低成本 is to cut costs. 向顾客推销商品 is to push goods to customers. 昂贵 is formal for 贵. 实惠 is good value: 又好又实惠. 畅销书 is a bestseller. 批发价 is the wholesale price. 成交！ is “Deal!”."
+              },
+              "hanzi": "他是名副其实的专家。",
+              "pinyin": "Tā shì míng fù qí shí de zhuānjiā.",
+              "translation": {
+                "ru": "Он настоящий специалист.",
+                "kk": "Ол — нағыз маман.",
+                "en": "He is an expert worthy of the name."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，我来采购茶叶。\nB：欢迎！我们品种很多。这种最畅销，物美价廉。\nA：这种商标我没见过。会不会有次品？\nB：放心，我们是名副其实的老店，从不推销次品。\nA：批发多少钱？\nB：一斤八十，成本就要七十五！\nA：还是有点儿昂贵。我买一百斤，能不能实惠点儿？\nB：那就七十八吧。\nA：成交！",
+              "pinyin": "A: Nín hǎo, wǒ lái cǎigòu cháyè.\nB: Huānyíng! Wǒmen pǐnzhǒng hěn duō. Zhè zhǒng zuì chàngxiāo, wù měi jià lián.\nA: Zhè zhǒng shāngbiāo wǒ méi jiàn guo. Huì bu huì yǒu cìpǐn?\nB: Fàngxīn, wǒmen shì míng fù qí shí de lǎo diàn, cóng bù tuīxiāo cìpǐn.\nA: Pīfā duōshao qián?\nB: Yì jīn bāshí, chéngběn jiù yào qīshíwǔ!\nA: Háishi yǒudiǎnr ángguì. Wǒ mǎi yìbǎi jīn, néng bu néng shíhuì diǎnr?\nB: Nà jiù qīshíbā ba.\nA: Chéngjiāo!",
+              "translation": {
+                "ru": "A: Здравствуйте, я приехал закупить чай.\nB: Добро пожаловать! Сортов много. Этот продаётся лучше всех, хороший и недорогой.\nA: Такой марки не видел. Брака не будет?\nB: Не волнуйтесь, мы магазин с настоящей историей и брак не продаём.\nA: Почём оптом?\nB: Восемьдесят за полкило, одна себестоимость семьдесят пять!\nA: Всё-таки дороговато. Возьму пятьдесят килограммов, уступите?\nB: Тогда семьдесят восемь.\nA: По рукам!",
+                "kk": "A: Сәлеметсіз бе, шай сатып алуға келдім.\nB: Қош келдіңіз! Сұрпы көп. Мынау ең өтімдісі, сапалы әрі арзан.\nA: Бұл белгіні көрмеппін. Ақаулысы болмай ма?\nB: Алаңдамаңыз, біз атына заты сай ескі дүкенбіз, ақаулы тауар сатпаймыз.\nA: Көтерме бағасы қанша?\nB: Жарты келісі сексен, өзіндік құны ғана жетпіс бес!\nA: Бәрібір қымбаттау. Елу келі аламын, тиімдірек бола ма?\nB: Онда жетпіс сегіз.\nA: Келістік!",
+                "en": "A: Hello, I’m here to purchase tea.\nB: Welcome! We have many varieties. This one sells best, good and inexpensive.\nA: I’ve never seen this brand. Could there be defective goods?\nB: Rest assured, we’re an old shop worthy of the name and never push bad goods.\nA: What’s the wholesale price?\nB: Eighty per half-kilo; the cost alone is seventy-five!\nA: Still a bit costly. I’ll take fifty kilos. Can you do better?\nB: Seventy-eight, then.\nA: Deal!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "goods-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "商标 — товарный знак; 批发 — опт, оптом; 次品 — брак (товар); 成本 — себестоимость.",
+                "kk": "商标 — тауар белгісі; 批发 — көтерме сауда; 次品 — ақаулы тауар; 成本 — өзіндік құн.",
+                "en": "商标 — trademark; 批发 — wholesale; 次品 — defective goods; 成本 — cost."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "商标",
+                    "kk": "商标",
+                    "en": "商标"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "批发",
+                    "kk": "批发",
+                    "en": "批发"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "次品",
+                    "kk": "次品",
+                    "en": "次品"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "成本",
+                    "kk": "成本",
+                    "en": "成本"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "опт, оптом",
+                    "kk": "көтерме сауда",
+                    "en": "wholesale"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "брак (товар)",
+                    "kk": "ақаулы тауар",
+                    "en": "defective goods"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "себестоимость",
+                    "kk": "өзіндік құн",
+                    "en": "cost"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "товарный знак",
+                    "kk": "тауар белгісі",
+                    "en": "trademark"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "goods-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как похвалить хороший недорогой товар?",
+                "kk": "Сапалы әрі арзан тауарды қалай мақтайды?",
+                "en": "How do you praise a good cheap item?"
+              },
+              "explanation": {
+                "ru": "物美 — хорош, 价廉 — дёшев.",
+                "kk": "物美 — сапалы, 价廉 — арзан.",
+                "en": "物美: good, 价廉: cheap."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "物美价廉",
+                    "kk": "物美价廉",
+                    "en": "物美价廉"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "名副其实",
+                    "kk": "名副其实",
+                    "en": "名副其实"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "供不应求",
+                    "kk": "供不应求",
+                    "en": "供不应求"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "goods-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Компании нужно снизить себестоимость».",
+                "kk": "«Компания өзіндік құнды төмендетуі керек» сөйлемін құрастырыңыз.",
+                "en": "Build “The company must find a way to cut costs”."
+              },
+              "explanation": {
+                "ru": "降低成本 — снизить затраты.",
+                "kk": "降低成本 — шығынды азайту.",
+                "en": "降低成本: cut costs."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "降低成本",
+                    "kk": "降低成本",
+                    "en": "降低成本"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "想办法",
+                    "kk": "想办法",
+                    "en": "想办法"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "必须",
+                    "kk": "必须",
+                    "en": "必须"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "公司",
+                    "kk": "公司",
+                    "en": "公司"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "goods-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Эта книга хорошо продаётся»: 这本书很___。",
+                "kk": "«Бұл кітап жақсы өтеді»: 这本书很___。",
+                "en": "“This book sells well”: 这本书很___。"
+              },
+              "explanation": {
+                "ru": "畅销 — хорошо продаваться.",
+                "kk": "畅销 — жақсы өту.",
+                "en": "畅销: to sell well."
+              },
+              "kind": "gap",
+              "accepted": [
+                "畅销"
+              ]
+            },
+            {
+              "id": "goods-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «хорошо продаваться».",
+                "kk": "Иероглифпен жазыңыз: «жақсы өту (тауар)».",
+                "en": "Write in Chinese characters: “to sell well”."
+              },
+              "explanation": {
+                "ru": "畅销 (chàngxiāo) — хорошо продаваться.",
+                "kk": "畅销 (chàngxiāo) — жақсы өту (тауар).",
+                "en": "畅销 (chàngxiāo) — to sell well."
+              },
+              "kind": "input",
+              "accepted": [
+                "畅销"
+              ]
+            },
+            {
+              "id": "goods-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我买的杯子是次品，我要退货。 Что с чашкой?",
+                "kk": "A: 我买的杯子是次品，我要退货。 Кесеге не болған?",
+                "en": "A: 我买的杯子是次品，我要退货。 What about the cup?"
+              },
+              "explanation": {
+                "ru": "次品 — брак.",
+                "kk": "次品 — ақаулы тауар.",
+                "en": "次品: defective goods."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дорогая",
+                    "kk": "Қымбат",
+                    "en": "It is costly"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Бракованная",
+                    "kk": "Ақаулы",
+                    "en": "It is defective"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень красивая",
+                    "kk": "Өте әдемі",
+                    "en": "It is very pretty"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-market",
+      "draft": {
+        "title": {
+          "ru": "Торговля",
+          "kk": "Сауда",
+          "en": "Trade"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсуждать сделку и её выгоду.",
+                "kk": "Мақсат: мәміле мен пайдасын талқылау.",
+                "en": "Goal: discuss a deal and whether it pays."
+              },
+              "hanzi": "这笔交易很合算。",
+              "pinyin": "Zhè bǐ jiāoyì hěn hésuàn.",
+              "translation": {
+                "ru": "Это выгодная сделка.",
+                "kk": "Бұл мәміле тиімді.",
+                "en": "This deal is well worth it."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "垄断",
+                  "pinyin": "lǒngduàn",
+                  "translation": {
+                    "ru": "монополия, монополизировать",
+                    "kk": "монополия",
+                    "en": "to monopolise"
+                  }
+                },
+                {
+                  "hanzi": "交易",
+                  "pinyin": "jiāoyì",
+                  "translation": {
+                    "ru": "сделка, торговать",
+                    "kk": "мәміле, сауда",
+                    "en": "deal, to trade"
+                  }
+                },
+                {
+                  "hanzi": "洽谈",
+                  "pinyin": "qiàtán",
+                  "translation": {
+                    "ru": "вести переговоры",
+                    "kk": "келіссөз жүргізу",
+                    "en": "to negotiate"
+                  }
+                },
+                {
+                  "hanzi": "磋商",
+                  "pinyin": "cuōshāng",
+                  "translation": {
+                    "ru": "консультации, совещаться",
+                    "kk": "кеңесу, келісу",
+                    "en": "to consult"
+                  }
+                },
+                {
+                  "hanzi": "合算",
+                  "pinyin": "hésuàn",
+                  "translation": {
+                    "ru": "выгодный",
+                    "kk": "тиімді",
+                    "en": "worthwhile"
+                  }
+                },
+                {
+                  "hanzi": "代价",
+                  "pinyin": "dàijià",
+                  "translation": {
+                    "ru": "цена (усилий, жертв)",
+                    "kk": "құн, төлем (ауысп.)",
+                    "en": "price, cost (sacrifice)"
+                  }
+                },
+                {
+                  "hanzi": "回报",
+                  "pinyin": "huíbào",
+                  "translation": {
+                    "ru": "отдача, отблагодарить",
+                    "kk": "қайтарым",
+                    "en": "return, to repay"
+                  }
+                },
+                {
+                  "hanzi": "得不偿失",
+                  "pinyin": "dé bù cháng shī",
+                  "translation": {
+                    "ru": "не стоит потерь",
+                    "kk": "пайдасынан зияны көп",
+                    "en": "the gain isn’t worth the loss"
+                  }
+                },
+                {
+                  "hanzi": "索取",
+                  "pinyin": "suǒqǔ",
+                  "translation": {
+                    "ru": "требовать, запрашивать",
+                    "kk": "талап етіп алу",
+                    "en": "to ask for, to demand"
+                  }
+                },
+                {
+                  "hanzi": "赠送",
+                  "pinyin": "zèngsòng",
+                  "translation": {
+                    "ru": "дарить",
+                    "kk": "сыйға беру",
+                    "en": "to give as a gift"
+                  }
+                },
+                {
+                  "hanzi": "秤",
+                  "pinyin": "chèng",
+                  "translation": {
+                    "ru": "весы",
+                    "kk": "таразы",
+                    "en": "scales"
+                  }
+                },
+                {
+                  "hanzi": "贩卖",
+                  "pinyin": "fànmài",
+                  "translation": {
+                    "ru": "торговать (часто незаконно)",
+                    "kk": "сату (көбіне заңсыз)",
+                    "en": "to peddle, to traffic"
+                  }
+                },
+                {
+                  "hanzi": "走私",
+                  "pinyin": "zǒusī",
+                  "translation": {
+                    "ru": "контрабанда",
+                    "kk": "контрабанда",
+                    "en": "to smuggle"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "付出代价; 就…进行磋商",
+                "kk": "付出代价; 就…进行磋商",
+                "en": "付出代价; 就…进行磋商"
+              },
+              "text": {
+                "ru": "付出很大的代价 — дорого заплатить (не деньгами). 就价格进行磋商 — вести переговоры о цене; 洽谈 — деловые переговоры: 洽谈业务. 不求回报 — не ждать отдачи. 向公司索取资料 — запросить материалы у компании. 赠送 — официально «дарить», 送 — в речи. 贩卖 и 走私 — о незаконном. 一台秤 — одни весы. 得不偿失 — вывод: выгода меньше потерь.",
+                "kk": "付出很大的代价 — қымбатқа түсу (ақша емес). 就价格进行磋商 — баға туралы келіссөз; 洽谈 — іскери келіссөз: 洽谈业务. 不求回报 — қайтарым күтпеу. 向公司索取资料 — компаниядан материал сұрату. 赠送 — ресми «сыйлау», 送 — ауызекі. 贩卖 мен 走私 — заңсыз іс туралы. 一台秤 — бір таразы. 得不偿失 — зияны пайдасынан көп.",
+                "en": "付出很大的代价 is to pay a high price (not in money). 就价格进行磋商 is to hold talks on price; 洽谈 is business talks: 洽谈业务. 不求回报 is to expect nothing in return. 向公司索取资料 is to request material from a firm. 赠送 is formal for giving, 送 is colloquial. 贩卖 and 走私 are illegal. 一台秤 is a set of scales. 得不偿失 sums up a bad bargain."
+              },
+              "hanzi": "为了钱失去健康，得不偿失。",
+              "pinyin": "Wèile qián shīqù jiànkāng, dé bù cháng shī.",
+              "translation": {
+                "ru": "Терять здоровье ради денег себе дороже.",
+                "kk": "Ақша үшін денсаулықтан айырылу тиімсіз.",
+                "en": "Losing your health for money isn’t worth it."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：昨天的洽谈怎么样？\nB：双方磋商了三个小时，交易基本定了。\nA：价格合算吗？\nB：还可以。他们还赠送我们一台新秤。\nA：以前一家大公司垄断市场，小店没有机会。\nB：现在好多了。不过有人走私、贩卖便宜货，你可别买。\nA：当然！为了一点儿钱付出那么大的代价，得不偿失。\nB：做生意不能只知道索取，对顾客好，才有回报。",
+              "pinyin": "A: Zuótiān de qiàtán zěnmeyàng?\nB: Shuāngfāng cuōshāng le sān ge xiǎoshí, jiāoyì jīběn dìng le.\nA: Jiàgé hésuàn ma?\nB: Hái kěyǐ. Tāmen hái zèngsòng wǒmen yì tái xīn chèng.\nA: Yǐqián yì jiā dà gōngsī lǒngduàn shìchǎng, xiǎo diàn méiyǒu jīhuì.\nB: Xiànzài hǎo duō le. Búguò yǒu rén zǒusī, fànmài piányi huò, nǐ kě bié mǎi.\nA: Dāngrán! Wèile yìdiǎnr qián fùchū nàme dà de dàijià, dé bù cháng shī.\nB: Zuò shēngyi bù néng zhǐ zhīdào suǒqǔ, duì gùkè hǎo, cái yǒu huíbào.",
+              "translation": {
+                "ru": "A: Как вчерашние переговоры?\nB: Стороны совещались три часа, сделка почти решена.\nA: Цена выгодная?\nB: Неплохая. Ещё и новые весы нам дарят.\nA: Раньше рынок захватила одна крупная компания, у лавок не было шанса.\nB: Теперь лучше. Но кто-то торгует дешёвой контрабандой, ты её не бери.\nA: Конечно! Платить такую цену ради мелочи себе дороже.\nB: В торговле нельзя только брать: будешь добр к покупателям, будет и отдача.",
+                "kk": "A: Кешегі келіссөз қалай өтті?\nB: Екі жақ үш сағат кеңесті, мәміле негізінен шешілді.\nA: Бағасы тиімді ме?\nB: Жаман емес. Бізге жаңа таразы да сыйлайды.\nA: Бұрын нарықты бір ірі компания иемденіп, шағын дүкенде мүмкіндік болмайтын.\nB: Қазір жақсырақ. Бірақ арзан контрабанда сататындар бар, алма.\nA: Әрине! Аз ақша үшін сонша құн төлеудің пайдасынан зияны көп.\nB: Саудада тек ала беруге болмайды, сатып алушыға жақсы болсаң, қайтарымы болады.",
+                "en": "A: How did yesterday’s talks go?\nB: Both sides consulted for three hours and the deal is basically settled.\nA: Is the price worthwhile?\nB: Not bad. They’re also giving us new scales.\nA: One big company used to monopolise the market and small shops had no chance.\nB: It’s much better now. But some people peddle cheap smuggled goods, so don’t buy those.\nA: Of course! Paying such a price for a little money isn’t worth it.\nB: In business you can’t only take: treat customers well and there’s a return."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "market-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "交易 — сделка, торговать; 垄断 — монополия, монополизировать; 赠送 — дарить; 走私 — контрабанда.",
+                "kk": "交易 — мәміле, сауда; 垄断 — монополия; 赠送 — сыйға беру; 走私 — контрабанда.",
+                "en": "交易 — deal, to trade; 垄断 — to monopolise; 赠送 — to give as a gift; 走私 — to smuggle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "交易",
+                    "kk": "交易",
+                    "en": "交易"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "垄断",
+                    "kk": "垄断",
+                    "en": "垄断"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "赠送",
+                    "kk": "赠送",
+                    "en": "赠送"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "走私",
+                    "kk": "走私",
+                    "en": "走私"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "монополия, монополизировать",
+                    "kk": "монополия",
+                    "en": "to monopolise"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дарить",
+                    "kk": "сыйға беру",
+                    "en": "to give as a gift"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "контрабанда",
+                    "kk": "контрабанда",
+                    "en": "to smuggle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сделка, торговать",
+                    "kk": "мәміле, сауда",
+                    "en": "deal, to trade"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "market-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Заработал сто, потерял тысячу. Это:",
+                "kk": "Жүз тауып, мың жоғалтты. Бұл:",
+                "en": "He earned a hundred and lost a thousand. That is:"
+              },
+              "explanation": {
+                "ru": "Потери больше выгоды.",
+                "kk": "Зияны пайдасынан көп.",
+                "en": "The loss outweighs the gain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "很合算",
+                    "kk": "很合算",
+                    "en": "很合算"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "有回报",
+                    "kk": "有回报",
+                    "en": "有回报"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "得不偿失",
+                    "kk": "得不偿失",
+                    "en": "得不偿失"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "market-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он дорого за это заплатил».",
+                "kk": "«Ол бұл үшін көп құн төледі» сөйлемін құрастырыңыз.",
+                "en": "Build “He paid a high price for this”."
+              },
+              "explanation": {
+                "ru": "付出代价 — заплатить цену.",
+                "kk": "付出代价 — құнын төлеу.",
+                "en": "付出代价: pay the price."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "很大的代价",
+                    "kk": "很大的代价",
+                    "en": "很大的代价"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "付出了",
+                    "kk": "付出了",
+                    "en": "付出了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "为此",
+                    "kk": "为此",
+                    "en": "为此"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "market-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Покупать здесь выгоднее»: 在这儿买更___。",
+                "kk": "«Мұнда алған тиімдірек»: 在这儿买更___。",
+                "en": "“It’s better value to buy here”: 在这儿买更___。"
+              },
+              "explanation": {
+                "ru": "合算 — выгодный.",
+                "kk": "合算 — тиімді.",
+                "en": "合算: worthwhile."
+              },
+              "kind": "gap",
+              "accepted": [
+                "合算",
+                "实惠",
+                "便宜"
+              ]
+            },
+            {
+              "id": "market-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «отдача, отблагодарить».",
+                "kk": "Иероглифпен жазыңыз: «қайтарым».",
+                "en": "Write in Chinese characters: “return, to repay”."
+              },
+              "explanation": {
+                "ru": "回报 (huíbào) — отдача, отблагодарить.",
+                "kk": "回报 (huíbào) — қайтарым.",
+                "en": "回报 (huíbào) — return, to repay."
+              },
+              "kind": "input",
+              "accepted": [
+                "回报"
+              ]
+            },
+            {
+              "id": "market-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他帮助别人，从来不求回报。 Какой он?",
+                "kk": "A: 他帮助别人，从来不求回报。 Ол қандай?",
+                "en": "A: 他帮助别人，从来不求回报。 What is he like?"
+              },
+              "explanation": {
+                "ru": "不求回报 — ничего взамен.",
+                "kk": "不求回报 — қайтарым күтпейді.",
+                "en": "不求回报: wants nothing in return."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Бескорыстный",
+                    "kk": "Риясыз",
+                    "en": "Selfless"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Жадный",
+                    "kk": "Сараң",
+                    "en": "Greedy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ленивый",
+                    "kk": "Жалқау",
+                    "en": "Lazy"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-contract",
+      "draft": {
+        "title": {
+          "ru": "Договор",
+          "kk": "Келісімшарт",
+          "en": "Contracts"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понять условия договора.",
+                "kk": "Мақсат: келісімшарт талаптарын түсіну.",
+                "en": "Goal: understand the terms of a contract."
+              },
+              "hanzi": "合同签署后马上生效。",
+              "pinyin": "Hétong qiānshǔ hòu mǎshàng shēngxiào.",
+              "translation": {
+                "ru": "Договор вступает в силу сразу после подписания.",
+                "kk": "Келісімшарт қол қойылған соң бірден күшіне енеді.",
+                "en": "The contract takes effect once signed."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "条款",
+                  "pinyin": "tiáokuǎn",
+                  "translation": {
+                    "ru": "пункт, условие",
+                    "kk": "тармақ, талап",
+                    "en": "clause"
+                  }
+                },
+                {
+                  "hanzi": "协议",
+                  "pinyin": "xiéyì",
+                  "translation": {
+                    "ru": "соглашение",
+                    "kk": "келісім",
+                    "en": "agreement"
+                  }
+                },
+                {
+                  "hanzi": "协商",
+                  "pinyin": "xiéshāng",
+                  "translation": {
+                    "ru": "согласовать, обсудить",
+                    "kk": "келісіп шешу",
+                    "en": "to consult, to talk over"
+                  }
+                },
+                {
+                  "hanzi": "签署",
+                  "pinyin": "qiānshǔ",
+                  "translation": {
+                    "ru": "подписать",
+                    "kk": "қол қою",
+                    "en": "to sign"
+                  }
+                },
+                {
+                  "hanzi": "期限",
+                  "pinyin": "qīxiàn",
+                  "translation": {
+                    "ru": "срок",
+                    "kk": "мерзім",
+                    "en": "time limit"
+                  }
+                },
+                {
+                  "hanzi": "生效",
+                  "pinyin": "shēngxiào",
+                  "translation": {
+                    "ru": "вступить в силу",
+                    "kk": "күшіне ену",
+                    "en": "to take effect"
+                  }
+                },
+                {
+                  "hanzi": "作废",
+                  "pinyin": "zuòfèi",
+                  "translation": {
+                    "ru": "стать недействительным",
+                    "kk": "күшін жою",
+                    "en": "to become invalid"
+                  }
+                },
+                {
+                  "hanzi": "违背",
+                  "pinyin": "wéibèi",
+                  "translation": {
+                    "ru": "нарушить, идти вразрез",
+                    "kk": "бұзу, қайшы келу",
+                    "en": "to violate, to go against"
+                  }
+                },
+                {
+                  "hanzi": "公证",
+                  "pinyin": "gōngzhèng",
+                  "translation": {
+                    "ru": "нотариально заверить",
+                    "kk": "нотариуста растау",
+                    "en": "to notarise"
+                  }
+                },
+                {
+                  "hanzi": "盖章",
+                  "pinyin": "gàizhāng",
+                  "translation": {
+                    "ru": "поставить печать",
+                    "kk": "мөр басу",
+                    "en": "to stamp"
+                  }
+                },
+                {
+                  "hanzi": "担保",
+                  "pinyin": "dānbǎo",
+                  "translation": {
+                    "ru": "гарантировать, поручиться",
+                    "kk": "кепілдік беру",
+                    "en": "to guarantee"
+                  }
+                },
+                {
+                  "hanzi": "承诺",
+                  "pinyin": "chéngnuò",
+                  "translation": {
+                    "ru": "обещать, обязательство",
+                    "kk": "уәде беру",
+                    "en": "to promise, commitment"
+                  }
+                },
+                {
+                  "hanzi": "履行",
+                  "pinyin": "lǚxíng",
+                  "translation": {
+                    "ru": "исполнять (обязательства)",
+                    "kk": "орындау (міндетті)",
+                    "en": "to fulfil"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "履行合同; 违背承诺",
+                "kk": "履行合同; 违背承诺",
+                "en": "履行合同; 违背承诺"
+              },
+              "text": {
+                "ru": "Пары глагол + объект: 签署协议, 履行合同, 遵守条款, 违背承诺. 签字 — поставить подпись, 签署 — официально подписать документ. 协议 — соглашение, 合同 — договор с обязательствами. 期限为一年 — срок один год. 过期作废 — после срока недействительно. 用房子担保 — под залог дома. 由双方协商解决 — решается по согласию сторон.",
+                "kk": "Етістік + толықтауыш: 签署协议, 履行合同, 遵守条款, 违背承诺. 签字 — қол қою, 签署 — құжатқа ресми қол қою. 协议 — келісім, 合同 — міндеттемелі шарт. 期限为一年 — мерзімі бір жыл. 过期作废 — мерзімі өтсе жарамсыз. 用房子担保 — үйді кепілге қою. 由双方协商解决 — екі жақ келісіп шешеді.",
+                "en": "Verb + object pairs: 签署协议, 履行合同, 遵守条款, 违背承诺. 签字 is to put one’s name, 签署 to sign officially. 协议 is an agreement, 合同 a binding contract. 期限为一年 is a term of one year. 过期作废 is invalid after expiry. 用房子担保 is to guarantee with a house. 由双方协商解决 is to be settled by both sides."
+              },
+              "hanzi": "他履行了自己的承诺。",
+              "pinyin": "Tā lǚxíng le zìjǐ de chéngnuò.",
+              "translation": {
+                "ru": "Он выполнил своё обещание.",
+                "kk": "Ол уәдесін орындады.",
+                "en": "He fulfilled his promise."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：王律师，这份租房协议您看看，条款有没有问题？\nB：期限是两年，签署后马上生效。盖章了吗？\nA：还没有。需要公证吗？\nB：最好公证一下。您看这条：没有履行合同的，要赔钱。\nA：如果房东违背承诺呢？\nB：先协商，不行就去法院。还有，旧合同从今天起作废。\nA：需要有人担保吗？\nB：不用，有押金就可以。",
+              "pinyin": "A: Wáng lǜshī, zhè fèn zūfáng xiéyì nín kànkan, tiáokuǎn yǒu méiyǒu wèntí?\nB: Qīxiàn shì liǎng nián, qiānshǔ hòu mǎshàng shēngxiào. Gàizhāng le ma?\nA: Hái méiyǒu. Xūyào gōngzhèng ma?\nB: Zuìhǎo gōngzhèng yíxià. Nín kàn zhè tiáo: méiyǒu lǚxíng hétong de, yào péi qián.\nA: Rúguǒ fángdōng wéibèi chéngnuò ne?\nB: Xiān xiéshāng, bù xíng jiù qù fǎyuàn. Háiyǒu, jiù hétong cóng jīntiān qǐ zuòfèi.\nA: Xūyào yǒu rén dānbǎo ma?\nB: Búyòng, yǒu yājīn jiù kěyǐ.",
+              "translation": {
+                "ru": "A: Господин юрист Ван, посмотрите договор аренды, с условиями всё в порядке?\nB: Срок два года, вступает в силу сразу после подписания. Печать есть?\nA: Ещё нет. Нужно заверять у нотариуса?\nB: Лучше заверить. Смотрите: кто не исполнил договор, платит.\nA: А если хозяин нарушит обещание?\nB: Сначала договаривайтесь, не выйдет, тогда в суд. И старый договор с сегодняшнего дня недействителен.\nA: Нужен поручитель?\nB: Нет, достаточно залога.",
+                "kk": "A: Ван заңгер, мына жалдау келісімін қараңызшы, тармақтары дұрыс па?\nB: Мерзімі екі жыл, қол қойылған соң бірден күшіне енеді. Мөр басылды ма?\nA: Әлі жоқ. Нотариус керек пе?\nB: Растатқан дұрыс. Мына тармақ: шартты орындамаған өтемақы төлейді.\nA: Үй иесі уәдесін бұзса ше?\nB: Алдымен келісіп көріңіз, болмаса сотқа. Ескі шарт бүгіннен бастап жарамсыз.\nA: Кепіл болатын адам керек пе?\nB: Жоқ, кепілақы жеткілікті.",
+                "en": "A: Lawyer Wang, could you look at this rental agreement? Are the clauses all right?\nB: The term is two years and it takes effect on signing. Is it stamped?\nA: Not yet. Does it need notarising?\nB: Better to do so. See here: whoever fails to fulfil the contract must pay.\nA: And if the landlord goes back on a promise?\nB: Talk it over first; if that fails, go to court. And the old contract is void from today.\nA: Do I need a guarantor?\nB: No, a deposit is enough."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "contract-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "条款 — пункт, условие; 期限 — срок; 盖章 — поставить печать; 担保 — гарантировать, поручиться.",
+                "kk": "条款 — тармақ, талап; 期限 — мерзім; 盖章 — мөр басу; 担保 — кепілдік беру.",
+                "en": "条款 — clause; 期限 — time limit; 盖章 — to stamp; 担保 — to guarantee."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "条款",
+                    "kk": "条款",
+                    "en": "条款"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "期限",
+                    "kk": "期限",
+                    "en": "期限"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "盖章",
+                    "kk": "盖章",
+                    "en": "盖章"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "担保",
+                    "kk": "担保",
+                    "en": "担保"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "срок",
+                    "kk": "мерзім",
+                    "en": "time limit"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "поставить печать",
+                    "kk": "мөр басу",
+                    "en": "to stamp"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "гарантировать, поручиться",
+                    "kk": "кепілдік беру",
+                    "en": "to guarantee"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пункт, условие",
+                    "kk": "тармақ, талап",
+                    "en": "clause"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "contract-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "С 1 января старый билет не действует:",
+                "kk": "1 қаңтардан ескі билет жарамсыз:",
+                "en": "From 1 January the old ticket is no good:"
+              },
+              "explanation": {
+                "ru": "作废 ↔ 生效.",
+                "kk": "作废 ↔ 生效.",
+                "en": "作废 ↔ 生效."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "旧票作废",
+                    "kk": "旧票作废",
+                    "en": "旧票作废"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "旧票生效",
+                    "kk": "旧票生效",
+                    "en": "旧票生效"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "旧票签署",
+                    "kk": "旧票签署",
+                    "en": "旧票签署"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "contract-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Стороны подписали соглашение».",
+                "kk": "«Екі жақ келісімге қол қойды» сөйлемін құрастырыңыз.",
+                "en": "Build “The two sides formally signed the agreement”."
+              },
+              "explanation": {
+                "ru": "签署 + 协议.",
+                "kk": "签署 + 协议.",
+                "en": "签署 + 协议."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "协议",
+                    "kk": "协议",
+                    "en": "协议"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "签署了",
+                    "kk": "签署了",
+                    "en": "签署了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正式",
+                    "kk": "正式",
+                    "en": "正式"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "双方",
+                    "kk": "双方",
+                    "en": "双方"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "contract-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Срок договора три года»: 合同___是三年。",
+                "kk": "«Шарт мерзімі үш жыл»: 合同___是三年。",
+                "en": "“The contract term is three years”: 合同___是三年。"
+              },
+              "explanation": {
+                "ru": "期限 — срок.",
+                "kk": "期限 — мерзім.",
+                "en": "期限: term."
+              },
+              "kind": "gap",
+              "accepted": [
+                "期限"
+              ]
+            },
+            {
+              "id": "contract-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вступить в силу».",
+                "kk": "Иероглифпен жазыңыз: «күшіне ену».",
+                "en": "Write in Chinese characters: “to take effect”."
+              },
+              "explanation": {
+                "ru": "生效 (shēngxiào) — вступить в силу.",
+                "kk": "生效 (shēngxiào) — күшіне ену.",
+                "en": "生效 (shēngxiào) — to take effect."
+              },
+              "kind": "input",
+              "accepted": [
+                "生效"
+              ]
+            },
+            {
+              "id": "contract-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他答应过我，可是没做到。 Что он сделал?",
+                "kk": "A: 他答应过我，可是没做到。 Ол не істеді?",
+                "en": "A: 他答应过我，可是没做到。 What did he do?"
+              },
+              "explanation": {
+                "ru": "Не сдержал обещания.",
+                "kk": "Уәдесін орындамады.",
+                "en": "He broke his promise."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "履行了合同",
+                    "kk": "履行了合同",
+                    "en": "履行了合同"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "违背了承诺",
+                    "kk": "违背了承诺",
+                    "en": "违背了承诺"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "签署了协议",
+                    "kk": "签署了协议",
+                    "en": "签署了协议"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-money",
+      "draft": {
+        "title": {
+          "ru": "Деньги",
+          "kk": "Ақша",
+          "en": "Pay and benefits"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о зарплате, выплатах и наградах.",
+                "kk": "Мақсат: жалақы, төлем және сыйақы туралы айту.",
+                "en": "Goal: talk about pay, benefits and rewards."
+              },
+              "hanzi": "这家公司薪水高，福利也好。",
+              "pinyin": "Zhè jiā gōngsī xīnshui gāo, fúlì yě hǎo.",
+              "translation": {
+                "ru": "В этой компании высокая зарплата и хороший соцпакет.",
+                "kk": "Бұл компанияда жалақы жоғары, жеңілдіктері де жақсы.",
+                "en": "This company offers high pay and good benefits."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "报酬",
+                  "pinyin": "bàochou",
+                  "translation": {
+                    "ru": "вознаграждение",
+                    "kk": "сыйақы, еңбекақы",
+                    "en": "remuneration"
+                  }
+                },
+                {
+                  "hanzi": "报销",
+                  "pinyin": "bàoxiāo",
+                  "translation": {
+                    "ru": "возместить расходы",
+                    "kk": "шығынды өтеу",
+                    "en": "to reimburse"
+                  }
+                },
+                {
+                  "hanzi": "薪水",
+                  "pinyin": "xīnshui",
+                  "translation": {
+                    "ru": "зарплата",
+                    "kk": "жалақы",
+                    "en": "salary"
+                  }
+                },
+                {
+                  "hanzi": "福利",
+                  "pinyin": "fúlì",
+                  "translation": {
+                    "ru": "льготы, соцпакет",
+                    "kk": "әлеуметтік жеңілдік",
+                    "en": "welfare, benefits"
+                  }
+                },
+                {
+                  "hanzi": "补贴",
+                  "pinyin": "bǔtiē",
+                  "translation": {
+                    "ru": "доплата, субсидия",
+                    "kk": "қосымша төлем",
+                    "en": "subsidy, allowance"
+                  }
+                },
+                {
+                  "hanzi": "补偿",
+                  "pinyin": "bǔcháng",
+                  "translation": {
+                    "ru": "возместить (ущерб)",
+                    "kk": "өтемақы",
+                    "en": "to compensate"
+                  }
+                },
+                {
+                  "hanzi": "偿还",
+                  "pinyin": "chánghuán",
+                  "translation": {
+                    "ru": "вернуть (долг)",
+                    "kk": "қарызды қайтару",
+                    "en": "to repay"
+                  }
+                },
+                {
+                  "hanzi": "缴纳",
+                  "pinyin": "jiǎonà",
+                  "translation": {
+                    "ru": "уплатить (налог, взнос)",
+                    "kk": "төлеу (салық, жарна)",
+                    "en": "to pay (tax, fees)"
+                  }
+                },
+                {
+                  "hanzi": "奖励",
+                  "pinyin": "jiǎnglì",
+                  "translation": {
+                    "ru": "поощрять",
+                    "kk": "марапаттау",
+                    "en": "to reward"
+                  }
+                },
+                {
+                  "hanzi": "奖赏",
+                  "pinyin": "jiǎngshǎng",
+                  "translation": {
+                    "ru": "награда",
+                    "kk": "сыйлық, марапат",
+                    "en": "award"
+                  }
+                },
+                {
+                  "hanzi": "赞助",
+                  "pinyin": "zànzhù",
+                  "translation": {
+                    "ru": "спонсировать",
+                    "kk": "демеушілік ету",
+                    "en": "to sponsor"
+                  }
+                },
+                {
+                  "hanzi": "彩票",
+                  "pinyin": "cǎipiào",
+                  "translation": {
+                    "ru": "лотерейный билет",
+                    "kk": "лотерея билеті",
+                    "en": "lottery ticket"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "中彩票; 由公司报销",
+                "kk": "中彩票; 由公司报销",
+                "en": "中彩票; 由公司报销"
+              },
+              "text": {
+                "ru": "中彩票 — выиграть в лотерею (中 здесь zhòng). 由公司报销 — компания возместит. 补贴 — доплата к чему-то (交通补贴), 补偿 — за потерю или ущерб. 缴纳 — по обязанности: 缴纳学费, 缴纳税款. 偿还贷款 — погасить кредит. 薪水 в речи = 工资. 奖励 — и глагол: 奖励他一千块; 奖赏 — чаще существительное. 不要报酬 — бесплатно, без вознаграждения.",
+                "kk": "中彩票 — лотереядан ұту (中 мұнда zhòng). 由公司报销 — компания өтейді. 补贴 — қосымша төлем (交通补贴), 补偿 — шығын үшін. 缴纳 — міндетті төлем: 缴纳学费, 缴纳税款. 偿还贷款 — несиені өтеу. 薪水 ауызекіде = 工资. 奖励 — етістік те: 奖励他一千块; 奖赏 — көбіне зат есім. 不要报酬 — ақысыз.",
+                "en": "中彩票 is to win the lottery (中 is zhòng here). 由公司报销 is reimbursed by the company. 补贴 is an allowance (交通补贴), 补偿 is for loss or harm. 缴纳 is obligatory: 缴纳学费, 缴纳税款. 偿还贷款 is to repay a loan. 薪水 = 工资. 奖励 is also a verb: 奖励他一千块; 奖赏 is mostly a noun. 不要报酬 is without pay."
+              },
+              "hanzi": "出差的费用由公司报销。",
+              "pinyin": "Chūchāi de fèiyòng yóu gōngsī bàoxiāo.",
+              "translation": {
+                "ru": "Расходы на командировку возместит компания.",
+                "kk": "Іссапар шығынын компания өтейді.",
+                "en": "The company reimburses travel expenses."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：听说你换工作了，薪水怎么样？\nB：不错，福利也好：有交通补贴，出差能报销，做得好还有奖励。\nA：真让人羡慕！我每个月要缴纳房租，还要偿还贷款。\nB：周末加班有补偿吗？\nA：有一点儿报酬。唉，要是能中彩票就好了！\nB：别空想了。我们公司赞助一个比赛，第一名的奖赏是一万块，你去试试？\nA：真的？我马上报名！",
+              "pinyin": "A: Tīngshuō nǐ huàn gōngzuò le, xīnshui zěnmeyàng?\nB: Búcuò, fúlì yě hǎo: yǒu jiāotōng bǔtiē, chūchāi néng bàoxiāo, zuò de hǎo hái yǒu jiǎnglì.\nA: Zhēn ràng rén xiànmù! Wǒ měi ge yuè yào jiǎonà fángzū, hái yào chánghuán dàikuǎn.\nB: Zhōumò jiābān yǒu bǔcháng ma?\nA: Yǒu yìdiǎnr bàochou. Āi, yàoshi néng zhòng cǎipiào jiù hǎo le!\nB: Bié kōngxiǎng le. Wǒmen gōngsī zànzhù yí ge bǐsài, dì yī míng de jiǎngshǎng shì yíwàn kuài, nǐ qù shìshi?\nA: Zhēn de? Wǒ mǎshàng bàomíng!",
+              "translation": {
+                "ru": "A: Говорят, ты сменил работу. Как зарплата?\nB: Неплохо, и условия хорошие: доплата на проезд, командировки возмещают, за успехи премия.\nA: Завидую! Я каждый месяц плачу за жильё и ещё кредит возвращаю.\nB: За работу в выходные что-то дают?\nA: Немного платят. Эх, вот бы выиграть в лотерею!\nB: Хватит мечтать. Наша компания спонсирует конкурс, награда за первое место десять тысяч. Попробуешь?\nA: Правда? Сейчас же запишусь!",
+                "kk": "A: Жұмыс ауыстырыпсың, жалақың қалай?\nB: Жаман емес, жеңілдіктері де жақсы: жолға қосымша ақша, іссапар өтеледі, жақсы істесең сыйақы бар.\nA: Қызығамын! Мен ай сайын пәтерақы төлеп, несие де қайтарамын.\nB: Демалыста істегенге өтемақы бар ма?\nA: Аздап төлейді. Шіркін, лотереядан ұтсам ғой!\nB: Қиялдама. Компаниямыз бір жарысқа демеуші, бірінші орынға он мың. Қатысасың ба?\nA: Шын ба? Қазір тіркелемін!",
+                "en": "A: I hear you changed jobs. How’s the salary?\nB: Not bad, and the benefits are good: a travel allowance, business trips reimbursed, and rewards for good work.\nA: I envy you! Every month I pay rent and repay a loan too.\nB: Are you compensated for weekend overtime?\nA: A little pay. Oh, if only I could win the lottery!\nB: Stop daydreaming. Our company sponsors a contest, and the first prize is ten thousand. Want to try?\nA: Really? I’ll sign up right away!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "money-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "薪水 — зарплата; 报销 — возместить расходы; 彩票 — лотерейный билет; 赞助 — спонсировать.",
+                "kk": "薪水 — жалақы; 报销 — шығынды өтеу; 彩票 — лотерея билеті; 赞助 — демеушілік ету.",
+                "en": "薪水 — salary; 报销 — to reimburse; 彩票 — lottery ticket; 赞助 — to sponsor."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "薪水",
+                    "kk": "薪水",
+                    "en": "薪水"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "报销",
+                    "kk": "报销",
+                    "en": "报销"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "彩票",
+                    "kk": "彩票",
+                    "en": "彩票"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "赞助",
+                    "kk": "赞助",
+                    "en": "赞助"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возместить расходы",
+                    "kk": "шығынды өтеу",
+                    "en": "to reimburse"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лотерейный билет",
+                    "kk": "лотерея билеті",
+                    "en": "lottery ticket"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "спонсировать",
+                    "kk": "демеушілік ету",
+                    "en": "to sponsor"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "зарплата",
+                    "kk": "жалақы",
+                    "en": "salary"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "money-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Вернуть кредит банку:",
+                "kk": "Банкке несие қайтару:",
+                "en": "To pay back a bank loan:"
+              },
+              "explanation": {
+                "ru": "偿还 — вернуть долг.",
+                "kk": "偿还 — қарыз қайтару.",
+                "en": "偿还: to repay."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "缴纳学费",
+                    "kk": "缴纳学费",
+                    "en": "缴纳学费"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "赞助银行",
+                    "kk": "赞助银行",
+                    "en": "赞助银行"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "偿还贷款",
+                    "kk": "偿还贷款",
+                    "en": "偿还贷款"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "money-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Компания наградила его тысячей юаней».",
+                "kk": "«Компания оны мың юаньмен марапаттады» сөйлемін құрастырыңыз.",
+                "en": "Build “The company rewarded him with a thousand yuan”."
+              },
+              "explanation": {
+                "ru": "奖励 + кого + что.",
+                "kk": "奖励 + кімді + не.",
+                "en": "奖励 + whom + what."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一千块钱",
+                    "kk": "一千块钱",
+                    "en": "一千块钱"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "奖励了",
+                    "kk": "奖励了",
+                    "en": "奖励了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "公司",
+                    "kk": "公司",
+                    "en": "公司"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "money-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он выиграл в лотерею»: 他中了___。",
+                "kk": "«Ол лотереядан ұтты»: 他中了___。",
+                "en": "“He won the lottery”: 他中了___。"
+              },
+              "explanation": {
+                "ru": "彩票 — лотерейный билет.",
+                "kk": "彩票 — лотерея билеті.",
+                "en": "彩票: lottery ticket."
+              },
+              "kind": "gap",
+              "accepted": [
+                "彩票"
+              ]
+            },
+            {
+              "id": "money-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «льготы, соцпакет».",
+                "kk": "Иероглифпен жазыңыз: «әлеуметтік жеңілдік».",
+                "en": "Write in Chinese characters: “welfare, benefits”."
+              },
+              "explanation": {
+                "ru": "福利 (fúlì) — льготы, соцпакет.",
+                "kk": "福利 (fúlì) — әлеуметтік жеңілдік.",
+                "en": "福利 (fúlì) — welfare, benefits."
+              },
+              "kind": "input",
+              "accepted": [
+                "福利"
+              ]
+            },
+            {
+              "id": "money-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 Что есть у сотрудников?",
+                "kk": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 Қызметкерлерде не бар?",
+                "en": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 What do staff get?"
+              },
+              "explanation": {
+                "ru": "补贴 — доплата.",
+                "kk": "补贴 — қосымша төлем.",
+                "en": "补贴: allowance."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Доплата",
+                    "kk": "Қосымша төлем",
+                    "en": "An allowance"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Полное возмещение",
+                    "kk": "Толық өтеу",
+                    "en": "Full reimbursement"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Бесплатная машина",
+                    "kk": "Тегін көлік",
+                    "en": "A free car"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module19-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 19",
+          "kk": "Қорытынды тест: HSK 6, 19-модуль",
+          "en": "Final quiz: HSK 6, module 19"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 91–95 раздела HSK 6: экономика, товары, торговля, договор и деньги. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 91–95 сабақтары бойынша 10 тапсырма бар: экономика, тауар, сауда, келісімшарт және ақша. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 91–95 of the HSK 6 section: the economy, goods, trade, contracts and pay. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "economy-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Покупателей больше, чем товара:",
+                "kk": "Сатып алушы тауардан көп:",
+                "en": "There are more buyers than goods:"
+              },
+              "explanation": {
+                "ru": "供 — предложение, 求 — спрос.",
+                "kk": "供 — ұсыныс, 求 — сұраныс.",
+                "en": "供: supply, 求: demand."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "从宏观上看",
+                    "kk": "从宏观上看",
+                    "en": "从宏观上看"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "供不应求",
+                    "kk": "供不应求",
+                    "en": "供不应求"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "减少支出",
+                    "kk": "减少支出",
+                    "en": "减少支出"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "economy-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Отношения двух стран смягчились».",
+                "kk": "«Екі елдің қатынасы жұмсарды» сөйлемін құрастырыңыз.",
+                "en": "Build “Relations between the two countries have eased a lot”."
+              },
+              "explanation": {
+                "ru": "缓和了很多 — намного мягче.",
+                "kk": "缓和了很多 — едәуір жұмсарды.",
+                "en": "缓和了很多: eased a lot."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "很多",
+                    "kk": "很多",
+                    "en": "很多"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "缓和了",
+                    "kk": "缓和了",
+                    "en": "缓和了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "关系",
+                    "kk": "关系",
+                    "en": "关系"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "两国的",
+                    "kk": "两国的",
+                    "en": "两国的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "goods-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Эта книга хорошо продаётся»: 这本书很___。",
+                "kk": "«Бұл кітап жақсы өтеді»: 这本书很___。",
+                "en": "“This book sells well”: 这本书很___。"
+              },
+              "explanation": {
+                "ru": "畅销 — хорошо продаваться.",
+                "kk": "畅销 — жақсы өту.",
+                "en": "畅销: to sell well."
+              },
+              "kind": "gap",
+              "accepted": [
+                "畅销"
+              ]
+            },
+            {
+              "id": "goods-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我买的杯子是次品，我要退货。 Что с чашкой?",
+                "kk": "A: 我买的杯子是次品，我要退货。 Кесеге не болған?",
+                "en": "A: 我买的杯子是次品，我要退货。 What about the cup?"
+              },
+              "explanation": {
+                "ru": "次品 — брак.",
+                "kk": "次品 — ақаулы тауар.",
+                "en": "次品: defective goods."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дорогая",
+                    "kk": "Қымбат",
+                    "en": "It is costly"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Бракованная",
+                    "kk": "Ақаулы",
+                    "en": "It is defective"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень красивая",
+                    "kk": "Өте әдемі",
+                    "en": "It is very pretty"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "market-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "交易 — сделка, торговать; 垄断 — монополия, монополизировать; 赠送 — дарить; 走私 — контрабанда.",
+                "kk": "交易 — мәміле, сауда; 垄断 — монополия; 赠送 — сыйға беру; 走私 — контрабанда.",
+                "en": "交易 — deal, to trade; 垄断 — to monopolise; 赠送 — to give as a gift; 走私 — to smuggle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "交易",
+                    "kk": "交易",
+                    "en": "交易"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "垄断",
+                    "kk": "垄断",
+                    "en": "垄断"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "赠送",
+                    "kk": "赠送",
+                    "en": "赠送"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "走私",
+                    "kk": "走私",
+                    "en": "走私"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "монополия, монополизировать",
+                    "kk": "монополия",
+                    "en": "to monopolise"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дарить",
+                    "kk": "сыйға беру",
+                    "en": "to give as a gift"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "контрабанда",
+                    "kk": "контрабанда",
+                    "en": "to smuggle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сделка, торговать",
+                    "kk": "мәміле, сауда",
+                    "en": "deal, to trade"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "market-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Заработал сто, потерял тысячу. Это:",
+                "kk": "Жүз тауып, мың жоғалтты. Бұл:",
+                "en": "He earned a hundred and lost a thousand. That is:"
+              },
+              "explanation": {
+                "ru": "Потери больше выгоды.",
+                "kk": "Зияны пайдасынан көп.",
+                "en": "The loss outweighs the gain."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "很合算",
+                    "kk": "很合算",
+                    "en": "很合算"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "有回报",
+                    "kk": "有回报",
+                    "en": "有回报"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "得不偿失",
+                    "kk": "得不偿失",
+                    "en": "得不偿失"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "contract-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Стороны подписали соглашение».",
+                "kk": "«Екі жақ келісімге қол қойды» сөйлемін құрастырыңыз.",
+                "en": "Build “The two sides formally signed the agreement”."
+              },
+              "explanation": {
+                "ru": "签署 + 协议.",
+                "kk": "签署 + 协议.",
+                "en": "签署 + 协议."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "协议",
+                    "kk": "协议",
+                    "en": "协议"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "签署了",
+                    "kk": "签署了",
+                    "en": "签署了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正式",
+                    "kk": "正式",
+                    "en": "正式"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "双方",
+                    "kk": "双方",
+                    "en": "双方"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "contract-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Срок договора три года»: 合同___是三年。",
+                "kk": "«Шарт мерзімі үш жыл»: 合同___是三年。",
+                "en": "“The contract term is three years”: 合同___是三年。"
+              },
+              "explanation": {
+                "ru": "期限 — срок.",
+                "kk": "期限 — мерзім.",
+                "en": "期限: term."
+              },
+              "kind": "gap",
+              "accepted": [
+                "期限"
+              ]
+            },
+            {
+              "id": "money-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 Что есть у сотрудников?",
+                "kk": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 Қызметкерлерде не бар?",
+                "en": "A: 路费公司给报销吗？ B: 不报销，不过有补贴。 What do staff get?"
+              },
+              "explanation": {
+                "ru": "补贴 — доплата.",
+                "kk": "补贴 — қосымша төлем.",
+                "en": "补贴: allowance."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Доплата",
+                    "kk": "Қосымша төлем",
+                    "en": "An allowance"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Полное возмещение",
+                    "kk": "Толық өтеу",
+                    "en": "Full reimbursement"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Бесплатная машина",
+                    "kk": "Тегін көлік",
+                    "en": "A free car"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "money-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «льготы, соцпакет».",
+                "kk": "Иероглифпен жазыңыз: «әлеуметтік жеңілдік».",
+                "en": "Write in Chinese characters: “welfare, benefits”."
+              },
+              "explanation": {
+                "ru": "福利 (fúlì) — льготы, соцпакет.",
+                "kk": "福利 (fúlì) — әлеуметтік жеңілдік.",
+                "en": "福利 (fúlì) — welfare, benefits."
+              },
+              "kind": "input",
+              "accepted": [
+                "福利"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

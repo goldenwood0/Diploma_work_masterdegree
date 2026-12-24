@@ -25,7 +25,7 @@ function walk(node) {
   if (Array.isArray(node.accepted)) accepted.push(...node.accepted);
   Object.values(node).forEach(walk);
 }
-const files = ['hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5'].flatMap(level => fs.readdirSync(`docs/${level}-content`).filter(name => /^module\d+\.json$/.test(name)).map(name => `docs/${level}-content/${name}`));
+const files = ['hsk1', 'hsk2', 'hsk3', 'hsk4', 'hsk5', 'hsk6'].flatMap(level => fs.readdirSync(`docs/${level}-content`).filter(name => /^module\d+\.json$/.test(name)).map(name => `docs/${level}-content/${name}`));
 for (const file of ['docs/hsk1-audit/proposed-content.json', ...files]) walk(JSON.parse(fs.readFileSync(file, 'utf8')));
 for (const match of fs.readFileSync('server/seed-quizzes.ts', 'utf8').matchAll(/accepted: \[([^\]]*)\]/g)) accepted.push(...[...match[1].matchAll(/'([^']+)'/g)].map(m => m[1]));
 const hanziAnswers = [...new Set(accepted.filter(a => /^\p{Script=Han}+$/u.test(a)))];

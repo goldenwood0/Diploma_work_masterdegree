@@ -1,0 +1,2861 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-clinic",
+      "draft": {
+        "title": {
+          "ru": "В клинике",
+          "kk": "Емханада",
+          "en": "In the clinic"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать разговор о лечении и анализах.",
+                "kk": "Мақсат: емдеу мен талдау туралы әңгімені түсіну.",
+                "en": "Goal: follow talk about treatment and tests."
+              },
+              "hanzi": "医生正在抢救一位昏迷的患者。",
+              "pinyin": "Yīshēng zhèngzài qiǎngjiù yí wèi hūnmí de huànzhě.",
+              "translation": {
+                "ru": "Врачи спасают пациента без сознания.",
+                "kk": "Дәрігерлер есінен танған науқасты құтқаруда.",
+                "en": "The doctors are trying to save an unconscious patient."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "患者",
+                  "pinyin": "huànzhě",
+                  "translation": {
+                    "ru": "пациент",
+                    "kk": "науқас",
+                    "en": "patient"
+                  }
+                },
+                {
+                  "hanzi": "临床",
+                  "pinyin": "línchuáng",
+                  "translation": {
+                    "ru": "клинический",
+                    "kk": "клиникалық",
+                    "en": "clinical"
+                  }
+                },
+                {
+                  "hanzi": "化验",
+                  "pinyin": "huàyàn",
+                  "translation": {
+                    "ru": "лабораторный анализ",
+                    "kk": "зертханалық талдау",
+                    "en": "laboratory test"
+                  }
+                },
+                {
+                  "hanzi": "注射",
+                  "pinyin": "zhùshè",
+                  "translation": {
+                    "ru": "делать укол, вводить",
+                    "kk": "укол салу, енгізу",
+                    "en": "to inject"
+                  }
+                },
+                {
+                  "hanzi": "麻醉",
+                  "pinyin": "mázuì",
+                  "translation": {
+                    "ru": "анестезия, наркоз",
+                    "kk": "наркоз, жансыздандыру",
+                    "en": "anaesthesia"
+                  }
+                },
+                {
+                  "hanzi": "解剖",
+                  "pinyin": "jiěpōu",
+                  "translation": {
+                    "ru": "анатомировать; вскрытие",
+                    "kk": "анатомия; мәйітті сою",
+                    "en": "to dissect; anatomy"
+                  }
+                },
+                {
+                  "hanzi": "免疫",
+                  "pinyin": "miǎnyì",
+                  "translation": {
+                    "ru": "иммунитет",
+                    "kk": "иммунитет",
+                    "en": "immunity"
+                  }
+                },
+                {
+                  "hanzi": "肿瘤",
+                  "pinyin": "zhǒngliú",
+                  "translation": {
+                    "ru": "опухоль",
+                    "kk": "ісік",
+                    "en": "tumour"
+                  }
+                },
+                {
+                  "hanzi": "癌症",
+                  "pinyin": "áizhèng",
+                  "translation": {
+                    "ru": "рак (болезнь)",
+                    "kk": "қатерлі ісік",
+                    "en": "cancer"
+                  }
+                },
+                {
+                  "hanzi": "瘫痪",
+                  "pinyin": "tānhuàn",
+                  "translation": {
+                    "ru": "паралич; встать (о транспорте)",
+                    "kk": "сал болу; тоқтап қалу (көлік)",
+                    "en": "paralysis; to be paralysed"
+                  }
+                },
+                {
+                  "hanzi": "慢性",
+                  "pinyin": "mànxìng",
+                  "translation": {
+                    "ru": "хронический",
+                    "kk": "созылмалы",
+                    "en": "chronic"
+                  }
+                },
+                {
+                  "hanzi": "抢救",
+                  "pinyin": "qiǎngjiù",
+                  "translation": {
+                    "ru": "спасать, реанимировать",
+                    "kk": "шұғыл құтқару",
+                    "en": "to rescue, to save"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "为 / 给 + кого + лечение",
+                "kk": "为 / 给 + кім + емдеу",
+                "en": "为 / 给 + whom + treatment"
+              },
+              "text": {
+                "ru": "给患者注射 — сделать пациенту укол, 为他做化验 — сделать ему анализ. 全身麻醉 — общий наркоз, 局部麻醉 — местный. 慢性病 — хроническая болезнь, ей противоположна 急性病. 免疫力 — сила иммунитета: 提高免疫力. 瘫痪 говорят и о дорогах: 交通瘫痪. 临床经验 — опыт работы с больными; 解剖课 — занятие по анатомии. 肿瘤 — любая опухоль, 癌症 — только злокачественная.",
+                "kk": "给患者注射 — науқасқа укол салу, 为他做化验 — оған талдау жасау. 全身麻醉 — жалпы наркоз, 局部麻醉 — жергілікті. 慢性病 — созылмалы ауру, қарсысы 急性病. 免疫力 — иммунитет күші: 提高免疫力. 瘫痪 жолға да айтылады: 交通瘫痪. 临床经验 — науқаспен жұмыс тәжірибесі; 解剖课 — анатомия сабағы. 肿瘤 — кез келген ісік, 癌症 — тек қатерлісі.",
+                "en": "给患者注射 is to give a patient an injection, 为他做化验 to run a test for him. 全身麻醉 is general anaesthesia, 局部麻醉 local. 慢性病 is a chronic illness, as opposed to 急性病. 免疫力 is immune strength: 提高免疫力. 瘫痪 also describes traffic: 交通瘫痪. 临床经验 is experience with patients; 解剖课 an anatomy class. 肿瘤 is any tumour, 癌症 only a malignant one."
+              },
+              "hanzi": "经常运动可以提高免疫力。",
+              "pinyin": "Jīngcháng yùndòng kěyǐ tígāo miǎnyìlì.",
+              "translation": {
+                "ru": "Регулярный спорт укрепляет иммунитет.",
+                "kk": "Үнемі жаттығу иммунитетті күшейтеді.",
+                "en": "Regular exercise strengthens immunity."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：王大夫，您当初为什么选择临床工作？\nB：第一次上解剖课我差点儿昏过去，后来却喜欢上了医学。\nA：您治疗哪些患者？\nB：主要是肿瘤患者，也有慢性病人和瘫痪的老人。\nA：癌症能治好吗？\nB：发现得早，希望很大，所以每年都要做化验。\nA：手术前要注射麻醉药吧？\nB：对。昨晚我们抢救了一个病人，他的免疫力很差，幸亏现在好多了。",
+              "pinyin": "A: Wáng dàifu, nín dāngchū wèi shénme xuǎnzé línchuáng gōngzuò?\nB: Dì yī cì shàng jiěpōu kè wǒ chàdiǎnr hūn guòqu, hòulái què xǐhuan shàng le yīxué.\nA: Nín zhìliáo nǎxiē huànzhě?\nB: Zhǔyào shì zhǒngliú huànzhě, yě yǒu mànxìng bìngrén hé tānhuàn de lǎorén.\nA: Áizhèng néng zhì hǎo ma?\nB: Fāxiàn de zǎo, xīwàng hěn dà, suǒyǐ měi nián dōu yào zuò huàyàn.\nA: Shǒushù qián yào zhùshè mázuì yào ba?\nB: Duì. Zuówǎn wǒmen qiǎngjiù le yí ge bìngrén, tā de miǎnyìlì hěn chà, xìngkuī xiànzài hǎo duō le.",
+              "translation": {
+                "ru": "A: Доктор Ван, почему вы когда-то выбрали клиническую работу?\nB: На первом занятии по анатомии я чуть не упал в обморок, а потом полюбил медицину.\nA: Кого вы лечите?\nB: В основном пациентов с опухолями, а ещё хронических больных и парализованных стариков.\nA: Рак можно вылечить?\nB: Если найти рано, надежда большая, поэтому анализы нужно сдавать каждый год.\nA: Перед операцией вводят наркоз, да?\nB: Да. Вчера вечером мы спасали больного со слабым иммунитетом, к счастью, ему уже лучше.",
+                "kk": "A: Ван дәрігер, кезінде клиникалық жұмысты неге таңдадыңыз?\nB: Алғашқы анатомия сабағында талып қала жаздадым, кейін медицинаны ұнатып кеттім.\nA: Кімдерді емдейсіз?\nB: Негізінен ісігі бар науқастарды, созылмалы ауруларды және сал болған қарттарды.\nA: Қатерлі ісік жазыла ма?\nB: Ерте анықталса, үміт көп, сондықтан жыл сайын талдау тапсыру керек.\nA: Ота алдында наркоз енгізе ме?\nB: Иә. Кеше кешке иммунитеті әлсіз науқасты құтқардық, абырой болғанда, қазір әлдеқайда жақсы.",
+                "en": "A: Dr Wang, why did you first choose clinical work?\nB: I nearly fainted in my first anatomy class, but later I came to love medicine.\nA: Which patients do you treat?\nB: Mainly tumour patients, also the chronically ill and paralysed old people.\nA: Can cancer be cured?\nB: If it’s found early there is great hope, so have tests done every year.\nA: You inject an anaesthetic before surgery, right?\nB: Yes. Last night we fought to save a patient with a weak immune system, who luckily is much better now."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "clinic-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "患者 — пациент; 注射 — делать укол, вводить; 免疫 — иммунитет; 慢性 — хронический.",
+                "kk": "患者 — науқас; 注射 — укол салу, енгізу; 免疫 — иммунитет; 慢性 — созылмалы.",
+                "en": "患者 — patient; 注射 — to inject; 免疫 — immunity; 慢性 — chronic."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "患者",
+                    "kk": "患者",
+                    "en": "患者"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "注射",
+                    "kk": "注射",
+                    "en": "注射"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "免疫",
+                    "kk": "免疫",
+                    "en": "免疫"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "慢性",
+                    "kk": "慢性",
+                    "en": "慢性"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "делать укол, вводить",
+                    "kk": "укол салу, енгізу",
+                    "en": "to inject"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "иммунитет",
+                    "kk": "иммунитет",
+                    "en": "immunity"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "хронический",
+                    "kk": "созылмалы",
+                    "en": "chronic"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пациент",
+                    "kk": "науқас",
+                    "en": "patient"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "clinic-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 交通瘫痪?",
+                "kk": "交通瘫痪 нені білдіреді?",
+                "en": "What does 交通瘫痪 mean?"
+              },
+              "explanation": {
+                "ru": "瘫痪 переносно — перестать работать.",
+                "kk": "瘫痪 ауыспалы — істен шығу.",
+                "en": "瘫痪 figuratively: to stop working."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Движение полностью встало",
+                    "kk": "Көлік қозғалысы тоқтап қалды",
+                    "en": "Traffic is at a standstill"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Больного везут в больницу",
+                    "kk": "Науқасты ауруханаға апарады",
+                    "en": "A patient is taken to hospital"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Дорога отремонтирована",
+                    "kk": "Жол жөнделді",
+                    "en": "The road has been repaired"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "clinic-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Медсестра делает пациенту укол».",
+                "kk": "«Медбике науқасқа укол салып жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “The nurse is giving the patient an injection”."
+              },
+              "explanation": {
+                "ru": "给 + кого + глагол.",
+                "kk": "给 + кім + етістік.",
+                "en": "给 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "注射",
+                    "kk": "注射",
+                    "en": "注射"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "给患者",
+                    "kk": "给患者",
+                    "en": "给患者"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "护士",
+                    "kk": "护士",
+                    "en": "护士"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "clinic-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это хроническая болезнь»: 这是一种___病。",
+                "kk": "«Бұл созылмалы ауру»: 这是一种___病。",
+                "en": "“This is a chronic illness”: 这是一种___病。"
+              },
+              "explanation": {
+                "ru": "慢性 — хронический.",
+                "kk": "慢性 — созылмалы.",
+                "en": "慢性: chronic."
+              },
+              "kind": "gap",
+              "accepted": [
+                "慢性"
+              ]
+            },
+            {
+              "id": "clinic-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «лабораторный анализ».",
+                "kk": "Иероглифпен жазыңыз: «зертханалық талдау».",
+                "en": "Write in Chinese characters: “laboratory test”."
+              },
+              "explanation": {
+                "ru": "化验 (huàyàn) — лабораторный анализ.",
+                "kk": "化验 (huàyàn) — зертханалық талдау.",
+                "en": "化验 (huàyàn) — laboratory test."
+              },
+              "kind": "input",
+              "accepted": [
+                "化验"
+              ]
+            },
+            {
+              "id": "clinic-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 经过六个小时的抢救，病人醒过来了。 Что с больным?",
+                "kk": "A: 经过六个小时的抢救，病人醒过来了。 Науқас қалай?",
+                "en": "A: 经过六个小时的抢救，病人醒过来了。 How is the patient?"
+              },
+              "explanation": {
+                "ru": "醒过来 — очнуться.",
+                "kk": "醒过来 — есін жию.",
+                "en": "醒过来: to come round."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Ждёт операции",
+                    "kk": "Отаны күтуде",
+                    "en": "Waiting for surgery"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Уехал домой",
+                    "kk": "Үйіне кетті",
+                    "en": "Has gone home"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Пришёл в себя",
+                    "kk": "Есін жиды",
+                    "en": "Has come round"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-healing",
+      "draft": {
+        "title": {
+          "ru": "Беречь здоровье",
+          "kk": "Денсаулықты күту",
+          "en": "Looking after your health"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: советовать, как восстановить силы.",
+                "kk": "Мақсат: күш жинау туралы кеңес беру.",
+                "en": "Goal: give advice on getting your energy back."
+              },
+              "hanzi": "作息有规律，气色自然好。",
+              "pinyin": "Zuòxī yǒu guīlǜ, qìsè zìrán hǎo.",
+              "translation": {
+                "ru": "Если соблюдать режим, цвет лица сам станет хорошим.",
+                "kk": "Күн тәртібі болса, өң де жақсы болады.",
+                "en": "Keep regular hours and you will naturally look well."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "保养",
+                  "pinyin": "bǎoyǎng",
+                  "translation": {
+                    "ru": "беречь здоровье; обслуживать (технику)",
+                    "kk": "денсаулық күту; техникаға қызмет көрсету",
+                    "en": "to take care of one’s health; to maintain"
+                  }
+                },
+                {
+                  "hanzi": "按摩",
+                  "pinyin": "ànmó",
+                  "translation": {
+                    "ru": "массаж",
+                    "kk": "массаж",
+                    "en": "massage"
+                  }
+                },
+                {
+                  "hanzi": "气功",
+                  "pinyin": "qìgōng",
+                  "translation": {
+                    "ru": "цигун",
+                    "kk": "цигун",
+                    "en": "qigong"
+                  }
+                },
+                {
+                  "hanzi": "饮食",
+                  "pinyin": "yǐnshí",
+                  "translation": {
+                    "ru": "питание",
+                    "kk": "тамақтану",
+                    "en": "diet, food and drink"
+                  }
+                },
+                {
+                  "hanzi": "消毒",
+                  "pinyin": "xiāodú",
+                  "translation": {
+                    "ru": "дезинфицировать",
+                    "kk": "зарарсыздандыру",
+                    "en": "to disinfect"
+                  }
+                },
+                {
+                  "hanzi": "防治",
+                  "pinyin": "fángzhì",
+                  "translation": {
+                    "ru": "профилактика и лечение",
+                    "kk": "алдын алу және емдеу",
+                    "en": "prevention and treatment"
+                  }
+                },
+                {
+                  "hanzi": "功效",
+                  "pinyin": "gōngxiào",
+                  "translation": {
+                    "ru": "действие, эффект",
+                    "kk": "әсер, пайда",
+                    "en": "effect"
+                  }
+                },
+                {
+                  "hanzi": "滋润",
+                  "pinyin": "zīrùn",
+                  "translation": {
+                    "ru": "увлажнять; увлажнённый",
+                    "kk": "ылғалдандыру; ылғалды",
+                    "en": "to moisten; moist"
+                  }
+                },
+                {
+                  "hanzi": "疲惫",
+                  "pinyin": "píbèi",
+                  "translation": {
+                    "ru": "измотанный",
+                    "kk": "қалжыраған",
+                    "en": "exhausted"
+                  }
+                },
+                {
+                  "hanzi": "疲倦",
+                  "pinyin": "píjuàn",
+                  "translation": {
+                    "ru": "усталый, сонный",
+                    "kk": "шаршаған, ұйқылы",
+                    "en": "tired, weary"
+                  }
+                },
+                {
+                  "hanzi": "作息",
+                  "pinyin": "zuòxī",
+                  "translation": {
+                    "ru": "режим труда и отдыха",
+                    "kk": "жұмыс пен демалыс тәртібі",
+                    "en": "work and rest schedule"
+                  }
+                },
+                {
+                  "hanzi": "气色",
+                  "pinyin": "qìsè",
+                  "translation": {
+                    "ru": "цвет лица",
+                    "kk": "өң, бет реңі",
+                    "en": "complexion"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "有…的功效, 对…有好处",
+                "kk": "有…的功效, 对…有好处",
+                "en": "有…的功效, 对…有好处"
+              },
+              "text": {
+                "ru": "有 + действие + 的功效: 蜂蜜有滋润皮肤的功效. 疲倦 — обычная усталость, 疲惫 — сильное изнеможение. 保养 — и о теле, и о машине: 保养皮肤, 保养汽车. 防治 — это 预防 и 治疗 вместе: 防治疾病. 饮食 и 作息 любят слово 规律: 饮食规律, 作息规律. 给伤口消毒 — обработать рану.",
+                "kk": "有 + әрекет + 的功效: 蜂蜜有滋润皮肤的功效. 疲倦 — жай шаршау, 疲惫 — қатты қалжырау. 保养 — денеге де, көлікке де: 保养皮肤, 保养汽车. 防治 — 预防 мен 治疗 бірге: 防治疾病. 饮食 пен 作息 规律 сөзімен тіркеседі: 饮食规律, 作息规律. 给伤口消毒 — жараны зарарсыздандыру.",
+                "en": "有 + action + 的功效: 蜂蜜有滋润皮肤的功效. 疲倦 is ordinary tiredness, 疲惫 deep exhaustion. 保养 is for the body and for cars: 保养皮肤, 保养汽车. 防治 is 预防 plus 治疗: 防治疾病. 饮食 and 作息 go with 规律: 饮食规律, 作息规律. 给伤口消毒 is to disinfect a wound."
+              },
+              "hanzi": "蜂蜜水有滋润喉咙的功效。",
+              "pinyin": "Fēngmì shuǐ yǒu zīrùn hóulóng de gōngxiào.",
+              "translation": {
+                "ru": "Вода с мёдом смягчает горло.",
+                "kk": "Бал қосқан су тамақты жұмсартады.",
+                "en": "Honey water soothes the throat."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你气色不好，看起来很疲惫。\nB：最近天天加班，回家疲倦得连话都不想说。\nA：身体要好好保养。我每周去按摩，早上还练气功。\nB：气功真的有功效吗？\nA：对我来说有，对防治颈椎病也有帮助。\nB：那饮食方面呢？\nA：少吃油炸的，多喝蜂蜜水，能滋润喉咙。最重要的是作息规律。\nB：好，今晚十点就睡！按摩店干净吗？\nA：放心，毛巾都消毒。",
+              "pinyin": "A: Nǐ qìsè bù hǎo, kàn qǐlai hěn píbèi.\nB: Zuìjìn tiāntiān jiābān, huíjiā píjuàn de lián huà dōu bù xiǎng shuō.\nA: Shēntǐ yào hǎohāo bǎoyǎng. Wǒ měi zhōu qù ànmó, zǎoshang hái liàn qìgōng.\nB: Qìgōng zhēn de yǒu gōngxiào ma?\nA: Duì wǒ lái shuō yǒu, duì fángzhì jǐngzhuībìng yě yǒu bāngzhù.\nB: Nà yǐnshí fāngmiàn ne?\nA: Shǎo chī yóuzhá de, duō hē fēngmì shuǐ, néng zīrùn hóulóng. Zuì zhòngyào de shì zuòxī guīlǜ.\nB: Hǎo, jīnwǎn shí diǎn jiù shuì! Ànmó diàn gānjìng ma?\nA: Fàngxīn, máojīn dōu xiāodú.",
+              "translation": {
+                "ru": "A: Ты плохо выглядишь, совсем измотан.\nB: Каждый день работаю сверхурочно, дома от усталости даже говорить не хочется.\nA: Здоровье надо беречь. Я каждую неделю хожу на массаж, а по утрам занимаюсь цигуном.\nB: Цигун правда помогает?\nA: Мне да, и для профилактики проблем с шеей полезно.\nB: А что с питанием?\nA: Меньше жареного и больше воды с мёдом, она смягчает горло. Главное — режим.\nB: Ладно, сегодня лягу в десять! А в массажном салоне чисто?\nA: Не волнуйся, полотенца дезинфицируют.",
+                "kk": "A: Өңің жақсы емес, қалжырап тұрсың.\nB: Күнде артық жұмыс істеймін, үйде шаршағаннан сөйлегім де келмейді.\nA: Денсаулықты күту керек. Мен апта сайын массажға барамын, таңертең цигун жасаймын.\nB: Цигун шынымен пайдалы ма?\nA: Маған пайдалы, мойын ауруының алдын алуға да көмектеседі.\nB: Ал тамақтану ше?\nA: Қуырылғанды аз же, бал қосқан су көп іш, тамақты жұмсартады. Ең маңыздысы — күн тәртібі.\nB: Жарайды, бүгін онда ұйықтаймын! Массаж салоны таза ма?\nA: Алаңдама, сүлгілер зарарсыздандырылады.",
+                "en": "A: You don’t look well, you seem exhausted.\nB: I’ve been working overtime daily and get home too weary even to talk.\nA: You must look after yourself. I have a massage every week and do qigong in the mornings.\nB: Does qigong really work?\nA: It does for me, and it helps prevent neck trouble too.\nB: And what about diet?\nA: Eat less fried food and drink more honey water, it soothes the throat. Most important is keeping regular hours.\nB: OK, bed at ten tonight! Is the massage place clean?\nA: Don’t worry, the towels are all disinfected."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "healing-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "按摩 — массаж; 消毒 — дезинфицировать; 疲惫 — измотанный; 气色 — цвет лица.",
+                "kk": "按摩 — массаж; 消毒 — зарарсыздандыру; 疲惫 — қалжыраған; 气色 — өң, бет реңі.",
+                "en": "按摩 — massage; 消毒 — to disinfect; 疲惫 — exhausted; 气色 — complexion."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "按摩",
+                    "kk": "按摩",
+                    "en": "按摩"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "消毒",
+                    "kk": "消毒",
+                    "en": "消毒"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "疲惫",
+                    "kk": "疲惫",
+                    "en": "疲惫"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "气色",
+                    "kk": "气色",
+                    "en": "气色"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "дезинфицировать",
+                    "kk": "зарарсыздандыру",
+                    "en": "to disinfect"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "измотанный",
+                    "kk": "қалжыраған",
+                    "en": "exhausted"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "цвет лица",
+                    "kk": "өң, бет реңі",
+                    "en": "complexion"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "массаж",
+                    "kk": "массаж",
+                    "en": "massage"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "healing-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что объединяет слово 防治?",
+                "kk": "防治 сөзі нені біріктіреді?",
+                "en": "What does 防治 combine?"
+              },
+              "explanation": {
+                "ru": "Профилактика и лечение.",
+                "kk": "Алдын алу және емдеу.",
+                "en": "Prevention and treatment."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "预防 + 治疗",
+                    "kk": "预防 + 治疗",
+                    "en": "预防 + 治疗"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "防止 + 政治",
+                    "kk": "防止 + 政治",
+                    "en": "防止 + 政治"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "预报 + 治理",
+                    "kk": "预报 + 治理",
+                    "en": "预报 + 治理"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "healing-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эта трава улучшает сон».",
+                "kk": "«Бұл шай ұйқыны жақсартады» сөйлемін құрастырыңыз.",
+                "en": "Build “This tea has the effect of improving sleep”."
+              },
+              "explanation": {
+                "ru": "有 + … + 的功效.",
+                "kk": "有 + … + 的功效.",
+                "en": "有 + … + 的功效."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "功效",
+                    "kk": "功效",
+                    "en": "功效"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "改善睡眠的",
+                    "kk": "改善睡眠的",
+                    "en": "改善睡眠的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "有",
+                    "kk": "有",
+                    "en": "有"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这种茶",
+                    "kk": "这种茶",
+                    "en": "这种茶"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "healing-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У него нерегулярный режим»: 他的___不规律。",
+                "kk": "«Оның күн тәртібі жоқ»: 他的___不规律。",
+                "en": "“He keeps irregular hours”: 他的___不规律。"
+              },
+              "explanation": {
+                "ru": "作息 — режим дня.",
+                "kk": "作息 — күн тәртібі.",
+                "en": "作息: daily schedule."
+              },
+              "kind": "gap",
+              "accepted": [
+                "作息",
+                "生活",
+                "饮食"
+              ]
+            },
+            {
+              "id": "healing-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «питание».",
+                "kk": "Иероглифпен жазыңыз: «тамақтану».",
+                "en": "Write in Chinese characters: “diet, food and drink”."
+              },
+              "explanation": {
+                "ru": "饮食 (yǐnshí) — питание.",
+                "kk": "饮食 (yǐnshí) — тамақтану.",
+                "en": "饮食 (yǐnshí) — diet, food and drink."
+              },
+              "kind": "input",
+              "accepted": [
+                "饮食"
+              ]
+            },
+            {
+              "id": "healing-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 汽车每年都要保养一次。 Что нужно делать?",
+                "kk": "A: 汽车每年都要保养一次。 Не істеу керек?",
+                "en": "A: 汽车每年都要保养一次。 What has to be done?"
+              },
+              "explanation": {
+                "ru": "保养汽车 — техобслуживание.",
+                "kk": "保养汽车 — техникалық қызмет.",
+                "en": "保养汽车: to service a car."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Менять машину",
+                    "kk": "Көлікті ауыстыру",
+                    "en": "Change the car"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Обслуживать машину",
+                    "kk": "Көлікке қызмет көрсету",
+                    "en": "Service the car"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Мыть машину",
+                    "kk": "Көлікті жуу",
+                    "en": "Wash the car"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-senses",
+      "draft": {
+        "title": {
+          "ru": "Органы чувств",
+          "kk": "Сезім мүшелері",
+          "en": "The senses"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описывать запахи, вкус и ощущения.",
+                "kk": "Мақсат: иіс, дәм және сезімді сипаттау.",
+                "en": "Goal: describe smells, tastes and sensations."
+              },
+              "hanzi": "狗的嗅觉比人灵敏得多。",
+              "pinyin": "Gǒu de xiùjué bǐ rén língmǐn de duō.",
+              "translation": {
+                "ru": "Обоняние у собаки гораздо острее, чем у человека.",
+                "kk": "Иттің иіс сезуі адамнан әлдеқайда өткір.",
+                "en": "A dog’s sense of smell is far keener than a person’s."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "视力",
+                  "pinyin": "shìlì",
+                  "translation": {
+                    "ru": "зрение (острота)",
+                    "kk": "көру қабілеті",
+                    "en": "eyesight"
+                  }
+                },
+                {
+                  "hanzi": "视线",
+                  "pinyin": "shìxiàn",
+                  "translation": {
+                    "ru": "взгляд, поле зрения",
+                    "kk": "көзқарас, көру өрісі",
+                    "en": "line of sight"
+                  }
+                },
+                {
+                  "hanzi": "嗅觉",
+                  "pinyin": "xiùjué",
+                  "translation": {
+                    "ru": "обоняние",
+                    "kk": "иіс сезу",
+                    "en": "sense of smell"
+                  }
+                },
+                {
+                  "hanzi": "知觉",
+                  "pinyin": "zhījué",
+                  "translation": {
+                    "ru": "чувствительность, сознание",
+                    "kk": "сезім, ес",
+                    "en": "feeling, consciousness"
+                  }
+                },
+                {
+                  "hanzi": "弹性",
+                  "pinyin": "tánxìng",
+                  "translation": {
+                    "ru": "эластичность; гибкость",
+                    "kk": "серпімділік; икемділік",
+                    "en": "elasticity; flexibility"
+                  }
+                },
+                {
+                  "hanzi": "麻木",
+                  "pinyin": "mámù",
+                  "translation": {
+                    "ru": "онемевший; безучастный",
+                    "kk": "ұйыған; немқұрайлы",
+                    "en": "numb"
+                  }
+                },
+                {
+                  "hanzi": "腥",
+                  "pinyin": "xīng",
+                  "translation": {
+                    "ru": "пахнущий рыбой",
+                    "kk": "балық иісті",
+                    "en": "fishy-smelling"
+                  }
+                },
+                {
+                  "hanzi": "滋味",
+                  "pinyin": "zīwèi",
+                  "translation": {
+                    "ru": "вкус; ощущение на душе",
+                    "kk": "дәм; көңіл күй",
+                    "en": "taste; feeling"
+                  }
+                },
+                {
+                  "hanzi": "气味",
+                  "pinyin": "qìwèi",
+                  "translation": {
+                    "ru": "запах",
+                    "kk": "иіс",
+                    "en": "smell"
+                  }
+                },
+                {
+                  "hanzi": "敏锐",
+                  "pinyin": "mǐnruì",
+                  "translation": {
+                    "ru": "острый, проницательный",
+                    "kk": "өткір, көреген",
+                    "en": "sharp, perceptive"
+                  }
+                },
+                {
+                  "hanzi": "灵敏",
+                  "pinyin": "língmǐn",
+                  "translation": {
+                    "ru": "чуткий, быстро реагирующий",
+                    "kk": "сезімтал, тез әрекет ететін",
+                    "en": "sensitive, keen"
+                  }
+                },
+                {
+                  "hanzi": "麻痹",
+                  "pinyin": "mábì",
+                  "translation": {
+                    "ru": "паралич нерва; притупить бдительность",
+                    "kk": "жансыздану; қырағылықты жоғалту",
+                    "en": "to be paralysed; to lull"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "灵敏 / 敏锐; 不是滋味",
+                "kk": "灵敏 / 敏锐; 不是滋味",
+                "en": "灵敏 / 敏锐; 不是滋味"
+              },
+              "text": {
+                "ru": "灵敏 — об органах чувств и приборах, 敏锐 — об уме и взгляде: 敏锐的眼光. 视力 проверяют (检查视力), а 视线 перекрывают (挡住视线). 失去知觉 — потерять чувствительность или сознание. 心里不是滋味 — на душе нехорошо. 弹性 бывает у кожи, ткани и графика: 弹性工作时间. 麻痹大意 — потерять бдительность.",
+                "kk": "灵敏 — сезім мүшелері мен аспап туралы, 敏锐 — ақыл мен көзқарас туралы: 敏锐的眼光. 视力 тексеріледі (检查视力), 视线 жабылады (挡住视线). 失去知觉 — сезімнен не естен айырылу. 心里不是滋味 — көңілі жайсыз. 弹性 теріде, матада, кестеде болады: 弹性工作时间. 麻痹大意 — қырағылықты жоғалту.",
+                "en": "灵敏 is for senses and devices, 敏锐 for mind and judgement: 敏锐的眼光. 视力 is tested (检查视力), 视线 is blocked (挡住视线). 失去知觉 is to lose feeling or consciousness. 心里不是滋味 is to feel bad inside. 弹性 can describe skin, cloth or a schedule: 弹性工作时间. 麻痹大意 is to let one’s guard down."
+              },
+              "hanzi": "前面的大树挡住了我的视线。",
+              "pinyin": "Qiánmiàn de dà shù dǎngzhù le wǒ de shìxiàn.",
+              "translation": {
+                "ru": "Большое дерево впереди закрыло мне обзор.",
+                "kk": "Алдыдағы үлкен ағаш көзімді тасалады.",
+                "en": "The big tree in front blocked my view."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：什么气味？好腥！\nB：是刚买的鱼。你的嗅觉真灵敏！\nA：我视力不好，鼻子就特别好用。\nB：听说你手受伤了，现在怎么样？\nA：当时手指麻木，完全没有知觉。医生怕是神经麻痹。\nB：那滋味一定不好受。\nA：是啊。现在每天握一个有弹性的小球，好多了。\nB：你观察真敏锐，鱼藏在门后，不在你的视线里，你也能发现！",
+              "pinyin": "A: Shénme qìwèi? Hǎo xīng!\nB: Shì gāng mǎi de yú. Nǐ de xiùjué zhēn língmǐn!\nA: Wǒ shìlì bù hǎo, bízi jiù tèbié hǎoyòng.\nB: Tīngshuō nǐ shǒu shòushāng le, xiànzài zěnmeyàng?\nA: Dāngshí shǒuzhǐ mámù, wánquán méiyǒu zhījué. Yīshēng pà shì shénjīng mábì.\nB: Nà zīwèi yídìng bù hǎoshòu.\nA: Shì a. Xiànzài měi tiān wò yí ge yǒu tánxìng de xiǎo qiú, hǎo duō le.\nB: Nǐ guānchá zhēn mǐnruì, yú cáng zài mén hòu, bú zài nǐ de shìxiàn li, nǐ yě néng fāxiàn!",
+              "translation": {
+                "ru": "A: Что за запах? Рыбой пахнет!\nB: Это рыба, только что купил. Какой у тебя острый нюх!\nA: Зрение у меня плохое, зато нос отличный.\nB: Слышал, ты повредил руку. Как она?\nA: Тогда пальцы онемели, совсем ничего не чувствовали. Врач боялся паралича нерва.\nB: Ощущение, наверное, не из приятных.\nA: Да уж. Теперь каждый день сжимаю упругий мячик, стало намного лучше.\nB: Ты такой наблюдательный: рыба за дверью, вне поля зрения, а ты её нашёл!",
+                "kk": "A: Не иіс? Балық иісі шығады!\nB: Жаңа ғана алған балық. Иіс сезуің өткір екен!\nA: Көзім нашар, есесіне мұрным жақсы.\nB: Қолың жарақаттанды деп естідім, қазір қалай?\nA: Сол кезде саусақтарым ұйып, ештеңе сезбеді. Дәрігер жүйке салынан қорықты.\nB: Ол жағымсыз шығар.\nA: Иә. Қазір күнде серпімді доп қысамын, әлдеқайда жақсы.\nB: Байқағышсың ғой: балық есік артында, көзге көрінбейді, сонда да таптың!",
+                "en": "A: What’s that smell? So fishy!\nB: It’s the fish I just bought. Your sense of smell is really keen!\nA: My eyesight is poor, so my nose works extra well.\nB: I heard you hurt your hand. How is it?\nA: My fingers went numb, with no feeling at all. The doctor feared nerve paralysis.\nB: That must have felt awful.\nA: It did. Now I squeeze a springy little ball every day and it’s much better.\nB: You’re so perceptive: the fish was behind the door, out of sight, and you still found it!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "senses-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "气味 — запах; 弹性 — эластичность; гибкость; 麻木 — онемевший; безучастный; 嗅觉 — обоняние.",
+                "kk": "气味 — иіс; 弹性 — серпімділік; икемділік; 麻木 — ұйыған; немқұрайлы; 嗅觉 — иіс сезу.",
+                "en": "气味 — smell; 弹性 — elasticity; flexibility; 麻木 — numb; 嗅觉 — sense of smell."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "气味",
+                    "kk": "气味",
+                    "en": "气味"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "弹性",
+                    "kk": "弹性",
+                    "en": "弹性"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "麻木",
+                    "kk": "麻木",
+                    "en": "麻木"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "嗅觉",
+                    "kk": "嗅觉",
+                    "en": "嗅觉"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "эластичность; гибкость",
+                    "kk": "серпімділік; икемділік",
+                    "en": "elasticity; flexibility"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "онемевший; безучастный",
+                    "kk": "ұйыған; немқұрайлы",
+                    "en": "numb"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "обоняние",
+                    "kk": "иіс сезу",
+                    "en": "sense of smell"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "запах",
+                    "kk": "иіс",
+                    "en": "smell"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "senses-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Проницательный взгляд (ум)»:",
+                "kk": "«Көреген көзқарас»:",
+                "en": "“A sharp eye (judgement)”:"
+              },
+              "explanation": {
+                "ru": "敏锐 — об уме и наблюдательности.",
+                "kk": "敏锐 — ақыл мен байқағыштық туралы.",
+                "en": "敏锐 is for insight."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "麻木的眼光",
+                    "kk": "麻木的眼光",
+                    "en": "麻木的眼光"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "敏锐的眼光",
+                    "kk": "敏锐的眼光",
+                    "en": "敏锐的眼光"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "腥的眼光",
+                    "kk": "腥的眼光",
+                    "en": "腥的眼光"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "senses-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ноги совсем потеряли чувствительность».",
+                "kk": "«Аяғым мүлде сезімін жоғалтты» сөйлемін құрастырыңыз.",
+                "en": "Build “My legs lost all feeling”."
+              },
+              "explanation": {
+                "ru": "失去知觉 — потерять чувствительность.",
+                "kk": "失去知觉 — сезімді жоғалту.",
+                "en": "失去知觉: to lose feeling."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "知觉",
+                    "kk": "知觉",
+                    "en": "知觉"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "失去了",
+                    "kk": "失去了",
+                    "en": "失去了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "完全",
+                    "kk": "完全",
+                    "en": "完全"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我的腿",
+                    "kk": "我的腿",
+                    "en": "我的腿"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "senses-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Проверить зрение»: 检查___。",
+                "kk": "«Көзді тексеру»: 检查___。",
+                "en": "“To test eyesight”: 检查___。"
+              },
+              "explanation": {
+                "ru": "视力 — острота зрения.",
+                "kk": "视力 — көру қабілеті.",
+                "en": "视力: eyesight."
+              },
+              "kind": "gap",
+              "accepted": [
+                "视力"
+              ]
+            },
+            {
+              "id": "senses-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «зрение (острота)».",
+                "kk": "Иероглифпен жазыңыз: «көру қабілеті».",
+                "en": "Write in Chinese characters: “eyesight”."
+              },
+              "explanation": {
+                "ru": "视力 (shìlì) — зрение (острота).",
+                "kk": "视力 (shìlì) — көру қабілеті.",
+                "en": "视力 (shìlì) — eyesight."
+              },
+              "kind": "input",
+              "accepted": [
+                "视力"
+              ]
+            },
+            {
+              "id": "senses-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 听了他的话，我心里很不是滋味。 Что чувствует говорящий?",
+                "kk": "A: 听了他的话，我心里很不是滋味。 Айтушы не сезеді?",
+                "en": "A: 听了他的话，我心里很不是滋味。 How does the speaker feel?"
+              },
+              "explanation": {
+                "ru": "不是滋味 — нехорошо на душе.",
+                "kk": "不是滋味 — көңілі жайсыз.",
+                "en": "不是滋味: to feel bad."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Голод",
+                    "kk": "Аштық",
+                    "en": "Hungry"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Радость",
+                    "kk": "Қуаныш",
+                    "en": "Happy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На душе неприятно",
+                    "kk": "Көңілі жайсыз",
+                    "en": "Bad inside"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-cooking",
+      "draft": {
+        "title": {
+          "ru": "Готовим",
+          "kk": "Тамақ пісіреміз",
+          "en": "Cooking"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить, как приготовить блюдо.",
+                "kk": "Мақсат: тағамды қалай дайындау керегін түсіндіру.",
+                "en": "Goal: explain how to cook a dish."
+              },
+              "hanzi": "粥要用小火慢慢熬。",
+              "pinyin": "Zhōu yào yòng xiǎohuǒ mànmān áo.",
+              "translation": {
+                "ru": "Кашу надо варить медленно на слабом огне.",
+                "kk": "Ботқаны баяу отта ұзақ қайнату керек.",
+                "en": "Congee should be simmered slowly on a low heat."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "烹饪",
+                  "pinyin": "pēngrèn",
+                  "translation": {
+                    "ru": "кулинария, готовить",
+                    "kk": "аспаздық, тамақ пісіру",
+                    "en": "cooking, cuisine"
+                  }
+                },
+                {
+                  "hanzi": "调料",
+                  "pinyin": "tiáoliào",
+                  "translation": {
+                    "ru": "приправа",
+                    "kk": "дәмдеуіш",
+                    "en": "seasoning"
+                  }
+                },
+                {
+                  "hanzi": "煎",
+                  "pinyin": "jiān",
+                  "translation": {
+                    "ru": "жарить на сковороде",
+                    "kk": "табада қуыру",
+                    "en": "to pan-fry"
+                  }
+                },
+                {
+                  "hanzi": "熬",
+                  "pinyin": "áo",
+                  "translation": {
+                    "ru": "варить долго; терпеть, не спать",
+                    "kk": "ұзақ қайнату; шыдау",
+                    "en": "to simmer; to endure"
+                  }
+                },
+                {
+                  "hanzi": "搅拌",
+                  "pinyin": "jiǎobàn",
+                  "translation": {
+                    "ru": "мешать, размешивать",
+                    "kk": "араластыру",
+                    "en": "to stir, to mix"
+                  }
+                },
+                {
+                  "hanzi": "烘",
+                  "pinyin": "hōng",
+                  "translation": {
+                    "ru": "сушить у огня, выпекать",
+                    "kk": "отқа кептіру, пісіру",
+                    "en": "to bake, to dry by heat"
+                  }
+                },
+                {
+                  "hanzi": "粥",
+                  "pinyin": "zhōu",
+                  "translation": {
+                    "ru": "рисовая каша",
+                    "kk": "күріш ботқасы",
+                    "en": "congee"
+                  }
+                },
+                {
+                  "hanzi": "馅儿",
+                  "pinyin": "xiànr",
+                  "translation": {
+                    "ru": "начинка",
+                    "kk": "салма, ішіндегісі",
+                    "en": "filling"
+                  }
+                },
+                {
+                  "hanzi": "荤",
+                  "pinyin": "hūn",
+                  "translation": {
+                    "ru": "мясное (блюдо)",
+                    "kk": "етті (тағам)",
+                    "en": "meat (dish)"
+                  }
+                },
+                {
+                  "hanzi": "素食",
+                  "pinyin": "sùshí",
+                  "translation": {
+                    "ru": "вегетарианская пища",
+                    "kk": "етсіз тағам",
+                    "en": "vegetarian food"
+                  }
+                },
+                {
+                  "hanzi": "调和",
+                  "pinyin": "tiáohé",
+                  "translation": {
+                    "ru": "смешать, привести в гармонию",
+                    "kk": "араластыру, үйлестіру",
+                    "en": "to blend, to harmonise"
+                  }
+                },
+                {
+                  "hanzi": "涮火锅",
+                  "pinyin": "shuàn huǒguō",
+                  "translation": {
+                    "ru": "есть хого, варить в бульоне",
+                    "kk": "хого жеу",
+                    "en": "to eat hotpot"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把 + продукт + глагол; 熬夜",
+                "kk": "把 + өнім + етістік; 熬夜",
+                "en": "把 + ingredient + verb; 熬夜"
+              },
+              "text": {
+                "ru": "Рецепт любит 把: 把鸡蛋和牛奶搅拌均匀. Способы: 煎 — на сковороде, 炒 — помешивая, 炸 — в масле, 熬 — долго варить, 烘 — в духовке. Ещё 熬: 熬夜 — не спать ночь, 熬过来 — пережить трудное время. 荤菜 ↔ 素菜, 吃素 — не есть мяса. 调和 говорят и о цветах, и о спорах.",
+                "kk": "Рецептте 把 жиі қолданылады: 把鸡蛋和牛奶搅拌均匀. Тәсілдер: 煎 — табада, 炒 — араластырып, 炸 — майға, 熬 — ұзақ қайнату, 烘 — пеште. 熬 тағы: 熬夜 — түнде ұйықтамау, 熬过来 — қиындықтан өту. 荤菜 ↔ 素菜, 吃素 — ет жемеу. 调和 түс пен дауға да айтылады.",
+                "en": "Recipes love 把: 把鸡蛋和牛奶搅拌均匀. Methods: 煎 in a pan, 炒 stirring, 炸 in oil, 熬 simmering, 烘 in an oven. Also 熬: 熬夜 is to stay up all night, 熬过来 to get through hard times. 荤菜 ↔ 素菜, 吃素 is not to eat meat. 调和 is also used of colours and disputes."
+              },
+              "hanzi": "把鸡蛋和牛奶搅拌均匀。",
+              "pinyin": "Bǎ jīdàn hé niúnǎi jiǎobàn jūnyún.",
+              "translation": {
+                "ru": "Размешайте яйца с молоком до однородности.",
+                "kk": "Жұмыртқа мен сүтті біркелкі араластырыңыз.",
+                "en": "Stir the eggs and milk until even."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：周末来我家，咱们一起涮火锅吧！\nB：好啊！不过我妻子只吃素食。\nA：没问题，一个锅吃荤，一个锅吃素。\nB：那我带饺子，今天学了两种馅儿。\nA：你也会烹饪？\nB：刚学。先把调料调和好，再放进菜里搅拌。煎饺子我最拿手。\nA：我只会熬粥和烘面包，有一次还熬了一夜！\nB：熬夜熬粥，你可真有耐心！",
+              "pinyin": "A: Zhōumò lái wǒ jiā, zánmen yìqǐ shuàn huǒguō ba!\nB: Hǎo a! Búguò wǒ qīzi zhǐ chī sùshí.\nA: Méi wèntí, yí ge guō chī hūn, yí ge guō chī sù.\nB: Nà wǒ dài jiǎozi, jīntiān xué le liǎng zhǒng xiànr.\nA: Nǐ yě huì pēngrèn?\nB: Gāng xué. Xiān bǎ tiáoliào tiáohé hǎo, zài fàng jìn cài li jiǎobàn. Jiān jiǎozi wǒ zuì náshǒu.\nA: Wǒ zhǐ huì áo zhōu hé hōng miànbāo, yǒu yí cì hái áo le yí yè!\nB: Áoyè áo zhōu, nǐ kě zhēn yǒu nàixīn!",
+              "translation": {
+                "ru": "A: Приходите на выходных, поедим хого!\nB: Давай! Только моя жена ест лишь вегетарианское.\nA: Не беда: один котёл с мясом, другой без.\nB: Тогда я принесу пельмени, сегодня научился делать две начинки.\nA: Ты тоже готовишь?\nB: Только учусь. Сначала смешиваю приправы, потом кладу к овощам и размешиваю. Лучше всего мне удаются жареные пельмени.\nA: А я умею только варить кашу и печь хлеб, однажды возился всю ночь!\nB: Не спать ночь ради каши! Ну и терпение у тебя!",
+                "kk": "A: Демалыста бізге келіңдер, хого жейік!\nB: Жақсы! Бірақ әйелім тек етсіз тағам жейді.\nA: Оқасы жоқ: бір қазан етті, бірі етсіз.\nB: Онда тұшпара әкелемін, бүгін екі түрлі салма үйрендім.\nA: Сен де тамақ пісіресің бе?\nB: Жаңа үйреніп жүрмін. Алдымен дәмдеуішті араластырып, көкөніске қосамын. Қуырылған тұшпарам жақсы шығады.\nA: Мен тек ботқа қайнатып, нан пісіремін, бірде түні бойы отырдым!\nB: Ботқа үшін түн бойы ұйықтамау! Шыдамың мықты екен!",
+                "en": "A: Come over at the weekend and we’ll have hotpot!\nB: Great! But my wife only eats vegetarian food.\nA: No problem: one pot with meat and one without.\nB: Then I’ll bring dumplings, I learned two fillings today.\nA: You cook too?\nB: Just learning. First I blend the seasonings, then stir them into the vegetables. Pan-fried dumplings are my best dish.\nA: I can only simmer congee and bake bread, and once I was up all night!\nB: Staying up all night for congee! You really are patient!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "cooking-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "调料 — приправа; 粥 — рисовая каша; 搅拌 — мешать, размешивать; 素食 — вегетарианская пища.",
+                "kk": "调料 — дәмдеуіш; 粥 — күріш ботқасы; 搅拌 — араластыру; 素食 — етсіз тағам.",
+                "en": "调料 — seasoning; 粥 — congee; 搅拌 — to stir, to mix; 素食 — vegetarian food."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "调料",
+                    "kk": "调料",
+                    "en": "调料"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "粥",
+                    "kk": "粥",
+                    "en": "粥"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "搅拌",
+                    "kk": "搅拌",
+                    "en": "搅拌"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "素食",
+                    "kk": "素食",
+                    "en": "素食"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "рисовая каша",
+                    "kk": "күріш ботқасы",
+                    "en": "congee"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мешать, размешивать",
+                    "kk": "араластыру",
+                    "en": "to stir, to mix"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "вегетарианская пища",
+                    "kk": "етсіз тағам",
+                    "en": "vegetarian food"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "приправа",
+                    "kk": "дәмдеуіш",
+                    "en": "seasoning"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "cooking-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 熬夜?",
+                "kk": "熬夜 нені білдіреді?",
+                "en": "What does 熬夜 mean?"
+              },
+              "explanation": {
+                "ru": "熬 — терпеть долго.",
+                "kk": "熬 — ұзақ шыдау.",
+                "en": "熬: to endure for long."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Варить кашу",
+                    "kk": "Ботқа қайнату",
+                    "en": "To cook congee"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Рано вставать",
+                    "kk": "Ерте тұру",
+                    "en": "To get up early"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не спать допоздна",
+                    "kk": "Түнімен ұйықтамау",
+                    "en": "To stay up late"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "cooking-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Размешай приправы».",
+                "kk": "«Дәмдеуіштерді жақсылап араластыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Mix the seasonings evenly”."
+              },
+              "explanation": {
+                "ru": "把 + что + глагол + результат.",
+                "kk": "把 + не + етістік + нәтиже.",
+                "en": "把 + what + verb + result."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "均匀",
+                    "kk": "均匀",
+                    "en": "均匀"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "搅拌",
+                    "kk": "搅拌",
+                    "en": "搅拌"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把调料",
+                    "kk": "把调料",
+                    "en": "把调料"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "你",
+                    "kk": "你",
+                    "en": "你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "cooking-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не ем мяса, только ___»: 我不吃肉，只吃___。",
+                "kk": "«Ет жемеймін, тек ___»: 我不吃肉，只吃___。",
+                "en": "“I don’t eat meat, only ___”: 我不吃肉，只吃___。"
+              },
+              "explanation": {
+                "ru": "素食 — еда без мяса.",
+                "kk": "素食 — етсіз тағам.",
+                "en": "素食: food without meat."
+              },
+              "kind": "gap",
+              "accepted": [
+                "素食",
+                "蔬菜"
+              ]
+            },
+            {
+              "id": "cooking-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «кулинария, готовить».",
+                "kk": "Иероглифпен жазыңыз: «аспаздық, тамақ пісіру».",
+                "en": "Write in Chinese characters: “cooking, cuisine”."
+              },
+              "explanation": {
+                "ru": "烹饪 (pēngrèn) — кулинария, готовить.",
+                "kk": "烹饪 (pēngrèn) — аспаздық, тамақ пісіру.",
+                "en": "烹饪 (pēngrèn) — cooking, cuisine."
+              },
+              "kind": "input",
+              "accepted": [
+                "烹饪"
+              ]
+            },
+            {
+              "id": "cooking-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 饺子是什么馅儿的？ — 白菜猪肉的。 О чём спросили?",
+                "kk": "A: 饺子是什么馅儿的？ — 白菜猪肉的。 Не туралы сұрады?",
+                "en": "A: 饺子是什么馅儿的？ — 白菜猪肉的。 What was asked?"
+              },
+              "explanation": {
+                "ru": "馅儿 — начинка.",
+                "kk": "馅儿 — салма.",
+                "en": "馅儿: filling."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "О цене",
+                    "kk": "Бағасы туралы",
+                    "en": "The price"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "О начинке",
+                    "kk": "Салмасы туралы",
+                    "en": "The filling"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "О приправе",
+                    "kk": "Дәмдеуіш туралы",
+                    "en": "The seasoning"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-tasting",
+      "draft": {
+        "title": {
+          "ru": "За столом",
+          "kk": "Дастарқан басында",
+          "en": "At the table"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описывать еду и то, как едят.",
+                "kk": "Мақсат: тағамды және тамақтану мәнерін сипаттау.",
+                "en": "Goal: describe food and how people eat."
+              },
+              "hanzi": "孩子们津津有味地吃着面条。",
+              "pinyin": "Háizimen jīnjīn yǒuwèi de chīzhe miàntiáo.",
+              "translation": {
+                "ru": "Дети с аппетитом едят лапшу.",
+                "kk": "Балалар кеспені сүйсініп жеп отыр.",
+                "en": "The children are eating noodles with relish."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "品尝",
+                  "pinyin": "pǐncháng",
+                  "translation": {
+                    "ru": "пробовать, дегустировать",
+                    "kk": "дәмін тату",
+                    "en": "to taste"
+                  }
+                },
+                {
+                  "hanzi": "可口",
+                  "pinyin": "kěkǒu",
+                  "translation": {
+                    "ru": "вкусный",
+                    "kk": "дәмді",
+                    "en": "tasty"
+                  }
+                },
+                {
+                  "hanzi": "津津有味",
+                  "pinyin": "jīnjīn yǒuwèi",
+                  "translation": {
+                    "ru": "с удовольствием, с аппетитом",
+                    "kk": "сүйсініп, қызыға",
+                    "en": "with relish"
+                  }
+                },
+                {
+                  "hanzi": "狼吞虎咽",
+                  "pinyin": "láng tūn hǔ yàn",
+                  "translation": {
+                    "ru": "жадно глотать",
+                    "kk": "асығыс, ашқарақтана жеу",
+                    "en": "to wolf down"
+                  }
+                },
+                {
+                  "hanzi": "咀嚼",
+                  "pinyin": "jǔjué",
+                  "translation": {
+                    "ru": "жевать",
+                    "kk": "шайнау",
+                    "en": "to chew"
+                  }
+                },
+                {
+                  "hanzi": "啃",
+                  "pinyin": "kěn",
+                  "translation": {
+                    "ru": "грызть",
+                    "kk": "мүжу",
+                    "en": "to gnaw"
+                  }
+                },
+                {
+                  "hanzi": "馋",
+                  "pinyin": "chán",
+                  "translation": {
+                    "ru": "любить поесть, очень хотеть съесть",
+                    "kk": "тамаққа құмар, сілекейі шұбыру",
+                    "en": "greedy for food, craving"
+                  }
+                },
+                {
+                  "hanzi": "佳肴",
+                  "pinyin": "jiāyáo",
+                  "translation": {
+                    "ru": "изысканные блюда",
+                    "kk": "таңдаулы тағам",
+                    "en": "fine dishes"
+                  }
+                },
+                {
+                  "hanzi": "风味",
+                  "pinyin": "fēngwèi",
+                  "translation": {
+                    "ru": "местный колорит, особый вкус",
+                    "kk": "өзіндік дәм, жергілікті өң",
+                    "en": "local flavour"
+                  }
+                },
+                {
+                  "hanzi": "油腻",
+                  "pinyin": "yóunì",
+                  "translation": {
+                    "ru": "жирный (о еде)",
+                    "kk": "майлы",
+                    "en": "greasy"
+                  }
+                },
+                {
+                  "hanzi": "苦涩",
+                  "pinyin": "kǔsè",
+                  "translation": {
+                    "ru": "горький и терпкий; горестный",
+                    "kk": "ащы; қайғылы",
+                    "en": "bitter"
+                  }
+                },
+                {
+                  "hanzi": "丰盛",
+                  "pinyin": "fēngshèng",
+                  "translation": {
+                    "ru": "обильный (о столе)",
+                    "kk": "мол (дастарқан)",
+                    "en": "sumptuous"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Чэнъюй + 地 + глагол",
+                "kk": "Чэнъюй + 地 + етістік",
+                "en": "Idiom + 地 + verb"
+              },
+              "text": {
+                "ru": "Устойчивые выражения из четырёх знаков — перед глаголом с 地: 狼吞虎咽地吃, 津津有味地听 (津津有味 — и о чтении, и о рассказе). 丰盛 — о столе целиком: 丰盛的晚餐. 美酒佳肴 — вина и яства. 馋 — и характер, и желание: 看得我都馋了. 苦涩 переносно — 苦涩的笑, горькая улыбка.",
+                "kk": "Төрт таңбалы тіркестер етістік алдында 地 сөзімен тұрады: 狼吞虎咽地吃, 津津有味地听 (津津有味 — оқу мен әңгімеге де). 丰盛 — бүкіл дастарқан туралы: 丰盛的晚餐. 美酒佳肴 — шарап пен таңдаулы ас. 馋 — мінез әрі тілек: 看得我都馋了. 苦涩 ауыспалы: 苦涩的笑 — мұңды күлкі.",
+                "en": "Four-character idioms go before the verb with 地: 狼吞虎咽地吃, 津津有味地听 (津津有味 also fits reading and listening). 丰盛 describes a whole spread: 丰盛的晚餐. 美酒佳肴 is fine wine and food. 馋 is both a trait and a craving: 看得我都馋了. 苦涩 figuratively: 苦涩的笑, a bitter smile."
+              },
+              "hanzi": "妈妈准备了一桌丰盛的晚餐。",
+              "pinyin": "Māma zhǔnbèi le yì zhuō fēngshèng de wǎncān.",
+              "translation": {
+                "ru": "Мама приготовила богатый ужин.",
+                "kk": "Анам мол кешкі ас әзірледі.",
+                "en": "Mum prepared a sumptuous dinner."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这么丰盛！都是地方风味吗？\nB：对，请大家品尝。\nA：你看小明，狼吞虎咽的，像三天没吃饭！\nB：慢点儿，好好咀嚼！\nC：太可口了！我最馋这个，正在啃骨头呢。\nA：这道菜会不会太油腻？\nB：喝口茶就好了。这茶先苦涩，后甜。\nA：真是一桌佳肴！连不爱吃饭的爷爷都吃得津津有味。",
+              "pinyin": "A: Zhème fēngshèng! Dōu shì dìfāng fēngwèi ma?\nB: Duì, qǐng dàjiā pǐncháng.\nA: Nǐ kàn Xiǎo Míng, láng tūn hǔ yàn de, xiàng sān tiān méi chīfàn!\nB: Màn diǎnr, hǎohāo jǔjué!\nC: Tài kěkǒu le! Wǒ zuì chán zhège, zhèngzài kěn gǔtou ne.\nA: Zhè dào cài huì bu huì tài yóunì?\nB: Hē kǒu chá jiù hǎo le. Zhè chá xiān kǔsè, hòu tián.\nA: Zhēn shì yì zhuō jiāyáo! Lián bú ài chīfàn de yéye dōu chī de jīnjīn yǒuwèi.",
+              "translation": {
+                "ru": "A: Какой богатый стол! Это всё местная кухня?\nB: Да, угощайтесь.\nA: Посмотри на Сяо Мина: глотает, будто три дня не ел!\nB: Помедленнее, жуй как следует!\nC: Очень вкусно! Обожаю это, вот кость грызу.\nA: Это блюдо не слишком жирное?\nB: Запейте чаем. Он сначала горчит, а потом сладкий.\nA: Настоящий пир! Даже дедушка, который не любит есть, ест с аппетитом.",
+                "kk": "A: Дастарқан мол екен! Бәрі жергілікті тағам ба?\nB: Иә, дәм татыңыздар.\nA: Сяо Минді қара, үш күн аш жүргендей асап жатыр!\nB: Асықпа, жақсылап шайна!\nC: Өте дәмді! Осыны жаным сүйеді, сүйек мүжіп отырмын.\nA: Бұл тағам тым майлы емес пе?\nB: Шай ішсеңіз болды. Бұл шай алдымен ащы, кейін тәтті.\nA: Нағыз таңдаулы ас! Тамақ жемейтін атам да сүйсініп жеп отыр.",
+                "en": "A: What a spread! Is it all local cuisine?\nB: Yes, do try it, everyone.\nA: Look at Xiao Ming, wolfing it down as if he hadn’t eaten for three days!\nB: Slow down, chew properly!\nC: It’s so tasty! I crave this most, I’m gnawing the bone.\nA: Isn’t this dish too greasy?\nB: Have a sip of tea. It’s bitter at first, then sweet.\nA: A real feast! Even Grandpa, who doesn’t like eating, is enjoying it."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "tasting-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "品尝 — пробовать, дегустировать; 油腻 — жирный (о еде); 丰盛 — обильный (о столе); 咀嚼 — жевать.",
+                "kk": "品尝 — дәмін тату; 油腻 — майлы; 丰盛 — мол (дастарқан); 咀嚼 — шайнау.",
+                "en": "品尝 — to taste; 油腻 — greasy; 丰盛 — sumptuous; 咀嚼 — to chew."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "品尝",
+                    "kk": "品尝",
+                    "en": "品尝"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "油腻",
+                    "kk": "油腻",
+                    "en": "油腻"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "丰盛",
+                    "kk": "丰盛",
+                    "en": "丰盛"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "咀嚼",
+                    "kk": "咀嚼",
+                    "en": "咀嚼"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "жирный (о еде)",
+                    "kk": "майлы",
+                    "en": "greasy"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "обильный (о столе)",
+                    "kk": "мол (дастарқан)",
+                    "en": "sumptuous"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "жевать",
+                    "kk": "шайнау",
+                    "en": "to chew"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "пробовать, дегустировать",
+                    "kk": "дәмін тату",
+                    "en": "to taste"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "tasting-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он ел очень быстро и жадно:",
+                "kk": "Ол асығыс, ашқарақтана жеді:",
+                "en": "He ate very fast and greedily:"
+              },
+              "explanation": {
+                "ru": "狼吞虎咽 — «как волк и тигр».",
+                "kk": "狼吞虎咽 — «қасқыр мен жолбарыстай».",
+                "en": "狼吞虎咽: “like wolves and tigers”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他津津有味地看",
+                    "kk": "他津津有味地看",
+                    "en": "他津津有味地看"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他狼吞虎咽地吃",
+                    "kk": "他狼吞虎咽地吃",
+                    "en": "他狼吞虎咽地吃"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他慢慢地品尝",
+                    "kk": "他慢慢地品尝",
+                    "en": "他慢慢地品尝"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "tasting-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он с интересом слушает историю».",
+                "kk": "«Ол әңгімені қызыға тыңдап отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “He is listening to the story with relish”."
+              },
+              "explanation": {
+                "ru": "Выражение + 地 + глагол.",
+                "kk": "Тіркес + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "故事",
+                    "kk": "故事",
+                    "en": "故事"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "听着",
+                    "kk": "听着",
+                    "en": "听着"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "津津有味地",
+                    "kk": "津津有味地",
+                    "en": "津津有味地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "tasting-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Собака грызёт кость»: 小狗在___骨头。",
+                "kk": "«Күшік сүйек мүжіп жатыр»: 小狗在___骨头。",
+                "en": "“The puppy is gnawing a bone”: 小狗在___骨头。"
+              },
+              "explanation": {
+                "ru": "啃 — грызть.",
+                "kk": "啃 — мүжу.",
+                "en": "啃: to gnaw."
+              },
+              "kind": "gap",
+              "accepted": [
+                "啃",
+                "吃"
+              ]
+            },
+            {
+              "id": "tasting-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вкусный».",
+                "kk": "Иероглифпен жазыңыз: «дәмді».",
+                "en": "Write in Chinese characters: “tasty”."
+              },
+              "explanation": {
+                "ru": "可口 (kěkǒu) — вкусный.",
+                "kk": "可口 (kěkǒu) — дәмді.",
+                "en": "可口 (kěkǒu) — tasty."
+              },
+              "kind": "input",
+              "accepted": [
+                "可口"
+              ]
+            },
+            {
+              "id": "tasting-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个菜味道不错，就是有点儿油腻。 Что не понравилось?",
+                "kk": "A: 这个菜味道不错，就是有点儿油腻。 Не ұнамады?",
+                "en": "A: 这个菜味道不错，就是有点儿油腻。 What was the drawback?"
+              },
+              "explanation": {
+                "ru": "油腻 — жирный.",
+                "kk": "油腻 — майлы.",
+                "en": "油腻: greasy."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Жирновато",
+                    "kk": "Майлылау",
+                    "en": "A bit greasy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Слишком солёное",
+                    "kk": "Тым тұзды",
+                    "en": "Too salty"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Холодное",
+                    "kk": "Суық",
+                    "en": "Cold"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module2-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 2",
+          "kk": "Қорытынды тест: HSK 6, 2-модуль",
+          "en": "Final quiz: HSK 6, module 2"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 6–10 раздела HSK 6: клиника, здоровье, чувства, готовка и еда. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 6–10 сабақтары бойынша 10 тапсырма бар: емхана, денсаулық, сезім, тамақ пісіру және ас. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 6–10 of the HSK 6 section: the clinic, health, the senses, cooking and food. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "clinic-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 交通瘫痪?",
+                "kk": "交通瘫痪 нені білдіреді?",
+                "en": "What does 交通瘫痪 mean?"
+              },
+              "explanation": {
+                "ru": "瘫痪 переносно — перестать работать.",
+                "kk": "瘫痪 ауыспалы — істен шығу.",
+                "en": "瘫痪 figuratively: to stop working."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Движение полностью встало",
+                    "kk": "Көлік қозғалысы тоқтап қалды",
+                    "en": "Traffic is at a standstill"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Больного везут в больницу",
+                    "kk": "Науқасты ауруханаға апарады",
+                    "en": "A patient is taken to hospital"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Дорога отремонтирована",
+                    "kk": "Жол жөнделді",
+                    "en": "The road has been repaired"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "clinic-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Медсестра делает пациенту укол».",
+                "kk": "«Медбике науқасқа укол салып жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “The nurse is giving the patient an injection”."
+              },
+              "explanation": {
+                "ru": "给 + кого + глагол.",
+                "kk": "给 + кім + етістік.",
+                "en": "给 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "注射",
+                    "kk": "注射",
+                    "en": "注射"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "给患者",
+                    "kk": "给患者",
+                    "en": "给患者"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "护士",
+                    "kk": "护士",
+                    "en": "护士"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "healing-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У него нерегулярный режим»: 他的___不规律。",
+                "kk": "«Оның күн тәртібі жоқ»: 他的___不规律。",
+                "en": "“He keeps irregular hours”: 他的___不规律。"
+              },
+              "explanation": {
+                "ru": "作息 — режим дня.",
+                "kk": "作息 — күн тәртібі.",
+                "en": "作息: daily schedule."
+              },
+              "kind": "gap",
+              "accepted": [
+                "作息",
+                "生活",
+                "饮食"
+              ]
+            },
+            {
+              "id": "healing-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 汽车每年都要保养一次。 Что нужно делать?",
+                "kk": "A: 汽车每年都要保养一次。 Не істеу керек?",
+                "en": "A: 汽车每年都要保养一次。 What has to be done?"
+              },
+              "explanation": {
+                "ru": "保养汽车 — техобслуживание.",
+                "kk": "保养汽车 — техникалық қызмет.",
+                "en": "保养汽车: to service a car."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Менять машину",
+                    "kk": "Көлікті ауыстыру",
+                    "en": "Change the car"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Обслуживать машину",
+                    "kk": "Көлікке қызмет көрсету",
+                    "en": "Service the car"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Мыть машину",
+                    "kk": "Көлікті жуу",
+                    "en": "Wash the car"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "senses-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "气味 — запах; 弹性 — эластичность; гибкость; 麻木 — онемевший; безучастный; 嗅觉 — обоняние.",
+                "kk": "气味 — иіс; 弹性 — серпімділік; икемділік; 麻木 — ұйыған; немқұрайлы; 嗅觉 — иіс сезу.",
+                "en": "气味 — smell; 弹性 — elasticity; flexibility; 麻木 — numb; 嗅觉 — sense of smell."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "气味",
+                    "kk": "气味",
+                    "en": "气味"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "弹性",
+                    "kk": "弹性",
+                    "en": "弹性"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "麻木",
+                    "kk": "麻木",
+                    "en": "麻木"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "嗅觉",
+                    "kk": "嗅觉",
+                    "en": "嗅觉"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "эластичность; гибкость",
+                    "kk": "серпімділік; икемділік",
+                    "en": "elasticity; flexibility"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "онемевший; безучастный",
+                    "kk": "ұйыған; немқұрайлы",
+                    "en": "numb"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "обоняние",
+                    "kk": "иіс сезу",
+                    "en": "sense of smell"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "запах",
+                    "kk": "иіс",
+                    "en": "smell"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "senses-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Проницательный взгляд (ум)»:",
+                "kk": "«Көреген көзқарас»:",
+                "en": "“A sharp eye (judgement)”:"
+              },
+              "explanation": {
+                "ru": "敏锐 — об уме и наблюдательности.",
+                "kk": "敏锐 — ақыл мен байқағыштық туралы.",
+                "en": "敏锐 is for insight."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "麻木的眼光",
+                    "kk": "麻木的眼光",
+                    "en": "麻木的眼光"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "敏锐的眼光",
+                    "kk": "敏锐的眼光",
+                    "en": "敏锐的眼光"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "腥的眼光",
+                    "kk": "腥的眼光",
+                    "en": "腥的眼光"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "cooking-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Размешай приправы».",
+                "kk": "«Дәмдеуіштерді жақсылап араластыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Mix the seasonings evenly”."
+              },
+              "explanation": {
+                "ru": "把 + что + глагол + результат.",
+                "kk": "把 + не + етістік + нәтиже.",
+                "en": "把 + what + verb + result."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "均匀",
+                    "kk": "均匀",
+                    "en": "均匀"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "搅拌",
+                    "kk": "搅拌",
+                    "en": "搅拌"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "把调料",
+                    "kk": "把调料",
+                    "en": "把调料"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "你",
+                    "kk": "你",
+                    "en": "你"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "cooking-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не ем мяса, только ___»: 我不吃肉，只吃___。",
+                "kk": "«Ет жемеймін, тек ___»: 我不吃肉，只吃___。",
+                "en": "“I don’t eat meat, only ___”: 我不吃肉，只吃___。"
+              },
+              "explanation": {
+                "ru": "素食 — еда без мяса.",
+                "kk": "素食 — етсіз тағам.",
+                "en": "素食: food without meat."
+              },
+              "kind": "gap",
+              "accepted": [
+                "素食",
+                "蔬菜"
+              ]
+            },
+            {
+              "id": "tasting-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个菜味道不错，就是有点儿油腻。 Что не понравилось?",
+                "kk": "A: 这个菜味道不错，就是有点儿油腻。 Не ұнамады?",
+                "en": "A: 这个菜味道不错，就是有点儿油腻。 What was the drawback?"
+              },
+              "explanation": {
+                "ru": "油腻 — жирный.",
+                "kk": "油腻 — майлы.",
+                "en": "油腻: greasy."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Жирновато",
+                    "kk": "Майлылау",
+                    "en": "A bit greasy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Слишком солёное",
+                    "kk": "Тым тұзды",
+                    "en": "Too salty"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Холодное",
+                    "kk": "Суық",
+                    "en": "Cold"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "tasting-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вкусный».",
+                "kk": "Иероглифпен жазыңыз: «дәмді».",
+                "en": "Write in Chinese characters: “tasty”."
+              },
+              "explanation": {
+                "ru": "可口 (kěkǒu) — вкусный.",
+                "kk": "可口 (kěkǒu) — дәмді.",
+                "en": "可口 (kěkǒu) — tasty."
+              },
+              "kind": "input",
+              "accepted": [
+                "可口"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

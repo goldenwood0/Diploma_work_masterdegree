@@ -1,0 +1,2872 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-jobs",
+      "draft": {
+        "title": {
+          "ru": "Работа",
+          "kk": "Жұмыс",
+          "en": "Jobs"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о найме, должностях и увольнении.",
+                "kk": "Мақсат: жұмысқа алу, лауазым мен жұмыстан шығару туралы айту.",
+                "en": "Goal: talk about hiring, posts and lay-offs."
+              },
+              "hanzi": "他被任命为经理。",
+              "pinyin": "Tā bèi rènmìng wéi jīnglǐ.",
+              "translation": {
+                "ru": "Его назначили менеджером.",
+                "kk": "Ол менеджер болып тағайындалды.",
+                "en": "He was appointed manager."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "就业",
+                  "pinyin": "jiùyè",
+                  "translation": {
+                    "ru": "трудоустройство, найти работу",
+                    "kk": "жұмысқа орналасу",
+                    "en": "employment, to get a job"
+                  }
+                },
+                {
+                  "hanzi": "就职",
+                  "pinyin": "jiùzhí",
+                  "translation": {
+                    "ru": "вступить в должность",
+                    "kk": "қызметке кірісу",
+                    "en": "to take office"
+                  }
+                },
+                {
+                  "hanzi": "裁员",
+                  "pinyin": "cáiyuán",
+                  "translation": {
+                    "ru": "сокращать штат",
+                    "kk": "штат қысқарту",
+                    "en": "to lay off staff"
+                  }
+                },
+                {
+                  "hanzi": "解雇",
+                  "pinyin": "jiěgù",
+                  "translation": {
+                    "ru": "уволить",
+                    "kk": "жұмыстан шығару",
+                    "en": "to dismiss"
+                  }
+                },
+                {
+                  "hanzi": "雇佣",
+                  "pinyin": "gùyōng",
+                  "translation": {
+                    "ru": "нанимать",
+                    "kk": "жалдау (жұмысшы)",
+                    "en": "to hire"
+                  }
+                },
+                {
+                  "hanzi": "招收",
+                  "pinyin": "zhāoshōu",
+                  "translation": {
+                    "ru": "набирать (учеников, рабочих)",
+                    "kk": "қабылдау (оқушы, жұмысшы)",
+                    "en": "to recruit"
+                  }
+                },
+                {
+                  "hanzi": "职位",
+                  "pinyin": "zhíwèi",
+                  "translation": {
+                    "ru": "должность, вакансия",
+                    "kk": "лауазым, орын",
+                    "en": "position"
+                  }
+                },
+                {
+                  "hanzi": "职务",
+                  "pinyin": "zhíwù",
+                  "translation": {
+                    "ru": "должностные обязанности, пост",
+                    "kk": "қызмет міндеті",
+                    "en": "post, duties"
+                  }
+                },
+                {
+                  "hanzi": "晋升",
+                  "pinyin": "jìnshēng",
+                  "translation": {
+                    "ru": "получить повышение",
+                    "kk": "қызметі өсу",
+                    "en": "to be promoted"
+                  }
+                },
+                {
+                  "hanzi": "岗位",
+                  "pinyin": "gǎngwèi",
+                  "translation": {
+                    "ru": "рабочее место, пост",
+                    "kk": "жұмыс орны",
+                    "en": "post, job"
+                  }
+                },
+                {
+                  "hanzi": "任命",
+                  "pinyin": "rènmìng",
+                  "translation": {
+                    "ru": "назначить",
+                    "kk": "тағайындау",
+                    "en": "to appoint"
+                  }
+                },
+                {
+                  "hanzi": "上任",
+                  "pinyin": "shàngrèn",
+                  "translation": {
+                    "ru": "приступить к должности",
+                    "kk": "қызметке кіру",
+                    "en": "to take up a post"
+                  }
+                },
+                {
+                  "hanzi": "资深",
+                  "pinyin": "zīshēn",
+                  "translation": {
+                    "ru": "опытный, со стажем",
+                    "kk": "тәжірибелі, өтілі көп",
+                    "en": "senior, veteran"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "被任命为…; 晋升为…",
+                "kk": "被任命为…; 晋升为…",
+                "en": "被任命为…; 晋升为…"
+              },
+              "text": {
+                "ru": "任命 A 为 B — назначить A на пост B; 晋升为主任 — дорасти до начальника. 雇佣 ↔ 解雇: 解雇 — уволить одного, 裁员 — сократить многих. 招收新学生 — набирать учеников. 职位 — место в штате (申请职位), 职务 — пост с обязанностями, 岗位 — место, где ты трудишься. 就职 — торжественно, 上任 — в речи: 新经理上任了. 资深记者 — журналист со стажем.",
+                "kk": "任命 A 为 B — A-ны B етіп тағайындау; 晋升为主任 — бастық дәрежесіне өсу. 雇佣 ↔ 解雇: 解雇 — бір адамды шығару, 裁员 — көпті қысқарту. 招收新学生 — оқушы қабылдау. 职位 — штаттағы орын (申请职位), 职务 — міндеті бар қызмет, 岗位 — еңбек ететін орын. 就职 — ресми, 上任 — ауызекі: 新经理上任了. 资深记者 — тәжірибелі журналист.",
+                "en": "任命 A 为 B is to appoint A as B; 晋升为主任 to be promoted to director. 雇佣 ↔ 解雇: 解雇 dismisses one, 裁员 cuts many. 招收新学生 is to enrol students. 职位 is a place on the staff (申请职位), 职务 a post with duties, 岗位 the job you do. 就职 is ceremonial, 上任 everyday: 新经理上任了. 资深记者 is a veteran reporter."
+              },
+              "hanzi": "她去年晋升为部门主任。",
+              "pinyin": "Tā qùnián jìnshēng wéi bùmén zhǔrèn.",
+              "translation": {
+                "ru": "В прошлом году она доросла до начальника отдела.",
+                "kk": "Ол былтыр бөлім бастығы болды.",
+                "en": "She was promoted to head of department last year."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：听说你们公司裁员了？\nB：对，解雇了二十个人，有的岗位没有了。\nA：现在就业真难！\nB：不过技术部还在招收新人，雇佣有经验的工程师。\nA：什么职位？我想申请。\nB：高级工程师。你在这行做了十年，也算资深了。\nA：你们的新经理上任了吗？\nB：上星期就职的。她以前的职务是主任，因为能力强，被任命为经理，晋升得很快。",
+              "pinyin": "A: Tīngshuō nǐmen gōngsī cáiyuán le?\nB: Duì, jiěgù le èrshí ge rén, yǒude gǎngwèi méiyǒu le.\nA: Xiànzài jiùyè zhēn nán!\nB: Búguò jìshù bù hái zài zhāoshōu xīnrén, gùyōng yǒu jīngyàn de gōngchéngshī.\nA: Shénme zhíwèi? Wǒ xiǎng shēnqǐng.\nB: Gāojí gōngchéngshī. Nǐ zài zhè háng zuò le shí nián, yě suàn zīshēn le.\nA: Nǐmen de xīn jīnglǐ shàngrèn le ma?\nB: Shàng xīngqī jiùzhí de. Tā yǐqián de zhíwù shì zhǔrèn, yīnwèi nénglì qiáng, bèi rènmìng wéi jīnglǐ, jìnshēng de hěn kuài.",
+              "translation": {
+                "ru": "A: Говорят, у вас сокращения?\nB: Да, уволили двадцать человек, часть мест убрали.\nA: Как трудно сейчас найти работу!\nB: Но технический отдел ещё набирает людей, нанимает опытных инженеров.\nA: Какая должность? Хочу подать заявку.\nB: Старший инженер. Ты в этом деле десять лет, тоже ветеран.\nA: Новый менеджер уже приступил?\nB: Вступила в должность на прошлой неделе. Раньше была начальником отдела, а за способности её назначили менеджером: быстро растёт.",
+                "kk": "A: Компанияларыңда қысқарту болыпты ғой?\nB: Иә, жиырма адамды шығарды, кейбір орындар жойылды.\nA: Қазір жұмысқа тұру қиын!\nB: Бірақ техника бөлімі адам алып жатыр, тәжірибелі инженерлер керек.\nA: Қандай лауазым? Өтініш бергім келеді.\nB: Аға инженер. Бұл салада он жыл істедің, тәжірибең мол.\nA: Жаңа менеджер кірісті ме?\nB: Өткен аптада кірісті. Бұрын бөлім бастығы еді, қабілеті үшін менеджер етіп тағайындады, тез өсті.",
+                "en": "A: I hear your company laid people off?\nB: Yes, twenty were dismissed and some posts are gone.\nA: It’s so hard to find a job now!\nB: But the tech department is still recruiting and hiring experienced engineers.\nA: What position? I’d like to apply.\nB: Senior engineer. With ten years in the field you’re a veteran yourself.\nA: Has your new manager started?\nB: She took office last week. She used to be head of department and, being so capable, was appointed manager. A quick promotion."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jobs-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "裁员 — сокращать штат; 职位 — должность, вакансия; 任命 — назначить; 资深 — опытный, со стажем.",
+                "kk": "裁员 — штат қысқарту; 职位 — лауазым, орын; 任命 — тағайындау; 资深 — тәжірибелі, өтілі көп.",
+                "en": "裁员 — to lay off staff; 职位 — position; 任命 — to appoint; 资深 — senior, veteran."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "裁员",
+                    "kk": "裁员",
+                    "en": "裁员"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "职位",
+                    "kk": "职位",
+                    "en": "职位"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "任命",
+                    "kk": "任命",
+                    "en": "任命"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "资深",
+                    "kk": "资深",
+                    "en": "资深"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "должность, вакансия",
+                    "kk": "лауазым, орын",
+                    "en": "position"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "назначить",
+                    "kk": "тағайындау",
+                    "en": "to appoint"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "опытный, со стажем",
+                    "kk": "тәжірибелі, өтілі көп",
+                    "en": "senior, veteran"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сокращать штат",
+                    "kk": "штат қысқарту",
+                    "en": "to lay off staff"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "jobs-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он много лет работает и опытен:",
+                "kk": "Ол көп жыл істеген, тәжірибелі:",
+                "en": "He has worked for years and knows the field:"
+              },
+              "explanation": {
+                "ru": "资深 — со стажем.",
+                "kk": "资深 — өтілі мол.",
+                "en": "资深: veteran."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "上任医生",
+                    "kk": "上任医生",
+                    "en": "上任医生"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "资深医生",
+                    "kk": "资深医生",
+                    "en": "资深医生"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "招收医生",
+                    "kk": "招收医生",
+                    "en": "招收医生"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "jobs-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Школа набирает новых учителей».",
+                "kk": "«Мектеп жаңа мұғалім қабылдап жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “The school is recruiting new teachers”."
+              },
+              "explanation": {
+                "ru": "招收 + кого.",
+                "kk": "招收 + кімді.",
+                "en": "招收 + whom."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "新老师",
+                    "kk": "新老师",
+                    "en": "新老师"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "招收",
+                    "kk": "招收",
+                    "en": "招收"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "jobs-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Его уволили»: 他被公司___了。",
+                "kk": "«Оны жұмыстан шығарды»: 他被公司___了。",
+                "en": "“The company dismissed him”: 他被公司___了。"
+              },
+              "explanation": {
+                "ru": "解雇 — уволить.",
+                "kk": "解雇 — жұмыстан шығару.",
+                "en": "解雇: to dismiss."
+              },
+              "kind": "gap",
+              "accepted": [
+                "解雇"
+              ]
+            },
+            {
+              "id": "jobs-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «трудоустройство, найти работу».",
+                "kk": "Иероглифпен жазыңыз: «жұмысқа орналасу».",
+                "en": "Write in Chinese characters: “employment, to get a job”."
+              },
+              "explanation": {
+                "ru": "就业 (jiùyè) — трудоустройство, найти работу.",
+                "kk": "就业 (jiùyè) — жұмысқа орналасу.",
+                "en": "就业 (jiùyè) — employment, to get a job."
+              },
+              "kind": "input",
+              "accepted": [
+                "就业"
+              ]
+            },
+            {
+              "id": "jobs-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 恭喜你晋升为经理！ С чем поздравляют?",
+                "kk": "A: 恭喜你晋升为经理！ Немен құттықтайды?",
+                "en": "A: 恭喜你晋升为经理！ What are they congratulated on?"
+              },
+              "explanation": {
+                "ru": "晋升 — повышение.",
+                "kk": "晋升 — қызметі өсу.",
+                "en": "晋升: promotion."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Со свадьбой",
+                    "kk": "Үйлену тойымен",
+                    "en": "A wedding"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "С днём рождения",
+                    "kk": "Туған күнмен",
+                    "en": "A birthday"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "С повышением",
+                    "kk": "Қызметі өсуімен",
+                    "en": "A promotion"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-office",
+      "draft": {
+        "title": {
+          "ru": "Офис",
+          "kk": "Кеңсе",
+          "en": "At the office"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: общаться с начальником и коллегами.",
+                "kk": "Мақсат: бастықпен және әріптестермен сөйлесу.",
+                "en": "Goal: deal with superiors and colleagues."
+              },
+              "hanzi": "我要向主管汇报工作。",
+              "pinyin": "Wǒ yào xiàng zhǔguǎn huìbào gōngzuò.",
+              "translation": {
+                "ru": "Мне нужно доложить руководителю о работе.",
+                "kk": "Басшыға жұмыс туралы баяндауым керек.",
+                "en": "I have to report to my supervisor."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "上级",
+                  "pinyin": "shàngjí",
+                  "translation": {
+                    "ru": "вышестоящий, начальство",
+                    "kk": "жоғары басшылық",
+                    "en": "superior"
+                  }
+                },
+                {
+                  "hanzi": "下属",
+                  "pinyin": "xiàshǔ",
+                  "translation": {
+                    "ru": "подчинённый",
+                    "kk": "бағынышты қызметкер",
+                    "en": "subordinate"
+                  }
+                },
+                {
+                  "hanzi": "助理",
+                  "pinyin": "zhùlǐ",
+                  "translation": {
+                    "ru": "помощник (должность)",
+                    "kk": "көмекші (лауазым)",
+                    "en": "assistant"
+                  }
+                },
+                {
+                  "hanzi": "助手",
+                  "pinyin": "zhùshǒu",
+                  "translation": {
+                    "ru": "помощник, подручный",
+                    "kk": "көмекші",
+                    "en": "helper"
+                  }
+                },
+                {
+                  "hanzi": "主管",
+                  "pinyin": "zhǔguǎn",
+                  "translation": {
+                    "ru": "руководитель, заведовать",
+                    "kk": "жетекші, басқару",
+                    "en": "supervisor, to be in charge"
+                  }
+                },
+                {
+                  "hanzi": "委员",
+                  "pinyin": "wěiyuán",
+                  "translation": {
+                    "ru": "член комитета",
+                    "kk": "комитет мүшесі",
+                    "en": "committee member"
+                  }
+                },
+                {
+                  "hanzi": "委托",
+                  "pinyin": "wěituō",
+                  "translation": {
+                    "ru": "поручить, доверить",
+                    "kk": "тапсыру, сеніп тапсыру",
+                    "en": "to entrust"
+                  }
+                },
+                {
+                  "hanzi": "汇报",
+                  "pinyin": "huìbào",
+                  "translation": {
+                    "ru": "докладывать",
+                    "kk": "баяндау, есеп беру",
+                    "en": "to report"
+                  }
+                },
+                {
+                  "hanzi": "请示",
+                  "pinyin": "qǐngshì",
+                  "translation": {
+                    "ru": "просить указаний",
+                    "kk": "нұсқау сұрау",
+                    "en": "to ask for instructions"
+                  }
+                },
+                {
+                  "hanzi": "值班",
+                  "pinyin": "zhíbān",
+                  "translation": {
+                    "ru": "дежурить",
+                    "kk": "кезекшілік ету",
+                    "en": "to be on duty"
+                  }
+                },
+                {
+                  "hanzi": "备忘录",
+                  "pinyin": "bèiwànglù",
+                  "translation": {
+                    "ru": "памятка, меморандум",
+                    "kk": "жадынама, меморандум",
+                    "en": "memo"
+                  }
+                },
+                {
+                  "hanzi": "代理",
+                  "pinyin": "dàilǐ",
+                  "translation": {
+                    "ru": "исполнять обязанности, агент",
+                    "kk": "міндетін атқару, агент",
+                    "en": "to act for, agent"
+                  }
+                },
+                {
+                  "hanzi": "同志",
+                  "pinyin": "tóngzhì",
+                  "translation": {
+                    "ru": "товарищ",
+                    "kk": "жолдас",
+                    "en": "comrade"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "向…汇报 / 请示; 委托 A + глагол",
+                "kk": "向…汇报 / 请示; 委托 A + етістік",
+                "en": "向…汇报 / 请示; 委托 A + verb"
+              },
+              "text": {
+                "ru": "向上级汇报 — доложить начальству, 向上级请示 — спросить, как быть. 委托律师办理 — поручить дело юристу. 助理 — официальная должность (经理助理), 助手 — любой помощник. 代理经理 — исполняющий обязанности менеджера; 代理公司 — фирма-агент. 今晚谁值班？ — кто сегодня дежурит? 同志 — старое обращение, сейчас звучит официально.",
+                "kk": "向上级汇报 — басшыға баяндау, 向上级请示 — нұсқау сұрау. 委托律师办理 — істі заңгерге тапсыру. 助理 — ресми лауазым (经理助理), 助手 — кез келген көмекші. 代理经理 — менеджердің міндетін атқарушы; 代理公司 — агент фирма. 今晚谁值班？ — бүгін кім кезекші? 同志 — ескі қаратпа, қазір ресми естіледі.",
+                "en": "向上级汇报 is to report to a superior, 向上级请示 to ask what to do. 委托律师办理 is to entrust it to a lawyer. 助理 is an official post (经理助理), 助手 any helper. 代理经理 is an acting manager; 代理公司 an agency. 今晚谁值班？ is who is on duty tonight? 同志 is an old form of address, now formal."
+              },
+              "hanzi": "这件事我得先请示上级。",
+              "pinyin": "Zhè jiàn shì wǒ děi xiān qǐngshì shàngjí.",
+              "translation": {
+                "ru": "По этому вопросу я должен сперва спросить начальство.",
+                "kk": "Бұл іс бойынша алдымен басшылықтан сұрауым керек.",
+                "en": "I must first ask my superiors about this."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：王主管，我来汇报一下昨天的情况。\nB：好。昨晚谁值班？\nA：我和助理小张。有一位客户想委托我们代理他的产品。\nB：这么大的事，要请示上级。你写份备忘录吧。\nA：已经写好了，在您桌上。\nB：太好了！有你这样的助手，我真放心。\nA：您过奖了，关心下属的主管也不多！\nB：对了，下午几位委员来参观，请通知同志们。",
+              "pinyin": "A: Wáng zhǔguǎn, wǒ lái huìbào yíxià zuótiān de qíngkuàng.\nB: Hǎo. Zuówǎn shéi zhíbān?\nA: Wǒ hé zhùlǐ Xiǎo Zhāng. Yǒu yí wèi kèhù xiǎng wěituō wǒmen dàilǐ tā de chǎnpǐn.\nB: Zhème dà de shì, yào qǐngshì shàngjí. Nǐ xiě fèn bèiwànglù ba.\nA: Yǐjīng xiě hǎo le, zài nín zhuō shang.\nB: Tài hǎo le! Yǒu nǐ zhèyàng de zhùshǒu, wǒ zhēn fàngxīn.\nA: Nín guòjiǎng le, guānxīn xiàshǔ de zhǔguǎn yě bù duō!\nB: Duì le, xiàwǔ jǐ wèi wěiyuán lái cānguān, qǐng tōngzhī tóngzhìmen.",
+              "translation": {
+                "ru": "A: Руководитель Ван, хочу доложить о вчерашнем.\nB: Хорошо. Кто дежурил вчера вечером?\nA: Я и помощник Сяо Чжан. Один клиент хочет поручить нам продавать его товар.\nB: Дело серьёзное, надо спросить начальство. Напиши записку.\nA: Уже написал, она у вас на столе.\nB: Отлично! С таким помощником я спокоен.\nA: Спасибо, но и руководителей, которые заботятся о подчинённых, немного!\nB: Кстати, днём придут члены комитета, сообщи товарищам.",
+                "kk": "A: Ван басшы, кешегі жағдайды баяндайын.\nB: Жарайды. Кеше кешке кім кезекші болды?\nA: Мен және көмекші Сяо Чжан. Бір клиент өнімін бізге өткізуді тапсырғысы келеді.\nB: Мұндай ірі істі басшылықтан сұрау керек. Жадынама жаз.\nA: Жазып қойдым, үстеліңізде.\nB: Тамаша! Сендей көмекшімен алаңсызбын.\nA: Рақмет, қол астындағыларға қамқор басшы да аз!\nB: Айтпақшы, түстен кейін комитет мүшелері келеді, жолдастарға хабарла.",
+                "en": "A: Supervisor Wang, let me report on yesterday.\nB: Good. Who was on duty last night?\nA: Me and the assistant, Xiao Zhang. A client wants to entrust us with representing his product.\nB: For something this big we must ask our superiors. Write a memo.\nA: It’s written already, on your desk.\nB: Excellent! With a helper like you I needn’t worry.\nA: You flatter me. Supervisors who care for their staff are rare too!\nB: By the way, some committee members are visiting this afternoon. Please tell the comrades."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "office-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "上级 — вышестоящий, начальство; 下属 — подчинённый; 值班 — дежурить; 委托 — поручить, доверить.",
+                "kk": "上级 — жоғары басшылық; 下属 — бағынышты қызметкер; 值班 — кезекшілік ету; 委托 — тапсыру, сеніп тапсыру.",
+                "en": "上级 — superior; 下属 — subordinate; 值班 — to be on duty; 委托 — to entrust."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "上级",
+                    "kk": "上级",
+                    "en": "上级"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "下属",
+                    "kk": "下属",
+                    "en": "下属"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "值班",
+                    "kk": "值班",
+                    "en": "值班"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "委托",
+                    "kk": "委托",
+                    "en": "委托"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "подчинённый",
+                    "kk": "бағынышты қызметкер",
+                    "en": "subordinate"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дежурить",
+                    "kk": "кезекшілік ету",
+                    "en": "to be on duty"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "поручить, доверить",
+                    "kk": "тапсыру, сеніп тапсыру",
+                    "en": "to entrust"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вышестоящий, начальство",
+                    "kk": "жоғары басшылық",
+                    "en": "superior"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "office-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Спросить начальство, как поступить:",
+                "kk": "Басшылықтан не істеуді сұрау:",
+                "en": "To ask one’s boss what to do:"
+              },
+              "explanation": {
+                "ru": "请示 — просить указаний.",
+                "kk": "请示 — нұсқау сұрау.",
+                "en": "请示: to seek instructions."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "向上级请示",
+                    "kk": "向上级请示",
+                    "en": "向上级请示"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "向下属汇报",
+                    "kk": "向下属汇报",
+                    "en": "向下属汇报"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "向助手委托",
+                    "kk": "向助手委托",
+                    "en": "向助手委托"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "office-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он поручил это юристу».",
+                "kk": "«Ол бұл істі заңгерге тапсырды» сөйлемін құрастырыңыз.",
+                "en": "Build “He entrusted a lawyer with this matter”."
+              },
+              "explanation": {
+                "ru": "委托 + кому + глагол.",
+                "kk": "委托 + кімге + етістік.",
+                "en": "委托 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这件事",
+                    "kk": "这件事",
+                    "en": "这件事"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "办理",
+                    "kk": "办理",
+                    "en": "办理"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "委托律师",
+                    "kk": "委托律师",
+                    "en": "委托律师"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "office-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сегодня вечером дежурю я»: 今天晚上我___。",
+                "kk": "«Бүгін кешке мен кезекшімін»: 今天晚上我___。",
+                "en": "“I’m on duty tonight”: 今天晚上我___。"
+              },
+              "explanation": {
+                "ru": "值班 — дежурить.",
+                "kk": "值班 — кезекші болу.",
+                "en": "值班: to be on duty."
+              },
+              "kind": "gap",
+              "accepted": [
+                "值班"
+              ]
+            },
+            {
+              "id": "office-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «докладывать».",
+                "kk": "Иероглифпен жазыңыз: «баяндау, есеп беру».",
+                "en": "Write in Chinese characters: “to report”."
+              },
+              "explanation": {
+                "ru": "汇报 (huìbào) — докладывать.",
+                "kk": "汇报 (huìbào) — баяндау, есеп беру.",
+                "en": "汇报 (huìbào) — to report."
+              },
+              "kind": "input",
+              "accepted": [
+                "汇报"
+              ]
+            },
+            {
+              "id": "office-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 经理生病了，由小李代理。 Кто сейчас за менеджера?",
+                "kk": "A: 经理生病了，由小李代理。 Менеджердің орнында кім?",
+                "en": "A: 经理生病了，由小李代理。 Who is acting manager?"
+              },
+              "explanation": {
+                "ru": "由…代理 — замещает.",
+                "kk": "由…代理 — орнын басады.",
+                "en": "由…代理: stands in."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Никто",
+                    "kk": "Ешкім",
+                    "en": "Nobody"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Сяо Ли",
+                    "kk": "Сяо Ли",
+                    "en": "Xiao Li"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Врач",
+                    "kk": "Дәрігер",
+                    "en": "The doctor"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-meeting",
+      "draft": {
+        "title": {
+          "ru": "Встречи",
+          "kk": "Кездесулер",
+          "en": "Meetings and events"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о подготовке мероприятия.",
+                "kk": "Мақсат: іс-шараға дайындық туралы айту.",
+                "en": "Goal: talk about preparing an event."
+              },
+              "hanzi": "他应邀参加了博览会。",
+              "pinyin": "Tā yìngyāo cānjiā le bólǎnhuì.",
+              "translation": {
+                "ru": "Он по приглашению посетил выставку.",
+                "kk": "Ол шақырумен көрмеге қатысты.",
+                "en": "He attended the expo by invitation."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "会晤",
+                  "pinyin": "huìwù",
+                  "translation": {
+                    "ru": "встреча (официальная)",
+                    "kk": "кездесу (ресми)",
+                    "en": "to meet (officially)"
+                  }
+                },
+                {
+                  "hanzi": "主办",
+                  "pinyin": "zhǔbàn",
+                  "translation": {
+                    "ru": "быть организатором",
+                    "kk": "ұйымдастыру",
+                    "en": "to host, to sponsor"
+                  }
+                },
+                {
+                  "hanzi": "筹备",
+                  "pinyin": "chóubèi",
+                  "translation": {
+                    "ru": "готовить (мероприятие)",
+                    "kk": "дайындау (іс-шара)",
+                    "en": "to prepare, to arrange"
+                  }
+                },
+                {
+                  "hanzi": "布置",
+                  "pinyin": "bùzhì",
+                  "translation": {
+                    "ru": "оформить, дать задание",
+                    "kk": "безендіру, тапсырма беру",
+                    "en": "to arrange, to assign"
+                  }
+                },
+                {
+                  "hanzi": "缺席",
+                  "pinyin": "quēxí",
+                  "translation": {
+                    "ru": "отсутствовать",
+                    "kk": "қатыспау",
+                    "en": "to be absent"
+                  }
+                },
+                {
+                  "hanzi": "应邀",
+                  "pinyin": "yìngyāo",
+                  "translation": {
+                    "ru": "по приглашению",
+                    "kk": "шақыру бойынша",
+                    "en": "at someone’s invitation"
+                  }
+                },
+                {
+                  "hanzi": "场合",
+                  "pinyin": "chǎnghé",
+                  "translation": {
+                    "ru": "случай, обстановка",
+                    "kk": "жағдай, орта",
+                    "en": "occasion"
+                  }
+                },
+                {
+                  "hanzi": "场面",
+                  "pinyin": "chǎngmiàn",
+                  "translation": {
+                    "ru": "сцена, зрелище",
+                    "kk": "көрініс",
+                    "en": "scene, spectacle"
+                  }
+                },
+                {
+                  "hanzi": "场所",
+                  "pinyin": "chǎngsuǒ",
+                  "translation": {
+                    "ru": "место (общественное)",
+                    "kk": "орын (қоғамдық)",
+                    "en": "place, venue"
+                  }
+                },
+                {
+                  "hanzi": "博览会",
+                  "pinyin": "bólǎnhuì",
+                  "translation": {
+                    "ru": "большая выставка",
+                    "kk": "көрме",
+                    "en": "expo, fair"
+                  }
+                },
+                {
+                  "hanzi": "致辞",
+                  "pinyin": "zhìcí",
+                  "translation": {
+                    "ru": "выступить с речью",
+                    "kk": "сөз сөйлеу",
+                    "en": "to give a speech"
+                  }
+                },
+                {
+                  "hanzi": "论坛",
+                  "pinyin": "lùntán",
+                  "translation": {
+                    "ru": "форум",
+                    "kk": "форум",
+                    "en": "forum"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "场合 / 场面 / 场所; 由…主办",
+                "kk": "场合 / 场面 / 场所; 由…主办",
+                "en": "场合 / 场面 / 场所; 由…主办"
+              },
+              "text": {
+                "ru": "场合 — ситуация: 正式场合要穿西装; 场面 — картина, что видишь: 热闹的场面; 场所 — место: 公共场所禁止吸烟. 由大学主办 — организатор — университет. 应邀出席 — присутствовать по приглашению, 缺席 — отсутствовать (↔ 出席). 布置房间 — украсить комнату, 布置作业 — задать домашнее. 会晤 — о политиках.",
+                "kk": "场合 — жағдай: 正式场合要穿西装; 场面 — көрініс: 热闹的场面; 场所 — орын: 公共场所禁止吸烟. 由大学主办 — ұйымдастырушы — университет. 应邀出席 — шақырумен қатысу, 缺席 — қатыспау (↔ 出席). 布置房间 — бөлмені безендіру, 布置作业 — үй тапсырмасын беру. 会晤 — саясаткерлер туралы.",
+                "en": "场合 is an occasion: 正式场合要穿西装; 场面 the scene you see: 热闹的场面; 场所 a place: 公共场所禁止吸烟. 由大学主办 is hosted by the university. 应邀出席 is to attend by invitation, 缺席 to be absent (↔ 出席). 布置房间 is to decorate a room, 布置作业 to set homework. 会晤 is for politicians."
+              },
+              "hanzi": "公共场所禁止吸烟。",
+              "pinyin": "Gōnggòng chǎngsuǒ jìnzhǐ xīyān.",
+              "translation": {
+                "ru": "В общественных местах курить запрещено.",
+                "kk": "Қоғамдық орында темекі шегуге тыйым салынған.",
+                "en": "Smoking is forbidden in public places."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这次博览会由谁主办？\nB：北京市。同时还有一个经济论坛，两国总理也会会晤。\nA：场面一定很大！你们筹备了多久？\nB：半年。昨天才布置好会议场所。\nA：谁致辞？\nB：市长。还有几位应邀来的专家发言。\nA：这么正式的场合，穿什么好？\nB：西装吧。对了，你可不能缺席！",
+              "pinyin": "A: Zhè cì bólǎnhuì yóu shéi zhǔbàn?\nB: Běijīng Shì. Tóngshí hái yǒu yí ge jīngjì lùntán, liǎng guó zǒnglǐ yě huì huìwù.\nA: Chǎngmiàn yídìng hěn dà! Nǐmen chóubèi le duō jiǔ?\nB: Bàn nián. Zuótiān cái bùzhì hǎo huìyì chǎngsuǒ.\nA: Shéi zhìcí?\nB: Shìzhǎng. Hái yǒu jǐ wèi yìngyāo lái de zhuānjiā fāyán.\nA: Zhème zhèngshì de chǎnghé, chuān shénme hǎo?\nB: Xīzhuāng ba. Duì le, nǐ kě bù néng quēxí!",
+              "translation": {
+                "ru": "A: Кто организует эту выставку?\nB: Город Пекин. Ещё пройдёт экономический форум и встреча премьеров двух стран.\nA: Масштабное зрелище! Долго готовились?\nB: Полгода. Только вчера оформили зал заседаний.\nA: Кто выступит с речью?\nB: Мэр и несколько приглашённых экспертов.\nA: Что надеть на такой официальный случай?\nB: Костюм. И смотри, не пропусти!",
+                "kk": "A: Бұл көрмені кім ұйымдастырады?\nB: Бейжің қаласы. Экономикалық форум да болады, екі елдің премьері кездеседі.\nA: Көрініс зор болар! Қанша дайындалдыңыздар?\nB: Жарты жыл. Жиналыс орнын кеше ғана безендірдік.\nA: Кім сөз сөйлейді?\nB: Қала әкімі. Шақырылған сарапшылар да сөйлейді.\nA: Мұндай ресми жағдайда не киген дұрыс?\nB: Костюм. Айтпақшы, қалып қойма!",
+                "en": "A: Who is hosting this expo?\nB: The city of Beijing. There’s an economic forum too, and the two premiers will meet.\nA: Quite a scene! How long did you prepare?\nB: Half a year. We only finished arranging the venue yesterday.\nA: Who is giving the speech?\nB: The mayor, and some invited experts will speak.\nA: What should I wear on such a formal occasion?\nB: A suit. And you mustn’t be absent!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "meeting-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "主办 — быть организатором; 缺席 — отсутствовать; 论坛 — форум; 致辞 — выступить с речью.",
+                "kk": "主办 — ұйымдастыру; 缺席 — қатыспау; 论坛 — форум; 致辞 — сөз сөйлеу.",
+                "en": "主办 — to host, to sponsor; 缺席 — to be absent; 论坛 — forum; 致辞 — to give a speech."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "主办",
+                    "kk": "主办",
+                    "en": "主办"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "缺席",
+                    "kk": "缺席",
+                    "en": "缺席"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "论坛",
+                    "kk": "论坛",
+                    "en": "论坛"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "致辞",
+                    "kk": "致辞",
+                    "en": "致辞"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "отсутствовать",
+                    "kk": "қатыспау",
+                    "en": "to be absent"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "форум",
+                    "kk": "форум",
+                    "en": "forum"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "выступить с речью",
+                    "kk": "сөз сөйлеу",
+                    "en": "to give a speech"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "быть организатором",
+                    "kk": "ұйымдастыру",
+                    "en": "to host, to sponsor"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "meeting-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "公共___禁止吸烟。 Какое слово?",
+                "kk": "公共___禁止吸烟。 Қай сөз?",
+                "en": "公共___禁止吸烟。 Which word?"
+              },
+              "explanation": {
+                "ru": "场所 — место.",
+                "kk": "场所 — орын.",
+                "en": "场所: place."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "场合",
+                    "kk": "场合",
+                    "en": "场合"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "场面",
+                    "kk": "场面",
+                    "en": "场面"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "场所",
+                    "kk": "场所",
+                    "en": "场所"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "meeting-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Форум организует наш университет».",
+                "kk": "«Форумды біздің университет ұйымдастырады» сөйлемін құрастырыңыз.",
+                "en": "Build “This forum is hosted by our university”."
+              },
+              "explanation": {
+                "ru": "由 + кто + 主办.",
+                "kk": "由 + кім + 主办.",
+                "en": "由 + who + 主办."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "主办",
+                    "kk": "主办",
+                    "en": "主办"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我们大学",
+                    "kk": "我们大学",
+                    "en": "我们大学"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "由",
+                    "kk": "由",
+                    "en": "由"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这次论坛",
+                    "kk": "这次论坛",
+                    "en": "这次论坛"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "meeting-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он заболел и пропустил собрание»: 他生病了，会议___了。",
+                "kk": "«Ол ауырып, жиналысқа қатыспады»: 他生病了，会议___了。",
+                "en": "“He was ill and absent from the meeting”: 他生病了，会议___了。"
+              },
+              "explanation": {
+                "ru": "缺席 — отсутствовать.",
+                "kk": "缺席 — қатыспау.",
+                "en": "缺席: to be absent."
+              },
+              "kind": "gap",
+              "accepted": [
+                "缺席"
+              ]
+            },
+            {
+              "id": "meeting-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «готовить (мероприятие)».",
+                "kk": "Иероглифпен жазыңыз: «дайындау (іс-шара)».",
+                "en": "Write in Chinese characters: “to prepare, to arrange”."
+              },
+              "explanation": {
+                "ru": "筹备 (chóubèi) — готовить (мероприятие).",
+                "kk": "筹备 (chóubèi) — дайындау (іс-шара).",
+                "en": "筹备 (chóubèi) — to prepare, to arrange."
+              },
+              "kind": "input",
+              "accepted": [
+                "筹备"
+              ]
+            },
+            {
+              "id": "meeting-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们应该怎么布置教室？ B: 挂点儿气球吧。 Что они делают?",
+                "kk": "A: 我们应该怎么布置教室？ B: 挂点儿气球吧。 Олар не істеуде?",
+                "en": "A: 我们应该怎么布置教室？ B: 挂点儿气球吧。 What are they doing?"
+              },
+              "explanation": {
+                "ru": "布置 — оформить.",
+                "kk": "布置 — безендіру.",
+                "en": "布置: to decorate."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Украшают класс",
+                    "kk": "Сыныпты безендіруде",
+                    "en": "Decorating a classroom"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Делают уроки",
+                    "kk": "Сабақ оқуда",
+                    "en": "Doing homework"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Моют окна",
+                    "kk": "Терезе жууда",
+                    "en": "Washing windows"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-planning",
+      "draft": {
+        "title": {
+          "ru": "Планы",
+          "kk": "Жоспарлар",
+          "en": "Planning"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о замыслах, стратегии и намерениях.",
+                "kk": "Мақсат: ниет, стратегия мен жоспар туралы айту.",
+                "en": "Goal: talk about intentions, tactics and plans."
+              },
+              "hanzi": "我们正在着手拟定计划。",
+              "pinyin": "Wǒmen zhèngzài zhuóshǒu nǐdìng jìhuà.",
+              "translation": {
+                "ru": "Мы как раз приступаем к составлению плана.",
+                "kk": "Біз жоспар құруға кірістік.",
+                "en": "We are setting about drawing up a plan."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "策划",
+                  "pinyin": "cèhuà",
+                  "translation": {
+                    "ru": "планировать, продумывать",
+                    "kk": "жоспарлау, ойластыру",
+                    "en": "to plan, to plot"
+                  }
+                },
+                {
+                  "hanzi": "策略",
+                  "pinyin": "cèlüè",
+                  "translation": {
+                    "ru": "тактика",
+                    "kk": "тактика",
+                    "en": "tactics"
+                  }
+                },
+                {
+                  "hanzi": "方针",
+                  "pinyin": "fāngzhēn",
+                  "translation": {
+                    "ru": "курс, руководящий принцип",
+                    "kk": "бағыт, ұстаным",
+                    "en": "guiding policy"
+                  }
+                },
+                {
+                  "hanzi": "纲领",
+                  "pinyin": "gānglǐng",
+                  "translation": {
+                    "ru": "программа (партии)",
+                    "kk": "бағдарлама (партия)",
+                    "en": "programme (of a party)"
+                  }
+                },
+                {
+                  "hanzi": "意图",
+                  "pinyin": "yìtú",
+                  "translation": {
+                    "ru": "намерение, замысел",
+                    "kk": "ниет, ой",
+                    "en": "intention"
+                  }
+                },
+                {
+                  "hanzi": "意向",
+                  "pinyin": "yìxiàng",
+                  "translation": {
+                    "ru": "намерение, готовность",
+                    "kk": "ықылас, ниет",
+                    "en": "intent, inclination"
+                  }
+                },
+                {
+                  "hanzi": "试图",
+                  "pinyin": "shìtú",
+                  "translation": {
+                    "ru": "пытаться",
+                    "kk": "тырысу",
+                    "en": "to attempt"
+                  }
+                },
+                {
+                  "hanzi": "企图",
+                  "pinyin": "qǐtú",
+                  "translation": {
+                    "ru": "попытка (дурная), замышлять",
+                    "kk": "арам ниет, әрекеттену",
+                    "en": "to scheme, attempt (bad)"
+                  }
+                },
+                {
+                  "hanzi": "部署",
+                  "pinyin": "bùshǔ",
+                  "translation": {
+                    "ru": "расставить, развернуть",
+                    "kk": "орналастыру, бөлу",
+                    "en": "to deploy"
+                  }
+                },
+                {
+                  "hanzi": "着手",
+                  "pinyin": "zhuóshǒu",
+                  "translation": {
+                    "ru": "приступить",
+                    "kk": "кірісу",
+                    "en": "to set about"
+                  }
+                },
+                {
+                  "hanzi": "拟定",
+                  "pinyin": "nǐdìng",
+                  "translation": {
+                    "ru": "составить (план)",
+                    "kk": "құрастыру (жоспар)",
+                    "en": "to draw up"
+                  }
+                },
+                {
+                  "hanzi": "布局",
+                  "pinyin": "bùjú",
+                  "translation": {
+                    "ru": "планировка, композиция",
+                    "kk": "орналасу, құрылым",
+                    "en": "layout"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "试图 и 企图; 着手 + глагол",
+                "kk": "试图 және 企图; 着手 + етістік",
+                "en": "试图 and 企图; 着手 + verb"
+              },
+              "text": {
+                "ru": "试图说服他 — пытаться его убедить (нейтрально); 企图逃跑 — попытка сбежать (дурное дело). 着手准备 — приступить к подготовке. 拟定计划, 拟定方案. 方针 — общий курс, 策略 — как действовать, 纲领 — программа организации. 意图 — что человек задумал, 意向 — готовность: 合作意向. 房间的布局 — планировка комнат. 部署工作 — распределить работу.",
+                "kk": "试图说服他 — оны көндіруге тырысу (бейтарап); 企图逃跑 — қашуға әрекет (жаман іс). 着手准备 — дайындыққа кірісу. 拟定计划, 拟定方案. 方针 — жалпы бағыт, 策略 — қалай әрекет ету, 纲领 — ұйым бағдарламасы. 意图 — адамның ойы, 意向 — ықылас: 合作意向. 房间的布局 — бөлмелердің орналасуы. 部署工作 — жұмысты бөлу.",
+                "en": "试图说服他 is to try to persuade him (neutral); 企图逃跑 an attempt to escape (bad). 着手准备 is to set about preparing. 拟定计划, 拟定方案. 方针 is the general line, 策略 how to act, 纲领 an organisation’s programme. 意图 is what someone has in mind, 意向 a willingness: 合作意向. 房间的布局 is the layout of rooms. 部署工作 is to assign the work."
+              },
+              "hanzi": "他试图说服我。",
+              "pinyin": "Tā shìtú shuōfú wǒ.",
+              "translation": {
+                "ru": "Он пытался меня убедить.",
+                "kk": "Ол мені көндіруге тырысты.",
+                "en": "He tried to persuade me."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：新店的方案拟定好了吗？\nB：还在策划。我们刚着手做市场调查。\nA：公司的方针是什么？\nB：质量第一。这就像我们的纲领！\nA：那家大商场有合作的意向吗？\nB：有，不过我还没弄清他们的意图。\nA：听说有人企图降价抢客人？\nB：别怕，我们有自己的策略：改变店里的布局，试图让顾客更舒服。\nA：好，明天开会部署工作！",
+              "pinyin": "A: Xīn diàn de fāng’àn nǐdìng hǎo le ma?\nB: Hái zài cèhuà. Wǒmen gāng zhuóshǒu zuò shìchǎng diàochá.\nA: Gōngsī de fāngzhēn shì shénme?\nB: Zhìliàng dì yī. Zhè jiù xiàng wǒmen de gānglǐng!\nA: Nà jiā dà shāngchǎng yǒu hézuò de yìxiàng ma?\nB: Yǒu, búguò wǒ hái méi nòng qīng tāmen de yìtú.\nA: Tīngshuō yǒu rén qǐtú jiàngjià qiǎng kèrén?\nB: Bié pà, wǒmen yǒu zìjǐ de cèlüè: gǎibiàn diàn li de bùjú, shìtú ràng gùkè gèng shūfu.\nA: Hǎo, míngtiān kāihuì bùshǔ gōngzuò!",
+              "translation": {
+                "ru": "A: План нового магазина готов?\nB: Ещё продумываем. Только приступили к изучению рынка.\nA: Какой курс у компании?\nB: Качество прежде всего. Это у нас вроде программы!\nA: А тот большой торговый центр готов сотрудничать?\nB: Да, но я пока не понял их замысла.\nA: Говорят, кто-то хочет снизить цены и увести клиентов?\nB: Не страшно, у нас своя тактика: меняем планировку, чтобы покупателям было удобнее.\nA: Хорошо, завтра на собрании распределим работу!",
+                "kk": "A: Жаңа дүкеннің жобасы дайын ба?\nB: Әлі ойластырудамыз. Нарықты зерттеуге енді кірістік.\nA: Компанияның бағыты қандай?\nB: Ең алдымен сапа. Бұл — біздің бағдарламамыз сияқты!\nA: Анау үлкен сауда орталығы бірге істегісі келе ме?\nB: Иә, бірақ ниетін әлі түсінбедім.\nA: Біреулер баға түсіріп, клиентті тартып алмақшы дейді?\nB: Қорықпа, өз тактикамыз бар: дүкеннің орналасуын өзгертіп, сатып алушыға ыңғайлы етеміз.\nA: Жақсы, ертең жиналыста жұмысты бөлеміз!",
+                "en": "A: Is the plan for the new shop drawn up?\nB: We’re still planning. We’ve just set about market research.\nA: What is the company’s guiding policy?\nB: Quality first. It’s practically our manifesto!\nA: Is that big mall inclined to cooperate?\nB: Yes, but I haven’t worked out their intentions.\nA: I hear someone is scheming to cut prices and grab customers?\nB: Don’t worry, we have our own tactics: change the shop’s layout to try to make customers more comfortable.\nA: Good, we’ll assign the work at tomorrow’s meeting!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "planning-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "策略 — тактика; 意图 — намерение, замысел; 着手 — приступить; 拟定 — составить (план).",
+                "kk": "策略 — тактика; 意图 — ниет, ой; 着手 — кірісу; 拟定 — құрастыру (жоспар).",
+                "en": "策略 — tactics; 意图 — intention; 着手 — to set about; 拟定 — to draw up."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "策略",
+                    "kk": "策略",
+                    "en": "策略"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "意图",
+                    "kk": "意图",
+                    "en": "意图"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "着手",
+                    "kk": "着手",
+                    "en": "着手"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "拟定",
+                    "kk": "拟定",
+                    "en": "拟定"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "намерение, замысел",
+                    "kk": "ниет, ой",
+                    "en": "intention"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "приступить",
+                    "kk": "кірісу",
+                    "en": "to set about"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "составить (план)",
+                    "kk": "құрастыру (жоспар)",
+                    "en": "to draw up"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "тактика",
+                    "kk": "тактика",
+                    "en": "tactics"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "planning-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Вор хотел сбежать. Какое слово?",
+                "kk": "Ұры қашпақ болды. Қай сөз?",
+                "en": "The thief meant to flee. Which word?"
+              },
+              "explanation": {
+                "ru": "企图 — о дурном.",
+                "kk": "企图 — жаман іс туралы.",
+                "en": "企图 is for bad aims."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "小偷意向逃跑",
+                    "kk": "小偷意向逃跑",
+                    "en": "小偷意向逃跑"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "小偷企图逃跑",
+                    "kk": "小偷企图逃跑",
+                    "en": "小偷企图逃跑"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "小偷布局逃跑",
+                    "kk": "小偷布局逃跑",
+                    "en": "小偷布局逃跑"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "planning-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы приступили к подготовке экзамена».",
+                "kk": "«Біз емтиханға дайындалуға кірістік» сөйлемін құрастырыңыз.",
+                "en": "Build “We have begun to set about preparing for the exam”."
+              },
+              "explanation": {
+                "ru": "着手 + глагол.",
+                "kk": "着手 + етістік.",
+                "en": "着手 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "准备考试",
+                    "kk": "准备考试",
+                    "en": "准备考试"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "着手",
+                    "kk": "着手",
+                    "en": "着手"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "已经开始",
+                    "kk": "已经开始",
+                    "en": "已经开始"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "planning-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мне нравится планировка этой квартиры»: 我喜欢这套房子的___。",
+                "kk": "«Бұл пәтердің орналасуы ұнайды»: 我喜欢这套房子的___。",
+                "en": "“I like the layout of this flat”: 我喜欢这套房子的___。"
+              },
+              "explanation": {
+                "ru": "布局 — планировка.",
+                "kk": "布局 — орналасу.",
+                "en": "布局: layout."
+              },
+              "kind": "gap",
+              "accepted": [
+                "布局"
+              ]
+            },
+            {
+              "id": "planning-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «курс, руководящий принцип».",
+                "kk": "Иероглифпен жазыңыз: «бағыт, ұстаным».",
+                "en": "Write in Chinese characters: “guiding policy”."
+              },
+              "explanation": {
+                "ru": "方针 (fāngzhēn) — курс, руководящий принцип.",
+                "kk": "方针 (fāngzhēn) — бағыт, ұстаным.",
+                "en": "方针 (fāngzhēn) — guiding policy."
+              },
+              "kind": "input",
+              "accepted": [
+                "方针"
+              ]
+            },
+            {
+              "id": "planning-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我不明白他这么做的意图。 Что непонятно?",
+                "kk": "A: 我不明白他这么做的意图。 Не түсініксіз?",
+                "en": "A: 我不明白他这么做的意图。 What is unclear?"
+              },
+              "explanation": {
+                "ru": "意图 — замысел.",
+                "kk": "意图 — ниет.",
+                "en": "意图: intention."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Где он живёт",
+                    "kk": "Қайда тұратыны",
+                    "en": "Where he lives"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Когда он придёт",
+                    "kk": "Қашан келетіні",
+                    "en": "When he will come"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Зачем он так поступил",
+                    "kk": "Неге олай істегені",
+                    "en": "Why he did it"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-execution",
+      "draft": {
+        "title": {
+          "ru": "Выполнение",
+          "kk": "Орындау",
+          "en": "Carrying it out"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о том, как решения выполняются.",
+                "kk": "Мақсат: шешімнің орындалуы туралы айту.",
+                "en": "Goal: talk about putting decisions into practice."
+              },
+              "hanzi": "新规定从下个月开始实行。",
+              "pinyin": "Xīn guīdìng cóng xià ge yuè kāishǐ shíxíng.",
+              "translation": {
+                "ru": "Новые правила начнут действовать со следующего месяца.",
+                "kk": "Жаңа ереже келесі айдан іске қосылады.",
+                "en": "The new rules come into force next month."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "实施",
+                  "pinyin": "shíshī",
+                  "translation": {
+                    "ru": "осуществлять, вводить (закон)",
+                    "kk": "жүзеге асыру",
+                    "en": "to implement"
+                  }
+                },
+                {
+                  "hanzi": "实行",
+                  "pinyin": "shíxíng",
+                  "translation": {
+                    "ru": "проводить в жизнь",
+                    "kk": "іске қосу",
+                    "en": "to put into practice"
+                  }
+                },
+                {
+                  "hanzi": "执行",
+                  "pinyin": "zhíxíng",
+                  "translation": {
+                    "ru": "исполнять (приказ)",
+                    "kk": "орындау (бұйрық)",
+                    "en": "to execute, to carry out"
+                  }
+                },
+                {
+                  "hanzi": "贯彻",
+                  "pinyin": "guànchè",
+                  "translation": {
+                    "ru": "последовательно проводить",
+                    "kk": "дәйекті жүргізу",
+                    "en": "to carry through"
+                  }
+                },
+                {
+                  "hanzi": "操作",
+                  "pinyin": "cāozuò",
+                  "translation": {
+                    "ru": "управлять (техникой)",
+                    "kk": "басқару (техниканы)",
+                    "en": "to operate"
+                  }
+                },
+                {
+                  "hanzi": "督促",
+                  "pinyin": "dūcù",
+                  "translation": {
+                    "ru": "подгонять, следить за выполнением",
+                    "kk": "қадағалап асықтыру",
+                    "en": "to urge, to supervise"
+                  }
+                },
+                {
+                  "hanzi": "监督",
+                  "pinyin": "jiāndū",
+                  "translation": {
+                    "ru": "надзирать, контролировать",
+                    "kk": "бақылау",
+                    "en": "to supervise"
+                  }
+                },
+                {
+                  "hanzi": "协调",
+                  "pinyin": "xiétiáo",
+                  "translation": {
+                    "ru": "согласовывать, гармоничный",
+                    "kk": "үйлестіру, үйлесімді",
+                    "en": "to coordinate, harmonious"
+                  }
+                },
+                {
+                  "hanzi": "协助",
+                  "pinyin": "xiézhù",
+                  "translation": {
+                    "ru": "содействовать",
+                    "kk": "жәрдемдесу",
+                    "en": "to assist"
+                  }
+                },
+                {
+                  "hanzi": "配备",
+                  "pinyin": "pèibèi",
+                  "translation": {
+                    "ru": "снабдить, оснастить",
+                    "kk": "жабдықтау",
+                    "en": "to equip"
+                  }
+                },
+                {
+                  "hanzi": "配套",
+                  "pinyin": "pèitào",
+                  "translation": {
+                    "ru": "комплектный, в комплекте",
+                    "kk": "жиынтық, толық",
+                    "en": "to form a complete set"
+                  }
+                },
+                {
+                  "hanzi": "协会",
+                  "pinyin": "xiéhuì",
+                  "translation": {
+                    "ru": "ассоциация",
+                    "kk": "қауымдастық",
+                    "en": "association"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "实施 / 实行 / 执行; 督促 A + глагол",
+                "kk": "实施 / 实行 / 执行; 督促 A + етістік",
+                "en": "实施 / 实行 / 执行; 督促 A + verb"
+              },
+              "text": {
+                "ru": "实施 — ввести закон, план; 实行 — ввести порядок, систему; 执行 — выполнить приказ, задание. 贯彻方针 — твёрдо проводить курс. 督促孩子学习 — следить, чтобы ребёнок учился; 监督 — контроль со стороны. 在…的协助下 — при содействии. 协调两个部门 — согласовать отделы; 颜色很协调 — цвета сочетаются. 配套设施 — вся нужная инфраструктура.",
+                "kk": "实施 — заң, жоспар енгізу; 实行 — тәртіп, жүйе енгізу; 执行 — бұйрық, тапсырма орындау. 贯彻方针 — бағытты берік ұстану. 督促孩子学习 — баланың оқуын қадағалау; 监督 — сырттан бақылау. 在…的协助下 — жәрдемімен. 协调两个部门 — екі бөлімді үйлестіру; 颜色很协调 — түстер үйлеседі. 配套设施 — толық инфрақұрылым.",
+                "en": "实施 brings in a law or plan; 实行 a system; 执行 carries out an order or task. 贯彻方针 is to hold to a policy. 督促孩子学习 is to keep a child studying; 监督 is oversight from outside. 在…的协助下 is with the assistance of. 协调两个部门 is to coordinate departments; 颜色很协调 the colours match. 配套设施 is all the supporting facilities."
+              },
+              "hanzi": "妈妈每天督促我写作业。",
+              "pinyin": "Māma měi tiān dūcù wǒ xiě zuòyè.",
+              "translation": {
+                "ru": "Мама каждый день следит, чтобы я делал уроки.",
+                "kk": "Анам күнде сабағымды қадағалайды.",
+                "en": "Mum makes sure I do my homework every day."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：新的安全规定什么时候实施？\nB：下周一开始执行。每个部门都要贯彻。\nA：谁来监督？\nB：工人协会会协助我们，也负责协调各个部门。\nA：新机器配备好了吗？\nB：好了，配套的说明书也有，就是有人还不会操作。\nA：我来教他们，每天督促他们练习。\nB：好！我们还打算实行奖励，做得好的发奖金。",
+              "pinyin": "A: Xīn de ānquán guīdìng shénme shíhou shíshī?\nB: Xià zhōuyī kāishǐ zhíxíng. Měi ge bùmén dōu yào guànchè.\nA: Shéi lái jiāndū?\nB: Gōngrén xiéhuì huì xiézhù wǒmen, yě fùzé xiétiáo gè ge bùmén.\nA: Xīn jīqì pèibèi hǎo le ma?\nB: Hǎo le, pèitào de shuōmíngshū yě yǒu, jiùshì yǒu rén hái bú huì cāozuò.\nA: Wǒ lái jiāo tāmen, měi tiān dūcù tāmen liànxí.\nB: Hǎo! Wǒmen hái dǎsuàn shíxíng jiǎnglì, zuò de hǎo de fā jiǎngjīn.",
+              "translation": {
+                "ru": "A: Когда введут новые правила безопасности?\nB: Исполнять начинаем со следующего понедельника, во всех отделах.\nA: Кто будет контролировать?\nB: Нам поможет рабочая ассоциация, она же согласует работу отделов.\nA: Новые машины поставили?\nB: Да, и инструкции в комплекте, только не все умеют ими управлять.\nA: Я научу и буду каждый день следить, чтобы тренировались.\nB: Хорошо! Ещё мы введём поощрения: лучшим премия.",
+                "kk": "A: Жаңа қауіпсіздік ережесі қашан енгізіледі?\nB: Келесі дүйсенбіден орындалады, барлық бөлімде.\nA: Кім бақылайды?\nB: Жұмысшылар қауымдастығы жәрдемдеседі, бөлімдерді де үйлестіреді.\nA: Жаңа машиналар қойылды ма?\nB: Иә, нұсқаулығы да бірге, тек кейбіреулер басқара алмайды.\nA: Мен үйретіп, күнде жаттығуын қадағалаймын.\nB: Жақсы! Марапат та енгіземіз, жақсы істегенге сыйақы.",
+                "en": "A: When will the new safety rules be implemented?\nB: They take effect next Monday, and every department must carry them through.\nA: Who will supervise?\nB: The workers’ association will assist us and coordinate the departments.\nA: Are the new machines in place?\nB: Yes, with matching manuals, but some people can’t operate them yet.\nA: I’ll teach them and see that they practise daily.\nB: Good! We also plan to introduce rewards, with bonuses for good work."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "execution-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "监督 — надзирать, контролировать; 操作 — управлять (техникой); 协助 — содействовать; 协会 — ассоциация.",
+                "kk": "监督 — бақылау; 操作 — басқару (техниканы); 协助 — жәрдемдесу; 协会 — қауымдастық.",
+                "en": "监督 — to supervise; 操作 — to operate; 协助 — to assist; 协会 — association."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "监督",
+                    "kk": "监督",
+                    "en": "监督"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "操作",
+                    "kk": "操作",
+                    "en": "操作"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "协助",
+                    "kk": "协助",
+                    "en": "协助"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "协会",
+                    "kk": "协会",
+                    "en": "协会"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "управлять (техникой)",
+                    "kk": "басқару (техниканы)",
+                    "en": "to operate"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "содействовать",
+                    "kk": "жәрдемдесу",
+                    "en": "to assist"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ассоциация",
+                    "kk": "қауымдастық",
+                    "en": "association"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "надзирать, контролировать",
+                    "kk": "бақылау",
+                    "en": "to supervise"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "execution-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Следить, чтобы ребёнок учился:",
+                "kk": "Баланың оқуын қадағалау:",
+                "en": "To keep a child at his studies:"
+              },
+              "explanation": {
+                "ru": "督促 — подгонять.",
+                "kk": "督促 — қадағалау.",
+                "en": "督促: to urge on."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "督促孩子学习",
+                    "kk": "督促孩子学习",
+                    "en": "督促孩子学习"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "操作孩子学习",
+                    "kk": "操作孩子学习",
+                    "en": "操作孩子学习"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "配备孩子学习",
+                    "kk": "配备孩子学习",
+                    "en": "配备孩子学习"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "execution-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Школа ввела новую систему».",
+                "kk": "«Мектеп жаңа жүйе енгізді» сөйлемін құрастырыңыз.",
+                "en": "Build “The school began to practise a new system”."
+              },
+              "explanation": {
+                "ru": "实行 + 制度.",
+                "kk": "实行 + 制度.",
+                "en": "实行 + 制度."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "新的制度",
+                    "kk": "新的制度",
+                    "en": "新的制度"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "实行",
+                    "kk": "实行",
+                    "en": "实行"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "开始",
+                    "kk": "开始",
+                    "en": "开始"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "execution-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Этой машиной легко управлять»: 这台机器很容易___。",
+                "kk": "«Бұл машинаны басқару оңай»: 这台机器很容易___。",
+                "en": "“This machine is easy to operate”: 这台机器很容易___。"
+              },
+              "explanation": {
+                "ru": "操作 — управлять.",
+                "kk": "操作 — басқару.",
+                "en": "操作: to operate."
+              },
+              "kind": "gap",
+              "accepted": [
+                "操作"
+              ]
+            },
+            {
+              "id": "execution-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «исполнять (приказ)».",
+                "kk": "Иероглифпен жазыңыз: «орындау (бұйрық)».",
+                "en": "Write in Chinese characters: “to execute, to carry out”."
+              },
+              "explanation": {
+                "ru": "执行 (zhíxíng) — исполнять (приказ).",
+                "kk": "执行 (zhíxíng) — орындау (бұйрық).",
+                "en": "执行 (zhíxíng) — to execute, to carry out."
+              },
+              "kind": "input",
+              "accepted": [
+                "执行"
+              ]
+            },
+            {
+              "id": "execution-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 墙和家具的颜色很协调。 Что с цветами?",
+                "kk": "A: 墙和家具的颜色很协调。 Түстер қандай?",
+                "en": "A: 墙和家具的颜色很协调。 What about the colours?"
+              },
+              "explanation": {
+                "ru": "协调 — гармонично.",
+                "kk": "协调 — үйлесімді.",
+                "en": "协调: harmonious."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Слишком тёмные",
+                    "kk": "Тым қою",
+                    "en": "Too dark"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Хорошо сочетаются",
+                    "kk": "Жақсы үйлеседі",
+                    "en": "They match well"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не нравятся",
+                    "kk": "Ұнамайды",
+                    "en": "Disliked"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module20-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 20",
+          "kk": "Қорытынды тест: HSK 6, 20-модуль",
+          "en": "Final quiz: HSK 6, module 20"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 96–100 раздела HSK 6: работа, офис, встречи, планы и их выполнение. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 96–100 сабақтары бойынша 10 тапсырма бар: жұмыс, кеңсе, кездесу, жоспар және орындау. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 96–100 of the HSK 6 section: jobs, the office, events, planning and execution. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "jobs-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он много лет работает и опытен:",
+                "kk": "Ол көп жыл істеген, тәжірибелі:",
+                "en": "He has worked for years and knows the field:"
+              },
+              "explanation": {
+                "ru": "资深 — со стажем.",
+                "kk": "资深 — өтілі мол.",
+                "en": "资深: veteran."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "上任医生",
+                    "kk": "上任医生",
+                    "en": "上任医生"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "资深医生",
+                    "kk": "资深医生",
+                    "en": "资深医生"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "招收医生",
+                    "kk": "招收医生",
+                    "en": "招收医生"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "jobs-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Школа набирает новых учителей».",
+                "kk": "«Мектеп жаңа мұғалім қабылдап жатыр» сөйлемін құрастырыңыз.",
+                "en": "Build “The school is recruiting new teachers”."
+              },
+              "explanation": {
+                "ru": "招收 + кого.",
+                "kk": "招收 + кімді.",
+                "en": "招收 + whom."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "新老师",
+                    "kk": "新老师",
+                    "en": "新老师"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "招收",
+                    "kk": "招收",
+                    "en": "招收"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "office-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сегодня вечером дежурю я»: 今天晚上我___。",
+                "kk": "«Бүгін кешке мен кезекшімін»: 今天晚上我___。",
+                "en": "“I’m on duty tonight”: 今天晚上我___。"
+              },
+              "explanation": {
+                "ru": "值班 — дежурить.",
+                "kk": "值班 — кезекші болу.",
+                "en": "值班: to be on duty."
+              },
+              "kind": "gap",
+              "accepted": [
+                "值班"
+              ]
+            },
+            {
+              "id": "office-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 经理生病了，由小李代理。 Кто сейчас за менеджера?",
+                "kk": "A: 经理生病了，由小李代理。 Менеджердің орнында кім?",
+                "en": "A: 经理生病了，由小李代理。 Who is acting manager?"
+              },
+              "explanation": {
+                "ru": "由…代理 — замещает.",
+                "kk": "由…代理 — орнын басады.",
+                "en": "由…代理: stands in."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Никто",
+                    "kk": "Ешкім",
+                    "en": "Nobody"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Сяо Ли",
+                    "kk": "Сяо Ли",
+                    "en": "Xiao Li"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Врач",
+                    "kk": "Дәрігер",
+                    "en": "The doctor"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "meeting-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "主办 — быть организатором; 缺席 — отсутствовать; 论坛 — форум; 致辞 — выступить с речью.",
+                "kk": "主办 — ұйымдастыру; 缺席 — қатыспау; 论坛 — форум; 致辞 — сөз сөйлеу.",
+                "en": "主办 — to host, to sponsor; 缺席 — to be absent; 论坛 — forum; 致辞 — to give a speech."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "主办",
+                    "kk": "主办",
+                    "en": "主办"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "缺席",
+                    "kk": "缺席",
+                    "en": "缺席"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "论坛",
+                    "kk": "论坛",
+                    "en": "论坛"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "致辞",
+                    "kk": "致辞",
+                    "en": "致辞"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "отсутствовать",
+                    "kk": "қатыспау",
+                    "en": "to be absent"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "форум",
+                    "kk": "форум",
+                    "en": "forum"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "выступить с речью",
+                    "kk": "сөз сөйлеу",
+                    "en": "to give a speech"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "быть организатором",
+                    "kk": "ұйымдастыру",
+                    "en": "to host, to sponsor"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "meeting-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "公共___禁止吸烟。 Какое слово?",
+                "kk": "公共___禁止吸烟。 Қай сөз?",
+                "en": "公共___禁止吸烟。 Which word?"
+              },
+              "explanation": {
+                "ru": "场所 — место.",
+                "kk": "场所 — орын.",
+                "en": "场所: place."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "场合",
+                    "kk": "场合",
+                    "en": "场合"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "场面",
+                    "kk": "场面",
+                    "en": "场面"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "场所",
+                    "kk": "场所",
+                    "en": "场所"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "planning-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы приступили к подготовке экзамена».",
+                "kk": "«Біз емтиханға дайындалуға кірістік» сөйлемін құрастырыңыз.",
+                "en": "Build “We have begun to set about preparing for the exam”."
+              },
+              "explanation": {
+                "ru": "着手 + глагол.",
+                "kk": "着手 + етістік.",
+                "en": "着手 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "准备考试",
+                    "kk": "准备考试",
+                    "en": "准备考试"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "着手",
+                    "kk": "着手",
+                    "en": "着手"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "已经开始",
+                    "kk": "已经开始",
+                    "en": "已经开始"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "planning-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мне нравится планировка этой квартиры»: 我喜欢这套房子的___。",
+                "kk": "«Бұл пәтердің орналасуы ұнайды»: 我喜欢这套房子的___。",
+                "en": "“I like the layout of this flat”: 我喜欢这套房子的___。"
+              },
+              "explanation": {
+                "ru": "布局 — планировка.",
+                "kk": "布局 — орналасу.",
+                "en": "布局: layout."
+              },
+              "kind": "gap",
+              "accepted": [
+                "布局"
+              ]
+            },
+            {
+              "id": "execution-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 墙和家具的颜色很协调。 Что с цветами?",
+                "kk": "A: 墙和家具的颜色很协调。 Түстер қандай?",
+                "en": "A: 墙和家具的颜色很协调。 What about the colours?"
+              },
+              "explanation": {
+                "ru": "协调 — гармонично.",
+                "kk": "协调 — үйлесімді.",
+                "en": "协调: harmonious."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Слишком тёмные",
+                    "kk": "Тым қою",
+                    "en": "Too dark"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Хорошо сочетаются",
+                    "kk": "Жақсы үйлеседі",
+                    "en": "They match well"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не нравятся",
+                    "kk": "Ұнамайды",
+                    "en": "Disliked"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "execution-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «исполнять (приказ)».",
+                "kk": "Иероглифпен жазыңыз: «орындау (бұйрық)».",
+                "en": "Write in Chinese characters: “to execute, to carry out”."
+              },
+              "explanation": {
+                "ru": "执行 (zhíxíng) — исполнять (приказ).",
+                "kk": "执行 (zhíxíng) — орындау (бұйрық).",
+                "en": "执行 (zhíxíng) — to execute, to carry out."
+              },
+              "kind": "input",
+              "accepted": [
+                "执行"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

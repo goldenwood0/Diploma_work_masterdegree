@@ -1,0 +1,2883 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-police",
+      "draft": {
+        "title": {
+          "ru": "Полиция",
+          "kk": "Полиция",
+          "en": "The police"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сообщить в полицию и понять ход расследования.",
+                "kk": "Мақсат: полицияға хабарлау және тергеуді түсіну.",
+                "en": "Goal: call the police and follow an investigation."
+              },
+              "hanzi": "我的车丢了，我要报警。",
+              "pinyin": "Wǒ de chē diū le, wǒ yào bàojǐng.",
+              "translation": {
+                "ru": "У меня угнали машину, хочу заявить в полицию.",
+                "kk": "Көлігім жоғалды, полицияға хабарлаймын.",
+                "en": "My car is gone; I want to call the police."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "公安局",
+                  "pinyin": "gōng’ānjú",
+                  "translation": {
+                    "ru": "управление полиции",
+                    "kk": "полиция басқармасы",
+                    "en": "public security bureau"
+                  }
+                },
+                {
+                  "hanzi": "报警",
+                  "pinyin": "bàojǐng",
+                  "translation": {
+                    "ru": "вызвать полицию, заявить",
+                    "kk": "полицияға хабарлау",
+                    "en": "to call the police"
+                  }
+                },
+                {
+                  "hanzi": "拘留",
+                  "pinyin": "jūliú",
+                  "translation": {
+                    "ru": "задержать (под стражу)",
+                    "kk": "қамауда ұстау",
+                    "en": "to detain"
+                  }
+                },
+                {
+                  "hanzi": "逮捕",
+                  "pinyin": "dàibǔ",
+                  "translation": {
+                    "ru": "арестовать",
+                    "kk": "тұтқынға алу",
+                    "en": "to arrest"
+                  }
+                },
+                {
+                  "hanzi": "监狱",
+                  "pinyin": "jiānyù",
+                  "translation": {
+                    "ru": "тюрьма",
+                    "kk": "түрме",
+                    "en": "prison"
+                  }
+                },
+                {
+                  "hanzi": "监视",
+                  "pinyin": "jiānshì",
+                  "translation": {
+                    "ru": "следить, наблюдать",
+                    "kk": "бақылау, аңду",
+                    "en": "to keep watch on"
+                  }
+                },
+                {
+                  "hanzi": "巡逻",
+                  "pinyin": "xúnluó",
+                  "translation": {
+                    "ru": "патрулировать",
+                    "kk": "күзету, шолғындау",
+                    "en": "to patrol"
+                  }
+                },
+                {
+                  "hanzi": "侦探",
+                  "pinyin": "zhēntàn",
+                  "translation": {
+                    "ru": "детектив, сыщик",
+                    "kk": "тыңшы, детектив",
+                    "en": "detective"
+                  }
+                },
+                {
+                  "hanzi": "线索",
+                  "pinyin": "xiànsuǒ",
+                  "translation": {
+                    "ru": "улика, ниточка",
+                    "kk": "айғақ, із",
+                    "en": "clue"
+                  }
+                },
+                {
+                  "hanzi": "嫌疑",
+                  "pinyin": "xiányí",
+                  "translation": {
+                    "ru": "подозрение",
+                    "kk": "күдік",
+                    "en": "suspicion"
+                  }
+                },
+                {
+                  "hanzi": "查获",
+                  "pinyin": "cháhuò",
+                  "translation": {
+                    "ru": "обнаружить и изъять",
+                    "kk": "тауып алу, тәркілеу",
+                    "en": "to track down and seize"
+                  }
+                },
+                {
+                  "hanzi": "通缉",
+                  "pinyin": "tōngjī",
+                  "translation": {
+                    "ru": "объявить в розыск",
+                    "kk": "іздеу жариялау",
+                    "en": "to put on the wanted list"
+                  }
+                },
+                {
+                  "hanzi": "治安",
+                  "pinyin": "zhì’ān",
+                  "translation": {
+                    "ru": "общественный порядок",
+                    "kk": "қоғамдық тәртіп",
+                    "en": "public order"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "拘留 / 逮捕; 有…的嫌疑",
+                "kk": "拘留 / 逮捕; 有…的嫌疑",
+                "en": "拘留 / 逮捕; 有…的嫌疑"
+              },
+              "text": {
+                "ru": "拘留 — задержать на короткое время, 逮捕 — арестовать. 有盗窃的嫌疑 — подозревается в краже, 嫌疑人 — подозреваемый. 被通缉 — в розыске. 治安很好 — на улицах спокойно. 查获毒品 — изъять наркотики. 发现线索 — найти след. 派人巡逻 — выслать патруль. 侦探小说 — детектив (книга). 监视 — следить тайно, 监督 — контролировать открыто.",
+                "kk": "拘留 — қысқа мерзімге ұстау, 逮捕 — тұтқындау. 有盗窃的嫌疑 — ұрлыққа күдікті, 嫌疑人 — күдікті адам. 被通缉 — іздеуде. 治安很好 — тәртіп жақсы. 查获毒品 — есірткі тәркілеу. 发现线索 — із табу. 派人巡逻 — күзет жіберу. 侦探小说 — детектив кітап. 监视 — жасырын аңду, 监督 — ашық бақылау.",
+                "en": "拘留 is to detain briefly, 逮捕 to arrest. 有盗窃的嫌疑 is suspected of theft, 嫌疑人 a suspect. 被通缉 is wanted. 治安很好 is the streets are safe. 查获毒品 is to seize drugs. 发现线索 is to find a clue. 派人巡逻 is to send a patrol. 侦探小说 is a detective novel. 监视 is watching secretly, 监督 supervising openly."
+              },
+              "hanzi": "这个地区治安很好。",
+              "pinyin": "Zhège dìqū zhì’ān hěn hǎo.",
+              "translation": {
+                "ru": "В этом районе спокойно.",
+                "kk": "Бұл ауданда тәртіп жақсы.",
+                "en": "This area is very safe."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好，公安局吗？我要报警，我的自行车被偷了！\nB：别急。有什么线索吗？\nA：有个戴帽子的人一直在门口，我觉得他有嫌疑。\nB：我们马上派人巡逻，监视那个路口。\nA：谢谢！\n（第二天）\nB：我们查获了十辆自行车，小偷已经被拘留。他就是正在被通缉的那个人！\nA：会逮捕他吗？\nB：会，可能还要进监狱。\nA：太棒了！你们像侦探一样！这里的治安越来越好了。",
+              "pinyin": "A: Nín hǎo, gōng’ānjú ma? Wǒ yào bàojǐng, wǒ de zìxíngchē bèi tōu le!\nB: Bié jí. Yǒu shénme xiànsuǒ ma?\nA: Yǒu ge dài màozi de rén yìzhí zài ménkǒu, wǒ juéde tā yǒu xiányí.\nB: Wǒmen mǎshàng pài rén xúnluó, jiānshì nàge lùkǒu.\nA: Xièxie!\n(Dì èr tiān)\nB: Wǒmen cháhuò le shí liàng zìxíngchē, xiǎotōu yǐjīng bèi jūliú. Tā jiù shì zhèngzài bèi tōngjī de nàge rén!\nA: Huì dàibǔ tā ma?\nB: Huì, kěnéng hái yào jìn jiānyù.\nA: Tài bàng le! Nǐmen xiàng zhēntàn yíyàng! Zhèlǐ de zhì’ān yuè lái yuè hǎo le.",
+              "translation": {
+                "ru": "A: Здравствуйте, полиция? Хочу заявить: у меня украли велосипед!\nB: Спокойно. Есть зацепки?\nA: Человек в шапке всё время стоял у входа, он подозрителен.\nB: Сейчас вышлем патруль и понаблюдаем за перекрёстком.\nA: Спасибо!\n(На следующий день)\nB: Мы нашли десять велосипедов, вор задержан. Он как раз в розыске!\nA: Его арестуют?\nB: Да, и, наверное, посадят в тюрьму.\nA: Отлично! Вы как сыщики! Здесь становится всё спокойнее.",
+                "kk": "A: Сәлеметсіз бе, полиция ма? Велосипедім ұрланды!\nB: Сабыр. Қандай із бар?\nA: Бас киімді адам есік алдында тұрды, күдікті сияқты.\nB: Қазір күзет жіберіп, қиылысты бақылаймыз.\nA: Рақмет!\n(Ертесіне)\nB: Он велосипед таптық, ұры ұсталды. Ол іздеуде жүрген адам екен!\nA: Тұтқындай ма?\nB: Иә, түрмеге де түсуі мүмкін.\nA: Керемет! Детектив сияқтысыздар! Мұнда тәртіп жақсаруда.",
+                "en": "A: Hello, is that the police? I want to report my bicycle stolen!\nB: Stay calm. Any clues?\nA: A man in a cap kept standing at the gate. I find him suspicious.\nB: We’ll send a patrol at once and watch that crossing.\nA: Thank you!\n(The next day)\nB: We recovered ten bicycles and the thief is in custody. He’s the very man on the wanted list!\nA: Will he be arrested?\nB: Yes, and perhaps go to prison.\nA: Great! You’re like detectives! It’s getting safer here."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "police-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "报警 — вызвать полицию, заявить; 逮捕 — арестовать; 线索 — улика, ниточка; 监狱 — тюрьма.",
+                "kk": "报警 — полицияға хабарлау; 逮捕 — тұтқынға алу; 线索 — айғақ, із; 监狱 — түрме.",
+                "en": "报警 — to call the police; 逮捕 — to arrest; 线索 — clue; 监狱 — prison."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "报警",
+                    "kk": "报警",
+                    "en": "报警"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "逮捕",
+                    "kk": "逮捕",
+                    "en": "逮捕"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "线索",
+                    "kk": "线索",
+                    "en": "线索"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "监狱",
+                    "kk": "监狱",
+                    "en": "监狱"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "арестовать",
+                    "kk": "тұтқынға алу",
+                    "en": "to arrest"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "улика, ниточка",
+                    "kk": "айғақ, із",
+                    "en": "clue"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "тюрьма",
+                    "kk": "түрме",
+                    "en": "prison"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вызвать полицию, заявить",
+                    "kk": "полицияға хабарлау",
+                    "en": "to call the police"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "police-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Книга о сыщике называется:",
+                "kk": "Тыңшы туралы кітап:",
+                "en": "A book about a detective is a:"
+              },
+              "explanation": {
+                "ru": "侦探 — детектив.",
+                "kk": "侦探 — детектив.",
+                "en": "侦探: detective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "监狱小说",
+                    "kk": "监狱小说",
+                    "en": "监狱小说"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "治安小说",
+                    "kk": "治安小说",
+                    "en": "治安小说"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "侦探小说",
+                    "kk": "侦探小说",
+                    "en": "侦探小说"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "police-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Полиция нашла важную улику».",
+                "kk": "«Полиция маңызды із тапты» сөйлемін құрастырыңыз.",
+                "en": "Build “The police found an important clue”."
+              },
+              "explanation": {
+                "ru": "一条 + 线索.",
+                "kk": "一条 + 线索.",
+                "en": "一条 + 线索."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "线索",
+                    "kk": "线索",
+                    "en": "线索"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一条重要的",
+                    "kk": "一条重要的",
+                    "en": "一条重要的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "发现了",
+                    "kk": "发现了",
+                    "en": "发现了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "警察",
+                    "kk": "警察",
+                    "en": "警察"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "police-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Кошелёк украли, скорее вызывай полицию»: 钱包被偷了，快___！",
+                "kk": "«Әмиян ұрланды, полицияға хабарла»: 钱包被偷了，快___！",
+                "en": "“The wallet was stolen, call the police”: 钱包被偷了，快___！"
+              },
+              "explanation": {
+                "ru": "报警 — вызвать полицию.",
+                "kk": "报警 — полицияға хабарлау.",
+                "en": "报警: to call the police."
+              },
+              "kind": "gap",
+              "accepted": [
+                "报警"
+              ]
+            },
+            {
+              "id": "police-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «патрулировать».",
+                "kk": "Иероглифпен жазыңыз: «күзету, шолғындау».",
+                "en": "Write in Chinese characters: “to patrol”."
+              },
+              "explanation": {
+                "ru": "巡逻 (xúnluó) — патрулировать.",
+                "kk": "巡逻 (xúnluó) — күзету, шолғындау.",
+                "en": "巡逻 (xúnluó) — to patrol."
+              },
+              "kind": "input",
+              "accepted": [
+                "巡逻"
+              ]
+            },
+            {
+              "id": "police-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个人正在被通缉。 Что это значит?",
+                "kk": "A: 这个人正在被通缉。 Бұл нені білдіреді?",
+                "en": "A: 这个人正在被通缉。 What does this mean?"
+              },
+              "explanation": {
+                "ru": "通缉 — розыск.",
+                "kk": "通缉 — іздеу.",
+                "en": "通缉: wanted."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Его ищет полиция",
+                    "kk": "Оны полиция іздеуде",
+                    "en": "The police are looking for him"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он полицейский",
+                    "kk": "Ол полицей",
+                    "en": "He is a policeman"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он в тюрьме",
+                    "kk": "Ол түрмеде",
+                    "en": "He is in prison"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-justice",
+      "draft": {
+        "title": {
+          "ru": "Справедливость",
+          "kk": "Әділдік",
+          "en": "Justice"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о справедливости и правде.",
+                "kk": "Мақсат: әділдік пен шындық туралы айту.",
+                "en": "Goal: talk about fairness and truth."
+              },
+              "hanzi": "请给我一个公道。",
+              "pinyin": "Qǐng gěi wǒ yí ge gōngdào.",
+              "translation": {
+                "ru": "Я хочу справедливости.",
+                "kk": "Маған әділдік керек.",
+                "en": "I want justice."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "公正",
+                  "pinyin": "gōngzhèng",
+                  "translation": {
+                    "ru": "беспристрастный",
+                    "kk": "әділ",
+                    "en": "just, impartial"
+                  }
+                },
+                {
+                  "hanzi": "公道",
+                  "pinyin": "gōngdào",
+                  "translation": {
+                    "ru": "справедливость; честный (о цене)",
+                    "kk": "әділдік; әділ (баға)",
+                    "en": "justice; fair"
+                  }
+                },
+                {
+                  "hanzi": "正义",
+                  "pinyin": "zhèngyì",
+                  "translation": {
+                    "ru": "справедливость, правое дело",
+                    "kk": "әділет",
+                    "en": "justice, righteous cause"
+                  }
+                },
+                {
+                  "hanzi": "惩罚",
+                  "pinyin": "chéngfá",
+                  "translation": {
+                    "ru": "наказать",
+                    "kk": "жазалау",
+                    "en": "to punish"
+                  }
+                },
+                {
+                  "hanzi": "处分",
+                  "pinyin": "chǔfèn",
+                  "translation": {
+                    "ru": "взыскание",
+                    "kk": "сөгіс, жаза шарасы",
+                    "en": "disciplinary action"
+                  }
+                },
+                {
+                  "hanzi": "制裁",
+                  "pinyin": "zhìcái",
+                  "translation": {
+                    "ru": "санкции, карать",
+                    "kk": "санкция, шара қолдану",
+                    "en": "sanctions"
+                  }
+                },
+                {
+                  "hanzi": "取缔",
+                  "pinyin": "qǔdì",
+                  "translation": {
+                    "ru": "запретить, закрыть",
+                    "kk": "тыйым салу, жабу",
+                    "en": "to ban, to shut down"
+                  }
+                },
+                {
+                  "hanzi": "包庇",
+                  "pinyin": "bāobì",
+                  "translation": {
+                    "ru": "покрывать (виновного)",
+                    "kk": "кінәліні жасыру",
+                    "en": "to shield (a wrongdoer)"
+                  }
+                },
+                {
+                  "hanzi": "冤枉",
+                  "pinyin": "yuānwang",
+                  "translation": {
+                    "ru": "возвести напраслину",
+                    "kk": "жала жабу",
+                    "en": "to wrong, to accuse unjustly"
+                  }
+                },
+                {
+                  "hanzi": "无辜",
+                  "pinyin": "wúgū",
+                  "translation": {
+                    "ru": "невиновный",
+                    "kk": "жазықсыз",
+                    "en": "innocent"
+                  }
+                },
+                {
+                  "hanzi": "证实",
+                  "pinyin": "zhèngshí",
+                  "translation": {
+                    "ru": "подтвердить",
+                    "kk": "растау",
+                    "en": "to confirm"
+                  }
+                },
+                {
+                  "hanzi": "澄清",
+                  "pinyin": "chéngqīng",
+                  "translation": {
+                    "ru": "прояснить",
+                    "kk": "анықтап беру",
+                    "en": "to clarify"
+                  }
+                },
+                {
+                  "hanzi": "真相",
+                  "pinyin": "zhēnxiàng",
+                  "translation": {
+                    "ru": "истинное положение дел",
+                    "kk": "шын мәні, ақиқат",
+                    "en": "the truth, the real facts"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "受到处分; 被冤枉",
+                "kk": "受到处分; 被冤枉",
+                "en": "受到处分; 被冤枉"
+              },
+              "text": {
+                "ru": "受到处分 — получить взыскание (в школе, на работе), 受到法律制裁 — понести наказание по закону. 我被冤枉了！ — меня обвинили зря! 价格公道 — честная цена. 公正 — о судье, решении; 正义 — о деле, силе: 正义的事业. 查明真相 — выяснить правду, 澄清误会 — развеять недоразумение. 得到证实 — получить подтверждение. 取缔 + незаконное: 取缔赌博.",
+                "kk": "受到处分 — сөгіс алу (мектепте, жұмыста), 受到法律制裁 — заңмен жазалану. 我被冤枉了！ — маған жала жабылды! 价格公道 — әділ баға. 公正 — сот пен шешім туралы; 正义 — іс, күш туралы: 正义的事业. 查明真相 — ақиқатты анықтау, 澄清误会 — түсініспеушілікті сейілту. 得到证实 — расталу. 取缔 + заңсыз нәрсе: 取缔赌博.",
+                "en": "受到处分 is to be disciplined (school, work), 受到法律制裁 punished by law. 我被冤枉了！ is I’ve been wrongly accused! 价格公道 is a fair price. 公正 is of judges and rulings; 正义 of causes: 正义的事业. 查明真相 is to find out the truth, 澄清误会 to clear up a misunderstanding. 得到证实 is to be confirmed. 取缔 + something illegal: 取缔赌博."
+              },
+              "hanzi": "我被冤枉了！",
+              "pinyin": "Wǒ bèi yuānwang le!",
+              "translation": {
+                "ru": "Меня обвинили зря!",
+                "kk": "Маған жала жабылды!",
+                "en": "I’ve been wrongly accused!"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：听说你受到处分了？\nB：我是被冤枉的！窗户不是我打破的，可是没人相信。\nA：别急，我们先查清真相。\nB：谢谢你。真正做错事的人，有人在包庇他。\nA：邻居已经证实，那天你不在学校。我去跟校长澄清！\nB：我是无辜的，希望学校公正处理。\nA：放心，正义会来的。做错事的人才该受到惩罚。\nB：你真是个公道的人！以后要当法官吧？\nA：对，制裁坏人，取缔黑店！",
+              "pinyin": "A: Tīngshuō nǐ shòudào chǔfèn le?\nB: Wǒ shì bèi yuānwang de! Chuānghu bú shì wǒ dǎpò de, kěshì méi rén xiāngxìn.\nA: Bié jí, wǒmen xiān chá qīng zhēnxiàng.\nB: Xièxie nǐ. Zhēnzhèng zuò cuò shì de rén, yǒu rén zài bāobì tā.\nA: Línjū yǐjīng zhèngshí, nà tiān nǐ bú zài xuéxiào. Wǒ qù gēn xiàozhǎng chéngqīng!\nB: Wǒ shì wúgū de, xīwàng xuéxiào gōngzhèng chǔlǐ.\nA: Fàngxīn, zhèngyì huì lái de. Zuò cuò shì de rén cái gāi shòudào chéngfá.\nB: Nǐ zhēn shì ge gōngdào de rén! Yǐhòu yào dāng fǎguān ba?\nA: Duì, zhìcái huàirén, qǔdì hēi diàn!",
+              "translation": {
+                "ru": "A: Говорят, тебе вынесли взыскание?\nB: Меня обвинили зря! Окно разбил не я, но никто не верит.\nA: Спокойно, сначала выясним правду.\nB: Спасибо. А настоящего виновника кто-то покрывает.\nA: Сосед подтвердил, что в тот день тебя в школе не было. Пойду объясню директору!\nB: Я невиновен, надеюсь на справедливое решение.\nA: Не волнуйся, справедливость придёт. Наказать должны виновного.\nB: Ты такой честный! Станешь судьёй?\nA: Да, буду карать злодеев и закрывать нелегальные лавки!",
+                "kk": "A: Сөгіс алыпсың ғой?\nB: Маған жала жапты! Терезені мен сындырған жоқпын, ешкім сенбейді.\nA: Сабыр, алдымен ақиқатты анықтайық.\nB: Рақмет. Нағыз кінәліні біреу жасырып жүр.\nA: Көршің ол күні мектепте болмағаныңды растады. Директорға түсіндіремін!\nB: Мен жазықсызбын, мектеп әділ шешсе екен.\nA: Алаңдама, әділет орнайды. Кінәлі ғана жазалануы керек.\nB: Әділ адамсың! Судья боласың ба?\nA: Иә, жамандарды жазалап, заңсыз дүкендерді жабамын!",
+                "en": "A: I hear you’ve been disciplined?\nB: I was wrongly accused! I didn’t break the window, but no one believes me.\nA: Easy, let’s find out the truth first.\nB: Thanks. Someone is shielding the one who really did it.\nA: The neighbour has confirmed you weren’t at school that day. I’ll clear it up with the principal!\nB: I’m innocent and hope the school is impartial.\nA: Don’t worry, justice will come. Only the wrongdoer should be punished.\nB: You’re so fair! Will you be a judge?\nA: Yes, punishing villains and shutting down shady shops!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "justice-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "惩罚 — наказать; 无辜 — невиновный; 真相 — истинное положение дел; 证实 — подтвердить.",
+                "kk": "惩罚 — жазалау; 无辜 — жазықсыз; 真相 — шын мәні, ақиқат; 证实 — растау.",
+                "en": "惩罚 — to punish; 无辜 — innocent; 真相 — the truth, the real facts; 证实 — to confirm."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "惩罚",
+                    "kk": "惩罚",
+                    "en": "惩罚"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "无辜",
+                    "kk": "无辜",
+                    "en": "无辜"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "真相",
+                    "kk": "真相",
+                    "en": "真相"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "证实",
+                    "kk": "证实",
+                    "en": "证实"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "невиновный",
+                    "kk": "жазықсыз",
+                    "en": "innocent"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "истинное положение дел",
+                    "kk": "шын мәні, ақиқат",
+                    "en": "the truth, the real facts"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "подтвердить",
+                    "kk": "растау",
+                    "en": "to confirm"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "наказать",
+                    "kk": "жазалау",
+                    "en": "to punish"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "justice-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "О цене: «справедливая, честная»:",
+                "kk": "Баға туралы: «әділ»:",
+                "en": "Of a price: “fair”:"
+              },
+              "explanation": {
+                "ru": "公道 — и о цене.",
+                "kk": "公道 — баға туралы да.",
+                "en": "公道 is used of prices."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "价格正义",
+                    "kk": "价格正义",
+                    "en": "价格正义"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "价格公道",
+                    "kk": "价格公道",
+                    "en": "价格公道"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "价格无辜",
+                    "kk": "价格无辜",
+                    "en": "价格无辜"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "justice-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он наконец узнал правду».",
+                "kk": "«Ол ақыры істің ақиқатын білді» сөйлемін құрастырыңыз.",
+                "en": "Build “He finally learned the truth of the matter”."
+              },
+              "explanation": {
+                "ru": "事情的真相 — правда о деле.",
+                "kk": "事情的真相 — істің ақиқаты.",
+                "en": "事情的真相: the real facts."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "真相",
+                    "kk": "真相",
+                    "en": "真相"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "事情的",
+                    "kk": "事情的",
+                    "en": "事情的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "终于知道了",
+                    "kk": "终于知道了",
+                    "en": "终于知道了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "justice-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Ты обвиняешь меня зря»: 你___我了！",
+                "kk": "«Маған жала жауып тұрсың»: 你___我了！",
+                "en": "“You’re accusing me unjustly”: 你___我了！"
+              },
+              "explanation": {
+                "ru": "冤枉 — возвести напраслину.",
+                "kk": "冤枉 — жала жабу.",
+                "en": "冤枉: to accuse unjustly."
+              },
+              "kind": "gap",
+              "accepted": [
+                "冤枉"
+              ]
+            },
+            {
+              "id": "justice-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «беспристрастный».",
+                "kk": "Иероглифпен жазыңыз: «әділ».",
+                "en": "Write in Chinese characters: “just, impartial”."
+              },
+              "explanation": {
+                "ru": "公正 (gōngzhèng) — беспристрастный.",
+                "kk": "公正 (gōngzhèng) — әділ.",
+                "en": "公正 (gōngzhèng) — just, impartial."
+              },
+              "kind": "input",
+              "accepted": [
+                "公正"
+              ]
+            },
+            {
+              "id": "justice-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个消息还没得到证实。 Что известно о новости?",
+                "kk": "A: 这个消息还没得到证实。 Жаңалық туралы не белгілі?",
+                "en": "A: 这个消息还没得到证实。 What do we know about the news?"
+              },
+              "explanation": {
+                "ru": "证实 — подтвердить.",
+                "kk": "证实 — растау.",
+                "en": "证实: to confirm."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она правдива",
+                    "kk": "Ол шын",
+                    "en": "It is true"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Она ложна",
+                    "kk": "Ол өтірік",
+                    "en": "It is false"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она не подтверждена",
+                    "kk": "Расталмаған",
+                    "en": "It is unconfirmed"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-army",
+      "draft": {
+        "title": {
+          "ru": "Армия",
+          "kk": "Әскер",
+          "en": "The army"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать рассказ о военной истории.",
+                "kk": "Мақсат: әскери тарих туралы әңгімені түсіну.",
+                "en": "Goal: follow a talk on military history."
+              },
+              "hanzi": "军队保卫国家。",
+              "pinyin": "Jūnduì bǎowèi guójiā.",
+              "translation": {
+                "ru": "Армия защищает страну.",
+                "kk": "Әскер елді қорғайды.",
+                "en": "The army defends the country."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "军队",
+                  "pinyin": "jūnduì",
+                  "translation": {
+                    "ru": "армия",
+                    "kk": "әскер",
+                    "en": "army"
+                  }
+                },
+                {
+                  "hanzi": "武器",
+                  "pinyin": "wǔqì",
+                  "translation": {
+                    "ru": "оружие",
+                    "kk": "қару",
+                    "en": "weapon"
+                  }
+                },
+                {
+                  "hanzi": "武装",
+                  "pinyin": "wǔzhuāng",
+                  "translation": {
+                    "ru": "вооружённый, вооружать",
+                    "kk": "қарулы, қаруландыру",
+                    "en": "armed, to arm"
+                  }
+                },
+                {
+                  "hanzi": "司令",
+                  "pinyin": "sīlìng",
+                  "translation": {
+                    "ru": "командующий",
+                    "kk": "қолбасшы",
+                    "en": "commander"
+                  }
+                },
+                {
+                  "hanzi": "导弹",
+                  "pinyin": "dǎodàn",
+                  "translation": {
+                    "ru": "ракета",
+                    "kk": "зымыран",
+                    "en": "missile"
+                  }
+                },
+                {
+                  "hanzi": "子弹",
+                  "pinyin": "zǐdàn",
+                  "translation": {
+                    "ru": "пуля, патрон",
+                    "kk": "оқ",
+                    "en": "bullet"
+                  }
+                },
+                {
+                  "hanzi": "剑",
+                  "pinyin": "jiàn",
+                  "translation": {
+                    "ru": "меч",
+                    "kk": "қылыш, семсер",
+                    "en": "sword"
+                  }
+                },
+                {
+                  "hanzi": "阵地",
+                  "pinyin": "zhèndì",
+                  "translation": {
+                    "ru": "позиция (военная)",
+                    "kk": "шеп, позиция",
+                    "en": "position, front"
+                  }
+                },
+                {
+                  "hanzi": "队伍",
+                  "pinyin": "duìwu",
+                  "translation": {
+                    "ru": "отряд, ряды",
+                    "kk": "отряд, қатар",
+                    "en": "troops, ranks"
+                  }
+                },
+                {
+                  "hanzi": "国防",
+                  "pinyin": "guófáng",
+                  "translation": {
+                    "ru": "оборона страны",
+                    "kk": "ел қорғанысы",
+                    "en": "national defence"
+                  }
+                },
+                {
+                  "hanzi": "保卫",
+                  "pinyin": "bǎowèi",
+                  "translation": {
+                    "ru": "защищать",
+                    "kk": "қорғау",
+                    "en": "to defend"
+                  }
+                },
+                {
+                  "hanzi": "驻扎",
+                  "pinyin": "zhùzhā",
+                  "translation": {
+                    "ru": "стоять (о войсках)",
+                    "kk": "орналасу (әскер)",
+                    "en": "to be stationed"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "驻扎在…; 一把剑, 一支队伍",
+                "kk": "驻扎在…; 一把剑, 一支队伍",
+                "en": "驻扎在…; 一把剑, 一支队伍"
+              },
+              "text": {
+                "ru": "军队驻扎在城外 — армия стоит за городом. Счётные слова: 一把剑, 一支队伍, 一颗子弹. 武器 — само оружие, 武装 — вооружённый: 武装力量 — вооружённые силы. 保卫 — о стране и доме, 保护 — обо всём (детях, глазах, природе). 队伍 — и не военные: 教师队伍 — учителя как коллектив. 国防部 — министерство обороны.",
+                "kk": "军队驻扎在城外 — әскер қала сыртында тұр. Мөлшер сөздер: 一把剑, 一支队伍, 一颗子弹. 武器 — қару, 武装 — қарулы: 武装力量 — қарулы күштер. 保卫 — ел мен үй туралы, 保护 — бәріне (бала, көз, табиғат). 队伍 — әскери емес те: 教师队伍 — мұғалімдер қауымы. 国防部 — қорғаныс министрлігі.",
+                "en": "军队驻扎在城外 is the army is stationed outside the town. Measure words: 一把剑, 一支队伍, 一颗子弹. 武器 is a weapon, 武装 armed: 武装力量, the armed forces. 保卫 is for a country or home, 保护 for anything (children, eyes, nature). 队伍 is not only military: 教师队伍, the teaching body. 国防部 is the ministry of defence."
+              },
+              "hanzi": "古代军队驻扎在这里。",
+              "pinyin": "Gǔdài jūnduì zhùzhā zài zhèlǐ.",
+              "translation": {
+                "ru": "В древности здесь стояла армия.",
+                "kk": "Ежелде мұнда әскер орналасқан.",
+                "en": "An army was stationed here in ancient times."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：欢迎来到军事博物馆！这把剑有两千年的历史。\nB：真漂亮！古代的武器都是手工做的吧？\nA：对。当时有一支武装队伍驻扎在这里，保卫城市。\nB：谁是司令？\nA：一位年轻的将军。他们守住了阵地。\nB：那边是什么？\nA：现代国防展览，有导弹模型和各种子弹。\nB：现在的军队跟古代完全不同了。\nA：是啊，我只希望这些武器永远留在博物馆里。",
+              "pinyin": "A: Huānyíng lái dào jūnshì bówùguǎn! Zhè bǎ jiàn yǒu liǎngqiān nián de lìshǐ.\nB: Zhēn piàoliang! Gǔdài de wǔqì dōu shì shǒugōng zuò de ba?\nA: Duì. Dāngshí yǒu yì zhī wǔzhuāng duìwu zhùzhā zài zhèlǐ, bǎowèi chéngshì.\nB: Shéi shì sīlìng?\nA: Yí wèi niánqīng de jiāngjūn. Tāmen shǒu zhù le zhèndì.\nB: Nàbiān shì shénme?\nA: Xiàndài guófáng zhǎnlǎn, yǒu dǎodàn móxíng hé gè zhǒng zǐdàn.\nB: Xiànzài de jūnduì gēn gǔdài wánquán bù tóng le.\nA: Shì a, wǒ zhǐ xīwàng zhèxiē wǔqì yǒngyuǎn liú zài bówùguǎn li.",
+              "translation": {
+                "ru": "A: Добро пожаловать в военный музей! Этому мечу две тысячи лет.\nB: Красота! Древнее оружие ведь делали вручную?\nA: Да. Тогда здесь стоял вооружённый отряд и защищал город.\nB: Кто был командующим?\nA: Молодой генерал. Они удержали позицию.\nB: А там что?\nA: Выставка современной обороны: модели ракет и разные патроны.\nB: Нынешняя армия совсем не похожа на древнюю.\nA: Да. Я лишь хочу, чтобы это оружие навсегда осталось в музее.",
+                "kk": "A: Әскери мұражайға қош келдіңіз! Бұл семсерге екі мың жыл.\nB: Әдемі екен! Ежелгі қару қолмен жасалған ғой?\nA: Иә. Ол кезде мұнда қарулы отряд орналасып, қаланы қорғаған.\nB: Қолбасшы кім болған?\nA: Жас генерал. Олар шепті ұстап тұрды.\nB: Анау не?\nA: Қазіргі қорғаныс көрмесі: зымыран үлгілері мен оқтар.\nB: Қазіргі әскер ежелгіден мүлде бөлек.\nA: Иә, осы қарулар мәңгі мұражайда қалса екен.",
+                "en": "A: Welcome to the military museum! This sword is two thousand years old.\nB: Beautiful! Ancient weapons were handmade, weren’t they?\nA: Yes. An armed troop was stationed here then to defend the town.\nB: Who was the commander?\nA: A young general. They held their position.\nB: And over there?\nA: An exhibition on modern defence, with model missiles and all kinds of bullets.\nB: Today’s army is nothing like the ancient one.\nA: True. I only hope these weapons stay in a museum forever."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "army-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "军队 — армия; 武器 — оружие; 剑 — меч; 国防 — оборона страны.",
+                "kk": "军队 — әскер; 武器 — қару; 剑 — қылыш, семсер; 国防 — ел қорғанысы.",
+                "en": "军队 — army; 武器 — weapon; 剑 — sword; 国防 — national defence."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "军队",
+                    "kk": "军队",
+                    "en": "军队"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "武器",
+                    "kk": "武器",
+                    "en": "武器"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "剑",
+                    "kk": "剑",
+                    "en": "剑"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "国防",
+                    "kk": "国防",
+                    "en": "国防"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "оружие",
+                    "kk": "қару",
+                    "en": "weapon"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "меч",
+                    "kk": "қылыш, семсер",
+                    "en": "sword"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "оборона страны",
+                    "kk": "ел қорғанысы",
+                    "en": "national defence"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "армия",
+                    "kk": "әскер",
+                    "en": "army"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "army-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Счётное слово для меча:",
+                "kk": "Семсердің мөлшер сөзі:",
+                "en": "The measure word for a sword:"
+              },
+              "explanation": {
+                "ru": "把 — для предметов с ручкой.",
+                "kk": "把 — сабы бар затқа.",
+                "en": "把 is for things with a handle."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一把剑",
+                    "kk": "一把剑",
+                    "en": "一把剑"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一支剑",
+                    "kk": "一支剑",
+                    "en": "一支剑"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一颗剑",
+                    "kk": "一颗剑",
+                    "en": "一颗剑"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "army-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Армия стоит у границы».",
+                "kk": "«Әскер шекара маңында орналасқан» сөйлемін құрастырыңыз.",
+                "en": "Build “This army is stationed near the border”."
+              },
+              "explanation": {
+                "ru": "驻扎在 + место.",
+                "kk": "驻扎在 + орын.",
+                "en": "驻扎在 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "边境附近",
+                    "kk": "边境附近",
+                    "en": "边境附近"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "驻扎",
+                    "kk": "驻扎",
+                    "en": "驻扎"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这支军队",
+                    "kk": "这支军队",
+                    "en": "这支军队"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "army-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Солдаты защищают страну»: 士兵___国家。",
+                "kk": "«Сарбаздар елді қорғайды»: 士兵___国家。",
+                "en": "“Soldiers defend the country”: 士兵___国家。"
+              },
+              "explanation": {
+                "ru": "保卫 — защищать.",
+                "kk": "保卫 — қорғау.",
+                "en": "保卫: to defend."
+              },
+              "kind": "gap",
+              "accepted": [
+                "保卫",
+                "保护"
+              ]
+            },
+            {
+              "id": "army-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «защищать».",
+                "kk": "Иероглифпен жазыңыз: «қорғау».",
+                "en": "Write in Chinese characters: “to defend”."
+              },
+              "explanation": {
+                "ru": "保卫 (bǎowèi) — защищать.",
+                "kk": "保卫 (bǎowèi) — қорғау.",
+                "en": "保卫 (bǎowèi) — to defend."
+              },
+              "kind": "input",
+              "accepted": [
+                "保卫"
+              ]
+            },
+            {
+              "id": "army-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们的教师队伍很年轻。 О ком речь?",
+                "kk": "A: 我们的教师队伍很年轻。 Кім туралы?",
+                "en": "A: 我们的教师队伍很年轻。 Who is this about?"
+              },
+              "explanation": {
+                "ru": "教师队伍 — коллектив учителей.",
+                "kk": "教师队伍 — мұғалімдер қауымы.",
+                "en": "教师队伍: the teaching body."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "О солдатах",
+                    "kk": "Сарбаздар",
+                    "en": "Soldiers"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Об учителях",
+                    "kk": "Мұғалімдер",
+                    "en": "Teachers"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "О спортсменах",
+                    "kk": "Спортшылар",
+                    "en": "Athletes"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-war",
+      "draft": {
+        "title": {
+          "ru": "Война",
+          "kk": "Соғыс",
+          "en": "War"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать рассказы и игры на военную тему.",
+                "kk": "Мақсат: соғыс туралы әңгіме мен ойынды түсіну.",
+                "en": "Goal: follow war stories and strategy games."
+              },
+              "hanzi": "进攻是最好的防守。",
+              "pinyin": "Jìngōng shì zuì hǎo de fángshǒu.",
+              "translation": {
+                "ru": "Лучшая защита — нападение.",
+                "kk": "Ең жақсы қорғаныс — шабуыл.",
+                "en": "Attack is the best defence."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "战斗",
+                  "pinyin": "zhàndòu",
+                  "translation": {
+                    "ru": "бой, сражаться",
+                    "kk": "ұрыс, шайқасу",
+                    "en": "fight, battle"
+                  }
+                },
+                {
+                  "hanzi": "战役",
+                  "pinyin": "zhànyì",
+                  "translation": {
+                    "ru": "сражение, операция",
+                    "kk": "ірі шайқас",
+                    "en": "campaign, major battle"
+                  }
+                },
+                {
+                  "hanzi": "战略",
+                  "pinyin": "zhànlüè",
+                  "translation": {
+                    "ru": "стратегия",
+                    "kk": "стратегия",
+                    "en": "strategy"
+                  }
+                },
+                {
+                  "hanzi": "战术",
+                  "pinyin": "zhànshù",
+                  "translation": {
+                    "ru": "тактика",
+                    "kk": "тактика",
+                    "en": "tactics"
+                  }
+                },
+                {
+                  "hanzi": "打仗",
+                  "pinyin": "dǎzhàng",
+                  "translation": {
+                    "ru": "воевать",
+                    "kk": "соғысу",
+                    "en": "to go to war"
+                  }
+                },
+                {
+                  "hanzi": "进攻",
+                  "pinyin": "jìngōng",
+                  "translation": {
+                    "ru": "наступать",
+                    "kk": "шабуылдау",
+                    "en": "to attack, offensive"
+                  }
+                },
+                {
+                  "hanzi": "攻击",
+                  "pinyin": "gōngjī",
+                  "translation": {
+                    "ru": "нападать (и словами)",
+                    "kk": "шабуыл жасау",
+                    "en": "to assault, to attack"
+                  }
+                },
+                {
+                  "hanzi": "袭击",
+                  "pinyin": "xíjī",
+                  "translation": {
+                    "ru": "внезапно напасть",
+                    "kk": "тосын шабуыл",
+                    "en": "to raid, surprise attack"
+                  }
+                },
+                {
+                  "hanzi": "防守",
+                  "pinyin": "fángshǒu",
+                  "translation": {
+                    "ru": "обороняться",
+                    "kk": "қорғану",
+                    "en": "to guard, to defend"
+                  }
+                },
+                {
+                  "hanzi": "防御",
+                  "pinyin": "fángyù",
+                  "translation": {
+                    "ru": "оборона",
+                    "kk": "қорғаныс",
+                    "en": "defence"
+                  }
+                },
+                {
+                  "hanzi": "敌视",
+                  "pinyin": "díshì",
+                  "translation": {
+                    "ru": "относиться враждебно",
+                    "kk": "жау көру",
+                    "en": "to be hostile to"
+                  }
+                },
+                {
+                  "hanzi": "俘虏",
+                  "pinyin": "fúlǔ",
+                  "translation": {
+                    "ru": "пленный, взять в плен",
+                    "kk": "тұтқын",
+                    "en": "captive, to capture"
+                  }
+                },
+                {
+                  "hanzi": "投降",
+                  "pinyin": "tóuxiáng",
+                  "translation": {
+                    "ru": "сдаться",
+                    "kk": "берілу",
+                    "en": "to surrender"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "进攻 / 攻击 / 袭击; 向…投降",
+                "kk": "进攻 / 攻击 / 袭击; 向…投降",
+                "en": "进攻 / 攻击 / 袭击; 向…投降"
+              },
+              "text": {
+                "ru": "进攻 — наступать (и в футболе), 攻击 — атаковать, также словами: 攻击别人, 袭击 — внезапно; тайфун тоже 袭击. 防守 — действие, 防御 — система защиты. 战略 — план в целом, 战术 — приёмы в бою. 战役 — крупное сражение, 战斗 — любой бой. 向敌人投降 — сдаться врагу. 打仗 — разделяемое: 打了三年仗.",
+                "kk": "进攻 — шабуылдау (футболда да), 攻击 — шабуыл, сөзбен де: 攻击别人, 袭击 — тосын; дауыл да 袭击. 防守 — әрекет, 防御 — қорғаныс жүйесі. 战略 — жалпы жоспар, 战术 — ұрыс тәсілі. 战役 — ірі шайқас, 战斗 — кез келген ұрыс. 向敌人投降 — жауға берілу. 打仗 — бөлінеді: 打了三年仗.",
+                "en": "进攻 is to go on the offensive (in football too), 攻击 to attack, also in words: 攻击别人, 袭击 to strike suddenly; a typhoon can 袭击. 防守 is the act, 防御 the system. 战略 is the overall plan, 战术 battle methods. 战役 is a major battle, 战斗 any fight. 向敌人投降 is to surrender to the enemy. 打仗 splits: 打了三年仗."
+              },
+              "hanzi": "两国打了三年仗。",
+              "pinyin": "Liǎng guó dǎ le sān nián zhàng.",
+              "translation": {
+                "ru": "Две страны воевали три года.",
+                "kk": "Екі ел үш жыл соғысты.",
+                "en": "The two countries were at war for three years."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在玩儿什么游戏？\nB：古代战争的。我的军队正在防守，敌人从三面进攻。\nA：为什么不攻击他们？\nB：这是我的战略！等他们累了，半夜袭击。\nA：防御够强吗？\nB：够！这次战役就看战术了。\nA：你有俘虏了！他们说要投降。\nB：太好了！战斗结束后大家做朋友，不再互相敌视。\nA：真正打仗可没这么简单。\nB：对，所以只在游戏里玩儿玩儿就好。",
+              "pinyin": "A: Nǐ zài wánr shénme yóuxì?\nB: Gǔdài zhànzhēng de. Wǒ de jūnduì zhèngzài fángshǒu, dírén cóng sān miàn jìngōng.\nA: Wèi shénme bù gōngjī tāmen?\nB: Zhè shì wǒ de zhànlüè! Děng tāmen lèi le, bànyè xíjī.\nA: Fángyù gòu qiáng ma?\nB: Gòu! Zhè cì zhànyì jiù kàn zhànshù le.\nA: Nǐ yǒu fúlǔ le! Tāmen shuō yào tóuxiáng.\nB: Tài hǎo le! Zhàndòu jiéshù hòu dàjiā zuò péngyou, bú zài hùxiāng díshì.\nA: Zhēnzhèng dǎzhàng kě méi zhème jiǎndān.\nB: Duì, suǒyǐ zhǐ zài yóuxì li wánrwánr jiù hǎo.",
+              "translation": {
+                "ru": "A: Во что играешь?\nB: В древнюю войну. Моя армия обороняется, враг наступает с трёх сторон.\nA: Почему не нападаешь?\nB: Такова стратегия! Они устанут, и я ударю среди ночи.\nA: Оборона крепкая?\nB: Да! В этом сражении всё решит тактика.\nA: У тебя пленные! Говорят, что сдаются.\nB: Отлично! После боя все станут друзьями и перестанут враждовать.\nA: Настоящая война не так проста.\nB: Верно, поэтому пусть остаётся только в игре.",
+                "kk": "A: Қандай ойын ойнап отырсың?\nB: Ежелгі соғыс. Әскерім қорғануда, жау үш жақтан шабуылдап жатыр.\nA: Неге оларға шабуыл жасамайсың?\nB: Бұл — стратегиям! Олар шаршағанда түнде тосын соғамын.\nA: Қорғанысың мықты ма?\nB: Иә! Бұл шайқасты тактика шешеді.\nA: Тұтқындарың бар! Берілеміз дейді.\nB: Тамаша! Ұрыстан соң бәрі дос болып, жауласпайды.\nA: Шын соғыс мұндай оңай емес.\nB: Иә, сондықтан ойында ғана ойнаған дұрыс.",
+                "en": "A: What game are you playing?\nB: An ancient war. My army is defending and the enemy is attacking from three sides.\nA: Why not strike at them?\nB: That’s my strategy! Once they’re tired, I’ll raid them at midnight.\nA: Is your defence strong enough?\nB: Yes! Tactics will decide this battle.\nA: You have captives! They say they’ll surrender.\nB: Great! After the fight everyone becomes friends, no more hostility.\nA: Real war isn’t so simple.\nB: Right, so let’s keep it in games."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "war-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "进攻 — наступать; 防守 — обороняться; 投降 — сдаться; 战略 — стратегия.",
+                "kk": "进攻 — шабуылдау; 防守 — қорғану; 投降 — берілу; 战略 — стратегия.",
+                "en": "进攻 — to attack, offensive; 防守 — to guard, to defend; 投降 — to surrender; 战略 — strategy."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "进攻",
+                    "kk": "进攻",
+                    "en": "进攻"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "防守",
+                    "kk": "防守",
+                    "en": "防守"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "投降",
+                    "kk": "投降",
+                    "en": "投降"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "战略",
+                    "kk": "战略",
+                    "en": "战略"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "обороняться",
+                    "kk": "қорғану",
+                    "en": "to guard, to defend"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сдаться",
+                    "kk": "берілу",
+                    "en": "to surrender"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "стратегия",
+                    "kk": "стратегия",
+                    "en": "strategy"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "наступать",
+                    "kk": "шабуылдау",
+                    "en": "to attack, offensive"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "war-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Напасть внезапно, врасплох:",
+                "kk": "Тосыннан шабуылдау:",
+                "en": "To strike by surprise:"
+              },
+              "explanation": {
+                "ru": "袭击 — внезапное нападение.",
+                "kk": "袭击 — тосын шабуыл.",
+                "en": "袭击: a surprise attack."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "防御",
+                    "kk": "防御",
+                    "en": "防御"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "敌视",
+                    "kk": "敌视",
+                    "en": "敌视"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "袭击",
+                    "kk": "袭击",
+                    "en": "袭击"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "war-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Наша команда хорошо обороняется».",
+                "kk": "«Біздің команда өте жақсы қорғанды» сөйлемін құрастырыңыз.",
+                "en": "Build “Our team defended very well”."
+              },
+              "explanation": {
+                "ru": "Глагол + 得 + оценка.",
+                "kk": "Етістік + 得 + баға.",
+                "en": "Verb + 得 + comment."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "非常好",
+                    "kk": "非常好",
+                    "en": "非常好"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "防守",
+                    "kk": "防守",
+                    "en": "防守"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们队",
+                    "kk": "我们队",
+                    "en": "我们队"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "war-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мы никогда не сдадимся»: 我们绝不___！",
+                "kk": "«Біз ешқашан берілмейміз»: 我们绝不___！",
+                "en": "“We will never surrender”: 我们绝不___！"
+              },
+              "explanation": {
+                "ru": "投降 — сдаться.",
+                "kk": "投降 — берілу.",
+                "en": "投降: to surrender."
+              },
+              "kind": "gap",
+              "accepted": [
+                "投降"
+              ]
+            },
+            {
+              "id": "war-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «бой, сражаться».",
+                "kk": "Иероглифпен жазыңыз: «ұрыс, шайқасу».",
+                "en": "Write in Chinese characters: “fight, battle”."
+              },
+              "explanation": {
+                "ru": "战斗 (zhàndòu) — бой, сражаться.",
+                "kk": "战斗 (zhàndòu) — ұрыс, шайқасу.",
+                "en": "战斗 (zhàndòu) — fight, battle."
+              },
+              "kind": "input",
+              "accepted": [
+                "战斗"
+              ]
+            },
+            {
+              "id": "war-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 台风昨晚袭击了这个城市。 Что пришло в город?",
+                "kk": "A: 台风昨晚袭击了这个城市。 Қалаға не келді?",
+                "en": "A: 台风昨晚袭击了这个城市。 What hit the city?"
+              },
+              "explanation": {
+                "ru": "袭击 — и о стихии.",
+                "kk": "袭击 — табиғат апатына да.",
+                "en": "袭击 is used of disasters too."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Тайфун",
+                    "kk": "Тайфун",
+                    "en": "A typhoon"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Армия",
+                    "kk": "Әскер",
+                    "en": "An army"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Бандиты",
+                    "kk": "Қарақшылар",
+                    "en": "Bandits"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-resist",
+      "draft": {
+        "title": {
+          "ru": "Борьба",
+          "kk": "Күрес",
+          "en": "Struggle and protest"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать тексты о борьбе и переменах в истории.",
+                "kk": "Мақсат: тарихтағы күрес пен өзгеріс туралы мәтінді түсіну.",
+                "en": "Goal: follow texts on struggle and change in history."
+              },
+              "hanzi": "工人们开始罢工。",
+              "pinyin": "Gōngrénmen kāishǐ bàgōng.",
+              "translation": {
+                "ru": "Рабочие начали забастовку.",
+                "kk": "Жұмысшылар ереуіл бастады.",
+                "en": "The workers went on strike."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "抗议",
+                  "pinyin": "kàngyì",
+                  "translation": {
+                    "ru": "протестовать",
+                    "kk": "наразылық білдіру",
+                    "en": "to protest"
+                  }
+                },
+                {
+                  "hanzi": "抵抗",
+                  "pinyin": "dǐkàng",
+                  "translation": {
+                    "ru": "сопротивляться",
+                    "kk": "қарсыласу",
+                    "en": "to resist"
+                  }
+                },
+                {
+                  "hanzi": "反抗",
+                  "pinyin": "fǎnkàng",
+                  "translation": {
+                    "ru": "восставать против",
+                    "kk": "бас көтеру, қарсы шығу",
+                    "en": "to rebel against"
+                  }
+                },
+                {
+                  "hanzi": "抵制",
+                  "pinyin": "dǐzhì",
+                  "translation": {
+                    "ru": "бойкотировать",
+                    "kk": "бойкот жариялау",
+                    "en": "to boycott"
+                  }
+                },
+                {
+                  "hanzi": "对抗",
+                  "pinyin": "duìkàng",
+                  "translation": {
+                    "ru": "противостоять",
+                    "kk": "қарсы тұру, текетірес",
+                    "en": "to confront"
+                  }
+                },
+                {
+                  "hanzi": "斗争",
+                  "pinyin": "dòuzhēng",
+                  "translation": {
+                    "ru": "борьба, бороться",
+                    "kk": "күрес",
+                    "en": "struggle"
+                  }
+                },
+                {
+                  "hanzi": "罢工",
+                  "pinyin": "bàgōng",
+                  "translation": {
+                    "ru": "бастовать",
+                    "kk": "ереуілге шығу",
+                    "en": "to go on strike"
+                  }
+                },
+                {
+                  "hanzi": "示威",
+                  "pinyin": "shìwēi",
+                  "translation": {
+                    "ru": "демонстрация (протест)",
+                    "kk": "шеру (наразылық)",
+                    "en": "to demonstrate"
+                  }
+                },
+                {
+                  "hanzi": "革命",
+                  "pinyin": "gémìng",
+                  "translation": {
+                    "ru": "революция",
+                    "kk": "революция",
+                    "en": "revolution"
+                  }
+                },
+                {
+                  "hanzi": "压迫",
+                  "pinyin": "yāpò",
+                  "translation": {
+                    "ru": "угнетать",
+                    "kk": "езу, қысым көрсету",
+                    "en": "to oppress"
+                  }
+                },
+                {
+                  "hanzi": "侵略",
+                  "pinyin": "qīnlüè",
+                  "translation": {
+                    "ru": "агрессия, вторгаться",
+                    "kk": "басқыншылық",
+                    "en": "to invade, aggression"
+                  }
+                },
+                {
+                  "hanzi": "侵犯",
+                  "pinyin": "qīnfàn",
+                  "translation": {
+                    "ru": "нарушить (права, границы)",
+                    "kk": "қол сұғу",
+                    "en": "to violate, to infringe"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "侵略 и 侵犯; 跟…作斗争",
+                "kk": "侵略 және 侵犯; 跟…作斗争",
+                "en": "侵略 and 侵犯; 跟…作斗争"
+              },
+              "text": {
+                "ru": "侵略 — захватить чужую страну, 侵犯 — нарушить права или границу: 侵犯公民的权利. 抵抗 — отражать нападение (и болезнь: 抵抗疾病), 反抗 — восставать против гнёта: 反抗压迫. 抵制 — не принимать, бойкотировать товар. 跟困难作斗争 — бороться с трудностями. 向…提出抗议 — заявить протест. 工业革命 — промышленная революция. 罢工 — без дополнения.",
+                "kk": "侵略 — бөтен елді басып алу, 侵犯 — құқық пен шекараны бұзу: 侵犯公民的权利. 抵抗 — шабуылға (ауруға да: 抵抗疾病) қарсы тұру, 反抗 — езгіге қарсы шығу: 反抗压迫. 抵制 — қабылдамау, тауарға бойкот. 跟困难作斗争 — қиындықпен күресу. 向…提出抗议 — наразылық білдіру. 工业革命 — өнеркәсіп революциясы. 罢工 толықтауышсыз.",
+                "en": "侵略 is to invade a country, 侵犯 to violate rights or borders: 侵犯公民的权利. 抵抗 is to resist an attack (or illness: 抵抗疾病), 反抗 to rise against oppression: 反抗压迫. 抵制 is to reject or boycott. 跟困难作斗争 is to battle difficulties. 向…提出抗议 is to lodge a protest. 工业革命 is the Industrial Revolution. 罢工 takes no object."
+              },
+              "hanzi": "运动能帮助我们抵抗疾病。",
+              "pinyin": "Yùndòng néng bāngzhù wǒmen dǐkàng jíbìng.",
+              "translation": {
+                "ru": "Спорт помогает сопротивляться болезням.",
+                "kk": "Спорт ауруға қарсы тұруға көмектеседі.",
+                "en": "Exercise helps us resist illness."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的历史论文写什么？\nB：工业革命以后工人的斗争。那时他们一天工作十四个小时，受到压迫。\nA：他们怎么反抗？\nB：先向老板提出抗议，后来罢工、上街示威。\nA：有人抵制工厂的产品吗？\nB：也有。双方对抗了好几年，最后法律规定不能侵犯工人的权利。\nA：另一章呢？\nB：写人民怎么抵抗外国侵略。\nA：内容真丰富！我只会跟“懒”作斗争。",
+              "pinyin": "A: Nǐ de lìshǐ lùnwén xiě shénme?\nB: Gōngyè gémìng yǐhòu gōngrén de dòuzhēng. Nà shí tāmen yì tiān gōngzuò shísì ge xiǎoshí, shòudào yāpò.\nA: Tāmen zěnme fǎnkàng?\nB: Xiān xiàng lǎobǎn tíchū kàngyì, hòulái bàgōng, shàng jiē shìwēi.\nA: Yǒu rén dǐzhì gōngchǎng de chǎnpǐn ma?\nB: Yě yǒu. Shuāngfāng duìkàng le hǎojǐ nián, zuìhòu fǎlǜ guīdìng bù néng qīnfàn gōngrén de quánlì.\nA: Lìng yì zhāng ne?\nB: Xiě rénmín zěnme dǐkàng wàiguó qīnlüè.\nA: Nèiróng zhēn fēngfù! Wǒ zhǐ huì gēn “lǎn” zuò dòuzhēng.",
+              "translation": {
+                "ru": "A: О чём твоя работа по истории?\nB: О борьбе рабочих после промышленной революции. Они трудились по четырнадцать часов, их угнетали.\nA: Как они сопротивлялись?\nB: Сначала заявляли протест хозяевам, потом бастовали и выходили на демонстрации.\nA: Кто-нибудь бойкотировал товары фабрик?\nB: Бывало. Противостояние шло годы, и наконец закон запретил нарушать права рабочих.\nA: А другая глава?\nB: О том, как народ сопротивлялся чужой агрессии.\nA: Насыщенно! А я борюсь только со своей ленью.",
+                "kk": "A: Тарих жұмысың не туралы?\nB: Өнеркәсіп революциясынан кейінгі жұмысшылар күресі. Олар күніне он төрт сағат істеп, езгі көрді.\nA: Қалай қарсы шықты?\nB: Алдымен қожайынға наразылық білдірді, кейін ереуіл мен шеруге шықты.\nA: Зауыт өніміне бойкот болды ма?\nB: Болды. Текетірес бірнеше жыл жүріп, ақыры заң жұмысшы құқығына қол сұғуға тыйым салды.\nA: Екінші тарауы ше?\nB: Халықтың басқыншылыққа қарсы тұруы.\nA: Мазмұны бай! Мен тек жалқаулығыммен күресемін.",
+                "en": "A: What is your history paper about?\nB: The workers’ struggle after the Industrial Revolution. They worked fourteen hours a day and were oppressed.\nA: How did they fight back?\nB: First they protested to the bosses, then went on strike and demonstrated.\nA: Did anyone boycott the factories’ goods?\nB: Some did. The confrontation lasted years, and in the end the law forbade infringing workers’ rights.\nA: And the other chapter?\nB: How a people resisted foreign invasion.\nA: So rich! The only thing I battle is my laziness."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "resist-match",
+              "topic": "countries",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "抗议 — протестовать; 罢工 — бастовать; 革命 — революция; 侵略 — агрессия, вторгаться.",
+                "kk": "抗议 — наразылық білдіру; 罢工 — ереуілге шығу; 革命 — революция; 侵略 — басқыншылық.",
+                "en": "抗议 — to protest; 罢工 — to go on strike; 革命 — revolution; 侵略 — to invade, aggression."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "抗议",
+                    "kk": "抗议",
+                    "en": "抗议"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "罢工",
+                    "kk": "罢工",
+                    "en": "罢工"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "革命",
+                    "kk": "革命",
+                    "en": "革命"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "侵略",
+                    "kk": "侵略",
+                    "en": "侵略"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "бастовать",
+                    "kk": "ереуілге шығу",
+                    "en": "to go on strike"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "революция",
+                    "kk": "революция",
+                    "en": "revolution"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "агрессия, вторгаться",
+                    "kk": "басқыншылық",
+                    "en": "to invade, aggression"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "протестовать",
+                    "kk": "наразылық білдіру",
+                    "en": "to protest"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "resist-grammar",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Нарушить права гражданина»:",
+                "kk": "«Азамат құқығына қол сұғу»:",
+                "en": "“To violate a citizen’s rights”:"
+              },
+              "explanation": {
+                "ru": "侵犯 + 权利.",
+                "kk": "侵犯 + 权利.",
+                "en": "侵犯 + 权利."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "侵略公民的权利",
+                    "kk": "侵略公民的权利",
+                    "en": "侵略公民的权利"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "侵犯公民的权利",
+                    "kk": "侵犯公民的权利",
+                    "en": "侵犯公民的权利"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "罢工公民的权利",
+                    "kk": "罢工公民的权利",
+                    "en": "罢工公民的权利"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "resist-order",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они заявили протест правительству».",
+                "kk": "«Олар үкіметке наразылық білдірді» сөйлемін құрастырыңыз.",
+                "en": "Build “They lodged a protest with the government”."
+              },
+              "explanation": {
+                "ru": "向 + кому + 提出抗议.",
+                "kk": "向 + кімге + 提出抗议.",
+                "en": "向 + whom + 提出抗议."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "抗议",
+                    "kk": "抗议",
+                    "en": "抗议"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "提出了",
+                    "kk": "提出了",
+                    "en": "提出了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "向政府",
+                    "kk": "向政府",
+                    "en": "向政府"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们",
+                    "kk": "他们",
+                    "en": "他们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "resist-gap",
+              "topic": "countries",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Рабочие бастуют из-за низкой зарплаты»: 工资太低，工人们___了。",
+                "kk": "«Жалақы төмен, жұмысшылар ереуілге шықты»: 工资太低，工人们___了。",
+                "en": "“Pay is too low, so the workers struck”: 工资太低，工人们___了。"
+              },
+              "explanation": {
+                "ru": "罢工 — бастовать.",
+                "kk": "罢工 — ереуілге шығу.",
+                "en": "罢工: to strike."
+              },
+              "kind": "gap",
+              "accepted": [
+                "罢工",
+                "抗议"
+              ]
+            },
+            {
+              "id": "resist-input",
+              "topic": "countries",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «сопротивляться».",
+                "kk": "Иероглифпен жазыңыз: «қарсыласу».",
+                "en": "Write in Chinese characters: “to resist”."
+              },
+              "explanation": {
+                "ru": "抵抗 (dǐkàng) — сопротивляться.",
+                "kk": "抵抗 (dǐkàng) — қарсыласу.",
+                "en": "抵抗 (dǐkàng) — to resist."
+              },
+              "kind": "input",
+              "accepted": [
+                "抵抗"
+              ]
+            },
+            {
+              "id": "resist-reading",
+              "topic": "countries",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 环保组织建议大家抵制这家公司的产品。 К чему призывают?",
+                "kk": "A: 环保组织建议大家抵制这家公司的产品。 Неге шақырады?",
+                "en": "A: 环保组织建议大家抵制这家公司的产品。 What do they call for?"
+              },
+              "explanation": {
+                "ru": "抵制 — бойкот.",
+                "kk": "抵制 — бойкот.",
+                "en": "抵制: to boycott."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Покупать больше",
+                    "kk": "Көбірек алу",
+                    "en": "Buying more"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Работать там",
+                    "kk": "Онда істеу",
+                    "en": "Working there"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не покупать товары",
+                    "kk": "Тауарын алмау",
+                    "en": "Not buying the goods"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module23-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 23",
+          "kk": "Қорытынды тест: HSK 6, 23-модуль",
+          "en": "Final quiz: HSK 6, module 23"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 111–115 раздела HSK 6: полиция, справедливость, армия, война и борьба. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 111–115 сабақтары бойынша 10 тапсырма бар: полиция, әділдік, әскер, соғыс және күрес. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 111–115 of the HSK 6 section: police, justice, the army, war and struggle. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "police-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Книга о сыщике называется:",
+                "kk": "Тыңшы туралы кітап:",
+                "en": "A book about a detective is a:"
+              },
+              "explanation": {
+                "ru": "侦探 — детектив.",
+                "kk": "侦探 — детектив.",
+                "en": "侦探: detective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "监狱小说",
+                    "kk": "监狱小说",
+                    "en": "监狱小说"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "治安小说",
+                    "kk": "治安小说",
+                    "en": "治安小说"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "侦探小说",
+                    "kk": "侦探小说",
+                    "en": "侦探小说"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "police-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Полиция нашла важную улику».",
+                "kk": "«Полиция маңызды із тапты» сөйлемін құрастырыңыз.",
+                "en": "Build “The police found an important clue”."
+              },
+              "explanation": {
+                "ru": "一条 + 线索.",
+                "kk": "一条 + 线索.",
+                "en": "一条 + 线索."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "线索",
+                    "kk": "线索",
+                    "en": "线索"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一条重要的",
+                    "kk": "一条重要的",
+                    "en": "一条重要的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "发现了",
+                    "kk": "发现了",
+                    "en": "发现了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "警察",
+                    "kk": "警察",
+                    "en": "警察"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "justice-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Ты обвиняешь меня зря»: 你___我了！",
+                "kk": "«Маған жала жауып тұрсың»: 你___我了！",
+                "en": "“You’re accusing me unjustly”: 你___我了！"
+              },
+              "explanation": {
+                "ru": "冤枉 — возвести напраслину.",
+                "kk": "冤枉 — жала жабу.",
+                "en": "冤枉: to accuse unjustly."
+              },
+              "kind": "gap",
+              "accepted": [
+                "冤枉"
+              ]
+            },
+            {
+              "id": "justice-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个消息还没得到证实。 Что известно о новости?",
+                "kk": "A: 这个消息还没得到证实。 Жаңалық туралы не белгілі?",
+                "en": "A: 这个消息还没得到证实。 What do we know about the news?"
+              },
+              "explanation": {
+                "ru": "证实 — подтвердить.",
+                "kk": "证实 — растау.",
+                "en": "证实: to confirm."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она правдива",
+                    "kk": "Ол шын",
+                    "en": "It is true"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Она ложна",
+                    "kk": "Ол өтірік",
+                    "en": "It is false"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она не подтверждена",
+                    "kk": "Расталмаған",
+                    "en": "It is unconfirmed"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "army-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "军队 — армия; 武器 — оружие; 剑 — меч; 国防 — оборона страны.",
+                "kk": "军队 — әскер; 武器 — қару; 剑 — қылыш, семсер; 国防 — ел қорғанысы.",
+                "en": "军队 — army; 武器 — weapon; 剑 — sword; 国防 — national defence."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "军队",
+                    "kk": "军队",
+                    "en": "军队"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "武器",
+                    "kk": "武器",
+                    "en": "武器"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "剑",
+                    "kk": "剑",
+                    "en": "剑"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "国防",
+                    "kk": "国防",
+                    "en": "国防"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "оружие",
+                    "kk": "қару",
+                    "en": "weapon"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "меч",
+                    "kk": "қылыш, семсер",
+                    "en": "sword"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "оборона страны",
+                    "kk": "ел қорғанысы",
+                    "en": "national defence"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "армия",
+                    "kk": "әскер",
+                    "en": "army"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "army-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Счётное слово для меча:",
+                "kk": "Семсердің мөлшер сөзі:",
+                "en": "The measure word for a sword:"
+              },
+              "explanation": {
+                "ru": "把 — для предметов с ручкой.",
+                "kk": "把 — сабы бар затқа.",
+                "en": "把 is for things with a handle."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一把剑",
+                    "kk": "一把剑",
+                    "en": "一把剑"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一支剑",
+                    "kk": "一支剑",
+                    "en": "一支剑"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一颗剑",
+                    "kk": "一颗剑",
+                    "en": "一颗剑"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "war-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Наша команда хорошо обороняется».",
+                "kk": "«Біздің команда өте жақсы қорғанды» сөйлемін құрастырыңыз.",
+                "en": "Build “Our team defended very well”."
+              },
+              "explanation": {
+                "ru": "Глагол + 得 + оценка.",
+                "kk": "Етістік + 得 + баға.",
+                "en": "Verb + 得 + comment."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "非常好",
+                    "kk": "非常好",
+                    "en": "非常好"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得",
+                    "kk": "得",
+                    "en": "得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "防守",
+                    "kk": "防守",
+                    "en": "防守"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们队",
+                    "kk": "我们队",
+                    "en": "我们队"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "war-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мы никогда не сдадимся»: 我们绝不___！",
+                "kk": "«Біз ешқашан берілмейміз»: 我们绝不___！",
+                "en": "“We will never surrender”: 我们绝不___！"
+              },
+              "explanation": {
+                "ru": "投降 — сдаться.",
+                "kk": "投降 — берілу.",
+                "en": "投降: to surrender."
+              },
+              "kind": "gap",
+              "accepted": [
+                "投降"
+              ]
+            },
+            {
+              "id": "resist-reading",
+              "topic": "countries",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 环保组织建议大家抵制这家公司的产品。 К чему призывают?",
+                "kk": "A: 环保组织建议大家抵制这家公司的产品。 Неге шақырады?",
+                "en": "A: 环保组织建议大家抵制这家公司的产品。 What do they call for?"
+              },
+              "explanation": {
+                "ru": "抵制 — бойкот.",
+                "kk": "抵制 — бойкот.",
+                "en": "抵制: to boycott."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Покупать больше",
+                    "kk": "Көбірек алу",
+                    "en": "Buying more"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Работать там",
+                    "kk": "Онда істеу",
+                    "en": "Working there"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не покупать товары",
+                    "kk": "Тауарын алмау",
+                    "en": "Not buying the goods"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "resist-input",
+              "topic": "countries",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «сопротивляться».",
+                "kk": "Иероглифпен жазыңыз: «қарсыласу».",
+                "en": "Write in Chinese characters: “to resist”."
+              },
+              "explanation": {
+                "ru": "抵抗 (dǐkàng) — сопротивляться.",
+                "kk": "抵抗 (dǐkàng) — қарсыласу.",
+                "en": "抵抗 (dǐkàng) — to resist."
+              },
+              "kind": "input",
+              "accepted": [
+                "抵抗"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

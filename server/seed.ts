@@ -222,6 +222,7 @@ try {
       { number: 3, title: l("Город, учёба и люди", "Қала, оқу және адамдар", "City, study and people") },
       { number: 4, title: l("Жизнь, работа и мир вокруг", "Өмір, жұмыс және айнала", "Life, work and the world") },
       { number: 5, title: l("Мир, работа и мысли", "Әлем, жұмыс және ойлар", "World, work and ideas") },
+      { number: 6, title: l("Общество, культура и свободная речь", "Қоғам, мәдениет және еркін сөйлеу", "Society, culture and fluent speech") },
     ]
     for (const { number, title } of units)
       await tx.courseUnit.upsert({

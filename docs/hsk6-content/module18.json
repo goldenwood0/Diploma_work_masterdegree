@@ -1,0 +1,2866 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-science",
+      "draft": {
+        "title": {
+          "ru": "Наука",
+          "kk": "Ғылым",
+          "en": "Science"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать рассказ о биологии и опытах.",
+                "kk": "Мақсат: биология мен тәжірибе туралы мәтінді түсіну.",
+                "en": "Goal: follow a talk about biology and experiments."
+              },
+              "hanzi": "眼睛的颜色是遗传的。",
+              "pinyin": "Yǎnjing de yánsè shì yíchuán de.",
+              "translation": {
+                "ru": "Цвет глаз передаётся по наследству.",
+                "kk": "Көздің түсі тұқым қуалайды.",
+                "en": "Eye colour is inherited."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "试验",
+                  "pinyin": "shìyàn",
+                  "translation": {
+                    "ru": "испытание, пробовать",
+                    "kk": "сынақ",
+                    "en": "test, trial"
+                  }
+                },
+                {
+                  "hanzi": "探测",
+                  "pinyin": "tàncè",
+                  "translation": {
+                    "ru": "зондировать, обследовать",
+                    "kk": "барлау, зерттеп өлшеу",
+                    "en": "to probe, to survey"
+                  }
+                },
+                {
+                  "hanzi": "测量",
+                  "pinyin": "cèliáng",
+                  "translation": {
+                    "ru": "измерять",
+                    "kk": "өлшеу",
+                    "en": "to measure"
+                  }
+                },
+                {
+                  "hanzi": "仪器",
+                  "pinyin": "yíqì",
+                  "translation": {
+                    "ru": "прибор",
+                    "kk": "аспап",
+                    "en": "instrument"
+                  }
+                },
+                {
+                  "hanzi": "样品",
+                  "pinyin": "yàngpǐn",
+                  "translation": {
+                    "ru": "образец (товара)",
+                    "kk": "үлгі",
+                    "en": "sample"
+                  }
+                },
+                {
+                  "hanzi": "标本",
+                  "pinyin": "biāoběn",
+                  "translation": {
+                    "ru": "препарат, образец (биол.)",
+                    "kk": "биологиялық үлгі",
+                    "en": "specimen"
+                  }
+                },
+                {
+                  "hanzi": "细菌",
+                  "pinyin": "xìjūn",
+                  "translation": {
+                    "ru": "бактерия",
+                    "kk": "бактерия",
+                    "en": "bacterium"
+                  }
+                },
+                {
+                  "hanzi": "基因",
+                  "pinyin": "jīyīn",
+                  "translation": {
+                    "ru": "ген",
+                    "kk": "ген",
+                    "en": "gene"
+                  }
+                },
+                {
+                  "hanzi": "遗传",
+                  "pinyin": "yíchuán",
+                  "translation": {
+                    "ru": "наследоваться",
+                    "kk": "тұқым қуалау",
+                    "en": "heredity, to inherit"
+                  }
+                },
+                {
+                  "hanzi": "进化",
+                  "pinyin": "jìnhuà",
+                  "translation": {
+                    "ru": "эволюция",
+                    "kk": "эволюция",
+                    "en": "evolution"
+                  }
+                },
+                {
+                  "hanzi": "循环",
+                  "pinyin": "xúnhuán",
+                  "translation": {
+                    "ru": "циркулировать, цикл",
+                    "kk": "айналым",
+                    "en": "to circulate, cycle"
+                  }
+                },
+                {
+                  "hanzi": "新陈代谢",
+                  "pinyin": "xīnchén dàixiè",
+                  "translation": {
+                    "ru": "обмен веществ",
+                    "kk": "зат алмасу",
+                    "en": "metabolism"
+                  }
+                },
+                {
+                  "hanzi": "杂交",
+                  "pinyin": "zájiāo",
+                  "translation": {
+                    "ru": "скрещивать, гибрид",
+                    "kk": "будандастыру",
+                    "en": "to hybridise"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "用…测量; 由…决定",
+                "kk": "用…测量; 由…决定",
+                "en": "用…测量; 由…决定"
+              },
+              "text": {
+                "ru": "用仪器测量温度 — измерять температуру прибором. 由基因决定 — определяется генами. 试验 — проверка в деле (试验新药), 实验 — опыт в лаборатории. 样品 — образец товара или вещества, 标本 — засушенное растение, насекомое, анализ. 血液循环 — кровообращение. 从 A 进化到 B — развиться из A в B. 杂交水果 — гибридные фрукты.",
+                "kk": "用仪器测量温度 — температураны аспаппен өлшеу. 由基因决定 — генмен анықталады. 试验 — іс жүзінде сынау (试验新药), 实验 — зертханадағы тәжірибе. 样品 — тауар не зат үлгісі, 标本 — кептірілген өсімдік, жәндік, талдау. 血液循环 — қан айналымы. 从 A 进化到 B — A-дан B-ға дамыды. 杂交水果 — будан жеміс.",
+                "en": "用仪器测量温度 is to measure temperature with an instrument. 由基因决定 is determined by genes. 试验 is a trial in practice (试验新药), 实验 a lab experiment. 样品 is a sample of goods or matter, 标本 a preserved plant, insect or medical specimen. 血液循环 is blood circulation. 从 A 进化到 B is to evolve from A to B. 杂交水果 is hybrid fruit."
+              },
+              "hanzi": "运动能促进血液循环。",
+              "pinyin": "Yùndòng néng cùjìn xuèyè xúnhuán.",
+              "translation": {
+                "ru": "Спорт улучшает кровообращение.",
+                "kk": "Спорт қан айналымын жақсартады.",
+                "en": "Exercise improves blood circulation."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：欢迎参观！这些仪器用来测量和探测什么？\nB：我们研究细菌。你看，这是标本，那边是样品。\nA：好小啊！它们也有基因吗？\nB：有。基因能遗传，细菌进化得特别快。\nA：那边的水果呢？\nB：是杂交的，还在试验，比一般的甜。\nA：我可以尝尝吗？\nB：可以！水果里的维生素能帮助新陈代谢和血液循环。",
+              "pinyin": "A: Huānyíng cānguān! Zhèxiē yíqì yòng lái cèliáng hé tàncè shénme?\nB: Wǒmen yánjiū xìjūn. Nǐ kàn, zhè shì biāoběn, nàbiān shì yàngpǐn.\nA: Hǎo xiǎo a! Tāmen yě yǒu jīyīn ma?\nB: Yǒu. Jīyīn néng yíchuán, xìjūn jìnhuà de tèbié kuài.\nA: Nàbiān de shuǐguǒ ne?\nB: Shì zájiāo de, hái zài shìyàn, bǐ yìbān de tián.\nA: Wǒ kěyǐ chángchang ma?\nB: Kěyǐ! Shuǐguǒ li de wéishēngsù néng bāngzhù xīnchén dàixiè hé xuèyè xúnhuán.",
+              "translation": {
+                "ru": "A: Какая экскурсия! Что измеряют и исследуют эти приборы?\nB: Мы изучаем бактерии. Вот препараты, а там образцы.\nA: Такие маленькие! У них тоже есть гены?\nB: Есть. Гены передаются по наследству, а бактерии эволюционируют очень быстро.\nA: А те фрукты?\nB: Гибриды, ещё испытываем. Они слаще обычных.\nA: Можно попробовать?\nB: Можно! Витамины во фруктах помогают обмену веществ и кровообращению.",
+                "kk": "A: Қандай қызық экскурсия! Бұл аспаптармен не өлшеп, не зерттейсіздер?\nB: Бактерияларды зерттейміз. Міне препарат, анау — үлгілер.\nA: Кішкентай екен! Оларда да ген бар ма?\nB: Бар. Ген тұқым қуалайды, бактерия өте тез дамиды.\nA: Анау жемістер ше?\nB: Будан, әлі сынақта, әдеттегіден тәтті.\nA: Дәм татуға бола ма?\nB: Болады! Жемістегі дәрумен зат алмасу мен қан айналымына көмектеседі.",
+                "en": "A: What a tour! What do these instruments measure and probe?\nB: We study bacteria. Here are specimens, and over there samples.\nA: So tiny! Do they have genes too?\nB: Yes. Genes are inherited, and bacteria evolve very fast.\nA: And that fruit?\nB: It’s a hybrid, still being tested, sweeter than usual.\nA: May I taste it?\nB: You may! The vitamins in fruit help metabolism and blood circulation."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "science-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "细菌 — бактерия; 基因 — ген; 仪器 — прибор; 测量 — измерять.",
+                "kk": "细菌 — бактерия; 基因 — ген; 仪器 — аспап; 测量 — өлшеу.",
+                "en": "细菌 — bacterium; 基因 — gene; 仪器 — instrument; 测量 — to measure."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "细菌",
+                    "kk": "细菌",
+                    "en": "细菌"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "基因",
+                    "kk": "基因",
+                    "en": "基因"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "仪器",
+                    "kk": "仪器",
+                    "en": "仪器"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "测量",
+                    "kk": "测量",
+                    "en": "测量"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ген",
+                    "kk": "ген",
+                    "en": "gene"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прибор",
+                    "kk": "аспап",
+                    "en": "instrument"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "измерять",
+                    "kk": "өлшеу",
+                    "en": "to measure"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "бактерия",
+                    "kk": "бактерия",
+                    "en": "bacterium"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "science-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Засушенная бабочка в музее — это:",
+                "kk": "Музейдегі кептірілген көбелек — бұл:",
+                "en": "A dried butterfly in a museum is a:"
+              },
+              "explanation": {
+                "ru": "标本 — биологический образец.",
+                "kk": "标本 — биологиялық үлгі.",
+                "en": "标本: specimen."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "样品",
+                    "kk": "样品",
+                    "en": "样品"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "标本",
+                    "kk": "标本",
+                    "en": "标本"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "仪器",
+                    "kk": "仪器",
+                    "en": "仪器"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "science-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Рост определяется генами».",
+                "kk": "«Бойды ген анықтайды» сөйлемін құрастырыңыз.",
+                "en": "Build “Height is mainly determined by genes”."
+              },
+              "explanation": {
+                "ru": "由 + что + 决定.",
+                "kk": "由 + не + 决定.",
+                "en": "由 + what + 决定."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "决定",
+                    "kk": "决定",
+                    "en": "决定"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "基因",
+                    "kk": "基因",
+                    "en": "基因"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "主要由",
+                    "kk": "主要由",
+                    "en": "主要由"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "身高",
+                    "kk": "身高",
+                    "en": "身高"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "science-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Измерить температуру прибором»: 用仪器___温度。",
+                "kk": "«Температураны аспаппен өлшеу»: 用仪器___温度。",
+                "en": "“To measure temperature with an instrument”: 用仪器___温度。"
+              },
+              "explanation": {
+                "ru": "测量 — измерять.",
+                "kk": "测量 — өлшеу.",
+                "en": "测量: to measure."
+              },
+              "kind": "gap",
+              "accepted": [
+                "测量"
+              ]
+            },
+            {
+              "id": "science-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «наследоваться».",
+                "kk": "Иероглифпен жазыңыз: «тұқым қуалау».",
+                "en": "Write in Chinese characters: “heredity, to inherit”."
+              },
+              "explanation": {
+                "ru": "遗传 (yíchuán) — наследоваться.",
+                "kk": "遗传 (yíchuán) — тұқым қуалау.",
+                "en": "遗传 (yíchuán) — heredity, to inherit."
+              },
+              "kind": "input",
+              "accepted": [
+                "遗传"
+              ]
+            },
+            {
+              "id": "science-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这种新药还在试验，不能卖。 Почему лекарства нет в продаже?",
+                "kk": "A: 这种新药还在试验，不能卖。 Дәрі неге сатылмайды?",
+                "en": "A: 这种新药还在试验，不能卖。 Why isn’t the drug on sale?"
+              },
+              "explanation": {
+                "ru": "试验 — испытание.",
+                "kk": "试验 — сынақ.",
+                "en": "试验: trial."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Оно дорогое",
+                    "kk": "Қымбат",
+                    "en": "Too expensive"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Его уже раскупили",
+                    "kk": "Сатылып кетті",
+                    "en": "Sold out"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Его ещё испытывают",
+                    "kk": "Әлі сынақта",
+                    "en": "Still being tested"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-invention",
+      "draft": {
+        "title": {
+          "ru": "Изобретения",
+          "kk": "Өнертабыстар",
+          "en": "Inventions"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о новинке и её создании.",
+                "kk": "Мақсат: жаңалық пен оның жасалуы туралы айту.",
+                "en": "Goal: talk about an invention and how it was made."
+              },
+              "hanzi": "他的发明获得了专利。",
+              "pinyin": "Tā de fāmíng huòdé le zhuānlì.",
+              "translation": {
+                "ru": "Его изобретение получило патент.",
+                "kk": "Оның өнертабысы патент алды.",
+                "en": "His invention was patented."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "创新",
+                  "pinyin": "chuàngxīn",
+                  "translation": {
+                    "ru": "новаторство",
+                    "kk": "жаңашылдық",
+                    "en": "innovation"
+                  }
+                },
+                {
+                  "hanzi": "发觉",
+                  "pinyin": "fājué",
+                  "translation": {
+                    "ru": "обнаружить, заметить",
+                    "kk": "байқап қалу",
+                    "en": "to notice, to discover"
+                  }
+                },
+                {
+                  "hanzi": "专利",
+                  "pinyin": "zhuānlì",
+                  "translation": {
+                    "ru": "патент",
+                    "kk": "патент",
+                    "en": "patent"
+                  }
+                },
+                {
+                  "hanzi": "问世",
+                  "pinyin": "wènshì",
+                  "translation": {
+                    "ru": "выйти в свет",
+                    "kk": "жарыққа шығу",
+                    "en": "to come out, to appear"
+                  }
+                },
+                {
+                  "hanzi": "尖端",
+                  "pinyin": "jiānduān",
+                  "translation": {
+                    "ru": "передовой, высший (о технике)",
+                    "kk": "озық (техника)",
+                    "en": "cutting-edge"
+                  }
+                },
+                {
+                  "hanzi": "先进",
+                  "pinyin": "xiānjìn",
+                  "translation": {
+                    "ru": "передовой",
+                    "kk": "озат, алдыңғы қатарлы",
+                    "en": "advanced"
+                  }
+                },
+                {
+                  "hanzi": "精密",
+                  "pinyin": "jīngmì",
+                  "translation": {
+                    "ru": "точный, прецизионный",
+                    "kk": "дәл жасалған",
+                    "en": "precise (instruments)"
+                  }
+                },
+                {
+                  "hanzi": "精确",
+                  "pinyin": "jīngquè",
+                  "translation": {
+                    "ru": "точный (о данных)",
+                    "kk": "нақты, дәл",
+                    "en": "accurate"
+                  }
+                },
+                {
+                  "hanzi": "突破",
+                  "pinyin": "tūpò",
+                  "translation": {
+                    "ru": "прорыв, прорвать",
+                    "kk": "серпіліс, бұзып өту",
+                    "en": "breakthrough"
+                  }
+                },
+                {
+                  "hanzi": "攻克",
+                  "pinyin": "gōngkè",
+                  "translation": {
+                    "ru": "взять (крепость), решить (проблему)",
+                    "kk": "алу, шешу (қиын мәселені)",
+                    "en": "to capture, to overcome"
+                  }
+                },
+                {
+                  "hanzi": "机械",
+                  "pinyin": "jīxiè",
+                  "translation": {
+                    "ru": "машина, механический",
+                    "kk": "механизм, механикалық",
+                    "en": "machinery, mechanical"
+                  }
+                },
+                {
+                  "hanzi": "遥控",
+                  "pinyin": "yáokòng",
+                  "translation": {
+                    "ru": "дистанционное управление",
+                    "kk": "қашықтан басқару",
+                    "en": "remote control"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "取得突破; 攻克难关",
+                "kk": "取得突破; 攻克难关",
+                "en": "取得突破; 攻克难关"
+              },
+              "text": {
+                "ru": "取得突破 — добиться прорыва, 攻克难关 — одолеть трудность. 新产品问世 — выход новинки. 精密 — о приборах: 精密仪器, 精确 — о числах: 精确的数据. 先进 — передовой вообще (先进经验), 尖端 — самый верх: 尖端技术. 发觉 — заметить то, что было скрыто: 发觉他不在. 机械 об ответе — машинально: 机械地回答. 遥控器 — пульт.",
+                "kk": "取得突破 — серпіліске жету, 攻克难关 — қиындықты жеңу. 新产品问世 — жаңа өнімнің шығуы. 精密 — аспап туралы: 精密仪器, 精确 — сан туралы: 精确的数据. 先进 — жалпы озат (先进经验), 尖端 — ең биігі: 尖端技术. 发觉 — жасырын нәрсені байқау: 发觉他不在. 机械地回答 — ойланбай жауап беру. 遥控器 — пульт.",
+                "en": "取得突破 is to make a breakthrough, 攻克难关 to overcome a difficulty. 新产品问世 is a new product comes out. 精密 is for instruments: 精密仪器, 精确 for figures: 精确的数据. 先进 is advanced in general (先进经验), 尖端 the very top: 尖端技术. 发觉 is to notice something hidden: 发觉他不在. 机械地回答 is to answer mechanically. 遥控器 is a remote control."
+              },
+              "hanzi": "科学家们取得了重大突破。",
+              "pinyin": "Kēxuéjiāmen qǔdé le zhòngdà tūpò.",
+              "translation": {
+                "ru": "Учёные совершили крупный прорыв.",
+                "kk": "Ғалымдар зор серпіліске жетті.",
+                "en": "The scientists made a major breakthrough."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你们公司的新产品什么时候问世？\nB：下个月！是可以遥控的机械手，用的是最尖端的技术。\nA：精密吗？\nB：非常精密，动作精确到一毫米。\nA：开发时遇到困难了吧？\nB：对，有一次我们发觉它老是停下来，三个月才攻克这个问题。后来终于有了突破。\nA：真是创新！申请专利了吗？\nB：申请了，听说比国外的还先进呢。",
+              "pinyin": "A: Nǐmen gōngsī de xīn chǎnpǐn shénme shíhou wènshì?\nB: Xià ge yuè! Shì kěyǐ yáokòng de jīxiè shǒu, yòng de shì zuì jiānduān de jìshù.\nA: Jīngmì ma?\nB: Fēicháng jīngmì, dòngzuò jīngquè dào yì háomǐ.\nA: Kāifā shí yùdào kùnnan le ba?\nB: Duì, yǒu yí cì wǒmen fājué tā lǎoshì tíng xiàlai, sān ge yuè cái gōngkè zhège wèntí. Hòulái zhōngyú yǒu le tūpò.\nA: Zhēn shì chuàngxīn! Shēnqǐng zhuānlì le ma?\nB: Shēnqǐng le, tīngshuō bǐ guówài de hái xiānjìn ne.",
+              "translation": {
+                "ru": "A: Когда выйдет ваш новый продукт?\nB: В следующем месяце! Это механическая рука с дистанционным управлением, самая передовая техника.\nA: Она точная?\nB: Очень, движения с точностью до миллиметра.\nA: Наверное, были трудности?\nB: Да, мы заметили, что она всё время останавливается, и решали это три месяца. Потом наконец случился прорыв.\nA: Настоящее новаторство! Подали на патент?\nB: Подали. Говорят, она лучше зарубежных.",
+                "kk": "A: Жаңа өнімдерің қашан шығады?\nB: Келесі айда! Қашықтан басқарылатын механикалық қол, ең озық технология.\nA: Дәл ме?\nB: Өте дәл, қимылы бір миллиметрге дейін.\nA: Қиындық болған шығар?\nB: Иә, ол тоқтай беретінін байқап, үш айда әрең шештік. Ақыры серпіліс болды.\nA: Нағыз жаңашылдық! Патентке өтініш бердіңдер ме?\nB: Бердік, шетелдікінен де озық дейді.",
+                "en": "A: When does your new product come out?\nB: Next month! It’s a remote-controlled mechanical hand using cutting-edge technology.\nA: Is it precise?\nB: Very, its movements are accurate to a millimetre.\nA: You must have met difficulties?\nB: Yes, we noticed it kept stopping, and it took three months to crack that. Finally there was a breakthrough.\nA: Real innovation! Have you applied for a patent?\nB: Yes, and I hear it’s more advanced than foreign ones."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "invention-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "专利 — патент; 突破 — прорыв, прорвать; 先进 — передовой; 遥控 — дистанционное управление.",
+                "kk": "专利 — патент; 突破 — серпіліс, бұзып өту; 先进 — озат, алдыңғы қатарлы; 遥控 — қашықтан басқару.",
+                "en": "专利 — patent; 突破 — breakthrough; 先进 — advanced; 遥控 — remote control."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "专利",
+                    "kk": "专利",
+                    "en": "专利"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "突破",
+                    "kk": "突破",
+                    "en": "突破"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "先进",
+                    "kk": "先进",
+                    "en": "先进"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "遥控",
+                    "kk": "遥控",
+                    "en": "遥控"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "прорыв, прорвать",
+                    "kk": "серпіліс, бұзып өту",
+                    "en": "breakthrough"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "передовой",
+                    "kk": "озат, алдыңғы қатарлы",
+                    "en": "advanced"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "дистанционное управление",
+                    "kk": "қашықтан басқару",
+                    "en": "remote control"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "патент",
+                    "kk": "патент",
+                    "en": "patent"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "invention-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "О числах и данных говорят:",
+                "kk": "Сан мен дерек туралы:",
+                "en": "Of figures and data one says:"
+              },
+              "explanation": {
+                "ru": "精确 — о данных.",
+                "kk": "精确 — дерек туралы.",
+                "en": "精确 is for data."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "精确的数据",
+                    "kk": "精确的数据",
+                    "en": "精确的数据"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "精密的数据",
+                    "kk": "精密的数据",
+                    "en": "精密的数据"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "尖端的数据",
+                    "kk": "尖端的数据",
+                    "en": "尖端的数据"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "invention-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Новый телефон скоро выйдет».",
+                "kk": "«Жаңа телефон жақында шығады» сөйлемін құрастырыңыз.",
+                "en": "Build “The new phone is about to come out”."
+              },
+              "explanation": {
+                "ru": "就要…了 — вот-вот.",
+                "kk": "就要…了 — енді-енді.",
+                "en": "就要…了: about to."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "问世了",
+                    "kk": "问世了",
+                    "en": "问世了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "就要",
+                    "kk": "就要",
+                    "en": "就要"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "马上",
+                    "kk": "马上",
+                    "en": "马上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "新手机",
+                    "kk": "新手机",
+                    "en": "新手机"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "invention-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Технологии здесь передовые»: 这里的技术很___。",
+                "kk": "«Мұнда технология озық»: 这里的技术很___。",
+                "en": "“The technology here is advanced”: 这里的技术很___。"
+              },
+              "explanation": {
+                "ru": "先进 — передовой.",
+                "kk": "先进 — озық.",
+                "en": "先进: advanced."
+              },
+              "kind": "gap",
+              "accepted": [
+                "先进"
+              ]
+            },
+            {
+              "id": "invention-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «новаторство».",
+                "kk": "Иероглифпен жазыңыз: «жаңашылдық».",
+                "en": "Write in Chinese characters: “innovation”."
+              },
+              "explanation": {
+                "ru": "创新 (chuàngxīn) — новаторство.",
+                "kk": "创新 (chuàngxīn) — жаңашылдық.",
+                "en": "创新 (chuàngxīn) — innovation."
+              },
+              "kind": "input",
+              "accepted": [
+                "创新"
+              ]
+            },
+            {
+              "id": "invention-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他回家后发觉钱包不见了。 Что он обнаружил?",
+                "kk": "A: 他回家后发觉钱包不见了。 Ол не байқады?",
+                "en": "A: 他回家后发觉钱包不见了。 What did he notice?"
+              },
+              "explanation": {
+                "ru": "发觉 — заметить.",
+                "kk": "发觉 — байқау.",
+                "en": "发觉: to notice."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дверь открыта",
+                    "kk": "Есік ашық",
+                    "en": "The door was open"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Кошелька нет",
+                    "kk": "Әмияны жоқ",
+                    "en": "His wallet was gone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Гости пришли",
+                    "kk": "Қонақ келді",
+                    "en": "Guests had come"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-internet",
+      "draft": {
+        "title": {
+          "ru": "Техника",
+          "kk": "Техника",
+          "en": "Technology"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: решать простые вопросы с компьютером.",
+                "kk": "Мақсат: компьютердегі қарапайым мәселені шешу.",
+                "en": "Goal: sort out simple computer problems."
+              },
+              "hanzi": "请先登录，再更新系统。",
+              "pinyin": "Qǐng xiān dēnglù, zài gēngxīn xìtǒng.",
+              "translation": {
+                "ru": "Сначала войдите, потом обновите систему.",
+                "kk": "Алдымен кіріп, сосын жүйені жаңартыңыз.",
+                "en": "Please log in first, then update the system."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "登录",
+                  "pinyin": "dēnglù",
+                  "translation": {
+                    "ru": "войти (в систему)",
+                    "kk": "кіру (жүйеге)",
+                    "en": "to log in"
+                  }
+                },
+                {
+                  "hanzi": "备份",
+                  "pinyin": "bèifèn",
+                  "translation": {
+                    "ru": "резервная копия",
+                    "kk": "сақтық көшірме",
+                    "en": "backup"
+                  }
+                },
+                {
+                  "hanzi": "用户",
+                  "pinyin": "yònghù",
+                  "translation": {
+                    "ru": "пользователь",
+                    "kk": "пайдаланушы",
+                    "en": "user"
+                  }
+                },
+                {
+                  "hanzi": "更新",
+                  "pinyin": "gēngxīn",
+                  "translation": {
+                    "ru": "обновить",
+                    "kk": "жаңарту",
+                    "en": "to update"
+                  }
+                },
+                {
+                  "hanzi": "通用",
+                  "pinyin": "tōngyòng",
+                  "translation": {
+                    "ru": "универсальный, общепринятый",
+                    "kk": "әмбебап, ортақ",
+                    "en": "in common use, universal"
+                  }
+                },
+                {
+                  "hanzi": "储存",
+                  "pinyin": "chǔcún",
+                  "translation": {
+                    "ru": "хранить, сохранять",
+                    "kk": "сақтау",
+                    "en": "to store"
+                  }
+                },
+                {
+                  "hanzi": "磁带",
+                  "pinyin": "cídài",
+                  "translation": {
+                    "ru": "кассета, магнитная лента",
+                    "kk": "кассета",
+                    "en": "cassette tape"
+                  }
+                },
+                {
+                  "hanzi": "雷达",
+                  "pinyin": "léidá",
+                  "translation": {
+                    "ru": "радар",
+                    "kk": "радар",
+                    "en": "radar"
+                  }
+                },
+                {
+                  "hanzi": "模式",
+                  "pinyin": "móshì",
+                  "translation": {
+                    "ru": "режим, модель",
+                    "kk": "режим, үлгі",
+                    "en": "mode, pattern"
+                  }
+                },
+                {
+                  "hanzi": "系列",
+                  "pinyin": "xìliè",
+                  "translation": {
+                    "ru": "серия, ряд",
+                    "kk": "топтама, қатар",
+                    "en": "series"
+                  }
+                },
+                {
+                  "hanzi": "清除",
+                  "pinyin": "qīngchú",
+                  "translation": {
+                    "ru": "удалить, очистить",
+                    "kk": "тазалау, жою",
+                    "en": "to clear, to remove"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "把…备份 / 清除; 一系列",
+                "kk": "把…备份 / 清除; 一系列",
+                "en": "把…备份 / 清除; 一系列"
+              },
+              "text": {
+                "ru": "把照片备份一下 — сделать копию фото; 清除病毒 — удалить вирус. 登录 (войти в систему) и 登陆 (высадиться) звучат одинаково. 用户名 — имя пользователя. 一系列问题 — целый ряд вопросов. 静音模式 — беззвучный режим, 飞行模式 — режим полёта. 全国通用 — действует по всей стране. 更新到最新版本 — обновить до последней версии.",
+                "kk": "把照片备份一下 — суреттің көшірмесін жасау; 清除病毒 — вирусты жою. 登录 (жүйеге кіру) мен 登陆 (жағаға шығу) бірдей естіледі. 用户名 — пайдаланушы аты. 一系列问题 — бірқатар мәселе. 静音模式 — дыбыссыз режим, 飞行模式 — ұшу режимі. 全国通用 — бүкіл елде жарамды. 更新到最新版本 — соңғы нұсқаға жаңарту.",
+                "en": "把照片备份一下 is to back up photos; 清除病毒 to remove a virus. 登录 (log in) and 登陆 (land) sound the same. 用户名 is a user name. 一系列问题 is a series of problems. 静音模式 is silent mode, 飞行模式 flight mode. 全国通用 is valid nationwide. 更新到最新版本 is to update to the latest version."
+              },
+              "hanzi": "别忘了把照片备份一下。",
+              "pinyin": "Bié wàng le bǎ zhàopiàn bèifèn yíxià.",
+              "translation": {
+                "ru": "Не забудь сделать копию фотографий.",
+                "kk": "Суреттердің көшірмесін жасауды ұмытпа.",
+                "en": "Don’t forget to back up your photos."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我登录不了，用户名没错啊！\nB：你改成安全模式试试。系统多久没更新了？\nA：两年。\nB：难怪！先把文件备份好，再清除病毒，然后更新。\nA：储存在哪儿？\nB：用这个，所有电脑都通用。\nA：以前爷爷用磁带，现在一个小东西就能存一系列的音乐！\nB：对，技术变化真快。你看这辆车，还有雷达呢！",
+              "pinyin": "A: Wǒ dēnglù bu liǎo, yònghùmíng méi cuò a!\nB: Nǐ gǎi chéng ānquán móshì shìshi. Xìtǒng duō jiǔ méi gēngxīn le?\nA: Liǎng nián.\nB: Nánguài! Xiān bǎ wénjiàn bèifèn hǎo, zài qīngchú bìngdú, ránhòu gēngxīn.\nA: Chǔcún zài nǎr?\nB: Yòng zhège, suǒyǒu diànnǎo dōu tōngyòng.\nA: Yǐqián yéye yòng cídài, xiànzài yí ge xiǎo dōngxi jiù néng cún yí xìliè de yīnyuè!\nB: Duì, jìshù biànhuà zhēn kuài. Nǐ kàn zhè liàng chē, hái yǒu léidá ne!",
+              "translation": {
+                "ru": "A: Не могу войти, хотя имя пользователя верное!\nB: Попробуй безопасный режим. Сколько система не обновлялась?\nA: Два года.\nB: Вот и причина! Сначала сделай копию файлов, потом удали вирусы и обновись.\nA: Куда сохранить?\nB: Возьми вот это, подходит ко всем компьютерам.\nA: У дедушки были кассеты, а теперь в такую мелочь входит целая серия альбомов!\nB: Да, техника меняется быстро. Смотри, у этой машины даже радар есть!",
+                "kk": "A: Кіре алмай жатырмын, пайдаланушы аты дұрыс қой!\nB: Қауіпсіз режимге ауыстырып көр. Жүйені қашаннан бері жаңартпадың?\nA: Екі жыл.\nB: Себебі сол! Алдымен файлдың көшірмесін жаса, вирусты жой, сосын жаңарт.\nA: Қайда сақтаймын?\nB: Мынаны ал, барлық компьютерге жарайды.\nA: Атам кассета қолданатын, енді кішкентай зат топтама музыка сақтайды!\nB: Иә, техника тез өзгеруде. Мына көлікте радар да бар!",
+                "en": "A: I can’t log in, though the user name is right!\nB: Try safe mode. How long since the system was updated?\nA: Two years.\nB: No wonder! Back up your files first, then remove viruses and update.\nA: Where do I store them?\nB: Use this, it works with all computers.\nA: Grandpa used cassette tapes, and now one small thing holds a whole series of albums!\nB: Yes, technology changes fast. Look, this car even has radar!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "internet-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "登录 — войти (в систему); 用户 — пользователь; 更新 — обновить; 清除 — удалить, очистить.",
+                "kk": "登录 — кіру (жүйеге); 用户 — пайдаланушы; 更新 — жаңарту; 清除 — тазалау, жою.",
+                "en": "登录 — to log in; 用户 — user; 更新 — to update; 清除 — to clear, to remove."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "登录",
+                    "kk": "登录",
+                    "en": "登录"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "用户",
+                    "kk": "用户",
+                    "en": "用户"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "更新",
+                    "kk": "更新",
+                    "en": "更新"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "清除",
+                    "kk": "清除",
+                    "en": "清除"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "пользователь",
+                    "kk": "пайдаланушы",
+                    "en": "user"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "обновить",
+                    "kk": "жаңарту",
+                    "en": "to update"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "удалить, очистить",
+                    "kk": "тазалау, жою",
+                    "en": "to clear, to remove"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "войти (в систему)",
+                    "kk": "кіру (жүйеге)",
+                    "en": "to log in"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "internet-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Режим полёта в телефоне:",
+                "kk": "Телефондағы ұшу режимі:",
+                "en": "Flight mode on a phone:"
+              },
+              "explanation": {
+                "ru": "模式 — режим.",
+                "kk": "模式 — режим.",
+                "en": "模式: mode."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "飞行系列",
+                    "kk": "飞行系列",
+                    "en": "飞行系列"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "飞行用户",
+                    "kk": "飞行用户",
+                    "en": "飞行用户"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "飞行模式",
+                    "kk": "飞行模式",
+                    "en": "飞行模式"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "internet-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Компания выпустила серию товаров».",
+                "kk": "«Компания бірқатар өнім шығарды» сөйлемін құрастырыңыз.",
+                "en": "Build “The company launched a series of new products”."
+              },
+              "explanation": {
+                "ru": "一系列 + существительное.",
+                "kk": "一系列 + зат есім.",
+                "en": "一系列 + noun."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "新产品",
+                    "kk": "新产品",
+                    "en": "新产品"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一系列",
+                    "kk": "一系列",
+                    "en": "一系列"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "推出了",
+                    "kk": "推出了",
+                    "en": "推出了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "公司",
+                    "kk": "公司",
+                    "en": "公司"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "internet-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сначала войдите в систему»: 请先___。",
+                "kk": "«Алдымен жүйеге кіріңіз»: 请先___。",
+                "en": "“Please log in first”: 请先___。"
+              },
+              "explanation": {
+                "ru": "登录 — войти.",
+                "kk": "登录 — кіру.",
+                "en": "登录: to log in."
+              },
+              "kind": "gap",
+              "accepted": [
+                "登录"
+              ]
+            },
+            {
+              "id": "internet-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «резервная копия».",
+                "kk": "Иероглифпен жазыңыз: «сақтық көшірме».",
+                "en": "Write in Chinese characters: “backup”."
+              },
+              "explanation": {
+                "ru": "备份 (bèifèn) — резервная копия.",
+                "kk": "备份 (bèifèn) — сақтық көшірме.",
+                "en": "备份 (bèifèn) — backup."
+              },
+              "kind": "input",
+              "accepted": [
+                "备份"
+              ]
+            },
+            {
+              "id": "internet-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这张卡全国通用。 Где действует карта?",
+                "kk": "A: 这张卡全国通用。 Карта қайда жарамды?",
+                "en": "A: 这张卡全国通用。 Where is the card valid?"
+              },
+              "explanation": {
+                "ru": "通用 — действует везде.",
+                "kk": "通用 — барлық жерде жарамды.",
+                "en": "通用: valid everywhere."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "По всей стране",
+                    "kk": "Бүкіл елде",
+                    "en": "All over the country"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Только в Пекине",
+                    "kk": "Тек Бейжіңде",
+                    "en": "Only in Beijing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Только в метро",
+                    "kk": "Тек метрода",
+                    "en": "Only in the metro"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-business",
+      "draft": {
+        "title": {
+          "ru": "Бизнес",
+          "kk": "Бизнес",
+          "en": "Business"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать историю компании.",
+                "kk": "Мақсат: компания тарихын айту.",
+                "en": "Goal: tell the story of a company."
+              },
+              "hanzi": "他大学毕业后开始创业。",
+              "pinyin": "Tā dàxué bìyè hòu kāishǐ chuàngyè.",
+              "translation": {
+                "ru": "После университета он начал своё дело.",
+                "kk": "Университеттен соң ол өз ісін бастады.",
+                "en": "After university he started his own business."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "董事长",
+                  "pinyin": "dǒngshìzhǎng",
+                  "translation": {
+                    "ru": "председатель совета директоров",
+                    "kk": "директорлар кеңесінің төрағасы",
+                    "en": "chairman of the board"
+                  }
+                },
+                {
+                  "hanzi": "股东",
+                  "pinyin": "gǔdōng",
+                  "translation": {
+                    "ru": "акционер",
+                    "kk": "акционер",
+                    "en": "shareholder"
+                  }
+                },
+                {
+                  "hanzi": "股份",
+                  "pinyin": "gǔfèn",
+                  "translation": {
+                    "ru": "акция, доля",
+                    "kk": "акция, үлес",
+                    "en": "share, stock"
+                  }
+                },
+                {
+                  "hanzi": "分红",
+                  "pinyin": "fēnhóng",
+                  "translation": {
+                    "ru": "дивиденды, делить прибыль",
+                    "kk": "пайданы бөлу",
+                    "en": "dividend, to share profits"
+                  }
+                },
+                {
+                  "hanzi": "创业",
+                  "pinyin": "chuàngyè",
+                  "translation": {
+                    "ru": "начать своё дело",
+                    "kk": "өз ісін ашу",
+                    "en": "to start a business"
+                  }
+                },
+                {
+                  "hanzi": "创立",
+                  "pinyin": "chuànglì",
+                  "translation": {
+                    "ru": "основать",
+                    "kk": "негізін қалау",
+                    "en": "to found"
+                  }
+                },
+                {
+                  "hanzi": "合伙",
+                  "pinyin": "héhuǒ",
+                  "translation": {
+                    "ru": "вести дело вместе",
+                    "kk": "бірлесіп іс жүргізу",
+                    "en": "to form a partnership"
+                  }
+                },
+                {
+                  "hanzi": "倒闭",
+                  "pinyin": "dǎobì",
+                  "translation": {
+                    "ru": "разориться, закрыться",
+                    "kk": "банкрот болу",
+                    "en": "to go bankrupt"
+                  }
+                },
+                {
+                  "hanzi": "兴隆",
+                  "pinyin": "xīnglóng",
+                  "translation": {
+                    "ru": "процветающий (о торговле)",
+                    "kk": "гүлденген (сауда)",
+                    "en": "thriving"
+                  }
+                },
+                {
+                  "hanzi": "盈利",
+                  "pinyin": "yínglì",
+                  "translation": {
+                    "ru": "прибыль",
+                    "kk": "пайда",
+                    "en": "profit"
+                  }
+                },
+                {
+                  "hanzi": "效益",
+                  "pinyin": "xiàoyì",
+                  "translation": {
+                    "ru": "эффективность, отдача",
+                    "kk": "тиімділік",
+                    "en": "economic benefit"
+                  }
+                },
+                {
+                  "hanzi": "收益",
+                  "pinyin": "shōuyì",
+                  "translation": {
+                    "ru": "доход",
+                    "kk": "табыс",
+                    "en": "income, earnings"
+                  }
+                },
+                {
+                  "hanzi": "亏损",
+                  "pinyin": "kuīsǔn",
+                  "translation": {
+                    "ru": "убыток",
+                    "kk": "шығын",
+                    "en": "loss, deficit"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "跟…合伙; 由…创立",
+                "kk": "跟…合伙; 由…创立",
+                "en": "跟…合伙; 由…创立"
+              },
+              "text": {
+                "ru": "跟朋友合伙开店 — открыть магазин вместе с другом. 公司由他创立 — основана им. 创业 — без дополнения, 创立 + 公司. 盈利 ↔ 亏损. 占百分之十的股份 — иметь десять процентов акций. 年底分红 — дивиденды в конце года. 祝您生意兴隆！ — пожелание торговцу. 经济效益 — экономическая отдача, 社会效益 — польза обществу.",
+                "kk": "跟朋友合伙开店 — досымен бірге дүкен ашу. 公司由他创立 — негізін ол қалады. 创业 толықтауышсыз, 创立 + 公司. 盈利 ↔ 亏损. 占百分之十的股份 — он пайыз акциясы бар. 年底分红 — жыл соңында пайда бөлу. 祝您生意兴隆！ — саудагерге тілек. 经济效益 — экономикалық тиімділік, 社会效益 — қоғамға пайда.",
+                "en": "跟朋友合伙开店 is to open a shop with a friend. 公司由他创立 is founded by him. 创业 takes no object, 创立 + 公司. 盈利 ↔ 亏损. 占百分之十的股份 is to hold ten per cent. 年底分红 are year-end dividends. 祝您生意兴隆！ is a wish to a trader. 经济效益 is economic return, 社会效益 benefit to society."
+              },
+              "hanzi": "祝您生意兴隆！",
+              "pinyin": "Zhù nín shēngyi xīnglóng!",
+              "translation": {
+                "ru": "Желаю процветания вашему делу!",
+                "kk": "Саудаңыз гүлденсін!",
+                "en": "I wish your business prosperity!"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：王董事长，您是怎么开始创业的？\nB：二十年前，我跟两个朋友合伙，创立了这家公司。\nA：一开始就盈利吗？\nB：没有！前三年一直亏损，差点儿倒闭。\nA：后来呢？\nB：我们换了产品，效益越来越好，现在生意兴隆。\nA：股东们高兴吧？\nB：当然！股份的价格涨了，去年还有分红，收益不错。\nA：谢谢您，祝公司越来越好！",
+              "pinyin": "A: Wáng dǒngshìzhǎng, nín shì zěnme kāishǐ chuàngyè de?\nB: Èrshí nián qián, wǒ gēn liǎng ge péngyou héhuǒ, chuànglì le zhè jiā gōngsī.\nA: Yì kāishǐ jiù yínglì ma?\nB: Méiyǒu! Qián sān nián yìzhí kuīsǔn, chàdiǎnr dǎobì.\nA: Hòulái ne?\nB: Wǒmen huàn le chǎnpǐn, xiàoyì yuè lái yuè hǎo, xiànzài shēngyi xīnglóng.\nA: Gǔdōngmen gāoxìng ba?\nB: Dāngrán! Gǔfèn de jiàgé zhǎng le, qùnián hái yǒu fēnhóng, shōuyì búcuò.\nA: Xièxie nín, zhù gōngsī yuè lái yuè hǎo!",
+              "translation": {
+                "ru": "A: Господин председатель Ван, как вы начинали своё дело?\nB: Двадцать лет назад мы с двумя друзьями вместе основали эту компанию.\nA: Прибыль была сразу?\nB: Нет! Первые три года одни убытки, чуть не разорились.\nA: А потом?\nB: Сменили продукт, отдача росла, и теперь дела процветают.\nA: Акционеры довольны?\nB: Конечно! Акции подорожали, в прошлом году были дивиденды, доход неплохой.\nA: Спасибо, успехов компании!",
+                "kk": "A: Ван төраға, ісіңізді қалай бастадыңыз?\nB: Жиырма жыл бұрын екі досыммен бірлесіп, осы компанияның негізін қаладық.\nA: Бірден пайда болды ма?\nB: Жоқ! Алғашқы үш жыл шығын, банкрот бола жаздадық.\nA: Кейін ше?\nB: Өнімді ауыстырдық, тиімділік өсті, қазір саудамыз гүлденді.\nA: Акционерлер риза шығар?\nB: Әрине! Акция қымбаттады, былтыр пайда бөлдік, табыс жақсы.\nA: Рақмет, компанияңыз өркендесін!",
+                "en": "A: Chairman Wang, how did you start your business?\nB: Twenty years ago I went into partnership with two friends and we founded this company.\nA: Did it make a profit at once?\nB: No! We ran at a loss for three years and nearly went bankrupt.\nA: And then?\nB: We changed products, returns improved, and now business is thriving.\nA: The shareholders must be happy?\nB: Of course! Share prices rose, there were dividends last year, and earnings are good.\nA: Thank you, and all the best to the company!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "business-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "股东 — акционер; 倒闭 — разориться, закрыться; 盈利 — прибыль; 亏损 — убыток.",
+                "kk": "股东 — акционер; 倒闭 — банкрот болу; 盈利 — пайда; 亏损 — шығын.",
+                "en": "股东 — shareholder; 倒闭 — to go bankrupt; 盈利 — profit; 亏损 — loss, deficit."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "股东",
+                    "kk": "股东",
+                    "en": "股东"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "倒闭",
+                    "kk": "倒闭",
+                    "en": "倒闭"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "盈利",
+                    "kk": "盈利",
+                    "en": "盈利"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "亏损",
+                    "kk": "亏损",
+                    "en": "亏损"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "разориться, закрыться",
+                    "kk": "банкрот болу",
+                    "en": "to go bankrupt"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прибыль",
+                    "kk": "пайда",
+                    "en": "profit"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "убыток",
+                    "kk": "шығын",
+                    "en": "loss, deficit"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "акционер",
+                    "kk": "акционер",
+                    "en": "shareholder"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "business-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что пожелать хозяину магазина?",
+                "kk": "Дүкен иесіне не тілейді?",
+                "en": "What do you wish a shop owner?"
+              },
+              "explanation": {
+                "ru": "生意兴隆 — процветания.",
+                "kk": "生意兴隆 — сауда гүлденсін.",
+                "en": "生意兴隆: thriving business."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "生意倒闭",
+                    "kk": "生意倒闭",
+                    "en": "生意倒闭"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "生意兴隆",
+                    "kk": "生意兴隆",
+                    "en": "生意兴隆"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "生意亏损",
+                    "kk": "生意亏损",
+                    "en": "生意亏损"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "business-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они вместе открыли ресторан».",
+                "kk": "«Олар бірлесіп мейрамхана ашты» сөйлемін құрастырыңыз.",
+                "en": "Build “The two of them opened a restaurant in partnership”."
+              },
+              "explanation": {
+                "ru": "合伙 — перед глаголом.",
+                "kk": "合伙 — етістік алдында.",
+                "en": "合伙 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一家饭馆",
+                    "kk": "一家饭馆",
+                    "en": "一家饭馆"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "开了",
+                    "kk": "开了",
+                    "en": "开了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "合伙",
+                    "kk": "合伙",
+                    "en": "合伙"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们俩",
+                    "kk": "他们俩",
+                    "en": "他们俩"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "business-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Из-за убытков фабрика закрылась»: 因为亏损，工厂___了。",
+                "kk": "«Шығыннан зауыт жабылды»: 因为亏损，工厂___了。",
+                "en": "“The factory went bankrupt because of losses”: 因为亏损，工厂___了。"
+              },
+              "explanation": {
+                "ru": "倒闭 — разориться.",
+                "kk": "倒闭 — банкрот болу.",
+                "en": "倒闭: to go bust."
+              },
+              "kind": "gap",
+              "accepted": [
+                "倒闭",
+                "破产"
+              ]
+            },
+            {
+              "id": "business-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «начать своё дело».",
+                "kk": "Иероглифпен жазыңыз: «өз ісін ашу».",
+                "en": "Write in Chinese characters: “to start a business”."
+              },
+              "explanation": {
+                "ru": "创业 (chuàngyè) — начать своё дело.",
+                "kk": "创业 (chuàngyè) — өз ісін ашу.",
+                "en": "创业 (chuàngyè) — to start a business."
+              },
+              "kind": "input",
+              "accepted": [
+                "创业"
+              ]
+            },
+            {
+              "id": "business-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我也有公司的股份，年底能分红。 Кто это говорит?",
+                "kk": "A: 我也有公司的股份，年底能分红。 Мұны кім айтады?",
+                "en": "A: 我也有公司的股份，年底能分红。 Who is speaking?"
+              },
+              "explanation": {
+                "ru": "股份 — акции.",
+                "kk": "股份 — акция.",
+                "en": "股份: shares."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Покупатель",
+                    "kk": "Сатып алушы",
+                    "en": "A customer"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Журналист",
+                    "kk": "Журналист",
+                    "en": "A reporter"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Акционер",
+                    "kk": "Акционер",
+                    "en": "A shareholder"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-finance",
+      "draft": {
+        "title": {
+          "ru": "Финансы",
+          "kk": "Қаржы",
+          "en": "Finance"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о деньгах, банках и ценах.",
+                "kk": "Мақсат: ақша, банк пен баға туралы айту.",
+                "en": "Goal: talk about money, banks and prices."
+              },
+              "hanzi": "通货膨胀让钱越来越不值钱。",
+              "pinyin": "Tōnghuò péngzhàng ràng qián yuè lái yuè bù zhíqián.",
+              "translation": {
+                "ru": "Из-за инфляции деньги обесцениваются.",
+                "kk": "Инфляциядан ақша құнсызданады.",
+                "en": "Inflation makes money worth less and less."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "金融",
+                  "pinyin": "jīnróng",
+                  "translation": {
+                    "ru": "финансы",
+                    "kk": "қаржы саласы",
+                    "en": "finance"
+                  }
+                },
+                {
+                  "hanzi": "债券",
+                  "pinyin": "zhàiquàn",
+                  "translation": {
+                    "ru": "облигация",
+                    "kk": "облигация",
+                    "en": "bond"
+                  }
+                },
+                {
+                  "hanzi": "资本",
+                  "pinyin": "zīběn",
+                  "translation": {
+                    "ru": "капитал",
+                    "kk": "капитал",
+                    "en": "capital"
+                  }
+                },
+                {
+                  "hanzi": "资产",
+                  "pinyin": "zīchǎn",
+                  "translation": {
+                    "ru": "имущество, активы",
+                    "kk": "мүлік, актив",
+                    "en": "assets"
+                  }
+                },
+                {
+                  "hanzi": "货币",
+                  "pinyin": "huòbì",
+                  "translation": {
+                    "ru": "валюта, деньги",
+                    "kk": "валюта",
+                    "en": "currency"
+                  }
+                },
+                {
+                  "hanzi": "通货膨胀",
+                  "pinyin": "tōnghuò péngzhàng",
+                  "translation": {
+                    "ru": "инфляция",
+                    "kk": "инфляция",
+                    "en": "inflation"
+                  }
+                },
+                {
+                  "hanzi": "储蓄",
+                  "pinyin": "chǔxù",
+                  "translation": {
+                    "ru": "сбережения, копить",
+                    "kk": "жинақ",
+                    "en": "savings, to save"
+                  }
+                },
+                {
+                  "hanzi": "兑现",
+                  "pinyin": "duìxiàn",
+                  "translation": {
+                    "ru": "обналичить; сдержать обещание",
+                    "kk": "қолма-қол ақшаға айналдыру; уәдені орындау",
+                    "en": "to cash; to honour (a promise)"
+                  }
+                },
+                {
+                  "hanzi": "结算",
+                  "pinyin": "jiésuàn",
+                  "translation": {
+                    "ru": "рассчитаться",
+                    "kk": "есеп айырысу",
+                    "en": "to settle accounts"
+                  }
+                },
+                {
+                  "hanzi": "本钱",
+                  "pinyin": "běnqián",
+                  "translation": {
+                    "ru": "начальные деньги",
+                    "kk": "бастапқы қаржы",
+                    "en": "capital (colloquial)"
+                  }
+                },
+                {
+                  "hanzi": "钞票",
+                  "pinyin": "chāopiào",
+                  "translation": {
+                    "ru": "банкноты",
+                    "kk": "қағаз ақша",
+                    "en": "banknote"
+                  }
+                },
+                {
+                  "hanzi": "赤字",
+                  "pinyin": "chìzì",
+                  "translation": {
+                    "ru": "дефицит (бюджета)",
+                    "kk": "тапшылық (бюджет)",
+                    "en": "deficit"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "兑现支票; 用…结算",
+                "kk": "兑现支票; 用…结算",
+                "en": "兑现支票; 用…结算"
+              },
+              "text": {
+                "ru": "兑现支票 — обналичить чек, 兑现自己说的话 — сдержать слово. 用美元结算 — рассчитываться в долларах. 本钱 — разговорное «деньги на старт», ещё и переносно: 身体是革命的本钱 — здоровье главный капитал. 固定资产 — основные средства. 出现赤字 — возник дефицит. 买债券 — купить облигации: меньше риска, чем акции. 储蓄 — книжно, 存钱 — в речи.",
+                "kk": "兑现支票 — чекті ақшаға айналдыру, 兑现自己说的话 — сөзінде тұру. 用美元结算 — доллармен есеп айырысу. 本钱 — ауызекі «бастауға ақша», ауыспалы: 身体是革命的本钱 — денсаулық — басты капитал. 固定资产 — негізгі құрал. 出现赤字 — тапшылық пайда болды. 买债券 — облигация алу: акциядан қауіпсіз. 储蓄 — кітаби, 存钱 — ауызекі.",
+                "en": "兑现支票 is to cash a cheque, 兑现自己说的话 to keep one’s word. 用美元结算 is to settle in dollars. 本钱 is colloquial for start-up money, also figuratively: 身体是革命的本钱, health is your main capital. 固定资产 are fixed assets. 出现赤字 is a deficit arose. 买债券 is to buy bonds, less risky than shares. 储蓄 is formal, 存钱 colloquial."
+              },
+              "hanzi": "他终于兑现了自己说的话。",
+              "pinyin": "Tā zhōngyú duìxiàn le zìjǐ shuō de huà.",
+              "translation": {
+                "ru": "Он наконец сдержал своё слово.",
+                "kk": "Ол ақыры сөзінде тұрды.",
+                "en": "He finally made good on his word."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我有点儿钱，是储蓄好还是投资好？\nB：现在通货膨胀，放着钞票会越来越不值钱。\nA：买债券怎么样？\nB：比较安全。你学金融的吧？\nA：不是。我想开店，可是本钱不够。\nB：先算算自己的资产，房子、车都算资本。\nA：跟国外做生意用什么货币结算？\nB：多半是美元。记得每个月算账，别出现赤字。\nA：你说过要帮我，别忘了兑现！\nB：放心！",
+              "pinyin": "A: Wǒ yǒu diǎnr qián, shì chǔxù hǎo háishi tóuzī hǎo?\nB: Xiànzài tōnghuò péngzhàng, fàngzhe chāopiào huì yuè lái yuè bù zhíqián.\nA: Mǎi zhàiquàn zěnmeyàng?\nB: Bǐjiào ānquán. Nǐ xué jīnróng de ba?\nA: Bú shì. Wǒ xiǎng kāidiàn, kěshì běnqián bú gòu.\nB: Xiān suànsuan zìjǐ de zīchǎn, fángzi, chē dōu suàn zīběn.\nA: Gēn guówài zuò shēngyi yòng shénme huòbì jiésuàn?\nB: Duōbàn shì Měiyuán. Jìde měi ge yuè suànzhàng, bié chūxiàn chìzì.\nA: Nǐ shuō guo yào bāng wǒ, bié wàng le duìxiàn!\nB: Fàngxīn!",
+              "translation": {
+                "ru": "A: У меня есть немного денег. Копить или вкладывать?\nB: Сейчас инфляция, банкноты просто обесценятся.\nA: А облигации?\nB: Довольно надёжно. Ты учился на финансиста?\nA: Нет. Хочу открыть магазин, но стартовых денег мало.\nB: Сначала посчитай имущество: дом и машина тоже капитал.\nA: А в какой валюте рассчитываются с заграницей?\nB: Чаще в долларах. И каждый месяц веди счета, чтобы не было дефицита.\nA: Ты обещал помочь, не забудь сдержать слово!\nB: Не волнуйся!",
+                "kk": "A: Аздап ақшам бар, жинаған дұрыс па, салған ба?\nB: Қазір инфляция, қағаз ақша құнсызданады.\nA: Облигация алсам ше?\nB: Қауіпсіздеу. Қаржы оқыдың ба?\nA: Жоқ. Дүкен ашқым келеді, бірақ бастапқы қаржы аз.\nB: Алдымен мүлкіңді есепте: үй мен көлік те капитал.\nA: Шетелмен қандай валютамен есеп айырысады?\nB: Көбіне доллармен. Ай сайын есеп жүргіз, тапшылық болмасын.\nA: Көмектесемін дедің, сөзіңде тұр!\nB: Алаңдама!",
+                "en": "A: I have a little money. Is saving or investing better?\nB: With inflation, notes just lose their value.\nA: What about bonds?\nB: Fairly safe. Did you study finance?\nA: No. I want to open a shop, but I don’t have enough to start.\nB: First reckon your assets: a house and car count as capital.\nA: What currency is used to settle with foreign firms?\nB: Mostly dollars. Do your accounts monthly so there’s no deficit.\nA: You said you’d help me, don’t forget to make good on it!\nB: Don’t worry!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "finance-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "债券 — облигация; 货币 — валюта, деньги; 储蓄 — сбережения, копить; 赤字 — дефицит (бюджета).",
+                "kk": "债券 — облигация; 货币 — валюта; 储蓄 — жинақ; 赤字 — тапшылық (бюджет).",
+                "en": "债券 — bond; 货币 — currency; 储蓄 — savings, to save; 赤字 — deficit."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "债券",
+                    "kk": "债券",
+                    "en": "债券"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "货币",
+                    "kk": "货币",
+                    "en": "货币"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "储蓄",
+                    "kk": "储蓄",
+                    "en": "储蓄"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "赤字",
+                    "kk": "赤字",
+                    "en": "赤字"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "валюта, деньги",
+                    "kk": "валюта",
+                    "en": "currency"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сбережения, копить",
+                    "kk": "жинақ",
+                    "en": "savings, to save"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "дефицит (бюджета)",
+                    "kk": "тапшылық (бюджет)",
+                    "en": "deficit"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "облигация",
+                    "kk": "облигация",
+                    "en": "bond"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "finance-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сдержать своё слово»:",
+                "kk": "«Сөзінде тұру»:",
+                "en": "“To make good on one’s word”:"
+              },
+              "explanation": {
+                "ru": "兑现 — и о деньгах, и о слове.",
+                "kk": "兑现 — ақша мен сөзге де.",
+                "en": "兑现: cash or honour."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "兑现自己说的话",
+                    "kk": "兑现自己说的话",
+                    "en": "兑现自己说的话"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "结算自己说的话",
+                    "kk": "结算自己说的话",
+                    "en": "结算自己说的话"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "储蓄自己说的话",
+                    "kk": "储蓄自己说的话",
+                    "en": "储蓄自己说的话"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "finance-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы рассчитываемся в долларах».",
+                "kk": "«Біз доллармен есеп айырысамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We generally settle in dollars”."
+              },
+              "explanation": {
+                "ru": "用 + валюта + 结算.",
+                "kk": "用 + валюта + 结算.",
+                "en": "用 + currency + 结算."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "结算",
+                    "kk": "结算",
+                    "en": "结算"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "用美元",
+                    "kk": "用美元",
+                    "en": "用美元"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "一般",
+                    "kk": "一般",
+                    "en": "一般"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "finance-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Для магазина не хватает начальных денег»: 开店的___不够。",
+                "kk": "«Дүкен ашуға бастапқы ақша жетпейді»: 开店的___不够。",
+                "en": "“There isn’t enough money to start the shop”: 开店的___不够。"
+              },
+              "explanation": {
+                "ru": "本钱 — деньги на старт.",
+                "kk": "本钱 — бастапқы қаржы.",
+                "en": "本钱: start-up money."
+              },
+              "kind": "gap",
+              "accepted": [
+                "本钱",
+                "资金"
+              ]
+            },
+            {
+              "id": "finance-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «имущество, активы».",
+                "kk": "Иероглифпен жазыңыз: «мүлік, актив».",
+                "en": "Write in Chinese characters: “assets”."
+              },
+              "explanation": {
+                "ru": "资产 (zīchǎn) — имущество, активы.",
+                "kk": "资产 (zīchǎn) — мүлік, актив.",
+                "en": "资产 (zīchǎn) — assets."
+              },
+              "kind": "input",
+              "accepted": [
+                "资产"
+              ]
+            },
+            {
+              "id": "finance-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 去年十块钱能买两斤，现在只能买一斤。 О чём это говорит?",
+                "kk": "A: 去年十块钱能买两斤，现在只能买一斤。 Бұл нені білдіреді?",
+                "en": "A: 去年十块钱能买两斤，现在只能买一斤。 What does this show?"
+              },
+              "explanation": {
+                "ru": "Цены выросли: инфляция.",
+                "kk": "Баға өсті: инфляция.",
+                "en": "Prices rose: inflation."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "赤字",
+                    "kk": "赤字",
+                    "en": "赤字"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "通货膨胀",
+                    "kk": "通货膨胀",
+                    "en": "通货膨胀"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "储蓄",
+                    "kk": "储蓄",
+                    "en": "储蓄"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module18-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 18",
+          "kk": "Қорытынды тест: HSK 6, 18-модуль",
+          "en": "Final quiz: HSK 6, module 18"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 86–90 раздела HSK 6: наука, изобретения, техника, бизнес и финансы. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 86–90 сабақтары бойынша 10 тапсырма бар: ғылым, өнертабыс, техника, бизнес және қаржы. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 86–90 of the HSK 6 section: science, inventions, technology, business and finance. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "science-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Засушенная бабочка в музее — это:",
+                "kk": "Музейдегі кептірілген көбелек — бұл:",
+                "en": "A dried butterfly in a museum is a:"
+              },
+              "explanation": {
+                "ru": "标本 — биологический образец.",
+                "kk": "标本 — биологиялық үлгі.",
+                "en": "标本: specimen."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "样品",
+                    "kk": "样品",
+                    "en": "样品"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "标本",
+                    "kk": "标本",
+                    "en": "标本"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "仪器",
+                    "kk": "仪器",
+                    "en": "仪器"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "science-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Рост определяется генами».",
+                "kk": "«Бойды ген анықтайды» сөйлемін құрастырыңыз.",
+                "en": "Build “Height is mainly determined by genes”."
+              },
+              "explanation": {
+                "ru": "由 + что + 决定.",
+                "kk": "由 + не + 决定.",
+                "en": "由 + what + 决定."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "决定",
+                    "kk": "决定",
+                    "en": "决定"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "基因",
+                    "kk": "基因",
+                    "en": "基因"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "主要由",
+                    "kk": "主要由",
+                    "en": "主要由"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "身高",
+                    "kk": "身高",
+                    "en": "身高"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "invention-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Технологии здесь передовые»: 这里的技术很___。",
+                "kk": "«Мұнда технология озық»: 这里的技术很___。",
+                "en": "“The technology here is advanced”: 这里的技术很___。"
+              },
+              "explanation": {
+                "ru": "先进 — передовой.",
+                "kk": "先进 — озық.",
+                "en": "先进: advanced."
+              },
+              "kind": "gap",
+              "accepted": [
+                "先进"
+              ]
+            },
+            {
+              "id": "invention-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他回家后发觉钱包不见了。 Что он обнаружил?",
+                "kk": "A: 他回家后发觉钱包不见了。 Ол не байқады?",
+                "en": "A: 他回家后发觉钱包不见了。 What did he notice?"
+              },
+              "explanation": {
+                "ru": "发觉 — заметить.",
+                "kk": "发觉 — байқау.",
+                "en": "发觉: to notice."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дверь открыта",
+                    "kk": "Есік ашық",
+                    "en": "The door was open"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Кошелька нет",
+                    "kk": "Әмияны жоқ",
+                    "en": "His wallet was gone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Гости пришли",
+                    "kk": "Қонақ келді",
+                    "en": "Guests had come"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "internet-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "登录 — войти (в систему); 用户 — пользователь; 更新 — обновить; 清除 — удалить, очистить.",
+                "kk": "登录 — кіру (жүйеге); 用户 — пайдаланушы; 更新 — жаңарту; 清除 — тазалау, жою.",
+                "en": "登录 — to log in; 用户 — user; 更新 — to update; 清除 — to clear, to remove."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "登录",
+                    "kk": "登录",
+                    "en": "登录"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "用户",
+                    "kk": "用户",
+                    "en": "用户"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "更新",
+                    "kk": "更新",
+                    "en": "更新"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "清除",
+                    "kk": "清除",
+                    "en": "清除"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "пользователь",
+                    "kk": "пайдаланушы",
+                    "en": "user"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "обновить",
+                    "kk": "жаңарту",
+                    "en": "to update"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "удалить, очистить",
+                    "kk": "тазалау, жою",
+                    "en": "to clear, to remove"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "войти (в систему)",
+                    "kk": "кіру (жүйеге)",
+                    "en": "to log in"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "internet-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Режим полёта в телефоне:",
+                "kk": "Телефондағы ұшу режимі:",
+                "en": "Flight mode on a phone:"
+              },
+              "explanation": {
+                "ru": "模式 — режим.",
+                "kk": "模式 — режим.",
+                "en": "模式: mode."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "飞行系列",
+                    "kk": "飞行系列",
+                    "en": "飞行系列"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "飞行用户",
+                    "kk": "飞行用户",
+                    "en": "飞行用户"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "飞行模式",
+                    "kk": "飞行模式",
+                    "en": "飞行模式"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "business-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они вместе открыли ресторан».",
+                "kk": "«Олар бірлесіп мейрамхана ашты» сөйлемін құрастырыңыз.",
+                "en": "Build “The two of them opened a restaurant in partnership”."
+              },
+              "explanation": {
+                "ru": "合伙 — перед глаголом.",
+                "kk": "合伙 — етістік алдында.",
+                "en": "合伙 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一家饭馆",
+                    "kk": "一家饭馆",
+                    "en": "一家饭馆"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "开了",
+                    "kk": "开了",
+                    "en": "开了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "合伙",
+                    "kk": "合伙",
+                    "en": "合伙"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们俩",
+                    "kk": "他们俩",
+                    "en": "他们俩"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "business-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Из-за убытков фабрика закрылась»: 因为亏损，工厂___了。",
+                "kk": "«Шығыннан зауыт жабылды»: 因为亏损，工厂___了。",
+                "en": "“The factory went bankrupt because of losses”: 因为亏损，工厂___了。"
+              },
+              "explanation": {
+                "ru": "倒闭 — разориться.",
+                "kk": "倒闭 — банкрот болу.",
+                "en": "倒闭: to go bust."
+              },
+              "kind": "gap",
+              "accepted": [
+                "倒闭",
+                "破产"
+              ]
+            },
+            {
+              "id": "finance-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 去年十块钱能买两斤，现在只能买一斤。 О чём это говорит?",
+                "kk": "A: 去年十块钱能买两斤，现在只能买一斤。 Бұл нені білдіреді?",
+                "en": "A: 去年十块钱能买两斤，现在只能买一斤。 What does this show?"
+              },
+              "explanation": {
+                "ru": "Цены выросли: инфляция.",
+                "kk": "Баға өсті: инфляция.",
+                "en": "Prices rose: inflation."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "赤字",
+                    "kk": "赤字",
+                    "en": "赤字"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "通货膨胀",
+                    "kk": "通货膨胀",
+                    "en": "通货膨胀"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "储蓄",
+                    "kk": "储蓄",
+                    "en": "储蓄"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "finance-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «имущество, активы».",
+                "kk": "Иероглифпен жазыңыз: «мүлік, актив».",
+                "en": "Write in Chinese characters: “assets”."
+              },
+              "explanation": {
+                "ru": "资产 (zīchǎn) — имущество, активы.",
+                "kk": "资产 (zīchǎn) — мүлік, актив.",
+                "en": "资产 (zīchǎn) — assets."
+              },
+              "kind": "input",
+              "accepted": [
+                "资产"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
