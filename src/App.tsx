@@ -1,5 +1,6 @@
 import Dictionary from './pages/Dictionary';
 import Rules from './pages/Rules';
+import Kana from './pages/Kana';
 import MediaLibrary from './pages/MediaLibrary';
 import { useLanguage } from './i18n/LanguageProvider';
 import { CourseProvider } from './app/course';
@@ -99,6 +100,7 @@ export default function App() {
         {currentScreen === 'card' && <SharedCard token={lessonSlug} signedIn onNavigate={setCurrentScreen} />}
         {currentScreen === 'reviews' && <Reviews />}
         {currentScreen === 'rules' && <Rules />}
+        {currentScreen === 'kana' && <Kana />}
         {currentScreen === 'dictionary' && <Dictionary key={account.id} />}
         {currentScreen === 'not-found' && <NotFound />} 
       </main>
