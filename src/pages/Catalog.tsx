@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } 
 import { useLanguage } from "../i18n/LanguageProvider"
 import { levelLabel, useCourse, type CourseLanguage } from "../app/course"
 import useCatalog from "../app/useCatalog"
+import LanguageIntroLink from "../components/LanguageIntroLink"
 import type { Screen } from "../app/routes"
 import type { CatalogData } from "../api/learning"
 
@@ -154,6 +155,7 @@ export default function Catalog({
           {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана и JLPT N5. Материалы проходят методическую проверку.")}
         </p>
       </div>
+      <LanguageIntroLink />
 
       {error ? (
         <div role="alert" className="space-y-2">

@@ -1,4 +1,16 @@
 export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
+  // Introduction to the language of the course.
+  "Введение в китайский язык": { en: "Introduction to Chinese", kk: "Қытай тіліне кіріспе" },
+  "Введение в японский язык": { en: "Introduction to Japanese", kk: "Жапон тіліне кіріспе" },
+  "Зачем его учить, четыре тона и краткая история.": { en: "Why learn it, the four tones and a short history.", kk: "Оны не үшін үйрену керек, төрт тон және қысқаша тарихы." },
+  "Зачем его учить, три вида письма и краткая история.": { en: "Why learn it, the three scripts and a short history.", kk: "Оны не үшін үйрену керек, жазудың үш түрі және қысқаша тарихы." },
+  "Зачем его учить": { en: "Why learn it", kk: "Оны не үшін үйрену керек" },
+  "Что важно знать сразу": { en: "What to know from the start", kk: "Бірден білу керек нәрселер" },
+  "Краткая история": { en: "A short history", kk: "Қысқаша тарихы" },
+  "Послушать": { en: "Listen", kk: "Тыңдау" },
+  "Перейти к урокам": { en: "Go to the lessons", kk: "Сабақтарға өту" },
+  "Откроется в новой вкладке": { en: "Opens in a new tab", kk: "Жаңа қойындыда ашылады" },
+  "На этом устройстве нет голоса для этого языка, поэтому кнопки «Послушать» скрыты.": { en: "This device has no voice for this language, so the Listen buttons are hidden.", kk: "Бұл құрылғыда осы тілге арналған дауыс жоқ, сондықтан «Тыңдау» түймелері жасырылған." },
   // Second course language (Japanese).
   "Выберите знак и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.": { en: "Choose a character and write it with a mouse, finger or stylus. Hide the model to write from memory.", kk: "Таңбаны таңдап, тінтуірмен, саусақпен немесе стилуспен жазыңыз. Жатқа жазу үшін үлгіні жасырыңыз." },
   "Знак для практики": { en: "Character to practise", kk: "Жаттығуға арналған таңба" },

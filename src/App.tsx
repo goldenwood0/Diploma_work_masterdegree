@@ -10,6 +10,7 @@ import AppHeader from './components/AppHeader';
 import MobileNavButton from './components/MobileNavButton';
 import Dashboard from './pages/Dashboard';
 import Catalog from './pages/Catalog';
+import LanguageIntro from './pages/LanguageIntro';
 import Lesson from './pages/Lesson';
 import AiTutorPanel from './components/AiTutorPanel';
 import Profile from './pages/Profile';
@@ -81,6 +82,7 @@ export default function App() {
         {currentScreen === 'content' && <ContentAdmin role={account.role} />}
         {currentScreen === 'dashboard' && <Dashboard name={account.name} dailyGoalMinutes={account.settings?.dailyGoalMinutes} onNavigate={setCurrentScreen} />}
         {currentScreen === 'catalog' && <Catalog onNavigate={setCurrentScreen} />}
+        {currentScreen === 'intro' && <LanguageIntro onNavigate={setCurrentScreen} />}
         {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'profile' && <Profile account={account} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'reviews' && <Reviews />}
@@ -96,7 +98,7 @@ export default function App() {
       {/* Mobile Bottom Nav */}
       <nav ref={mobileNav} aria-label={t("Основная навигация")} className="mobile-nav tablet:hidden fixed bottom-0 inset-x-0 bg-card border-t border-border grid grid-cols-5 gap-1 z-40">
         <MobileNavButton label={t("Главная")} icon={<Home size={24} />} active={currentScreen === 'dashboard'} onClick={() => setCurrentScreen('dashboard')} />
-        <MobileNavButton label={t("Курсы")} icon={<LayoutPanelTop size={24} />} active={currentScreen === 'catalog' || currentScreen === 'lesson'} onClick={() => setCurrentScreen('catalog')} />
+        <MobileNavButton label={t("Курсы")} icon={<LayoutPanelTop size={24} />} active={['catalog', 'lesson', 'intro'].includes(currentScreen)} onClick={() => setCurrentScreen('catalog')} />
         <MobileNavButton label={t("Повтор")} icon={<RefreshCw size={24} />} active={currentScreen === 'reviews'} onClick={() => setCurrentScreen('reviews')} />
         <MobileNavButton label={t("Словарь")} icon={<BookOpen size={24} />} active={currentScreen === 'dictionary'} onClick={() => setCurrentScreen('dictionary')} />
         <MobileNavButton label={t("Профиль")} icon={<User size={24} />} active={currentScreen === 'profile'} onClick={() => setCurrentScreen('profile')} />

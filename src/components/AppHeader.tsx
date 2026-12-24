@@ -28,7 +28,7 @@ const AppHeader = forwardRef<HTMLElement, {
   const { t } = useLanguage();
   const course = useCourse();
   const [query, setQuery] = useState('');
-  const isActive = (screen: Page) => current === screen || (screen === 'catalog' && current === 'lesson');
+  const isActive = (screen: Page) => current === screen || (screen === 'catalog' && (current === 'lesson' || current === 'intro'));
   const initials = name.trim().split(/\s+/).slice(0, 2).map(part => part[0]?.toUpperCase() ?? '').join('') || 'Z';
 
   function search(event: FormEvent) {
