@@ -3,7 +3,7 @@ import { RefreshCw } from 'lucide-react';
 import { loadReviews, rateCard, type Card } from '../api/reviews';
 import { ApiError } from '../api/client';
 import { useLanguage } from '../i18n/LanguageProvider';
-import { useCourse } from '../app/course';
+import { readingLang, useCourse } from '../app/course';
 
 const LIMIT = 3;
 
@@ -54,7 +54,7 @@ export default function LessonWarmup() {
       <button type="button" className="min-h-11 rounded-xl px-3 underline" onClick={() => setClosed(true)}>{t('Скрыть')}</button>
     </div> : <>
       <p lang={course.lang} className="sc-text text-4xl">{card.content.hanzi}</p>
-      {revealed && <div><p className="text-lg text-primary">{card.content.pinyin}</p><p>{card.content.translation[lang]}</p></div>}
+      {revealed && <div><p lang={readingLang(course.language, card.content.pinyin)} className="text-lg text-primary">{card.content.pinyin}</p><p>{card.content.translation[lang]}</p></div>}
       {error && <p role="alert">{t(error)}</p>}
       <div className="flex flex-wrap gap-3">
         {!revealed

@@ -60,6 +60,6 @@ export default function StrokeOrder({ character }: { character: string }) {
       }}>{t(playing ? "Пауза показа" : "Показать по порядку")}</button>
       <button className={button} disabled={!step && !playing} onClick={() => { setPlaying(false); setStep(0) }}>{t("Сначала")}</button>
     </div>
-    <p className="text-xs text-foreground/65">{course.language === "ja" ? "AnimCJK · © 2016–2026 FM-SH, © 1999 Arphic Technology" : "Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore"} · <a className="underline" href={course.language === "ja" ? "/strokes/ja/NOTICE.txt" : "/strokes/NOTICE.txt"} target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
+    <p className="text-xs text-muted-foreground">{course.language === "ja" ? "AnimCJK · © 2016–2026 FM-SH, © 1999 Arphic Technology" : "Hanzi Writer Data / Make Me a Hanzi · © 1999 Arphic Technology, © 2016 Shaunak Kishore"} · <a className="underline" href={course.language === "ja" ? "/strokes/ja/NOTICE.txt" : "/strokes/NOTICE.txt"} target="_blank" rel="noreferrer">{t("Источник и лицензия")}</a></p>
   </section>
 }

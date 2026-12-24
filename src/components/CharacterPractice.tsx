@@ -223,12 +223,12 @@ export default function CharacterPractice({ text }: { text: string }) {
         />
         {t("Я сравнил форму и пропорции с образцом.")}
       </label>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
           ja ? "Можно также написать знак на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока." : "Можно также написать иероглиф на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.",
         )}
       </p>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
           "Это свободное письмо с самопроверкой. Порядок черт и правильность написания автоматически не оцениваются.",
         )}

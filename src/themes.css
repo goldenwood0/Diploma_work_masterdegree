@@ -15,7 +15,7 @@
 /* Нефрит: the original green, on a cooler background */
 :root,
 [data-style="jade"] {
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Manrope', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
@@ -73,7 +73,7 @@
 
 /* Тушь: ink on paper with a red seal, book serif, almost square corners */
 [data-style="ink"] {
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Manrope', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
   --font-heading: 'Noto Serif', serif;
   --font-sc: 'Noto Serif SC', 'Noto Sans SC', serif;
   --font-ja: 'Noto Serif JP', 'Noto Sans JP', serif;
@@ -131,7 +131,7 @@
 
 /* Индиго: Japanese aizome dye and yamabuki yellow */
 [data-style="indigo"] {
-  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Manrope', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
@@ -189,7 +189,7 @@
 
 /* Сакура: plum and petal pink, soft type and round corners */
 [data-style="sakura"] {
-  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Nunito', 'Noto Sans', ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);

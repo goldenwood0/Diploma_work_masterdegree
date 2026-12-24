@@ -1,6 +1,7 @@
 import { Check, ChevronDown, Lock, Search, SlidersHorizontal, X } from "lucide-react"
 import { useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from "react"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useSimple } from "../app/appearance"
 import { levelLabel, useCourse, type CourseLanguage } from "../app/course"
 import useCatalog from "../app/useCatalog"
 import LanguageIntroLink from "../components/LanguageIntroLink"
@@ -44,6 +45,8 @@ export default function Catalog({
 }) {
   const { t, language } = useLanguage()
   const course = useCourse()
+  // "Simple screen": only lessons that can be opened now, without filters.
+  const simple = useSimple()
   const label = (level: number) => t(levelLabel(course.language, level))
   const { data, error, retry } = useCatalog()
   const [saved] = useState(() => readView(course.language))
@@ -93,9 +96,10 @@ export default function Catalog({
   const completed = all.filter((item) => item.lesson.progress.completedAt).length
   const next = all.find((item) => isOpen(item.lesson))?.lesson
 
-  const terms = normalize(query).split(" ").filter(Boolean)
+  const terms = simple ? [] : normalize(query).split(" ").filter(Boolean)
   const filterCount = levels.length + (status !== "all" ? 1 : 0) + (terms.length ? 1 : 0)
   const matches = all.filter(({ curriculum, level, unit, lesson }) => {
+    if (simple) return !lesson.locked
     const text = normalize(
       [label(level.number), ...Object.values(curriculum.title), ...Object.values(unit.title), ...Object.values(lesson.title), lesson.searchText].join(" "),
     )
@@ -156,7 +160,7 @@ export default function Catalog({
         </p>
         {course.language === "ja" && <div className="flex flex-wrap gap-2 pt-1"><a href="#/kana" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
-      <LanguageIntroLink />
+      {!simple && <LanguageIntroLink />}
 
       {error ? (
         <div role="alert" className="space-y-2">
@@ -168,8 +172,8 @@ export default function Catalog({
       ) : all.length === 0 ? (
         <p>{t("Материалы готовятся.")}</p>
       ) : (
-        <div className="grid gap-6 desktop:grid-cols-[282px_minmax(0,1fr)]">
-          <aside className="hidden space-y-6 desktop:block">
+        <div className={`grid gap-6 ${simple ? "" : "desktop:grid-cols-[282px_minmax(0,1fr)]"}`}>
+          {!simple && <aside className="hidden space-y-6 desktop:block">
             <div className="rounded-2xl border border-border bg-card p-6">
               <h2 className="mb-4 text-xl font-bold text-dark-green">{t("Фильтры")}</h2>
               {fields("aside", asideSearch)}
@@ -185,7 +189,7 @@ export default function Catalog({
               <p>{t("уроков пройдено")}</p>
               <Segments done={completed} total={all.length} />
             </div>
-          </aside>
+          </aside>}
 
           <div className="min-w-0 space-y-6">
             {next && (
@@ -208,7 +212,7 @@ export default function Catalog({
               <Segments done={completed} total={all.length} />
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
+            {!simple && <div className="flex flex-wrap items-center gap-3">
               <button type="button" onClick={() => setSheetOpen(true)} aria-haspopup="dialog"
                 className="flex min-h-12 items-center gap-2 rounded-xl border border-border bg-card px-4 font-bold text-dark-green desktop:hidden">
                 <SlidersHorizontal size={20} aria-hidden="true" />
@@ -232,9 +236,9 @@ export default function Catalog({
                   <ChevronDown size={18} aria-hidden="true" className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" />
                 </span>
               </label>
-            </div>
+            </div>}
 
-            <p role="status" className={filterCount ? "font-semibold" : "sr-only"}>
+            <p role="status" className={filterCount && !simple ? "font-semibold" : "sr-only"}>
               {t("Найдено уроков")}: {matches.length}
             </p>
 
@@ -272,7 +276,7 @@ export default function Catalog({
               </button>
             )}
 
-            {emptyLevels.length > 0 && filterCount === 0 && (
+            {!simple && emptyLevels.length > 0 && filterCount === 0 && (
               <p className="rounded-2xl border border-dashed border-border p-5 text-muted-foreground">
                 {emptyLevels.map(label).join(" · ")} — {t("Материалы готовятся.")}
               </p>
@@ -292,7 +296,7 @@ export default function Catalog({
 
 function Segments({ done, total, light = false }: { done: number; total: number; light?: boolean }) {
   return (
-    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1">
+    <span aria-hidden="true" className="flex min-w-0 flex-1 gap-1 overflow-hidden">
       {Array.from({ length: total }, (_, i) => (
         <span key={i} className={`h-2 min-w-0 flex-1 rounded-full ${i < done ? (light ? "bg-primary-accent" : "bg-primary") : light ? "bg-primary-foreground/30" : "bg-card"}`} />
       ))}

@@ -1,3 +1,5 @@
+import { useSimple } from "../app/appearance";
+import CourseText from "../components/CourseText";
 import HskBadge from '../components/HskBadge';
 import { useEffect, useRef, useState } from "react"
 import { ArrowLeft, CheckCircle2, Volume2 } from "lucide-react"
@@ -6,7 +8,7 @@ import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
 import { canCheck, type SpeechLang } from "../app/pronunciation"
-import { CourseProvider, courses } from "../app/course"
+import { CourseProvider, courses, readingLang } from "../app/course"
 import Cognate from "../components/Cognate"
 import WordPicture from "../components/study/WordPicture"
 import ListenButton from "../components/study/ListenButton"
@@ -40,6 +42,11 @@ export default function Lesson({
   const memories = useMemory(lesson?.language ?? "zh")
   const recordingOf = useRecordings(lesson?.language ?? "zh")
   const [index, setIndex] = useState(0)
+  // "Simple screen": one word at a time, the same two buttons lead through words and blocks.
+  const simple = useSimple()
+  const [step, setStep] = useState({ block: 0, word: 0 })
+  const heading = useRef<HTMLHeadingElement>(null)
+  const place = useRef<string | null>(null)
   const [error, setError] = useState("")
   const [saving, setSaving] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -123,6 +130,19 @@ export default function Lesson({
   }
   const block = lesson?.blocks[index]
   const signs = lesson?.language === "ja" && block?.kind === "reading" ? kanaRows(block.content.hanzi, block.content.pinyin) : null
+  const words = block?.kind === "vocabulary" ? block.content.words : []
+  const word = step.block === index ? Math.min(step.word, Math.max(0, words.length - 1)) : 0
+  const moreWords = simple && word < words.length - 1
+  // After a step focus goes to the new heading: a screen reader reads it, and the keyboard continues from it.
+  useEffect(() => {
+    if (!lesson) return
+    const now = `${index}:${word}`
+    if (place.current !== null && place.current !== now) {
+      heading.current?.focus({ preventScroll: true })
+      heading.current?.scrollIntoView({ block: "nearest" })
+    }
+    place.current = now
+  }, [!lesson, index, word])
   return (
     <CourseProvider language={lesson?.language ?? "zh"}>
     <section className="max-w-3xl mx-auto space-y-6">
@@ -155,13 +175,13 @@ export default function Lesson({
           <h1 className="text-3xl font-bold text-dark-green">
             {lesson.title[language]}
           </h1>
-          {lesson.language === "ja" && lesson.quiz?.kind !== "module" && <KanaTableButton katakana={slug.startsWith("ja-katakana")} />}
-          {index === 0 && !lesson.progress.completedAt && <LessonWarmup />}
+          {!simple && lesson.language === "ja" && lesson.quiz?.kind !== "module" && <KanaTableButton katakana={slug.startsWith("ja-katakana")} />}
+          {!simple && index === 0 && !lesson.progress.completedAt && <LessonWarmup />}
           <div>
             <div className="flex justify-between text-sm mb-2">
-              <span>{t("Прогресс сохранён в аккаунте")}</span>
+              {!simple && <span>{t("Прогресс сохранён в аккаунте")}</span>}
               <span>
-                {lesson.progress.nextBlock}/{lesson.blocks.length}
+                {simple ? `${t("Шаг")} ${index + 1} / ${lesson.blocks.length}` : `${lesson.progress.nextBlock}/${lesson.blocks.length}`}
               </span>
             </div>
             <progress
@@ -186,7 +206,7 @@ export default function Lesson({
               </div>
             </div>
           )}
-          <div
+          {!simple && <div
             role="group"
             aria-label={t("Блоки урока")}
             className="flex flex-wrap gap-2"
@@ -204,30 +224,31 @@ export default function Lesson({
                 {i + 1}
               </button>
             ))}
-          </div>
+          </div>}
           <article
             className="bg-card border border-border rounded-2xl p-5 sm:p-8 space-y-6"
             key={block.id}
           >
-            <h2 className="text-xl font-bold">
-              {block.content.title[explanationLanguage]}
+            <h2 ref={heading} tabIndex={-1} className="text-xl font-bold scroll-mt-24">
+              <CourseText text={block.content.title[explanationLanguage]} />
+              {simple && words.length > 1 && <span className="mt-1 block text-base font-normal">{t("Слово")} {word + 1} / {words.length}</span>}
             </h2>
             {block.kind === "vocabulary" && (
-              <div className="grid sm:grid-cols-2 gap-4">
-                {block.content.words.map((word) => (
+              <div className={simple ? "" : "grid sm:grid-cols-2 gap-4"}>
+                {(simple ? words.slice(word, word + 1) : words).map((word) => (
                   <div key={word.hanzi} className="flex flex-col gap-3 rounded-xl bg-secondary p-5">
                     <WordPicture memory={memories[word.hanzi]} />
                     <div><p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
-                    <HskBadge word={word.hanzi} /><p className="text-primary text-lg my-2">{word.pinyin}</p>
-                    <p>{word.translation[explanationLanguage]}</p>
-                    {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground">{memories[word.hanzi].hint?.[explanationLanguage]}</p>}
+                    <HskBadge word={word.hanzi} /><p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}</p>
+                    <p><CourseText text={word.translation[explanationLanguage]} /></p>
+                    {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground"><CourseText text={memories[word.hanzi].hint?.[explanationLanguage] ?? ""} /></p>}
                     {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
                       className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border bg-card px-4 text-primary hover:border-primary"><Volume2 size={20} aria-hidden="true" />{t("Послушать")}</button>
                       : <div className="mt-3 empty:hidden"><ListenButton text={word.hanzi} language={lesson.language} recording={recordingOf(word)} /></div>}
-                    <Cognate word={word} />
-                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></div>
+                    {!simple && <><Cognate word={word} />
+                    <div className="mt-3 empty:hidden"><PronunciationCheck text={word.hanzi} reading={word.pinyin} /></div></>}</div>
                   </div>
                 ))}
               </div>
@@ -235,7 +256,7 @@ export default function Lesson({
             {block.kind === "reading" && (
               <>
                 <p className="whitespace-pre-line leading-relaxed">
-                  {block.content.text[explanationLanguage]}
+                  <CourseText text={block.content.text[explanationLanguage]} />
                 </p>
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
                   {signs ? <>
@@ -247,30 +268,30 @@ export default function Lesson({
                   >
                     {block.content.hanzi}
                   </p>
-                  <p className="text-primary whitespace-pre-line">
+                  <p lang={readingLang(lesson.language, block.content.pinyin)} className="text-primary whitespace-pre-line">
                     {block.content.pinyin}
                   </p></>}
                   <p className="whitespace-pre-line">
-                    {block.content.translation[explanationLanguage]}
+                    <CourseText text={block.content.translation[explanationLanguage]} />
                   </p>
                 </div>
-                <PhrasePractice text={block.content.hanzi} reading={block.content.pinyin} />
+                {!simple && <PhrasePractice text={block.content.hanzi} reading={block.content.pinyin} />}
               </>
             )}
             {block.kind === "audio" && <LessonAudio content={block.content} />}
-            {block.kind === "vocabulary" && block.content.words.some((word) => canCheck(word.hanzi, courses[lesson.language].lang as SpeechLang)) && <SpeechNotice />}
-            {block.kind === "vocabulary" && <CharacterPractice text={block.content.words.map((word) => word.hanzi).join("")} />}
+            {!simple && block.kind === "vocabulary" && block.content.words.some((word) => canCheck(word.hanzi, courses[lesson.language].lang as SpeechLang)) && <SpeechNotice />}
+            {!simple && block.kind === "vocabulary" && <CharacterPractice text={block.content.words.map((word) => word.hanzi).join("")} />}
           </article>
           {lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length && index === lesson.blocks.length - 1 && <QuizPanel key={`${lesson.id}-${lesson.revision}`} slug={slug} userId={userId} next={nextLesson ? { href: `#/lessons/${encodeURIComponent(nextLesson.slug)}`, title: nextLesson.title[language] } : undefined} onReviewMistakes={onReviewMistakes} onPassed={at => setLesson(current => current ? { ...current, progress: { ...current.progress, completedAt: current.progress.completedAt ?? at } } : current)} />}
-          <div className="flex justify-between gap-3">
+          <div className="flex flex-wrap justify-between gap-3">
             <button
-              disabled={index === 0 || saving}
+              disabled={(index === 0 && !(simple && word > 0)) || saving}
               className="px-4 py-3 rounded-xl border border-border disabled:opacity-40"
-              onClick={() => setIndex((i) => i - 1)}
+              onClick={() => simple && word > 0 ? setStep({ block: index, word: word - 1 }) : setIndex((i) => i - 1)}
             >
               {t("Назад")}
             </button>
-            {(lesson.progress.completedAt || (lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length)) &&
+            {!moreWords && (lesson.progress.completedAt || (lesson.quiz && lesson.progress.nextBlock === lesson.blocks.length)) &&
             index === lesson.blocks.length - 1 ? (
               <button
                 className="bg-primary text-primary-foreground rounded-xl px-5 py-3"
@@ -282,11 +303,12 @@ export default function Lesson({
               <button
                 disabled={saving}
                 className="bg-primary text-primary-foreground rounded-xl px-5 py-3 disabled:opacity-50"
-                onClick={() => void advance()}
+                onClick={() => moreWords ? setStep({ block: index, word: word + 1 }) : void advance()}
               >
                 {t(
                   saving
                     ? "Сохранение…"
+                    : moreWords ? "Следующее слово"
                     : index === lesson.blocks.length - 1
                       ? lesson.quiz ? "К тесту" : "Завершить урок"
                       : "Продолжить",

@@ -86,7 +86,7 @@ export default function VoicePractice({
           "Прослушайте образец выше, запишите ту же фразу и сравните произношение.",
         )}
       </p>
-      <p className="text-sm text-foreground/65">
+      <p className="text-sm text-muted-foreground">
         {t(
           "До 60 секунд. Запись остаётся только в этой вкладке и удаляется при выходе из блока или обновлении страницы. На сервер она не отправляется.",
         )}
@@ -198,7 +198,7 @@ export default function VoicePractice({
               </label>
             ))}
           </fieldset>
-          <p className="text-sm text-foreground/65">
+          <p className="text-sm text-muted-foreground">
             {t(
               "Это самопроверка: запись нужна, чтобы сравнить себя с образцом на слух.",
             )}

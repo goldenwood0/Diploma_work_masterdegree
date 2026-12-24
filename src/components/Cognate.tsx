@@ -9,6 +9,6 @@ export default function Cognate({ word }: { word: { cognate?: { hanzi: string; p
   if (language !== 'ja' || !word.cognate) return null;
   const { hanzi, pinyin, meaning } = word.cognate;
   return <p className={`mt-2 rounded-lg border px-3 py-2 text-sm ${meaning ? 'border-danger bg-danger-soft text-danger' : 'border-border bg-card'}`}>
-    {t(meaning ? 'Ложный друг. По-китайски' : 'В китайском')}: <span lang="zh-CN" className="sc-text text-lg">{hanzi}</span> {pinyin}{meaning && ` — ${meaning[explanationLanguage]}`}
+    {t(meaning ? 'Ложный друг. По-китайски' : 'В китайском')}: <span lang="zh-CN" className="sc-text text-lg">{hanzi}</span> <span lang="zh-Latn">{pinyin}</span>{meaning && ` — ${meaning[explanationLanguage]}`}
   </p>;
 }

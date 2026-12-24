@@ -4,13 +4,15 @@ import { useLanguage } from "../i18n/LanguageProvider"
 import { canCheck, splitPhrases, type SpeechLang } from "../app/pronunciation"
 import PronunciationCheck from "./PronunciationCheck"
 import SpeechNotice from "./SpeechNotice"
-import { useCourse } from "../app/course"
+import { useSimple } from "../app/appearance"
+import { readingLang, useCourse } from "../app/course"
 import { isSiteAudio } from "../api/media"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
   const { t, explanationLanguage } = useLanguage()
   const course = useCourse()
+  const simple = useSimple()
   const ref = useRef<HTMLAudioElement>(null)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
@@ -96,11 +98,11 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
           <p lang={course.lang} className="text-3xl sc-text whitespace-pre-line leading-relaxed">
             {content.hanzi}
           </p>
-          <p className="text-lg mt-2 whitespace-pre-line">{content.pinyin}</p>
+          <p lang={readingLang(course.language, content.pinyin)} className="text-lg mt-2 whitespace-pre-line">{content.pinyin}</p>
         </div>
       )}
       {translation && <p className="whitespace-pre-line">{content.translation[explanationLanguage]}</p>}
-      <p className="text-xs text-foreground/60">
+      <p className="text-xs text-muted-foreground">
         <a
           className="underline"
           target="_blank"
@@ -120,7 +122,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         </a>{" "}
         · {t(isSiteAudio(content.audioUrl) ? "Синтезированный голос" : "Запись без изменений")}
       </p>
-      {phrases.length > 0 && <section
+      {!simple && phrases.length > 0 && <section
         aria-label={t("Проверка произношения")}
         className="space-y-4 rounded-2xl border border-border bg-secondary/40 p-5"
       >
@@ -146,7 +148,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         ))}
         <SpeechNotice />
       </section>}
-      <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />
+      {!simple && <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />}
     </div>
   )
 }

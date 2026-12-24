@@ -8,7 +8,11 @@ import ProfileForm from './components/ProfileForm';
 import { Home, BookOpen, RefreshCw, User, LayoutPanelTop } from 'lucide-react';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import useRoute from './app/useRoute';
+import AccessibilityLink from './components/AccessibilityLink';
 import AppHeader from './components/AppHeader';
+import ReadAloud from './components/ReadAloud';
+import { SkipLink, usePageFocus } from './components/PageFocus';
+import Accessibility from './pages/Accessibility';
 import MobileNavButton from './components/MobileNavButton';
 import Dashboard from './pages/Dashboard';
 import Catalog from './pages/Catalog';
@@ -59,6 +63,8 @@ export default function App() {
     };
   }, [loading, account, currentScreen]);
 
+  usePageFocus(loading ? null : currentScreen, lessonSlug);
+
   const ready = !!account?.settings?.onboardingCompletedAt;
   useEffect(() => {
     if (!ready || isAuthScreen(currentScreen)) return;
@@ -66,6 +72,8 @@ export default function App() {
     if (token) window.location.hash = `/card/${token}`;
   }, [ready, currentScreen]);
 
+  if (!account && !loading && currentScreen === 'accessibility') return <><SkipLink /><ReadAloud /><main id="content" tabIndex={-1} className="space-y-4 px-4 py-8">
+    <a href="#/login" className="mx-auto flex min-h-11 max-w-3xl items-center text-primary underline">{t('Ко входу')}</a><Accessibility /></main></>;
   if (loading) return <main className="p-12 text-center" role="status">{t("Загрузка аккаунта…")}</main>;
   if (isAuthScreen(currentScreen)) return <Auth key={currentScreen} mode={currentScreen} onNavigate={setCurrentScreen} onSignedIn={refresh} />;
   if (error) return <main className="p-12 text-center space-y-4"><p role="alert">{t(error)}</p><button className="text-primary underline" onClick={() => void refresh()}>{t("Повторить")}</button></main>;
@@ -73,19 +81,22 @@ export default function App() {
   if (!account) return <Auth key="login" mode="login" onNavigate={setCurrentScreen} onSignedIn={refresh} />;
 
   if (account.nameNeedsChange) return <NameChange onSaved={accept} onSignedOut={refresh} />;
-  if (!account.settings?.onboardingCompletedAt) return <main className="max-w-2xl mx-auto px-4 py-10"><ProfileForm account={account} onboarding onSaved={user => { accept(user); setCurrentScreen('dashboard'); }} /></main>;
+  if (!account.settings?.onboardingCompletedAt && currentScreen === 'accessibility') return <><ReadAloud /><main id="content" tabIndex={-1} className="space-y-4 px-4 py-8">
+    <a href="#/" className="mx-auto flex min-h-11 max-w-3xl items-center text-primary underline">{t('Назад')}</a><Accessibility /></main></>;
+  if (!account.settings?.onboardingCompletedAt) return <main id="content" tabIndex={-1} className="max-w-2xl mx-auto space-y-4 px-4 py-10"><AccessibilityLink /><ProfileForm account={account} onboarding onSaved={user => { accept(user); setCurrentScreen('dashboard'); }} /></main>;
 
   const learningLanguage = account.settings.learningLanguage;
   return (
     <CourseProvider language={learningLanguage}>
     <div className="app-shell flex flex-col min-h-dvh bg-background relative font-sans">
+      <SkipLink />
       <AppHeader ref={header} name={account.name} avatar={avatar} current={currentScreen} aiOpen={isAiTutorOpen}
         onNavigate={setCurrentScreen}
         onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
 
       {/* Main Content Area */}
       {/* Every page reloads its data for the newly chosen course. */}
-      <main key={learningLanguage} className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
+      <main key={learningLanguage} id="content" tabIndex={-1} className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
         {account.role !== 'STUDENT' && <div className="mb-6 flex flex-wrap justify-end gap-2">
           {([
             ['content', 'Управление уроками'],
@@ -106,6 +117,7 @@ export default function App() {
         {currentScreen === 'profile' && <Profile account={account} card={card} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'card' && <SharedCard token={lessonSlug} signedIn onNavigate={setCurrentScreen} />}
         {currentScreen === 'reviews' && <Reviews />}
+        {currentScreen === 'accessibility' && <Accessibility />}
         {currentScreen === 'rules' && <Rules />}
         {currentScreen === 'kana' && <Kana />}
         {currentScreen === 'dictionary' && <Dictionary key={account.id} />}

@@ -3,6 +3,7 @@ import { z } from "zod"
 import { request, ApiError } from "../api/client"
 import StudyTimer, { type TimeWindow } from "../app/studyTimer"
 import { useLanguage } from "../i18n/LanguageProvider"
+import { useSimple } from "../app/appearance"
 
 export default function StudyTimeTracker({
   source,
@@ -12,6 +13,7 @@ export default function StudyTimeTracker({
   lessonSlug?: string | null
 }) {
   const { t } = useLanguage()
+  const simple = useSimple()
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
   useEffect(() => {
@@ -120,9 +122,10 @@ export default function StudyTimeTracker({
       cleanup()
     }
   }, [source, lessonSlug, attempt])
+  if (simple && !failed) return null
   return (
     <p
-      className="text-xs text-foreground/65"
+      className="text-xs text-muted-foreground"
       role={failed ? "status" : undefined}
     >
       {t(

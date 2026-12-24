@@ -30,7 +30,7 @@ export default function KanaHelper({ onPick, onErase, disabled }: { onPick: (kan
         <button type="button" disabled={disabled || !kana || !!rest} onClick={add} className="min-h-11 rounded-xl bg-primary px-4 font-bold text-primary-foreground disabled:opacity-40">{t('Добавить в ответ')}</button>
       </div>
       <button type="button" disabled={disabled} onClick={onErase} className="min-h-11 underline">{t('Стереть последний знак')}</button>
-      <p className="text-sm text-foreground/70">{t('Долгое «о» набирайте как ou, удвоение — двумя согласными (kitte), долготу в катакане — чертой (ke-ki). Можно также включить японскую раскладку на компьютере или телефоне.')}</p>
+      <p className="text-sm text-muted-foreground">{t('Долгое «о» набирайте как ou, удвоение — двумя согласными (kitte), долготу в катакане — чертой (ke-ki). Можно также включить японскую раскладку на компьютере или телефоне.')}</p>
     </div>}
   </div>;
 }

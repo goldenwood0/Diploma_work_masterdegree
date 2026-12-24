@@ -1,5 +1,7 @@
 import { useLanguage } from '../i18n/LanguageProvider';
+import AccessibilityLink from '../components/AccessibilityLink';
 import LanguageSelect from '../components/LanguageSelect';
+import ReadAloud from '../components/ReadAloud';
 import { useState, type FormEvent } from 'react';
 import { z } from 'zod';
 import { authAction } from '../api/auth';
@@ -54,9 +56,11 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
   }
 
   return (
-    <main className="min-h-screen bg-background flex items-center justify-center px-4 py-12">
+    <><ReadAloud />
+    <main id="content" tabIndex={-1} className="min-h-screen bg-background flex items-center justify-center px-4 py-12">
       <section className="w-full max-w-md bg-card rounded-3xl border border-border shadow-sm p-6 sm:p-8 space-y-6">
-        <a href="#/login" className="font-bold text-2xl text-primary">中 ZhPath</a>
+        <a href="#/login" className="font-bold text-2xl text-primary"><span lang="zh-CN" aria-hidden="true">中</span> ZhPath</a>
+        <AccessibilityLink />
         <LanguageSelect />
         <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский и японский — шаг за шагом.")}</p></div>
         {error && <p role="alert" className="rounded-xl bg-coral/10 p-3 text-dark-green">{t(error)}</p>}
@@ -95,6 +99,6 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
           <a href="#/resend-verification" className="inline-flex min-h-11 items-center hover:underline">{t("Повторить письмо подтверждения")}</a>
         </nav>
       </section>
-    </main>
+    </main></>
   );
 }

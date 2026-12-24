@@ -4,7 +4,7 @@ import { useLanguage } from '../i18n/LanguageProvider';
 import { editCard, loadReviews, rateCard, type Card, type Rating, type ReviewData } from '../api/reviews';
 import { ApiError } from '../api/client';
 import Cognate from '../components/Cognate';
-import { useCourse } from '../app/course';
+import { readingLang, useCourse } from '../app/course';
 import StudyTimeTracker from '../components/StudyTimeTracker';
 import CharacterPractice from '../components/CharacterPractice';
 import StudySession from '../components/study/StudySession';
@@ -35,7 +35,7 @@ function DictionaryCard({ card, memory, onChange }: { card: Card; memory?: Memor
     catch (err) { setError(err instanceof ApiError ? err.message : 'Не удалось сохранить карточку.'); }
     finally { setBusy(false); }
   }
-  return <article className="rounded-xl border border-border bg-card p-5 space-y-3"><div className="flex justify-between gap-3"><WordPicture memory={memory} size="small" credit={false} /><div className="min-w-0 flex-1"><p lang={languageTag(card.language)} className="text-3xl">{card.content.hanzi}</p><HskBadge word={card.content.hanzi} /><p className="text-primary">{card.content.pinyin}</p><p>{card.content.translation[explanationLanguage]}</p><Cognate word={card.content} /></div><button disabled={busy} aria-pressed={card.favorite} onClick={() => void save({ favorite: !card.favorite })} className="self-start min-h-11 border border-border rounded-lg px-3 py-2">{card.favorite ? '★' : '☆'} {t('Избранное')}</button></div>
+  return <article className="rounded-xl border border-border bg-card p-5 space-y-3"><div className="flex justify-between gap-3"><WordPicture memory={memory} size="small" credit={false} /><div className="min-w-0 flex-1"><p lang={languageTag(card.language)} className="text-3xl">{card.content.hanzi}</p><HskBadge word={card.content.hanzi} /><p lang={readingLang(card.language, card.content.pinyin)} className="text-primary">{card.content.pinyin}</p><p>{card.content.translation[explanationLanguage]}</p><Cognate word={card.content} /></div><button disabled={busy} aria-pressed={card.favorite} onClick={() => void save({ favorite: !card.favorite })} className="self-start min-h-11 border border-border rounded-lg px-3 py-2">{card.favorite ? '★' : '☆'} {t('Избранное')}</button></div>
     <label className="block"><span className="text-sm">{t('Заметка')}</span><textarea maxLength={2000} value={note} onChange={e => { setNote(e.target.value); setSaved(false); }} className="w-full border border-border bg-background rounded-lg p-2" /></label>
     <button disabled={busy || note === card.note} onClick={() => void save({ note })} className="min-h-11 text-primary underline disabled:opacity-40">{t('Сохранить заметку')}</button>
     {saved && <p role="status">{t('Сохранено')}</p>}{error && <p role="alert">{t(error)}</p>}

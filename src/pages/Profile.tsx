@@ -5,6 +5,7 @@ import { blankProfile } from '../app/levelCard';
 import type { OwnCard } from '../app/useCardProfile';
 import ProfileForm from '../components/ProfileForm';
 import { useLanguage } from '../i18n/LanguageProvider';
+import AccessibilityLink from '../components/AccessibilityLink';
 import AppearancePicker from '../components/AppearancePicker';
 import CardFriends from '../components/CardFriends';
 import LevelCard from '../components/LevelCard';
@@ -44,6 +45,7 @@ export default function Profile({ account, card, onSignedOut, onSaved }: { accou
       <section aria-labelledby="appearance-title" className="rounded-3xl border border-border bg-card p-6 space-y-5">
         <h3 id="appearance-title" className="text-xl font-bold">{t('Оформление')}</h3>
         <AppearancePicker />
+        <AccessibilityLink />
       </section>
       <ProfileForm account={account} onSaved={onSaved} />
     </section>

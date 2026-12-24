@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useSimple } from '../../app/appearance';
 import { useCourse } from '../../app/course';
 import { choicesFor, frontOf, type StudyMode } from '../../app/studySession';
 import { useVoice } from '../../app/speech';
@@ -15,7 +16,10 @@ const modes: [StudyMode, string][] = [['mixed', 'Смешанный'], ['word', 
 // One card at a time. The page owns the data and saves ratings; `answers` are the ratings of this visit.
 export default function StudySession({ data, answers, busy, date, onRate, onNote, onReload }: { data: ReviewData; answers: { cardId: string; rating: Rating }[]; busy: boolean; date: (value: string) => string; onRate: (rating: Rating) => void; onNote: (id: string, note: string) => void; onReload: () => void }) {
   const { t, explanationLanguage: lang } = useLanguage();
-  const [mode, setMode] = useState<StudyMode>('mixed');
+  // "Simple screen": choosing an answer is easier than recalling it, and there is nothing to set up.
+  const simple = useSimple();
+  const [selected, setMode] = useState<StudyMode>('mixed');
+  const mode = simple ? 'choice' : selected;
   const [game, setGame] = useState(false);
   const card = data.cards.find(item => item.id === data.queue[0]);
   const { language } = useCourse();
@@ -43,9 +47,9 @@ export default function StudySession({ data, answers, busy, date, onRate, onNote
       <div role="progressbar" aria-label={t('Прогресс повторения')} aria-valuemin={0} aria-valuemax={total} aria-valuenow={finished} className="h-3 flex-1 overflow-hidden rounded-full bg-secondary"><div className="h-full rounded-full bg-primary transition-[width]" style={{ width: `${total ? finished / total * 100 : 0}%` }} /></div>
       <span className="tabular-nums">{finished} / {total}</span>
     </div>
-    <div className="flex flex-wrap items-center justify-between gap-3"><label className="flex items-center gap-2"><span>{t('Режим')}</span><select disabled={busy} value={mode} onChange={event => setMode(event.target.value as StudyMode)} className="min-h-11 rounded-lg border border-border bg-background px-3 py-2">{modes.map(([value, label]) => <option key={value} value={value}>{t(label)}</option>)}</select></label><div className="max-sm:hidden">{play}</div></div>
+    {!simple && <div className="flex flex-wrap items-center justify-between gap-3"><label className="flex min-w-0 max-w-full flex-wrap items-center gap-2"><span>{t('Режим')}</span><select disabled={busy} value={mode} onChange={event => setMode(event.target.value as StudyMode)} className="min-h-11 rounded-lg border border-border bg-background px-3 py-2">{modes.map(([value, label]) => <option key={value} value={value}>{t(label)}</option>)}</select></label><div className="max-sm:hidden">{play}</div></div>}
     <StudyCard key={`${card.id}:${card.version}:${mode}:${front}`} card={card} cards={data.cards} front={front} memory={memories[card.content.hanzi]} recording={recording} busy={busy} onRate={onRate} onNote={note => onNote(card.id, note)} />
-    <p className="text-center text-sm text-muted-foreground max-tablet:hidden">{t('Клавиши: пробел — ответ, 1–4 — оценка.')}</p>
-    <div className="text-center sm:hidden">{play}</div>
+    {!simple && <><p className="text-center text-sm text-muted-foreground max-tablet:hidden">{t('Клавиши: пробел — ответ, 1–4 — оценка.')}</p>
+    <div className="text-center sm:hidden">{play}</div></>}
   </div>;
 }

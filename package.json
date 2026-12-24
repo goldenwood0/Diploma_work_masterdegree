@@ -30,6 +30,7 @@
     "test:csv": "node scripts/test-vocabulary-csv.cjs",
     "test:i18n": "node scripts/check-i18n.cjs",
     "test:theme": "node scripts/test-theme.cjs",
+    "test:accessibility": "node scripts/test-accessibility.cjs",
     "test:pinyin": "node scripts/test-pinyin-helper.cjs",
     "test:study": "node scripts/test-study-session.cjs",
     "test:japanese": "node scripts/test-japanese.cjs"
