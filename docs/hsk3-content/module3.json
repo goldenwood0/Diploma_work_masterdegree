@@ -1,0 +1,2890 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk3-main",
+  "lessons": [
+    {
+      "slug": "hsk3-school",
+      "draft": {
+        "title": {
+          "ru": "В школе",
+          "kk": "Мектепте",
+          "en": "At school"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать об учёбе: класс, предметы, оценки.",
+                "kk": "Мақсат: оқу туралы айту: сынып, пәндер, бағалар.",
+                "en": "Goal: talk about school: year, subjects, marks."
+              },
+              "hanzi": "你上几年级？",
+              "pinyin": "Nǐ shàng jǐ niánjí?",
+              "translation": {
+                "ru": "В каком ты классе?",
+                "kk": "Сен нешінші сыныпта оқисың?",
+                "en": "What year are you in?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "年级",
+                  "pinyin": "niánjí",
+                  "translation": {
+                    "ru": "класс, курс (год обучения)",
+                    "kk": "сынып, курс (оқу жылы)",
+                    "en": "year, grade"
+                  }
+                },
+                {
+                  "hanzi": "班",
+                  "pinyin": "bān",
+                  "translation": {
+                    "ru": "группа, класс",
+                    "kk": "топ, сынып",
+                    "en": "class (group)"
+                  }
+                },
+                {
+                  "hanzi": "数学",
+                  "pinyin": "shùxué",
+                  "translation": {
+                    "ru": "математика",
+                    "kk": "математика",
+                    "en": "mathematics"
+                  }
+                },
+                {
+                  "hanzi": "历史",
+                  "pinyin": "lìshǐ",
+                  "translation": {
+                    "ru": "история",
+                    "kk": "тарих",
+                    "en": "history"
+                  }
+                },
+                {
+                  "hanzi": "体育",
+                  "pinyin": "tǐyù",
+                  "translation": {
+                    "ru": "физкультура, спорт",
+                    "kk": "дене шынықтыру",
+                    "en": "PE, sports"
+                  }
+                },
+                {
+                  "hanzi": "作业",
+                  "pinyin": "zuòyè",
+                  "translation": {
+                    "ru": "домашнее задание",
+                    "kk": "үй тапсырмасы",
+                    "en": "homework"
+                  }
+                },
+                {
+                  "hanzi": "成绩",
+                  "pinyin": "chéngjì",
+                  "translation": {
+                    "ru": "оценка, результат",
+                    "kk": "баға, нәтиже",
+                    "en": "mark, result"
+                  }
+                },
+                {
+                  "hanzi": "提高",
+                  "pinyin": "tígāo",
+                  "translation": {
+                    "ru": "повышать, улучшать",
+                    "kk": "арттыру, жақсарту",
+                    "en": "to raise, to improve"
+                  }
+                },
+                {
+                  "hanzi": "水平",
+                  "pinyin": "shuǐpíng",
+                  "translation": {
+                    "ru": "уровень",
+                    "kk": "деңгей",
+                    "en": "level"
+                  }
+                },
+                {
+                  "hanzi": "差",
+                  "pinyin": "chà",
+                  "translation": {
+                    "ru": "плохой, слабый; не хватает",
+                    "kk": "нашар; жетіспеу",
+                    "en": "poor; to fall short"
+                  }
+                },
+                {
+                  "hanzi": "教",
+                  "pinyin": "jiāo",
+                  "translation": {
+                    "ru": "учить, преподавать",
+                    "kk": "үйрету, оқыту",
+                    "en": "to teach"
+                  }
+                },
+                {
+                  "hanzi": "校长",
+                  "pinyin": "xiàozhǎng",
+                  "translation": {
+                    "ru": "директор школы, ректор",
+                    "kk": "мектеп директоры, ректор",
+                    "en": "head teacher, principal"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "教 + кого + чему; 提高",
+                "kk": "教 + кімді + неге; 提高",
+                "en": "教 + whom + what; 提高"
+              },
+              "text": {
+                "ru": "После 教 сразу два дополнения, без предлогов: 他教我们数学 — он учит нас математике. Класс и группа идут от большего к меньшему: 三年级二班 — третий класс, вторая группа. Что растёт: 提高水平, 提高成绩. 差 также значит «не хватает»: 差五分八点 — без пяти восемь.",
+                "kk": "教 сөзінен кейін екі толықтауыш қатар тұрады: 他教我们数学 — ол бізге математика үйретеді. Сынып пен топ үлкеннен кішіге қарай айтылады: 三年级二班 — үшінші сынып, екінші топ. Не артады: 提高水平, 提高成绩. 差 «жетіспейді» деген мағынаны да береді: 差五分八点 — сегізге бес минут қалды.",
+                "en": "教 takes two objects with no preposition: 他教我们数学, he teaches us maths. Year and class go from large to small: 三年级二班 is year three, class two. What improves: 提高水平, 提高成绩. 差 also means short of: 差五分八点 is five to eight."
+              },
+              "hanzi": "谁教你们历史？　高老师教我们历史。",
+              "pinyin": "Shéi jiāo nǐmen lìshǐ?　Gāo lǎoshī jiāo wǒmen lìshǐ.",
+              "translation": {
+                "ru": "Кто ведёт у вас историю?　Историю ведёт учитель Гао.",
+                "kk": "Сендерге тарихты кім оқытады?　Бізге тарихты Гао мұғалім оқытады.",
+                "en": "Who teaches you history?　Teacher Gao teaches us history."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你儿子上几年级？\nB：三年级二班。\nA：他的成绩怎么样？\nB：数学和体育很好，但是历史比较差。\nA：谁教他们历史？\nB：校长教他们，每天都有很多作业。\nA：别担心，他的水平一定能提高。",
+              "pinyin": "A: Nǐ érzi shàng jǐ niánjí?\nB: Sān niánjí èr bān.\nA: Tā de chéngjì zěnmeyàng?\nB: Shùxué hé tǐyù hěn hǎo, dànshì lìshǐ bǐjiào chà.\nA: Shéi jiāo tāmen lìshǐ?\nB: Xiàozhǎng jiāo tāmen, měi tiān dōu yǒu hěn duō zuòyè.\nA: Bié dān xīn, tā de shuǐpíng yídìng néng tígāo.",
+              "translation": {
+                "ru": "A: В каком классе твой сын?\nB: В третьем, во второй группе.\nA: Какие у него оценки?\nB: По математике и физкультуре хорошие, а история довольно слабая.\nA: Кто ведёт у них историю?\nB: Директор, каждый день много домашних заданий.\nA: Не волнуйся, его уровень обязательно повысится.",
+                "kk": "A: Ұлың нешінші сыныпта оқиды?\nB: Үшінші сынып, екінші топта.\nA: Бағалары қалай?\nB: Математика мен дене шынықтырудан жақсы, ал тарихтан біршама нашар.\nA: Оларға тарихты кім оқытады?\nB: Директор оқытады, күн сайын үй тапсырмасы көп.\nA: Уайымдама, оның деңгейі міндетті түрде артады.",
+                "en": "A: What year is your son in?\nB: Year three, class two.\nA: How are his marks?\nB: Maths and PE are good, but history is rather weak.\nA: Who teaches them history?\nB: The head teacher does, and there is a lot of homework every day.\nA: Don’t worry, his level will definitely improve."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "school-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "数学 — математика; 历史 — история; 体育 — физкультура, спорт; 作业 — домашнее задание.",
+                "kk": "数学 — математика; 历史 — тарих; 体育 — дене шынықтыру; 作业 — үй тапсырмасы.",
+                "en": "数学 — mathematics; 历史 — history; 体育 — PE, sports; 作业 — homework."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "数学",
+                    "kk": "数学",
+                    "en": "数学"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "历史",
+                    "kk": "历史",
+                    "en": "历史"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "体育",
+                    "kk": "体育",
+                    "en": "体育"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "作业",
+                    "kk": "作业",
+                    "en": "作业"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "история",
+                    "kk": "тарих",
+                    "en": "history"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "физкультура, спорт",
+                    "kk": "дене шынықтыру",
+                    "en": "PE, sports"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "домашнее задание",
+                    "kk": "үй тапсырмасы",
+                    "en": "homework"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "математика",
+                    "kk": "математика",
+                    "en": "mathematics"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "school-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он учит нас китайскому»?",
+                "kk": "«Ол бізге қытай тілін үйретеді» қалай айтылады?",
+                "en": "How do you say “He teaches us Chinese”?"
+              },
+              "explanation": {
+                "ru": "教 + кого + чему: 教我们汉语.",
+                "kk": "教 + кімді + неге: 教我们汉语.",
+                "en": "教 + whom + what: 教我们汉语."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他教汉语我们。",
+                    "kk": "他教汉语我们。",
+                    "en": "他教汉语我们。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他教我们汉语。",
+                    "kk": "他教我们汉语。",
+                    "en": "他教我们汉语。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他给教我们汉语。",
+                    "kk": "他给教我们汉语。",
+                    "en": "他给教我们汉语。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "school-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу повысить уровень китайского».",
+                "kk": "«Мен қытай тілі деңгейімді арттырғым келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to improve my Chinese level”."
+              },
+              "explanation": {
+                "ru": "提高 стоит перед тем, что повышают: 提高汉语水平.",
+                "kk": "提高 арттырылатын нәрсенің алдында тұрады: 提高汉语水平.",
+                "en": "提高 goes before what is improved: 提高汉语水平."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "水平",
+                    "kk": "水平",
+                    "en": "水平"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "汉语",
+                    "kk": "汉语",
+                    "en": "汉语"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "提高",
+                    "kk": "提高",
+                    "en": "提高"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "school-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой сын в третьем классе»: 我儿子上三___。",
+                "kk": "«Ұлым үшінші сыныпта оқиды»: 我儿子上三___。",
+                "en": "“My son is in year three”: 我儿子上三___。"
+              },
+              "explanation": {
+                "ru": "年级 — год обучения; 班 — группа внутри него.",
+                "kk": "年级 — оқу жылы; 班 — соның ішіндегі топ.",
+                "en": "年级 is the year; 班 is the class within it."
+              },
+              "kind": "gap",
+              "accepted": [
+                "年级"
+              ]
+            },
+            {
+              "id": "school-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «оценка, результат».",
+                "kk": "Иероглифпен жазыңыз: «баға, нәтиже».",
+                "en": "Write in Chinese characters: “mark, result”."
+              },
+              "explanation": {
+                "ru": "成绩 (chéngjì) — оценка, результат.",
+                "kk": "成绩 (chéngjì) — баға, нәтиже.",
+                "en": "成绩 (chéngjì) — mark, result."
+              },
+              "kind": "input",
+              "accepted": [
+                "成绩"
+              ]
+            },
+            {
+              "id": "school-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 我数学很好，体育也很好，但是历史很差。 Какой предмет даётся B хуже всего?",
+                "kk": "B: 我数学很好，体育也很好，但是历史很差。 B қай пәннен нашар?",
+                "en": "B: 我数学很好，体育也很好，但是历史很差。 Which subject is B weak in?"
+              },
+              "explanation": {
+                "ru": "历史很差 — с историей плохо.",
+                "kk": "历史很差 — тарихтан нашар.",
+                "en": "历史很差 means history is weak."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Математика",
+                    "kk": "Математика",
+                    "en": "Maths"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Физкультура",
+                    "kk": "Дене шынықтыру",
+                    "en": "PE"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "История",
+                    "kk": "Тарих",
+                    "en": "History"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-chinese",
+      "draft": {
+        "title": {
+          "ru": "Урок китайского",
+          "kk": "Қытай тілі сабағы",
+          "en": "Chinese class"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать на уроке, что понятно, а что нет, и как вы будете это учить.",
+                "kk": "Мақсат: сабақта не түсінікті, не түсініксіз екенін және оны қалай үйренетініңізді айту.",
+                "en": "Goal: say in class what is clear and what is not, and how you will learn it."
+              },
+              "hanzi": "这个句子我不明白。",
+              "pinyin": "Zhège jùzi wǒ bù míngbai.",
+              "translation": {
+                "ru": "Я не понимаю это предложение.",
+                "kk": "Мен бұл сөйлемді түсінбеймін.",
+                "en": "I don’t understand this sentence."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "中文",
+                  "pinyin": "zhōngwén",
+                  "translation": {
+                    "ru": "китайский язык",
+                    "kk": "қытай тілі",
+                    "en": "Chinese (language)"
+                  }
+                },
+                {
+                  "hanzi": "词典",
+                  "pinyin": "cídiǎn",
+                  "translation": {
+                    "ru": "словарь",
+                    "kk": "сөздік",
+                    "en": "dictionary"
+                  }
+                },
+                {
+                  "hanzi": "句子",
+                  "pinyin": "jùzi",
+                  "translation": {
+                    "ru": "предложение",
+                    "kk": "сөйлем",
+                    "en": "sentence"
+                  }
+                },
+                {
+                  "hanzi": "练习",
+                  "pinyin": "liànxí",
+                  "translation": {
+                    "ru": "упражнение, упражняться",
+                    "kk": "жаттығу",
+                    "en": "exercise, to practise"
+                  }
+                },
+                {
+                  "hanzi": "复习",
+                  "pinyin": "fùxí",
+                  "translation": {
+                    "ru": "повторять (материал)",
+                    "kk": "қайталау (материалды)",
+                    "en": "to review"
+                  }
+                },
+                {
+                  "hanzi": "明白",
+                  "pinyin": "míngbai",
+                  "translation": {
+                    "ru": "понимать, понятный",
+                    "kk": "түсіну, түсінікті",
+                    "en": "to understand, clear"
+                  }
+                },
+                {
+                  "hanzi": "清楚",
+                  "pinyin": "qīngchu",
+                  "translation": {
+                    "ru": "чёткий, ясный",
+                    "kk": "анық, айқын",
+                    "en": "clear, distinct"
+                  }
+                },
+                {
+                  "hanzi": "黑板",
+                  "pinyin": "hēibǎn",
+                  "translation": {
+                    "ru": "классная доска",
+                    "kk": "тақта",
+                    "en": "blackboard"
+                  }
+                },
+                {
+                  "hanzi": "笔记本",
+                  "pinyin": "bǐjìběn",
+                  "translation": {
+                    "ru": "тетрадь; ноутбук",
+                    "kk": "дәптер; ноутбук",
+                    "en": "notebook; laptop"
+                  }
+                },
+                {
+                  "hanzi": "讲",
+                  "pinyin": "jiǎng",
+                  "translation": {
+                    "ru": "объяснять, рассказывать",
+                    "kk": "түсіндіру, айту",
+                    "en": "to explain, to tell"
+                  }
+                },
+                {
+                  "hanzi": "回答",
+                  "pinyin": "huídá",
+                  "translation": {
+                    "ru": "отвечать, ответ",
+                    "kk": "жауап беру, жауап",
+                    "en": "to answer, answer"
+                  }
+                },
+                {
+                  "hanzi": "难",
+                  "pinyin": "nán",
+                  "translation": {
+                    "ru": "трудный",
+                    "kk": "қиын",
+                    "en": "difficult"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Результат: 清楚 и 明白",
+                "kk": "Нәтиже: 清楚 және 明白",
+                "en": "Results: 清楚 and 明白"
+              },
+              "text": {
+                "ru": "清楚 после глагола — «чётко, разборчиво»: 听清楚 — расслышать, 看清楚 — разглядеть, 写清楚 — написать разборчиво. 明白 — «понятно по смыслу»: 听明白 — понять услышанное. Отрицание с 没: 我没听清楚 — я не расслышал. Куда записать: 写在笔记本上.",
+                "kk": "Етістіктен кейінгі 清楚 — «анық, айқын»: 听清楚 — анық есту, 看清楚 — анық көру, 写清楚 — анық жазу. 明白 — «мағынасы түсінікті»: 听明白 — тыңдап ұғу. Болымсыз түрі 没 арқылы: 我没听清楚 — мен анық естімедім. Қайда жазу: 写在笔记本上.",
+                "en": "清楚 after a verb means clearly: 听清楚 is to hear clearly, 看清楚 to see clearly, 写清楚 to write legibly. 明白 is about meaning: 听明白 is to understand what you heard. The negative uses 没: 我没听清楚, I didn’t catch that. Where to write: 写在笔记本上."
+              },
+              "hanzi": "老师讲的你听明白了吗？　我没听清楚，请再讲一次。",
+              "pinyin": "Lǎoshī jiǎng de nǐ tīng míngbai le ma?　Wǒ méi tīng qīngchu, qǐng zài jiǎng yí cì.",
+              "translation": {
+                "ru": "Ты понял, что объяснил учитель?　Я не расслышал, объясните ещё раз.",
+                "kk": "Мұғалімнің түсіндіргенін ұқтың ба?　Анық естімедім, тағы бір рет түсіндіріңізші.",
+                "en": "Did you understand what the teacher explained?　I didn’t catch it, please explain once more."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个句子太难了，我不明白。\nB：你看黑板，老师写得很清楚。\nA：老师讲的时候我没听清楚。\nB：我们看看词典吧。你把这个词写在笔记本上。\nA：好。今天的中文练习也很难。\nB：晚上复习一下，明天老师问，你就能回答了。",
+              "pinyin": "A: Zhège jùzi tài nán le, wǒ bù míngbai.\nB: Nǐ kàn hēibǎn, lǎoshī xiě de hěn qīngchu.\nA: Lǎoshī jiǎng de shíhou wǒ méi tīng qīngchu.\nB: Wǒmen kànkan cídiǎn ba. Nǐ bǎ zhège cí xiě zài bǐjìběn shang.\nA: Hǎo. Jīntiān de zhōngwén liànxí yě hěn nán.\nB: Wǎnshang fùxí yíxià, míngtiān lǎoshī wèn, nǐ jiù néng huídá le.",
+              "translation": {
+                "ru": "A: Это предложение слишком трудное, я не понимаю.\nB: Посмотри на доску, учитель написал очень чётко.\nA: Когда он объяснял, я не расслышал.\nB: Давай посмотрим в словаре. Запиши это слово в тетрадь.\nA: Хорошо. Сегодняшние упражнения по китайскому тоже трудные.\nB: Повтори вечером, и завтра, когда учитель спросит, ты сможешь ответить.",
+                "kk": "A: Бұл сөйлем тым қиын, түсінбеймін.\nB: Тақтаға қара, мұғалім өте анық жазған.\nA: Мұғалім түсіндіргенде анық естімедім.\nB: Сөздіктен қарайық. Бұл сөзді дәптеріңе жаз.\nA: Жақсы. Бүгінгі қытай тілі жаттығулары да қиын.\nB: Кешке қайтала, ертең мұғалім сұраса, жауап бере аласың.",
+                "en": "A: This sentence is too difficult, I don’t understand it.\nB: Look at the board, the teacher wrote it very clearly.\nA: I didn’t hear clearly when the teacher was explaining.\nB: Let’s look in the dictionary. Write this word in your notebook.\nA: OK. Today’s Chinese exercises are difficult too.\nB: Review them this evening, and tomorrow you’ll be able to answer when the teacher asks."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "chinese-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "词典 — словарь; 句子 — предложение; 黑板 — классная доска; 笔记本 — тетрадь; ноутбук.",
+                "kk": "词典 — сөздік; 句子 — сөйлем; 黑板 — тақта; 笔记本 — дәптер; ноутбук.",
+                "en": "词典 — dictionary; 句子 — sentence; 黑板 — blackboard; 笔记本 — notebook; laptop."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "词典",
+                    "kk": "词典",
+                    "en": "词典"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "句子",
+                    "kk": "句子",
+                    "en": "句子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "黑板",
+                    "kk": "黑板",
+                    "en": "黑板"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "笔记本",
+                    "kk": "笔记本",
+                    "en": "笔记本"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "предложение",
+                    "kk": "сөйлем",
+                    "en": "sentence"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "классная доска",
+                    "kk": "тақта",
+                    "en": "blackboard"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "тетрадь; ноутбук",
+                    "kk": "дәптер; ноутбук",
+                    "en": "notebook; laptop"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "словарь",
+                    "kk": "сөздік",
+                    "en": "dictionary"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "chinese-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я не расслышал»?",
+                "kk": "«Мен анық естімедім» қалай айтылады?",
+                "en": "How do you say “I didn’t hear clearly”?"
+              },
+              "explanation": {
+                "ru": "没 стоит перед глаголом с результатом.",
+                "kk": "没 нәтижесі бар етістіктің алдында тұрады.",
+                "en": "没 goes before the verb with its result."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我没听清楚。",
+                    "kk": "我没听清楚。",
+                    "en": "我没听清楚。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我听没清楚。",
+                    "kk": "我听没清楚。",
+                    "en": "我听没清楚。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我清楚没听。",
+                    "kk": "我清楚没听。",
+                    "en": "我清楚没听。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "chinese-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Запиши слово в тетрадь».",
+                "kk": "«Сөзді дәптерге жаз» сөйлемін құрастырыңыз.",
+                "en": "Build “Write the word in the notebook”."
+              },
+              "explanation": {
+                "ru": "把 + предмет + глагол + место.",
+                "kk": "把 + зат + етістік + орын.",
+                "en": "把 + object + verb + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "在笔记本上",
+                    "kk": "在笔记本上",
+                    "en": "在笔记本上"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "写",
+                    "kk": "写",
+                    "en": "写"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "词",
+                    "kk": "词",
+                    "en": "词"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "把",
+                    "kk": "把",
+                    "en": "把"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "chinese-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Впишите один иероглиф: «Это упражнение очень трудное»: 这个练习很___。",
+                "kk": "Бір иероглиф жазыңыз: «Бұл жаттығу өте қиын»: 这个练习很___。",
+                "en": "Fill in one character: “This exercise is very difficult”: 这个练习很___。"
+              },
+              "explanation": {
+                "ru": "难 (nán) — трудный.",
+                "kk": "难 (nán) — қиын.",
+                "en": "难 (nán) is difficult."
+              },
+              "kind": "gap",
+              "accepted": [
+                "难"
+              ]
+            },
+            {
+              "id": "chinese-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «повторять (материал)».",
+                "kk": "Иероглифпен жазыңыз: «қайталау (материалды)».",
+                "en": "Write in Chinese characters: “to review”."
+              },
+              "explanation": {
+                "ru": "复习 (fùxí) — повторять (материал).",
+                "kk": "复习 (fùxí) — қайталау (материалды).",
+                "en": "复习 (fùxí) — to review."
+              },
+              "kind": "input",
+              "accepted": [
+                "复习"
+              ]
+            },
+            {
+              "id": "chinese-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 老师讲得很清楚，但是练习很难。 Что говорит A?",
+                "kk": "A: 老师讲得很清楚，但是练习很难。 A не айтады?",
+                "en": "A: 老师讲得很清楚，但是练习很难。 What does A say?"
+              },
+              "explanation": {
+                "ru": "练习很难 — упражнения трудные, а объясняет учитель чётко.",
+                "kk": "练习很难 — жаттығулар қиын, ал мұғалім анық түсіндіреді.",
+                "en": "练习很难 means the exercises are difficult; the teacher is clear."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учитель объясняет непонятно",
+                    "kk": "Мұғалім түсініксіз түсіндіреді",
+                    "en": "The teacher is unclear"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Упражнения трудные",
+                    "kk": "Жаттығулар қиын",
+                    "en": "The exercises are difficult"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Упражнений нет",
+                    "kk": "Жаттығу жоқ",
+                    "en": "There are no exercises"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-library",
+      "draft": {
+        "title": {
+          "ru": "В библиотеке",
+          "kk": "Кітапханада",
+          "en": "At the library"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: взять книгу на нужную тему и узнать, когда её вернуть.",
+                "kk": "Мақсат: керекті тақырыптағы кітапты алу және оны қашан қайтару керегін білу.",
+                "en": "Goal: borrow a book on a topic and find out when to return it."
+              },
+              "hanzi": "我想借一本关于历史的书。",
+              "pinyin": "Wǒ xiǎng jiè yì běn guānyú lìshǐ de shū.",
+              "translation": {
+                "ru": "Я хочу взять книгу об истории.",
+                "kk": "Мен тарих туралы кітап алғым келеді.",
+                "en": "I’d like to borrow a book about history."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "图书馆",
+                  "pinyin": "túshūguǎn",
+                  "translation": {
+                    "ru": "библиотека",
+                    "kk": "кітапхана",
+                    "en": "library"
+                  }
+                },
+                {
+                  "hanzi": "借",
+                  "pinyin": "jiè",
+                  "translation": {
+                    "ru": "брать на время; давать на время",
+                    "kk": "уақытша алу; уақытша беру",
+                    "en": "to borrow; to lend"
+                  }
+                },
+                {
+                  "hanzi": "还",
+                  "pinyin": "huán",
+                  "translation": {
+                    "ru": "возвращать",
+                    "kk": "қайтару",
+                    "en": "to return"
+                  }
+                },
+                {
+                  "hanzi": "忘记",
+                  "pinyin": "wàngjì",
+                  "translation": {
+                    "ru": "забывать",
+                    "kk": "ұмыту",
+                    "en": "to forget"
+                  }
+                },
+                {
+                  "hanzi": "记得",
+                  "pinyin": "jìde",
+                  "translation": {
+                    "ru": "помнить",
+                    "kk": "есте сақтау",
+                    "en": "to remember"
+                  }
+                },
+                {
+                  "hanzi": "故事",
+                  "pinyin": "gùshi",
+                  "translation": {
+                    "ru": "история, рассказ",
+                    "kk": "әңгіме, оқиға",
+                    "en": "story"
+                  }
+                },
+                {
+                  "hanzi": "画",
+                  "pinyin": "huà",
+                  "translation": {
+                    "ru": "рисовать; картина",
+                    "kk": "сурет салу; сурет",
+                    "en": "to draw; picture"
+                  }
+                },
+                {
+                  "hanzi": "关于",
+                  "pinyin": "guānyú",
+                  "translation": {
+                    "ru": "о, об, насчёт",
+                    "kk": "туралы",
+                    "en": "about, concerning"
+                  }
+                },
+                {
+                  "hanzi": "必须",
+                  "pinyin": "bìxū",
+                  "translation": {
+                    "ru": "необходимо, обязан",
+                    "kk": "міндетті, керек",
+                    "en": "must"
+                  }
+                },
+                {
+                  "hanzi": "认为",
+                  "pinyin": "rènwéi",
+                  "translation": {
+                    "ru": "считать, полагать",
+                    "kk": "деп санау",
+                    "en": "to believe, to think"
+                  }
+                },
+                {
+                  "hanzi": "需要",
+                  "pinyin": "xūyào",
+                  "translation": {
+                    "ru": "нуждаться, требоваться",
+                    "kk": "қажет болу",
+                    "en": "to need"
+                  }
+                },
+                {
+                  "hanzi": "段",
+                  "pinyin": "duàn",
+                  "translation": {
+                    "ru": "отрезок, часть, абзац",
+                    "kk": "бөлік, кезең, абзац",
+                    "en": "section, period, paragraph"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "关于 и 必须",
+                "kk": "关于 және 必须",
+                "en": "关于 and 必须"
+              },
+              "text": {
+                "ru": "关于 + тема + 的 стоит перед словом: 关于中国的故事 — рассказ о Китае. 必须 строже, чем 应该: 你必须还书 — ты обязан вернуть книгу. Иероглиф 还: hái — ещё, huán — возвращать. 借 работает в обе стороны: 我借书 — беру, 他借给我一本书 — он одолжил мне книгу.",
+                "kk": "关于 + тақырып + 的 сөздің алдында тұрады: 关于中国的故事 — Қытай туралы әңгіме. 必须 сөзі 应该 сөзінен қатаңырақ: 你必须还书 — кітапты қайтаруың міндетті. 还 иероглифі: hái — әлі, huán — қайтару. 借 екі бағытта да қолданылады: 我借书 — аламын, 他借给我一本书 — ол маған кітап берді.",
+                "en": "关于 + topic + 的 goes before the noun: 关于中国的故事 is a story about China. 必须 is stricter than 应该: 你必须还书, you must return the book. The character 还 is hái, still, or huán, to return. 借 works both ways: 我借书, I borrow; 他借给我一本书, he lent me a book."
+              },
+              "hanzi": "你认为这个故事怎么样？　很好，第一段最有意思。",
+              "pinyin": "Nǐ rènwéi zhège gùshi zěnmeyàng?　Hěn hǎo, dì yī duàn zuì yǒu yìsi.",
+              "translation": {
+                "ru": "Как тебе этот рассказ?　Хороший, первая часть самая интересная.",
+                "kk": "Бұл әңгіме туралы қалай ойлайсың?　Жақсы, бірінші бөлігі ең қызық.",
+                "en": "What do you think of this story?　Good, the first part is the most interesting."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你好，我想借一本关于中国历史的书。\nB：这本怎么样？里面有很多故事，画也很漂亮。\nA：很好。什么时候必须还？\nB：下个月五日。请记得时间，别忘记还书。\nA：我看得慢，需要一段时间。\nB：没关系，你可以再借一次。\nA：太好了，我很喜欢这个图书馆。",
+              "pinyin": "A: Nǐ hǎo, wǒ xiǎng jiè yì běn guānyú Zhōngguó lìshǐ de shū.\nB: Zhè běn zěnmeyàng? Lǐmiàn yǒu hěn duō gùshi, huà yě hěn piàoliang.\nA: Hěn hǎo. Shénme shíhou bìxū huán?\nB: Xià ge yuè wǔ rì. Qǐng jìde shíjiān, bié wàngjì huán shū.\nA: Wǒ kàn de màn, xūyào yí duàn shíjiān.\nB: Méi guānxi, nǐ kěyǐ zài jiè yí cì.\nA: Tài hǎo le, wǒ hěn xǐhuan zhège túshūguǎn.",
+              "translation": {
+                "ru": "A: Здравствуйте, я хочу взять книгу об истории Китая.\nB: Как вам эта? В ней много рассказов и красивые картинки.\nA: Хорошо. Когда её нужно вернуть?\nB: Пятого числа следующего месяца. Помните о сроке, не забудьте вернуть.\nA: Я читаю медленно, мне нужно время.\nB: Ничего, можно продлить ещё раз.\nA: Отлично, мне очень нравится эта библиотека.",
+                "kk": "A: Сәлеметсіз бе, Қытай тарихы туралы кітап алғым келеді.\nB: Мынау қалай? Ішінде әңгіме көп, суреттері де әдемі.\nA: Жақсы. Қашан қайтару керек?\nB: Келесі айдың бесінде. Мерзімін есте сақтаңыз, қайтаруды ұмытпаңыз.\nA: Мен баяу оқимын, біраз уақыт керек.\nB: Оқасы жоқ, тағы бір рет алуға болады.\nA: Тамаша, маған бұл кітапхана өте ұнайды.",
+                "en": "A: Hello, I’d like to borrow a book about Chinese history.\nB: How about this one? It has many stories and beautiful pictures.\nA: Very good. When must I return it?\nB: On the 5th of next month. Please remember the date and don’t forget to return it.\nA: I read slowly, I need some time.\nB: That’s all right, you can borrow it once more.\nA: Great, I like this library a lot."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "library-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "借 — брать на время; давать на время; 还 — возвращать; 忘记 — забывать; 记得 — помнить.",
+                "kk": "借 — уақытша алу; уақытша беру; 还 — қайтару; 忘记 — ұмыту; 记得 — есте сақтау.",
+                "en": "借 — to borrow; to lend; 还 — to return; 忘记 — to forget; 记得 — to remember."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "借",
+                    "kk": "借",
+                    "en": "借"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "还",
+                    "kk": "还",
+                    "en": "还"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "忘记",
+                    "kk": "忘记",
+                    "en": "忘记"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "记得",
+                    "kk": "记得",
+                    "en": "记得"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возвращать",
+                    "kk": "қайтару",
+                    "en": "to return"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "забывать",
+                    "kk": "ұмыту",
+                    "en": "to forget"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "помнить",
+                    "kk": "есте сақтау",
+                    "en": "to remember"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "брать на время; давать на время",
+                    "kk": "уақытша алу; уақытша беру",
+                    "en": "to borrow; to lend"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "library-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «рассказ о Китае»?",
+                "kk": "«Қытай туралы әңгіме» қалай айтылады?",
+                "en": "How do you say “a story about China”?"
+              },
+              "explanation": {
+                "ru": "关于 + тема + 的 + слово.",
+                "kk": "关于 + тақырып + 的 + сөз.",
+                "en": "关于 + topic + 的 + noun."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "故事关于的中国",
+                    "kk": "故事关于的中国",
+                    "en": "故事关于的中国"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "中国关于故事",
+                    "kk": "中国关于故事",
+                    "en": "中国关于故事"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "关于中国的故事",
+                    "kk": "关于中国的故事",
+                    "en": "关于中国的故事"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "library-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ты обязан завтра вернуть книгу».",
+                "kk": "«Сен ертең кітапты қайтаруға міндеттісің» сөйлемін құрастырыңыз (сен, ертең…).",
+                "en": "Build “You must return the book tomorrow” (you, tomorrow…)."
+              },
+              "explanation": {
+                "ru": "必须 стоит перед глаголом: 必须还书.",
+                "kk": "必须 етістіктің алдында тұрады: 必须还书.",
+                "en": "必须 goes before the verb: 必须还书."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "还",
+                    "kk": "还",
+                    "en": "还"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "必须",
+                    "kk": "必须",
+                    "en": "必须"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "你明天",
+                    "kk": "你明天",
+                    "en": "你明天"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "library-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не забудь вернуть книгу»: 别___还书。",
+                "kk": "«Кітапты қайтаруды ұмытпа»: 别___还书。",
+                "en": "“Don’t forget to return the book”: 别___还书。"
+              },
+              "explanation": {
+                "ru": "别忘记 + глагол — не забудь сделать.",
+                "kk": "别忘记 + етістік — істеуді ұмытпа.",
+                "en": "别忘记 + verb: don’t forget to do it."
+              },
+              "kind": "gap",
+              "accepted": [
+                "忘记"
+              ]
+            },
+            {
+              "id": "library-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «библиотека».",
+                "kk": "Иероглифпен жазыңыз: «кітапхана».",
+                "en": "Write in Chinese characters: “library”."
+              },
+              "explanation": {
+                "ru": "图书馆 (túshūguǎn) — библиотека.",
+                "kk": "图书馆 (túshūguǎn) — кітапхана.",
+                "en": "图书馆 (túshūguǎn) — library."
+              },
+              "kind": "input",
+              "accepted": [
+                "图书馆"
+              ]
+            },
+            {
+              "id": "library-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "B: 这本书你星期三借的，下个星期三必须还。 На сколько дней взяли книгу?",
+                "kk": "B: 这本书你星期三借的，下个星期三必须还。 Кітап неше күнге берілді?",
+                "en": "B: 这本书你星期三借的，下个星期三必须还。 For how many days is the book borrowed?"
+              },
+              "explanation": {
+                "ru": "От среды до следующей среды — неделя.",
+                "kk": "Сәрсенбіден келесі сәрсенбіге дейін — бір апта.",
+                "en": "From Wednesday to next Wednesday is a week."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "7",
+                    "kk": "7",
+                    "en": "7"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "3",
+                    "kk": "3",
+                    "en": "3"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "30",
+                    "kk": "30",
+                    "en": "30"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-meeting",
+      "draft": {
+        "title": {
+          "ru": "Совещание",
+          "kk": "Жиналыс",
+          "en": "The meeting"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: передать просьбу руководителя, обсудить проблему и согласиться с решением.",
+                "kk": "Мақсат: басшының талабын жеткізу, мәселені талқылау және шешіммен келісу.",
+                "en": "Goal: pass on a manager’s request, discuss a problem and agree on a solution."
+              },
+              "hanzi": "经理同意我们的办法。",
+              "pinyin": "Jīnglǐ tóngyì wǒmen de bànfǎ.",
+              "translation": {
+                "ru": "Менеджер согласен с нашим способом.",
+                "kk": "Менеджер біздің тәсілімізбен келіседі.",
+                "en": "The manager agrees with our solution."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "办公室",
+                  "pinyin": "bàngōngshì",
+                  "translation": {
+                    "ru": "офис, кабинет",
+                    "kk": "кеңсе, кабинет",
+                    "en": "office"
+                  }
+                },
+                {
+                  "hanzi": "经理",
+                  "pinyin": "jīnglǐ",
+                  "translation": {
+                    "ru": "менеджер, управляющий",
+                    "kk": "менеджер, басқарушы",
+                    "en": "manager"
+                  }
+                },
+                {
+                  "hanzi": "会议",
+                  "pinyin": "huìyì",
+                  "translation": {
+                    "ru": "совещание, собрание",
+                    "kk": "жиналыс",
+                    "en": "meeting"
+                  }
+                },
+                {
+                  "hanzi": "电子邮件",
+                  "pinyin": "diànzǐ yóujiàn",
+                  "translation": {
+                    "ru": "электронное письмо",
+                    "kk": "электрондық хат",
+                    "en": "email"
+                  }
+                },
+                {
+                  "hanzi": "解决",
+                  "pinyin": "jiějué",
+                  "translation": {
+                    "ru": "решать (проблему)",
+                    "kk": "шешу (мәселені)",
+                    "en": "to solve"
+                  }
+                },
+                {
+                  "hanzi": "办法",
+                  "pinyin": "bànfǎ",
+                  "translation": {
+                    "ru": "способ, решение",
+                    "kk": "тәсіл, амал",
+                    "en": "way, solution"
+                  }
+                },
+                {
+                  "hanzi": "完成",
+                  "pinyin": "wánchéng",
+                  "translation": {
+                    "ru": "завершать, выполнять",
+                    "kk": "аяқтау, орындау",
+                    "en": "to complete"
+                  }
+                },
+                {
+                  "hanzi": "决定",
+                  "pinyin": "juédìng",
+                  "translation": {
+                    "ru": "решать, решение",
+                    "kk": "шешім қабылдау, шешім",
+                    "en": "to decide, decision"
+                  }
+                },
+                {
+                  "hanzi": "重要",
+                  "pinyin": "zhòngyào",
+                  "translation": {
+                    "ru": "важный",
+                    "kk": "маңызды",
+                    "en": "important"
+                  }
+                },
+                {
+                  "hanzi": "同意",
+                  "pinyin": "tóngyì",
+                  "translation": {
+                    "ru": "соглашаться",
+                    "kk": "келісу",
+                    "en": "to agree"
+                  }
+                },
+                {
+                  "hanzi": "要求",
+                  "pinyin": "yāoqiú",
+                  "translation": {
+                    "ru": "требовать, требование",
+                    "kk": "талап ету, талап",
+                    "en": "to require, requirement"
+                  }
+                },
+                {
+                  "hanzi": "迟到",
+                  "pinyin": "chídào",
+                  "translation": {
+                    "ru": "опаздывать",
+                    "kk": "кешігу",
+                    "en": "to be late"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "要求, 决定, 同意 + действие",
+                "kk": "要求, 决定, 同意 + әрекет",
+                "en": "要求, 决定, 同意 + action"
+              },
+              "text": {
+                "ru": "要求 + кого + глагол: 经理要求我们九点到 — менеджер требует, чтобы мы пришли в девять. 决定 + глагол — «решить что-то сделать»: 我决定去北京. Проблему решают другим словом — 解决: 解决问题. 同意 + с чем: 我同意你的办法. Отрицание: 不同意.",
+                "kk": "要求 + кімнен + етістік: 经理要求我们九点到 — менеджер тоғызда келуімізді талап етеді. 决定 + етістік — «бірдеңе істеуге шешім қабылдау»: 我决定去北京. Мәселені шешу үшін басқа сөз бар — 解决: 解决问题. 同意 + немен келісу: 我同意你的办法. Болымсыз түрі: 不同意.",
+                "en": "要求 + whom + verb: 经理要求我们九点到, the manager requires us to arrive at nine. 决定 + verb is to decide to do something: 我决定去北京. For problems use a different word, 解决: 解决问题. 同意 + what you agree with: 我同意你的办法. The negative is 不同意."
+              },
+              "hanzi": "经理要求大家做什么？　他要求我们星期五完成工作。",
+              "pinyin": "Jīnglǐ yāoqiú dàjiā zuò shénme?　Tā yāoqiú wǒmen xīngqīwǔ wánchéng gōngzuò.",
+              "translation": {
+                "ru": "Что требует менеджер?　Он требует закончить работу в пятницу.",
+                "kk": "Менеджер не талап етеді?　Ол жұмысты жұма күні аяқтауды талап етеді.",
+                "en": "What does the manager ask for?　He asks us to finish the work on Friday."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：经理要求大家九点到办公室，别迟到。\nB：有什么重要的事情？\nA：有一个会议，我们要决定怎么解决这个问题。\nB：我有一个办法，已经写在电子邮件里了。\nA：经理看了，他同意你的办法。\nB：太好了！这个工作我们星期五就能完成。",
+              "pinyin": "A: Jīnglǐ yāoqiú dàjiā jiǔ diǎn dào bàngōngshì, bié chídào.\nB: Yǒu shénme zhòngyào de shìqing?\nA: Yǒu yí ge huìyì, wǒmen yào juédìng zěnme jiějué zhège wèntí.\nB: Wǒ yǒu yí ge bànfǎ, yǐjīng xiě zài diànzǐ yóujiàn lǐ le.\nA: Jīnglǐ kàn le, tā tóngyì nǐ de bànfǎ.\nB: Tài hǎo le! Zhège gōngzuò wǒmen xīngqīwǔ jiù néng wánchéng.",
+              "translation": {
+                "ru": "A: Менеджер требует, чтобы все были в офисе в девять, не опаздывай.\nB: Что-то важное?\nA: Будет совещание, нужно решить, как справиться с этой проблемой.\nB: У меня есть способ, я уже описал его в электронном письме.\nA: Менеджер прочитал и согласен с твоим способом.\nB: Отлично! Тогда мы закончим эту работу уже в пятницу.",
+                "kk": "A: Менеджер бәрінің тоғызда кеңседе болуын талап етеді, кешікпе.\nB: Маңызды шаруа бар ма?\nA: Жиналыс болады, бұл мәселені қалай шешетінімізді анықтауымыз керек.\nB: Менде бір тәсіл бар, оны электрондық хатта жазып қойдым.\nA: Менеджер оқыды, ол сенің тәсіліңмен келіседі.\nB: Тамаша! Онда бұл жұмысты жұма күні-ақ аяқтай аламыз.",
+                "en": "A: The manager wants everyone in the office at nine, don’t be late.\nB: Is it something important?\nA: There is a meeting, we need to decide how to solve this problem.\nB: I have a solution, I’ve already written it in an email.\nA: The manager has read it and agrees with your solution.\nB: Great! Then we can finish this work by Friday."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "meeting-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "经理 — менеджер, управляющий; 会议 — совещание, собрание; 办法 — способ, решение; 电子邮件 — электронное письмо.",
+                "kk": "经理 — менеджер, басқарушы; 会议 — жиналыс; 办法 — тәсіл, амал; 电子邮件 — электрондық хат.",
+                "en": "经理 — manager; 会议 — meeting; 办法 — way, solution; 电子邮件 — email."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "经理",
+                    "kk": "经理",
+                    "en": "经理"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "会议",
+                    "kk": "会议",
+                    "en": "会议"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "办法",
+                    "kk": "办法",
+                    "en": "办法"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "电子邮件",
+                    "kk": "电子邮件",
+                    "en": "电子邮件"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "совещание, собрание",
+                    "kk": "жиналыс",
+                    "en": "meeting"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "способ, решение",
+                    "kk": "тәсіл, амал",
+                    "en": "way, solution"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "электронное письмо",
+                    "kk": "электрондық хат",
+                    "en": "email"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "менеджер, управляющий",
+                    "kk": "менеджер, басқарушы",
+                    "en": "manager"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "meeting-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «решить проблему»?",
+                "kk": "«Мәселені шешу» қалай айтылады?",
+                "en": "How do you say “to solve a problem”?"
+              },
+              "explanation": {
+                "ru": "Проблему — 解决, а 决定 — принять решение, выбрать.",
+                "kk": "Мәселені — 解决, ал 决定 — шешім қабылдау, таңдау.",
+                "en": "Use 解决 for a problem; 决定 is to make a decision."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "决定问题",
+                    "kk": "决定问题",
+                    "en": "决定问题"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "解决问题",
+                    "kk": "解决问题",
+                    "en": "解决问题"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "同意问题",
+                    "kk": "同意问题",
+                    "en": "同意问题"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "meeting-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Менеджер требует, чтобы мы закончили работу».",
+                "kk": "«Менеджер бізден жұмысты аяқтауды талап етеді» сөйлемін құрастырыңыз.",
+                "en": "Build “The manager requires us to finish the work”."
+              },
+              "explanation": {
+                "ru": "要求 + кого + глагол.",
+                "kk": "要求 + кімнен + етістік.",
+                "en": "要求 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "工作",
+                    "kk": "工作",
+                    "en": "工作"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完成",
+                    "kk": "完成",
+                    "en": "完成"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "要求",
+                    "kk": "要求",
+                    "en": "要求"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "经理",
+                    "kk": "经理",
+                    "en": "经理"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "meeting-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это очень важное дело»: 这是很___的事情。",
+                "kk": "«Бұл өте маңызды іс»: 这是很___的事情。",
+                "en": "“This is a very important matter”: 这是很___的事情。"
+              },
+              "explanation": {
+                "ru": "重要 (zhòngyào) — важный.",
+                "kk": "重要 (zhòngyào) — маңызды.",
+                "en": "重要 (zhòngyào) is important."
+              },
+              "kind": "gap",
+              "accepted": [
+                "重要"
+              ]
+            },
+            {
+              "id": "meeting-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «опаздывать».",
+                "kk": "Иероглифпен жазыңыз: «кешігу».",
+                "en": "Write in Chinese characters: “to be late”."
+              },
+              "explanation": {
+                "ru": "迟到 (chídào) — опаздывать.",
+                "kk": "迟到 (chídào) — кешігу.",
+                "en": "迟到 (chídào) — to be late."
+              },
+              "kind": "input",
+              "accepted": [
+                "迟到"
+              ]
+            },
+            {
+              "id": "meeting-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 会议九点开始，现在九点十分，他还没来。 Что с ним?",
+                "kk": "A: 会议九点开始，现在九点十分，他还没来。 Оған не болды?",
+                "en": "A: 会议九点开始，现在九点十分，他还没来。 What about him?"
+              },
+              "explanation": {
+                "ru": "Совещание началось в 9:00, а в 9:10 его ещё нет: 他迟到了.",
+                "kk": "Жиналыс 9:00-де басталды, 9:10-да ол әлі жоқ: 他迟到了.",
+                "en": "The meeting began at 9:00 and at 9:10 he is not there: 他迟到了."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он пришёл рано",
+                    "kk": "Ол ерте келді",
+                    "en": "He came early"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он ушёл с совещания",
+                    "kk": "Ол жиналыстан кетті",
+                    "en": "He left the meeting"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он опаздывает",
+                    "kk": "Ол кешігіп жатыр",
+                    "en": "He is late"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-plans",
+      "draft": {
+        "title": {
+          "ru": "Планы на будущее",
+          "kk": "Болашақ жоспарлары",
+          "en": "Plans for the future"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о планах, назвать цель и объяснить свой выбор.",
+                "kk": "Мақсат: жоспарлар туралы айту, мақсатты атау және таңдауыңызды түсіндіру.",
+                "en": "Goal: talk about plans, name a purpose and explain your choice."
+              },
+              "hanzi": "我打算去中国留学。",
+              "pinyin": "Wǒ dǎsuàn qù Zhōngguó liú xué.",
+              "translation": {
+                "ru": "Я собираюсь поехать учиться в Китай.",
+                "kk": "Мен Қытайға оқуға бармақпын.",
+                "en": "I plan to study in China."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "打算",
+                  "pinyin": "dǎsuàn",
+                  "translation": {
+                    "ru": "собираться, планировать",
+                    "kk": "ниеттену, жоспарлау",
+                    "en": "to plan"
+                  }
+                },
+                {
+                  "hanzi": "留学",
+                  "pinyin": "liú xué",
+                  "translation": {
+                    "ru": "учиться за границей",
+                    "kk": "шетелде оқу",
+                    "en": "to study abroad"
+                  }
+                },
+                {
+                  "hanzi": "机会",
+                  "pinyin": "jīhuì",
+                  "translation": {
+                    "ru": "возможность, шанс",
+                    "kk": "мүмкіндік",
+                    "en": "chance, opportunity"
+                  }
+                },
+                {
+                  "hanzi": "选择",
+                  "pinyin": "xuǎnzé",
+                  "translation": {
+                    "ru": "выбирать, выбор",
+                    "kk": "таңдау",
+                    "en": "to choose, choice"
+                  }
+                },
+                {
+                  "hanzi": "愿意",
+                  "pinyin": "yuànyì",
+                  "translation": {
+                    "ru": "быть согласным, хотеть",
+                    "kk": "ықылас білдіру, қалау",
+                    "en": "to be willing"
+                  }
+                },
+                {
+                  "hanzi": "为了",
+                  "pinyin": "wèile",
+                  "translation": {
+                    "ru": "ради, чтобы",
+                    "kk": "үшін",
+                    "en": "in order to, for"
+                  }
+                },
+                {
+                  "hanzi": "相信",
+                  "pinyin": "xiāngxìn",
+                  "translation": {
+                    "ru": "верить",
+                    "kk": "сену",
+                    "en": "to believe"
+                  }
+                },
+                {
+                  "hanzi": "参加",
+                  "pinyin": "cānjiā",
+                  "translation": {
+                    "ru": "участвовать",
+                    "kk": "қатысу",
+                    "en": "to take part"
+                  }
+                },
+                {
+                  "hanzi": "比赛",
+                  "pinyin": "bǐsài",
+                  "translation": {
+                    "ru": "соревнование, конкурс",
+                    "kk": "жарыс, байқау",
+                    "en": "competition"
+                  }
+                },
+                {
+                  "hanzi": "终于",
+                  "pinyin": "zhōngyú",
+                  "translation": {
+                    "ru": "наконец",
+                    "kk": "ақырында",
+                    "en": "finally"
+                  }
+                },
+                {
+                  "hanzi": "最后",
+                  "pinyin": "zuìhòu",
+                  "translation": {
+                    "ru": "последний; в конце",
+                    "kk": "соңғы; соңында",
+                    "en": "last; in the end"
+                  }
+                },
+                {
+                  "hanzi": "影响",
+                  "pinyin": "yǐngxiǎng",
+                  "translation": {
+                    "ru": "влиять, влияние",
+                    "kk": "әсер ету, әсер",
+                    "en": "to influence, influence"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель с 为了",
+                "kk": "为了 арқылы мақсат",
+                "en": "Purpose with 为了"
+              },
+              "text": {
+                "ru": "为了 + цель стоит в начале: 为了提高水平，我每天练习 — чтобы повысить уровень, я занимаюсь каждый день. Причину вводит 因为, а цель — 为了. 终于 — «наконец» о долгожданном: 考试终于完了. 最后 — «в итоге, последним»: 最后，我选择了北京.",
+                "kk": "为了 + мақсат сөйлемнің басында тұрады: 为了提高水平，我每天练习 — деңгейімді арттыру үшін күн сайын жаттығамын. Себепті 因为, ал мақсатты 为了 білдіреді. 终于 — көптен күткен нәрсе туралы «ақырында»: 考试终于完了. 最后 — «соңында»: 最后，我选择了北京.",
+                "en": "为了 + purpose comes first: 为了提高水平，我每天练习, to raise my level I practise every day. 因为 gives a reason, 为了 a purpose. 终于 is finally for something long awaited: 考试终于完了. 最后 is in the end: 最后，我选择了北京."
+              },
+              "hanzi": "你为什么每天锻炼？　为了参加比赛。",
+              "pinyin": "Nǐ wèi shénme měi tiān duànliàn?　Wèile cānjiā bǐsài.",
+              "translation": {
+                "ru": "Почему ты тренируешься каждый день?　Чтобы участвовать в соревнованиях.",
+                "kk": "Неге күн сайын жаттығасың?　Жарысқа қатысу үшін.",
+                "en": "Why do you train every day?　To take part in a competition."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：考试终于完了！你有什么打算？\nB：为了提高中文水平，我打算去中国留学。\nA：你爸爸妈妈愿意让你去吗？\nB：愿意。他们不想影响我，最后让我选择。\nA：我相信你能学好。下个月有中文比赛，你参加吗？\nB：参加！这是一个好机会。",
+              "pinyin": "A: Kǎoshì zhōngyú wán le! Nǐ yǒu shénme dǎsuàn?\nB: Wèile tígāo zhōngwén shuǐpíng, wǒ dǎsuàn qù Zhōngguó liú xué.\nA: Nǐ bàba māma yuànyì ràng nǐ qù ma?\nB: Yuànyì. Tāmen bù xiǎng yǐngxiǎng wǒ, zuìhòu ràng wǒ xuǎnzé.\nA: Wǒ xiāngxìn nǐ néng xuéhǎo. Xià ge yuè yǒu zhōngwén bǐsài, nǐ cānjiā ma?\nB: Cānjiā! Zhè shì yí ge hǎo jīhuì.",
+              "translation": {
+                "ru": "A: Экзамены наконец закончились! Какие у тебя планы?\nB: Чтобы повысить уровень китайского, я собираюсь учиться в Китае.\nA: Родители согласны тебя отпустить?\nB: Согласны. Они не хотели на меня влиять и в итоге дали мне выбрать.\nA: Я верю, что у тебя всё получится. В следующем месяце конкурс китайского, ты участвуешь?\nB: Участвую! Это хорошая возможность.",
+                "kk": "A: Емтихан ақырында бітті! Қандай жоспарың бар?\nB: Қытай тілі деңгейімді арттыру үшін Қытайға оқуға бармақпын.\nA: Ата-анаң жіберуге келісе ме?\nB: Келіседі. Олар маған әсер еткісі келмеді, соңында таңдауды өзіме берді.\nA: Жақсы оқитыныңа сенемін. Келесі айда қытай тілі байқауы бар, қатысасың ба?\nB: Қатысамын! Бұл — жақсы мүмкіндік.",
+                "en": "A: The exams are finally over! What are your plans?\nB: To improve my Chinese, I plan to study in China.\nA: Are your parents willing to let you go?\nB: Yes. They didn’t want to influence me and in the end let me choose.\nA: I believe you’ll do well. There is a Chinese competition next month, will you take part?\nB: I will! It’s a good opportunity."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "plans-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "留学 — учиться за границей; 机会 — возможность, шанс; 比赛 — соревнование, конкурс; 影响 — влиять, влияние.",
+                "kk": "留学 — шетелде оқу; 机会 — мүмкіндік; 比赛 — жарыс, байқау; 影响 — әсер ету, әсер.",
+                "en": "留学 — to study abroad; 机会 — chance, opportunity; 比赛 — competition; 影响 — to influence, influence."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "留学",
+                    "kk": "留学",
+                    "en": "留学"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "机会",
+                    "kk": "机会",
+                    "en": "机会"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "比赛",
+                    "kk": "比赛",
+                    "en": "比赛"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "影响",
+                    "kk": "影响",
+                    "en": "影响"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возможность, шанс",
+                    "kk": "мүмкіндік",
+                    "en": "chance, opportunity"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "соревнование, конкурс",
+                    "kk": "жарыс, байқау",
+                    "en": "competition"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "влиять, влияние",
+                    "kk": "әсер ету, әсер",
+                    "en": "to influence, influence"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "учиться за границей",
+                    "kk": "шетелде оқу",
+                    "en": "to study abroad"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "plans-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Чтобы повысить уровень, я занимаюсь каждый день»: ___提高水平，我每天练习。",
+                "kk": "«Деңгейімді арттыру үшін күн сайын жаттығамын»: ___提高水平，我每天练习。",
+                "en": "“To raise my level I practise every day”: ___提高水平，我每天练习。"
+              },
+              "explanation": {
+                "ru": "Цель вводит 为了.",
+                "kk": "Мақсатты 为了 білдіреді.",
+                "en": "为了 introduces a purpose."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "为了",
+                    "kk": "为了",
+                    "en": "为了"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "终于",
+                    "kk": "终于",
+                    "en": "终于"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "最后",
+                    "kk": "最后",
+                    "en": "最后"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "plans-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я собираюсь участвовать в соревновании».",
+                "kk": "«Мен жарысқа қатыспақпын» сөйлемін құрастырыңыз.",
+                "en": "Build “I plan to take part in the competition”."
+              },
+              "explanation": {
+                "ru": "打算 + глагол — собираться сделать.",
+                "kk": "打算 + етістік — істеуге ниеттену.",
+                "en": "打算 + verb: to plan to do."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "比赛",
+                    "kk": "比赛",
+                    "en": "比赛"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "参加",
+                    "kk": "参加",
+                    "en": "参加"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "打算",
+                    "kk": "打算",
+                    "en": "打算"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "plans-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Наконец-то он пришёл!»: 他___来了！",
+                "kk": "«Ол ақырында келді!»: 他___来了！",
+                "en": "“He has finally come!”: 他___来了！"
+              },
+              "explanation": {
+                "ru": "终于 — наконец, о долгожданном.",
+                "kk": "终于 — ақырында, көптен күткен нәрсе туралы.",
+                "en": "终于 is finally, for something long awaited."
+              },
+              "kind": "gap",
+              "accepted": [
+                "终于"
+              ]
+            },
+            {
+              "id": "plans-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «верить».",
+                "kk": "Иероглифпен жазыңыз: «сену».",
+                "en": "Write in Chinese characters: “to believe”."
+              },
+              "explanation": {
+                "ru": "相信 (xiāngxìn) — верить.",
+                "kk": "相信 (xiāngxìn) — сену.",
+                "en": "相信 (xiāngxìn) — to believe."
+              },
+              "kind": "input",
+              "accepted": [
+                "相信"
+              ]
+            },
+            {
+              "id": "plans-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 Что будет изучать A?",
+                "kk": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 A не оқиды?",
+                "en": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 What will A study?"
+              },
+              "explanation": {
+                "ru": "最后我选择了中文 — в итоге я выбрал китайский.",
+                "kk": "最后我选择了中文 — соңында мен қытай тілін таңдадым.",
+                "en": "最后我选择了中文 means in the end I chose Chinese."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Историю",
+                    "kk": "Тарих",
+                    "en": "History"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Китайский",
+                    "kk": "Қытай тілі",
+                    "en": "Chinese"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Математику",
+                    "kk": "Математика",
+                    "en": "Maths"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk3-module3-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 3, модуль 3",
+          "kk": "Қорытынды тест: HSK 3, 3-модуль",
+          "en": "Final quiz: HSK 3, module 3"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 11–15 раздела HSK 3: школа, урок китайского, библиотека, совещание и планы. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 3.",
+                "kk": "Тестте HSK 3 бөлімінің 11–15 сабақтары бойынша 10 тапсырма бар: мектеп, қытай тілі сабағы, кітапхана, жиналыс және жоспарлар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 3 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 11–15 of the HSK 3 section: school, Chinese class, the library, meetings and plans. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 3 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "school-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он учит нас китайскому»?",
+                "kk": "«Ол бізге қытай тілін үйретеді» қалай айтылады?",
+                "en": "How do you say “He teaches us Chinese”?"
+              },
+              "explanation": {
+                "ru": "教 + кого + чему: 教我们汉语.",
+                "kk": "教 + кімді + неге: 教我们汉语.",
+                "en": "教 + whom + what: 教我们汉语."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他教汉语我们。",
+                    "kk": "他教汉语我们。",
+                    "en": "他教汉语我们。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他教我们汉语。",
+                    "kk": "他教我们汉语。",
+                    "en": "他教我们汉语。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他给教我们汉语。",
+                    "kk": "他给教我们汉语。",
+                    "en": "他给教我们汉语。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "school-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу повысить уровень китайского».",
+                "kk": "«Мен қытай тілі деңгейімді арттырғым келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to improve my Chinese level”."
+              },
+              "explanation": {
+                "ru": "提高 стоит перед тем, что повышают: 提高汉语水平.",
+                "kk": "提高 арттырылатын нәрсенің алдында тұрады: 提高汉语水平.",
+                "en": "提高 goes before what is improved: 提高汉语水平."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "水平",
+                    "kk": "水平",
+                    "en": "水平"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "汉语",
+                    "kk": "汉语",
+                    "en": "汉语"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "提高",
+                    "kk": "提高",
+                    "en": "提高"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "chinese-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Впишите один иероглиф: «Это упражнение очень трудное»: 这个练习很___。",
+                "kk": "Бір иероглиф жазыңыз: «Бұл жаттығу өте қиын»: 这个练习很___。",
+                "en": "Fill in one character: “This exercise is very difficult”: 这个练习很___。"
+              },
+              "explanation": {
+                "ru": "难 (nán) — трудный.",
+                "kk": "难 (nán) — қиын.",
+                "en": "难 (nán) is difficult."
+              },
+              "kind": "gap",
+              "accepted": [
+                "难"
+              ]
+            },
+            {
+              "id": "chinese-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 老师讲得很清楚，但是练习很难。 Что говорит A?",
+                "kk": "A: 老师讲得很清楚，但是练习很难。 A не айтады?",
+                "en": "A: 老师讲得很清楚，但是练习很难。 What does A say?"
+              },
+              "explanation": {
+                "ru": "练习很难 — упражнения трудные, а объясняет учитель чётко.",
+                "kk": "练习很难 — жаттығулар қиын, ал мұғалім анық түсіндіреді.",
+                "en": "练习很难 means the exercises are difficult; the teacher is clear."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учитель объясняет непонятно",
+                    "kk": "Мұғалім түсініксіз түсіндіреді",
+                    "en": "The teacher is unclear"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Упражнения трудные",
+                    "kk": "Жаттығулар қиын",
+                    "en": "The exercises are difficult"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Упражнений нет",
+                    "kk": "Жаттығу жоқ",
+                    "en": "There are no exercises"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "library-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "借 — брать на время; давать на время; 还 — возвращать; 忘记 — забывать; 记得 — помнить.",
+                "kk": "借 — уақытша алу; уақытша беру; 还 — қайтару; 忘记 — ұмыту; 记得 — есте сақтау.",
+                "en": "借 — to borrow; to lend; 还 — to return; 忘记 — to forget; 记得 — to remember."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "借",
+                    "kk": "借",
+                    "en": "借"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "还",
+                    "kk": "还",
+                    "en": "还"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "忘记",
+                    "kk": "忘记",
+                    "en": "忘记"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "记得",
+                    "kk": "记得",
+                    "en": "记得"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возвращать",
+                    "kk": "қайтару",
+                    "en": "to return"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "забывать",
+                    "kk": "ұмыту",
+                    "en": "to forget"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "помнить",
+                    "kk": "есте сақтау",
+                    "en": "to remember"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "брать на время; давать на время",
+                    "kk": "уақытша алу; уақытша беру",
+                    "en": "to borrow; to lend"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "library-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «рассказ о Китае»?",
+                "kk": "«Қытай туралы әңгіме» қалай айтылады?",
+                "en": "How do you say “a story about China”?"
+              },
+              "explanation": {
+                "ru": "关于 + тема + 的 + слово.",
+                "kk": "关于 + тақырып + 的 + сөз.",
+                "en": "关于 + topic + 的 + noun."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "故事关于的中国",
+                    "kk": "故事关于的中国",
+                    "en": "故事关于的中国"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "中国关于故事",
+                    "kk": "中国关于故事",
+                    "en": "中国关于故事"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "关于中国的故事",
+                    "kk": "关于中国的故事",
+                    "en": "关于中国的故事"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "meeting-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Менеджер требует, чтобы мы закончили работу».",
+                "kk": "«Менеджер бізден жұмысты аяқтауды талап етеді» сөйлемін құрастырыңыз.",
+                "en": "Build “The manager requires us to finish the work”."
+              },
+              "explanation": {
+                "ru": "要求 + кого + глагол.",
+                "kk": "要求 + кімнен + етістік.",
+                "en": "要求 + whom + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "工作",
+                    "kk": "工作",
+                    "en": "工作"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完成",
+                    "kk": "完成",
+                    "en": "完成"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "要求",
+                    "kk": "要求",
+                    "en": "要求"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "经理",
+                    "kk": "经理",
+                    "en": "经理"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "meeting-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это очень важное дело»: 这是很___的事情。",
+                "kk": "«Бұл өте маңызды іс»: 这是很___的事情。",
+                "en": "“This is a very important matter”: 这是很___的事情。"
+              },
+              "explanation": {
+                "ru": "重要 (zhòngyào) — важный.",
+                "kk": "重要 (zhòngyào) — маңызды.",
+                "en": "重要 (zhòngyào) is important."
+              },
+              "kind": "gap",
+              "accepted": [
+                "重要"
+              ]
+            },
+            {
+              "id": "plans-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 Что будет изучать A?",
+                "kk": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 A не оқиды?",
+                "en": "A: 爸爸想让我学历史，妈妈想让我学数学，最后我选择了中文。 What will A study?"
+              },
+              "explanation": {
+                "ru": "最后我选择了中文 — в итоге я выбрал китайский.",
+                "kk": "最后我选择了中文 — соңында мен қытай тілін таңдадым.",
+                "en": "最后我选择了中文 means in the end I chose Chinese."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Историю",
+                    "kk": "Тарих",
+                    "en": "History"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Китайский",
+                    "kk": "Қытай тілі",
+                    "en": "Chinese"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Математику",
+                    "kk": "Математика",
+                    "en": "Maths"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "plans-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «верить».",
+                "kk": "Иероглифпен жазыңыз: «сену».",
+                "en": "Write in Chinese characters: “to believe”."
+              },
+              "explanation": {
+                "ru": "相信 (xiāngxìn) — верить.",
+                "kk": "相信 (xiāngxìn) — сену.",
+                "en": "相信 (xiāngxìn) — to believe."
+              },
+              "kind": "input",
+              "accepted": [
+                "相信"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

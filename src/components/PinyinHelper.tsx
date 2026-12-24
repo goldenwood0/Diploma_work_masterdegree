@@ -22,7 +22,7 @@ export default function PinyinHelper({ onPick, onErase, disabled }: { onPick: (h
           placeholder="nihao" className="w-full rounded-lg border border-border bg-background p-3 text-lg" /></label>
       {query.trim() && (results.length
         ? <div className="flex flex-wrap gap-2" aria-label={t('Подходящие иероглифы')} role="group">
-          {results.map(entry => <button key={entry.hanzi} type="button" disabled={disabled} onClick={() => { onPick(entry.hanzi); setQuery(''); }}
+          {results.map(entry => <button key={entry.hanzi + entry.key} type="button" disabled={disabled} onClick={() => { onPick(entry.hanzi); setQuery(''); }}
             className="flex min-h-12 flex-col items-center justify-center rounded-lg border border-border bg-card px-4 py-1 hover:border-primary disabled:opacity-40">
             <span lang="zh" className="text-xl">{entry.hanzi}</span><span className="text-xs text-foreground/65">{entry.pinyin}</span></button>)}
         </div>

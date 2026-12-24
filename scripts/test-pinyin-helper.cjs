@@ -1,4 +1,4 @@
-// Every text answer of the HSK 1 and HSK 2 lessons must be typeable with the built-in pinyin helper.
+// Every text answer of the lessons must be typeable with the built-in pinyin helper.
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const vm = require('node:vm');
@@ -25,7 +25,8 @@ function walk(node) {
   if (Array.isArray(node.accepted)) accepted.push(...node.accepted);
   Object.values(node).forEach(walk);
 }
-for (const file of ['docs/hsk1-audit/proposed-content.json', 'docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json', 'docs/hsk2-content/module1.json', 'docs/hsk2-content/module2.json', 'docs/hsk2-content/module3.json']) walk(JSON.parse(fs.readFileSync(file, 'utf8')));
+const files = ['hsk1', 'hsk2', 'hsk3'].flatMap(level => fs.readdirSync(`docs/${level}-content`).filter(name => /^module\d+\.json$/.test(name)).map(name => `docs/${level}-content/${name}`));
+for (const file of ['docs/hsk1-audit/proposed-content.json', ...files]) walk(JSON.parse(fs.readFileSync(file, 'utf8')));
 for (const match of fs.readFileSync('server/seed-quizzes.ts', 'utf8').matchAll(/accepted: \[([^\]]*)\]/g)) accepted.push(...[...match[1].matchAll(/'([^']+)'/g)].map(m => m[1]));
 const hanziAnswers = [...new Set(accepted.filter(a => /^\p{Script=Han}+$/u.test(a)))];
 assert.ok(hanziAnswers.length > 10);
