@@ -2,7 +2,7 @@
 
 No third-party packages: a .docx is a ZIP of WordprocessingML files written here directly.
 Usage: python scripts/hsk1-review-docx.py  ->  docs/hsk1-content/REVIEW_SHEET.docx
-       python scripts/hsk1-review-docx.py 2 out.docx  ->  the same sheet for HSK 2
+       python scripts/hsk1-review-docx.py 2 out.docx  ->  the same sheet for HSK 2 (or 3)
 """
 import json
 import sys
@@ -22,19 +22,18 @@ NOTES = [
     ('哪儿', 'В ответах принимается и вариант 哪里.'),
 ]
 LEVEL = sys.argv[1] if len(sys.argv) > 1 else '1'
-if LEVEL == '2':
-    FILES = [
-        ('HSK 2, модуль 1 (уроки 1–5 и тест)', 'docs/hsk2-content/module1.json'),
-        ('HSK 2, модуль 2 (уроки 6–10 и тест)', 'docs/hsk2-content/module2.json'),
-        ('HSK 2, модуль 3 (уроки 11–14 и тест)', 'docs/hsk2-content/module3.json'),
-    ]
+if LEVEL != '1':
+    MODULES = {'2': ['1–5', '6–10', '11–14'], '3': ['1–5', '6–10', '11–15', '16–20', '21–25']}[LEVEL]
+    FILES = [(f'HSK {LEVEL}, модуль {n} (уроки {lessons} и тест)', f'docs/hsk{LEVEL}-content/module{n}.json')
+             for n, lessons in enumerate(MODULES, 1)]
     OUT = sys.argv[2]
     NOTES = [
         NOTES[0],
         ('Тоны', 'В записи отражено изменение тонов 不 и 一: 不要 bú yào, 一起 yìqǐ, 一下 yíxià.'),
         ('Порядок', 'В заданиях «порядок» принимается один вариант. Отметьте, если возможен и другой.'),
-        ('宾馆', 'В ответе «гостиница» принимается и вариант 饭店.'),
     ]
+    if LEVEL == '2':
+        NOTES.append(('宾馆', 'В ответе «гостиница» принимается и вариант 饭店.'))
 KINDS = {'choice': 'выбор', 'match': 'сопоставление', 'order': 'порядок', 'gap': 'пропуск', 'input': 'ввод', 'dictation': 'диктант'}
 PAGE_W, PAGE_H, MARGIN = 16838, 11906, 850  # A4 landscape, ~1.5 cm margins (twips)
 TEXT_W = PAGE_W - 2 * MARGIN

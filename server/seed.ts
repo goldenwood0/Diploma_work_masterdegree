@@ -216,17 +216,17 @@ try {
         title: l("Первое знакомство", "Алғашқы танысу", "First introductions"),
       },
     })
-    // HSK 2 lessons are loaded from docs/hsk2-content; the seed only creates their unit.
-    await tx.courseUnit.upsert({
-      where: { id: "hsk2-main" },
-      update: {},
-      create: {
-        id: "hsk2-main",
-        levelId: "hsk-2",
-        position: 0,
-        title: l("Повседневная жизнь", "Күнделікті өмір", "Everyday life"),
-      },
-    })
+    // Lessons above HSK 1 are loaded from docs/hskN-content; the seed only creates their units.
+    const units = [
+      { number: 2, title: l("Повседневная жизнь", "Күнделікті өмір", "Everyday life") },
+      { number: 3, title: l("Город, учёба и люди", "Қала, оқу және адамдар", "City, study and people") },
+    ]
+    for (const { number, title } of units)
+      await tx.courseUnit.upsert({
+        where: { id: `hsk${number}-main` },
+        update: {},
+        create: { id: `hsk${number}-main`, levelId: `hsk-${number}`, position: 0, title },
+      })
     let prerequisiteId: string | null = null
     for (const [position, lesson] of lessons.entries()) {
       const stored: { id: string } = await tx.lesson.upsert({
