@@ -1,0 +1,2856 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-computer",
+      "draft": {
+        "title": {
+          "ru": "Компьютер",
+          "kk": "Компьютер",
+          "en": "The computer"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: объяснить, что случилось с компьютером, и попросить помощи.",
+                "kk": "Мақсат: компьютерге не болғанын түсіндіріп, көмек сұрау.",
+                "en": "Goal: explain a computer problem and ask for help."
+              },
+              "hanzi": "我不小心删除了文件。",
+              "pinyin": "Wǒ bù xiǎoxīn shānchú le wénjiàn.",
+              "translation": {
+                "ru": "Я случайно удалил файл.",
+                "kk": "Мен байқаусызда файлды өшіріп тастадым.",
+                "en": "I deleted the file by accident."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "软件",
+                  "pinyin": "ruǎnjiàn",
+                  "translation": {
+                    "ru": "программа, софт",
+                    "kk": "бағдарлама",
+                    "en": "software"
+                  }
+                },
+                {
+                  "hanzi": "硬件",
+                  "pinyin": "yìngjiàn",
+                  "translation": {
+                    "ru": "железо (компьютера)",
+                    "kk": "жабдық (компьютер)",
+                    "en": "hardware"
+                  }
+                },
+                {
+                  "hanzi": "键盘",
+                  "pinyin": "jiànpán",
+                  "translation": {
+                    "ru": "клавиатура",
+                    "kk": "пернетақта",
+                    "en": "keyboard"
+                  }
+                },
+                {
+                  "hanzi": "鼠标",
+                  "pinyin": "shǔbiāo",
+                  "translation": {
+                    "ru": "мышь (компьютерная)",
+                    "kk": "тінтуір (компьютер)",
+                    "en": "mouse (computer)"
+                  }
+                },
+                {
+                  "hanzi": "网络",
+                  "pinyin": "wǎngluò",
+                  "translation": {
+                    "ru": "сеть, интернет",
+                    "kk": "желі, интернет",
+                    "en": "network, internet"
+                  }
+                },
+                {
+                  "hanzi": "下载",
+                  "pinyin": "xiàzài",
+                  "translation": {
+                    "ru": "скачать",
+                    "kk": "жүктеп алу",
+                    "en": "to download"
+                  }
+                },
+                {
+                  "hanzi": "删除",
+                  "pinyin": "shānchú",
+                  "translation": {
+                    "ru": "удалить",
+                    "kk": "өшіру",
+                    "en": "to delete"
+                  }
+                },
+                {
+                  "hanzi": "搜索",
+                  "pinyin": "sōusuǒ",
+                  "translation": {
+                    "ru": "искать (в сети)",
+                    "kk": "іздеу (желіде)",
+                    "en": "to search"
+                  }
+                },
+                {
+                  "hanzi": "数据",
+                  "pinyin": "shùjù",
+                  "translation": {
+                    "ru": "данные",
+                    "kk": "деректер",
+                    "en": "data"
+                  }
+                },
+                {
+                  "hanzi": "文件",
+                  "pinyin": "wénjiàn",
+                  "translation": {
+                    "ru": "файл, документ",
+                    "kk": "файл, құжат",
+                    "en": "file, document"
+                  }
+                },
+                {
+                  "hanzi": "系统",
+                  "pinyin": "xìtǒng",
+                  "translation": {
+                    "ru": "система",
+                    "kk": "жүйе",
+                    "en": "system"
+                  }
+                },
+                {
+                  "hanzi": "粘贴",
+                  "pinyin": "zhāntiē",
+                  "translation": {
+                    "ru": "вставить; приклеить",
+                    "kk": "қою; жапсыру",
+                    "en": "to paste; to stick"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Глагол + 掉: 删掉, 忘掉",
+                "kk": "Етістік + 掉: 删掉, 忘掉",
+                "en": "Verb + 掉: 删掉, 忘掉"
+              },
+              "text": {
+                "ru": "掉 после глагола — «насовсем, прочь»: 删掉文件, 忘掉密码, 扔掉. Если действие случайное, добавляют 不小心: 我不小心把数据删掉了. 从网上下载 — скачать из сети. 网络 — сеть и связь (网络不好), 互联网 — сам интернет.",
+                "kk": "Етістіктен кейінгі 掉 — «біржола, жойып»: 删掉文件, 忘掉密码, 扔掉. Кездейсоқ болса, 不小心 қосады: 我不小心把数据删掉了. 从网上下载 — желіден жүктеу. 网络 — желі мен байланыс (网络不好), 互联网 — интернеттің өзі.",
+                "en": "掉 after a verb is “away, for good”: 删掉文件, 忘掉密码, 扔掉. For an accident add 不小心: 我不小心把数据删掉了. 从网上下载 is to download. 网络 is the network and connection (网络不好), 互联网 the internet itself."
+              },
+              "hanzi": "别把重要的数据删掉。",
+              "pinyin": "Bié bǎ zhòngyào de shùjù shāndiào.",
+              "translation": {
+                "ru": "Не удаляй важные данные.",
+                "kk": "Маңызды деректерді өшіріп тастама.",
+                "en": "Don’t delete important data."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我的电脑怎么这么慢？\nB：可能是系统太旧了。硬件没问题吧？\nA：没问题，键盘和鼠标都是新买的。\nB：那重新装一下系统。先把文件和数据存好。\nA：糟糕，我不小心删掉了一个文件！\nB：别着急，网上有一个软件可以找回来。你搜索一下，然后下载。\nA：网络太慢了……好了！名字怎么写？\nB：不用写，我发给你，你粘贴就行。",
+              "pinyin": "A: Wǒ de diànnǎo zěnme zhème màn?\nB: Kěnéng shì xìtǒng tài jiù le. Yìngjiàn méi wèntí ba?\nA: Méi wèntí, jiànpán hé shǔbiāo dōu shì xīn mǎi de.\nB: Nà chóngxīn zhuāng yíxià xìtǒng. Xiān bǎ wénjiàn hé shùjù cúnhǎo.\nA: Zāogāo, wǒ bù xiǎoxīn shāndiào le yí ge wénjiàn!\nB: Bié zháojí, wǎngshàng yǒu yí ge ruǎnjiàn kěyǐ zhǎo huílai. Nǐ sōusuǒ yíxià, ránhòu xiàzài.\nA: Wǎngluò tài màn le…… Hǎo le! Míngzi zěnme xiě?\nB: Búyòng xiě, wǒ fā gěi nǐ, nǐ zhāntiē jiù xíng.",
+              "translation": {
+                "ru": "A: Почему мой компьютер такой медленный?\nB: Наверное, система старая. Железо в порядке?\nA: Да, клавиатура и мышь новые.\nB: Тогда переустанови систему. Сначала сохрани файлы и данные.\nA: Ужас, я случайно удалил файл!\nB: Не волнуйся, в сети есть программа, которая его вернёт. Найди и скачай.\nA: Интернет такой медленный… Готово! Как пишется название?\nB: Не надо писать, я пришлю, а ты вставь.",
+                "kk": "A: Компьютерім неге сонша баяу?\nB: Жүйесі ескірген шығар. Жабдығы дұрыс па?\nA: Дұрыс, пернетақта мен тінтуірді жаңа алдым.\nB: Онда жүйені қайта орнат. Алдымен файлдар мен деректерді сақтап қой.\nA: Сұмдық, байқамай бір файлды өшіріп қойдым!\nB: Сабыр ет, желіде қайтарып алатын бағдарлама бар. Іздеп, жүктеп ал.\nA: Интернет тым баяу… Болды! Атауы қалай жазылады?\nB: Жазудың керегі жоқ, мен жіберемін, сен қоя салсаң болды.",
+                "en": "A: Why is my computer so slow?\nB: Maybe the system is too old. Is the hardware all right?\nA: Yes, the keyboard and mouse are new.\nB: Then reinstall the system. Save your files and data first.\nA: Oh no, I’ve deleted a file by accident!\nB: Don’t panic, there’s software online that can bring it back. Search for it and download it.\nA: The network is so slow… Done! How do you spell the name?\nB: No need to type it, I’ll send it and you just paste."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "computer-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "软件 — программа, софт; 键盘 — клавиатура; 鼠标 — мышь (компьютерная); 数据 — данные.",
+                "kk": "软件 — бағдарлама; 键盘 — пернетақта; 鼠标 — тінтуір (компьютер); 数据 — деректер.",
+                "en": "软件 — software; 键盘 — keyboard; 鼠标 — mouse (computer); 数据 — data."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "软件",
+                    "kk": "软件",
+                    "en": "软件"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "键盘",
+                    "kk": "键盘",
+                    "en": "键盘"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "鼠标",
+                    "kk": "鼠标",
+                    "en": "鼠标"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "数据",
+                    "kk": "数据",
+                    "en": "数据"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "клавиатура",
+                    "kk": "пернетақта",
+                    "en": "keyboard"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мышь (компьютерная)",
+                    "kk": "тінтуір (компьютер)",
+                    "en": "mouse (computer)"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "данные",
+                    "kk": "деректер",
+                    "en": "data"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "программа, софт",
+                    "kk": "бағдарлама",
+                    "en": "software"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "computer-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я случайно удалил файл»?",
+                "kk": "«Байқаусызда файлды өшіріп тастадым» қалай айтылады?",
+                "en": "How do you say “I accidentally deleted the file”?"
+              },
+              "explanation": {
+                "ru": "不小心 + 把 + что + глагол + 掉.",
+                "kk": "不小心 + 把 + нені + етістік + 掉.",
+                "en": "不小心 + 把 + thing + verb + 掉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不小心把文件删掉了。",
+                    "kk": "我不小心把文件删掉了。",
+                    "en": "我不小心把文件删掉了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我把不小心文件删掉了。",
+                    "kk": "我把不小心文件删掉了。",
+                    "en": "我把不小心文件删掉了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我文件把删掉不小心了。",
+                    "kk": "我文件把删掉不小心了。",
+                    "en": "我文件把删掉不小心了。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "computer-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я скачал песню из интернета».",
+                "kk": "«Мен интернеттен ән жүктеп алдым» сөйлемін құрастырыңыз.",
+                "en": "Build “I downloaded a song from the internet”."
+              },
+              "explanation": {
+                "ru": "从 + откуда + глагол + что.",
+                "kk": "从 + қайдан + етістік + не.",
+                "en": "从 + source + verb + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一首歌",
+                    "kk": "一首歌",
+                    "en": "一首歌"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "下载了",
+                    "kk": "下载了",
+                    "en": "下载了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "从网上",
+                    "kk": "从网上",
+                    "en": "从网上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "computer-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Поищи в сети этот адрес»: 你在网上___一下这个地址。",
+                "kk": "«Бұл мекенжайды желіден іздеп көр»: 你在网上___一下这个地址。",
+                "en": "“Search for this address online”: 你在网上___一下这个地址。"
+              },
+              "explanation": {
+                "ru": "搜索 — искать в сети.",
+                "kk": "搜索 — желіден іздеу.",
+                "en": "搜索: to search online."
+              },
+              "kind": "gap",
+              "accepted": [
+                "搜索",
+                "找"
+              ]
+            },
+            {
+              "id": "computer-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «скачать».",
+                "kk": "Иероглифпен жазыңыз: «жүктеп алу».",
+                "en": "Write in Chinese characters: “to download”."
+              },
+              "explanation": {
+                "ru": "下载 (xiàzài) — скачать.",
+                "kk": "下载 (xiàzài) — жүктеп алу.",
+                "en": "下载 (xiàzài) — to download."
+              },
+              "kind": "input",
+              "accepted": [
+                "下载"
+              ]
+            },
+            {
+              "id": "computer-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这儿网络不好，文件发不出去。 Почему файл не отправляется?",
+                "kk": "A: 这儿网络不好，文件发不出去。 Файл неге жіберілмейді?",
+                "en": "A: 这儿网络不好，文件发不出去。 Why can’t the file be sent?"
+              },
+              "explanation": {
+                "ru": "网络不好 — плохая связь.",
+                "kk": "网络不好 — байланыс нашар.",
+                "en": "网络不好: a bad connection."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Файл удалён",
+                    "kk": "Файл өшірілген",
+                    "en": "It was deleted"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Плохая связь",
+                    "kk": "Байланыс нашар",
+                    "en": "The connection is bad"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Сломалась клавиатура",
+                    "kk": "Пернетақта сынған",
+                    "en": "The keyboard is broken"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-devices",
+      "draft": {
+        "title": {
+          "ru": "Техника",
+          "kk": "Техника",
+          "en": "Gadgets"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, какое устройство не работает и почему.",
+                "kk": "Мақсат: қай құрылғы неге істемейтінін айту.",
+                "en": "Goal: say which device isn’t working and why."
+              },
+              "hanzi": "手机没电了，充电器呢？",
+              "pinyin": "Shǒujī méi diàn le, chōngdiànqì ne?",
+              "translation": {
+                "ru": "Телефон разрядился. Где зарядка?",
+                "kk": "Телефонның қуаты бітті, зарядтағыш қайда?",
+                "en": "My phone is dead, where’s the charger?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "充电器",
+                  "pinyin": "chōngdiànqì",
+                  "translation": {
+                    "ru": "зарядное устройство",
+                    "kk": "зарядтағыш",
+                    "en": "charger"
+                  }
+                },
+                {
+                  "hanzi": "电池",
+                  "pinyin": "diànchí",
+                  "translation": {
+                    "ru": "батарейка, аккумулятор",
+                    "kk": "батарея",
+                    "en": "battery"
+                  }
+                },
+                {
+                  "hanzi": "设备",
+                  "pinyin": "shèbèi",
+                  "translation": {
+                    "ru": "оборудование, устройство",
+                    "kk": "жабдық, құрылғы",
+                    "en": "equipment"
+                  }
+                },
+                {
+                  "hanzi": "光盘",
+                  "pinyin": "guāngpán",
+                  "translation": {
+                    "ru": "компакт-диск",
+                    "kk": "компакт-диск",
+                    "en": "disc, CD"
+                  }
+                },
+                {
+                  "hanzi": "麦克风",
+                  "pinyin": "màikèfēng",
+                  "translation": {
+                    "ru": "микрофон",
+                    "kk": "микрофон",
+                    "en": "microphone"
+                  }
+                },
+                {
+                  "hanzi": "录音",
+                  "pinyin": "lùyīn",
+                  "translation": {
+                    "ru": "записывать звук; запись",
+                    "kk": "дыбыс жазу; жазба",
+                    "en": "to record; recording"
+                  }
+                },
+                {
+                  "hanzi": "信号",
+                  "pinyin": "xìnhào",
+                  "translation": {
+                    "ru": "сигнал, связь",
+                    "kk": "сигнал, байланыс",
+                    "en": "signal"
+                  }
+                },
+                {
+                  "hanzi": "数码",
+                  "pinyin": "shùmǎ",
+                  "translation": {
+                    "ru": "цифровой",
+                    "kk": "сандық, цифрлық",
+                    "en": "digital"
+                  }
+                },
+                {
+                  "hanzi": "频道",
+                  "pinyin": "píndào",
+                  "translation": {
+                    "ru": "канал (телевизионный)",
+                    "kk": "арна (теледидар)",
+                    "en": "channel"
+                  }
+                },
+                {
+                  "hanzi": "电台",
+                  "pinyin": "diàntái",
+                  "translation": {
+                    "ru": "радиостанция",
+                    "kk": "радиостанция",
+                    "en": "radio station"
+                  }
+                },
+                {
+                  "hanzi": "播放",
+                  "pinyin": "bōfàng",
+                  "translation": {
+                    "ru": "воспроизводить, передавать в эфир",
+                    "kk": "ойнату, эфирге беру",
+                    "en": "to play, to broadcast"
+                  }
+                },
+                {
+                  "hanzi": "自动",
+                  "pinyin": "zìdòng",
+                  "translation": {
+                    "ru": "автоматический",
+                    "kk": "автоматты",
+                    "en": "automatic"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "没 + 电 / 信号 и 自动 + глагол",
+                "kk": "没 + 电 / 信号 және 自动 + етістік",
+                "en": "没 + 电 / 信号 and 自动 + verb"
+              },
+              "text": {
+                "ru": "Что-то закончилось или пропало: 没电了, 没信号了 — 了 показывает перемену. 自动 + глагол — «само»: 门会自动关, 自动播放. 录音 отделяемое: 录一段音, 录了音. Счётные слова: 一节电池, 一张光盘, 一台设备. 播放 — воспроизвести, 广播 — радиовещание.",
+                "kk": "Бірдеңе бітті не жоғалды: 没电了, 没信号了 — 了 өзгерісті көрсетеді. 自动 + етістік — «өздігінен»: 门会自动关, 自动播放. 录音 бөлінеді: 录一段音, 录了音. Есептік сөздер: 一节电池, 一张光盘, 一台设备. 播放 — ойнату, 广播 — радио хабары.",
+                "en": "Something has run out: 没电了, 没信号了; 了 marks the change. 自动 + verb is “by itself”: 门会自动关, 自动播放. 录音 splits: 录一段音, 录了音. Measure words: 一节电池, 一张光盘, 一台设备. 播放 is to play, 广播 radio broadcasting."
+              },
+              "hanzi": "这个频道晚上自动播放音乐。",
+              "pinyin": "Zhège píndào wǎnshang zìdòng bōfàng yīnyuè.",
+              "translation": {
+                "ru": "Вечером этот канал автоматически передаёт музыку.",
+                "kk": "Бұл арна кешке музыканы автоматты түрде ойнатады.",
+                "en": "This channel plays music automatically at night."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在录音吗？这些设备真高级！\nB：对，我在帮一个电台做节目。你对着麦克风说几句吧。\nA：大家好……怎么没有声音？\nB：没电了，换一节电池就好了。\nA：节目什么时候播放？\nB：晚上八点，二号频道。到时候手机也能听，有信号就行。\nA：可以给我一张光盘吗？\nB：现在谁还用光盘！都是数码的，我把文件发给你，会自动下载。对了，我的充电器在你那儿吧？",
+              "pinyin": "A: Nǐ zài lùyīn ma? Zhèxiē shèbèi zhēn gāojí!\nB: Duì, wǒ zài bāng yí ge diàntái zuò jiémù. Nǐ duìzhe màikèfēng shuō jǐ jù ba.\nA: Dàjiā hǎo…… Zěnme méiyǒu shēngyīn?\nB: Méi diàn le, huàn yì jié diànchí jiù hǎo le.\nA: Jiémù shénme shíhou bōfàng?\nB: Wǎnshang bā diǎn, èr hào píndào. Dào shíhou shǒujī yě néng tīng, yǒu xìnhào jiù xíng.\nA: Kěyǐ gěi wǒ yì zhāng guāngpán ma?\nB: Xiànzài shéi hái yòng guāngpán! Dōu shì shùmǎ de, wǒ bǎ wénjiàn fā gěi nǐ, huì zìdòng xiàzài. Duì le, wǒ de chōngdiànqì zài nǐ nàr ba?",
+              "translation": {
+                "ru": "A: Ты записываешь звук? Какая у тебя крутая техника!\nB: Да, помогаю радиостанции с передачей. Скажи пару слов в микрофон.\nA: Всем привет… Почему нет звука?\nB: Разрядился. Поменяю батарейку, и всё.\nA: Когда передача в эфире?\nB: В восемь вечера, второй канал. Можно слушать и с телефона, была бы связь.\nA: Дашь мне диск?\nB: Кто сейчас пользуется дисками! Всё цифровое, пришлю файл, он скачается сам. Да, моя зарядка ведь у тебя?",
+                "kk": "A: Дыбыс жазып жатырсың ба? Жабдығың мықты екен!\nB: Иә, радиостанцияға бағдарлама жасауға көмектесіп жүрмін. Микрофонға бірдеңе айтшы.\nA: Сәлем баршаңызға… Неге дыбыс жоқ?\nB: Қуаты бітті, батареясын ауыстырсам болды.\nA: Бағдарлама қашан шығады?\nB: Кешкі сегізде, екінші арна. Телефоннан да тыңдауға болады, байланыс болса болды.\nA: Маған диск бере аласың ба?\nB: Қазір дискіні кім қолданады! Бәрі цифрлық, файлды жіберемін, өзі жүктеледі. Айтпақшы, зарядтағышым сенде ғой?",
+                "en": "A: Are you recording? This equipment is really advanced!\nB: Yes, I’m helping a radio station with a programme. Say a few words into the microphone.\nA: Hello everyone… Why is there no sound?\nB: The power’s gone, I’ll just change the battery.\nA: When is the programme on?\nB: Eight in the evening, channel two. You can listen on your phone too, as long as there’s a signal.\nA: Could you give me a disc?\nB: Who still uses discs! It’s all digital, I’ll send you the file and it downloads automatically. By the way, you have my charger, don’t you?"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "devices-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "电池 — батарейка, аккумулятор; 麦克风 — микрофон; 频道 — канал (телевизионный); 设备 — оборудование, устройство.",
+                "kk": "电池 — батарея; 麦克风 — микрофон; 频道 — арна (теледидар); 设备 — жабдық, құрылғы.",
+                "en": "电池 — battery; 麦克风 — microphone; 频道 — channel; 设备 — equipment."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "电池",
+                    "kk": "电池",
+                    "en": "电池"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "麦克风",
+                    "kk": "麦克风",
+                    "en": "麦克风"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "频道",
+                    "kk": "频道",
+                    "en": "频道"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "设备",
+                    "kk": "设备",
+                    "en": "设备"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "микрофон",
+                    "kk": "микрофон",
+                    "en": "microphone"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "канал (телевизионный)",
+                    "kk": "арна (теледидар)",
+                    "en": "channel"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "оборудование, устройство",
+                    "kk": "жабдық, құрылғы",
+                    "en": "equipment"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "батарейка, аккумулятор",
+                    "kk": "батарея",
+                    "en": "battery"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "devices-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Дверь закроется сама»?",
+                "kk": "«Есік өздігінен жабылады» қалай айтылады?",
+                "en": "How do you say “The door closes by itself”?"
+              },
+              "explanation": {
+                "ru": "自动 стоит перед глаголом.",
+                "kk": "自动 етістік алдында тұрады.",
+                "en": "自动 goes before the verb."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "门会关自动。",
+                    "kk": "门会关自动。",
+                    "en": "门会关自动。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "自动会门关。",
+                    "kk": "自动会门关。",
+                    "en": "自动会门关。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "门会自动关。",
+                    "kk": "门会自动关。",
+                    "en": "门会自动关。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "devices-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мой телефон разрядился».",
+                "kk": "«Менің телефонымның қуаты бітті» сөйлемін құрастырыңыз.",
+                "en": "Build “My phone has run out of power”."
+              },
+              "explanation": {
+                "ru": "没电了 — заряд кончился.",
+                "kk": "没电了 — қуаты бітті.",
+                "en": "没电了: out of power."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "电了",
+                    "kk": "电了",
+                    "en": "电了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "没",
+                    "kk": "没",
+                    "en": "没"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "手机",
+                    "kk": "手机",
+                    "en": "手机"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我的",
+                    "kk": "我的",
+                    "en": "我的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "devices-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В лифте нет связи»: 电梯里没有___。",
+                "kk": "«Лифтіде байланыс жоқ»: 电梯里没有___。",
+                "en": "“There’s no signal in the lift”: 电梯里没有___。"
+              },
+              "explanation": {
+                "ru": "没有信号 — нет сигнала.",
+                "kk": "没有信号 — сигнал жоқ.",
+                "en": "没有信号: no signal."
+              },
+              "kind": "gap",
+              "accepted": [
+                "信号"
+              ]
+            },
+            {
+              "id": "devices-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «сигнал, связь».",
+                "kk": "Иероглифпен жазыңыз: «сигнал, байланыс».",
+                "en": "Write in Chinese characters: “signal”."
+              },
+              "explanation": {
+                "ru": "信号 (xìnhào) — сигнал, связь.",
+                "kk": "信号 (xìnhào) — сигнал, байланыс.",
+                "en": "信号 (xìnhào) — signal."
+              },
+              "kind": "input",
+              "accepted": [
+                "信号"
+              ]
+            },
+            {
+              "id": "devices-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 老师说话的时候，我用手机录了音。 Что сделал A?",
+                "kk": "A: 老师说话的时候，我用手机录了音。 A не істеді?",
+                "en": "A: 老师说话的时候，我用手机录了音。 What did A do?"
+              },
+              "explanation": {
+                "ru": "录了音 — сделал запись.",
+                "kk": "录了音 — жазып алды.",
+                "en": "录了音: made a recording."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Записал звук",
+                    "kk": "Дыбысын жазып алды",
+                    "en": "Recorded the sound"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Позвонил учителю",
+                    "kk": "Мұғалімге қоңырау шалды",
+                    "en": "Called the teacher"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Слушал радио",
+                    "kk": "Радио тыңдады",
+                    "en": "Listened to the radio"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-media",
+      "draft": {
+        "title": {
+          "ru": "СМИ",
+          "kk": "БАҚ",
+          "en": "The media"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о новости и о том, где её узнали.",
+                "kk": "Мақсат: жаңалық пен оны қайдан білгеніңді айту.",
+                "en": "Goal: tell a piece of news and where you learned it."
+              },
+              "hanzi": "据报道，这位明星要来我们这儿。",
+              "pinyin": "Jù bàodào, zhè wèi míngxīng yào lái wǒmen zhèr.",
+              "translation": {
+                "ru": "По сообщениям прессы, эта звезда приедет к нам.",
+                "kk": "БАҚ хабарлауынша, бұл жұлдыз бізге келеді.",
+                "en": "According to reports, this star is coming here."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "媒体",
+                  "pinyin": "méitǐ",
+                  "translation": {
+                    "ru": "средства массовой информации",
+                    "kk": "бұқаралық ақпарат құралдары",
+                    "en": "the media"
+                  }
+                },
+                {
+                  "hanzi": "报社",
+                  "pinyin": "bàoshè",
+                  "translation": {
+                    "ru": "редакция газеты",
+                    "kk": "газет редакциясы",
+                    "en": "newspaper office"
+                  }
+                },
+                {
+                  "hanzi": "报道",
+                  "pinyin": "bàodào",
+                  "translation": {
+                    "ru": "сообщать (в прессе); репортаж",
+                    "kk": "хабарлау; репортаж",
+                    "en": "to report; news report"
+                  }
+                },
+                {
+                  "hanzi": "采访",
+                  "pinyin": "cǎifǎng",
+                  "translation": {
+                    "ru": "брать интервью; интервью",
+                    "kk": "сұхбат алу; сұхбат",
+                    "en": "to interview; interview"
+                  }
+                },
+                {
+                  "hanzi": "编辑",
+                  "pinyin": "biānjí",
+                  "translation": {
+                    "ru": "редактор; редактировать",
+                    "kk": "редактор; өңдеу",
+                    "en": "editor; to edit"
+                  }
+                },
+                {
+                  "hanzi": "发表",
+                  "pinyin": "fābiǎo",
+                  "translation": {
+                    "ru": "публиковать, высказывать",
+                    "kk": "жариялау, айту",
+                    "en": "to publish, to express"
+                  }
+                },
+                {
+                  "hanzi": "字幕",
+                  "pinyin": "zìmù",
+                  "translation": {
+                    "ru": "субтитры",
+                    "kk": "субтитр",
+                    "en": "subtitles"
+                  }
+                },
+                {
+                  "hanzi": "动画片",
+                  "pinyin": "dònghuàpiàn",
+                  "translation": {
+                    "ru": "мультфильм",
+                    "kk": "мультфильм",
+                    "en": "cartoon, animated film"
+                  }
+                },
+                {
+                  "hanzi": "明星",
+                  "pinyin": "míngxīng",
+                  "translation": {
+                    "ru": "звезда (знаменитость)",
+                    "kk": "жұлдыз (танымал адам)",
+                    "en": "star, celebrity"
+                  }
+                },
+                {
+                  "hanzi": "片",
+                  "pinyin": "piàn",
+                  "translation": {
+                    "ru": "счётное слово: ломтик, кусок, участок",
+                    "kk": "есептік сөз: тілім, бөлік",
+                    "en": "measure word: slice, stretch"
+                  }
+                },
+                {
+                  "hanzi": "浏览",
+                  "pinyin": "liúlǎn",
+                  "translation": {
+                    "ru": "просматривать",
+                    "kk": "шолып қарау",
+                    "en": "to browse"
+                  }
+                },
+                {
+                  "hanzi": "流传",
+                  "pinyin": "liúchuán",
+                  "translation": {
+                    "ru": "передаваться, ходить (о слухах, историях)",
+                    "kk": "таралу (әңгіме, аңыз)",
+                    "en": "to spread, to be handed down"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "对…进行采访 и 发表…看法",
+                "kk": "对…进行采访 және 发表…看法",
+                "en": "对…进行采访 and 发表…看法"
+              },
+              "text": {
+                "ru": "Интервью: 采访 + кого: 记者采访了他, официально 对他进行采访. 发表 + 文章/看法/意见 — опубликовать или высказать. 报道 читается bàodào. 片 — плоское и тонкое: 一片面包, 两片药, 一片叶子; о большом пространстве: 一片森林. 浏览网页 — просматривать страницы.",
+                "kk": "Сұхбат: 采访 + кімді: 记者采访了他, ресми түрі 对他进行采访. 发表 + 文章/看法/意见 — жариялау не айту. 报道 bàodào оқылады. 片 — жалпақ, жұқа зат: 一片面包, 两片药, 一片叶子; кең алқап: 一片森林. 浏览网页 — беттерді шолу.",
+                "en": "To interview: 采访 + person: 记者采访了他, formally 对他进行采访. 发表 + 文章/看法/意见 is to publish or voice. 报道 is read bàodào. 片 is for flat thin things: 一片面包, 两片药, 一片叶子; and a large stretch: 一片森林. 浏览网页 is to browse pages."
+              },
+              "hanzi": "她在杂志上发表了一篇文章。",
+              "pinyin": "Tā zài zázhì shang fābiǎo le yì piān wénzhāng.",
+              "translation": {
+                "ru": "Она опубликовала статью в журнале.",
+                "kk": "Ол журналда мақала жариялады.",
+                "en": "She published an article in a magazine."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：听说你在报社工作？\nB：对，我以前是记者，现在当编辑。\nA：你采访过明星吗？\nB：采访过几个。上个月我发表了一篇关于动画片的报道，很多人浏览。\nA：我也喜欢动画片，可是没有字幕就看不懂。\nB：慢慢来。吃片面包吧，咱们边吃边聊。\nA：网上流传说那位明星要结婚了，真的吗？\nB：别信，很多媒体的消息都是假的。",
+              "pinyin": "A: Tīngshuō nǐ zài bàoshè gōngzuò?\nB: Duì, wǒ yǐqián shì jìzhě, xiànzài dāng biānjí.\nA: Nǐ cǎifǎngguo míngxīng ma?\nB: Cǎifǎngguo jǐ ge. Shàng ge yuè wǒ fābiǎo le yì piān guānyú dònghuàpiàn de bàodào, hěn duō rén liúlǎn.\nA: Wǒ yě xǐhuan dònghuàpiàn, kěshì méiyǒu zìmù jiù kàn bu dǒng.\nB: Mànmàn lái. Chī piàn miànbāo ba, zánmen biān chī biān liáo.\nA: Wǎngshàng liúchuán shuō nà wèi míngxīng yào jiéhūn le, zhēn de ma?\nB: Bié xìn, hěn duō méitǐ de xiāoxi dōu shì jiǎ de.",
+              "translation": {
+                "ru": "A: Говорят, ты работаешь в газете?\nB: Да, раньше был журналистом, теперь редактор.\nA: Ты брал интервью у звёзд?\nB: У нескольких. В прошлом месяце вышел мой репортаж о мультфильмах, его многие посмотрели.\nA: Я тоже люблю мультфильмы, но без субтитров не понимаю.\nB: Не всё сразу. Съешь ломтик хлеба, поговорим за едой.\nA: В сети пишут, что та звезда выходит замуж. Правда?\nB: Не верь, у многих СМИ новости ложные.",
+                "kk": "A: Газетте жұмыс істейді екенсің?\nB: Иә, бұрын журналист болдым, қазір редактормын.\nA: Жұлдыздардан сұхбат алып көрдің бе?\nB: Бірнешеуінен алдым. Өткен айда мультфильм туралы репортажым шықты, көп адам қарады.\nA: Мен де мультфильмді жақсы көремін, бірақ субтитрсіз түсінбеймін.\nB: Біртіндеп болады. Бір тілім нан же, жеп отырып сөйлесейік.\nA: Желіде ана жұлдыз тұрмысқа шығады деп тарап жүр, рас па?\nB: Сенбе, көп БАҚ хабары өтірік.",
+                "en": "A: I hear you work at a newspaper?\nB: Yes, I used to be a reporter, now I’m an editor.\nA: Have you interviewed any stars?\nB: A few. Last month I published a report on cartoons that many people looked at.\nA: I like cartoons too, but I can’t follow them without subtitles.\nB: Take it slowly. Have a slice of bread, let’s chat while we eat.\nA: People online say that star is getting married, is it true?\nB: Don’t believe it, a lot of media news is false."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "media-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "媒体 — средства массовой информации; 采访 — брать интервью; интервью; 字幕 — субтитры; 明星 — звезда (знаменитость).",
+                "kk": "媒体 — бұқаралық ақпарат құралдары; 采访 — сұхбат алу; сұхбат; 字幕 — субтитр; 明星 — жұлдыз (танымал адам).",
+                "en": "媒体 — the media; 采访 — to interview; interview; 字幕 — subtitles; 明星 — star, celebrity."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "媒体",
+                    "kk": "媒体",
+                    "en": "媒体"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "采访",
+                    "kk": "采访",
+                    "en": "采访"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "字幕",
+                    "kk": "字幕",
+                    "en": "字幕"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "明星",
+                    "kk": "明星",
+                    "en": "明星"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "брать интервью; интервью",
+                    "kk": "сұхбат алу; сұхбат",
+                    "en": "to interview; interview"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "субтитры",
+                    "kk": "субтитр",
+                    "en": "subtitles"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "звезда (знаменитость)",
+                    "kk": "жұлдыз (танымал адам)",
+                    "en": "star, celebrity"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "средства массовой информации",
+                    "kk": "бұқаралық ақпарат құралдары",
+                    "en": "the media"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "media-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово у ломтика хлеба?",
+                "kk": "Нан тіліміне қай есептік сөз керек?",
+                "en": "Which measure word is for a slice of bread?"
+              },
+              "explanation": {
+                "ru": "片 — тонкий кусок.",
+                "kk": "片 — жұқа кесек.",
+                "en": "片: a thin slice."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一片面包",
+                    "kk": "一片面包",
+                    "en": "一片面包"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一朵面包",
+                    "kk": "一朵面包",
+                    "en": "一朵面包"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一匹面包",
+                    "kk": "一匹面包",
+                    "en": "一匹面包"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "media-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Журналист взял интервью у известного писателя».",
+                "kk": "«Журналист атақты жазушыдан сұхбат алды» сөйлемін құрастырыңыз.",
+                "en": "Build “The reporter interviewed a famous writer”."
+              },
+              "explanation": {
+                "ru": "采访 + кого, без предлога.",
+                "kk": "采访 + кімді, көмекші сөзсіз.",
+                "en": "采访 + person, no preposition."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "有名的作家",
+                    "kk": "有名的作家",
+                    "en": "有名的作家"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一位",
+                    "kk": "一位",
+                    "en": "一位"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "采访了",
+                    "kk": "采访了",
+                    "en": "采访了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "记者",
+                    "kk": "记者",
+                    "en": "记者"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "media-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он высказал своё мнение»: 他___了自己的看法。",
+                "kk": "«Ол өз пікірін айтты»: 他___了自己的看法。",
+                "en": "“He expressed his own view”: 他___了自己的看法。"
+              },
+              "explanation": {
+                "ru": "发表看法 — высказать мнение.",
+                "kk": "发表看法 — пікір айту.",
+                "en": "发表看法: to express a view."
+              },
+              "kind": "gap",
+              "accepted": [
+                "发表",
+                "说"
+              ]
+            },
+            {
+              "id": "media-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «мультфильм».",
+                "kk": "Иероглифпен жазыңыз: «мультфильм».",
+                "en": "Write in Chinese characters: “cartoon, animated film”."
+              },
+              "explanation": {
+                "ru": "动画片 (dònghuàpiàn) — мультфильм.",
+                "kk": "动画片 (dònghuàpiàn) — мультфильм.",
+                "en": "动画片 (dònghuàpiàn) — cartoon, animated film."
+              },
+              "kind": "input",
+              "accepted": [
+                "动画片"
+              ]
+            },
+            {
+              "id": "media-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个故事在农村流传了几百年。 Что известно об истории?",
+                "kk": "A: 这个故事在农村流传了几百年。 Бұл әңгіме туралы не белгілі?",
+                "en": "A: 这个故事在农村流传了几百年。 What do we know about the story?"
+              },
+              "explanation": {
+                "ru": "流传了几百年 — передаётся сотни лет.",
+                "kk": "流传了几百年 — жүздеген жыл таралған.",
+                "en": "流传了几百年: handed down for centuries."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Её написали недавно",
+                    "kk": "Жақында жазылған",
+                    "en": "It was written recently"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Её передают сотни лет",
+                    "kk": "Жүздеген жыл айтылып келеді",
+                    "en": "It’s been told for centuries"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Её показали по телевизору",
+                    "kk": "Теледидардан көрсеткен",
+                    "en": "It was on television"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-science",
+      "draft": {
+        "title": {
+          "ru": "Наука",
+          "kk": "Ғылым",
+          "en": "Science"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать ход опыта и его вывод.",
+                "kk": "Мақсат: тәжірибенің барысы мен қорытындысын сипаттау.",
+                "en": "Goal: describe an experiment and its conclusion."
+              },
+              "hanzi": "我们做了一个实验。",
+              "pinyin": "Wǒmen zuò le yí ge shíyàn.",
+              "translation": {
+                "ru": "Мы провели опыт.",
+                "kk": "Біз тәжірибе жасадық.",
+                "en": "We did an experiment."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "实验",
+                  "pinyin": "shíyàn",
+                  "translation": {
+                    "ru": "опыт, эксперимент",
+                    "kk": "тәжірибе, эксперимент",
+                    "en": "experiment"
+                  }
+                },
+                {
+                  "hanzi": "理论",
+                  "pinyin": "lǐlùn",
+                  "translation": {
+                    "ru": "теория",
+                    "kk": "теория",
+                    "en": "theory"
+                  }
+                },
+                {
+                  "hanzi": "物理",
+                  "pinyin": "wùlǐ",
+                  "translation": {
+                    "ru": "физика",
+                    "kk": "физика",
+                    "en": "physics"
+                  }
+                },
+                {
+                  "hanzi": "化学",
+                  "pinyin": "huàxué",
+                  "translation": {
+                    "ru": "химия",
+                    "kk": "химия",
+                    "en": "chemistry"
+                  }
+                },
+                {
+                  "hanzi": "发明",
+                  "pinyin": "fāmíng",
+                  "translation": {
+                    "ru": "изобрести; изобретение",
+                    "kk": "ойлап табу; өнертабыс",
+                    "en": "to invent; invention"
+                  }
+                },
+                {
+                  "hanzi": "逻辑",
+                  "pinyin": "luójí",
+                  "translation": {
+                    "ru": "логика",
+                    "kk": "логика",
+                    "en": "logic"
+                  }
+                },
+                {
+                  "hanzi": "分析",
+                  "pinyin": "fēnxī",
+                  "translation": {
+                    "ru": "анализировать; анализ",
+                    "kk": "талдау",
+                    "en": "to analyse; analysis"
+                  }
+                },
+                {
+                  "hanzi": "计算",
+                  "pinyin": "jìsuàn",
+                  "translation": {
+                    "ru": "вычислять",
+                    "kk": "есептеу",
+                    "en": "to calculate"
+                  }
+                },
+                {
+                  "hanzi": "观察",
+                  "pinyin": "guānchá",
+                  "translation": {
+                    "ru": "наблюдать",
+                    "kk": "бақылау",
+                    "en": "to observe"
+                  }
+                },
+                {
+                  "hanzi": "结论",
+                  "pinyin": "jiélùn",
+                  "translation": {
+                    "ru": "вывод",
+                    "kk": "қорытынды",
+                    "en": "conclusion"
+                  }
+                },
+                {
+                  "hanzi": "假设",
+                  "pinyin": "jiǎshè",
+                  "translation": {
+                    "ru": "гипотеза; предположим",
+                    "kk": "болжам; айталық",
+                    "en": "hypothesis; suppose"
+                  }
+                },
+                {
+                  "hanzi": "规律",
+                  "pinyin": "guīlǜ",
+                  "translation": {
+                    "ru": "закономерность; размеренный",
+                    "kk": "заңдылық; тұрақты",
+                    "en": "law, pattern; regular"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "根据…得出结论",
+                "kk": "根据…得出结论",
+                "en": "根据…得出结论"
+              },
+              "text": {
+                "ru": "Ход рассуждения: 观察 → 假设 → 实验 → 结论. «Прийти к выводу» — 得出结论: 根据实验，我们得出了结论. 发明 — создать новое (电话), 发现 — найти существующее (规律). 生活有规律 — размеренная жизнь. 有逻辑 — логично.",
+                "kk": "Ой барысы: 观察 → 假设 → 实验 → 结论. «Қорытындыға келу» — 得出结论: 根据实验，我们得出了结论. 发明 — жаңа нәрсе жасау (电话), 发现 — барды табу (规律). 生活有规律 — тұрақты өмір салты. 有逻辑 — қисынды.",
+                "en": "The line of reasoning: 观察 → 假设 → 实验 → 结论. To reach a conclusion is 得出结论: 根据实验，我们得出了结论. 发明 is to create something new (电话), 发现 to find what exists (规律). 生活有规律 is a regular life. 有逻辑 means logical."
+              },
+              "hanzi": "根据这些数据，可以得出结论。",
+              "pinyin": "Gēnjù zhèxiē shùjù, kěyǐ déchū jiélùn.",
+              "translation": {
+                "ru": "На основе этих данных можно сделать вывод.",
+                "kk": "Осы деректерге сүйеніп қорытынды жасауға болады.",
+                "en": "From these data we can draw a conclusion."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在写什么？\nB：一篇关于化学实验的文章。我先观察了三天，然后做了一个假设。\nA：结论是什么？\nB：还没有，数据太多，我正在分析和计算。\nA：我觉得物理更有意思，有理论，也有规律。\nB：物理要逻辑好，我不行。你知道电话是谁发明的吗？\nA：知道！可是那不是物理课，是历史课！\nB：好吧，那你帮我计算一下吧。",
+              "pinyin": "A: Nǐ zài xiě shénme?\nB: Yì piān guānyú huàxué shíyàn de wénzhāng. Wǒ xiān guānchá le sān tiān, ránhòu zuò le yí ge jiǎshè.\nA: Jiélùn shì shénme?\nB: Hái méiyǒu, shùjù tài duō, wǒ zhèngzài fēnxī hé jìsuàn.\nA: Wǒ juéde wùlǐ gèng yǒu yìsi, yǒu lǐlùn, yě yǒu guīlǜ.\nB: Wùlǐ yào luójí hǎo, wǒ bùxíng. Nǐ zhīdào diànhuà shì shéi fāmíng de ma?\nA: Zhīdào! Kěshì nà bú shì wùlǐ kè, shì lìshǐ kè!\nB: Hǎo ba, nà nǐ bāng wǒ jìsuàn yíxià ba.",
+              "translation": {
+                "ru": "A: Что ты пишешь?\nB: Статью о химическом опыте. Сначала три дня наблюдал, потом выдвинул гипотезу.\nA: И какой вывод?\nB: Пока никакого: данных слишком много, анализирую и считаю.\nA: По-моему, физика интереснее: там и теория, и закономерности.\nB: Для физики нужна хорошая логика, это не моё. Ты знаешь, кто изобрёл телефон?\nA: Знаю! Только это не физика, а история!\nB: Ладно, тогда помоги мне посчитать.",
+                "kk": "A: Не жазып отырсың?\nB: Химиялық тәжірибе туралы мақала. Алдымен үш күн бақыладым, сосын болжам жасадым.\nA: Қорытындысы қандай?\nB: Әлі жоқ, дерек тым көп, талдап, есептеп жатырмын.\nA: Маған физика қызықтырақ, теориясы да, заңдылығы да бар.\nB: Физикаға логика керек, менде жоқ. Телефонды кім ойлап тапқанын білесің бе?\nA: Білемін! Бірақ ол физика емес, тарих сабағы!\nB: Жарайды, онда маған есептеуге көмектес.",
+                "en": "A: What are you writing?\nB: An article about a chemistry experiment. I observed for three days, then made a hypothesis.\nA: What’s the conclusion?\nB: None yet, there’s too much data, I’m analysing and calculating.\nA: I find physics more interesting: it has theory and laws.\nB: Physics takes good logic, that’s not me. Do you know who invented the telephone?\nA: I do! But that’s not physics, it’s history!\nB: All right, then help me with the calculations."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "science-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "理论 — теория; 化学 — химия; 结论 — вывод; 规律 — закономерность; размеренный.",
+                "kk": "理论 — теория; 化学 — химия; 结论 — қорытынды; 规律 — заңдылық; тұрақты.",
+                "en": "理论 — theory; 化学 — chemistry; 结论 — conclusion; 规律 — law, pattern; regular."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "理论",
+                    "kk": "理论",
+                    "en": "理论"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "化学",
+                    "kk": "化学",
+                    "en": "化学"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "结论",
+                    "kk": "结论",
+                    "en": "结论"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "规律",
+                    "kk": "规律",
+                    "en": "规律"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "химия",
+                    "kk": "химия",
+                    "en": "chemistry"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вывод",
+                    "kk": "қорытынды",
+                    "en": "conclusion"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "закономерность; размеренный",
+                    "kk": "заңдылық; тұрақты",
+                    "en": "law, pattern; regular"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "теория",
+                    "kk": "теория",
+                    "en": "theory"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "science-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что люди сделали с телефоном?",
+                "kk": "Адамдар телефонды не істеді?",
+                "en": "What did people do with the telephone?"
+              },
+              "explanation": {
+                "ru": "Новое изобретают — 发明; существующее открывают — 发现.",
+                "kk": "Жаңаны ойлап табады — 发明; барды ашады — 发现.",
+                "en": "New things are invented, 发明; existing ones discovered, 发现."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "发现了电话",
+                    "kk": "发现了电话",
+                    "en": "发现了电话"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "发明了电话",
+                    "kk": "发明了电话",
+                    "en": "发明了电话"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "观察了电话",
+                    "kk": "观察了电话",
+                    "en": "观察了电话"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "science-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «На основе опыта мы сделали вывод».",
+                "kk": "«Тәжірибеге сүйеніп қорытынды жасадық» сөйлемін құрастырыңыз.",
+                "en": "Build “From the experiment we drew a conclusion”."
+              },
+              "explanation": {
+                "ru": "根据 + основание, … 得出结论.",
+                "kk": "根据 + негіз, … 得出结论.",
+                "en": "根据 + basis, … 得出结论."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "结论",
+                    "kk": "结论",
+                    "en": "结论"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得出了",
+                    "kk": "得出了",
+                    "en": "得出了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "根据实验，",
+                    "kk": "根据实验，",
+                    "en": "根据实验，"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "science-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он ложится и встаёт по режиму»: 他的生活很有___。",
+                "kk": "«Оның өмір салты тұрақты»: 他的生活很有___。",
+                "en": "“He leads a very regular life”: 他的生活很有___。"
+              },
+              "explanation": {
+                "ru": "有规律 — размеренный.",
+                "kk": "有规律 — тұрақты.",
+                "en": "有规律: regular."
+              },
+              "kind": "gap",
+              "accepted": [
+                "规律"
+              ]
+            },
+            {
+              "id": "science-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «опыт, эксперимент».",
+                "kk": "Иероглифпен жазыңыз: «тәжірибе, эксперимент».",
+                "en": "Write in Chinese characters: “experiment”."
+              },
+              "explanation": {
+                "ru": "实验 (shíyàn) — опыт, эксперимент.",
+                "kk": "实验 (shíyàn) — тәжірибе, эксперимент.",
+                "en": "实验 (shíyàn) — experiment."
+              },
+              "kind": "input",
+              "accepted": [
+                "实验"
+              ]
+            },
+            {
+              "id": "science-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他说的话没有逻辑，我听不懂。 Почему A не понимает?",
+                "kk": "A: 他说的话没有逻辑，我听不懂。 A неге түсінбейді?",
+                "en": "A: 他说的话没有逻辑，我听不懂。 Why doesn’t A understand?"
+              },
+              "explanation": {
+                "ru": "没有逻辑 — нелогично.",
+                "kk": "没有逻辑 — қисынсыз.",
+                "en": "没有逻辑: illogical."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Тот говорит быстро",
+                    "kk": "Ол тез сөйлейді",
+                    "en": "He talks fast"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Тот говорит тихо",
+                    "kk": "Ол ақырын сөйлейді",
+                    "en": "He talks quietly"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В его словах нет логики",
+                    "kk": "Сөзінде қисын жоқ",
+                    "en": "His words lack logic"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-progress",
+      "draft": {
+        "title": {
+          "ru": "Прогресс",
+          "kk": "Прогресс",
+          "en": "Progress"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, как меняется жизнь и что стоит улучшить.",
+                "kk": "Мақсат: өмір қалай өзгеріп жатқанын және нені жақсарту керегін айту.",
+                "en": "Goal: say how life is changing and what could be improved."
+              },
+              "hanzi": "这个设计很有创造力。",
+              "pinyin": "Zhège shèjì hěn yǒu chuàngzàolì.",
+              "translation": {
+                "ru": "Этот дизайн очень творческий.",
+                "kk": "Бұл дизайн өте шығармашылық.",
+                "en": "This design is very creative."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "现代",
+                  "pinyin": "xiàndài",
+                  "translation": {
+                    "ru": "современность, современный",
+                    "kk": "қазіргі заман, заманауи",
+                    "en": "modern (times)"
+                  }
+                },
+                {
+                  "hanzi": "时代",
+                  "pinyin": "shídài",
+                  "translation": {
+                    "ru": "эпоха, время",
+                    "kk": "дәуір, заман",
+                    "en": "era, age"
+                  }
+                },
+                {
+                  "hanzi": "创造",
+                  "pinyin": "chuàngzào",
+                  "translation": {
+                    "ru": "создавать, творить",
+                    "kk": "жасап шығару",
+                    "en": "to create"
+                  }
+                },
+                {
+                  "hanzi": "改进",
+                  "pinyin": "gǎijìn",
+                  "translation": {
+                    "ru": "усовершенствовать",
+                    "kk": "жетілдіру",
+                    "en": "to improve (methods, tools)"
+                  }
+                },
+                {
+                  "hanzi": "改善",
+                  "pinyin": "gǎishàn",
+                  "translation": {
+                    "ru": "улучшить (условия)",
+                    "kk": "жақсарту (жағдайды)",
+                    "en": "to improve (conditions)"
+                  }
+                },
+                {
+                  "hanzi": "完善",
+                  "pinyin": "wánshàn",
+                  "translation": {
+                    "ru": "совершенный; довести до ума",
+                    "kk": "кемел; толықтыру",
+                    "en": "complete; to perfect"
+                  }
+                },
+                {
+                  "hanzi": "功能",
+                  "pinyin": "gōngnéng",
+                  "translation": {
+                    "ru": "функция",
+                    "kk": "функция",
+                    "en": "function"
+                  }
+                },
+                {
+                  "hanzi": "设计",
+                  "pinyin": "shèjì",
+                  "translation": {
+                    "ru": "проектировать; дизайн",
+                    "kk": "жобалау; дизайн",
+                    "en": "to design; design"
+                  }
+                },
+                {
+                  "hanzi": "透明",
+                  "pinyin": "tòumíng",
+                  "translation": {
+                    "ru": "прозрачный",
+                    "kk": "мөлдір",
+                    "en": "transparent"
+                  }
+                },
+                {
+                  "hanzi": "伟大",
+                  "pinyin": "wěidà",
+                  "translation": {
+                    "ru": "великий",
+                    "kk": "ұлы",
+                    "en": "great"
+                  }
+                },
+                {
+                  "hanzi": "传播",
+                  "pinyin": "chuánbō",
+                  "translation": {
+                    "ru": "распространять",
+                    "kk": "тарату",
+                    "en": "to spread"
+                  }
+                },
+                {
+                  "hanzi": "设施",
+                  "pinyin": "shèshī",
+                  "translation": {
+                    "ru": "инфраструктура, сооружения",
+                    "kk": "инфрақұрылым, нысандар",
+                    "en": "facilities"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "改进, 改善, 完善",
+                "kk": "改进, 改善, 完善",
+                "en": "改进, 改善, 完善"
+              },
+              "text": {
+                "ru": "改进 + 方法/技术/设计 — усовершенствовать; 改善 + 条件/环境/生活/关系 — улучшить обстановку; 完善 + 制度/系统/设施 — дополнить до полноты. 随着时代的发展 — «с развитием эпохи», частое начало сочинений. 传播 — знания, новости, болезни.",
+                "kk": "改进 + 方法/技术/设计 — жетілдіру; 改善 + 条件/环境/生活/关系 — жағдайды жақсарту; 完善 + 系统/设施 — толықтыру. 随着时代的发展 — «заман дамыған сайын», шығарманың жиі басталуы. 传播 — білім, жаңалық, ауру тарату.",
+                "en": "改进 + 方法/技术/设计 is to refine; 改善 + 条件/环境/生活/关系 is to better conditions; 完善 + 系统/设施 is to make complete. 随着时代的发展, “as times develop”, often opens an essay. 传播 is for knowledge, news and disease."
+              },
+              "hanzi": "随着时代的发展，人们的生活改善了。",
+              "pinyin": "Suízhe shídài de fāzhǎn, rénmen de shēnghuó gǎishàn le.",
+              "translation": {
+                "ru": "С развитием эпохи жизнь людей улучшилась.",
+                "kk": "Заман дамыған сайын адамдардың өмірі жақсарды.",
+                "en": "As times have developed, people’s lives have improved."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你看这部手机，后面是透明的！\nB：设计真漂亮，有什么新功能？\nA：能自动翻译。现代技术真伟大！\nB：是啊，这个时代知识传播得太快了。\nA：不过这个功能还不完善，有时候翻译错。\nB：会慢慢改进的。我更关心别的，比如农村的医院和学校。\nA：对，那儿的设施应该改善。\nB：技术创造出来，就是要让大家生活得更好。",
+              "pinyin": "A: Nǐ kàn zhè bù shǒujī, hòumiàn shì tòumíng de!\nB: Shèjì zhēn piàoliang, yǒu shénme xīn gōngnéng?\nA: Néng zìdòng fānyì. Xiàndài jìshù zhēn wěidà!\nB: Shì a, zhège shídài zhīshi chuánbō de tài kuài le.\nA: Búguò zhège gōngnéng hái bù wánshàn, yǒu shíhou fānyì cuò.\nB: Huì mànmàn gǎijìn de. Wǒ gèng guānxīn bié de, bǐrú nóngcūn de yīyuàn hé xuéxiào.\nA: Duì, nàr de shèshī yīnggāi gǎishàn.\nB: Jìshù chuàngzào chūlai, jiùshì yào ràng dàjiā shēnghuó de gèng hǎo.",
+              "translation": {
+                "ru": "A: Посмотри на этот телефон, у него прозрачная задняя крышка!\nB: Красивый дизайн. А какие новые функции?\nA: Переводит автоматически. Современная техника — великая вещь!\nB: Да, в нашу эпоху знания распространяются очень быстро.\nA: Но функция ещё не доведена до ума, иногда переводит неверно.\nB: Постепенно усовершенствуют. Меня больше волнует другое, например больницы и школы в деревне.\nA: Да, там условия надо улучшать.\nB: Технику и создают для того, чтобы всем жилось лучше.",
+                "kk": "A: Мына телефонға қара, арты мөлдір!\nB: Дизайны әдемі, қандай жаңа функциясы бар?\nA: Автоматты аударады. Заманауи технология керемет!\nB: Иә, бұл заманда білім өте тез таралады.\nA: Бірақ бұл функция әлі кемел емес, кейде қате аударады.\nB: Біртіндеп жетілдіреді. Мені басқа нәрсе көбірек толғандырады, мысалы, ауылдың ауруханасы мен мектебі.\nA: Дұрыс, ондағы жағдайды жақсарту керек.\nB: Технология адамдардың өмірі жақсаруы үшін жасалады.",
+                "en": "A: Look at this phone, the back is transparent!\nB: Beautiful design. Any new functions?\nA: It translates automatically. Modern technology is great!\nB: Yes, knowledge spreads so fast in this age.\nA: But the function isn’t perfect yet, it sometimes translates wrongly.\nB: They’ll improve it gradually. I care more about other things, like hospitals and schools in the countryside.\nA: Right, the facilities there should be improved.\nB: Technology is created to make everyone’s life better."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "progress-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "时代 — эпоха, время; 功能 — функция; 透明 — прозрачный; 设施 — инфраструктура, сооружения.",
+                "kk": "时代 — дәуір, заман; 功能 — функция; 透明 — мөлдір; 设施 — инфрақұрылым, нысандар.",
+                "en": "时代 — era, age; 功能 — function; 透明 — transparent; 设施 — facilities."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "时代",
+                    "kk": "时代",
+                    "en": "时代"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "功能",
+                    "kk": "功能",
+                    "en": "功能"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "透明",
+                    "kk": "透明",
+                    "en": "透明"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "设施",
+                    "kk": "设施",
+                    "en": "设施"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "функция",
+                    "kk": "функция",
+                    "en": "function"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прозрачный",
+                    "kk": "мөлдір",
+                    "en": "transparent"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "инфраструктура, сооружения",
+                    "kk": "инфрақұрылым, нысандар",
+                    "en": "facilities"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "эпоха, время",
+                    "kk": "дәуір, заман",
+                    "en": "era, age"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "progress-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какая пара верна: «улучшить условия»?",
+                "kk": "«Жағдайды жақсарту» деген қай тіркес?",
+                "en": "Which pair means “to improve conditions”?"
+              },
+              "explanation": {
+                "ru": "改善 + 条件 / 环境 / 生活.",
+                "kk": "改善 + 条件 / 环境 / 生活.",
+                "en": "改善 + 条件 / 环境 / 生活."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "改善条件",
+                    "kk": "改善条件",
+                    "en": "改善条件"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "传播条件",
+                    "kk": "传播条件",
+                    "en": "传播条件"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "发明条件",
+                    "kk": "发明条件",
+                    "en": "发明条件"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "progress-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Жизнь людей улучшилась».",
+                "kk": "«Адамдардың өмірі жақсарды» сөйлемін құрастырыңыз.",
+                "en": "Build “People’s lives have improved”."
+              },
+              "explanation": {
+                "ru": "得到 + 了 + 改善 — книжный оборот.",
+                "kk": "得到 + 了 + 改善 — кітаби тіркес.",
+                "en": "得到 + 了 + 改善: a formal phrase."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "改善",
+                    "kk": "改善",
+                    "en": "改善"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得到了",
+                    "kk": "得到了",
+                    "en": "得到了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "生活",
+                    "kk": "生活",
+                    "en": "生活"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "人们的",
+                    "kk": "人们的",
+                    "en": "人们的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "progress-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«С развитием эпохи многое изменилось»: ___时代的发展，很多东西都变了。",
+                "kk": "«Заман дамыған сайын көп нәрсе өзгерді»: ___时代的发展，很多东西都变了。",
+                "en": "“As times developed, many things changed”: ___时代的发展，很多东西都变了。"
+              },
+              "explanation": {
+                "ru": "随着 + перемена.",
+                "kk": "随着 + өзгеріс.",
+                "en": "随着 + change."
+              },
+              "kind": "gap",
+              "accepted": [
+                "随着"
+              ]
+            },
+            {
+              "id": "progress-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «проектировать; дизайн».",
+                "kk": "Иероглифпен жазыңыз: «жобалау; дизайн».",
+                "en": "Write in Chinese characters: “to design; design”."
+              },
+              "explanation": {
+                "ru": "设计 (shèjì) — проектировать; дизайн.",
+                "kk": "设计 (shèjì) — жобалау; дизайн.",
+                "en": "设计 (shèjì) — to design; design."
+              },
+              "kind": "input",
+              "accepted": [
+                "设计"
+              ]
+            },
+            {
+              "id": "progress-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 盒子是透明的，里面有什么一看就知道。 Почему видно содержимое?",
+                "kk": "A: 盒子是透明的，里面有什么一看就知道。 Іші неге көрінеді?",
+                "en": "A: 盒子是透明的，里面有什么一看就知道。 Why can you see the contents?"
+              },
+              "explanation": {
+                "ru": "透明 — прозрачный.",
+                "kk": "透明 — мөлдір.",
+                "en": "透明: transparent."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Коробка открыта",
+                    "kk": "Қорап ашық",
+                    "en": "The box is open"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Коробка прозрачная",
+                    "kk": "Қорап мөлдір",
+                    "en": "The box is transparent"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Коробка сломана",
+                    "kk": "Қорап сынған",
+                    "en": "The box is broken"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module11-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 11",
+          "kk": "Қорытынды тест: HSK 5, 11-модуль",
+          "en": "Final quiz: HSK 5, module 11"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 51–55 раздела HSK 5: компьютер, техника, СМИ, наука и прогресс. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 51–55 сабақтары бойынша 10 тапсырма бар: компьютер, техника, БАҚ, ғылым және прогресс. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 51–55 of the HSK 5 section: computers, gadgets, the media, science and progress. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "computer-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я случайно удалил файл»?",
+                "kk": "«Байқаусызда файлды өшіріп тастадым» қалай айтылады?",
+                "en": "How do you say “I accidentally deleted the file”?"
+              },
+              "explanation": {
+                "ru": "不小心 + 把 + что + глагол + 掉.",
+                "kk": "不小心 + 把 + нені + етістік + 掉.",
+                "en": "不小心 + 把 + thing + verb + 掉."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我不小心把文件删掉了。",
+                    "kk": "我不小心把文件删掉了。",
+                    "en": "我不小心把文件删掉了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我把不小心文件删掉了。",
+                    "kk": "我把不小心文件删掉了。",
+                    "en": "我把不小心文件删掉了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我文件把删掉不小心了。",
+                    "kk": "我文件把删掉不小心了。",
+                    "en": "我文件把删掉不小心了。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "computer-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я скачал песню из интернета».",
+                "kk": "«Мен интернеттен ән жүктеп алдым» сөйлемін құрастырыңыз.",
+                "en": "Build “I downloaded a song from the internet”."
+              },
+              "explanation": {
+                "ru": "从 + откуда + глагол + что.",
+                "kk": "从 + қайдан + етістік + не.",
+                "en": "从 + source + verb + object."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一首歌",
+                    "kk": "一首歌",
+                    "en": "一首歌"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "下载了",
+                    "kk": "下载了",
+                    "en": "下载了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "从网上",
+                    "kk": "从网上",
+                    "en": "从网上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "devices-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В лифте нет связи»: 电梯里没有___。",
+                "kk": "«Лифтіде байланыс жоқ»: 电梯里没有___。",
+                "en": "“There’s no signal in the lift”: 电梯里没有___。"
+              },
+              "explanation": {
+                "ru": "没有信号 — нет сигнала.",
+                "kk": "没有信号 — сигнал жоқ.",
+                "en": "没有信号: no signal."
+              },
+              "kind": "gap",
+              "accepted": [
+                "信号"
+              ]
+            },
+            {
+              "id": "devices-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 老师说话的时候，我用手机录了音。 Что сделал A?",
+                "kk": "A: 老师说话的时候，我用手机录了音。 A не істеді?",
+                "en": "A: 老师说话的时候，我用手机录了音。 What did A do?"
+              },
+              "explanation": {
+                "ru": "录了音 — сделал запись.",
+                "kk": "录了音 — жазып алды.",
+                "en": "录了音: made a recording."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Записал звук",
+                    "kk": "Дыбысын жазып алды",
+                    "en": "Recorded the sound"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Позвонил учителю",
+                    "kk": "Мұғалімге қоңырау шалды",
+                    "en": "Called the teacher"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Слушал радио",
+                    "kk": "Радио тыңдады",
+                    "en": "Listened to the radio"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "media-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "媒体 — средства массовой информации; 采访 — брать интервью; интервью; 字幕 — субтитры; 明星 — звезда (знаменитость).",
+                "kk": "媒体 — бұқаралық ақпарат құралдары; 采访 — сұхбат алу; сұхбат; 字幕 — субтитр; 明星 — жұлдыз (танымал адам).",
+                "en": "媒体 — the media; 采访 — to interview; interview; 字幕 — subtitles; 明星 — star, celebrity."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "媒体",
+                    "kk": "媒体",
+                    "en": "媒体"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "采访",
+                    "kk": "采访",
+                    "en": "采访"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "字幕",
+                    "kk": "字幕",
+                    "en": "字幕"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "明星",
+                    "kk": "明星",
+                    "en": "明星"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "брать интервью; интервью",
+                    "kk": "сұхбат алу; сұхбат",
+                    "en": "to interview; interview"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "субтитры",
+                    "kk": "субтитр",
+                    "en": "subtitles"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "звезда (знаменитость)",
+                    "kk": "жұлдыз (танымал адам)",
+                    "en": "star, celebrity"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "средства массовой информации",
+                    "kk": "бұқаралық ақпарат құралдары",
+                    "en": "the media"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "media-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какое счётное слово у ломтика хлеба?",
+                "kk": "Нан тіліміне қай есептік сөз керек?",
+                "en": "Which measure word is for a slice of bread?"
+              },
+              "explanation": {
+                "ru": "片 — тонкий кусок.",
+                "kk": "片 — жұқа кесек.",
+                "en": "片: a thin slice."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一片面包",
+                    "kk": "一片面包",
+                    "en": "一片面包"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一朵面包",
+                    "kk": "一朵面包",
+                    "en": "一朵面包"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一匹面包",
+                    "kk": "一匹面包",
+                    "en": "一匹面包"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "science-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «На основе опыта мы сделали вывод».",
+                "kk": "«Тәжірибеге сүйеніп қорытынды жасадық» сөйлемін құрастырыңыз.",
+                "en": "Build “From the experiment we drew a conclusion”."
+              },
+              "explanation": {
+                "ru": "根据 + основание, … 得出结论.",
+                "kk": "根据 + негіз, … 得出结论.",
+                "en": "根据 + basis, … 得出结论."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "结论",
+                    "kk": "结论",
+                    "en": "结论"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "得出了",
+                    "kk": "得出了",
+                    "en": "得出了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "根据实验，",
+                    "kk": "根据实验，",
+                    "en": "根据实验，"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "science-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он ложится и встаёт по режиму»: 他的生活很有___。",
+                "kk": "«Оның өмір салты тұрақты»: 他的生活很有___。",
+                "en": "“He leads a very regular life”: 他的生活很有___。"
+              },
+              "explanation": {
+                "ru": "有规律 — размеренный.",
+                "kk": "有规律 — тұрақты.",
+                "en": "有规律: regular."
+              },
+              "kind": "gap",
+              "accepted": [
+                "规律"
+              ]
+            },
+            {
+              "id": "progress-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 盒子是透明的，里面有什么一看就知道。 Почему видно содержимое?",
+                "kk": "A: 盒子是透明的，里面有什么一看就知道。 Іші неге көрінеді?",
+                "en": "A: 盒子是透明的，里面有什么一看就知道。 Why can you see the contents?"
+              },
+              "explanation": {
+                "ru": "透明 — прозрачный.",
+                "kk": "透明 — мөлдір.",
+                "en": "透明: transparent."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Коробка открыта",
+                    "kk": "Қорап ашық",
+                    "en": "The box is open"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Коробка прозрачная",
+                    "kk": "Қорап мөлдір",
+                    "en": "The box is transparent"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Коробка сломана",
+                    "kk": "Қорап сынған",
+                    "en": "The box is broken"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "progress-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «проектировать; дизайн».",
+                "kk": "Иероглифпен жазыңыз: «жобалау; дизайн».",
+                "en": "Write in Chinese characters: “to design; design”."
+              },
+              "explanation": {
+                "ru": "设计 (shèjì) — проектировать; дизайн.",
+                "kk": "设计 (shèjì) — жобалау; дизайн.",
+                "en": "设计 (shèjì) — to design; design."
+              },
+              "kind": "input",
+              "accepted": [
+                "设计"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
