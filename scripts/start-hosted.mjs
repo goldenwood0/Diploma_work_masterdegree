@@ -17,6 +17,9 @@ const { STUDENT_PASSWORD, ADMIN_PASSWORD } = env;
 for (const name of ['DATABASE_URL', 'APP_ORIGIN', 'STUDENT_PASSWORD', 'ADMIN_PASSWORD']) if (!env[name]) throw new Error(`Set ${name}`);
 if (STUDENT_PASSWORD.length < 12 || ADMIN_PASSWORD.length < 12) throw new Error('Account passwords must have at least 12 characters');
 const adminEmail = 'admin@zhpath.local';
+// Ready-made student accounts for friends. Optional: without its password an account is not created.
+const friends = [1, 2].map(n => ({ email: `friend${n}@zhpath.local`, name: `Друг ${n}`, variable: `FRIEND${n}_PASSWORD`, password: env[`FRIEND${n}_PASSWORD`] })).filter(friend => friend.password);
+for (const { variable, password } of friends) if (password.length < 12) throw new Error(`${variable} must have at least 12 characters`);
 
 const run = (args, extra = {}) => new Promise((resolve, reject) => {
   const child = spawn(process.execPath, args, { stdio: 'inherit', env: { ...env, ...extra } });
@@ -58,9 +61,11 @@ const pending = await pendingModules();
 if (pending.length) await run(['dist-server/seed.js']);
 await account('student@zhpath.local', 'Демо Ученик', 'STUDENT', STUDENT_PASSWORD);
 await account(adminEmail, 'Администратор', 'ADMIN', ADMIN_PASSWORD);
+for (const friend of friends) await account(friend.email, friend.name, 'STUDENT', friend.password);
 await db.$disconnect();
 // The server process does not need them.
 delete env.STUDENT_PASSWORD; delete env.ADMIN_PASSWORD;
+for (const { variable } of friends) delete env[variable];
 
 await import('../dist-server/main.js');
 if (pending.length) {
