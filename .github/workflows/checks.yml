@@ -43,6 +43,7 @@ jobs:
       - run: pnpm test:csv
       - run: pnpm test:excel
       - run: pnpm test:voice
+      - run: pnpm test:pronunciation
       - run: pnpm test:strokes
       - run: pnpm test:stroke-matching
       - run: pnpm server:build

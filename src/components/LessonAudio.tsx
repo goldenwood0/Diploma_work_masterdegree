@@ -1,6 +1,8 @@
 import { useRef, useState } from "react"
 import type { AudioContent } from "../api/learning"
 import { useLanguage } from "../i18n/LanguageProvider"
+import PronunciationCheck from "./PronunciationCheck"
+import SpeechNotice from "./SpeechNotice"
 import VoicePractice from "./VoicePractice"
 
 export default function LessonAudio({ content }: { content: AudioContent }) {
@@ -12,6 +14,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
   const [translation, setTranslation] = useState(false)
   const [error, setError] = useState(false)
   const [capturing, setCapturing] = useState(false)
+  const [checking, setChecking] = useState(false)
   return (
     <div className="space-y-5">
       <audio
@@ -24,7 +27,7 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         aria-label={content.title[explanationLanguage]}
         onError={() => setError(true)}
         onPlay={() => {
-          if (capturing) ref.current?.pause()
+          if (capturing || checking) ref.current?.pause()
         }}
         onLoadedMetadata={() => {
           setError(false)
@@ -110,7 +113,24 @@ export default function LessonAudio({ content }: { content: AudioContent }) {
         </a>{" "}
         · {t("Запись без изменений")}
       </p>
-      <VoicePractice reference={ref} onCaptureChange={setCapturing} />
+      <section
+        aria-label={t("Проверка произношения")}
+        className="space-y-4 rounded-2xl border border-border bg-secondary/40 p-5"
+      >
+        <h3 className="text-lg font-semibold">{t("Проверка произношения")}</h3>
+        <p>{t("Прослушайте образец, скажите фразу, и сайт покажет, что получилось.")}</p>
+        <PronunciationCheck
+          text={content.hanzi}
+          reading={content.pinyin}
+          disabled={capturing}
+          onActiveChange={(active) => {
+            if (active) ref.current?.pause()
+            setChecking(active)
+          }}
+        />
+        <SpeechNotice />
+      </section>
+      <VoicePractice reference={ref} onCaptureChange={setCapturing} disabled={checking} />
     </div>
   )
 }
