@@ -2,8 +2,12 @@ import { z } from 'zod';
 import { request } from './client';
 
 export const avatars = ['panda', 'dragon', 'tiger', 'fox', 'cat', 'rabbit', 'monkey', 'owl'] as const;
+export const backgrounds = ['classic', 'dawn', 'night', 'sakura', 'waves', 'lanterns', 'bamboo', 'steppe'] as const;
 const count = z.number().int().nonnegative();
-const profileSchema = z.object({ nickname: z.string(), avatar: z.enum(avatars), photo: z.string().startsWith('data:image/jpeg;base64,').nullable() });
+const profileSchema = z.object({ nickname: z.string(), avatar: z.enum(avatars), photo: z.string().startsWith('data:image/jpeg;base64,').nullable(), background: z.enum(backgrounds) });
+// Parts of the own card that other people do not see until they are changed or checked.
+const hiddenSchema = z.object({ nickname: z.boolean(), photo: z.boolean() });
+const ownProfileSchema = z.object({ profile: profileSchema.nullable(), hidden: hiddenSchema.nullable() });
 const cardSchema = z.object({
   profile: profileSchema.nullable(),
   courses: z.array(z.object({
@@ -18,6 +22,7 @@ const linkSchema = z.object({ shareToken: z.string().nullable() });
 const comparisonSchema = z.object({ mine: cardSchema, theirs: cardSchema, relation: z.enum(['self', 'friend', 'none']) });
 const friendsSchema = z.object({ me: cardSchema, friends: z.array(cardSchema.extend({ id: z.string() })) });
 export type CardProfile = z.infer<typeof profileSchema>;
+export type OwnProfile = z.infer<typeof ownProfileSchema>;
 export type LevelCardData = z.infer<typeof cardSchema>;
 export type CardComparison = z.infer<typeof comparisonSchema>;
 export type CardFriends = z.infer<typeof friendsSchema>;
@@ -28,7 +33,10 @@ export async function getLevelCard(signal: AbortSignal) {
   return cardSchema.extend(linkSchema.shape).parse(await request('/learning/card', { signal }));
 }
 export async function saveLevelCard(profile: CardProfile) {
-  return z.object({ profile: profileSchema }).parse(await request('/learning/card', json('PUT', profile))).profile;
+  return ownProfileSchema.parse(await request('/learning/card', json('PUT', profile)));
+}
+export async function getOwnProfile(signal: AbortSignal) {
+  return ownProfileSchema.parse(await request('/learning/card/profile', { signal }));
 }
 export async function setCardLink(on: boolean) {
   return linkSchema.parse(await request('/learning/card/link', { method: on ? 'POST' : 'DELETE' })).shareToken;

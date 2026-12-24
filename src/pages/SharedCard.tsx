@@ -24,7 +24,7 @@ export default function SharedCard({ token, signedIn, onNavigate }: { token: str
       .catch(err => { if (!controller.signal.aborted) setError(err instanceof ApiError ? err.message : 'Не удалось загрузить карточку.'); });
     return () => controller.abort();
   }, [token, signedIn, attempt]);
-  const content = useMemo(() => data && cardContent(data.theirs, data.theirs.profile ?? blankProfile, t, language), [data, t, language]);
+  const content = useMemo(() => data && cardContent(data.theirs, data.theirs.profile ?? blankProfile, t, language, 'Ученик'), [data, t, language]);
   async function compete() {
     setBusy(true); setError('');
     try {
@@ -80,7 +80,7 @@ function Comparison({ mine, theirs }: { mine: LevelCardData; theirs: LevelCardDa
     <thead><tr className="border-b border-border text-sm">
       <th className="py-2 text-left"><span className="sr-only">{t('Показатель')}</span></th>
       <th className="py-2 pl-3 text-right">{t('Вы')}</th>
-      <th className="max-w-28 py-2 pl-3 text-right break-words">{theirs.profile?.nickname ?? t('Друг')}</th>
+      <th className="max-w-28 py-2 pl-3 text-right break-words">{theirs.profile?.nickname || t('Друг')}</th>
     </tr></thead>
     <tbody>{rows.map(row => <tr key={row.label} className="border-b border-border">
       <th scope="row" className="py-3 text-left font-medium">{row.label}</th>

@@ -5,6 +5,7 @@ import { randomUUID } from "node:crypto"
 import supertest from "supertest"
 import type { INestApplication } from "@nestjs/common"
 import { createApp } from "./app.js"
+import { PHOTO_CHECK } from "./photo-check.js"
 import { Database } from "./database.js"
 import { digest, newToken } from "./passwords.js"
 import { wavDuration } from './media.schema.js';
@@ -1081,13 +1082,54 @@ test('level card counts known words per curriculum and keeps account data privat
   const save = (body: object, cookie = session) => api.put('/api/learning/card').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
   const photo = `data:image/jpeg;base64,${Buffer.from([0xff, 0xd8, 0xff, 0xd9]).toString('base64')}`;
   await save({ nickname: '  Дракон  ', avatar: 'dragon', photo: null }).expect(200);
+  const verdicts: boolean[] = [];
+  Object.assign(app.get(PHOTO_CHECK), { available: true, allows: async () => { verdicts.push(true); return true; } });
   await save({ nickname: 'Дракон', avatar: 'dragon', photo }).expect(200);
-  for (const bad of [{ nickname: 'me@example.test' }, { nickname: ' ' }, { nickname: 'x'.repeat(25) }, { avatar: 'unknown' }, { photo: 'data:image/svg+xml;base64,PHN2Zz4=' }, { photo: 'https://example.test/a.jpg' }, { photo: `data:image/jpeg;base64,${Buffer.alloc(61_000, 0xff).toString('base64')}` }])
+  await save({ nickname: 'Дракон', avatar: 'dragon', photo, background: 'night' }).expect(200);
+  assert.equal(verdicts.length, 1); // The same photo is not checked again.
+  for (const bad of [{ nickname: 'me@example.test' }, { nickname: ' ' }, { nickname: 'x'.repeat(25) }, { nickname: 'Дони Еблони' }, { avatar: 'unknown' }, { background: 'https://example.test/a.jpg' }, { photo: 'data:image/svg+xml;base64,PHN2Zz4=' }, { photo: 'https://example.test/a.jpg' }, { photo: `data:image/jpeg;base64,${Buffer.alloc(61_000, 0xff).toString('base64')}` }])
     await save({ nickname: 'Дракон', avatar: 'dragon', photo: null, ...bad }).expect(400);
   const saved = await read();
-  assert.deepEqual(saved.profile, { nickname: 'Дракон', avatar: 'dragon', photo });
+  assert.deepEqual(saved.profile, { nickname: 'Дракон', avatar: 'dragon', photo, background: 'night' });
   assert.ok(!JSON.stringify(saved).includes('@example.test'));
   assert.equal((await read(other)).profile, null);
+});
+
+test('a new photo is saved only after the check allows it, old unchecked parts are hidden from others', async () => {
+  const save = (body: object) => api.put('/api/learning/card').set('Cookie', session).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send({ nickname: 'Лиса', avatar: 'fox', photo: null, ...body });
+  const picture = (n: number) => `data:image/jpeg;base64,${Buffer.from([0xff, 0xd8, 0xff, n]).toString('base64')}`;
+  const own = async () => (await get('card/profile').expect(200)).body;
+  const check = app.get(PHOTO_CHECK);
+  let answer: () => Promise<boolean> = async () => true; let calls = 0;
+  const use = (available: boolean) => Object.assign(check, { available, allows: () => { calls++; return answer(); } });
+  await api.get('/api/learning/card/profile').expect(401);
+  assert.deepEqual(await own(), { profile: null, hidden: null });
+  await save({ background: 'sakura' }).expect(200);
+
+  use(false); assert.match((await save({ photo: picture(1) }).expect(422)).body.message, /не удалось проверить/);
+  assert.equal(calls, 0); // Without a configured check nothing is spent and nothing is published.
+  use(true);
+  answer = async () => { throw new Error('PRIVATE'); };
+  assert.ok(!JSON.stringify((await save({ photo: picture(1) }).expect(422)).body).includes('PRIVATE'));
+  answer = async () => false; await save({ photo: picture(1), background: 'night' }).expect(400);
+  assert.deepEqual((await own()).profile, { nickname: 'Лиса', avatar: 'fox', photo: null, background: 'sakura' });
+  answer = async () => true;
+  assert.deepEqual((await save({ photo: picture(1) }).expect(200)).body.hidden, { nickname: false, photo: false });
+  await save({ photo: picture(2) }).expect(200); await save({ photo: picture(3) }).expect(200);
+  await save({ photo: picture(4) }).expect(429); assert.equal(calls, 5);
+  assert.equal((await own()).profile.photo, picture(3));
+
+  // A card from before the checks: the owner still sees it, others do not see the rude nickname and the photo.
+  await db.levelCard.update({ where: { userId: users[0] }, data: { nickname: 'Дони Еблони', photoCheckedAt: null, shareToken: 'a'.repeat(32) } });
+  assert.deepEqual((await own()).hidden, { nickname: true, photo: true });
+  assert.equal((await own()).profile.photo, picture(3));
+  for (const body of [(await api.get(`/api/cards/${'a'.repeat(32)}`).expect(200)).body.profile, (await get(`card/compare/${'a'.repeat(32)}`, other).expect(200)).body.theirs.profile, (await get(`card/compare/${'a'.repeat(32)}`).expect(200)).body.theirs.profile])
+    assert.deepEqual(body, { nickname: '', avatar: 'fox', photo: null, background: 'sakura' });
+  // The daily limit is used up, but other changes are saved and the old photo stays hidden.
+  assert.deepEqual((await save({ photo: picture(3), background: 'waves' }).expect(200)).body.hidden, { nickname: false, photo: true });
+  await db.tutorLedger.deleteMany({ where: { id: { endsWith: `:${users[0]}` } } });
+  assert.deepEqual((await save({ photo: picture(3) }).expect(200)).body.hidden, { nickname: false, photo: false });
+  await db.tutorLedger.deleteMany({ where: { id: { endsWith: `:${users[0]}` } } });
 });
 
 test('course languages keep the catalog, dictionary, cards and daily limit apart', async () => {
@@ -1140,7 +1182,7 @@ test('a card link is opt-in, hides the account and makes friends only by consent
 
   const shared = (await api.get(`/api/cards/${token}`).expect(200)).body;
   assert.deepEqual(Object.keys(shared).sort(), ['courses', 'date', 'points', 'profile', 'streak']);
-  assert.deepEqual(shared.profile, { nickname: 'Лиса', avatar: 'fox', photo: null });
+  assert.deepEqual(shared.profile, { nickname: 'Лиса', avatar: 'fox', photo: null, background: 'classic' });
   assert.equal(shared.streak, 1); assert.equal(shared.points.level, 1);
   for (const secret of [users[0], '@example.test', token]) assert.ok(!JSON.stringify(shared).includes(secret));
   await api.get(`/api/cards/${'0'.repeat(32)}`).expect(404);

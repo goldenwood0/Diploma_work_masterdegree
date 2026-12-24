@@ -1,22 +1,28 @@
 import { randomBytes } from 'node:crypto';
-import { BadRequestException, Body, ConflictException, Controller, Delete, Get, HttpCode, NotFoundException, Param, Post, Put, Req, UseGuards } from '@nestjs/common';
+import { BadRequestException, Body, ConflictException, Controller, Delete, Get, HttpCode, HttpException, Inject, NotFoundException, Param, Post, Put, Req, UseGuards } from '@nestjs/common';
 import { z } from 'zod';
 import { activitySummary, localDay, xpSummary } from './analytics.js';
 import { Database } from './database.js';
 import { SessionGuard, type AuthRequest } from './security.js';
 import { quizBest, scoredReviews, studyDays } from './study-summary.js';
 import { parse } from './validation.js';
-import { courseSummary, levelCardSchema } from './level-card.js';
+import { claimDaily } from './hosted.js';
+import { courseSummary, hiddenParts, jpegPrefix, levelCardSchema, ownProfile, publicProfile } from './level-card.js';
+import { checkName } from './names.js';
+import { PHOTO_CHECK, type PhotoCheck } from './photo-check.js';
 
-const publicCard = { nickname: true, avatar: true, photo: true } as const;
+const savedProfile = { nickname: true, avatar: true, photo: true, photoCheckedAt: true, background: true } as const;
+// Every upload costs a paid check.
+const dailyPhotos = 5;
+const photoUnavailable = 'Фото сейчас не удалось проверить, поэтому оно не сохранено. Попробуйте позже или выберите готовый аватар.';
 const tokenSchema = z.string().regex(/^[a-f0-9]{32}$/);
 const friendLimit = 30;
 const pair = (a: string, b: string) => a < b ? { firstId: a, secondId: b } : { firstId: b, secondId: a };
 
-// What a card shows. No account name, email or user id: the same data goes to people without an account.
-async function cards(db: Database, userIds: string[]) {
+// What a card shows; only the viewer's own card comes with the parts hidden from others. No account name, email or user id: the same data goes to people without an account.
+async function cards(db: Database, userIds: string[], viewerId?: string) {
   const now = new Date();
-  const users = await db.user.findMany({ where: { id: { in: userIds } }, select: { id: true, settings: { select: { timezone: true } }, levelCard: { select: publicCard } } });
+  const users = await db.user.findMany({ where: { id: { in: userIds } }, select: { id: true, settings: { select: { timezone: true } }, levelCard: { select: savedProfile } } });
   const [curricula, reviewCards] = await db.$transaction([
     db.curriculum.findMany({ orderBy: { id: 'asc' }, select: { id: true, language: true, title: true, levels: { orderBy: { number: 'asc' }, select: { number: true, units: { select: { lessons: {
       where: { published: true, blocks: { some: {} } },
@@ -33,7 +39,8 @@ async function cards(db: Database, userIds: string[]) {
     const courses = curricula.map(course => courseSummary({ ...course, levels: course.levels.map(level => ({ ...level, units: level.units.map(unit => ({
       lessons: unit.lessons.map(lesson => ({ ...lesson, progress: lesson.progress.filter(progress => progress.userId === user.id) })),
     })) })) }, own)).filter(course => course.totalLessons > 0);
-    return { profile: user.levelCard, courses, points: xpSummary(best, reviews), streak: activitySummary(days.map(row => row.day), today).streak, date: today };
+    const saved = user.levelCard;
+    return { profile: saved && (user.id === viewerId ? ownProfile(saved) : publicProfile(saved)), courses, points: xpSummary(best, reviews), streak: activitySummary(days.map(row => row.day), today).streak, date: today };
   }
   for (const user of users) result.set(user.id, await summary(user));
   return result;
@@ -56,18 +63,43 @@ async function ownerOf(db: Database, token: string) {
 
 @Controller('learning/card') @UseGuards(SessionGuard)
 export class LevelCardController {
-  constructor(private db: Database) {}
+  constructor(private db: Database, @Inject(PHOTO_CHECK) private photos: PhotoCheck) {}
   @Get()
   async card(@Req() req: AuthRequest) {
     const userId = req.session!.user.id;
     const own = await this.db.levelCard.findUnique({ where: { userId }, select: { shareToken: true } });
-    return { ...(await cards(this.db, [userId])).get(userId)!, shareToken: own?.shareToken ?? null };
+    return { ...(await cards(this.db, [userId], userId)).get(userId)!, shareToken: own?.shareToken ?? null };
+  }
+  // The header and the profile page need only the look of the card, without the study results.
+  @Get('profile')
+  async profile(@Req() req: AuthRequest) {
+    const saved = await this.db.levelCard.findUnique({ where: { userId: req.session!.user.id }, select: savedProfile });
+    return { profile: saved && ownProfile(saved), hidden: saved && hiddenParts(saved) };
   }
   @Put()
   async save(@Req() req: AuthRequest, @Body() body: unknown) {
     const input = parse(levelCardSchema, body, 'Проверьте ник и фото для карточки.');
+    checkName(input.nickname);
     const userId = req.session!.user.id;
-    return { profile: await this.db.levelCard.upsert({ where: { userId }, create: { userId, ...input }, update: input, select: publicCard }) };
+    const before = await this.db.levelCard.findUnique({ where: { userId }, select: { photo: true, photoCheckedAt: true } });
+    const samePhoto = before?.photo === input.photo;
+    const photoCheckedAt = !input.photo ? null
+      : samePhoto && before.photoCheckedAt ? before.photoCheckedAt
+      // An old photo that cannot be checked now stays hidden from others, but does not block other changes.
+      : await this.checkPhoto(userId, input.photo).catch(error => { if (samePhoto && !(error instanceof BadRequestException)) return null; throw error; });
+    const data = { ...input, photoCheckedAt };
+    const saved = await this.db.levelCard.upsert({ where: { userId }, create: { userId, ...data }, update: data, select: savedProfile });
+    return { profile: ownProfile(saved), hidden: hiddenParts(saved) };
+  }
+  // Nothing is saved unless the check says yes: a refusal, an error and an empty budget all keep the old card.
+  private async checkPhoto(userId: string, photo: string) {
+    if (!this.photos.available) throw new HttpException(photoUnavailable, 422);
+    if (!await claimDaily(this.db, 'photo', userId, dailyPhotos)) throw new HttpException('Сегодня вы уже проверили 5 фото. Попробуйте завтра или выберите готовый аватар.', 429);
+    let allowed;
+    try { allowed = await this.photos.allows(photo.slice(jpegPrefix.length)); }
+    catch { throw new HttpException(photoUnavailable, 422); }
+    if (!allowed) throw new BadRequestException('Это фото не прошло проверку. Выберите другое фото или готовый аватар.');
+    return new Date();
   }
   @Post('link')
   @HttpCode(200)
@@ -88,7 +120,7 @@ export class LevelCardController {
   async compare(@Req() req: AuthRequest, @Param('token') token: string) {
     const userId = req.session!.user.id;
     const owner = await ownerOf(this.db, token);
-    const both = await cards(this.db, [userId, owner]);
+    const both = await cards(this.db, [userId, owner], userId === owner ? undefined : userId);
     const friend = userId !== owner && await this.db.cardFriendship.count({ where: pair(userId, owner) });
     return { mine: both.get(userId)!, theirs: both.get(owner)!, relation: userId === owner ? 'self' : friend ? 'friend' : 'none' };
   }
@@ -97,7 +129,7 @@ export class LevelCardController {
     const userId = req.session!.user.id;
     const friendships = await this.db.cardFriendship.findMany({ where: { OR: [{ firstId: userId }, { secondId: userId }] }, orderBy: { createdAt: 'asc' } });
     const other = (row: (typeof friendships)[number]) => row.firstId === userId ? row.secondId : row.firstId;
-    const all = await cards(this.db, [userId, ...friendships.map(other)]);
+    const all = await cards(this.db, [userId, ...friendships.map(other)], userId);
     return { me: all.get(userId)!, friends: friendships.map(row => ({ id: row.id, ...all.get(other(row))! })) };
   }
   // The link is the owner's consent to be seen; the button that calls this says that both sides see each other.

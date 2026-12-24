@@ -4,6 +4,8 @@ import { useLanguage } from '../i18n/LanguageProvider';
 import AppearanceMenu from './AppearanceMenu';
 import { useCourse } from '../app/course';
 import type { Account } from '../api/auth';
+import type { CardProfile } from '../api/levelCard';
+import CardAvatar from './CardAvatar';
 import CourseSwitch from './CourseSwitch';
 import type { Screen } from '../app/routes';
 
@@ -20,12 +22,13 @@ const pages: { screen: Page; label: string }[] = [
 // 2 links + "More" on tablet (768–1199), logo on phones. Below 1024 search is an icon that opens the course list.
 const AppHeader = forwardRef<HTMLElement, {
   name: string;
+  avatar: CardProfile | null;
   current: Screen | 'not-found';
   aiOpen: boolean;
   onNavigate: (screen: Screen) => void;
   onOpenAi: () => void;
   onSwitched: (account: Account) => void;
-}>(function AppHeader({ name, current, aiOpen, onNavigate, onOpenAi, onSwitched }, ref) {
+}>(function AppHeader({ name, avatar, current, aiOpen, onNavigate, onOpenAi, onSwitched }, ref) {
   const { t } = useLanguage();
   const course = useCourse();
   const [query, setQuery] = useState('');
@@ -85,7 +88,7 @@ const AppHeader = forwardRef<HTMLElement, {
           </button>
           <button type="button" aria-label={t('Профиль')} title={t('Профиль')} aria-current={current === 'profile' ? 'page' : undefined} onClick={() => onNavigate('profile')}
             className={`hidden size-11 items-center justify-center rounded-full text-sm font-bold text-dark-green tablet:flex ${current === 'profile' ? 'bg-primary text-primary-foreground' : 'bg-secondary hover:bg-border'}`}>
-            {initials}
+            {avatar ? <CardAvatar profile={avatar} className={`text-2xl ${current === 'profile' ? 'size-9' : 'size-11'}`} /> : initials}
           </button>
         </div>
       </div>
