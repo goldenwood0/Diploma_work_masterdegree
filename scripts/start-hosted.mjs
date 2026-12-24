@@ -25,9 +25,12 @@ const run = (args, extra = {}) => new Promise((resolve, reject) => {
 });
 
 const db = new PrismaClient();
-// Course files in loading order. A file missing from this version of the site (Japanese, before it is merged) is skipped;
+// Course files in loading order. A file missing from this version of the site is skipped;
 // when a later version brings it, the next start loads it into the existing database.
-const modules = ['docs/hsk1-content/module2.json', 'docs/hsk1-content/module3.json', 'docs/ja-content/hiragana.json', 'docs/ja-content/katakana.json', 'docs/ja-content/n5-module1.json'].filter(file => existsSync(file));
+const modules = [
+  ...['module2', 'module3'].map(name => `docs/hsk1-content/${name}.json`),
+  ...['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam'].map(name => `docs/ja-content/${name}.json`),
+].filter(file => existsSync(file));
 async function pendingModules() {
   const published = new Set((await db.lesson.findMany({ where: { published: true }, select: { slug: true } })).map(lesson => lesson.slug));
   return modules.filter(file => JSON.parse(readFileSync(file, 'utf8')).lessons.some(lesson => !published.has(lesson.slug)));
@@ -61,9 +64,15 @@ delete env.STUDENT_PASSWORD; delete env.ADMIN_PASSWORD;
 
 await import('../dist-server/main.js');
 if (pending.length) {
-  const credentials = { ZHPATH_ADMIN_EMAIL: adminEmail, ZHPATH_ADMIN_PASSWORD: ADMIN_PASSWORD };
+  const api = `http://127.0.0.1:${env.API_PORT}/api/auth`;
+  const headers = { Origin: env.APP_ORIGIN, 'X-ZhPath-Request': '1', 'Content-Type': 'application/json' };
+  const login = await fetch(`${api}/login`, { method: 'POST', headers, body: JSON.stringify({ email: adminEmail, password: ADMIN_PASSWORD }) });
+  if (!login.ok) throw new Error(`Admin sign-in failed: ${login.status}`);
+  const session = login.headers.get('set-cookie').split(';')[0];
+  const credentials = { ZHPATH_ADMIN_EMAIL: adminEmail, ZHPATH_ADMIN_PASSWORD: ADMIN_PASSWORD, ZHPATH_ADMIN_SESSION: session };
   // First start only: module 1 replaces the four seeded pilot lessons (this resets progress on them).
   if (pending.includes(modules[0])) await run(['scripts/load-hsk1-module.mjs', 'docs/hsk1-audit/proposed-content.json', '--publish', '--update'], credentials);
   for (const file of pending) await run(['scripts/load-hsk1-module.mjs', file, '--publish'], credentials);
+  await fetch(`${api}/logout`, { method: 'POST', headers: { ...headers, Cookie: session } });
   console.log('Course content loaded');
 }
