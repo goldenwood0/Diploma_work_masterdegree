@@ -2,7 +2,7 @@
 // and the tasks shared by many lessons.
 import { choice, input, l, match, order, vocabulary } from './lesson-kit.mjs';
 
-const kanaOnly = /^[\p{Script=Hiragana}\p{Script=Katakana}ー\s、。・？！A-Z：\n〜]+$/u;
+const kanaOnly = /^[\p{Script=Hiragana}\p{Script=Katakana}ー\s、。・？！…A-Z：\n〜]+$/u;
 const latinOnly = /^[\p{Script=Latin}\p{M}\s'’.,?!:~-]+$/u;
 /** Words with kanji are read in kana, words written in kana are read in romaji. */
 export function checkReading(text, reading) {
@@ -51,3 +51,26 @@ export const buildTask = (id, topic, meaning, parts, explanation) => order(id, t
   l(`Соберите предложение «${meaning.ru}».`, `«${meaning.kk}» сөйлемін құрастырыңыз.`, `Build the sentence “${meaning.en}”.`), parts, explanation);
 export const meaningTask = (id, topic, word, options, correct, explanation) => choice(id, topic, 'vocabulary',
   l(`Что значит ${word}?`, `${word} нені білдіреді?`, `What does ${word} mean?`), options, correct, explanation);
+
+// Kana → romaji for words written in kana (Hepburn, long vowels with a macron).
+const base = {};
+for (const [prefix, kana] of Object.entries({ '': 'あいうえお', k: 'かきくけこ', s: 'さしすせそ', t: 'たちつてと', n: 'なにぬねの', h: 'はひふへほ', m: 'まみむめも', r: 'らりるれろ', g: 'がぎぐげご', z: 'ざじずぜぞ', d: 'だぢづでど', b: 'ばびぶべぼ', p: 'ぱぴぷぺぽ' }))
+  [...kana].forEach((c, i) => { base[c] = prefix + 'aiueo'[i]; });
+Object.assign(base, { し: 'shi', ち: 'chi', つ: 'tsu', ふ: 'fu', じ: 'ji', ぢ: 'ji', づ: 'zu', や: 'ya', ゆ: 'yu', よ: 'yo', わ: 'wa', を: 'o', ん: 'n' });
+export function toRomaji(text) {
+  const kana = text.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  let out = '', double = false;
+  for (let i = 0; i < kana.length; i++) {
+    const c = kana[i], small = { ゃ: 'a', ゅ: 'u', ょ: 'o' }[kana[i + 1]], vowel = { ぁ: 'a', ぃ: 'i', ぇ: 'e', ぉ: 'o' }[kana[i + 1]];
+    if (c === 'っ') { double = true; continue; }
+    if (c === 'ー') { out = out.slice(0, -1) + { a: 'ā', i: 'ī', u: 'ū', e: 'ē', o: 'ō' }[out.at(-1)]; continue; }
+    if (c === '〜') { out += '~'; continue; }
+    let syllable = base[c]; if (!syllable) throw new Error(`No romaji for ${c} in ${text}`);
+    if (small) { syllable = /(sh|ch|j)i$/.test(syllable) ? syllable.slice(0, -1) + small : syllable.slice(0, -1) + 'y' + small; i++; }
+    else if (vowel) { syllable = syllable.slice(0, -1) + vowel; i++; }
+    if (double) { syllable = (syllable.startsWith('ch') ? 't' : syllable[0]) + syllable; double = false; }
+    out += syllable;
+  }
+  if (/^(では|それでは)$/.test(text)) return out.replace('deha', 'dewa');
+  return out.replace(/ou/g, 'ō').replace(/oo/g, 'ō').replace(/uu/g, 'ū').replace(/aa/g, 'ā');
+}

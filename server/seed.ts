@@ -254,7 +254,12 @@ try {
     const japaneseUnits = [
       { id: "ja-hiragana", levelId: "jlpt-kana", position: 0, title: l("Хирагана", "Хирагана", "Hiragana") },
       { id: "ja-katakana", levelId: "jlpt-kana", position: 1, title: l("Катакана", "Катакана", "Katakana") },
+      { id: "ja-sounds", levelId: "jlpt-kana", position: 2, title: l("Звуки и правила чтения", "Дыбыстар және оқу ережелері", "Sounds and reading rules") },
       { id: "ja-n5-first", levelId: "jlpt-n5", position: 0, title: l("Первые разговоры", "Алғашқы әңгімелер", "First conversations") },
+      { id: "ja-n5-second", levelId: "jlpt-n5", position: 1, title: l("Прошлое, места, желания", "Өткен шақ, орындар, қалаулар", "The past, places, wishes") },
+      { id: "ja-n5-third", levelId: "jlpt-n5", position: 2, title: l("Формы глагола", "Етістік түрлері", "Verb forms") },
+      { id: "ja-n5-words", levelId: "jlpt-n5", position: 3, title: l("Слова N5 по темам", "Тақырыптар бойынша N5 сөздері", "N5 words by theme") },
+      { id: "ja-n5-exam", levelId: "jlpt-n5", position: 4, title: l("Тренировка экзамена JLPT N5", "JLPT N5 емтиханына жаттығу", "JLPT N5 exam practice") },
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })

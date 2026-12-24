@@ -1,4 +1,5 @@
 import Dictionary from './pages/Dictionary';
+import Rules from './pages/Rules';
 import MediaLibrary from './pages/MediaLibrary';
 import { useLanguage } from './i18n/LanguageProvider';
 import { CourseProvider } from './app/course';
@@ -84,6 +85,7 @@ export default function App() {
         {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'profile' && <Profile account={account} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'reviews' && <Reviews />}
+        {currentScreen === 'rules' && <Rules />}
         {currentScreen === 'dictionary' && <Dictionary key={account.id} />}
         {currentScreen === 'not-found' && <NotFound />} 
       </main>

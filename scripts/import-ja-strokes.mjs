@@ -10,8 +10,9 @@ const folder = process.argv[2];
 if (!folder) throw new Error('Usage: node scripts/import-ja-strokes.mjs <AnimCJK folder>');
 const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => String.fromCodePoint(from + i));
 const wanted = new Set([...range(0x3041, 0x3093), ...range(0x30a1, 0x30f3), 'ー'].filter(c => !'ゎゐゑヮヰヱ'.includes(c)));
-for (const { draft } of JSON.parse(readFileSync('docs/ja-content/n5-module1.json', 'utf8')).lessons)
-  for (const block of draft.blocks) for (const word of block.content.words ?? []) for (const c of word.hanzi) if (/\p{Script=Han}/u.test(c)) wanted.add(c);
+for (const name of ['n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'sounds'])
+  for (const { draft } of JSON.parse(readFileSync(`docs/ja-content/${name}.json`, 'utf8')).lessons)
+    for (const block of draft.blocks) for (const word of block.content.words ?? []) for (const c of word.hanzi) if (/\p{Script=Han}/u.test(c)) wanted.add(c);
 
 const source = new Map();
 for (const file of ['graphicsJaKana.txt', 'graphicsJa.txt'])
