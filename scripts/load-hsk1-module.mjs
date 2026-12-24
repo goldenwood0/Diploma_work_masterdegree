@@ -20,7 +20,9 @@ const api = `http://127.0.0.1:${process.env.API_PORT ?? 3001}/api`;
 const { ZHPATH_ADMIN_EMAIL: email, ZHPATH_ADMIN_PASSWORD: password } = process.env;
 if (!email || !password) throw new Error('Set ZHPATH_ADMIN_EMAIL and ZHPATH_ADMIN_PASSWORD for an ADMIN account.');
 
-let cookie = '';
+// A caller that loads many files signs in once and passes its session: sign-in allows 10 attempts per 15 minutes.
+const session = process.env.ZHPATH_ADMIN_SESSION;
+let cookie = session ?? '';
 async function call(method, path, body) {
   const response = await fetch(`${api}${path}`, { method, headers: { Origin: origin, 'X-ZhPath-Request': '1', 'Content-Type': 'application/json', ...(cookie ? { Cookie: cookie } : {}) }, body: body ? JSON.stringify(body) : undefined });
   const setCookie = response.headers.get('set-cookie'); if (setCookie) cookie = setCookie.split(';')[0];
@@ -30,7 +32,7 @@ async function call(method, path, body) {
 }
 
 const module = JSON.parse(readFileSync(file, 'utf8'));
-await call('POST', '/auth/login', { email, password });
+if (!session) await call('POST', '/auth/login', { email, password });
 const { lessons: existing } = await call('GET', '/content/lessons');
 // HSK 1 files have no unitId: their lessons live in the unit of the first lesson.
 const unitId = module.unitId ?? existing.find(lesson => lesson.slug === 'hsk1-greetings')?.unitId;
@@ -59,4 +61,4 @@ for (const { slug, draft } of module.lessons) {
   }
   console.log(`${slug}: created${publish ? ' and published' : ' as a draft'}`);
 }
-await call('POST', '/auth/logout');
+if (!session) await call('POST', '/auth/logout');

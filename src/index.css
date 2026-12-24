@@ -1,60 +1,44 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif:wght@600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
+@import "./themes.css";
 
 @theme {
   /* ПР6 breakpoints: phone < 768, tablet 768–1199, desktop ≥ 1200. */
   --breakpoint-tablet: 48rem;
   --breakpoint-desktop: 75rem;
 
+  /* Names of the tokens Tailwind makes utilities for. The values per style are in themes.css. */
   --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
-  
-  --color-cream: #FFFDF9;
-  --color-sage: #F2F6F0;
-  --color-dark-green: #164934;
-  --color-primary-green: #226447;
-  --color-accent-lime: #D9F46F;
-  --color-coral: #EE755C;
-
-  --color-background: #F3F2EC; /* warm neutral, separates white cards */
-  --color-foreground: #164934; /* dark green */
-  --color-card: #ffffff;
-  --color-card-foreground: #164934;
-  --color-primary: #226447; /* primary green */
-  --color-primary-foreground: #FFFDF9;
-  --color-secondary: #E7EEE3; /* sage */
-  --color-secondary-foreground: #164934;
-  --color-muted: #F2F6F0;
-  --color-muted-foreground: #4F6858;
-  --color-accent: #D9F46F; /* lime */
-  --color-accent-foreground: #164934;
-  --color-border: #CDD8CB;
-  --color-ring: #D9F46F;
-  /* Wrong-answer feedback: 5.7:1 on danger-soft, 6.6:1 on white (WCAG AA) */
-  --color-danger: #A8331F;
-  --color-danger-soft: #FBEAE6;
+  --font-ja: 'Noto Sans JP', var(--font-sans);
+  --radius-lg: 0.5rem;
   --radius-xl: 1rem;
   --radius-2xl: 1.5rem;
-}
-
-:root[data-theme="dark"] {
-  --color-background: #121C18;
-  --color-foreground: #E3EBE5;
-  --color-card: #1C2A23;
-  --color-card-foreground: #E3EBE5;
-  --color-primary: #A2D7AE;
-  --color-primary-foreground: #14291C;
-  --color-secondary: #293B2F;
-  --color-secondary-foreground: #E3EBE5;
-  --color-muted: #293B2F;
-  --color-muted-foreground: #A9BFAE;
-  --color-border: #4C6654;
-  --color-dark-green: #D6EBDC;
-  --color-primary-green: #A2D7AE;
-  --color-cream: #121C18;
-  --color-sage: #293B2F;
-  --color-danger: #F2A393;
-  --color-danger-soft: #3A221D;
+  --radius-3xl: 1.5rem;
+  --color-coral: #EE755C;
+  --color-ink: #164934;
+  --color-background: #EFF4EE;
+  --color-foreground: #164934;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #164934;
+  --color-primary: #1E6A49;
+  --color-primary-foreground: #FBFFFC;
+  --color-primary-accent: #D9F46F;
+  --color-secondary: #DFEBDF;
+  --color-secondary-foreground: #164934;
+  --color-muted: #EDF4EC;
+  --color-muted-foreground: #4A6555;
+  --color-accent: #D9F46F;
+  --color-accent-foreground: #164934;
+  --color-border: #C3D5C5;
+  --color-ring: #D9F46F;
+  --color-danger: #A8331F;
+  --color-danger-soft: #FBEAE6;
+  --color-dark-green: #164934;
+  --color-primary-green: #1E6A49;
+  --color-cream: #EFF4EE;
+  --color-sage: #EDF4EC;
 }
 
 @layer base {
@@ -64,6 +48,9 @@
   ::backdrop,
   ::file-selector-button {
     border-color: var(--color-border, currentColor);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-heading);
   }
 }
 
@@ -79,12 +66,35 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Primary cards carry the pattern of the current style, fading out towards the text. */
+.hero-pattern {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.hero-pattern::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 40%;
+  background-color: currentColor;
+  opacity: 0.1; /* phones: the text runs across the pattern */
+  mask-image: var(--hero-pattern), linear-gradient(to right, transparent, #000);
+  mask-position: right bottom, 0 0;
+  mask-repeat: repeat, no-repeat;
+  mask-composite: intersect;
+}
+@media (width >= 48rem) { .hero-pattern::before { opacity: 0.16; } }
+[data-style="ink"] .hero-pattern::before {
+  mask-repeat: repeat-x, no-repeat;
+}
+
 .sc-text {
   font-family: var(--font-sc);
 }
 /* Many characters share a code point but are drawn differently in Japanese (直, 今, 语/語). */
 :lang(ja) {
-  font-family: 'Noto Sans JP', var(--font-sans);
+  font-family: var(--font-ja);
 }
 
 /* Measured navigation height includes wrapped labels and the device safe area. */

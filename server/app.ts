@@ -18,6 +18,7 @@ import { LearningController } from './learning.controller.js';
 import { ReviewController } from './review.controller.js';
 import { ContentController } from './content.controller.js';
 import { AnalyticsController } from './analytics.controller.js';
+import { LevelCardController } from './level-card.controller.js';
 import { StudyTimeController } from './study-time.controller.js';
 import { ReminderService } from './reminder.service.js';
 import { TutorController } from './tutor.controller.js';
@@ -32,7 +33,7 @@ class HealthController {
 }
 
 @Module({
-  controllers: [TutorController, StudyTimeController, AnalyticsController, MediaController, AuthController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
+  controllers: [TutorController, StudyTimeController, AnalyticsController, LevelCardController, MediaController, AuthController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
   providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider, inject: [Database] }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
 })
 class AppModule {}
