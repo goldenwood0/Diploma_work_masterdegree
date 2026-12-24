@@ -1,0 +1,2854 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-measures",
+      "draft": {
+        "title": {
+          "ru": "Меры и счёт",
+          "kk": "Өлшем мен есеп",
+          "en": "Measures and counting"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: называть размер, вес и считать предметы.",
+                "kk": "Мақсат: өлшем, салмақ айту және зат санау.",
+                "en": "Goal: give size and weight and count things."
+              },
+              "hanzi": "这套书一共三本，重量是八百克。",
+              "pinyin": "Zhè tào shū yígòng sān běn, zhòngliàng shì bābǎi kè.",
+              "translation": {
+                "ru": "В этом комплекте три книги, вес — 800 граммов.",
+                "kk": "Бұл жинақта үш кітап, салмағы — 800 грамм.",
+                "en": "This set has three books and weighs 800 grams."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "厘米",
+                  "pinyin": "límǐ",
+                  "translation": {
+                    "ru": "сантиметр",
+                    "kk": "сантиметр",
+                    "en": "centimetre"
+                  }
+                },
+                {
+                  "hanzi": "克",
+                  "pinyin": "kè",
+                  "translation": {
+                    "ru": "грамм",
+                    "kk": "грамм",
+                    "en": "gram"
+                  }
+                },
+                {
+                  "hanzi": "吨",
+                  "pinyin": "dūn",
+                  "translation": {
+                    "ru": "тонна",
+                    "kk": "тонна",
+                    "en": "tonne"
+                  }
+                },
+                {
+                  "hanzi": "亿",
+                  "pinyin": "yì",
+                  "translation": {
+                    "ru": "сто миллионов",
+                    "kk": "жүз миллион",
+                    "en": "hundred million"
+                  }
+                },
+                {
+                  "hanzi": "颗",
+                  "pinyin": "kē",
+                  "translation": {
+                    "ru": "счётное слово для мелкого круглого, звёзд, зубов",
+                    "kk": "ұсақ домалақ зат, жұлдыз, тіске есептік сөз",
+                    "en": "measure word for small round things, stars, teeth"
+                  }
+                },
+                {
+                  "hanzi": "批",
+                  "pinyin": "pī",
+                  "translation": {
+                    "ru": "партия, группа",
+                    "kk": "топ, партия",
+                    "en": "batch"
+                  }
+                },
+                {
+                  "hanzi": "届",
+                  "pinyin": "jiè",
+                  "translation": {
+                    "ru": "счётное слово для выпусков, созывов",
+                    "kk": "бітіруші легі, шақырылымға есептік сөз",
+                    "en": "measure word for sessions, graduating years"
+                  }
+                },
+                {
+                  "hanzi": "支",
+                  "pinyin": "zhī",
+                  "translation": {
+                    "ru": "счётное слово для ручек, песен, отрядов",
+                    "kk": "қалам, ән, жасаққа есептік сөз",
+                    "en": "measure word for pens, songs, teams"
+                  }
+                },
+                {
+                  "hanzi": "阵",
+                  "pinyin": "zhèn",
+                  "translation": {
+                    "ru": "порыв, недолгое время",
+                    "kk": "бір сәт, қысқа уақыт",
+                    "en": "spell, burst"
+                  }
+                },
+                {
+                  "hanzi": "套",
+                  "pinyin": "tào",
+                  "translation": {
+                    "ru": "комплект; счётное слово для квартир",
+                    "kk": "жинақ; пәтерге есептік сөз",
+                    "en": "set; measure word for flats"
+                  }
+                },
+                {
+                  "hanzi": "首",
+                  "pinyin": "shǒu",
+                  "translation": {
+                    "ru": "счётное слово для песен и стихов",
+                    "kk": "ән, өлеңге есептік сөз",
+                    "en": "measure word for songs, poems"
+                  }
+                },
+                {
+                  "hanzi": "重量",
+                  "pinyin": "zhòngliàng",
+                  "translation": {
+                    "ru": "вес",
+                    "kk": "салмақ",
+                    "en": "weight"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Счётные слова и 亿",
+                "kk": "Есептік сөздер және 亿",
+                "en": "Measure words and 亿"
+              },
+              "text": {
+                "ru": "一颗牙, 一颗星星; 一支笔; 一首歌, 一首诗; 一套房子, 一套家具; 一批客人; 第一届; 一阵雨 — недолгий дождь. Большие числа делят по четыре знака: 万 (10⁴), 亿 (10⁸): 1 400 000 000 = 十四亿. Размер: 长 / 高 + число + 厘米.",
+                "kk": "一颗牙, 一颗星星; 一支笔; 一首歌, 一首诗; 一套房子, 一套家具; 一批客人; 第一届; 一阵雨 — қысқа жаңбыр. Үлкен сандар төрт таңбадан бөлінеді: 万 (10⁴), 亿 (10⁸): 1 400 000 000 = 十四亿. Өлшем: 长 / 高 + сан + 厘米.",
+                "en": "一颗牙, 一颗星星; 一支笔; 一首歌, 一首诗; 一套房子, 一套家具; 一批客人; 第一届; 一阵雨 is a brief shower. Large numbers group by four digits: 万 (10⁴), 亿 (10⁸): 1,400,000,000 = 十四亿. Size: 长 / 高 + number + 厘米."
+              },
+              "hanzi": "刚才下了一阵雨。",
+              "pinyin": "Gāngcái xià le yí zhèn yǔ.",
+              "translation": {
+                "ru": "Только что прошёл короткий дождь.",
+                "kk": "Жаңа ғана аз уақыт жаңбыр жауды.",
+                "en": "There was a brief shower just now."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在搬家？这套房子真大！\nB：是啊，家具刚送来一批，还有一批下午到。\nA：这张桌子长多少厘米？\nB：一百二十厘米，重量我不知道。\nA：好像有一吨重！休息一会儿吧，我给你唱首歌。\nB：哪首？是你们那届同学写的吗？\nA：对！歌里说，世界上有几十亿人，像天上的一颗颗星星……\nB：真好听！等一下，我找支笔写下来。",
+              "pinyin": "A: Nǐ zài bānjiā? Zhè tào fángzi zhēn dà!\nB: Shì a, jiājù gāng sòng lái yì pī, hái yǒu yì pī xiàwǔ dào.\nA: Zhè zhāng zhuōzi cháng duōshao límǐ?\nB: Yìbǎi èrshí límǐ, zhòngliàng wǒ bù zhīdào.\nA: Hǎoxiàng yǒu yì dūn zhòng! Xiūxi yíhuìr ba, wǒ gěi nǐ chàng shǒu gē.\nB: Nǎ shǒu? Shì nǐmen nà jiè tóngxué xiě de ma?\nA: Duì! Gē li shuō, shìjiè shang yǒu jǐshí yì rén, xiàng tiānshàng de yì kēkē xīngxing……\nB: Zhēn hǎotīng! Děng yíxià, wǒ zhǎo zhī bǐ xiě xiàlai.",
+              "translation": {
+                "ru": "A: Переезжаешь? Какая большая квартира!\nB: Да, часть мебели только привезли, остальное приедет днём.\nA: Сколько сантиметров в длину этот стол?\nB: Сто двадцать, а вес не знаю.\nA: Кажется, тонну весит! Отдохни, я спою тебе песню.\nB: Какую? Которую написал ваш выпуск?\nA: Да! В ней поётся, что в мире миллиарды людей, как звёзды на небе…\nB: Красиво! Подожди, найду ручку и запишу.",
+                "kk": "A: Көшіп жатырсың ба? Пәтер үлкен екен!\nB: Иә, жиһаздың бір бөлігі жаңа келді, қалғаны түстен кейін.\nA: Бұл үстелдің ұзындығы неше сантиметр?\nB: Жүз жиырма, салмағын білмеймін.\nA: Бір тонна сияқты! Демал, саған ән айтып берейін.\nB: Қайсысын? Сендердің түлектерің жазғанды ма?\nA: Иә! Онда әлемде миллиардтаған адам бар, аспандағы жұлдыздардай дейді…\nB: Әдемі! Күте тұр, қалам тауып жазып алайын.",
+                "en": "A: You’re moving? What a big flat!\nB: Yes, one batch of furniture has just come and another arrives this afternoon.\nA: How many centimetres long is this table?\nB: A hundred and twenty. I don’t know its weight.\nA: Feels like a tonne! Take a break, I’ll sing you a song.\nB: Which one? The one your year wrote?\nA: Yes! It says there are billions of people in the world, like stars in the sky…\nB: Lovely! Wait, let me find a pen and write it down."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "measures-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "厘米 — сантиметр; 吨 — тонна; 亿 — сто миллионов; 套 — комплект; счётное слово для квартир.",
+                "kk": "厘米 — сантиметр; 吨 — тонна; 亿 — жүз миллион; 套 — жинақ; пәтерге есептік сөз.",
+                "en": "厘米 — centimetre; 吨 — tonne; 亿 — hundred million; 套 — set; measure word for flats."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "厘米",
+                    "kk": "厘米",
+                    "en": "厘米"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "吨",
+                    "kk": "吨",
+                    "en": "吨"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "亿",
+                    "kk": "亿",
+                    "en": "亿"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "套",
+                    "kk": "套",
+                    "en": "套"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "тонна",
+                    "kk": "тонна",
+                    "en": "tonne"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "сто миллионов",
+                    "kk": "жүз миллион",
+                    "en": "hundred million"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "комплект; счётное слово для квартир",
+                    "kk": "жинақ; пәтерге есептік сөз",
+                    "en": "set; measure word for flats"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сантиметр",
+                    "kk": "сантиметр",
+                    "en": "centimetre"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "measures-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одна песня» — это",
+                "kk": "«Бір ән» —",
+                "en": "“One song” is"
+              },
+              "explanation": {
+                "ru": "Песни и стихи — 首.",
+                "kk": "Ән мен өлең — 首.",
+                "en": "Songs and poems take 首."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一首歌",
+                    "kk": "一首歌",
+                    "en": "一首歌"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一颗歌",
+                    "kk": "一颗歌",
+                    "en": "一颗歌"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一批歌",
+                    "kk": "一批歌",
+                    "en": "一批歌"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "measures-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он купил квартиру».",
+                "kk": "«Ол бір пәтер сатып алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He bought a flat”."
+              },
+              "explanation": {
+                "ru": "Квартиры считают словом 套.",
+                "kk": "Пәтер 套 сөзімен саналады.",
+                "en": "Flats take 套."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "房子",
+                    "kk": "房子",
+                    "en": "房子"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一套",
+                    "kk": "一套",
+                    "en": "一套"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "买了",
+                    "kk": "买了",
+                    "en": "买了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "measures-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Рост 175 см»: 一百七十五___。",
+                "kk": "«Бойы 175 см»: 一百七十五___。",
+                "en": "“175 cm tall”: 一百七十五___。"
+              },
+              "explanation": {
+                "ru": "厘米 — сантиметр.",
+                "kk": "厘米 — сантиметр.",
+                "en": "厘米: centimetre."
+              },
+              "kind": "gap",
+              "accepted": [
+                "厘米"
+              ]
+            },
+            {
+              "id": "measures-input",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вес».",
+                "kk": "Иероглифпен жазыңыз: «салмақ».",
+                "en": "Write in Chinese characters: “weight”."
+              },
+              "explanation": {
+                "ru": "重量 (zhòngliàng) — вес.",
+                "kk": "重量 (zhòngliàng) — салмақ.",
+                "en": "重量 (zhòngliàng) — weight."
+              },
+              "kind": "input",
+              "accepted": [
+                "重量"
+              ]
+            },
+            {
+              "id": "measures-reading",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 十四亿 — какое это число?",
+                "kk": "A: 十四亿 — қай сан?",
+                "en": "A: 十四亿: which number is it?"
+              },
+              "explanation": {
+                "ru": "1 亿 = 100 000 000.",
+                "kk": "1 亿 = 100 000 000.",
+                "en": "1 亿 = 100,000,000."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "14 000 000",
+                    "kk": "14 000 000",
+                    "en": "14,000,000"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "140 000 000",
+                    "kk": "140 000 000",
+                    "en": "140,000,000"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "1 400 000 000",
+                    "kk": "1 400 000 000",
+                    "en": "1,400,000,000"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-shapes",
+      "draft": {
+        "title": {
+          "ru": "Форма",
+          "kk": "Пішін",
+          "en": "Shape"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать форму предмета и какой он на ощупь.",
+                "kk": "Мақсат: заттың пішіні мен қаттылығын сипаттау.",
+                "en": "Goal: describe the shape and feel of a thing."
+              },
+              "hanzi": "这条路太窄，车过不去。",
+              "pinyin": "Zhè tiáo lù tài zhǎi, chē guò bu qù.",
+              "translation": {
+                "ru": "Эта дорога слишком узкая, машина не проедет.",
+                "kk": "Бұл жол тым тар, көлік өте алмайды.",
+                "en": "This road is too narrow for a car."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "形状",
+                  "pinyin": "xíngzhuàng",
+                  "translation": {
+                    "ru": "форма",
+                    "kk": "пішін",
+                    "en": "shape"
+                  }
+                },
+                {
+                  "hanzi": "圆",
+                  "pinyin": "yuán",
+                  "translation": {
+                    "ru": "круглый",
+                    "kk": "дөңгелек",
+                    "en": "round"
+                  }
+                },
+                {
+                  "hanzi": "宽",
+                  "pinyin": "kuān",
+                  "translation": {
+                    "ru": "широкий",
+                    "kk": "кең",
+                    "en": "wide"
+                  }
+                },
+                {
+                  "hanzi": "窄",
+                  "pinyin": "zhǎi",
+                  "translation": {
+                    "ru": "узкий",
+                    "kk": "тар",
+                    "en": "narrow"
+                  }
+                },
+                {
+                  "hanzi": "斜",
+                  "pinyin": "xié",
+                  "translation": {
+                    "ru": "наклонный, косой",
+                    "kk": "қиғаш",
+                    "en": "slanting"
+                  }
+                },
+                {
+                  "hanzi": "歪",
+                  "pinyin": "wāi",
+                  "translation": {
+                    "ru": "кривой, покосившийся",
+                    "kk": "қисық",
+                    "en": "crooked"
+                  }
+                },
+                {
+                  "hanzi": "硬",
+                  "pinyin": "yìng",
+                  "translation": {
+                    "ru": "твёрдый",
+                    "kk": "қатты",
+                    "en": "hard"
+                  }
+                },
+                {
+                  "hanzi": "软",
+                  "pinyin": "ruǎn",
+                  "translation": {
+                    "ru": "мягкий",
+                    "kk": "жұмсақ",
+                    "en": "soft"
+                  }
+                },
+                {
+                  "hanzi": "薄",
+                  "pinyin": "báo",
+                  "translation": {
+                    "ru": "тонкий",
+                    "kk": "жұқа",
+                    "en": "thin"
+                  }
+                },
+                {
+                  "hanzi": "平",
+                  "pinyin": "píng",
+                  "translation": {
+                    "ru": "ровный, плоский",
+                    "kk": "тегіс",
+                    "en": "flat, even"
+                  }
+                },
+                {
+                  "hanzi": "弱",
+                  "pinyin": "ruò",
+                  "translation": {
+                    "ru": "слабый",
+                    "kk": "әлсіз",
+                    "en": "weak"
+                  }
+                },
+                {
+                  "hanzi": "尺子",
+                  "pinyin": "chǐzi",
+                  "translation": {
+                    "ru": "линейка",
+                    "kk": "сызғыш",
+                    "en": "ruler"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Результат: 挂歪了, 画圆",
+                "kk": "Нәтиже: 挂歪了, 画圆",
+                "en": "Result: 挂歪了, 画圆"
+              },
+              "text": {
+                "ru": "Форма может стоять после глагола как результат: 挂歪了 — повесил криво, 写斜了 — написал наискось, 压平 — расплющить. Пары: 宽 ↔ 窄, 硬 ↔ 软, 厚 ↔ 薄 (báo), 强 ↔ 弱. Размер: 三米宽, 有两厘米厚. 歪 — непорядок, 斜 — просто под углом.",
+                "kk": "Пішін етістіктен кейін нәтиже болып тұрады: 挂歪了 — қисық ілді, 写斜了 — қиғаш жазды. Жұптар: 宽 ↔ 窄, 硬 ↔ 软, 厚 ↔ 薄 (báo), 强 ↔ 弱. Өлшем: 三米宽, 有两厘米厚. 歪 — дұрыс емес қисық, 斜 — жай бұрышпен.",
+                "en": "Shape may follow the verb as a result: 挂歪了 hung crooked, 写斜了 written at a slant. Pairs: 宽 ↔ 窄, 硬 ↔ 软, 厚 ↔ 薄 (báo), 强 ↔ 弱. Size: 三米宽, 有两厘米厚. 歪 is wrongly crooked, 斜 simply at an angle."
+              },
+              "hanzi": "这幅画挂歪了。",
+              "pinyin": "Zhè fú huà guà wāi le.",
+              "translation": {
+                "ru": "Эта картина висит криво.",
+                "kk": "Бұл сурет қисық ілініп тұр.",
+                "en": "This picture is hanging crooked."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你看，这张床的形状真特别，是圆的！\nB：好看，可是太软了，对腰不好。我喜欢硬一点儿的。\nA：那张呢？又宽又平。\nB：不错。不过我们的门很窄，能搬进去吗？\nA：我带了尺子，我来看看……可以斜着搬。\nB：被子也要买，家里的太薄了。\nA：好。墙上那幅画是不是歪了？\nB：没歪，是你站歪了！你今天身体弱，坐下休息吧。",
+              "pinyin": "A: Nǐ kàn, zhè zhāng chuáng de xíngzhuàng zhēn tèbié, shì yuán de!\nB: Hǎokàn, kěshì tài ruǎn le, duì yāo bù hǎo. Wǒ xǐhuan yìng yìdiǎnr de.\nA: Nà zhāng ne? Yòu kuān yòu píng.\nB: Búcuò. Búguò wǒmen de mén hěn zhǎi, néng bān jìnqu ma?\nA: Wǒ dài le chǐzi, wǒ lái kànkan…… kěyǐ xiézhe bān.\nB: Bèizi yě yào mǎi, jiā li de tài báo le.\nA: Hǎo. Qiáng shang nà fú huà shì bu shì wāi le?\nB: Méi wāi, shì nǐ zhàn wāi le! Nǐ jīntiān shēntǐ ruò, zuòxia xiūxi ba.",
+              "translation": {
+                "ru": "A: Смотри, какая необычная форма у кровати, круглая!\nB: Красиво, но слишком мягкая, вредно для поясницы. Мне нравится пожёстче.\nA: А та? Широкая и ровная.\nB: Неплохо. Но у нас узкая дверь, занесём?\nA: Я взял линейку, посмотрю… Можно пронести наискось.\nB: И одеяло надо купить, наше слишком тонкое.\nA: Хорошо. Та картина на стене не криво висит?\nB: Не картина кривая, это ты криво стоишь! Ты сегодня слаб, сядь отдохни.",
+                "kk": "A: Қара, төсектің пішіні ерекше, дөңгелек!\nB: Әдемі, бірақ тым жұмсақ, белге зиян. Маған қаттырақ ұнайды.\nA: Ал анау ше? Кең әрі тегіс.\nB: Жаман емес. Бірақ есігіміз тар, кіргізе аламыз ба?\nA: Сызғыш алдым, қарайын… Қиғаштап кіргізуге болады.\nB: Көрпе де керек, үйдегісі тым жұқа.\nA: Жақсы. Қабырғадағы сурет қисық емес пе?\nB: Сурет емес, сен қисық тұрсың! Бүгін әлсізсің, отырып демал.",
+                "en": "A: Look, what an unusual shape this bed has, it’s round!\nB: Nice, but too soft, bad for the back. I like it a bit harder.\nA: And that one? It’s wide and flat.\nB: Not bad. But our door is narrow, can we get it in?\nA: I’ve got a ruler, let me see… We can carry it in at a slant.\nB: We need a quilt too, ours is too thin.\nA: OK. Is that picture on the wall crooked?\nB: It isn’t, you’re the one standing crooked! You’re weak today, sit down and rest."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "shapes-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "宽 — широкий; 窄 — узкий; 硬 — твёрдый; 软 — мягкий.",
+                "kk": "宽 — кең; 窄 — тар; 硬 — қатты; 软 — жұмсақ.",
+                "en": "宽 — wide; 窄 — narrow; 硬 — hard; 软 — soft."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "宽",
+                    "kk": "宽",
+                    "en": "宽"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "窄",
+                    "kk": "窄",
+                    "en": "窄"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "硬",
+                    "kk": "硬",
+                    "en": "硬"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "软",
+                    "kk": "软",
+                    "en": "软"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "узкий",
+                    "kk": "тар",
+                    "en": "narrow"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "твёрдый",
+                    "kk": "қатты",
+                    "en": "hard"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "мягкий",
+                    "kk": "жұмсақ",
+                    "en": "soft"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "широкий",
+                    "kk": "кең",
+                    "en": "wide"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "shapes-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Антоним 厚 — это",
+                "kk": "厚 сөзінің антонимі —",
+                "en": "The opposite of 厚 is"
+              },
+              "explanation": {
+                "ru": "厚 — толстый, 薄 — тонкий.",
+                "kk": "厚 — қалың, 薄 — жұқа.",
+                "en": "厚 is thick, 薄 thin."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "弱",
+                    "kk": "弱",
+                    "en": "弱"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "薄",
+                    "kk": "薄",
+                    "en": "薄"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "平",
+                    "kk": "平",
+                    "en": "平"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "shapes-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Земля имеет круглую форму».",
+                "kk": "«Жердің пішіні дөңгелек» сөйлемін құрастырыңыз.",
+                "en": "Build “The Earth is round in shape”."
+              },
+              "explanation": {
+                "ru": "是 + прилагательное + 的.",
+                "kk": "是 + сын есім + 的.",
+                "en": "是 + adjective + 的."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "圆的",
+                    "kk": "圆的",
+                    "en": "圆的"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "形状",
+                    "kk": "形状",
+                    "en": "形状"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "地球的",
+                    "kk": "地球的",
+                    "en": "地球的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "shapes-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Чем измерить? Есть линейка?»: 你有___吗？",
+                "kk": "«Немен өлшейміз? Сызғышың бар ма?»: 你有___吗？",
+                "en": "“Have you got a ruler?”: 你有___吗？"
+              },
+              "explanation": {
+                "ru": "尺子 — линейка.",
+                "kk": "尺子 — сызғыш.",
+                "en": "尺子: ruler."
+              },
+              "kind": "gap",
+              "accepted": [
+                "尺子"
+              ]
+            },
+            {
+              "id": "shapes-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «форма».",
+                "kk": "Иероглифпен жазыңыз: «пішін».",
+                "en": "Write in Chinese characters: “shape”."
+              },
+              "explanation": {
+                "ru": "形状 (xíngzhuàng) — форма.",
+                "kk": "形状 (xíngzhuàng) — пішін.",
+                "en": "形状 (xíngzhuàng) — shape."
+              },
+              "kind": "input",
+              "accepted": [
+                "形状"
+              ]
+            },
+            {
+              "id": "shapes-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 面包放了三天，都硬了。 Какой хлеб?",
+                "kk": "A: 面包放了三天，都硬了。 Нан қандай?",
+                "en": "A: 面包放了三天，都硬了。 What is the bread like?"
+              },
+              "explanation": {
+                "ru": "硬了 — стал твёрдым.",
+                "kk": "硬了 — қатты болып қалды.",
+                "en": "硬了: has gone hard."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Свежий",
+                    "kk": "Жаңа",
+                    "en": "Fresh"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Мягкий",
+                    "kk": "Жұмсақ",
+                    "en": "Soft"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Зачерствел",
+                    "kk": "Қатып қалған",
+                    "en": "Gone hard"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-amounts",
+      "draft": {
+        "title": {
+          "ru": "Сколько и как",
+          "kk": "Мөлшер мен үлес",
+          "en": "Amounts and shares"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о доле, среднем и нехватке.",
+                "kk": "Мақсат: үлес, орташа және жетіспеушілік туралы айту.",
+                "en": "Goal: talk about shares, averages and lack."
+              },
+              "hanzi": "他平均每天学习三个小时。",
+              "pinyin": "Tā píngjūn měi tiān xuéxí sān ge xiǎoshí.",
+              "translation": {
+                "ru": "В среднем он занимается три часа в день.",
+                "kk": "Ол күніне орта есеппен үш сағат оқиды.",
+                "en": "He studies three hours a day on average."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "角度",
+                  "pinyin": "jiǎodù",
+                  "translation": {
+                    "ru": "угол; точка зрения",
+                    "kk": "бұрыш; қырынан қарау",
+                    "en": "angle; viewpoint"
+                  }
+                },
+                {
+                  "hanzi": "方",
+                  "pinyin": "fāng",
+                  "translation": {
+                    "ru": "квадратный; сторона",
+                    "kk": "төртбұрышты; жақ",
+                    "en": "square; side"
+                  }
+                },
+                {
+                  "hanzi": "平均",
+                  "pinyin": "píngjūn",
+                  "translation": {
+                    "ru": "в среднем",
+                    "kk": "орта есеппен",
+                    "en": "average"
+                  }
+                },
+                {
+                  "hanzi": "均匀",
+                  "pinyin": "jūnyún",
+                  "translation": {
+                    "ru": "равномерный",
+                    "kk": "біркелкі",
+                    "en": "even"
+                  }
+                },
+                {
+                  "hanzi": "比例",
+                  "pinyin": "bǐlì",
+                  "translation": {
+                    "ru": "доля, соотношение",
+                    "kk": "үлес, қатынас",
+                    "en": "proportion"
+                  }
+                },
+                {
+                  "hanzi": "程度",
+                  "pinyin": "chéngdù",
+                  "translation": {
+                    "ru": "степень, уровень",
+                    "kk": "дәреже, деңгей",
+                    "en": "degree, level"
+                  }
+                },
+                {
+                  "hanzi": "数",
+                  "pinyin": "shǔ",
+                  "translation": {
+                    "ru": "считать",
+                    "kk": "санау",
+                    "en": "to count"
+                  }
+                },
+                {
+                  "hanzi": "多余",
+                  "pinyin": "duōyú",
+                  "translation": {
+                    "ru": "лишний",
+                    "kk": "артық",
+                    "en": "superfluous"
+                  }
+                },
+                {
+                  "hanzi": "缺乏",
+                  "pinyin": "quēfá",
+                  "translation": {
+                    "ru": "недоставать, не хватать",
+                    "kk": "жетіспеу",
+                    "en": "to lack"
+                  }
+                },
+                {
+                  "hanzi": "不足",
+                  "pinyin": "bùzú",
+                  "translation": {
+                    "ru": "недостаточный; недостаток",
+                    "kk": "жеткіліксіз; кемшілік",
+                    "en": "insufficient; shortcoming"
+                  }
+                },
+                {
+                  "hanzi": "充分",
+                  "pinyin": "chōngfèn",
+                  "translation": {
+                    "ru": "достаточный, в полной мере",
+                    "kk": "толық, жеткілікті",
+                    "en": "full, ample"
+                  }
+                },
+                {
+                  "hanzi": "充满",
+                  "pinyin": "chōngmǎn",
+                  "translation": {
+                    "ru": "быть полным чего-то",
+                    "kk": "толы болу",
+                    "en": "to be full of"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "缺乏, 不足, 充满",
+                "kk": "缺乏, 不足, 充满",
+                "en": "缺乏, 不足, 充满"
+              },
+              "text": {
+                "ru": "缺乏 + отвлечённое слово: 缺乏经验, 缺乏信心. 不足 — после подлежащего: 时间不足, 经验不足. 充满 + чувство: 充满信心, 充满笑声. 充分 — о доводах, подготовке: 充分准备, 理由很充分. 从…角度看 — «с точки зрения…». 数 как глагол читается shǔ.",
+                "kk": "缺乏 + дерексіз сөз: 缺乏经验, 缺乏信心. 不足 — бастауыштан кейін: 时间不足, 经验不足. 充满 + сезім: 充满信心, 充满笑声. 充分 — дайындық пен уәж туралы: 充分准备, 理由很充分. 从…角度看 — «…тұрғысынан». 数 етістік болғанда shǔ оқылады.",
+                "en": "缺乏 + abstract noun: 缺乏经验, 缺乏信心. 不足 follows the subject: 时间不足, 经验不足. 充满 + feeling: 充满信心, 充满笑声. 充分 is for reasons and preparation: 充分准备, 理由很充分. 从…角度看 is “from the angle of…”. As a verb 数 is read shǔ."
+              },
+              "hanzi": "年轻人往往缺乏经验。",
+              "pinyin": "Niánqīngrén wǎngwǎng quēfá jīngyàn.",
+              "translation": {
+                "ru": "Молодым часто не хватает опыта.",
+                "kk": "Жастарға көбіне тәжірибе жетіспейді.",
+                "en": "Young people often lack experience."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：我数了一下，我们班女生占的比例是百分之六十。\nB：平均年龄呢？\nA：二十岁。从老师的角度看，这个班怎么样？\nB：大家对学习充满兴趣，可是汉语程度不太均匀。\nA：您觉得我有什么不足？\nB：你缺乏的不是能力，是信心。考试以前准备充分，就不用怕。\nA：谢谢老师！这张方桌子是多余的，我搬走吧？\nB：好，注意角度，门很窄！",
+              "pinyin": "A: Wǒ shǔ le yíxià, wǒmen bān nǚshēng zhàn de bǐlì shì bǎi fēn zhī liùshí.\nB: Píngjūn niánlíng ne?\nA: Èrshí suì. Cóng lǎoshī de jiǎodù kàn, zhège bān zěnmeyàng?\nB: Dàjiā duì xuéxí chōngmǎn xìngqù, kěshì Hànyǔ chéngdù bú tài jūnyún.\nA: Nín juéde wǒ yǒu shénme bùzú?\nB: Nǐ quēfá de bú shì nénglì, shì xìnxīn. Kǎoshì yǐqián zhǔnbèi chōngfèn, jiù búyòng pà.\nA: Xièxie lǎoshī! Zhè zhāng fāng zhuōzi shì duōyú de, wǒ bān zǒu ba?\nB: Hǎo, zhùyì jiǎodù, mén hěn zhǎi!",
+              "translation": {
+                "ru": "A: Я посчитал: доля девушек в нашей группе — шестьдесят процентов.\nB: А средний возраст?\nA: Двадцать лет. С точки зрения учителя, какая это группа?\nB: Все полны интереса к учёбе, но уровень китайского неровный.\nA: А какие недостатки у меня?\nB: Тебе не хватает не способностей, а уверенности. Если хорошо подготовиться к экзамену, бояться нечего.\nA: Спасибо! Этот квадратный стол лишний, я его унесу?\nB: Хорошо, следи за углом, дверь узкая!",
+                "kk": "A: Санап шықтым: тобымыздағы қыздардың үлесі — алпыс пайыз.\nB: Орташа жас ше?\nA: Жиырма. Мұғалім тұрғысынан бұл топ қандай?\nB: Бәрі оқуға қызығушылыққа толы, бірақ қытай тілі деңгейі біркелкі емес.\nA: Менің қандай кемшілігім бар?\nB: Саған жетіспейтіні қабілет емес, сенім. Емтиханға толық дайындалсаң, қорқатын ештеңе жоқ.\nA: Рақмет, мұғалім! Мына төртбұрышты үстел артық, алып кетейін бе?\nB: Жақсы, бұрышын байқа, есік тар!",
+                "en": "A: I counted: sixty per cent of our class are girls.\nB: And the average age?\nA: Twenty. From a teacher’s viewpoint, what is this class like?\nB: Everyone is full of interest in studying, but your Chinese levels are uneven.\nA: What are my shortcomings?\nB: What you lack isn’t ability but confidence. If you prepare fully for the exam, there’s nothing to fear.\nA: Thank you! This square table is not needed, shall I move it out?\nB: Yes, mind the angle, the door is narrow!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "amounts-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "比例 — доля, соотношение; 程度 — степень, уровень; 多余 — лишний; 充满 — быть полным чего-то.",
+                "kk": "比例 — үлес, қатынас; 程度 — дәреже, деңгей; 多余 — артық; 充满 — толы болу.",
+                "en": "比例 — proportion; 程度 — degree, level; 多余 — superfluous; 充满 — to be full of."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "比例",
+                    "kk": "比例",
+                    "en": "比例"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "程度",
+                    "kk": "程度",
+                    "en": "程度"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "多余",
+                    "kk": "多余",
+                    "en": "多余"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "充满",
+                    "kk": "充满",
+                    "en": "充满"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "степень, уровень",
+                    "kk": "дәреже, деңгей",
+                    "en": "degree, level"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лишний",
+                    "kk": "артық",
+                    "en": "superfluous"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "быть полным чего-то",
+                    "kk": "толы болу",
+                    "en": "to be full of"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "доля, соотношение",
+                    "kk": "үлес, қатынас",
+                    "en": "proportion"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "amounts-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «не хватает опыта»?",
+                "kk": "«Тәжірибе жетіспейді» қалай айтылады?",
+                "en": "How do you say “to lack experience”?"
+              },
+              "explanation": {
+                "ru": "缺乏 + опыт / уверенность.",
+                "kk": "缺乏 + тәжірибе / сенім.",
+                "en": "缺乏 + experience / confidence."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "缺乏经验",
+                    "kk": "缺乏经验",
+                    "en": "缺乏经验"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "充分经验",
+                    "kk": "充分经验",
+                    "en": "充分经验"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "多余经验",
+                    "kk": "多余经验",
+                    "en": "多余经验"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "amounts-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дети полны любопытства».",
+                "kk": "«Балалар қызығушылыққа толы» сөйлемін құрастырыңыз.",
+                "en": "Build “The children are full of curiosity”."
+              },
+              "explanation": {
+                "ru": "充满 + чувство.",
+                "kk": "充满 + сезім.",
+                "en": "充满 + feeling."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "好奇",
+                    "kk": "好奇",
+                    "en": "好奇"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "充满了",
+                    "kk": "充满了",
+                    "en": "充满了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "心里",
+                    "kk": "心里",
+                    "en": "心里"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "孩子们",
+                    "kk": "孩子们",
+                    "en": "孩子们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "amounts-gap",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«С точки зрения экономики»: 从经济的___看。",
+                "kk": "«Экономика тұрғысынан»: 从经济的___看。",
+                "en": "“From an economic viewpoint”: 从经济的___看。"
+              },
+              "explanation": {
+                "ru": "从…的角度看.",
+                "kk": "从…的角度看.",
+                "en": "从…的角度看."
+              },
+              "kind": "gap",
+              "accepted": [
+                "角度"
+              ]
+            },
+            {
+              "id": "amounts-input",
+              "topic": "numbers",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «в среднем».",
+                "kk": "Иероглифпен жазыңыз: «орта есеппен».",
+                "en": "Write in Chinese characters: “average”."
+              },
+              "explanation": {
+                "ru": "平均 (píngjūn) — в среднем.",
+                "kk": "平均 (píngjūn) — орта есеппен.",
+                "en": "平均 (píngjūn) — average."
+              },
+              "kind": "input",
+              "accepted": [
+                "平均"
+              ]
+            },
+            {
+              "id": "amounts-reading",
+              "topic": "numbers",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这句话是多余的，可以不写。 Что с фразой?",
+                "kk": "A: 这句话是多余的，可以不写。 Сөйлем қандай?",
+                "en": "A: 这句话是多余的，可以不写。 What about the sentence?"
+              },
+              "explanation": {
+                "ru": "多余 — лишний.",
+                "kk": "多余 — артық.",
+                "en": "多余: superfluous."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она неверна",
+                    "kk": "Қате",
+                    "en": "It’s wrong"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Она лишняя",
+                    "kk": "Артық",
+                    "en": "It’s unnecessary"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она очень важна",
+                    "kk": "Өте маңызды",
+                    "en": "It’s vital"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-condition",
+      "draft": {
+        "title": {
+          "ru": "В каком состоянии",
+          "kk": "Қандай күйде",
+          "en": "In what condition"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать состояние вещи или дела.",
+                "kk": "Мақсат: зат пен істің күйін сипаттау.",
+                "en": "Goal: describe the condition of things."
+              },
+              "hanzi": "这张老照片已经模糊了。",
+              "pinyin": "Zhè zhāng lǎo zhàopiàn yǐjīng móhu le.",
+              "translation": {
+                "ru": "Эта старая фотография уже нечёткая.",
+                "kk": "Бұл ескі сурет көмескі болып қалған.",
+                "en": "This old photo has already become blurred."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "光滑",
+                  "pinyin": "guānghuá",
+                  "translation": {
+                    "ru": "гладкий",
+                    "kk": "тегіс, жылтыр",
+                    "en": "smooth"
+                  }
+                },
+                {
+                  "hanzi": "完整",
+                  "pinyin": "wánzhěng",
+                  "translation": {
+                    "ru": "целый, полный",
+                    "kk": "бүтін, толық",
+                    "en": "complete, intact"
+                  }
+                },
+                {
+                  "hanzi": "模糊",
+                  "pinyin": "móhu",
+                  "translation": {
+                    "ru": "нечёткий",
+                    "kk": "көмескі",
+                    "en": "blurred"
+                  }
+                },
+                {
+                  "hanzi": "明显",
+                  "pinyin": "míngxiǎn",
+                  "translation": {
+                    "ru": "явный, заметный",
+                    "kk": "айқын",
+                    "en": "obvious"
+                  }
+                },
+                {
+                  "hanzi": "明确",
+                  "pinyin": "míngquè",
+                  "translation": {
+                    "ru": "чёткий, ясный",
+                    "kk": "нақты",
+                    "en": "clear-cut"
+                  }
+                },
+                {
+                  "hanzi": "亮",
+                  "pinyin": "liàng",
+                  "translation": {
+                    "ru": "светлый, яркий",
+                    "kk": "жарық",
+                    "en": "bright"
+                  }
+                },
+                {
+                  "hanzi": "光明",
+                  "pinyin": "guāngmíng",
+                  "translation": {
+                    "ru": "светлый (о будущем); свет",
+                    "kk": "жарқын; жарық",
+                    "en": "bright (future); light"
+                  }
+                },
+                {
+                  "hanzi": "烂",
+                  "pinyin": "làn",
+                  "translation": {
+                    "ru": "гнилой, рваный",
+                    "kk": "шірік, жыртық",
+                    "en": "rotten, worn-out"
+                  }
+                },
+                {
+                  "hanzi": "粗糙",
+                  "pinyin": "cūcāo",
+                  "translation": {
+                    "ru": "шершавый, грубый",
+                    "kk": "кедір-бұдыр, дөрекі",
+                    "en": "rough, crude"
+                  }
+                },
+                {
+                  "hanzi": "稳定",
+                  "pinyin": "wěndìng",
+                  "translation": {
+                    "ru": "стабильный",
+                    "kk": "тұрақты",
+                    "en": "stable"
+                  }
+                },
+                {
+                  "hanzi": "固定",
+                  "pinyin": "gùdìng",
+                  "translation": {
+                    "ru": "постоянный, закреплённый",
+                    "kk": "белгіленген, бекітілген",
+                    "en": "fixed"
+                  }
+                },
+                {
+                  "hanzi": "单调",
+                  "pinyin": "dāndiào",
+                  "translation": {
+                    "ru": "однообразный",
+                    "kk": "бірсарынды",
+                    "en": "monotonous"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "明显, 明确, 稳定, 固定",
+                "kk": "明显, 明确, 稳定, 固定",
+                "en": "明显, 明确, 稳定, 固定"
+              },
+              "text": {
+                "ru": "明显 — легко увидеть: 明显的变化; 明确 — точно определено: 明确的目标. 稳定 — без скачков: 稳定的收入; 固定 — всегда одно и то же: 固定的时间. 完整 — ничего не потеряно, 完美 — без недостатков. 亮 — о свете, 光明 — о будущем. 天亮了 — рассвело.",
+                "kk": "明显 — оңай көрінеді: 明显的变化; 明确 — дәл белгіленген: 明确的目标. 稳定 — ауытқымайды: 稳定的收入; 固定 — әрқашан бірдей: 固定的时间. 完整 — түгел, 完美 — мінсіз. 亮 — жарық туралы, 光明 — болашақ туралы. 天亮了 — таң атты.",
+                "en": "明显 is easy to see: 明显的变化; 明确 is precisely defined: 明确的目标. 稳定 has no swings: 稳定的收入; 固定 is always the same: 固定的时间. 完整 is nothing missing, 完美 flawless. 亮 is for light, 光明 for the future. 天亮了 is “day has broken”."
+              },
+              "hanzi": "他有一份稳定的工作。",
+              "pinyin": "Tā yǒu yí fèn wěndìng de gōngzuò.",
+              "translation": {
+                "ru": "У него стабильная работа.",
+                "kk": "Оның тұрақты жұмысы бар.",
+                "en": "He has a stable job."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个旧桌子是爷爷留下来的，还很完整。\nB：表面有点儿粗糙，擦一擦就光滑了。\nA：你手里的照片呢？这么模糊！\nB：是爷爷年轻的时候。那时他没有固定的工作，生活很单调。\nA：后来呢？\nB：后来他有了明确的目标，努力学习，生活明显变好了，收入也稳定了。\nA：所以他常说前面是光明的！\nB：对。天快亮了，我们睡吧。天啊，苹果都烂了！",
+              "pinyin": "A: Zhège jiù zhuōzi shì yéye liú xiàlai de, hái hěn wánzhěng.\nB: Biǎomiàn yǒudiǎnr cūcāo, cā yi cā jiù guānghuá le.\nA: Nǐ shǒu li de zhàopiàn ne? Zhème móhu!\nB: Shì yéye niánqīng de shíhou. Nà shí tā méiyǒu gùdìng de gōngzuò, shēnghuó hěn dāndiào.\nA: Hòulái ne?\nB: Hòulái tā yǒu le míngquè de mùbiāo, nǔlì xuéxí, shēnghuó míngxiǎn biàn hǎo le, shōurù yě wěndìng le.\nA: Suǒyǐ tā cháng shuō qiánmiàn shì guāngmíng de!\nB: Duì. Tiān kuài liàng le, wǒmen shuì ba. Tiān a, píngguǒ dōu làn le!",
+              "translation": {
+                "ru": "A: Этот старый стол остался от дедушки, он ещё целый.\nB: Сверху немного шершавый, протрём, и будет гладким.\nA: А что за фото у тебя? Такое нечёткое!\nB: Дедушка в молодости. Тогда у него не было постоянной работы, жизнь была однообразной.\nA: А потом?\nB: Потом появилась чёткая цель, он много учился, жизнь заметно улучшилась, и доход стал стабильным.\nA: Поэтому он и говорил, что впереди свет!\nB: Да. Скоро рассвет, пойдём спать. Ой, яблоки сгнили!",
+                "kk": "A: Мына ескі үстел атамнан қалған, әлі бүтін.\nB: Беті сәл кедір-бұдыр, сүртсек тегіс болады.\nA: Қолыңдағы сурет ше? Көмескі екен!\nB: Атамның жас кезі. Ол кезде тұрақты жұмысы болмай, өмірі бірсарынды еді.\nA: Кейін ше?\nB: Кейін нақты мақсат пайда болып, көп оқыды, өмірі айқын жақсарды, табысы да тұрақтанды.\nA: Сондықтан алда жарық бар дейтін екен ғой!\nB: Иә. Таң атуға жақын, ұйықтайық. Ойбай, алма шіріп кетіпті!",
+                "en": "A: Grandpa left us this old table, and it’s still intact.\nB: The surface is a bit rough, but a wipe will make it smooth.\nA: And the photo in your hand? So blurred!\nB: It’s Grandpa when he was young. He had no fixed job then and life was monotonous.\nA: And later?\nB: Later he had a clear goal, studied hard, life got noticeably better and his income became stable.\nA: So that’s why he said it was bright ahead!\nB: Yes. It’s nearly light, let’s sleep. Oh no, the apples have gone rotten!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "condition-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "完整 — целый, полный; 光滑 — гладкий; 稳定 — стабильный; 单调 — однообразный.",
+                "kk": "完整 — бүтін, толық; 光滑 — тегіс, жылтыр; 稳定 — тұрақты; 单调 — бірсарынды.",
+                "en": "完整 — complete, intact; 光滑 — smooth; 稳定 — stable; 单调 — monotonous."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "完整",
+                    "kk": "完整",
+                    "en": "完整"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "光滑",
+                    "kk": "光滑",
+                    "en": "光滑"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "稳定",
+                    "kk": "稳定",
+                    "en": "稳定"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "单调",
+                    "kk": "单调",
+                    "en": "单调"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "гладкий",
+                    "kk": "тегіс, жылтыр",
+                    "en": "smooth"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "стабильный",
+                    "kk": "тұрақты",
+                    "en": "stable"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "однообразный",
+                    "kk": "бірсарынды",
+                    "en": "monotonous"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "целый, полный",
+                    "kk": "бүтін, толық",
+                    "en": "complete, intact"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "condition-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "我们有___的目标。 «Чёткая цель»:",
+                "kk": "我们有___的目标。 «Нақты мақсат»:",
+                "en": "我们有___的目标。 “A clear goal”:"
+              },
+              "explanation": {
+                "ru": "Точно определённое — 明确.",
+                "kk": "Дәл белгіленген — 明确.",
+                "en": "Precisely defined: 明确."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "明显",
+                    "kk": "明显",
+                    "en": "明显"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "光滑",
+                    "kk": "光滑",
+                    "en": "光滑"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "明确",
+                    "kk": "明确",
+                    "en": "明确"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "condition-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Его доход очень стабильный».",
+                "kk": "«Оның табысы өте тұрақты» сөйлемін құрастырыңыз.",
+                "en": "Build “His income is very stable”."
+              },
+              "explanation": {
+                "ru": "稳定 — без скачков.",
+                "kk": "稳定 — ауытқымайды.",
+                "en": "稳定: steady."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "稳定",
+                    "kk": "稳定",
+                    "en": "稳定"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "十分",
+                    "kk": "十分",
+                    "en": "十分"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "收入",
+                    "kk": "收入",
+                    "en": "收入"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他的",
+                    "kk": "他的",
+                    "en": "他的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "condition-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Рассвело»: 天___了。",
+                "kk": "«Таң атты»: 天___了。",
+                "en": "“Day has broken”: 天___了。"
+              },
+              "explanation": {
+                "ru": "天亮了 — рассвело.",
+                "kk": "天亮了 — таң атты.",
+                "en": "天亮了: it’s light."
+              },
+              "kind": "gap",
+              "accepted": [
+                "亮"
+              ]
+            },
+            {
+              "id": "condition-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «нечёткий».",
+                "kk": "Иероглифпен жазыңыз: «көмескі».",
+                "en": "Write in Chinese characters: “blurred”."
+              },
+              "explanation": {
+                "ru": "模糊 (móhu) — нечёткий.",
+                "kk": "模糊 (móhu) — көмескі.",
+                "en": "模糊 (móhu) — blurred."
+              },
+              "kind": "input",
+              "accepted": [
+                "模糊"
+              ]
+            },
+            {
+              "id": "condition-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他每天在固定的时间跑步。 Как он бегает?",
+                "kk": "A: 他每天在固定的时间跑步。 Ол қалай жүгіреді?",
+                "en": "A: 他每天在固定的时间跑步。 How does he run?"
+              },
+              "explanation": {
+                "ru": "固定的时间 — постоянное время.",
+                "kk": "固定的时间 — белгіленген уақыт.",
+                "en": "固定的时间: a fixed time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В одно и то же время",
+                    "kk": "Белгілі бір уақытта",
+                    "en": "At a fixed time"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Когда захочется",
+                    "kk": "Қалаған кезде",
+                    "en": "Whenever he feels like it"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень редко",
+                    "kk": "Өте сирек",
+                    "en": "Very rarely"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-space",
+      "draft": {
+        "title": {
+          "ru": "Пространство",
+          "kk": "Кеңістік",
+          "en": "Space"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать, что где расположено.",
+                "kk": "Мақсат: ненің қайда орналасқанын сипаттау.",
+                "en": "Goal: describe where things are."
+              },
+              "hanzi": "请把椅子摆在靠墙的位置。",
+              "pinyin": "Qǐng bǎ yǐzi bǎi zài kào qiáng de wèizhì.",
+              "translation": {
+                "ru": "Поставьте, пожалуйста, стул у стены.",
+                "kk": "Орындықты қабырға жаққа қойыңызшы.",
+                "en": "Please put the chair against the wall."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "表面",
+                  "pinyin": "biǎomiàn",
+                  "translation": {
+                    "ru": "поверхность; внешне",
+                    "kk": "бет, сырт; сырттай",
+                    "en": "surface; outwardly"
+                  }
+                },
+                {
+                  "hanzi": "内部",
+                  "pinyin": "nèibù",
+                  "translation": {
+                    "ru": "внутренняя часть",
+                    "kk": "ішкі бөлігі",
+                    "en": "interior, inside"
+                  }
+                },
+                {
+                  "hanzi": "背景",
+                  "pinyin": "bèijǐng",
+                  "translation": {
+                    "ru": "фон",
+                    "kk": "фон, ая",
+                    "en": "background"
+                  }
+                },
+                {
+                  "hanzi": "围绕",
+                  "pinyin": "wéirào",
+                  "translation": {
+                    "ru": "вокруг; вращаться вокруг",
+                    "kk": "айнала",
+                    "en": "to revolve around"
+                  }
+                },
+                {
+                  "hanzi": "堆",
+                  "pinyin": "duī",
+                  "translation": {
+                    "ru": "куча; наваливать",
+                    "kk": "үйме; үю",
+                    "en": "pile; to pile up"
+                  }
+                },
+                {
+                  "hanzi": "摆",
+                  "pinyin": "bǎi",
+                  "translation": {
+                    "ru": "расставлять",
+                    "kk": "қою, орналастыру",
+                    "en": "to place, to arrange"
+                  }
+                },
+                {
+                  "hanzi": "靠",
+                  "pinyin": "kào",
+                  "translation": {
+                    "ru": "прислоняться, у (чего-то); полагаться",
+                    "kk": "сүйену, жанында; арқа сүйеу",
+                    "en": "to lean on, by; to rely on"
+                  }
+                },
+                {
+                  "hanzi": "位置",
+                  "pinyin": "wèizhì",
+                  "translation": {
+                    "ru": "место, положение",
+                    "kk": "орын, орналасуы",
+                    "en": "position"
+                  }
+                },
+                {
+                  "hanzi": "范围",
+                  "pinyin": "fànwéi",
+                  "translation": {
+                    "ru": "пределы, область",
+                    "kk": "шек, аумақ",
+                    "en": "scope, range"
+                  }
+                },
+                {
+                  "hanzi": "分布",
+                  "pinyin": "fēnbù",
+                  "translation": {
+                    "ru": "быть распространённым, располагаться",
+                    "kk": "таралу",
+                    "en": "to be distributed"
+                  }
+                },
+                {
+                  "hanzi": "接近",
+                  "pinyin": "jiējìn",
+                  "translation": {
+                    "ru": "приближаться, близкий",
+                    "kk": "жақындау, жақын",
+                    "en": "to be close to"
+                  }
+                },
+                {
+                  "hanzi": "空间",
+                  "pinyin": "kōngjiān",
+                  "translation": {
+                    "ru": "пространство",
+                    "kk": "кеңістік, орын",
+                    "en": "space"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Место + глагол + 着 + предмет",
+                "kk": "Орын + етістік + 着 + зат",
+                "en": "Place + verb + 着 + thing"
+              },
+              "text": {
+                "ru": "Что где находится: 桌子上摆着花, 地上堆着书. Поставить куда-то: 把 + вещь + 摆在 + место. 靠窗 — у окна, 靠自己 — полагаться на себя. 围绕 + тема: 围绕这个问题讨论. 在…范围内 — в пределах. 分布在 + место — «распространены в…».",
+                "kk": "Не қайда тұр: 桌子上摆着花, 地上堆着书. Бір жерге қою: 把 + зат + 摆在 + орын. 靠窗 — терезе жанында, 靠自己 — өзіне сену. 围绕 + тақырып: 围绕这个问题讨论. 在…范围内 — шегінде. 分布在 + орын — «…да таралған».",
+                "en": "What is where: 桌子上摆着花, 地上堆着书. To put somewhere: 把 + thing + 摆在 + place. 靠窗 is by the window, 靠自己 to rely on oneself. 围绕 + topic: 围绕这个问题讨论. 在…范围内 is within. 分布在 + place is “are found in…”."
+              },
+              "hanzi": "桌子上摆着一瓶花。",
+              "pinyin": "Zhuōzi shang bǎizhe yì píng huā.",
+              "translation": {
+                "ru": "На столе стоит ваза с цветами.",
+                "kk": "Үстел үстінде гүл тұр.",
+                "en": "There is a vase of flowers on the table."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个房间空间很大，沙发摆在哪儿？\nB：靠窗的位置吧，光线好。\nA：地上怎么堆着这么多书？\nB：都是地理书，介绍动物在世界上怎么分布。\nA：你的研究范围真广！\nB：我们围绕一个问题研究了三年，已经接近结束了。\nA：来，照张相！用这面墙当背景。\nB：等等，这个箱子表面很新，内部都坏了，先搬走。",
+              "pinyin": "A: Zhège fángjiān kōngjiān hěn dà, shāfā bǎi zài nǎr?\nB: Kào chuāng de wèizhì ba, guāngxiàn hǎo.\nA: Dìshang zěnme duīzhe zhème duō shū?\nB: Dōu shì dìlǐ shū, jièshào dòngwù zài shìjiè shang zěnme fēnbù.\nA: Nǐ de yánjiū fànwéi zhēn guǎng!\nB: Wǒmen wéirào yí ge wèntí yánjiū le sān nián, yǐjīng jiējìn jiéshù le.\nA: Lái, zhào zhāng xiàng! Yòng zhè miàn qiáng dāng bèijǐng.\nB: Děngdeng, zhège xiāngzi biǎomiàn hěn xīn, nèibù dōu huài le, xiān bān zǒu.",
+              "translation": {
+                "ru": "A: В комнате много места, куда поставим диван?\nB: К окну, там хороший свет.\nA: Почему на полу столько книг?\nB: Это книги по географии: как животные расселены по миру.\nA: Какая широкая у тебя область исследований!\nB: Мы три года изучали один вопрос и уже близки к концу.\nA: Давай сфотографируемся! Стена будет фоном.\nB: Подожди, этот ящик снаружи новый, а внутри весь сломан, сначала уберём.",
+                "kk": "A: Бөлме кең екен, диванды қайда қоямыз?\nB: Терезе жағына, жарығы жақсы.\nA: Еденде неге сонша кітап үйіліп жатыр?\nB: Бәрі география кітабы: жануарлардың әлемде қалай таралғаны туралы.\nA: Зерттеу аумағың кең екен!\nB: Бір мәселені үш жыл зерттедік, аяқталуға жақын.\nA: Кел, суретке түсейік! Мына қабырға фон болады.\nB: Тоқта, мына жәшіктің сырты жаңа, ішкі бөлігі сынған, алдымен алып кетейік.",
+                "en": "A: There’s a lot of space in this room. Where shall we put the sofa?\nB: By the window, the light is good.\nA: Why are so many books piled on the floor?\nB: They’re geography books about how animals are distributed around the world.\nA: Your research covers such a wide range!\nB: We’ve spent three years on one question and are close to finishing.\nA: Come on, let’s take a photo! This wall can be the background.\nB: Wait, this box looks new on the surface but it’s broken inside, let’s move it first."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "space-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "表面 — поверхность; внешне; 背景 — фон; 范围 — пределы, область; 位置 — место, положение.",
+                "kk": "表面 — бет, сырт; сырттай; 背景 — фон, ая; 范围 — шек, аумақ; 位置 — орын, орналасуы.",
+                "en": "表面 — surface; outwardly; 背景 — background; 范围 — scope, range; 位置 — position."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "表面",
+                    "kk": "表面",
+                    "en": "表面"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "背景",
+                    "kk": "背景",
+                    "en": "背景"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "范围",
+                    "kk": "范围",
+                    "en": "范围"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "位置",
+                    "kk": "位置",
+                    "en": "位置"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "фон",
+                    "kk": "фон, ая",
+                    "en": "background"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "пределы, область",
+                    "kk": "шек, аумақ",
+                    "en": "scope, range"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "место, положение",
+                    "kk": "орын, орналасуы",
+                    "en": "position"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "поверхность; внешне",
+                    "kk": "бет, сырт; сырттай",
+                    "en": "surface; outwardly"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "space-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«На полу навалены книги»:",
+                "kk": "«Еденде кітаптар үйіліп жатыр»:",
+                "en": "“Books are piled on the floor”:"
+              },
+              "explanation": {
+                "ru": "Место + глагол + 着 + предмет.",
+                "kk": "Орын + етістік + 着 + зат.",
+                "en": "Place + verb + 着 + thing."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "书上堆着地",
+                    "kk": "书上堆着地",
+                    "en": "书上堆着地"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "地上堆着书",
+                    "kk": "地上堆着书",
+                    "en": "地上堆着书"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "堆着书地上",
+                    "kk": "堆着书地上",
+                    "en": "堆着书地上"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "space-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Поставь цветы у окна».",
+                "kk": "«Гүлді терезе жанына қой» сөйлемін құрастырыңыз.",
+                "en": "Build “Put the flowers by the window”."
+              },
+              "explanation": {
+                "ru": "把 + вещь + 摆在 + место.",
+                "kk": "把 + зат + 摆在 + орын.",
+                "en": "把 + thing + 摆在 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "窗边",
+                    "kk": "窗边",
+                    "en": "窗边"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "摆在",
+                    "kk": "摆在",
+                    "en": "摆在"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "花",
+                    "kk": "花",
+                    "en": "花"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "把",
+                    "kk": "把",
+                    "en": "把"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "space-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Земля вращается вокруг Солнца»: 地球___着太阳转。",
+                "kk": "«Жер Күнді айналады»: 地球___着太阳转。",
+                "en": "“The Earth revolves around the Sun”: 地球___着太阳转。"
+              },
+              "explanation": {
+                "ru": "围绕着…转 — вращаться вокруг.",
+                "kk": "围绕着…转 — айналу.",
+                "en": "围绕着…转: to revolve around."
+              },
+              "kind": "gap",
+              "accepted": [
+                "围绕"
+              ]
+            },
+            {
+              "id": "space-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пространство».",
+                "kk": "Иероглифпен жазыңыз: «кеңістік, орын».",
+                "en": "Write in Chinese characters: “space”."
+              },
+              "explanation": {
+                "ru": "空间 (kōngjiān) — пространство.",
+                "kk": "空间 (kōngjiān) — кеңістік, орын.",
+                "en": "空间 (kōngjiān) — space."
+              },
+              "kind": "input",
+              "accepted": [
+                "空间"
+              ]
+            },
+            {
+              "id": "space-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他表面上不说，心里很生气。 Что верно?",
+                "kk": "A: 他表面上不说，心里很生气。 Қайсысы дұрыс?",
+                "en": "A: 他表面上不说，心里很生气。 Which is true?"
+              },
+              "explanation": {
+                "ru": "表面上 — с виду.",
+                "kk": "表面上 — сырттай.",
+                "en": "表面上: on the surface."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он кричит",
+                    "kk": "Ол айқайлап тұр",
+                    "en": "He is shouting"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он доволен",
+                    "kk": "Ол риза",
+                    "en": "He is pleased"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он злится, но скрывает",
+                    "kk": "Ол ашулы, бірақ білдірмейді",
+                    "en": "He’s angry but hides it"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module16-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 16",
+          "kk": "Қорытынды тест: HSK 5, 16-модуль",
+          "en": "Final quiz: HSK 5, module 16"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 76–80 раздела HSK 5: меры, форма, количество, состояние и пространство. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 76–80 сабақтары бойынша 10 тапсырма бар: өлшем, пішін, мөлшер, күй және кеңістік. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 76–80 of the HSK 5 section: measures, shapes, amounts, condition and space. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "measures-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одна песня» — это",
+                "kk": "«Бір ән» —",
+                "en": "“One song” is"
+              },
+              "explanation": {
+                "ru": "Песни и стихи — 首.",
+                "kk": "Ән мен өлең — 首.",
+                "en": "Songs and poems take 首."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一首歌",
+                    "kk": "一首歌",
+                    "en": "一首歌"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一颗歌",
+                    "kk": "一颗歌",
+                    "en": "一颗歌"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一批歌",
+                    "kk": "一批歌",
+                    "en": "一批歌"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "measures-order",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он купил квартиру».",
+                "kk": "«Ол бір пәтер сатып алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He bought a flat”."
+              },
+              "explanation": {
+                "ru": "Квартиры считают словом 套.",
+                "kk": "Пәтер 套 сөзімен саналады.",
+                "en": "Flats take 套."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "房子",
+                    "kk": "房子",
+                    "en": "房子"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一套",
+                    "kk": "一套",
+                    "en": "一套"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "买了",
+                    "kk": "买了",
+                    "en": "买了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "shapes-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Чем измерить? Есть линейка?»: 你有___吗？",
+                "kk": "«Немен өлшейміз? Сызғышың бар ма?»: 你有___吗？",
+                "en": "“Have you got a ruler?”: 你有___吗？"
+              },
+              "explanation": {
+                "ru": "尺子 — линейка.",
+                "kk": "尺子 — сызғыш.",
+                "en": "尺子: ruler."
+              },
+              "kind": "gap",
+              "accepted": [
+                "尺子"
+              ]
+            },
+            {
+              "id": "shapes-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 面包放了三天，都硬了。 Какой хлеб?",
+                "kk": "A: 面包放了三天，都硬了。 Нан қандай?",
+                "en": "A: 面包放了三天，都硬了。 What is the bread like?"
+              },
+              "explanation": {
+                "ru": "硬了 — стал твёрдым.",
+                "kk": "硬了 — қатты болып қалды.",
+                "en": "硬了: has gone hard."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Свежий",
+                    "kk": "Жаңа",
+                    "en": "Fresh"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Мягкий",
+                    "kk": "Жұмсақ",
+                    "en": "Soft"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Зачерствел",
+                    "kk": "Қатып қалған",
+                    "en": "Gone hard"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "amounts-match",
+              "topic": "numbers",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "比例 — доля, соотношение; 程度 — степень, уровень; 多余 — лишний; 充满 — быть полным чего-то.",
+                "kk": "比例 — үлес, қатынас; 程度 — дәреже, деңгей; 多余 — артық; 充满 — толы болу.",
+                "en": "比例 — proportion; 程度 — degree, level; 多余 — superfluous; 充满 — to be full of."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "比例",
+                    "kk": "比例",
+                    "en": "比例"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "程度",
+                    "kk": "程度",
+                    "en": "程度"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "多余",
+                    "kk": "多余",
+                    "en": "多余"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "充满",
+                    "kk": "充满",
+                    "en": "充满"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "степень, уровень",
+                    "kk": "дәреже, деңгей",
+                    "en": "degree, level"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лишний",
+                    "kk": "артық",
+                    "en": "superfluous"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "быть полным чего-то",
+                    "kk": "толы болу",
+                    "en": "to be full of"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "доля, соотношение",
+                    "kk": "үлес, қатынас",
+                    "en": "proportion"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "amounts-grammar",
+              "topic": "numbers",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «не хватает опыта»?",
+                "kk": "«Тәжірибе жетіспейді» қалай айтылады?",
+                "en": "How do you say “to lack experience”?"
+              },
+              "explanation": {
+                "ru": "缺乏 + опыт / уверенность.",
+                "kk": "缺乏 + тәжірибе / сенім.",
+                "en": "缺乏 + experience / confidence."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "缺乏经验",
+                    "kk": "缺乏经验",
+                    "en": "缺乏经验"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "充分经验",
+                    "kk": "充分经验",
+                    "en": "充分经验"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "多余经验",
+                    "kk": "多余经验",
+                    "en": "多余经验"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "condition-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Его доход очень стабильный».",
+                "kk": "«Оның табысы өте тұрақты» сөйлемін құрастырыңыз.",
+                "en": "Build “His income is very stable”."
+              },
+              "explanation": {
+                "ru": "稳定 — без скачков.",
+                "kk": "稳定 — ауытқымайды.",
+                "en": "稳定: steady."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "稳定",
+                    "kk": "稳定",
+                    "en": "稳定"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "十分",
+                    "kk": "十分",
+                    "en": "十分"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "收入",
+                    "kk": "收入",
+                    "en": "收入"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他的",
+                    "kk": "他的",
+                    "en": "他的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "condition-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Рассвело»: 天___了。",
+                "kk": "«Таң атты»: 天___了。",
+                "en": "“Day has broken”: 天___了。"
+              },
+              "explanation": {
+                "ru": "天亮了 — рассвело.",
+                "kk": "天亮了 — таң атты.",
+                "en": "天亮了: it’s light."
+              },
+              "kind": "gap",
+              "accepted": [
+                "亮"
+              ]
+            },
+            {
+              "id": "space-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他表面上不说，心里很生气。 Что верно?",
+                "kk": "A: 他表面上不说，心里很生气。 Қайсысы дұрыс?",
+                "en": "A: 他表面上不说，心里很生气。 Which is true?"
+              },
+              "explanation": {
+                "ru": "表面上 — с виду.",
+                "kk": "表面上 — сырттай.",
+                "en": "表面上: on the surface."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он кричит",
+                    "kk": "Ол айқайлап тұр",
+                    "en": "He is shouting"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он доволен",
+                    "kk": "Ол риза",
+                    "en": "He is pleased"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он злится, но скрывает",
+                    "kk": "Ол ашулы, бірақ білдірмейді",
+                    "en": "He’s angry but hides it"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "space-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пространство».",
+                "kk": "Иероглифпен жазыңыз: «кеңістік, орын».",
+                "en": "Write in Chinese characters: “space”."
+              },
+              "explanation": {
+                "ru": "空间 (kōngjiān) — пространство.",
+                "kk": "空间 (kōngjiān) — кеңістік, орын.",
+                "en": "空间 (kōngjiān) — space."
+              },
+              "kind": "input",
+              "accepted": [
+                "空间"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
