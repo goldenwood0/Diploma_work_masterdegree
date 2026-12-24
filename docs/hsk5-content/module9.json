@@ -1,0 +1,2856 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk5-main",
+  "lessons": [
+    {
+      "slug": "hsk5-resume",
+      "draft": {
+        "title": {
+          "ru": "Резюме",
+          "kk": "Түйіндеме",
+          "en": "A CV"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать об опыте работы на собеседовании.",
+                "kk": "Мақсат: әңгімелесуде жұмыс тәжірибесі туралы айту.",
+                "en": "Goal: talk about work experience at an interview."
+              },
+              "hanzi": "这是我的简历，请看。",
+              "pinyin": "Zhè shì wǒ de jiǎnlì, qǐng kàn.",
+              "translation": {
+                "ru": "Вот моё резюме, пожалуйста.",
+                "kk": "Мынау менің түйіндемем, қараңыз.",
+                "en": "Here is my CV."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "简历",
+                  "pinyin": "jiǎnlì",
+                  "translation": {
+                    "ru": "резюме",
+                    "kk": "түйіндеме",
+                    "en": "CV, résumé"
+                  }
+                },
+                {
+                  "hanzi": "人才",
+                  "pinyin": "réncái",
+                  "translation": {
+                    "ru": "талантливый специалист, кадры",
+                    "kk": "дарынды маман",
+                    "en": "talented person"
+                  }
+                },
+                {
+                  "hanzi": "资格",
+                  "pinyin": "zīgé",
+                  "translation": {
+                    "ru": "квалификация, право",
+                    "kk": "біліктілік, құқық",
+                    "en": "qualification"
+                  }
+                },
+                {
+                  "hanzi": "实习",
+                  "pinyin": "shíxí",
+                  "translation": {
+                    "ru": "проходить практику",
+                    "kk": "тәжірибеден өту",
+                    "en": "to do an internship"
+                  }
+                },
+                {
+                  "hanzi": "兼职",
+                  "pinyin": "jiānzhí",
+                  "translation": {
+                    "ru": "подработка, совместительство",
+                    "kk": "қосымша жұмыс",
+                    "en": "part-time job"
+                  }
+                },
+                {
+                  "hanzi": "打工",
+                  "pinyin": "dǎgōng",
+                  "translation": {
+                    "ru": "подрабатывать, работать по найму",
+                    "kk": "жалданып жұмыс істеу",
+                    "en": "to do casual work"
+                  }
+                },
+                {
+                  "hanzi": "待遇",
+                  "pinyin": "dàiyù",
+                  "translation": {
+                    "ru": "условия (зарплата и льготы)",
+                    "kk": "жұмыс шарты (жалақы, жеңілдік)",
+                    "en": "pay and conditions"
+                  }
+                },
+                {
+                  "hanzi": "辞职",
+                  "pinyin": "cízhí",
+                  "translation": {
+                    "ru": "уволиться",
+                    "kk": "жұмыстан шығу",
+                    "en": "to resign"
+                  }
+                },
+                {
+                  "hanzi": "失业",
+                  "pinyin": "shīyè",
+                  "translation": {
+                    "ru": "остаться без работы",
+                    "kk": "жұмыссыз қалу",
+                    "en": "to be unemployed"
+                  }
+                },
+                {
+                  "hanzi": "人事",
+                  "pinyin": "rénshì",
+                  "translation": {
+                    "ru": "кадры (отдел), персонал",
+                    "kk": "кадр (бөлім)",
+                    "en": "personnel"
+                  }
+                },
+                {
+                  "hanzi": "单位",
+                  "pinyin": "dānwèi",
+                  "translation": {
+                    "ru": "организация, место работы; единица",
+                    "kk": "мекеме, жұмыс орны; бірлік",
+                    "en": "workplace; unit"
+                  }
+                },
+                {
+                  "hanzi": "业余",
+                  "pinyin": "yèyú",
+                  "translation": {
+                    "ru": "в свободное время; любительский",
+                    "kk": "бос уақытта; әуесқой",
+                    "en": "spare-time; amateur"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "有资格 + глагол и 在…实习",
+                "kk": "有资格 + етістік және 在…实习",
+                "en": "有资格 + verb and 在…实习"
+              },
+              "text": {
+                "ru": "Право или квалификация: 有资格当老师, 没有资格批评别人. Где стажировался: 在一家公司实习过. 打工 — любая работа по найму, часто временная; 兼职 — работа помимо основной. 辞职 не берёт дополнения: 从公司辞职. 业余时间 — свободное от работы время.",
+                "kk": "Құқық не біліктілік: 有资格当老师, 没有资格批评别人. Қайда тәжірибеден өткен: 在一家公司实习过. 打工 — көбіне уақытша жалдамалы жұмыс; 兼职 — негізгі жұмыстан тыс. 辞职 толықтауышсыз: 从公司辞职. 业余时间 — жұмыстан бос уақыт.",
+                "en": "A right or qualification: 有资格当老师, 没有资格批评别人. Where you interned: 在一家公司实习过. 打工 is any hired work, often temporary; 兼职 is a job besides the main one. 辞职 takes no object: 从公司辞职. 业余时间 is time off work."
+              },
+              "hanzi": "我在这家公司实习过三个月。",
+              "pinyin": "Wǒ zài zhè jiā gōngsī shíxíguo sān ge yuè.",
+              "translation": {
+                "ru": "Я три месяца проходил практику в этой компании.",
+                "kk": "Мен бұл компанияда үш ай тәжірибеден өттім.",
+                "en": "I did a three-month internship at this company."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你好，我是人事经理。我看了你的简历，你大学的时候就打工？\nB：对，我做过兼职翻译，还在一家广告公司实习过。\nA：你为什么从以前的单位辞职了？\nB：那家公司没有了，我失业了两个月。\nA：你有当老师的资格吗？\nB：有。业余时间我还教孩子们画画儿。\nA：我们很需要你这样的人才。你对待遇有什么要求？\nB：工资只要合适就行，我更重视学习的机会。",
+              "pinyin": "A: Nǐ hǎo, wǒ shì rénshì jīnglǐ. Wǒ kàn le nǐ de jiǎnlì, nǐ dàxué de shíhou jiù dǎgōng?\nB: Duì, wǒ zuòguo jiānzhí fānyì, hái zài yì jiā guǎnggào gōngsī shíxíguo.\nA: Nǐ wèi shénme cóng yǐqián de dānwèi cízhí le?\nB: Nà jiā gōngsī méiyǒu le, wǒ shīyè le liǎng ge yuè.\nA: Nǐ yǒu dāng lǎoshī de zīgé ma?\nB: Yǒu. Yèyú shíjiān wǒ hái jiāo háizimen huà huàr.\nA: Wǒmen hěn xūyào nǐ zhèyàng de réncái. Nǐ duì dàiyù yǒu shénme yāoqiú?\nB: Gōngzī zhǐyào héshì jiù xíng, wǒ gèng zhòngshì xuéxí de jīhuì.",
+              "translation": {
+                "ru": "A: Здравствуйте, я менеджер по кадрам. По резюме вижу, вы подрабатывали ещё в университете?\nB: Да, был переводчиком на полставки, проходил практику в рекламной компании.\nA: Почему ушли с прежнего места?\nB: Та компания закрылась, и я два месяца был без работы.\nA: У вас есть право преподавать?\nB: Есть. В свободное время я ещё учу детей рисовать.\nA: Нам очень нужны такие специалисты. Какие у вас пожелания по условиям?\nB: Зарплата подойдёт разумная, мне важнее возможность учиться.",
+                "kk": "A: Сәлеметсіз бе, мен кадр менеджерімін. Түйіндемеңізде университет кезінде-ақ жұмыс істегеніңіз жазылыпты?\nB: Иә, қосымша аудармашы болдым, жарнама компаниясында тәжірибеден өттім.\nA: Бұрынғы жұмысыңыздан неге кеттіңіз?\nB: Ол компания жабылып, екі ай жұмыссыз қалдым.\nA: Мұғалім болуға біліктілігіңіз бар ма?\nB: Бар. Бос уақытымда балаларға сурет салуды үйретемін.\nA: Бізге сіздей маман өте қажет. Жұмыс шартына қандай талабыңыз бар?\nB: Жалақы орынды болса болды, маған оқу мүмкіндігі маңыздырақ.",
+                "en": "A: Hello, I’m the personnel manager. I’ve read your CV, you already worked while at university?\nB: Yes, I was a part-time translator and did an internship at an advertising company.\nA: Why did you leave your last workplace?\nB: The company closed, and I was unemployed for two months.\nA: Are you qualified to teach?\nB: Yes. In my spare time I also teach children to draw.\nA: We really need talented people like you. What are your expectations on pay and conditions?\nB: A reasonable salary is fine, I care more about the chance to learn."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "resume-match",
+              "topic": "introductions",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "简历 — резюме; 人才 — талантливый специалист, кадры; 待遇 — условия (зарплата и льготы); 失业 — остаться без работы.",
+                "kk": "简历 — түйіндеме; 人才 — дарынды маман; 待遇 — жұмыс шарты (жалақы, жеңілдік); 失业 — жұмыссыз қалу.",
+                "en": "简历 — CV, résumé; 人才 — talented person; 待遇 — pay and conditions; 失业 — to be unemployed."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "简历",
+                    "kk": "简历",
+                    "en": "简历"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "人才",
+                    "kk": "人才",
+                    "en": "人才"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "待遇",
+                    "kk": "待遇",
+                    "en": "待遇"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "失业",
+                    "kk": "失业",
+                    "en": "失业"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "талантливый специалист, кадры",
+                    "kk": "дарынды маман",
+                    "en": "talented person"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "условия (зарплата и льготы)",
+                    "kk": "жұмыс шарты (жалақы, жеңілдік)",
+                    "en": "pay and conditions"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "остаться без работы",
+                    "kk": "жұмыссыз қалу",
+                    "en": "to be unemployed"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "резюме",
+                    "kk": "түйіндеме",
+                    "en": "CV, résumé"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "resume-grammar",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он уволился из компании»?",
+                "kk": "«Ол компаниядан шықты» қалай айтылады?",
+                "en": "How do you say “He resigned from the company”?"
+              },
+              "explanation": {
+                "ru": "从 + откуда + 辞职, без дополнения.",
+                "kk": "从 + қайдан + 辞职, толықтауышсыз.",
+                "en": "从 + place + 辞职, no object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他从公司辞职了。",
+                    "kk": "他从公司辞职了。",
+                    "en": "他从公司辞职了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他辞职公司了。",
+                    "kk": "他辞职公司了。",
+                    "en": "他辞职公司了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他把公司辞职了。",
+                    "kk": "他把公司辞职了。",
+                    "en": "他把公司辞职了。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "resume-order",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В свободное время я занимаюсь танцами».",
+                "kk": "«Бос уақытымда билеймін» сөйлемін құрастырыңыз.",
+                "en": "Build “In my spare time I dance”."
+              },
+              "explanation": {
+                "ru": "Время стоит после подлежащего.",
+                "kk": "Уақыт бастауыштан кейін тұрады.",
+                "en": "Time follows the subject."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "跳舞",
+                    "kk": "跳舞",
+                    "en": "跳舞"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "常常",
+                    "kk": "常常",
+                    "en": "常常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "业余时间",
+                    "kk": "业余时间",
+                    "en": "业余时间"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "resume-gap",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У тебя нет права его критиковать»: 你没有___批评他。",
+                "kk": "«Оны сынауға құқығың жоқ»: 你没有___批评他。",
+                "en": "“You have no right to criticise him”: 你没有___批评他。"
+              },
+              "explanation": {
+                "ru": "有 / 没有资格 + глагол.",
+                "kk": "有 / 没有资格 + етістік.",
+                "en": "有 / 没有资格 + verb."
+              },
+              "kind": "gap",
+              "accepted": [
+                "资格"
+              ]
+            },
+            {
+              "id": "resume-input",
+              "topic": "introductions",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «проходить практику».",
+                "kk": "Иероглифпен жазыңыз: «тәжірибеден өту».",
+                "en": "Write in Chinese characters: “to do an internship”."
+              },
+              "explanation": {
+                "ru": "实习 (shíxí) — проходить практику.",
+                "kk": "实习 (shíxí) — тәжірибеден өту.",
+                "en": "实习 (shíxí) — to do an internship."
+              },
+              "kind": "input",
+              "accepted": [
+                "实习"
+              ]
+            },
+            {
+              "id": "resume-reading",
+              "topic": "introductions",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这家公司工资高，假期也多。 Что хвалит A?",
+                "kk": "A: 这家公司工资高，假期也多。 A нені мақтайды?",
+                "en": "A: 这家公司工资高，假期也多。 What does A praise?"
+              },
+              "explanation": {
+                "ru": "Зарплата и отпуск — это 待遇.",
+                "kk": "Жалақы мен демалыс — 待遇.",
+                "en": "Pay and holidays are 待遇."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "人事",
+                    "kk": "人事",
+                    "en": "人事"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "待遇",
+                    "kk": "待遇",
+                    "en": "待遇"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "资格",
+                    "kk": "资格",
+                    "en": "资格"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-company",
+      "draft": {
+        "title": {
+          "ru": "В компании",
+          "kk": "Компанияда",
+          "en": "In a company"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: представить коллег и объяснить, кто чем занимается.",
+                "kk": "Мақсат: әріптестерді таныстыру және кім не істейтінін түсіндіру.",
+                "en": "Goal: introduce colleagues and explain who does what."
+              },
+              "hanzi": "这是我的名片。",
+              "pinyin": "Zhè shì wǒ de míngpiàn.",
+              "translation": {
+                "ru": "Вот моя визитка.",
+                "kk": "Мынау менің визиткам.",
+                "en": "Here is my business card."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "总裁",
+                  "pinyin": "zǒngcái",
+                  "translation": {
+                    "ru": "президент компании",
+                    "kk": "компания президенті",
+                    "en": "company president, CEO"
+                  }
+                },
+                {
+                  "hanzi": "老板",
+                  "pinyin": "lǎobǎn",
+                  "translation": {
+                    "ru": "босс, хозяин",
+                    "kk": "бастық, қожайын",
+                    "en": "boss"
+                  }
+                },
+                {
+                  "hanzi": "秘书",
+                  "pinyin": "mìshū",
+                  "translation": {
+                    "ru": "секретарь",
+                    "kk": "хатшы",
+                    "en": "secretary"
+                  }
+                },
+                {
+                  "hanzi": "员工",
+                  "pinyin": "yuángōng",
+                  "translation": {
+                    "ru": "сотрудник",
+                    "kk": "қызметкер",
+                    "en": "employee"
+                  }
+                },
+                {
+                  "hanzi": "人员",
+                  "pinyin": "rényuán",
+                  "translation": {
+                    "ru": "персонал, состав",
+                    "kk": "персонал, құрам",
+                    "en": "personnel, staff"
+                  }
+                },
+                {
+                  "hanzi": "部门",
+                  "pinyin": "bùmén",
+                  "translation": {
+                    "ru": "отдел",
+                    "kk": "бөлім",
+                    "en": "department"
+                  }
+                },
+                {
+                  "hanzi": "会计",
+                  "pinyin": "kuàijì",
+                  "translation": {
+                    "ru": "бухгалтер, бухгалтерия",
+                    "kk": "бухгалтер, есеп",
+                    "en": "accountant, accounting"
+                  }
+                },
+                {
+                  "hanzi": "主任",
+                  "pinyin": "zhǔrèn",
+                  "translation": {
+                    "ru": "заведующий",
+                    "kk": "меңгеруші",
+                    "en": "director, head"
+                  }
+                },
+                {
+                  "hanzi": "领导",
+                  "pinyin": "lǐngdǎo",
+                  "translation": {
+                    "ru": "руководитель; руководить",
+                    "kk": "басшы; басқару",
+                    "en": "leader; to lead"
+                  }
+                },
+                {
+                  "hanzi": "名片",
+                  "pinyin": "míngpiàn",
+                  "translation": {
+                    "ru": "визитная карточка",
+                    "kk": "визитка",
+                    "en": "business card"
+                  }
+                },
+                {
+                  "hanzi": "办理",
+                  "pinyin": "bànlǐ",
+                  "translation": {
+                    "ru": "оформлять",
+                    "kk": "рәсімдеу",
+                    "en": "to handle, to process"
+                  }
+                },
+                {
+                  "hanzi": "业务",
+                  "pinyin": "yèwù",
+                  "translation": {
+                    "ru": "дела, профиль работы",
+                    "kk": "іс, қызмет саласы",
+                    "en": "business, line of work"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "由…负责 и обращения по должности",
+                "kk": "由…负责 және лауазыммен атау",
+                "en": "由…负责 and titles"
+              },
+              "text": {
+                "ru": "Кто отвечает за дело: дело + 由 + кто + 负责/办理: 这件事由秘书办理. К коллегам обращаются по фамилии и должности: 张主任, 张老板. Внимание: 会计 читается kuàijì. 员工 — отдельный работник, 人员 — категория людей: 工作人员, 管理人员.",
+                "kk": "Іске кім жауапты: іс + 由 + кім + 负责/办理: 这件事由秘书办理. Әріптеске тегі мен лауазымымен айтады: 张主任, 张老板. Назар аударыңыз: 会计 kuàijì оқылады. 员工 — жеке қызметкер, 人员 — адамдар санаты: 工作人员, 管理人员.",
+                "en": "Who is responsible: matter + 由 + person + 负责/办理: 这件事由秘书办理. Colleagues are addressed by surname and title: 张主任, 张老板. Note that 会计 is read kuàijì. 员工 is an individual employee, 人员 a category: 工作人员, 管理人员."
+              },
+              "hanzi": "这件事由会计部门负责。",
+              "pinyin": "Zhè jiàn shì yóu kuàijì bùmén fùzé.",
+              "translation": {
+                "ru": "За это отвечает бухгалтерия.",
+                "kk": "Бұл іске бухгалтерия жауапты.",
+                "en": "The accounting department is responsible for this."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：欢迎你！我是张主任，这是我的名片。\nB：谢谢主任！请问我们部门有多少员工？\nA：十五个。这位是秘书小月，你的工作证由她办理。\nB：好的。会计在哪儿？\nA：在三楼。公司的业务主要是做衣服，管理人员不多。\nB：老板常来吗？\nA：总裁很忙，一个月来一次。平时由我领导这个部门。\nB：明白了，我会努力的！",
+              "pinyin": "A: Huānyíng nǐ! Wǒ shì Zhāng zhǔrèn, zhè shì wǒ de míngpiàn.\nB: Xièxie zhǔrèn! Qǐngwèn wǒmen bùmén yǒu duōshao yuángōng?\nA: Shíwǔ ge. Zhè wèi shì mìshū Xiǎo Yuè, nǐ de gōngzuòzhèng yóu tā bànlǐ.\nB: Hǎo de. Kuàijì zài nǎr?\nA: Zài sān lóu. Gōngsī de yèwù zhǔyào shì zuò yīfu, guǎnlǐ rényuán bù duō.\nB: Lǎobǎn cháng lái ma?\nA: Zǒngcái hěn máng, yí ge yuè lái yí cì. Píngshí yóu wǒ lǐngdǎo zhège bùmén.\nB: Míngbai le, wǒ huì nǔlì de!",
+              "translation": {
+                "ru": "A: Добро пожаловать! Я заведующий Чжан, вот моя визитка.\nB: Спасибо! А сколько сотрудников в нашем отделе?\nA: Пятнадцать. Это секретарь Сяо Юэ, она оформит вам пропуск.\nB: Хорошо. А где бухгалтерия?\nA: На третьем этаже. Компания в основном шьёт одежду, управленцев немного.\nB: Босс часто приходит?\nA: Президент очень занят, бывает раз в месяц. Обычно отделом руковожу я.\nB: Понял, буду стараться!",
+                "kk": "A: Қош келдіңіз! Мен меңгеруші Чжанмын, мынау визиткам.\nB: Рақмет! Бөлімімізде қанша қызметкер бар?\nA: Он бес. Бұл хатшы Сяо Юэ, жұмыс куәлігіңізді сол рәсімдейді.\nB: Жақсы. Бухгалтерия қайда?\nA: Үшінші қабатта. Компания негізінен киім тігеді, басқарушылар көп емес.\nB: Бастық жиі келе ме?\nA: Президент өте бос емес, айына бір рет келеді. Әдетте бөлімді мен басқарамын.\nB: Түсіндім, тырысамын!",
+                "en": "A: Welcome! I’m Director Zhang, here’s my card.\nB: Thank you! How many employees are there in our department?\nA: Fifteen. This is Xiao Yue, the secretary, she’ll arrange your staff pass.\nB: All right. Where is accounting?\nA: On the third floor. Our business is mainly making clothes, there are few managers.\nB: Does the boss come often?\nA: The president is busy and comes once a month. Normally I lead this department.\nB: I see, I’ll do my best!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "company-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "秘书 — секретарь; 员工 — сотрудник; 部门 — отдел; 会计 — бухгалтер, бухгалтерия.",
+                "kk": "秘书 — хатшы; 员工 — қызметкер; 部门 — бөлім; 会计 — бухгалтер, есеп.",
+                "en": "秘书 — secretary; 员工 — employee; 部门 — department; 会计 — accountant, accounting."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "秘书",
+                    "kk": "秘书",
+                    "en": "秘书"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "员工",
+                    "kk": "员工",
+                    "en": "员工"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "部门",
+                    "kk": "部门",
+                    "en": "部门"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "会计",
+                    "kk": "会计",
+                    "en": "会计"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сотрудник",
+                    "kk": "қызметкер",
+                    "en": "employee"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "отдел",
+                    "kk": "бөлім",
+                    "en": "department"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "бухгалтер, бухгалтерия",
+                    "kk": "бухгалтер, есеп",
+                    "en": "accountant, accounting"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "секретарь",
+                    "kk": "хатшы",
+                    "en": "secretary"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "company-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «За это отвечает секретарь»?",
+                "kk": "«Бұл іске хатшы жауапты» қалай айтылады?",
+                "en": "How do you say “The secretary is responsible for this”?"
+              },
+              "explanation": {
+                "ru": "Дело + 由 + кто + 负责.",
+                "kk": "Іс + 由 + кім + 负责.",
+                "en": "Matter + 由 + person + 负责."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "由这件事秘书负责。",
+                    "kk": "由这件事秘书负责。",
+                    "en": "由这件事秘书负责。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "这件事负责由秘书。",
+                    "kk": "这件事负责由秘书。",
+                    "en": "这件事负责由秘书。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这件事由秘书负责。",
+                    "kk": "这件事由秘书负责。",
+                    "en": "这件事由秘书负责。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "company-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Визу оформляет секретарь».",
+                "kk": "«Визаны хатшы рәсімдейді» сөйлемін құрастырыңыз.",
+                "en": "Build “The visa is handled by the secretary”."
+              },
+              "explanation": {
+                "ru": "Что + 由 + кто + 办理.",
+                "kk": "Не + 由 + кім + 办理.",
+                "en": "What + 由 + who + 办理."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "办理",
+                    "kk": "办理",
+                    "en": "办理"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "秘书",
+                    "kk": "秘书",
+                    "en": "秘书"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "由",
+                    "kk": "由",
+                    "en": "由"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "签证",
+                    "kk": "签证",
+                    "en": "签证"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "company-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он работает бухгалтером»: 他在公司当___。",
+                "kk": "«Ол компанияда бухгалтер»: 他在公司当___。",
+                "en": "“He works as an accountant”: 他在公司当___。"
+              },
+              "explanation": {
+                "ru": "会计 читается kuàijì.",
+                "kk": "会计 kuàijì оқылады.",
+                "en": "会计 is read kuàijì."
+              },
+              "kind": "gap",
+              "accepted": [
+                "会计"
+              ]
+            },
+            {
+              "id": "company-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «босс, хозяин».",
+                "kk": "Иероглифпен жазыңыз: «бастық, қожайын».",
+                "en": "Write in Chinese characters: “boss”."
+              },
+              "explanation": {
+                "ru": "老板 (lǎobǎn) — босс, хозяин.",
+                "kk": "老板 (lǎobǎn) — бастық, қожайын.",
+                "en": "老板 (lǎobǎn) — boss."
+              },
+              "kind": "input",
+              "accepted": [
+                "老板"
+              ]
+            },
+            {
+              "id": "company-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这是我的名片，上面有电话。 Что даёт A?",
+                "kk": "A: 这是我的名片，上面有电话。 A не береді?",
+                "en": "A: 这是我的名片，上面有电话。 What does A hand over?"
+              },
+              "explanation": {
+                "ru": "名片 — визитная карточка.",
+                "kk": "名片 — визитка.",
+                "en": "名片: business card."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Визитку",
+                    "kk": "Визитка",
+                    "en": "A business card"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Телефон",
+                    "kk": "Телефон",
+                    "en": "A phone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Фотографию",
+                    "kk": "Фотосурет",
+                    "en": "A photo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-project",
+      "draft": {
+        "title": {
+          "ru": "Проект",
+          "kk": "Жоба",
+          "en": "A project"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить план проекта и распределить задачи.",
+                "kk": "Мақсат: жоба жоспарын талқылау және міндеттерді бөлу.",
+                "en": "Goal: discuss a project plan and share out tasks."
+              },
+              "hanzi": "我们先制定一个方案。",
+              "pinyin": "Wǒmen xiān zhìdìng yí ge fāng’àn.",
+              "translation": {
+                "ru": "Сначала составим план.",
+                "kk": "Алдымен жоспар құрайық.",
+                "en": "Let’s draw up a plan first."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "项目",
+                  "pinyin": "xiàngmù",
+                  "translation": {
+                    "ru": "проект",
+                    "kk": "жоба",
+                    "en": "project"
+                  }
+                },
+                {
+                  "hanzi": "方案",
+                  "pinyin": "fāng’àn",
+                  "translation": {
+                    "ru": "план, вариант решения",
+                    "kk": "жоспар, шешім нұсқасы",
+                    "en": "plan, scheme"
+                  }
+                },
+                {
+                  "hanzi": "步骤",
+                  "pinyin": "bùzhòu",
+                  "translation": {
+                    "ru": "шаг, этап",
+                    "kk": "қадам, кезең",
+                    "en": "step"
+                  }
+                },
+                {
+                  "hanzi": "程序",
+                  "pinyin": "chéngxù",
+                  "translation": {
+                    "ru": "порядок; компьютерная программа",
+                    "kk": "рәсім; компьютер бағдарламасы",
+                    "en": "procedure; computer program"
+                  }
+                },
+                {
+                  "hanzi": "措施",
+                  "pinyin": "cuòshī",
+                  "translation": {
+                    "ru": "меры",
+                    "kk": "шара",
+                    "en": "measures"
+                  }
+                },
+                {
+                  "hanzi": "分配",
+                  "pinyin": "fēnpèi",
+                  "translation": {
+                    "ru": "распределять",
+                    "kk": "бөлу, үлестіру",
+                    "en": "to allocate"
+                  }
+                },
+                {
+                  "hanzi": "配合",
+                  "pinyin": "pèihé",
+                  "translation": {
+                    "ru": "взаимодействовать, помогать",
+                    "kk": "үйлесімді жұмыс істеу",
+                    "en": "to cooperate, to coordinate"
+                  }
+                },
+                {
+                  "hanzi": "效率",
+                  "pinyin": "xiàolǜ",
+                  "translation": {
+                    "ru": "эффективность",
+                    "kk": "тиімділік",
+                    "en": "efficiency"
+                  }
+                },
+                {
+                  "hanzi": "实现",
+                  "pinyin": "shíxiàn",
+                  "translation": {
+                    "ru": "осуществить",
+                    "kk": "жүзеге асыру",
+                    "en": "to achieve, to realise"
+                  }
+                },
+                {
+                  "hanzi": "目标",
+                  "pinyin": "mùbiāo",
+                  "translation": {
+                    "ru": "цель",
+                    "kk": "мақсат",
+                    "en": "goal"
+                  }
+                },
+                {
+                  "hanzi": "合作",
+                  "pinyin": "hézuò",
+                  "translation": {
+                    "ru": "сотрудничать",
+                    "kk": "ынтымақтасу",
+                    "en": "to cooperate"
+                  }
+                },
+                {
+                  "hanzi": "制定",
+                  "pinyin": "zhìdìng",
+                  "translation": {
+                    "ru": "составлять, вырабатывать (план)",
+                    "kk": "әзірлеу (жоспар)",
+                    "en": "to draw up"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Устойчивые пары: 制定计划, 实现目标",
+                "kk": "Тұрақты тіркестер: 制定计划, 实现目标",
+                "en": "Collocations: 制定计划, 实现目标"
+              },
+              "text": {
+                "ru": "Учите парами: 制定 + 计划/方案, 实现 + 目标/理想, 提高 + 效率, 分配 + 任务. 合作 — работать вместе над общим делом: 跟他们合作. 配合 — подстраиваться под чью-то работу: 配合医生治疗. 目标 — конкретная цель, 目的 — намерение, «зачем».",
+                "kk": "Жұбымен жаттаңыз: 制定 + 计划/方案, 实现 + 目标/理想, 提高 + 效率, 分配 + 任务. 合作 — ортақ іс үстінде бірге істеу: 跟他们合作. 配合 — біреудің жұмысына икемделу: 配合医生治疗. 目标 — нақты мақсат, 目的 — ниет, «не үшін».",
+                "en": "Learn these in pairs: 制定 + 计划/方案, 实现 + 目标/理想, 提高 + 效率, 分配 + 任务. 合作 is working together on a common task: 跟他们合作. 配合 is fitting in with someone’s work: 配合医生治疗. 目标 is a concrete target, 目的 the purpose, “what for”."
+              },
+              "hanzi": "只有互相配合，才能提高效率。",
+              "pinyin": "Zhǐyǒu hùxiāng pèihé, cái néng tígāo xiàolǜ.",
+              "translation": {
+                "ru": "Только помогая друг другу, можно повысить эффективность.",
+                "kk": "Бір-бірімізге көмектескенде ғана тиімділікті арттырамыз.",
+                "en": "Only by working in step can we be more efficient."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个项目年底必须完成，时间很紧张。\nB：我们先制定方案，把任务分配好。\nA：第一个步骤是什么？\nB：做调查，了解顾客需要什么，然后写电脑程序。\nA：上次我们效率很低，这次得想一些措施。\nB：对，每天早上开十分钟的会，大家互相配合。\nA：还可以跟别的公司合作。\nB：好主意！只要大家一起努力，一定能实现目标。",
+              "pinyin": "A: Zhège xiàngmù niándǐ bìxū wánchéng, shíjiān hěn jǐnzhāng.\nB: Wǒmen xiān zhìdìng fāng’àn, bǎ rènwu fēnpèi hǎo.\nA: Dì yī ge bùzhòu shì shénme?\nB: Zuò diàochá, liǎojiě gùkè xūyào shénme, ránhòu xiě diànnǎo chéngxù.\nA: Shàng cì wǒmen xiàolǜ hěn dī, zhè cì děi xiǎng yìxiē cuòshī.\nB: Duì, měi tiān zǎoshang kāi shí fēnzhōng de huì, dàjiā hùxiāng pèihé.\nA: Hái kěyǐ gēn bié de gōngsī hézuò.\nB: Hǎo zhǔyi! Zhǐyào dàjiā yìqǐ nǔlì, yídìng néng shíxiàn mùbiāo.",
+              "translation": {
+                "ru": "A: Проект нужно закончить к концу года, времени мало.\nB: Сначала составим план и распределим задачи.\nA: Какой первый шаг?\nB: Провести опрос, понять, что нужно клиентам, а потом писать программу.\nA: В прошлый раз мы работали неэффективно, нужно принять меры.\nB: Да, каждое утро короткое собрание на десять минут, и все помогают друг другу.\nA: Можно ещё сотрудничать с другой компанией.\nB: Хорошая идея! Если постараемся вместе, цели достигнем.",
+                "kk": "A: Бұл жобаны жыл соңына дейін бітіру керек, уақыт тығыз.\nB: Алдымен жоспар құрып, міндеттерді бөлейік.\nA: Бірінші қадам қандай?\nB: Сауалнама жүргізіп, клиентке не керегін білу, содан кейін бағдарлама жазу.\nA: Өткенде тиімділігіміз төмен болды, бұл жолы шара ойластыру керек.\nB: Иә, күн сайын таңертең он минуттық жиналыс өткізіп, бір-бірімізге көмектесейік.\nA: Басқа компаниямен де ынтымақтасуға болады.\nB: Жақсы ой! Бірге тырыссақ, мақсатқа міндетті түрде жетеміз.",
+                "en": "A: This project must be finished by the end of the year, time is tight.\nB: First let’s draw up a plan and share out the tasks.\nA: What’s the first step?\nB: Do a survey to learn what customers need, then write the computer program.\nA: Last time we were inefficient, this time we must think of some measures.\nB: Yes, a ten-minute meeting every morning, and everyone works in step.\nA: We could also cooperate with another company.\nB: Good idea! If we all work hard together, we’re sure to reach the goal."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "project-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "项目 — проект; 步骤 — шаг, этап; 措施 — меры; 目标 — цель.",
+                "kk": "项目 — жоба; 步骤 — қадам, кезең; 措施 — шара; 目标 — мақсат.",
+                "en": "项目 — project; 步骤 — step; 措施 — measures; 目标 — goal."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "项目",
+                    "kk": "项目",
+                    "en": "项目"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "步骤",
+                    "kk": "步骤",
+                    "en": "步骤"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "措施",
+                    "kk": "措施",
+                    "en": "措施"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "目标",
+                    "kk": "目标",
+                    "en": "目标"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "шаг, этап",
+                    "kk": "қадам, кезең",
+                    "en": "step"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "меры",
+                    "kk": "шара",
+                    "en": "measures"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "цель",
+                    "kk": "мақсат",
+                    "en": "goal"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "проект",
+                    "kk": "жоба",
+                    "en": "project"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "project-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какая пара верна: «составить план»?",
+                "kk": "«Жоспар құру» деген қай тіркес дұрыс?",
+                "en": "Which pair means “to draw up a plan”?"
+              },
+              "explanation": {
+                "ru": "制定 + 计划.",
+                "kk": "制定 + 计划.",
+                "en": "制定 + 计划."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "写成计划",
+                    "kk": "写成计划",
+                    "en": "写成计划"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "制定计划",
+                    "kk": "制定计划",
+                    "en": "制定计划"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "配合计划",
+                    "kk": "配合计划",
+                    "en": "配合计划"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "project-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы сотрудничаем с этой компанией».",
+                "kk": "«Біз бұл компаниямен ынтымақтасамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We cooperate with this company”."
+              },
+              "explanation": {
+                "ru": "跟 + с кем + 合作.",
+                "kk": "跟 + кіммен + 合作.",
+                "en": "跟 + partner + 合作."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "合作",
+                    "kk": "合作",
+                    "en": "合作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "这家公司",
+                    "kk": "这家公司",
+                    "en": "这家公司"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟",
+                    "kk": "跟",
+                    "en": "跟"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "project-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Наконец он осуществил свою мечту»: 他终于___了自己的理想。",
+                "kk": "«Ол ақыры арманын жүзеге асырды»: 他终于___了自己的理想。",
+                "en": "“He finally realised his dream”: 他终于___了自己的理想。"
+              },
+              "explanation": {
+                "ru": "实现 + 理想 / 目标.",
+                "kk": "实现 + 理想 / 目标.",
+                "en": "实现 + 理想 / 目标."
+              },
+              "kind": "gap",
+              "accepted": [
+                "实现"
+              ]
+            },
+            {
+              "id": "project-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «эффективность».",
+                "kk": "Иероглифпен жазыңыз: «тиімділік».",
+                "en": "Write in Chinese characters: “efficiency”."
+              },
+              "explanation": {
+                "ru": "效率 (xiàolǜ) — эффективность.",
+                "kk": "效率 (xiàolǜ) — тиімділік.",
+                "en": "效率 (xiàolǜ) — efficiency."
+              },
+              "kind": "input",
+              "accepted": [
+                "效率"
+              ]
+            },
+            {
+              "id": "project-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 任务已经分配好了，每个人做一部分。 Что сделали с задачами?",
+                "kk": "A: 任务已经分配好了，每个人做一部分。 Міндеттерді не істеді?",
+                "en": "A: 任务已经分配好了，每个人做一部分。 What was done with the tasks?"
+              },
+              "explanation": {
+                "ru": "分配好了 — распределены.",
+                "kk": "分配好了 — бөлінді.",
+                "en": "分配好了: shared out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Отменили",
+                    "kk": "Алып тастады",
+                    "en": "Cancelled them"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Уже выполнили",
+                    "kk": "Орындап қойды",
+                    "en": "Finished them"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Распределили между всеми",
+                    "kk": "Бәріне бөлді",
+                    "en": "Shared them out"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-meeting",
+      "draft": {
+        "title": {
+          "ru": "Совещание",
+          "kk": "Жиналыс",
+          "en": "A meeting"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: высказать мнение на собрании, согласиться или возразить.",
+                "kk": "Мақсат: жиналыста пікір айту, келісу немесе қарсы шығу.",
+                "en": "Goal: give an opinion at a meeting, agree or object."
+              },
+              "hanzi": "我赞成你的观点。",
+              "pinyin": "Wǒ zànchéng nǐ de guāndiǎn.",
+              "translation": {
+                "ru": "Я согласен с твоей точкой зрения.",
+                "kk": "Мен сенің көзқарасыңды қолдаймын.",
+                "en": "I agree with your view."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "主持",
+                  "pinyin": "zhǔchí",
+                  "translation": {
+                    "ru": "вести (собрание, программу)",
+                    "kk": "жүргізу (жиналыс, бағдарлама)",
+                    "en": "to chair, to host"
+                  }
+                },
+                {
+                  "hanzi": "出席",
+                  "pinyin": "chūxí",
+                  "translation": {
+                    "ru": "присутствовать",
+                    "kk": "қатысу",
+                    "en": "to attend"
+                  }
+                },
+                {
+                  "hanzi": "发言",
+                  "pinyin": "fāyán",
+                  "translation": {
+                    "ru": "выступать; выступление",
+                    "kk": "сөз сөйлеу; баяндама",
+                    "en": "to speak; speech"
+                  }
+                },
+                {
+                  "hanzi": "议论",
+                  "pinyin": "yìlùn",
+                  "translation": {
+                    "ru": "обсуждать, судачить",
+                    "kk": "талқылау, сөз қылу",
+                    "en": "to discuss, to comment"
+                  }
+                },
+                {
+                  "hanzi": "辩论",
+                  "pinyin": "biànlùn",
+                  "translation": {
+                    "ru": "дебаты; дискутировать",
+                    "kk": "пікірсайыс",
+                    "en": "debate; to debate"
+                  }
+                },
+                {
+                  "hanzi": "争论",
+                  "pinyin": "zhēnglùn",
+                  "translation": {
+                    "ru": "спорить; спор",
+                    "kk": "дауласу; дау",
+                    "en": "to argue; argument"
+                  }
+                },
+                {
+                  "hanzi": "观点",
+                  "pinyin": "guāndiǎn",
+                  "translation": {
+                    "ru": "точка зрения",
+                    "kk": "көзқарас",
+                    "en": "viewpoint"
+                  }
+                },
+                {
+                  "hanzi": "强调",
+                  "pinyin": "qiángdiào",
+                  "translation": {
+                    "ru": "подчёркивать",
+                    "kk": "баса айту",
+                    "en": "to emphasise"
+                  }
+                },
+                {
+                  "hanzi": "赞成",
+                  "pinyin": "zànchéng",
+                  "translation": {
+                    "ru": "одобрять, быть за",
+                    "kk": "қолдау, мақұлдау",
+                    "en": "to approve"
+                  }
+                },
+                {
+                  "hanzi": "批准",
+                  "pinyin": "pīzhǔn",
+                  "translation": {
+                    "ru": "утвердить, разрешить",
+                    "kk": "бекіту, рұқсат беру",
+                    "en": "to approve officially"
+                  }
+                },
+                {
+                  "hanzi": "召开",
+                  "pinyin": "zhàokāi",
+                  "translation": {
+                    "ru": "созвать, провести",
+                    "kk": "шақыру, өткізу",
+                    "en": "to convene"
+                  }
+                },
+                {
+                  "hanzi": "主张",
+                  "pinyin": "zhǔzhāng",
+                  "translation": {
+                    "ru": "выступать за; позиция",
+                    "kk": "жақтау; ұстаным",
+                    "en": "to advocate; position"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "赞成, 主张, 批准",
+                "kk": "赞成, 主张, 批准",
+                "en": "赞成, 主张, 批准"
+              },
+              "text": {
+                "ru": "赞成 — «я за» чужое предложение, 主张 — сам выдвигаю позицию: 我主张先做调查. 批准 — разрешает начальство: 总裁批准了. 争论 — спор, чтобы доказать своё; 辩论 — по правилам; 议论 — говорить о ком-то, иногда за спиной. 关于… — «что касается».",
+                "kk": "赞成 — біреудің ұсынысын «қолдаймын», 主张 — өз ұстанымымды айтамын: 我主张先做调查. 批准 — басшылық рұқсат береді: 总裁批准了. 争论 — өзінікін дәлелдеу; 辩论 — ереже бойынша; 议论 — біреу туралы, кейде сыртынан сөйлеу. 关于… — «…туралы».",
+                "en": "赞成 is being for someone’s proposal, 主张 is putting forward your own position: 我主张先做调查. 批准 is permission from above: 总裁批准了. 争论 is arguing to prove a point; 辩论 follows rules; 议论 is talking about someone, sometimes behind their back. 关于… is “regarding”."
+              },
+              "hanzi": "关于这个问题，大家争论了很久。",
+              "pinyin": "Guānyú zhège wèntí, dàjiā zhēnglùn le hěn jiǔ.",
+              "translation": {
+                "ru": "Об этом вопросе все долго спорили.",
+                "kk": "Бұл мәселе туралы бәрі ұзақ дауласты.",
+                "en": "Everyone argued about this question for a long time."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：昨天的会议是谁召开的？\nB：总裁。他自己主持，各个部门的领导都出席了。\nA：讨论了什么？\nB：要不要在上海开新公司。经理主张马上开，会计反对。\nA：谁赢了？\nB：两个人辩论了半天，后来大家都争论起来了。\nA：你发言了吗？\nB：发了。我强调了安全问题，不少人赞成我的观点，最后总裁批准了。现在大家还在议论呢！",
+              "pinyin": "A: Zuótiān de huìyì shì shéi zhàokāi de?\nB: Zǒngcái. Tā zìjǐ zhǔchí, gè ge bùmén de lǐngdǎo dōu chūxí le.\nA: Tǎolùn le shénme?\nB: Yào bu yào zài Shànghǎi kāi xīn gōngsī. Jīnglǐ zhǔzhāng mǎshàng kāi, kuàijì fǎnduì.\nA: Shéi yíng le?\nB: Liǎng ge rén biànlùn le bàntiān, hòulái dàjiā dōu zhēnglùn qǐlai le.\nA: Nǐ fāyán le ma?\nB: Fā le. Wǒ qiángdiào le ānquán wèntí, bù shǎo rén zànchéng wǒ de guāndiǎn, zuìhòu zǒngcái pīzhǔn le. Xiànzài dàjiā hái zài yìlùn ne!",
+              "translation": {
+                "ru": "A: Кто созвал вчерашнее собрание?\nB: Президент. Он сам его вёл, были руководители всех отделов.\nA: Что обсуждали?\nB: Открывать ли новую компанию в Шанхае. Менеджер за то, чтобы открыть сразу, бухгалтер против.\nA: Кто победил?\nB: Они долго дискутировали, а потом заспорили все.\nA: Ты выступал?\nB: Да. Я подчеркнул вопрос безопасности, многие поддержали мою точку зрения, и в итоге президент утвердил план. Все до сих пор это обсуждают!",
+                "kk": "A: Кешегі жиналысты кім шақырды?\nB: Президент. Өзі жүргізді, барлық бөлім басшылары қатысты.\nA: Не талқыладыңдар?\nB: Шанхайда жаңа компания ашу керек пе деп. Менеджер бірден ашуды жақтады, бухгалтер қарсы.\nA: Кім жеңді?\nB: Екеуі ұзақ пікір таластырды, кейін бәрі дауласып кетті.\nA: Сен сөйледің бе?\nB: Сөйледім. Қауіпсіздік мәселесін баса айттым, көбі мені қолдады, соңында президент бекітті. Қазір де бәрі сөз қылып жүр!",
+                "en": "A: Who called yesterday’s meeting?\nB: The president. He chaired it himself, and all the department heads attended.\nA: What was discussed?\nB: Whether to open a new company in Shanghai. The manager was for opening at once, the accountant against.\nA: Who won?\nB: The two debated for ages, then everyone began to argue.\nA: Did you speak?\nB: Yes. I stressed safety, quite a few agreed with my view, and in the end the president approved it. People are still talking about it!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "meeting-match",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "主持 — вести (собрание, программу); 出席 — присутствовать; 批准 — утвердить, разрешить; 强调 — подчёркивать.",
+                "kk": "主持 — жүргізу (жиналыс, бағдарлама); 出席 — қатысу; 批准 — бекіту, рұқсат беру; 强调 — баса айту.",
+                "en": "主持 — to chair, to host; 出席 — to attend; 批准 — to approve officially; 强调 — to emphasise."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "主持",
+                    "kk": "主持",
+                    "en": "主持"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "出席",
+                    "kk": "出席",
+                    "en": "出席"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "批准",
+                    "kk": "批准",
+                    "en": "批准"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "强调",
+                    "kk": "强调",
+                    "en": "强调"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "присутствовать",
+                    "kk": "қатысу",
+                    "en": "to attend"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "утвердить, разрешить",
+                    "kk": "бекіту, рұқсат беру",
+                    "en": "to approve officially"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "подчёркивать",
+                    "kk": "баса айту",
+                    "en": "to emphasise"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вести (собрание, программу)",
+                    "kk": "жүргізу (жиналыс, бағдарлама)",
+                    "en": "to chair, to host"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "meeting-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Кто может 批准?",
+                "kk": "Кім 批准 жасай алады?",
+                "en": "Who can 批准?"
+              },
+              "explanation": {
+                "ru": "批准 — официальное разрешение сверху.",
+                "kk": "批准 — жоғарыдан берілген ресми рұқсат.",
+                "en": "批准: official approval from above."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Руководитель",
+                    "kk": "Басшы",
+                    "en": "A superior"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Любой гость",
+                    "kk": "Кез келген қонақ",
+                    "en": "Any guest"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Подчинённый — начальника",
+                    "kk": "Қызметкер — бастықты",
+                    "en": "An employee, to the boss"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "meeting-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я выступаю за то, чтобы сначала провести опрос».",
+                "kk": "«Мен алдымен сауалнама жүргізуді жақтаймын» сөйлемін құрастырыңыз.",
+                "en": "Build “I’m in favour of doing a survey first”."
+              },
+              "explanation": {
+                "ru": "主张 + что нужно делать.",
+                "kk": "主张 + не істеу керек.",
+                "en": "主张 + what should be done."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "做调查",
+                    "kk": "做调查",
+                    "en": "做调查"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "先",
+                    "kk": "先",
+                    "en": "先"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "主张",
+                    "kk": "主张",
+                    "en": "主张"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "meeting-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не против, я за»: 我不反对，我___。",
+                "kk": "«Мен қарсы емеспін, қолдаймын»: 我不反对，我___。",
+                "en": "“I’m not against it, I’m for it”: 我不反对，我___。"
+              },
+              "explanation": {
+                "ru": "赞成 — антоним 反对.",
+                "kk": "赞成 — 反对 сөзіне қарсы.",
+                "en": "赞成 is the opposite of 反对."
+              },
+              "kind": "gap",
+              "accepted": [
+                "赞成",
+                "同意"
+              ]
+            },
+            {
+              "id": "meeting-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «точка зрения».",
+                "kk": "Иероглифпен жазыңыз: «көзқарас».",
+                "en": "Write in Chinese characters: “viewpoint”."
+              },
+              "explanation": {
+                "ru": "观点 (guāndiǎn) — точка зрения.",
+                "kk": "观点 (guāndiǎn) — көзқарас.",
+                "en": "观点 (guāndiǎn) — viewpoint."
+              },
+              "kind": "input",
+              "accepted": [
+                "观点"
+              ]
+            },
+            {
+              "id": "meeting-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 会议由张主任主持，请大家准时出席。 О чём просят?",
+                "kk": "A: 会议由张主任主持，请大家准时出席。 Не сұрайды?",
+                "en": "A: 会议由张主任主持，请大家准时出席。 What are people asked to do?"
+              },
+              "explanation": {
+                "ru": "准时出席 — присутствовать без опоздания.",
+                "kk": "准时出席 — кешікпей қатысу.",
+                "en": "准时出席: to attend on time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Выступить",
+                    "kk": "Сөз сөйлеу",
+                    "en": "Give a speech"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Прийти вовремя",
+                    "kk": "Уақытында келу",
+                    "en": "Attend on time"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вести собрание",
+                    "kk": "Жиналыс жүргізу",
+                    "en": "Chair the meeting"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-negotiation",
+      "draft": {
+        "title": {
+          "ru": "Переговоры",
+          "kk": "Келіссөз",
+          "en": "Negotiations"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить условия и подписать договор.",
+                "kk": "Мақсат: шарттарды талқылау және келісімшартқа қол қою.",
+                "en": "Goal: discuss terms and sign a contract."
+              },
+              "hanzi": "双方已经签了合同。",
+              "pinyin": "Shuāngfāng yǐjīng qiān le hétong.",
+              "translation": {
+                "ru": "Стороны уже подписали договор.",
+                "kk": "Екі тарап келісімшартқа қол қойды.",
+                "en": "Both sides have signed the contract."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "谈判",
+                  "pinyin": "tánpàn",
+                  "translation": {
+                    "ru": "переговоры; вести переговоры",
+                    "kk": "келіссөз; келіссөз жүргізу",
+                    "en": "negotiation; to negotiate"
+                  }
+                },
+                {
+                  "hanzi": "合同",
+                  "pinyin": "hétong",
+                  "translation": {
+                    "ru": "договор, контракт",
+                    "kk": "келісімшарт",
+                    "en": "contract"
+                  }
+                },
+                {
+                  "hanzi": "签",
+                  "pinyin": "qiān",
+                  "translation": {
+                    "ru": "подписывать",
+                    "kk": "қол қою",
+                    "en": "to sign"
+                  }
+                },
+                {
+                  "hanzi": "对方",
+                  "pinyin": "duìfāng",
+                  "translation": {
+                    "ru": "другая сторона",
+                    "kk": "қарсы тарап",
+                    "en": "the other party"
+                  }
+                },
+                {
+                  "hanzi": "双方",
+                  "pinyin": "shuāngfāng",
+                  "translation": {
+                    "ru": "обе стороны",
+                    "kk": "екі тарап",
+                    "en": "both sides"
+                  }
+                },
+                {
+                  "hanzi": "商务",
+                  "pinyin": "shāngwù",
+                  "translation": {
+                    "ru": "деловой, коммерческий",
+                    "kk": "іскерлік",
+                    "en": "business (adj.)"
+                  }
+                },
+                {
+                  "hanzi": "经商",
+                  "pinyin": "jīngshāng",
+                  "translation": {
+                    "ru": "заниматься торговлей, бизнесом",
+                    "kk": "саудамен айналысу",
+                    "en": "to be in business"
+                  }
+                },
+                {
+                  "hanzi": "贸易",
+                  "pinyin": "màoyì",
+                  "translation": {
+                    "ru": "торговля (международная)",
+                    "kk": "сауда (халықаралық)",
+                    "en": "trade"
+                  }
+                },
+                {
+                  "hanzi": "利润",
+                  "pinyin": "lìrùn",
+                  "translation": {
+                    "ru": "прибыль",
+                    "kk": "пайда",
+                    "en": "profit"
+                  }
+                },
+                {
+                  "hanzi": "合法",
+                  "pinyin": "héfǎ",
+                  "translation": {
+                    "ru": "законный",
+                    "kk": "заңды",
+                    "en": "legal"
+                  }
+                },
+                {
+                  "hanzi": "手续",
+                  "pinyin": "shǒuxù",
+                  "translation": {
+                    "ru": "формальности, оформление",
+                    "kk": "рәсім, құжаттау",
+                    "en": "formalities"
+                  }
+                },
+                {
+                  "hanzi": "统一",
+                  "pinyin": "tǒngyī",
+                  "translation": {
+                    "ru": "единый; объединять",
+                    "kk": "бірыңғай; біріктіру",
+                    "en": "unified; to unify"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "经过…终于… и 与…签合同",
+                "kk": "经过…终于… және 与…签合同",
+                "en": "经过…终于… and 与…签合同"
+              },
+              "text": {
+                "ru": "经过 + процесс, 终于 + итог: 经过谈判，双方终于签了合同. С кем: 与/跟对方签合同. 双方 — обе стороны вместе, 对方 — та, что напротив. 办手续 — оформить документы. 贸易 — торговля между странами, 生意 — любое дело, 商务 ставят перед словом: 商务谈判.",
+                "kk": "经过 + үдеріс, 终于 + нәтиже: 经过谈判，双方终于签了合同. Кіммен: 与/跟对方签合同. 双方 — екі тарап бірге, 对方 — қарсы тарап. 办手续 — құжат рәсімдеу. 贸易 — елдер арасындағы сауда, 生意 — кез келген іс, 商务 сөз алдында тұрады: 商务谈判.",
+                "en": "经过 + process, 终于 + outcome: 经过谈判，双方终于签了合同. With whom: 与/跟对方签合同. 双方 is both sides together, 对方 the one opposite. 办手续 is to go through formalities. 贸易 is trade between countries, 生意 any business, 商务 goes before a noun: 商务谈判."
+              },
+              "hanzi": "经过三天的谈判，双方的意见终于统一了。",
+              "pinyin": "Jīngguò sān tiān de tánpàn, shuāngfāng de yìjiàn zhōngyú tǒngyī le.",
+              "translation": {
+                "ru": "После трёх дней переговоров стороны наконец пришли к единому мнению.",
+                "kk": "Үш күндік келіссөзден кейін екі тараптың пікірі ақыры бірікті.",
+                "en": "After three days of talks the two sides finally agreed."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这次商务谈判顺利吗？\nB：开始不顺利，对方觉得价格太高。\nA：后来呢？\nB：我们降低了一点儿，利润少了，可是双方都满意。\nA：合同签了吗？\nB：签了，下周去办手续，保证完全合法。\nA：你父亲也做贸易吧？\nB：对，他经商三十年了。他常说，意见统一以后再签，千万别着急。",
+              "pinyin": "A: Zhè cì shāngwù tánpàn shùnlì ma?\nB: Kāishǐ bú shùnlì, duìfāng juéde jiàgé tài gāo.\nA: Hòulái ne?\nB: Wǒmen jiàngdī le yìdiǎnr, lìrùn shǎo le, kěshì shuāngfāng dōu mǎnyì.\nA: Hétong qiān le ma?\nB: Qiān le, xià zhōu qù bàn shǒuxù, bǎozhèng wánquán héfǎ.\nA: Nǐ fùqīn yě zuò màoyì ba?\nB: Duì, tā jīngshāng sānshí nián le. Tā cháng shuō, yìjiàn tǒngyī yǐhòu zài qiān, qiānwàn bié zháojí.",
+              "translation": {
+                "ru": "A: Как прошли деловые переговоры?\nB: Сначала непросто: другой стороне цена показалась слишком высокой.\nA: А потом?\nB: Мы немного снизили. Прибыль меньше, зато обе стороны довольны.\nA: Договор подписали?\nB: Да, на следующей неделе займёмся оформлением, всё будет по закону.\nA: Твой отец ведь тоже в торговле?\nB: Да, он в бизнесе тридцать лет. Он всегда говорит: подписывай, только когда обо всём договорились, и ни в коем случае не спеши.",
+                "kk": "A: Бұл жолғы іскерлік келіссөз сәтті өтті ме?\nB: Басында қиын болды, қарсы тарап бағаны қымбат көрді.\nA: Кейін ше?\nB: Біз сәл төмендеттік. Пайда азайды, бірақ екі тарап та риза.\nA: Келісімшартқа қол қойдыңдар ма?\nB: Қойдық, келесі аптада құжатын рәсімдейміз, бәрі заңды болады.\nA: Әкең де саудамен айналысады ғой?\nB: Иә, отыз жылдан бері. Ол «пікір бір болғанда ғана қол қой, асықпа» дейді.",
+                "en": "A: Did the business talks go well?\nB: Not at first, the other side thought the price was too high.\nA: And then?\nB: We lowered it a little. There’s less profit, but both sides are happy.\nA: Is the contract signed?\nB: Yes, next week we’ll do the formalities, it will all be legal.\nA: Your father is in trade too, isn’t he?\nB: Yes, he’s been in business for thirty years. He always says: sign only when you’ve agreed on everything, and never rush."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "negotiation-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "合同 — договор, контракт; 利润 — прибыль; 贸易 — торговля (международная); 手续 — формальности, оформление.",
+                "kk": "合同 — келісімшарт; 利润 — пайда; 贸易 — сауда (халықаралық); 手续 — рәсім, құжаттау.",
+                "en": "合同 — contract; 利润 — profit; 贸易 — trade; 手续 — formalities."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "合同",
+                    "kk": "合同",
+                    "en": "合同"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "利润",
+                    "kk": "利润",
+                    "en": "利润"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "贸易",
+                    "kk": "贸易",
+                    "en": "贸易"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "手续",
+                    "kk": "手续",
+                    "en": "手续"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "прибыль",
+                    "kk": "пайда",
+                    "en": "profit"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "торговля (международная)",
+                    "kk": "сауда (халықаралық)",
+                    "en": "trade"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "формальности, оформление",
+                    "kk": "рәсім, құжаттау",
+                    "en": "formalities"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "договор, контракт",
+                    "kk": "келісімшарт",
+                    "en": "contract"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "negotiation-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Кто такие 对方?",
+                "kk": "对方 дегеніміз кім?",
+                "en": "Who are 对方?"
+              },
+              "explanation": {
+                "ru": "对方 — те, кто напротив; 双方 — обе стороны.",
+                "kk": "对方 — қарсы тарап; 双方 — екі тарап.",
+                "en": "对方: the side opposite; 双方: both."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Мы сами",
+                    "kk": "Біз өзіміз",
+                    "en": "We ourselves"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Обе стороны",
+                    "kk": "Екі тарап",
+                    "en": "Both sides"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Другая сторона",
+                    "kk": "Қарсы тарап",
+                    "en": "The other side"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "negotiation-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы подписали с ними договор».",
+                "kk": "«Біз олармен келісімшартқа отырдық» сөйлемін құрастырыңыз.",
+                "en": "Build “We signed a contract with them”."
+              },
+              "explanation": {
+                "ru": "跟 + с кем + 签 + 了 + 合同.",
+                "kk": "跟 + кіммен + 签 + 了 + 合同.",
+                "en": "跟 + partner + 签 + 了 + 合同."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "合同",
+                    "kk": "合同",
+                    "en": "合同"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "签了",
+                    "kk": "签了",
+                    "en": "签了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "跟他们",
+                    "kk": "跟他们",
+                    "en": "跟他们"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "negotiation-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Прочитай внимательно и потом подпиши»: 看清楚了再___。",
+                "kk": "«Мұқият оқып, содан кейін қол қой»: 看清楚了再___。",
+                "en": "“Read it carefully, then sign”: 看清楚了再___。"
+              },
+              "explanation": {
+                "ru": "签 — подписывать.",
+                "kk": "签 — қол қою.",
+                "en": "签: to sign."
+              },
+              "kind": "gap",
+              "accepted": [
+                "签"
+              ]
+            },
+            {
+              "id": "negotiation-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «переговоры; вести переговоры».",
+                "kk": "Иероглифпен жазыңыз: «келіссөз; келіссөз жүргізу».",
+                "en": "Write in Chinese characters: “negotiation; to negotiate”."
+              },
+              "explanation": {
+                "ru": "谈判 (tánpàn) — переговоры; вести переговоры.",
+                "kk": "谈判 (tánpàn) — келіссөз; келіссөз жүргізу.",
+                "en": "谈判 (tánpàn) — negotiation; to negotiate."
+              },
+              "kind": "input",
+              "accepted": [
+                "谈判"
+              ]
+            },
+            {
+              "id": "negotiation-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 生意很多，可是利润很低。 В чём проблема?",
+                "kk": "A: 生意很多，可是利润很低。 Мәселе неде?",
+                "en": "A: 生意很多，可是利润很低。 What’s the problem?"
+              },
+              "explanation": {
+                "ru": "利润低 — прибыль низкая.",
+                "kk": "利润低 — пайда төмен.",
+                "en": "利润低: low profit."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Мало прибыли",
+                    "kk": "Пайда аз",
+                    "en": "Little profit"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Мало заказов",
+                    "kk": "Тапсырыс аз",
+                    "en": "Few orders"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет договора",
+                    "kk": "Келісімшарт жоқ",
+                    "en": "No contract"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk5-module9-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 5, модуль 9",
+          "kk": "Қорытынды тест: HSK 5, 9-модуль",
+          "en": "Final quiz: HSK 5, module 9"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 41–45 раздела HSK 5: резюме, компания, проект, совещание и переговоры. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 5.",
+                "kk": "Тестте HSK 5 бөлімінің 41–45 сабақтары бойынша 10 тапсырма бар: түйіндеме, компания, жоба, жиналыс және келіссөз. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 5 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 41–45 of the HSK 5 section: CVs, companies, projects, meetings and negotiations. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 5 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "resume-grammar",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он уволился из компании»?",
+                "kk": "«Ол компаниядан шықты» қалай айтылады?",
+                "en": "How do you say “He resigned from the company”?"
+              },
+              "explanation": {
+                "ru": "从 + откуда + 辞职, без дополнения.",
+                "kk": "从 + қайдан + 辞职, толықтауышсыз.",
+                "en": "从 + place + 辞职, no object."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他从公司辞职了。",
+                    "kk": "他从公司辞职了。",
+                    "en": "他从公司辞职了。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他辞职公司了。",
+                    "kk": "他辞职公司了。",
+                    "en": "他辞职公司了。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他把公司辞职了。",
+                    "kk": "他把公司辞职了。",
+                    "en": "他把公司辞职了。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "resume-order",
+              "topic": "introductions",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В свободное время я занимаюсь танцами».",
+                "kk": "«Бос уақытымда билеймін» сөйлемін құрастырыңыз.",
+                "en": "Build “In my spare time I dance”."
+              },
+              "explanation": {
+                "ru": "Время стоит после подлежащего.",
+                "kk": "Уақыт бастауыштан кейін тұрады.",
+                "en": "Time follows the subject."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "跳舞",
+                    "kk": "跳舞",
+                    "en": "跳舞"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "常常",
+                    "kk": "常常",
+                    "en": "常常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "业余时间",
+                    "kk": "业余时间",
+                    "en": "业余时间"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "company-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он работает бухгалтером»: 他在公司当___。",
+                "kk": "«Ол компанияда бухгалтер»: 他在公司当___。",
+                "en": "“He works as an accountant”: 他在公司当___。"
+              },
+              "explanation": {
+                "ru": "会计 читается kuàijì.",
+                "kk": "会计 kuàijì оқылады.",
+                "en": "会计 is read kuàijì."
+              },
+              "kind": "gap",
+              "accepted": [
+                "会计"
+              ]
+            },
+            {
+              "id": "company-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这是我的名片，上面有电话。 Что даёт A?",
+                "kk": "A: 这是我的名片，上面有电话。 A не береді?",
+                "en": "A: 这是我的名片，上面有电话。 What does A hand over?"
+              },
+              "explanation": {
+                "ru": "名片 — визитная карточка.",
+                "kk": "名片 — визитка.",
+                "en": "名片: business card."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Визитку",
+                    "kk": "Визитка",
+                    "en": "A business card"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Телефон",
+                    "kk": "Телефон",
+                    "en": "A phone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Фотографию",
+                    "kk": "Фотосурет",
+                    "en": "A photo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "project-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "项目 — проект; 步骤 — шаг, этап; 措施 — меры; 目标 — цель.",
+                "kk": "项目 — жоба; 步骤 — қадам, кезең; 措施 — шара; 目标 — мақсат.",
+                "en": "项目 — project; 步骤 — step; 措施 — measures; 目标 — goal."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "项目",
+                    "kk": "项目",
+                    "en": "项目"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "步骤",
+                    "kk": "步骤",
+                    "en": "步骤"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "措施",
+                    "kk": "措施",
+                    "en": "措施"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "目标",
+                    "kk": "目标",
+                    "en": "目标"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "шаг, этап",
+                    "kk": "қадам, кезең",
+                    "en": "step"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "меры",
+                    "kk": "шара",
+                    "en": "measures"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "цель",
+                    "kk": "мақсат",
+                    "en": "goal"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "проект",
+                    "kk": "жоба",
+                    "en": "project"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "project-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Какая пара верна: «составить план»?",
+                "kk": "«Жоспар құру» деген қай тіркес дұрыс?",
+                "en": "Which pair means “to draw up a plan”?"
+              },
+              "explanation": {
+                "ru": "制定 + 计划.",
+                "kk": "制定 + 计划.",
+                "en": "制定 + 计划."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "写成计划",
+                    "kk": "写成计划",
+                    "en": "写成计划"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "制定计划",
+                    "kk": "制定计划",
+                    "en": "制定计划"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "配合计划",
+                    "kk": "配合计划",
+                    "en": "配合计划"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "meeting-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я выступаю за то, чтобы сначала провести опрос».",
+                "kk": "«Мен алдымен сауалнама жүргізуді жақтаймын» сөйлемін құрастырыңыз.",
+                "en": "Build “I’m in favour of doing a survey first”."
+              },
+              "explanation": {
+                "ru": "主张 + что нужно делать.",
+                "kk": "主张 + не істеу керек.",
+                "en": "主张 + what should be done."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "做调查",
+                    "kk": "做调查",
+                    "en": "做调查"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "先",
+                    "kk": "先",
+                    "en": "先"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "主张",
+                    "kk": "主张",
+                    "en": "主张"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "meeting-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не против, я за»: 我不反对，我___。",
+                "kk": "«Мен қарсы емеспін, қолдаймын»: 我不反对，我___。",
+                "en": "“I’m not against it, I’m for it”: 我不反对，我___。"
+              },
+              "explanation": {
+                "ru": "赞成 — антоним 反对.",
+                "kk": "赞成 — 反对 сөзіне қарсы.",
+                "en": "赞成 is the opposite of 反对."
+              },
+              "kind": "gap",
+              "accepted": [
+                "赞成",
+                "同意"
+              ]
+            },
+            {
+              "id": "negotiation-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 生意很多，可是利润很低。 В чём проблема?",
+                "kk": "A: 生意很多，可是利润很低。 Мәселе неде?",
+                "en": "A: 生意很多，可是利润很低。 What’s the problem?"
+              },
+              "explanation": {
+                "ru": "利润低 — прибыль низкая.",
+                "kk": "利润低 — пайда төмен.",
+                "en": "利润低: low profit."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Мало прибыли",
+                    "kk": "Пайда аз",
+                    "en": "Little profit"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Мало заказов",
+                    "kk": "Тапсырыс аз",
+                    "en": "Few orders"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет договора",
+                    "kk": "Келісімшарт жоқ",
+                    "en": "No contract"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "negotiation-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «переговоры; вести переговоры».",
+                "kk": "Иероглифпен жазыңыз: «келіссөз; келіссөз жүргізу».",
+                "en": "Write in Chinese characters: “negotiation; to negotiate”."
+              },
+              "explanation": {
+                "ru": "谈判 (tánpàn) — переговоры; вести переговоры.",
+                "kk": "谈判 (tánpàn) — келіссөз; келіссөз жүргізу.",
+                "en": "谈判 (tánpàn) — negotiation; to negotiate."
+              },
+              "kind": "input",
+              "accepted": [
+                "谈判"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
