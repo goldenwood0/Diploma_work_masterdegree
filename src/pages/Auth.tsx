@@ -7,7 +7,7 @@ import type { Screen } from '../app/routes';
 
 const modes = {
   login: ['Войти в ZhPath', 'Войти', 'login'],
-  register: ['Начните изучать китайский', 'Создать аккаунт', 'register'],
+  register: ['Начните изучать язык', 'Создать аккаунт', 'register'],
   forgotPassword: ['Восстановить доступ', 'Отправить ссылку', 'forgot-password'],
   resetPassword: ['Новый пароль', 'Сохранить пароль', 'reset-password'],
   verifyEmail: ['Подтверждение email', 'Подтвердить email', 'verify-email'],
@@ -58,7 +58,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
       <section className="w-full max-w-md bg-card rounded-3xl border border-border shadow-sm p-6 sm:p-8 space-y-6">
         <a href="#/login" className="font-bold text-2xl text-primary">中 ZhPath</a>
         <LanguageSelect />
-        <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский язык — шаг за шагом.")}</p></div>
+        <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский и японский — шаг за шагом.")}</p></div>
         {error && <p role="alert" className="rounded-xl bg-coral/10 p-3 text-dark-green">{t(error)}</p>}
         {message && sentTo ? (
           <div role="status" className="space-y-3 rounded-xl bg-sage p-4">

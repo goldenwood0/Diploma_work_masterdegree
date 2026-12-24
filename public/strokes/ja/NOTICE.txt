@@ -1,0 +1,16 @@
+ZhPath stroke-order data for Japanese
+
+Copyright 2016-2026 FM-SH (AnimCJK), https://github.com/parsimonhi/animCJK
+Derived from Arphic PL KaitiM fonts, Copyright 1999 Arphic Technology Co., Ltd.,
+and from Make Me a Hanzi, Copyright 2016 Shaunak Kishore.
+
+Imported 2026-12-24 from graphicsJaKana.txt and graphicsJa.txt (branch master).
+Changes: one JSON file per character with only strokes and medians; pieces of a
+stroke that crosses itself were joined back into one stroke
+(scripts/import-ja-strokes.mjs). Outlines were not redrawn.
+
+These data are distributed under the Arphic Public License, without warranty.
+You may redistribute and modify them under that license. The complete license is
+available at /strokes/ARPHICPL.TXT. Each JSON is freely downloadable from
+/strokes/ja/<hex-codepoint>.json. These data are separately licensed from the
+ZhPath application code.

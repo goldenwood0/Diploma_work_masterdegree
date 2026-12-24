@@ -5,11 +5,13 @@ import { Database } from './database.js';
 import { publicUser } from './auth.service.js';
 import { SessionGuard, type AuthRequest } from './security.js';
 import { parse } from './validation.js';
+import { courseLanguage } from './course-language.js';
 
 const language = z.enum(['ru', 'kk', 'en']);
 const schema = z.object({
   name: z.string().trim().min(1).max(80),
   uiLanguage: language, explanationLanguage: language,
+  learningLanguage: courseLanguage.optional(),
   timezone: z.string().min(1).max(80).refine(value => {
     try { new Intl.DateTimeFormat('en', { timeZone: value }); return true; } catch { return false; }
   }),
@@ -29,6 +31,16 @@ export class ProfileController {
   async reminders(@Req() req: AuthRequest) {
     const latest = await this.db.reminderDelivery.findFirst({ where: { userId: req.session!.user.id }, orderBy: { attemptedAt: 'desc' }, select: { status: true, attemptedAt: true } });
     return { available: getConfig().REMINDERS_ENABLED === 'true', latest };
+  }
+  // The header switch: changes only the course language, available once the profile exists.
+  @Patch('learning-language')
+  async learningLanguage(@Req() req: AuthRequest, @Body() body: unknown) {
+    const { learningLanguage } = parse(z.object({ learningLanguage: courseLanguage }).strict(), body, 'Проверьте настройки профиля.');
+    const user = await this.db.user.update({
+      where: { id: req.session!.userId },
+      data: { settings: { upsert: { create: { learningLanguage }, update: { learningLanguage } } } }, select: publicUser,
+    });
+    return { user };
   }
   @Patch()
   async update(@Req() req: AuthRequest, @Body() body: unknown) {

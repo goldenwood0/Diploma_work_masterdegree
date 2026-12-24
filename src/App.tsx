@@ -1,6 +1,8 @@
 import Dictionary from './pages/Dictionary';
+import Rules from './pages/Rules';
 import MediaLibrary from './pages/MediaLibrary';
 import { useLanguage } from './i18n/LanguageProvider';
+import { CourseProvider } from './app/course';
 import ProfileForm from './components/ProfileForm';
 import { Home, BookOpen, RefreshCw, User, LayoutPanelTop } from 'lucide-react';
 import { useLayoutEffect, useRef, useState } from 'react';
@@ -54,13 +56,17 @@ export default function App() {
 
   if (!account.settings?.onboardingCompletedAt) return <main className="max-w-2xl mx-auto px-4 py-10"><ProfileForm account={account} onboarding onSaved={user => { accept(user); setCurrentScreen('dashboard'); }} /></main>;
 
+  const learningLanguage = account.settings.learningLanguage;
   return (
+    <CourseProvider language={learningLanguage}>
     <div className="app-shell flex flex-col min-h-dvh bg-background relative font-sans">
       <AppHeader ref={header} name={account.name} current={currentScreen} aiOpen={isAiTutorOpen}
-        onNavigate={setCurrentScreen} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
+        onNavigate={setCurrentScreen}
+        onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
 
       {/* Main Content Area */}
-      <main className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
+      {/* Every page reloads its data for the newly chosen course. */}
+      <main key={learningLanguage} className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
         {account.role !== 'STUDENT' && <div className="mb-6 flex flex-wrap justify-end gap-2">
           {([
             ['content', 'Управление уроками'],
@@ -79,13 +85,14 @@ export default function App() {
         {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'profile' && <Profile account={account} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'reviews' && <Reviews />}
+        {currentScreen === 'rules' && <Rules />}
         {currentScreen === 'dictionary' && <Dictionary key={account.id} />}
         {currentScreen === 'not-found' && <NotFound />} 
       </main>
 
       {/* AI Tutor Sidebar */}
       {isAiTutorOpen && (
-        <AiTutorPanel key={`${account.id}:${currentScreen}:${lessonSlug}:${reviewMistakes}:${reviewQuestion ?? ''}`} initialMode={reviewMistakes ? 'mistakes' : 'chat'} autoSend={reviewMistakes} questionId={reviewMistakes ? reviewQuestion : undefined} lessonSlug={currentScreen === 'lesson' ? lessonSlug : undefined} onClose={() => setIsAiTutorOpen(false)} />
+        <AiTutorPanel key={`${account.id}:${learningLanguage}:${currentScreen}:${lessonSlug}:${reviewMistakes}:${reviewQuestion ?? ''}`} initialMode={reviewMistakes ? 'mistakes' : 'chat'} autoSend={reviewMistakes} questionId={reviewMistakes ? reviewQuestion : undefined} lessonSlug={currentScreen === 'lesson' ? lessonSlug : undefined} onClose={() => setIsAiTutorOpen(false)} />
       )}
 
       {/* Mobile Bottom Nav */}
@@ -97,5 +104,6 @@ export default function App() {
         <MobileNavButton label={t("Профиль")} icon={<User size={24} />} active={currentScreen === 'profile'} onClick={() => setCurrentScreen('profile')} />
       </nav>
     </div>
+    </CourseProvider>
   );
 }
