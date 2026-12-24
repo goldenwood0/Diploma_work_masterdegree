@@ -28,6 +28,8 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
   const needsEmail = !['verifyEmail', 'resetPassword'].includes(mode);
   const needsPassword = ['login', 'register', 'resetPassword'].includes(mode);
   const token = new URLSearchParams(window.location.hash.split('?')[1] ?? '').get('token') ?? '';
+  // The public site accepts registration only with the code from an invite link: #/register?invite=…
+  const invite = new URLSearchParams(window.location.hash.split('?')[1] ?? '').get('invite') ?? '';
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -36,7 +38,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
     const body: Record<string, string> = {};
     if (needsEmail) body.email = String(form.get('email'));
     if (needsPassword) body.password = String(form.get('password'));
-    if (mode === 'register') { body.name = String(form.get('name')); body.uiLanguage = language; }
+    if (mode === 'register') { body.name = String(form.get('name')); body.uiLanguage = language; if (invite) body.invite = invite; }
     if (mode === 'verifyEmail' || mode === 'resetPassword') body.token = token;
     setBusy(true); setError('');
     try {
@@ -44,7 +46,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
       if (mode === 'login') { await onSignedIn(); onNavigate('dashboard'); }
       else {
         setMessage(z.object({ message: z.string() }).parse(result).message);
-        if (mode === 'register') setSentTo(body.email);
+        if (mode === 'register' && !z.object({ ready: z.literal(true) }).safeParse(result).success) setSentTo(body.email);
         if (mode === 'resetPassword' || mode === 'verifyEmail') window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}#/${endpoint}`);
       }
     } catch (err) { setError(err instanceof Error ? err.message : 'Не удалось выполнить действие.'); }
@@ -58,7 +60,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
         <LanguageSelect />
         <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский язык — шаг за шагом.")}</p></div>
         {error && <p role="alert" className="rounded-xl bg-coral/10 p-3 text-dark-green">{t(error)}</p>}
-        {message && mode === 'register' ? (
+        {message && sentTo ? (
           <div role="status" className="space-y-3 rounded-xl bg-sage p-4">
             <p className="font-bold text-dark-green">{t("Почти готово! Осталось подтвердить email.")}</p>
             <p>{t("Мы отправили письмо со ссылкой на адрес:")} <strong className="break-all">{sentTo}</strong></p>

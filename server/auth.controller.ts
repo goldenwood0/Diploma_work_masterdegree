@@ -5,6 +5,7 @@ import { AuthService } from './auth.service.js';
 import { AuthRateGuard, cookieName, SessionGuard, type AuthRequest } from './security.js';
 import { credentialsSchema, emailSchema, parse, passwordSchema, registerSchema, tokenSchema } from './validation.js';
 import { getConfig } from './config.js';
+import { MailAvailableGuard } from './hosted.js';
 
 @Controller('auth')
 export class AuthController {
@@ -39,10 +40,10 @@ export class AuthController {
     return { message: 'Все сессии завершены.' };
   }
 
-  @Post('resend-verification') @HttpCode(200) @UseGuards(AuthRateGuard)
+  @Post('resend-verification') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   resend(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'VERIFY_EMAIL'); }
 
-  @Post('forgot-password') @HttpCode(200) @UseGuards(AuthRateGuard)
+  @Post('forgot-password') @HttpCode(200) @UseGuards(MailAvailableGuard, AuthRateGuard)
   forgot(@Body() body: unknown) { return this.auth.requestToken(parse(z.object({ email: emailSchema }).strict(), body).email, 'RESET_PASSWORD'); }
 
   @Post('verify-email') @HttpCode(200) @UseGuards(AuthRateGuard)
