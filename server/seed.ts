@@ -281,9 +281,30 @@ try {
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })
+    // Korean: lessons are loaded from docs/ko-content. Level 0 is Hangul, levels 1–6 are TOPIK 1–6.
+    await tx.curriculum.upsert({
+      where: { id: "topik" },
+      update: {},
+      create: { id: "topik", language: "ko", title: l("Корейский язык · TOPIK", "Корей тілі · TOPIK", "Korean · TOPIK") },
+    })
+    for (let number = 0; number <= 6; number++) {
+      const id = number === 0 ? "topik-hangul" : `topik-${number}`
+      await tx.courseLevel.upsert({ where: { id }, update: {}, create: { id, curriculumId: "topik", number } })
+    }
+    const koreanUnits = [
+      { id: "ko-hangul", levelId: "topik-hangul", position: 0, title: l("Хангыль: буквы и слоги", "Хангыль: әріптер мен буындар", "Hangul: letters and syllables") },
+      { id: "ko-sounds", levelId: "topik-hangul", position: 1, title: l("Как меняются звуки", "Дыбыстар қалай өзгереді", "How sounds change") },
+      { id: "ko-t1-first", levelId: "topik-1", position: 0, title: l("Первые разговоры", "Алғашқы әңгімелер", "First conversations") },
+      { id: "ko-t1-second", levelId: "topik-1", position: 1, title: l("Прошлое, качества, желания", "Өткен шақ, сипат, тілек", "The past, qualities, wishes") },
+      { id: "ko-t1-third", levelId: "topik-1", position: 2, title: l("Планы, причины, правила", "Жоспар, себеп, ереже", "Plans, reasons, rules") },
+      { id: "ko-t1-words", levelId: "topik-1", position: 3, title: l("Слова TOPIK 1 по темам", "Тақырыптар бойынша TOPIK 1 сөздері", "TOPIK 1 words by theme") },
+      { id: "ko-t1-exam", levelId: "topik-1", position: 4, title: l("Тренировка экзамена TOPIK I", "TOPIK I емтиханына жаттығу", "TOPIK I exam practice") },
+    ]
+    for (const unit of koreanUnits)
+      await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })
   })
   console.log(
-    "Pilot curriculum ready: HSK 1–6 with four lessons and a module test, Japanese levels and units. Editorial review pending.",
+    "Pilot curriculum ready: HSK 1–6 with four lessons and a module test, Japanese and Korean levels and units. Editorial review pending.",
   )
 } finally {
   await db.$disconnect()

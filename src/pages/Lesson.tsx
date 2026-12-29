@@ -17,6 +17,10 @@ import { useRecordings } from "../content/voices"
 import LessonAudio from "../components/LessonAudio"
 import KanaGrid from "../components/KanaGrid"
 import KanaTableButton from "../components/KanaTableButton"
+import SignTableButton from "../components/SignTableButton"
+import HangulTable from "../components/HangulTable"
+import { hangulRows, playHangul } from "../app/hangulTable"
+import { soundNote } from "../app/hangul"
 import { isSyllable, kanaRows, playSyllable } from "../app/kanaTable"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
@@ -129,7 +133,8 @@ export default function Lesson({
     }
   }
   const block = lesson?.blocks[index]
-  const signs = lesson?.language === "ja" && block?.kind === "reading" ? kanaRows(block.content.hanzi, block.content.pinyin) : null
+  const rowsOf = { zh: () => null, ja: kanaRows, ko: hangulRows }[lesson?.language ?? "zh"]
+  const signs = block?.kind === "reading" ? rowsOf(block.content.hanzi, block.content.pinyin) : null
   const words = block?.kind === "vocabulary" ? block.content.words : []
   const word = step.block === index ? Math.min(step.word, Math.max(0, words.length - 1)) : 0
   const moreWords = simple && word < words.length - 1
@@ -176,6 +181,7 @@ export default function Lesson({
             {lesson.title[language]}
           </h1>
           {!simple && lesson.language === "ja" && lesson.quiz?.kind !== "module" && <KanaTableButton katakana={slug.startsWith("ja-katakana")} />}
+          {!simple && lesson.language === "ko" && lesson.quiz?.kind !== "module" && <SignTableButton title={t("Таблица хангыля")}><HangulTable /></SignTableButton>}
           {!simple && index === 0 && !lesson.progress.completedAt && <LessonWarmup />}
           <div>
             <div className="flex justify-between text-sm mb-2">
@@ -241,7 +247,7 @@ export default function Lesson({
                     <div><p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
-                    <HskBadge word={word.hanzi} /><p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}</p>
+                    <HskBadge word={word.hanzi} /><p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}{lesson.language === "ko" && soundNote(word.hanzi) && <span lang="ko-KR" className="ml-2 text-base text-muted-foreground"><span className="sr-only">{t("Звучит как")} </span>{soundNote(word.hanzi)}</span>}</p>
                     <p><CourseText text={word.translation[explanationLanguage]} /></p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground"><CourseText text={memories[word.hanzi].hint?.[explanationLanguage] ?? ""} /></p>}
                     {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
@@ -261,7 +267,7 @@ export default function Lesson({
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
                   {signs ? <>
                     <p className="text-sm">{t("Каждый знак читается отдельно. Нажмите на него, чтобы услышать.")}</p>
-                    <KanaGrid rows={signs} />
+                    <KanaGrid rows={signs} {...(lesson.language === "ko" ? { lang: "ko-KR", play: playHangul } : {})} />
                   </> : <><p
                     lang={courses[lesson.language].lang}
                     className="text-3xl sc-text whitespace-pre-line leading-relaxed"

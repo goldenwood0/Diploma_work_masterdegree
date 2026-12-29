@@ -8,7 +8,7 @@ const userSchema = z.object({
   nameNeedsChange: z.boolean().default(false),
   settings: z.object({
     uiLanguage: z.enum(['ru', 'kk', 'en']), explanationLanguage: z.enum(['ru', 'kk', 'en']),
-    learningLanguage: z.enum(['zh', 'ja']).default('zh'),
+    learningLanguage: z.enum(['zh', 'ja', 'ko']).default('zh'),
     timezone: z.string(), dailyGoalMinutes: z.number(), startLevel: z.number(),
     experience: z.enum(['beginner', 'some', 'experienced']),
     goal: z.enum(['communication', 'study', 'work', 'exam']),

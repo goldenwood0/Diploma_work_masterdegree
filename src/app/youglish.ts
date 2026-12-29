@@ -3,7 +3,7 @@ type Widget = { fetch: (query: string, language: string, accent?: string) => voi
 type Options = { width?: number; components?: number; autoStart?: number; events?: Record<string, (event: { totalResult?: number; code?: number }) => void> };
 declare global { interface Window { YG?: { Widget: new (id: string, options: Options) => Widget }; onYouglishAPIReady?: () => void } }
 
-const courses: Record<string, [language: string, accent?: string]> = { zh: ['chinese', 'cn'], ja: ['japanese'] };
+const courses: Record<string, [language: string, accent?: string]> = { zh: ['chinese', 'cn'], ja: ['japanese'], ko: ['korean'] };
 export const hasVideos = (language: string) => language in courses;
 // Course words may carry marks that nobody says: 〜人, 除了……以外.
 export const videoQuery = (word: string) => word.split(/…+|\.{3}/)[0].replace(/[〜~（(].*?[）)]|[〜~]/g, '').trim();

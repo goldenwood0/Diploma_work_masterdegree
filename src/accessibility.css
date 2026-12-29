@@ -15,9 +15,9 @@
 [data-font="clear"] { --font-sans: 'Fira Sans', 'Noto Sans', sans-serif; --font-heading: var(--font-sans); }
 [data-font="book"] { --font-sans: 'Noto Serif', serif; --font-heading: var(--font-sans); }
 [data-font="casual"] { --font-sans: 'Balsamiq Sans', 'Noto Sans', cursive; --font-heading: var(--font-sans); }
-[data-hanzi="print"] { --font-sc: 'Noto Sans SC', sans-serif; --font-ja: 'Noto Sans JP', sans-serif; }
-[data-hanzi="book"] { --font-sc: 'Noto Serif SC', serif; --font-ja: 'Noto Serif JP', serif; }
-[data-hanzi="brush"] { --font-sc: 'Ma Shan Zheng', 'Noto Sans SC', cursive; --font-ja: 'Klee One', 'Noto Sans JP', cursive; }
+[data-hanzi="print"] { --font-sc: 'Noto Sans SC', sans-serif; --font-ja: 'Noto Sans JP', sans-serif; --font-ko: 'Noto Sans KR', sans-serif; }
+[data-hanzi="book"] { --font-sc: 'Noto Serif SC', serif; --font-ja: 'Noto Serif JP', serif; --font-ko: 'Noto Serif KR', serif; }
+[data-hanzi="brush"] { --font-sc: 'Ma Shan Zheng', 'Noto Sans SC', cursive; --font-ja: 'Klee One', 'Noto Sans JP', cursive; --font-ko: 'Gaegu', 'Noto Sans KR', cursive; }
 
 /* ---------- Large and high contrast (low vision) ---------- */
 :root[data-contrast="on"]:is([data-size="100"], [data-size="115"]) { font-size: 125%; }
@@ -123,7 +123,7 @@
   em, i, .italic { font-style: normal; font-weight: 700; }
   .hero-pattern::before { display: none; }
   /* Spacing between characters is part of the script itself. */
-  .sc-text, :lang(zh):not(:lang(zh-Latn)), :lang(ja):not(:lang(ja-Latn)) { letter-spacing: normal; word-spacing: normal; }
+  .sc-text, :lang(zh):not(:lang(zh-Latn)), :lang(ja):not(:lang(ja-Latn)), :lang(ko):not(:lang(ko-Latn)) { letter-spacing: normal; word-spacing: normal; }
 }
 
 /* ---------- Simple screen ---------- */

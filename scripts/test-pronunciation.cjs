@@ -4,25 +4,37 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const ts = require('typescript');
 const { pinyin } = require('pinyin-pro');
-function load(file) {
-  const scope = { exports: {} };
+function load(file, modules = {}) {
+  const scope = { exports: {}, require: name => modules[name] };
   vm.runInNewContext(ts.transpileModule(fs.readFileSync(file, 'utf8'), {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
   }).outputText, scope);
   return scope.exports;
 }
-const { assess, canCheck, kanaConverter, numberToHanzi, splitPhrases } = load('src/app/pronunciation.ts');
+const { assess, canCheck, kanaConverter, numberToHangul, numberToHanzi, splitPhrases } = load('src/app/pronunciation.ts', { './hangul': load('src/app/hangul.ts') });
 const SpeechChecker = load('src/app/speechChecker.ts').default;
 const toPinyin = text => pinyin(text, { toneType: 'num', type: 'array', v: true });
 const toKana = kanaConverter(JSON.parse(fs.readFileSync('src/api/jaReadings.json', 'utf8')));
 const zh = (text, ...heard) => assess({ text, lang: 'zh-CN' }, heard, { toPinyin });
 const ja = (text, reading, ...heard) => assess({ text, reading, lang: 'ja-JP' }, heard, { toKana });
+const ko = (text, ...heard) => assess({ text, lang: 'ko-KR' }, heard, {});
 const statuses = result => result.marks.map(mark => mark.status).join(' ');
 
 test('Chinese is compared by sound: punctuation, homophones and erhua do not matter', () => {
   for (const [text, heard] of [['你好！', '你好'], ['他是谁？', '她是谁'], ['你去哪儿？', '你去哪'], ['我会说一点儿汉语。', '我会说一点汉语']])
     assert.equal(zh(text, heard).verdict, 'correct', text);
   assert.equal(zh('我有一个女儿。', '我有一个女').verdict, 'close');
+});
+
+test('Korean is compared by sound: spacing, numbers and spelling of the same sound do not matter', () => {
+  for (const [text, heard] of [['안녕하세요?', '안녕하세요'], ['같이 가요.', '가치 가요'], ['저는 학생이에요.', '저는학생이에요'], ['지금 세 시 삼십 분이에요.', '지금 3시 30분이에요'], ['커피 두 잔 주세요.', '커피 2잔 주세요'], ['만 오천 원이에요.', '15,000원이에요'], ['네가 왜 웃어?', '내가 왜 웃어']])
+    assert.equal(ko(text, heard).verdict, 'correct', text);
+  const wrong = ko('물 주세요.', '불 주세요');
+  assert.equal(wrong.verdict, 'close'); assert.equal(statuses(wrong), 'miss ok ok ok');
+  assert.equal(ko('감사합니다.', '어디예요').verdict, 'wrong');
+  for (const [value, native, text] of [[0, false, '영'], [15, false, '십오'], [2026, false, '이천이십육'], [10000, false, '만'], [23500, false, '이만삼천오백'], [20, true, '스무'], [21, true, '스물한'], [12, true, '열두']]) assert.equal(numberToHangul(value, native), text);
+  assert.equal(canCheck('한국', 'ko-KR'), true); assert.equal(canCheck('ㅏ', 'ko-KR'), false); assert.equal(canCheck('아 어 오', 'ko-KR'), false);
+  assert.deepEqual([...splitPhrases('A: 몇 시예요?\nB: 세 시예요. 가요.')].map(p => p.text), ['몇 시예요?', '세 시예요.', '가요.']);
 });
 
 test('a wrong tone is reported separately from a wrong sound', () => {

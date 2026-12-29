@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 
 type Word = { hanzi: string; pinyin: string };
-// One file per language, "word|reading" → recording of a native speaker. Made by scripts/import-word-audio.py.
+// One file per language, "word|reading" → recording: native speakers (scripts/import-word-audio.py),
+// for Korean a synthesised voice (scripts/ko-audio.py).
 const files = import.meta.glob<Record<string, string>>('./*.json', { import: 'default' });
 const loaded = new Map<string, Promise<Record<string, string>>>();
 function load(language: string) {
