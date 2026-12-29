@@ -222,6 +222,7 @@ try {
       { number: 3, title: l("Город, учёба и люди", "Қала, оқу және адамдар", "City, study and people") },
       { number: 4, title: l("Жизнь, работа и мир вокруг", "Өмір, жұмыс және айнала", "Life, work and the world") },
       { number: 5, title: l("Мир, работа и мысли", "Әлем, жұмыс және ойлар", "World, work and ideas") },
+      { number: 6, title: l("Общество, культура и свободная речь", "Қоғам, мәдениет және еркін сөйлеу", "Society, culture and fluent speech") },
     ]
     for (const { number, title } of units)
       await tx.courseUnit.upsert({
@@ -273,12 +274,53 @@ try {
       { id: "ja-n5-third", levelId: "jlpt-n5", position: 2, title: l("Формы глагола", "Етістік түрлері", "Verb forms") },
       { id: "ja-n5-words", levelId: "jlpt-n5", position: 3, title: l("Слова N5 по темам", "Тақырыптар бойынша N5 сөздері", "N5 words by theme") },
       { id: "ja-n5-exam", levelId: "jlpt-n5", position: 4, title: l("Тренировка экзамена JLPT N5", "JLPT N5 емтиханына жаттығу", "JLPT N5 exam practice") },
+      { id: "ja-n4-first", levelId: "jlpt-n4", position: 0, title: l("Умения, планы, результаты", "Қабілет, жоспар, нәтиже", "Abilities, plans, results") },
+      { id: "ja-n4-second", levelId: "jlpt-n4", position: 1, title: l("Условия, просьбы, цели", "Шарт, өтініш, мақсат", "Conditions, requests, goals") },
+      { id: "ja-n4-third", levelId: "jlpt-n4", position: 2, title: l("Залоги, впечатления, вежливая речь", "Етіс, әсер, сыпайы сөйлеу", "Voices, impressions, polite language") },
+      { id: "ja-n4-words", levelId: "jlpt-n4", position: 3, title: l("Слова N4 по темам", "Тақырыптар бойынша N4 сөздері", "N4 words by theme") },
+      { id: "ja-n4-exam", levelId: "jlpt-n4", position: 4, title: l("Тренировка экзамена JLPT N4", "JLPT N4 емтиханына жаттығу", "JLPT N4 exam practice") },
+      { id: "ja-n3-first", levelId: "jlpt-n3", position: 0, title: l("Мнения, новости, причины", "Пікір, жаңалық, себеп", "Opinions, news, reasons") },
+      { id: "ja-n3-second", levelId: "jlpt-n3", position: 1, title: l("Сравнения, выводы, советы", "Салыстыру, қорытынды, кеңес", "Comparisons, conclusions, advice") },
+      { id: "ja-n3-third", levelId: "jlpt-n3", position: 2, title: l("Живая речь и язык статей", "Ауызекі сөйлеу және мақала тілі", "Casual speech and written style") },
+      { id: "ja-n3-words", levelId: "jlpt-n3", position: 3, title: l("Слова N3 по темам", "Тақырыптар бойынша N3 сөздері", "N3 words by theme") },
+      { id: "ja-n3-exam", levelId: "jlpt-n3", position: 4, title: l("Тренировка экзамена JLPT N3", "JLPT N3 емтиханына жаттығу", "JLPT N3 exam practice") },
+      { id: "ja-n2-first", levelId: "jlpt-n2", position: 0, title: l("Основания, перемены, споры", "Негіз, өзгеріс, дау", "Basis, change, disputes") },
+      { id: "ja-n2-second", levelId: "jlpt-n2", position: 1, title: l("Причины, долг, уступки", "Себеп, міндет, қарсылық", "Reasons, obligation, concession") },
+      { id: "ja-n2-third", levelId: "jlpt-n2", position: 2, title: l("Условия, деловой и научный язык", "Шарт, іскери және ғылыми тіл", "Conditions, business and academic language") },
+      { id: "ja-n2-words", levelId: "jlpt-n2", position: 3, title: l("Слова N2 по темам", "Тақырыптар бойынша N2 сөздері", "N2 words by theme") },
+      { id: "ja-n2-exam", levelId: "jlpt-n2", position: 4, title: l("Тренировка экзамена JLPT N2", "JLPT N2 емтиханына жаттығу", "JLPT N2 exam practice") },
+      { id: "ja-n1-first", levelId: "jlpt-n1", position: 0, title: l("Мгновение, пределы, опора", "Сәт, шек, негіз", "The moment, limits, basis") },
+      { id: "ja-n1-second", levelId: "jlpt-n1", position: 1, title: l("Уступка, запрет, сильные чувства", "Қарсылық, тыйым, күшті сезім", "Concession, bans, strong feelings") },
+      { id: "ja-n1-third", levelId: "jlpt-n1", position: 2, title: l("Цель, официальный и книжный язык", "Мақсат, ресми және кітаби тіл", "Purpose, formal and written language") },
+      { id: "ja-n1-words", levelId: "jlpt-n1", position: 3, title: l("Слова N1 по темам", "Тақырыптар бойынша N1 сөздері", "N1 words by theme") },
+      { id: "ja-n1-exam", levelId: "jlpt-n1", position: 4, title: l("Тренировка экзамена JLPT N1", "JLPT N1 емтиханына жаттығу", "JLPT N1 exam practice") },
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })
+    // Korean: lessons are loaded from docs/ko-content. Level 0 is Hangul, levels 1–6 are TOPIK 1–6.
+    await tx.curriculum.upsert({
+      where: { id: "topik" },
+      update: {},
+      create: { id: "topik", language: "ko", title: l("Корейский язык · TOPIK", "Корей тілі · TOPIK", "Korean · TOPIK") },
+    })
+    for (let number = 0; number <= 6; number++) {
+      const id = number === 0 ? "topik-hangul" : `topik-${number}`
+      await tx.courseLevel.upsert({ where: { id }, update: {}, create: { id, curriculumId: "topik", number } })
+    }
+    const koreanUnits = [
+      { id: "ko-hangul", levelId: "topik-hangul", position: 0, title: l("Хангыль: буквы и слоги", "Хангыль: әріптер мен буындар", "Hangul: letters and syllables") },
+      { id: "ko-sounds", levelId: "topik-hangul", position: 1, title: l("Как меняются звуки", "Дыбыстар қалай өзгереді", "How sounds change") },
+      { id: "ko-t1-first", levelId: "topik-1", position: 0, title: l("Первые разговоры", "Алғашқы әңгімелер", "First conversations") },
+      { id: "ko-t1-second", levelId: "topik-1", position: 1, title: l("Прошлое, качества, желания", "Өткен шақ, сипат, тілек", "The past, qualities, wishes") },
+      { id: "ko-t1-third", levelId: "topik-1", position: 2, title: l("Планы, причины, правила", "Жоспар, себеп, ереже", "Plans, reasons, rules") },
+      { id: "ko-t1-words", levelId: "topik-1", position: 3, title: l("Слова TOPIK 1 по темам", "Тақырыптар бойынша TOPIK 1 сөздері", "TOPIK 1 words by theme") },
+      { id: "ko-t1-exam", levelId: "topik-1", position: 4, title: l("Тренировка экзамена TOPIK I", "TOPIK I емтиханына жаттығу", "TOPIK I exam practice") },
+    ]
+    for (const unit of koreanUnits)
+      await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })
   })
   console.log(
-    "Pilot curriculum ready: HSK 1–6 with four lessons and a module test, Japanese levels and units. Editorial review pending.",
+    "Pilot curriculum ready: HSK 1–6 with four lessons and a module test, Japanese and Korean levels and units. Editorial review pending.",
   )
 } finally {
   await db.$disconnect()

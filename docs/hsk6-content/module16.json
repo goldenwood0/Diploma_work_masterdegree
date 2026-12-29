@@ -1,0 +1,2830 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-language",
+      "draft": {
+        "title": {
+          "ru": "Язык",
+          "kk": "Тіл",
+          "en": "Language"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о диалектах, знаках и смыслах.",
+                "kk": "Мақсат: диалект, таңба мен мағына туралы айту.",
+                "en": "Goal: talk about dialects, characters and meaning."
+              },
+              "hanzi": "这个词的含义很丰富。",
+              "pinyin": "Zhège cí de hányì hěn fēngfù.",
+              "translation": {
+                "ru": "У этого слова богатое значение.",
+                "kk": "Бұл сөздің мағынасы бай.",
+                "en": "This word is rich in meaning."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "方言",
+                  "pinyin": "fāngyán",
+                  "translation": {
+                    "ru": "диалект",
+                    "kk": "диалект",
+                    "en": "dialect"
+                  }
+                },
+                {
+                  "hanzi": "口音",
+                  "pinyin": "kǒuyīn",
+                  "translation": {
+                    "ru": "акцент",
+                    "kk": "акцент",
+                    "en": "accent"
+                  }
+                },
+                {
+                  "hanzi": "繁体字",
+                  "pinyin": "fántǐzì",
+                  "translation": {
+                    "ru": "традиционные иероглифы",
+                    "kk": "дәстүрлі иероглиф",
+                    "en": "traditional characters"
+                  }
+                },
+                {
+                  "hanzi": "简体字",
+                  "pinyin": "jiǎntǐzì",
+                  "translation": {
+                    "ru": "упрощённые иероглифы",
+                    "kk": "жеңілдетілген иероглиф",
+                    "en": "simplified characters"
+                  }
+                },
+                {
+                  "hanzi": "符号",
+                  "pinyin": "fúhào",
+                  "translation": {
+                    "ru": "знак, символ",
+                    "kk": "белгі, таңба",
+                    "en": "symbol, sign"
+                  }
+                },
+                {
+                  "hanzi": "注释",
+                  "pinyin": "zhùshì",
+                  "translation": {
+                    "ru": "примечание",
+                    "kk": "түсініктеме",
+                    "en": "annotation"
+                  }
+                },
+                {
+                  "hanzi": "含义",
+                  "pinyin": "hányì",
+                  "translation": {
+                    "ru": "смысл",
+                    "kk": "мән, мағына",
+                    "en": "meaning"
+                  }
+                },
+                {
+                  "hanzi": "贬义",
+                  "pinyin": "biǎnyì",
+                  "translation": {
+                    "ru": "отрицательный оттенок",
+                    "kk": "теріс реңк",
+                    "en": "derogatory sense"
+                  }
+                },
+                {
+                  "hanzi": "比喻",
+                  "pinyin": "bǐyù",
+                  "translation": {
+                    "ru": "метафора, сравнение",
+                    "kk": "теңеу",
+                    "en": "metaphor, analogy"
+                  }
+                },
+                {
+                  "hanzi": "口气",
+                  "pinyin": "kǒuqì",
+                  "translation": {
+                    "ru": "тон речи",
+                    "kk": "сөйлеу үні",
+                    "en": "tone (of speech)"
+                  }
+                },
+                {
+                  "hanzi": "夹杂",
+                  "pinyin": "jiāzá",
+                  "translation": {
+                    "ru": "смешиваться с, вперемешку",
+                    "kk": "араласу",
+                    "en": "to be mixed with"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "带…口音; 用…比喻",
+                "kk": "带…口音; 用…比喻",
+                "en": "带…口音; 用…比喻"
+              },
+              "text": {
+                "ru": "带南方口音 — с южным акцентом. 用花比喻孩子 — сравнить детей с цветами. 贬义词 — слово с плохим оттенком. 标点符号 — знаки препинания. 说中文时夹杂英语 — вставлять английский. 口气 — тон: 口气很硬 — жёсткий тон, а 叹口气 — вздохнуть. На Тайване и в Гонконге пишут 繁体字.",
+                "kk": "带南方口音 — оңтүстік акцентімен. 用花比喻孩子 — баланы гүлге теңеу. 贬义词 — теріс реңкті сөз. 标点符号 — тыныс белгілері. 说中文时夹杂英语 — ағылшынша араластыру. 口气 — үн: 口气很硬 — қатқыл үн, ал 叹口气 — күрсіну. Тайвань мен Гонконгта 繁体字 жазады.",
+                "en": "带南方口音 is with a southern accent. 用花比喻孩子 is to compare children to flowers. 贬义词 is a word with a negative shade. 标点符号 are punctuation marks. 说中文时夹杂英语 is to mix English into Chinese. 口气 is tone: 口气很硬, a hard tone, while 叹口气 is to sigh. Taiwan and Hong Kong write 繁体字."
+              },
+              "hanzi": "他说话带一点儿南方口音。",
+              "pinyin": "Tā shuōhuà dài yìdiǎnr nánfāng kǒuyīn.",
+              "translation": {
+                "ru": "Он говорит с лёгким южным акцентом.",
+                "kk": "Ол аздап оңтүстік акцентімен сөйлейді.",
+                "en": "He speaks with a slight southern accent."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你看得懂这本书吗？都是繁体字。\nB：有的看不懂。我学的是简体字，还好下面有注释。\nA：昨天那位老人说的是方言吧？\nB：对，口音很重，还夹杂着几个英语词！\nA：他说我是“老油条”，这是什么含义？\nB：这是比喻，有点儿贬义，不过他是开玩笑的口气。\nA：吓我一跳！\nB：你看，他在信的最后画了一个笑脸符号呢。",
+              "pinyin": "A: Nǐ kàn de dǒng zhè běn shū ma? Dōu shì fántǐzì.\nB: Yǒude kàn bu dǒng. Wǒ xué de shì jiǎntǐzì, hái hǎo xiàmiàn yǒu zhùshì.\nA: Zuótiān nà wèi lǎorén shuō de shì fāngyán ba?\nB: Duì, kǒuyīn hěn zhòng, hái jiāzá zhe jǐ ge Yīngyǔ cí!\nA: Tā shuō wǒ shì “lǎo yóutiáo”, zhè shì shénme hányì?\nB: Zhè shì bǐyù, yǒudiǎnr biǎnyì, búguò tā shì kāi wánxiào de kǒuqì.\nA: Xià wǒ yí tiào!\nB: Nǐ kàn, tā zài xìn de zuìhòu huà le yí ge xiàoliǎn fúhào ne.",
+              "translation": {
+                "ru": "A: Понимаешь эту книгу? Тут всё традиционными иероглифами.\nB: Не всё. Я учил упрощённые, хорошо, что внизу есть примечания.\nA: Старик вчера говорил на диалекте?\nB: Да, с сильным акцентом и с английскими словами вперемешку!\nA: Он назвал меня «старым хворостом». Что это значит?\nB: Метафора: тёртый калач, хитрец. Чуть обидно, но тон был шутливый.\nA: Я испугался!\nB: Смотри, в конце письма он нарисовал улыбку.",
+                "kk": "A: Бұл кітапты түсінесің бе? Бәрі дәстүрлі иероглиф.\nB: Кейбірін түсінбеймін. Мен жеңілдетілгенін оқыдым, астында түсініктеме бар екені жақсы.\nA: Кешегі қарт диалектімен сөйледі ме?\nB: Иә, акценті қатты, ағылшын сөздері де араласты!\nA: Мені «ескі бауырсақ» деді, мағынасы не?\nB: Теңеу: қу, көпті көрген. Аздап теріс, бірақ әзіл үнмен айтты.\nA: Шошып кеттім!\nB: Қара, хат соңына күлкі белгісін салыпты.",
+                "en": "A: Can you read this book? It’s all traditional characters.\nB: Not all. I learned simplified ones; luckily there are notes below.\nA: Was that old man speaking dialect yesterday?\nB: Yes, with a strong accent and a few English words mixed in!\nA: He called me an “old fried dough stick”. What does that mean?\nB: It’s a metaphor for a sly old hand. Slightly derogatory, but his tone was joking.\nA: That scared me!\nB: Look, he drew a smiley symbol at the end of the letter."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "language-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "方言 — диалект; 口音 — акцент; 注释 — примечание; 符号 — знак, символ.",
+                "kk": "方言 — диалект; 口音 — акцент; 注释 — түсініктеме; 符号 — белгі, таңба.",
+                "en": "方言 — dialect; 口音 — accent; 注释 — annotation; 符号 — symbol, sign."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "方言",
+                    "kk": "方言",
+                    "en": "方言"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "口音",
+                    "kk": "口音",
+                    "en": "口音"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "注释",
+                    "kk": "注释",
+                    "en": "注释"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "符号",
+                    "kk": "符号",
+                    "en": "符号"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "акцент",
+                    "kk": "акцент",
+                    "en": "accent"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "примечание",
+                    "kk": "түсініктеме",
+                    "en": "annotation"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "знак, символ",
+                    "kk": "белгі, таңба",
+                    "en": "symbol, sign"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "диалект",
+                    "kk": "диалект",
+                    "en": "dialect"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "language-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "В материковом Китае пишут:",
+                "kk": "Құрлықтағы Қытайда жазады:",
+                "en": "Mainland China writes:"
+              },
+              "explanation": {
+                "ru": "简体字 — упрощённые.",
+                "kk": "简体字 — жеңілдетілген.",
+                "en": "简体字: simplified."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "贬义字",
+                    "kk": "贬义字",
+                    "en": "贬义字"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "简体字",
+                    "kk": "简体字",
+                    "en": "简体字"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "繁体字",
+                    "kk": "繁体字",
+                    "en": "繁体字"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "language-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учителя сравнивают со свечой».",
+                "kk": "«Мұғалімді шыраққа теңейді» сөйлемін құрастырыңыз.",
+                "en": "Build “People often compare teachers to candles”."
+              },
+              "explanation": {
+                "ru": "用 A 比喻 B.",
+                "kk": "用 A 比喻 B.",
+                "en": "用 A 比喻 B."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "比喻",
+                    "kk": "比喻",
+                    "en": "比喻"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "常用蜡烛",
+                    "kk": "常用蜡烛",
+                    "en": "常用蜡烛"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "人们",
+                    "kk": "人们",
+                    "en": "人们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "language-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У этого слова отрицательный оттенок»: 这个词有___。",
+                "kk": "«Бұл сөздің теріс реңкі бар»: 这个词有___。",
+                "en": "“This word is derogatory”: 这个词有___。"
+              },
+              "explanation": {
+                "ru": "贬义 — плохой оттенок.",
+                "kk": "贬义 — теріс реңк.",
+                "en": "贬义: negative sense."
+              },
+              "kind": "gap",
+              "accepted": [
+                "贬义"
+              ]
+            },
+            {
+              "id": "language-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «смысл».",
+                "kk": "Иероглифпен жазыңыз: «мән, мағына».",
+                "en": "Write in Chinese characters: “meaning”."
+              },
+              "explanation": {
+                "ru": "含义 (hányì) — смысл.",
+                "kk": "含义 (hányì) — мән, мағына.",
+                "en": "含义 (hányì) — meaning."
+              },
+              "kind": "input",
+              "accepted": [
+                "含义"
+              ]
+            },
+            {
+              "id": "language-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他的口气不太好，是不是生气了？ По чему это заметили?",
+                "kk": "A: 他的口气不太好，是不是生气了？ Оны неден байқады?",
+                "en": "A: 他的口气不太好，是不是生气了？ How did they notice?"
+              },
+              "explanation": {
+                "ru": "口气 — тон.",
+                "kk": "口气 — үн.",
+                "en": "口气: tone."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "По лицу",
+                    "kk": "Бетінен",
+                    "en": "By his face"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "По письму",
+                    "kk": "Хатынан",
+                    "en": "By his letter"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "По тону речи",
+                    "kk": "Сөйлеу үнінен",
+                    "en": "By his tone"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-speaking",
+      "draft": {
+        "title": {
+          "ru": "Как говорят",
+          "kk": "Қалай сөйлейді",
+          "en": "Ways of speaking"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать манеру речи.",
+                "kk": "Мақсат: сөйлеу мәнерін сипаттау.",
+                "en": "Goal: describe how people speak."
+              },
+              "hanzi": "妈妈嘱咐我路上小心。",
+              "pinyin": "Māma zhǔfù wǒ lùshang xiǎoxīn.",
+              "translation": {
+                "ru": "Мама наказала мне быть осторожным в пути.",
+                "kk": "Анам жолда абай бол деп тапсырды.",
+                "en": "Mum told me to be careful on the way."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "侃侃而谈",
+                  "pinyin": "kǎnkǎn ér tán",
+                  "translation": {
+                    "ru": "говорить свободно и уверенно",
+                    "kk": "еркін әрі сенімді сөйлеу",
+                    "en": "to speak with ease and confidence"
+                  }
+                },
+                {
+                  "hanzi": "滔滔不绝",
+                  "pinyin": "tāotāo bù jué",
+                  "translation": {
+                    "ru": "говорить без умолку",
+                    "kk": "тоқтаусыз сөйлеу",
+                    "en": "to talk on and on"
+                  }
+                },
+                {
+                  "hanzi": "吞吞吐吐",
+                  "pinyin": "tūntūn tǔtǔ",
+                  "translation": {
+                    "ru": "мяться, недоговаривать",
+                    "kk": "күмілжу",
+                    "en": "to hem and haw"
+                  }
+                },
+                {
+                  "hanzi": "口头",
+                  "pinyin": "kǒutóu",
+                  "translation": {
+                    "ru": "устный",
+                    "kk": "ауызша",
+                    "en": "oral"
+                  }
+                },
+                {
+                  "hanzi": "口腔",
+                  "pinyin": "kǒuqiāng",
+                  "translation": {
+                    "ru": "полость рта",
+                    "kk": "ауыз қуысы",
+                    "en": "oral cavity"
+                  }
+                },
+                {
+                  "hanzi": "答辩",
+                  "pinyin": "dábiàn",
+                  "translation": {
+                    "ru": "защищать (диплом)",
+                    "kk": "қорғау (диплом)",
+                    "en": "to defend (a thesis)"
+                  }
+                },
+                {
+                  "hanzi": "反问",
+                  "pinyin": "fǎnwèn",
+                  "translation": {
+                    "ru": "ответить вопросом на вопрос",
+                    "kk": "сұраққа сұрақпен жауап беру",
+                    "en": "to ask in reply"
+                  }
+                },
+                {
+                  "hanzi": "哄",
+                  "pinyin": "hǒng",
+                  "translation": {
+                    "ru": "уговаривать, убаюкивать; обманывать",
+                    "kk": "алдарқату, жұбату",
+                    "en": "to coax, to soothe"
+                  }
+                },
+                {
+                  "hanzi": "叮嘱",
+                  "pinyin": "dīngzhǔ",
+                  "translation": {
+                    "ru": "настойчиво напоминать",
+                    "kk": "қайта-қайта тапсыру",
+                    "en": "to urge repeatedly"
+                  }
+                },
+                {
+                  "hanzi": "嘱咐",
+                  "pinyin": "zhǔfù",
+                  "translation": {
+                    "ru": "наказывать, наставлять",
+                    "kk": "тапсыру, ескерту",
+                    "en": "to enjoin, to tell"
+                  }
+                },
+                {
+                  "hanzi": "吩咐",
+                  "pinyin": "fēnfù",
+                  "translation": {
+                    "ru": "распорядиться",
+                    "kk": "бұйыру",
+                    "en": "to instruct, to order"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "嘱咐 / 叮嘱 / 吩咐 + кого + что",
+                "kk": "嘱咐 / 叮嘱 / 吩咐 + кім + не",
+                "en": "嘱咐 / 叮嘱 / 吩咐 + whom + what"
+              },
+              "text": {
+                "ru": "嘱咐 — заботливый наказ, 叮嘱 — ещё настойчивее, снова и снова: 再三叮嘱; 吩咐 — распоряжение старшего. 哄孩子睡觉 — укачивать ребёнка, 哄人 — дурачить. 口头 ↔ 书面: 口头通知. 论文答辩 — защита диплома. 口腔医院 — стоматология. 侃侃而谈 — похвала, 滔滔不绝 — нейтрально или с иронией, 吞吞吐吐 — что-то скрывает.",
+                "kk": "嘱咐 — қамқор тапсыру, 叮嘱 — қайта-қайта: 再三叮嘱; 吩咐 — үлкеннің бұйрығы. 哄孩子睡觉 — баланы жұбатып ұйықтату, 哄人 — алдау. 口头 ↔ 书面: 口头通知. 论文答辩 — диплом қорғау. 口腔医院 — стоматология. 侃侃而谈 — мақтау, 滔滔不绝 — бейтарап не мысқыл, 吞吞吐吐 — бірдеңе жасырады.",
+                "en": "嘱咐 is a caring reminder, 叮嘱 more insistent: 再三叮嘱; 吩咐 an order from a superior. 哄孩子睡觉 is to lull a child to sleep, 哄人 to kid someone. 口头 ↔ 书面: 口头通知. 论文答辩 is a thesis defence. 口腔医院 is a dental hospital. 侃侃而谈 is praise, 滔滔不绝 neutral or ironic, 吞吞吐吐 hiding something."
+              },
+              "hanzi": "论文答辩时他侃侃而谈。",
+              "pinyin": "Lùnwén dábiàn shí tā kǎnkǎn ér tán.",
+              "translation": {
+                "ru": "На защите он говорил свободно и уверенно.",
+                "kk": "Қорғауда ол еркін әрі сенімді сөйледі.",
+                "en": "At the thesis defence he spoke with ease."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：明天论文答辩，我好紧张！\nB：别怕，你平时说起历史来滔滔不绝。\nA：可是教授一问，我就吞吞吐吐。\nB：先口头练习几遍。听不懂问题，可以客气地反问。\nA：导师叮嘱我说慢一点儿。\nB：妈妈嘱咐你早点儿睡，对吧？\nA：对，她还像哄小孩儿一样哄我。爸爸吩咐弟弟别吵我！\nB：你明天一定能侃侃而谈。\nA：可我还得先去口腔医院，牙疼！",
+              "pinyin": "A: Míngtiān lùnwén dábiàn, wǒ hǎo jǐnzhāng!\nB: Bié pà, nǐ píngshí shuō qǐ lìshǐ lai tāotāo bù jué.\nA: Kěshì jiàoshòu yí wèn, wǒ jiù tūntūn tǔtǔ.\nB: Xiān kǒutóu liànxí jǐ biàn. Tīng bu dǒng wèntí, kěyǐ kèqi de fǎnwèn.\nA: Dǎoshī dīngzhǔ wǒ shuō màn yìdiǎnr.\nB: Māma zhǔfù nǐ zǎo diǎnr shuì, duì ba?\nA: Duì, tā hái xiàng hǒng xiǎoháir yíyàng hǒng wǒ. Bàba fēnfù dìdi bié chǎo wǒ!\nB: Nǐ míngtiān yídìng néng kǎnkǎn ér tán.\nA: Kě wǒ hái děi xiān qù kǒuqiāng yīyuàn, yá téng!",
+              "translation": {
+                "ru": "A: Завтра защита диплома, я так волнуюсь!\nB: Не бойся, об истории ты обычно говоришь без умолку.\nA: Но как спросит профессор, я начинаю мямлить.\nB: Проговори вслух несколько раз. Не понял вопрос — вежливо переспроси.\nA: Руководитель всё напоминал говорить медленнее.\nB: А мама велела лечь пораньше?\nA: Да, и утешала меня, как маленького. А папа велел брату не шуметь!\nB: Завтра ты точно будешь говорить уверенно.\nA: Но сначала к стоматологу, зуб болит!",
+                "kk": "A: Ертең диплом қорғаймын, қобалжып тұрмын!\nB: Қорықпа, тарих туралы тоқтаусыз сөйлейсің ғой.\nA: Бірақ профессор сұраса, күмілжіп қаламын.\nB: Алдымен ауызша бірнеше рет жаттық. Сұрақты түсінбесең, сыпайы қайта сұра.\nA: Жетекшім баяу сөйле деп қайта-қайта айтты.\nB: Анаң ерте ұйықта деді, иә?\nA: Иә, кішкентай баладай жұбатты. Әкем ініме шулама деп бұйырды!\nB: Ертең сөзсіз еркін сөйлейсің.\nA: Бірақ алдымен тіс дәрігеріне барамын, тісім ауырады!",
+                "en": "A: My thesis defence is tomorrow and I’m so nervous!\nB: Don’t be, you talk on and on about history.\nA: But when the professor asks, I hem and haw.\nB: Practise aloud a few times. If you don’t understand a question, politely ask back.\nA: My supervisor kept urging me to speak slowly.\nB: And your mum told you to go to bed early, right?\nA: Yes, coaxing me like a child. Dad ordered my brother not to disturb me!\nB: You’ll surely speak with ease tomorrow.\nA: But first the dental hospital, I’ve got toothache!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "speaking-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "口头 — устный; 答辩 — защищать (диплом); 反问 — ответить вопросом на вопрос; 吩咐 — распорядиться.",
+                "kk": "口头 — ауызша; 答辩 — қорғау (диплом); 反问 — сұраққа сұрақпен жауап беру; 吩咐 — бұйыру.",
+                "en": "口头 — oral; 答辩 — to defend (a thesis); 反问 — to ask in reply; 吩咐 — to instruct, to order."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "口头",
+                    "kk": "口头",
+                    "en": "口头"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "答辩",
+                    "kk": "答辩",
+                    "en": "答辩"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "反问",
+                    "kk": "反问",
+                    "en": "反问"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "吩咐",
+                    "kk": "吩咐",
+                    "en": "吩咐"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "защищать (диплом)",
+                    "kk": "қорғау (диплом)",
+                    "en": "to defend (a thesis)"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ответить вопросом на вопрос",
+                    "kk": "сұраққа сұрақпен жауап беру",
+                    "en": "to ask in reply"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "распорядиться",
+                    "kk": "бұйыру",
+                    "en": "to instruct, to order"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "устный",
+                    "kk": "ауызша",
+                    "en": "oral"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "speaking-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он что-то скрывает и мнётся:",
+                "kk": "Ол бірдеңе жасырып, күмілжіп тұр:",
+                "en": "He is hiding something and hesitating:"
+              },
+              "explanation": {
+                "ru": "吞吞吐吐 — недоговаривать.",
+                "kk": "吞吞吐吐 — күмілжу.",
+                "en": "吞吞吐吐: to hem and haw."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "吞吞吐吐",
+                    "kk": "吞吞吐吐",
+                    "en": "吞吞吐吐"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "侃侃而谈",
+                    "kk": "侃侃而谈",
+                    "en": "侃侃而谈"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "滔滔不绝",
+                    "kk": "滔滔不绝",
+                    "en": "滔滔不绝"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "speaking-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Врач велел ему пить больше воды».",
+                "kk": "«Дәрігер оған су көп іш деп тапсырды» сөйлемін құрастырыңыз.",
+                "en": "Build “The doctor told him to drink more water”."
+              },
+              "explanation": {
+                "ru": "嘱咐 + кого + что делать.",
+                "kk": "嘱咐 + кімге + не істеу.",
+                "en": "嘱咐 + whom + what."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "喝水",
+                    "kk": "喝水",
+                    "en": "喝水"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "多",
+                    "kk": "多",
+                    "en": "多"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "嘱咐他",
+                    "kk": "嘱咐他",
+                    "en": "嘱咐他"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "医生",
+                    "kk": "医生",
+                    "en": "医生"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "speaking-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Она укачивает ребёнка»: 她在___孩子睡觉。",
+                "kk": "«Ол баланы ұйықтатып жатыр»: 她在___孩子睡觉。",
+                "en": "“She is lulling the child to sleep”: 她在___孩子睡觉。"
+              },
+              "explanation": {
+                "ru": "哄 — уговаривать, убаюкивать.",
+                "kk": "哄 — жұбату.",
+                "en": "哄: to soothe."
+              },
+              "kind": "gap",
+              "accepted": [
+                "哄"
+              ]
+            },
+            {
+              "id": "speaking-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «наказывать, наставлять».",
+                "kk": "Иероглифпен жазыңыз: «тапсыру, ескерту».",
+                "en": "Write in Chinese characters: “to enjoin, to tell”."
+              },
+              "explanation": {
+                "ru": "嘱咐 (zhǔfù) — наказывать, наставлять.",
+                "kk": "嘱咐 (zhǔfù) — тапсыру, ескерту.",
+                "en": "嘱咐 (zhǔfù) — to enjoin, to tell."
+              },
+              "kind": "input",
+              "accepted": [
+                "嘱咐"
+              ]
+            },
+            {
+              "id": "speaking-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 她一说起孩子就滔滔不绝。 Что она делает?",
+                "kk": "A: 她一说起孩子就滔滔不绝。 Ол не істейді?",
+                "en": "A: 她一说起孩子就滔滔不绝。 What does she do?"
+              },
+              "explanation": {
+                "ru": "滔滔不绝 — без умолку.",
+                "kk": "滔滔不绝 — тоқтаусыз.",
+                "en": "滔滔不绝: on and on."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Плачет",
+                    "kk": "Жылайды",
+                    "en": "Cries"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Говорит без остановки",
+                    "kk": "Тоқтаусыз сөйлейді",
+                    "en": "Talks non-stop"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Молчит",
+                    "kk": "Үндемейді",
+                    "en": "Keeps silent"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-writing",
+      "draft": {
+        "title": {
+          "ru": "Письмо",
+          "kk": "Жазу",
+          "en": "Writing"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о подготовке текста и правке.",
+                "kk": "Мақсат: мәтін дайындау мен түзету туралы айту.",
+                "en": "Goal: talk about drafting and correcting texts."
+              },
+              "hanzi": "请用书面形式回答。",
+              "pinyin": "Qǐng yòng shūmiàn xíngshì huídá.",
+              "translation": {
+                "ru": "Ответьте, пожалуйста, в письменной форме.",
+                "kk": "Жазбаша түрде жауап беріңіз.",
+                "en": "Please reply in writing."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "起草",
+                  "pinyin": "qǐcǎo",
+                  "translation": {
+                    "ru": "составить черновик",
+                    "kk": "жобасын жазу",
+                    "en": "to draft"
+                  }
+                },
+                {
+                  "hanzi": "稿件",
+                  "pinyin": "gǎojiàn",
+                  "translation": {
+                    "ru": "рукопись",
+                    "kk": "қолжазба",
+                    "en": "manuscript"
+                  }
+                },
+                {
+                  "hanzi": "草案",
+                  "pinyin": "cǎo’àn",
+                  "translation": {
+                    "ru": "проект (закона, плана)",
+                    "kk": "жоба (заң, жоспар)",
+                    "en": "draft (law, plan)"
+                  }
+                },
+                {
+                  "hanzi": "涂抹",
+                  "pinyin": "túmǒ",
+                  "translation": {
+                    "ru": "замазывать; малевать",
+                    "kk": "бояп тастау; шимайлау",
+                    "en": "to smear, to scrawl over"
+                  }
+                },
+                {
+                  "hanzi": "更正",
+                  "pinyin": "gēngzhèng",
+                  "translation": {
+                    "ru": "исправить (в тексте)",
+                    "kk": "түзету (мәтінде)",
+                    "en": "to correct (in print)"
+                  }
+                },
+                {
+                  "hanzi": "简要",
+                  "pinyin": "jiǎnyào",
+                  "translation": {
+                    "ru": "краткий",
+                    "kk": "қысқаша",
+                    "en": "brief, concise"
+                  }
+                },
+                {
+                  "hanzi": "书面",
+                  "pinyin": "shūmiàn",
+                  "translation": {
+                    "ru": "письменный",
+                    "kk": "жазбаша",
+                    "en": "written"
+                  }
+                },
+                {
+                  "hanzi": "墨水儿",
+                  "pinyin": "mòshuǐr",
+                  "translation": {
+                    "ru": "чернила",
+                    "kk": "сия",
+                    "en": "ink"
+                  }
+                },
+                {
+                  "hanzi": "背诵",
+                  "pinyin": "bèisòng",
+                  "translation": {
+                    "ru": "читать наизусть",
+                    "kk": "жатқа айту",
+                    "en": "to recite from memory"
+                  }
+                },
+                {
+                  "hanzi": "记载",
+                  "pinyin": "jìzǎi",
+                  "translation": {
+                    "ru": "записывать, запись (в истории)",
+                    "kk": "жазып қалдыру, жазба",
+                    "en": "to record; record"
+                  }
+                },
+                {
+                  "hanzi": "纪要",
+                  "pinyin": "jìyào",
+                  "translation": {
+                    "ru": "протокол, краткая запись",
+                    "kk": "хаттама",
+                    "en": "minutes, summary"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "据…记载; 起草 + документ",
+                "kk": "据…记载; 起草 + құжат",
+                "en": "据…记载; 起草 + document"
+              },
+              "text": {
+                "ru": "据历史记载 — по историческим записям; 载 здесь читается zǎi. 起草合同 / 草案 — составить проект. 会议纪要 — протокол встречи. 更正错误 — исправить ошибку в тексте, 改正错误 — ещё и в поведении. 简要地介绍 — кратко рассказать. 书面语 — книжный язык, 口语 — разговорный. 背 в 背诵 читается bèi.",
+                "kk": "据历史记载 — тарихи жазба бойынша; 载 мұнда zǎi. 起草合同 / 草案 — жобасын жазу. 会议纪要 — жиналыс хаттамасы. 更正错误 — мәтін қатесін түзету, 改正错误 — мінездегі қатені де. 简要地介绍 — қысқаша таныстыру. 书面语 — кітаби тіл, 口语 — ауызекі. 背诵 сөзінде 背 bèi.",
+                "en": "据历史记载 is according to historical records; 载 is zǎi here. 起草合同 / 草案 is to draw up. 会议纪要 are minutes of a meeting. 更正错误 corrects a text, 改正错误 also behaviour. 简要地介绍 is to introduce briefly. 书面语 is written language, 口语 spoken. 背 in 背诵 is bèi."
+              },
+              "hanzi": "据历史记载，这座桥有八百年了。",
+              "pinyin": "Jù lìshǐ jìzǎi, zhè zuò qiáo yǒu bābǎi nián le.",
+              "translation": {
+                "ru": "По историческим записям, этому мосту восемьсот лет.",
+                "kk": "Тарихи жазба бойынша бұл көпірге сегіз жүз жыл.",
+                "en": "According to records this bridge is 800 years old."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：会议纪要写好了吗？\nB：正在写。经理还让我起草一份新计划的草案。\nA：要写得简要一点儿。这份稿件怎么涂抹成这样？\nB：墨水儿洒了，还有几个错别字，我更正一下。\nA：电脑打吧，经理要书面的，也要电子的。\nB：好。对了，你女儿的比赛怎么样？\nA：她背诵了一篇很长的古文，讲的是书上记载的一个历史故事。\nB：真厉害！",
+              "pinyin": "A: Huìyì jìyào xiě hǎo le ma?\nB: Zhèngzài xiě. Jīnglǐ hái ràng wǒ qǐcǎo yí fèn xīn jìhuà de cǎo’àn.\nA: Yào xiě de jiǎnyào yìdiǎnr. Zhè fèn gǎojiàn zěnme túmǒ chéng zhèyàng?\nB: Mòshuǐr sǎ le, hái yǒu jǐ ge cuòbiézì, wǒ gēngzhèng yíxià.\nA: Diànnǎo dǎ ba, jīnglǐ yào shūmiàn de, yě yào diànzǐ de.\nB: Hǎo. Duì le, nǐ nǚ’ér de bǐsài zěnmeyàng?\nA: Tā bèisòng le yì piān hěn cháng de gǔwén, jiǎng de shì shū shang jìzǎi de yí ge lìshǐ gùshi.\nB: Zhēn lìhai!",
+              "translation": {
+                "ru": "A: Протокол встречи готов?\nB: Пишу. Менеджер ещё велел составить проект нового плана.\nA: Пиши покороче. А почему рукопись так перемазана?\nB: Чернила пролились, и есть ошибки в знаках, сейчас исправлю.\nA: Набери на компьютере: менеджеру нужен и бумажный, и электронный вариант.\nB: Хорошо. Как конкурс у дочки?\nA: Прочла наизусть длинный древний текст, историю, записанную в старой книге.\nB: Вот это да!",
+                "kk": "A: Жиналыс хаттамасы дайын ба?\nB: Жазып жатырмын. Менеджер жаңа жоспардың жобасын да жаз деді.\nA: Қысқаша жаз. Қолжазба неге былай шимайланған?\nB: Сия төгілді, бірнеше қате де бар, түзетейін.\nA: Компьютермен тер, менеджерге қағаз да, электрон нұсқа да керек.\nB: Жақсы. Қызыңның сайысы қалай?\nA: Ұзақ ежелгі мәтінді жатқа айтты, кітапта жазылған тарихи оқиға.\nB: Керемет!",
+                "en": "A: Are the minutes done?\nB: I’m writing them. The manager also asked me to draft a new plan.\nA: Keep it brief. Why is this manuscript so smeared?\nB: The ink spilled, and there are some wrong characters. I’ll correct them.\nA: Type it; the manager wants written and electronic copies.\nB: OK. How was your daughter’s competition?\nA: She recited a long classical text, a historical story recorded in old books.\nB: Impressive!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "writing-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "稿件 — рукопись; 草案 — проект (закона, плана); 纪要 — протокол, краткая запись; 记载 — записывать, запись (в истории).",
+                "kk": "稿件 — қолжазба; 草案 — жоба (заң, жоспар); 纪要 — хаттама; 记载 — жазып қалдыру, жазба.",
+                "en": "稿件 — manuscript; 草案 — draft (law, plan); 纪要 — minutes, summary; 记载 — to record; record."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "稿件",
+                    "kk": "稿件",
+                    "en": "稿件"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "草案",
+                    "kk": "草案",
+                    "en": "草案"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "纪要",
+                    "kk": "纪要",
+                    "en": "纪要"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "记载",
+                    "kk": "记载",
+                    "en": "记载"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "проект (закона, плана)",
+                    "kk": "жоба (заң, жоспар)",
+                    "en": "draft (law, plan)"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "протокол, краткая запись",
+                    "kk": "хаттама",
+                    "en": "minutes, summary"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "записывать, запись (в истории)",
+                    "kk": "жазып қалдыру, жазба",
+                    "en": "to record; record"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "рукопись",
+                    "kk": "қолжазба",
+                    "en": "manuscript"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "writing-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Противоположность 口头:",
+                "kk": "口头 сөзінің қарсысы:",
+                "en": "The opposite of 口头:"
+              },
+              "explanation": {
+                "ru": "口头 — устно, 书面 — письменно.",
+                "kk": "口头 — ауызша, 书面 — жазбаша.",
+                "en": "口头 oral, 书面 written."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "简要",
+                    "kk": "简要",
+                    "en": "简要"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "墨水儿",
+                    "kk": "墨水儿",
+                    "en": "墨水儿"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "书面",
+                    "kk": "书面",
+                    "en": "书面"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "writing-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Кратко расскажите о плане».",
+                "kk": "«Жоспарды қысқаша таныстырыңыз» сөйлемін құрастырыңыз.",
+                "en": "Build “Please briefly introduce this plan”."
+              },
+              "explanation": {
+                "ru": "简要地 — перед глаголом.",
+                "kk": "简要地 — етістік алдында.",
+                "en": "简要地 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "这个计划",
+                    "kk": "这个计划",
+                    "en": "这个计划"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "介绍一下",
+                    "kk": "介绍一下",
+                    "en": "介绍一下"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "简要地",
+                    "kk": "简要地",
+                    "en": "简要地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "请",
+                    "kk": "请",
+                    "en": "请"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "writing-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В ручке кончились чернила»: 钢笔没有___了。",
+                "kk": "«Қаламсапта сия жоқ»: 钢笔没有___了。",
+                "en": "“The pen is out of ink”: 钢笔没有___了。"
+              },
+              "explanation": {
+                "ru": "墨水儿 — чернила.",
+                "kk": "墨水儿 — сия.",
+                "en": "墨水儿: ink."
+              },
+              "kind": "gap",
+              "accepted": [
+                "墨水儿"
+              ]
+            },
+            {
+              "id": "writing-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «читать наизусть».",
+                "kk": "Иероглифпен жазыңыз: «жатқа айту».",
+                "en": "Write in Chinese characters: “to recite from memory”."
+              },
+              "explanation": {
+                "ru": "背诵 (bèisòng) — читать наизусть.",
+                "kk": "背诵 (bèisòng) — жатқа айту.",
+                "en": "背诵 (bèisòng) — to recite from memory."
+              },
+              "kind": "input",
+              "accepted": [
+                "背诵"
+              ]
+            },
+            {
+              "id": "writing-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 昨天报上的日期写错了，今天更正。 Что сделает газета?",
+                "kk": "A: 昨天报上的日期写错了，今天更正。 Газет не істейді?",
+                "en": "A: 昨天报上的日期写错了，今天更正。 What will the paper do?"
+              },
+              "explanation": {
+                "ru": "更正 — исправить.",
+                "kk": "更正 — түзету.",
+                "en": "更正: to correct."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Исправит ошибку",
+                    "kk": "Қатені түзетеді",
+                    "en": "Correct a mistake"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Закроется",
+                    "kk": "Жабылады",
+                    "en": "Close down"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Сменит название",
+                    "kk": "Атын өзгертеді",
+                    "en": "Change its name"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-debate",
+      "draft": {
+        "title": {
+          "ru": "Спор",
+          "kk": "Пікірталас",
+          "en": "Debate"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спорить вежливо и с доводами.",
+                "kk": "Мақсат: сыпайы әрі дәлелмен дауласу.",
+                "en": "Goal: argue politely and with reasons."
+              },
+              "hanzi": "大家可以各抒己见。",
+              "pinyin": "Dàjiā kěyǐ gè shū jǐ jiàn.",
+              "translation": {
+                "ru": "Каждый может высказать своё мнение.",
+                "kk": "Әркім өз пікірін айта алады.",
+                "en": "Everyone may speak their mind."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "论证",
+                  "pinyin": "lùnzhèng",
+                  "translation": {
+                    "ru": "доказывать, аргументация",
+                    "kk": "дәлелдеу",
+                    "en": "to argue, proof"
+                  }
+                },
+                {
+                  "hanzi": "辩护",
+                  "pinyin": "biànhù",
+                  "translation": {
+                    "ru": "защищать (в суде, в споре)",
+                    "kk": "қорғау (сотта)",
+                    "en": "to defend, to plead"
+                  }
+                },
+                {
+                  "hanzi": "辩解",
+                  "pinyin": "biànjiě",
+                  "translation": {
+                    "ru": "оправдываться",
+                    "kk": "ақталу",
+                    "en": "to explain away"
+                  }
+                },
+                {
+                  "hanzi": "反驳",
+                  "pinyin": "fǎnbó",
+                  "translation": {
+                    "ru": "возражать, опровергать",
+                    "kk": "қарсы дәлел айту",
+                    "en": "to refute"
+                  }
+                },
+                {
+                  "hanzi": "争议",
+                  "pinyin": "zhēngyì",
+                  "translation": {
+                    "ru": "спорный вопрос, разногласие",
+                    "kk": "даулы мәселе",
+                    "en": "controversy"
+                  }
+                },
+                {
+                  "hanzi": "争先恐后",
+                  "pinyin": "zhēng xiān kǒng hòu",
+                  "translation": {
+                    "ru": "наперебой",
+                    "kk": "жарыса",
+                    "en": "striving to be first"
+                  }
+                },
+                {
+                  "hanzi": "分歧",
+                  "pinyin": "fēnqí",
+                  "translation": {
+                    "ru": "расхождение (мнений)",
+                    "kk": "пікір айырмашылығы",
+                    "en": "difference of opinion"
+                  }
+                },
+                {
+                  "hanzi": "妥协",
+                  "pinyin": "tuǒxié",
+                  "translation": {
+                    "ru": "пойти на компромисс",
+                    "kk": "ымыраға келу",
+                    "en": "to compromise"
+                  }
+                },
+                {
+                  "hanzi": "各抒己见",
+                  "pinyin": "gè shū jǐ jiàn",
+                  "translation": {
+                    "ru": "каждый высказывает своё",
+                    "kk": "әркім өз пікірін айтады",
+                    "en": "each airs his own views"
+                  }
+                },
+                {
+                  "hanzi": "众所周知",
+                  "pinyin": "zhòng suǒ zhōu zhī",
+                  "translation": {
+                    "ru": "как всем известно",
+                    "kk": "жұртқа мәлім",
+                    "en": "as everyone knows"
+                  }
+                },
+                {
+                  "hanzi": "不言而喻",
+                  "pinyin": "bù yán ér yù",
+                  "translation": {
+                    "ru": "само собой разумеется",
+                    "kk": "айтпаса да түсінікті",
+                    "en": "it goes without saying"
+                  }
+                },
+                {
+                  "hanzi": "归根到底",
+                  "pinyin": "guī gēn dào dǐ",
+                  "translation": {
+                    "ru": "в конечном счёте",
+                    "kk": "түптеп келгенде",
+                    "en": "in the final analysis"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "众所周知，…; 归根到底，…",
+                "kk": "众所周知，…; 归根到底，…",
+                "en": "众所周知，…; 归根到底，…"
+              },
+              "text": {
+                "ru": "众所周知 открывает мысль, 归根到底 подводит итог, 不言而喻 обычно стоит в конце: 它的重要性不言而喻. 在这个问题上有分歧 — по этому вопросу мнения расходятся. 有争议 — спорный. 反驳 + довод или человек. 为他辩护 — защищать его, 为自己辩解 — оправдываться. 双方妥协 — обе стороны уступили. 争先恐后地回答 — отвечать наперебой.",
+                "kk": "众所周知 ойды бастайды, 归根到底 қорытады, 不言而喻 көбіне соңында: 它的重要性不言而喻. 在这个问题上有分歧 — бұл мәселеде пікір бөлінеді. 有争议 — даулы. 反驳 + дәлел не адам. 为他辩护 — оны қорғау, 为自己辩解 — ақталу. 双方妥协 — екі жақ ымыраға келді. 争先恐后地回答 — жарыса жауап беру.",
+                "en": "众所周知 opens a point, 归根到底 sums up, 不言而喻 usually ends one: 它的重要性不言而喻. 在这个问题上有分歧 is opinions differ on this. 有争议 is controversial. 反驳 + argument or person. 为他辩护 is to defend him, 为自己辩解 to make excuses. 双方妥协 is both sides gave way. 争先恐后地回答 is to vie to answer."
+              },
+              "hanzi": "运动对健康的好处不言而喻。",
+              "pinyin": "Yùndòng duì jiànkāng de hǎochu bù yán ér yù.",
+              "translation": {
+                "ru": "Польза спорта для здоровья очевидна.",
+                "kk": "Спорттың денсаулыққа пайдасы айтпаса да түсінікті.",
+                "en": "It goes without saying that exercise is good for health."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天的题目很有争议：孩子该不该用手机？请各抒己见！\nB：众所周知，手机里有很多学习软件。\nA：我反驳一下：孩子们拿手机多半是玩儿。\nB：您怎么论证呢？\nA：看我儿子就知道！他还为自己辩解，说在学习。\nB：哈哈，我来为他辩护！学生们争先恐后地举手，说明大家有话要说。\nA：我们的分歧不大。运动的好处不言而喻，每天少玩一小时怎么样？\nB：好，我妥协！归根到底，还是要看父母怎么引导。",
+              "pinyin": "A: Jīntiān de tímù hěn yǒu zhēngyì: háizi gāi bu gāi yòng shǒujī? Qǐng gè shū jǐ jiàn!\nB: Zhòng suǒ zhōu zhī, shǒujī li yǒu hěn duō xuéxí ruǎnjiàn.\nA: Wǒ fǎnbó yíxià: háizimen ná shǒujī duōbàn shì wánr.\nB: Nín zěnme lùnzhèng ne?\nA: Kàn wǒ érzi jiù zhīdào! Tā hái wèi zìjǐ biànjiě, shuō zài xuéxí.\nB: Hāhā, wǒ lái wèi tā biànhù! Xuéshengmen zhēng xiān kǒng hòu de jǔshǒu, shuōmíng dàjiā yǒu huà yào shuō.\nA: Wǒmen de fēnqí bú dà. Yùndòng de hǎochu bù yán ér yù, měi tiān shǎo wán yì xiǎoshí zěnmeyàng?\nB: Hǎo, wǒ tuǒxié! Guī gēn dào dǐ, háishi yào kàn fùmǔ zěnme yǐndǎo.",
+              "translation": {
+                "ru": "A: Сегодня спорная тема: нужен ли детям телефон? Высказывайтесь!\nB: Всем известно, что в телефоне много учебных программ.\nA: Возражу: дети берут телефон в основном поиграть.\nB: Чем докажете?\nA: Посмотрите на моего сына! Ещё и оправдывается, что учится.\nB: Ха-ха, я его защищу! Ученики наперебой тянут руки, значит, есть что сказать.\nA: Расходимся мы несильно. Польза спорта очевидна: может, на час в день меньше игр?\nB: Хорошо, уступаю! В конечном счёте всё зависит от родителей.",
+                "kk": "A: Бүгінгі тақырып даулы: балаға телефон керек пе? Пікірлеріңізді айтыңыздар!\nB: Жұртқа мәлім, телефонда оқу бағдарламалары көп.\nA: Қарсы дәлелім бар: балалар телефонды көбіне ойынға алады.\nB: Қалай дәлелдейсіз?\nA: Ұлыма қараңыз! Оқып отырмын деп ақталады.\nB: Ха-ха, мен оны қорғаймын! Оқушылар жарыса қол көтерді, айтары бар.\nA: Айырмашылығымыз үлкен емес. Спорттың пайдасы түсінікті, күніне бір сағат аз ойнаса ше?\nB: Жарайды, келісемін! Түптеп келгенде, бәрі ата-анаға байланысты.",
+                "en": "A: Today’s topic is controversial: should children use phones? Everyone, speak your mind!\nB: As everyone knows, phones have many learning apps.\nA: Let me refute that: children mostly use phones to play.\nB: How would you prove it?\nA: Just look at my son! He even makes excuses, saying he’s studying.\nB: Haha, I’ll defend him! The students are vying to raise their hands, so they have something to say.\nA: We don’t differ much. The benefits of sport go without saying: an hour’s less play a day?\nB: Fine, I’ll compromise! In the end it depends on how parents guide them."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "debate-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "争议 — спорный вопрос, разногласие; 反驳 — возражать, опровергать; 分歧 — расхождение (мнений); 妥协 — пойти на компромисс.",
+                "kk": "争议 — даулы мәселе; 反驳 — қарсы дәлел айту; 分歧 — пікір айырмашылығы; 妥协 — ымыраға келу.",
+                "en": "争议 — controversy; 反驳 — to refute; 分歧 — difference of opinion; 妥协 — to compromise."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "争议",
+                    "kk": "争议",
+                    "en": "争议"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "反驳",
+                    "kk": "反驳",
+                    "en": "反驳"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "分歧",
+                    "kk": "分歧",
+                    "en": "分歧"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "妥协",
+                    "kk": "妥协",
+                    "en": "妥协"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "возражать, опровергать",
+                    "kk": "қарсы дәлел айту",
+                    "en": "to refute"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "расхождение (мнений)",
+                    "kk": "пікір айырмашылығы",
+                    "en": "difference of opinion"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "пойти на компромисс",
+                    "kk": "ымыраға келу",
+                    "en": "to compromise"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "спорный вопрос, разногласие",
+                    "kk": "даулы мәселе",
+                    "en": "controversy"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "debate-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Как всем известно, …»:",
+                "kk": "«Жұртқа мәлім, …»:",
+                "en": "“As everyone knows, …”:"
+              },
+              "explanation": {
+                "ru": "众所周知 — в начале фразы.",
+                "kk": "众所周知 — сөйлем басында.",
+                "en": "众所周知 opens a sentence."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "归根到底",
+                    "kk": "归根到底",
+                    "en": "归根到底"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "众所周知",
+                    "kk": "众所周知",
+                    "en": "众所周知"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "争先恐后",
+                    "kk": "争先恐后",
+                    "en": "争先恐后"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "debate-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ученики наперебой отвечают».",
+                "kk": "«Оқушылар жарыса жауап берді» сөйлемін құрастырыңыз.",
+                "en": "Build “The students vied to answer the questions”."
+              },
+              "explanation": {
+                "ru": "Выражение + 地 + глагол.",
+                "kk": "Тіркес + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "问题",
+                    "kk": "问题",
+                    "en": "问题"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "回答",
+                    "kk": "回答",
+                    "en": "回答"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "争先恐后地",
+                    "kk": "争先恐后地",
+                    "en": "争先恐后地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学生们",
+                    "kk": "学生们",
+                    "en": "学生们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "debate-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У нас нет расхождений»: 我们没有___。",
+                "kk": "«Бізде пікір айырмашылығы жоқ»: 我们没有___。",
+                "en": "“We have no disagreement”: 我们没有___。"
+              },
+              "explanation": {
+                "ru": "分歧 — расхождение.",
+                "kk": "分歧 — айырмашылық.",
+                "en": "分歧: divergence."
+              },
+              "kind": "gap",
+              "accepted": [
+                "分歧",
+                "争议"
+              ]
+            },
+            {
+              "id": "debate-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «доказывать, аргументация».",
+                "kk": "Иероглифпен жазыңыз: «дәлелдеу».",
+                "en": "Write in Chinese characters: “to argue, proof”."
+              },
+              "explanation": {
+                "ru": "论证 (lùnzhèng) — доказывать, аргументация.",
+                "kk": "论证 (lùnzhèng) — дәлелдеу.",
+                "en": "论证 (lùnzhèng) — to argue, proof."
+              },
+              "kind": "input",
+              "accepted": [
+                "论证"
+              ]
+            },
+            {
+              "id": "debate-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 双方都妥协了一点儿，合同就签了。 Почему подписали договор?",
+                "kk": "A: 双方都妥协了一点儿，合同就签了。 Келісімшартқа неге қол қойылды?",
+                "en": "A: 双方都妥协了一点儿，合同就签了。 Why was the contract signed?"
+              },
+              "explanation": {
+                "ru": "妥协 — уступить.",
+                "kk": "妥协 — ымыраға келу.",
+                "en": "妥协: to compromise."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Одна сторона ушла",
+                    "kk": "Бір жақ кетіп қалды",
+                    "en": "One side left"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вмешался суд",
+                    "kk": "Сот араласты",
+                    "en": "A court stepped in"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Обе стороны уступили",
+                    "kk": "Екі жақ та жол берді",
+                    "en": "Both sides gave way"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-logic",
+      "draft": {
+        "title": {
+          "ru": "Логика",
+          "kk": "Логика",
+          "en": "Logic"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: строить рассуждение и вывод.",
+                "kk": "Мақсат: пайымдау мен қорытынды құру.",
+                "en": "Goal: build reasoning and a conclusion."
+              },
+              "hanzi": "总而言之，健康最重要。",
+              "pinyin": "Zǒng ér yán zhī, jiànkāng zuì zhòngyào.",
+              "translation": {
+                "ru": "Одним словом, здоровье важнее всего.",
+                "kk": "Қорыта айтқанда, денсаулық бәрінен маңызды.",
+                "en": "In short, health matters most."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "推理",
+                  "pinyin": "tuīlǐ",
+                  "translation": {
+                    "ru": "умозаключение, детектив",
+                    "kk": "ой қорыту, детектив",
+                    "en": "reasoning, deduction"
+                  }
+                },
+                {
+                  "hanzi": "推论",
+                  "pinyin": "tuīlùn",
+                  "translation": {
+                    "ru": "вывод",
+                    "kk": "қорытынды",
+                    "en": "inference"
+                  }
+                },
+                {
+                  "hanzi": "推测",
+                  "pinyin": "tuīcè",
+                  "translation": {
+                    "ru": "предположить",
+                    "kk": "болжау",
+                    "en": "to surmise"
+                  }
+                },
+                {
+                  "hanzi": "前提",
+                  "pinyin": "qiántí",
+                  "translation": {
+                    "ru": "условие, предпосылка",
+                    "kk": "алғышарт",
+                    "en": "premise, prerequisite"
+                  }
+                },
+                {
+                  "hanzi": "辩证",
+                  "pinyin": "biànzhèng",
+                  "translation": {
+                    "ru": "диалектический",
+                    "kk": "диалектикалық",
+                    "en": "dialectical"
+                  }
+                },
+                {
+                  "hanzi": "对立",
+                  "pinyin": "duìlì",
+                  "translation": {
+                    "ru": "противопоставлять, противоположный",
+                    "kk": "қарама-қарсы",
+                    "en": "opposed"
+                  }
+                },
+                {
+                  "hanzi": "根源",
+                  "pinyin": "gēnyuán",
+                  "translation": {
+                    "ru": "корень, первопричина",
+                    "kk": "түпкі себеп",
+                    "en": "root cause"
+                  }
+                },
+                {
+                  "hanzi": "实质",
+                  "pinyin": "shízhì",
+                  "translation": {
+                    "ru": "суть",
+                    "kk": "мән-мағына",
+                    "en": "essence"
+                  }
+                },
+                {
+                  "hanzi": "依据",
+                  "pinyin": "yījù",
+                  "translation": {
+                    "ru": "основание; на основании",
+                    "kk": "негіз; негізінде",
+                    "en": "basis; according to"
+                  }
+                },
+                {
+                  "hanzi": "鉴于",
+                  "pinyin": "jiànyú",
+                  "translation": {
+                    "ru": "учитывая, что",
+                    "kk": "ескере отырып",
+                    "en": "in view of"
+                  }
+                },
+                {
+                  "hanzi": "固然",
+                  "pinyin": "gùrán",
+                  "translation": {
+                    "ru": "конечно, хотя и…",
+                    "kk": "әрине, бірақ",
+                    "en": "admittedly"
+                  }
+                },
+                {
+                  "hanzi": "总而言之",
+                  "pinyin": "zǒng ér yán zhī",
+                  "translation": {
+                    "ru": "одним словом",
+                    "kk": "қорыта айтқанда",
+                    "en": "in short"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "…固然…，但是…; 在…的前提下",
+                "kk": "…固然…，但是…; 在…的前提下",
+                "en": "…固然…，但是…; 在…的前提下"
+              },
+              "text": {
+                "ru": "A 固然好，但是… — признать довод и возразить: 钱固然重要，但是健康更重要. 在安全的前提下 — при условии безопасности. 鉴于 + причина в начале (официально): 鉴于天气原因，比赛取消. 依据事实 — на основании фактов. 推测 — догадка, 推论 — вывод из доводов. 找到问题的根源 — найти корень проблемы. 推理小说 — детектив.",
+                "kk": "A 固然好，但是… — дәлелді мойындап, қарсы айту: 钱固然重要，但是健康更重要. 在安全的前提下 — қауіпсіздік шартымен. 鉴于 + себеп, басында (ресми): 鉴于天气原因，比赛取消. 依据事实 — факті негізінде. 推测 — болжам, 推论 — дәлелден шыққан қорытынды. 找到问题的根源 — мәселенің түбін табу. 推理小说 — детектив.",
+                "en": "A 固然好，但是… concedes a point and objects: 钱固然重要，但是健康更重要. 在安全的前提下 is provided it’s safe. 鉴于 + reason comes first (formal): 鉴于天气原因，比赛取消. 依据事实 is based on facts. 推测 is a guess, 推论 a conclusion from reasons. 找到问题的根源 is to find the root. 推理小说 is a detective novel."
+              },
+              "hanzi": "钱固然重要，但是健康更重要。",
+              "pinyin": "Qián gùrán zhòngyào, dànshì jiànkāng gèng zhòngyào.",
+              "translation": {
+                "ru": "Деньги, конечно, важны, но здоровье важнее.",
+                "kk": "Ақша әрине маңызды, бірақ денсаулық маңыздырақ.",
+                "en": "Money is important, admittedly, but health is more so."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你爱看推理小说吗？\nB：爱看！我喜欢依据线索推测谁是坏人。\nA：你觉得学习和游戏是对立的吗？\nB：要辩证地看。在完成作业的前提下，可以玩一会儿。\nA：你的推论是什么？\nB：问题的根源不是游戏，实质是不会安排时间。\nA：鉴于你最近成绩提高了，周末可以多玩一小时。\nB：太好了！游戏固然好玩，但是学习更重要。总而言之，两个都要！",
+              "pinyin": "A: Nǐ ài kàn tuīlǐ xiǎoshuō ma?\nB: Ài kàn! Wǒ xǐhuan yījù xiànsuǒ tuīcè shéi shì huàirén.\nA: Nǐ juéde xuéxí hé yóuxì shì duìlì de ma?\nB: Yào biànzhèng de kàn. Zài wánchéng zuòyè de qiántí xià, kěyǐ wán yíhuìr.\nA: Nǐ de tuīlùn shì shénme?\nB: Wèntí de gēnyuán bú shì yóuxì, shízhì shì bú huì ānpái shíjiān.\nA: Jiànyú nǐ zuìjìn chéngjì tígāo le, zhōumò kěyǐ duō wán yì xiǎoshí.\nB: Tài hǎo le! Yóuxì gùrán hǎowán, dànshì xuéxí gèng zhòngyào. Zǒng ér yán zhī, liǎng ge dōu yào!",
+              "translation": {
+                "ru": "A: Любишь детективы?\nB: Да! Нравится по уликам угадывать, кто злодей.\nA: Учёба и игры, по-твоему, противоположны?\nB: Смотря как. При условии, что уроки сделаны, можно немного поиграть.\nA: И какой вывод?\nB: Корень проблемы не в играх, а в том, что не умеют распределять время.\nA: Учитывая, что оценки у тебя выросли, в выходные играй на час дольше.\nB: Ура! Игры, конечно, весёлые, но учёба важнее. Словом, нужно и то и другое!",
+                "kk": "A: Детектив оқығанды ұнатасың ба?\nB: Ұнатамын! Белгілерге қарап, зұлым кім екенін болжаймын.\nA: Оқу мен ойын қарама-қарсы ма?\nB: Екі жағынан қарау керек. Сабақ біткен шартпен аздап ойнауға болады.\nA: Қорытындың қандай?\nB: Мәселенің түбі ойында емес, мәні — уақытты бөле алмауда.\nA: Бағаң жақсарғанын ескеріп, демалыста бір сағат артық ойна.\nB: Керемет! Ойын әрине қызық, бірақ оқу маңызды. Қорыта айтқанда, екеуі де керек!",
+                "en": "A: Do you like detective novels?\nB: Love them! I enjoy surmising from the clues who the villain is.\nA: Do you think study and games are opposed?\nB: You have to see both sides. Provided homework is done, you can play a bit.\nA: What do you infer?\nB: The root of the problem isn’t games; in essence it’s not managing time.\nA: In view of your better marks, you may play an extra hour at weekends.\nB: Great! Games are fun, admittedly, but study matters more. In short, I want both!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "logic-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "前提 — условие, предпосылка; 推测 — предположить; 根源 — корень, первопричина; 实质 — суть.",
+                "kk": "前提 — алғышарт; 推测 — болжау; 根源 — түпкі себеп; 实质 — мән-мағына.",
+                "en": "前提 — premise, prerequisite; 推测 — to surmise; 根源 — root cause; 实质 — essence."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "前提",
+                    "kk": "前提",
+                    "en": "前提"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "推测",
+                    "kk": "推测",
+                    "en": "推测"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "根源",
+                    "kk": "根源",
+                    "en": "根源"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "实质",
+                    "kk": "实质",
+                    "en": "实质"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "предположить",
+                    "kk": "болжау",
+                    "en": "to surmise"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "корень, первопричина",
+                    "kk": "түпкі себеп",
+                    "en": "root cause"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "суть",
+                    "kk": "мән-мағына",
+                    "en": "essence"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "условие, предпосылка",
+                    "kk": "алғышарт",
+                    "en": "premise, prerequisite"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "logic-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он, конечно, умён, но ленив: 他___聪明，但是很懒。",
+                "kk": "Ол әрине ақылды, бірақ жалқау: 他___聪明，但是很懒。",
+                "en": "He is clever, admittedly, but lazy: 他___聪明，但是很懒。"
+              },
+              "explanation": {
+                "ru": "固然…但是….",
+                "kk": "固然…但是….",
+                "en": "固然…但是…."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "固然",
+                    "kk": "固然",
+                    "en": "固然"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "鉴于",
+                    "kk": "鉴于",
+                    "en": "鉴于"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "前提",
+                    "kk": "前提",
+                    "en": "前提"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "logic-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Одним словом, все были довольны».",
+                "kk": "«Қорыта айтқанда, бәрі риза болды» сөйлемін құрастырыңыз.",
+                "en": "Build “In short, everyone is very satisfied”."
+              },
+              "explanation": {
+                "ru": "总而言之 — в начале вывода.",
+                "kk": "总而言之 — қорытынды басында.",
+                "en": "总而言之 opens the conclusion."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "满意",
+                    "kk": "满意",
+                    "en": "满意"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "都很",
+                    "kk": "都很",
+                    "en": "都很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "大家",
+                    "kk": "大家",
+                    "en": "大家"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "总而言之，",
+                    "kk": "总而言之，",
+                    "en": "总而言之，"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "logic-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Найти корень проблемы»: 找到问题的___。",
+                "kk": "«Мәселенің түбін табу»: 找到问题的___。",
+                "en": "“To find the root of the problem”: 找到问题的___。"
+              },
+              "explanation": {
+                "ru": "根源 — корень.",
+                "kk": "根源 — түп.",
+                "en": "根源: root."
+              },
+              "kind": "gap",
+              "accepted": [
+                "根源",
+                "实质"
+              ]
+            },
+            {
+              "id": "logic-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «основание; на основании».",
+                "kk": "Иероглифпен жазыңыз: «негіз; негізінде».",
+                "en": "Write in Chinese characters: “basis; according to”."
+              },
+              "explanation": {
+                "ru": "依据 (yījù) — основание; на основании.",
+                "kk": "依据 (yījù) — негіз; негізінде.",
+                "en": "依据 (yījù) — basis; according to."
+              },
+              "kind": "input",
+              "accepted": [
+                "依据"
+              ]
+            },
+            {
+              "id": "logic-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 鉴于天气原因，比赛改到周日。 Почему перенесли матч?",
+                "kk": "A: 鉴于天气原因，比赛改到周日。 Ойын неге ауыстырылды?",
+                "en": "A: 鉴于天气原因，比赛改到周日。 Why was the match moved?"
+              },
+              "explanation": {
+                "ru": "鉴于 — ввиду.",
+                "kk": "鉴于 — ескеріп.",
+                "en": "鉴于: in view of."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Игроки заболели",
+                    "kk": "Ойыншылар ауырды",
+                    "en": "Players fell ill"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Из-за погоды",
+                    "kk": "Ауа райына байланысты",
+                    "en": "Because of the weather"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет билетов",
+                    "kk": "Билет жоқ",
+                    "en": "No tickets"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module16-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 16",
+          "kk": "Қорытынды тест: HSK 6, 16-модуль",
+          "en": "Final quiz: HSK 6, module 16"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 76–80 раздела HSK 6: язык, речь, письмо, спор и логика. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 76–80 сабақтары бойынша 10 тапсырма бар: тіл, сөйлеу, жазу, пікірталас және логика. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 76–80 of the HSK 6 section: language, speech, writing, debate and logic. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "language-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "В материковом Китае пишут:",
+                "kk": "Құрлықтағы Қытайда жазады:",
+                "en": "Mainland China writes:"
+              },
+              "explanation": {
+                "ru": "简体字 — упрощённые.",
+                "kk": "简体字 — жеңілдетілген.",
+                "en": "简体字: simplified."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "贬义字",
+                    "kk": "贬义字",
+                    "en": "贬义字"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "简体字",
+                    "kk": "简体字",
+                    "en": "简体字"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "繁体字",
+                    "kk": "繁体字",
+                    "en": "繁体字"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "language-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Учителя сравнивают со свечой».",
+                "kk": "«Мұғалімді шыраққа теңейді» сөйлемін құрастырыңыз.",
+                "en": "Build “People often compare teachers to candles”."
+              },
+              "explanation": {
+                "ru": "用 A 比喻 B.",
+                "kk": "用 A 比喻 B.",
+                "en": "用 A 比喻 B."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "老师",
+                    "kk": "老师",
+                    "en": "老师"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "比喻",
+                    "kk": "比喻",
+                    "en": "比喻"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "常用蜡烛",
+                    "kk": "常用蜡烛",
+                    "en": "常用蜡烛"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "人们",
+                    "kk": "人们",
+                    "en": "人们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "speaking-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Она укачивает ребёнка»: 她在___孩子睡觉。",
+                "kk": "«Ол баланы ұйықтатып жатыр»: 她在___孩子睡觉。",
+                "en": "“She is lulling the child to sleep”: 她在___孩子睡觉。"
+              },
+              "explanation": {
+                "ru": "哄 — уговаривать, убаюкивать.",
+                "kk": "哄 — жұбату.",
+                "en": "哄: to soothe."
+              },
+              "kind": "gap",
+              "accepted": [
+                "哄"
+              ]
+            },
+            {
+              "id": "speaking-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 她一说起孩子就滔滔不绝。 Что она делает?",
+                "kk": "A: 她一说起孩子就滔滔不绝。 Ол не істейді?",
+                "en": "A: 她一说起孩子就滔滔不绝。 What does she do?"
+              },
+              "explanation": {
+                "ru": "滔滔不绝 — без умолку.",
+                "kk": "滔滔不绝 — тоқтаусыз.",
+                "en": "滔滔不绝: on and on."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Плачет",
+                    "kk": "Жылайды",
+                    "en": "Cries"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Говорит без остановки",
+                    "kk": "Тоқтаусыз сөйлейді",
+                    "en": "Talks non-stop"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Молчит",
+                    "kk": "Үндемейді",
+                    "en": "Keeps silent"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "writing-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "稿件 — рукопись; 草案 — проект (закона, плана); 纪要 — протокол, краткая запись; 记载 — записывать, запись (в истории).",
+                "kk": "稿件 — қолжазба; 草案 — жоба (заң, жоспар); 纪要 — хаттама; 记载 — жазып қалдыру, жазба.",
+                "en": "稿件 — manuscript; 草案 — draft (law, plan); 纪要 — minutes, summary; 记载 — to record; record."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "稿件",
+                    "kk": "稿件",
+                    "en": "稿件"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "草案",
+                    "kk": "草案",
+                    "en": "草案"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "纪要",
+                    "kk": "纪要",
+                    "en": "纪要"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "记载",
+                    "kk": "记载",
+                    "en": "记载"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "проект (закона, плана)",
+                    "kk": "жоба (заң, жоспар)",
+                    "en": "draft (law, plan)"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "протокол, краткая запись",
+                    "kk": "хаттама",
+                    "en": "minutes, summary"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "записывать, запись (в истории)",
+                    "kk": "жазып қалдыру, жазба",
+                    "en": "to record; record"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "рукопись",
+                    "kk": "қолжазба",
+                    "en": "manuscript"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "writing-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Противоположность 口头:",
+                "kk": "口头 сөзінің қарсысы:",
+                "en": "The opposite of 口头:"
+              },
+              "explanation": {
+                "ru": "口头 — устно, 书面 — письменно.",
+                "kk": "口头 — ауызша, 书面 — жазбаша.",
+                "en": "口头 oral, 书面 written."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "简要",
+                    "kk": "简要",
+                    "en": "简要"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "墨水儿",
+                    "kk": "墨水儿",
+                    "en": "墨水儿"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "书面",
+                    "kk": "书面",
+                    "en": "书面"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "debate-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Ученики наперебой отвечают».",
+                "kk": "«Оқушылар жарыса жауап берді» сөйлемін құрастырыңыз.",
+                "en": "Build “The students vied to answer the questions”."
+              },
+              "explanation": {
+                "ru": "Выражение + 地 + глагол.",
+                "kk": "Тіркес + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "问题",
+                    "kk": "问题",
+                    "en": "问题"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "回答",
+                    "kk": "回答",
+                    "en": "回答"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "争先恐后地",
+                    "kk": "争先恐后地",
+                    "en": "争先恐后地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "学生们",
+                    "kk": "学生们",
+                    "en": "学生们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "debate-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У нас нет расхождений»: 我们没有___。",
+                "kk": "«Бізде пікір айырмашылығы жоқ»: 我们没有___。",
+                "en": "“We have no disagreement”: 我们没有___。"
+              },
+              "explanation": {
+                "ru": "分歧 — расхождение.",
+                "kk": "分歧 — айырмашылық.",
+                "en": "分歧: divergence."
+              },
+              "kind": "gap",
+              "accepted": [
+                "分歧",
+                "争议"
+              ]
+            },
+            {
+              "id": "logic-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 鉴于天气原因，比赛改到周日。 Почему перенесли матч?",
+                "kk": "A: 鉴于天气原因，比赛改到周日。 Ойын неге ауыстырылды?",
+                "en": "A: 鉴于天气原因，比赛改到周日。 Why was the match moved?"
+              },
+              "explanation": {
+                "ru": "鉴于 — ввиду.",
+                "kk": "鉴于 — ескеріп.",
+                "en": "鉴于: in view of."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Игроки заболели",
+                    "kk": "Ойыншылар ауырды",
+                    "en": "Players fell ill"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Из-за погоды",
+                    "kk": "Ауа райына байланысты",
+                    "en": "Because of the weather"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Нет билетов",
+                    "kk": "Билет жоқ",
+                    "en": "No tickets"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "logic-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «основание; на основании».",
+                "kk": "Иероглифпен жазыңыз: «негіз; негізінде».",
+                "en": "Write in Chinese characters: “basis; according to”."
+              },
+              "explanation": {
+                "ru": "依据 (yījù) — основание; на основании.",
+                "kk": "依据 (yījù) — негіз; негізінде.",
+                "en": "依据 (yījù) — basis; according to."
+              },
+              "kind": "input",
+              "accepted": [
+                "依据"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

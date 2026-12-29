@@ -10,7 +10,7 @@ function load(file, modules = {}) {
   return scope.exports;
 }
 const { toKana } = load('src/app/kana.ts');
-const { strokeSchema, hasStrokes } = load('src/api/strokes.ts', { zod: require('zod'), 'strokeManifest.json': require('../src/api/strokeManifest.json'), 'strokeManifestJa.json': require('../src/api/strokeManifestJa.json') });
+const { strokeSchema, hasStrokes } = load('src/api/strokes.ts', { zod: require('zod'), 'strokeManifest.json': require('../src/api/strokeManifest.json'), 'strokeManifestJa.json': require('../src/api/strokeManifestJa.json'), 'strokeManifestKo.json': require('../src/api/strokeManifestKo.json') });
 
 for (const [romaji, kana] of [['gakkou', 'がっこう'], ['konnichiwa', 'こんにちわ'], ['onna', 'おんな'], ['hon', 'ほん'], ["kin'en", 'きんえん'], ['matcha', 'まっちゃ'], ['zasshi', 'ざっし'], ['Tōkyō', 'とうきょう'], ['jisho', 'じしょ'], ['tsuzuku', 'つずく']])
   assert.equal(toKana(romaji).kana, kana, romaji);
@@ -25,7 +25,7 @@ for (const c of ['', ...'kstnhmyrwgzdbpfj', 'sh', 'ch', 'ts', 'th', 'dh', 'ky', 
   for (const text of [c + v, c && c[0] + c + v]) for (const katakana of [false, true]) { const { kana, rest } = toKana(text, katakana); if (kana && !rest) pieces.add(kana); }
 const typeable = text => { const plain = text.normalize('NFKC').replace(/[\s\p{P}]/gu, m => m === 'ー' ? m : ''); return (function split(rest) { return !rest || [...pieces].some(p => rest.startsWith(p) && split(rest.slice(p.length))); })(plain); };
 
-const files = ['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam'].map(name => JSON.parse(fs.readFileSync(`docs/ja-content/${name}.json`, 'utf8')));
+const files = ['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam', 'n4-module1', 'n4-module2', 'n4-module3', 'n4-words', 'n4-exam', 'n3-module1', 'n3-module2', 'n3-module3', 'n3-words', 'n3-exam', 'n2-module1', 'n2-module2', 'n2-module3', 'n2-words', 'n2-exam', 'n1-module1', 'n1-module2', 'n1-module3', 'n1-words', 'n1-exam'].map(name => JSON.parse(fs.readFileSync(`docs/ja-content/${name}.json`, 'utf8')));
 let answers = 0, words = 0; const characters = new Set();
 const audio = new Set(), slugs = new Set(); let listening = 0;
 for (const { lessons } of files) for (const { slug, draft } of lessons) {

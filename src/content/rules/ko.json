@@ -1,0 +1,2618 @@
+{
+  "groups": [
+    {
+      "id": "letters",
+      "title": {
+        "ru": "Как устроено письмо",
+        "kk": "Жазу қалай құрылған",
+        "en": "How the script works"
+      }
+    },
+    {
+      "id": "sounds",
+      "title": {
+        "ru": "Как меняются звуки",
+        "kk": "Дыбыстар қалай өзгереді",
+        "en": "How sounds change"
+      }
+    },
+    {
+      "id": "particles",
+      "title": {
+        "ru": "Частицы",
+        "kk": "Шылаулар",
+        "en": "Particles"
+      }
+    },
+    {
+      "id": "verbs",
+      "title": {
+        "ru": "Глаголы и прилагательные",
+        "kk": "Етістіктер мен сын есімдер",
+        "en": "Verbs and adjectives"
+      }
+    },
+    {
+      "id": "wishes",
+      "title": {
+        "ru": "Просьбы, желания, планы",
+        "kk": "Өтініш, тілек, жоспар",
+        "en": "Requests, wishes, plans"
+      }
+    },
+    {
+      "id": "links",
+      "title": {
+        "ru": "Связь фраз",
+        "kk": "Сөйлемдерді байланыстыру",
+        "en": "Linking phrases"
+      }
+    },
+    {
+      "id": "numbers",
+      "title": {
+        "ru": "Числа и время",
+        "kk": "Сандар мен уақыт",
+        "en": "Numbers and time"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "blocks",
+      "group": "letters",
+      "form": "ㅎ + ㅏ + ㄴ → 한",
+      "title": {
+        "ru": "Слог — это квадрат",
+        "kk": "Буын — шаршы",
+        "en": "A syllable is a square"
+      },
+      "text": {
+        "ru": "Буквы собираются в квадратные слоги и читаются слева направо и сверху вниз. Вертикальная гласная (ㅏ, ㅓ, ㅣ) стоит справа от согласной, горизонтальная (ㅗ, ㅜ, ㅡ) — под ней. Последняя согласная пишется внизу.",
+        "kk": "Әріптер шаршы буындарға жиналып, солдан оңға және жоғарыдан төмен оқылады. Тік дауысты (ㅏ, ㅓ, ㅣ) дауыссыздың оң жағында, көлденеңі (ㅗ, ㅜ, ㅡ) астында тұрады. Соңғы дауыссыз төменге жазылады.",
+        "en": "Letters are packed into square syllables, read left to right and top to bottom. A vertical vowel (ㅏ, ㅓ, ㅣ) stands to the right of the consonant, a horizontal one (ㅗ, ㅜ, ㅡ) below it. A final consonant goes to the bottom."
+      },
+      "examples": [
+        {
+          "hanzi": "나",
+          "pinyin": "na",
+          "translation": {
+            "ru": "я",
+            "kk": "мен",
+            "en": "I"
+          }
+        },
+        {
+          "hanzi": "소",
+          "pinyin": "so",
+          "translation": {
+            "ru": "корова",
+            "kk": "сиыр",
+            "en": "cow"
+          }
+        },
+        {
+          "hanzi": "한국",
+          "pinyin": "hanguk",
+          "translation": {
+            "ru": "Корея",
+            "kk": "Корея",
+            "en": "Korea"
+          }
+        }
+      ],
+      "lesson": "ko-hangul-vowels"
+    },
+    {
+      "id": "silent-ieung",
+      "group": "letters",
+      "form": "ㅇ",
+      "title": {
+        "ru": "ㅇ: тишина или [ң]",
+        "kk": "ㅇ: үнсіз немесе [ң]",
+        "en": "ㅇ: silent or “ng”"
+      },
+      "text": {
+        "ru": "Слог не может начинаться с гласной буквы, поэтому перед ней ставят ㅇ. В начале слога ㅇ не звучит. В конце слога это звук [ң], как в казахском «таң» или английском song.",
+        "kk": "Буын дауысты әріптен басталмайды, сондықтан оның алдына ㅇ қойылады. Буын басында ㅇ оқылмайды. Буын соңында ол [ң] дыбысы: «таң» сөзіндегідей.",
+        "en": "A syllable cannot begin with a vowel letter, so ㅇ is written before it. At the start of a syllable ㅇ is silent. At the end it is “ng”, as in song."
+      },
+      "examples": [
+        {
+          "hanzi": "아이",
+          "pinyin": "ai",
+          "translation": {
+            "ru": "ребёнок",
+            "kk": "бала",
+            "en": "child"
+          }
+        },
+        {
+          "hanzi": "강",
+          "pinyin": "gang",
+          "translation": {
+            "ru": "река",
+            "kk": "өзен",
+            "en": "river"
+          }
+        },
+        {
+          "hanzi": "영어",
+          "pinyin": "yeongeo",
+          "translation": {
+            "ru": "английский язык",
+            "kk": "ағылшын тілі",
+            "en": "English"
+          }
+        }
+      ],
+      "lesson": "ko-hangul-vowels"
+    },
+    {
+      "id": "three-kinds",
+      "group": "letters",
+      "form": "ㄱ / ㅋ / ㄲ",
+      "title": {
+        "ru": "Три вида согласных",
+        "kk": "Дауыссыздың үш түрі",
+        "en": "Three kinds of consonants"
+      },
+      "text": {
+        "ru": "Корейцы различают простой, придыхательный и напряжённый звук. ㅋ, ㅌ, ㅍ, ㅊ произносят с сильным выдохом: лист бумаги у губ колышется. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ — без выдоха, горло напряжено. Простые ㄱ, ㄷ, ㅂ, ㅈ между гласными звучат звонко: г, д, б, дж.",
+        "kk": "Корейлер қарапайым, екпінді және күшейтілген дыбыстарды ажыратады. ㅋ, ㅌ, ㅍ, ㅊ қатты дем шығарып айтылады: ерін алдындағы қағаз қозғалады. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ демсіз, тамақ қысылып айтылады. Қарапайым ㄱ, ㄷ, ㅂ, ㅈ дауыстылар арасында ұяң естіледі: г, д, б, дж.",
+        "en": "Korean distinguishes plain, aspirated and tense sounds. ㅋ, ㅌ, ㅍ, ㅊ come with a strong puff of air: paper held at your lips moves. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ have no puff and a tight throat. Plain ㄱ, ㄷ, ㅂ, ㅈ are voiced between vowels: g, d, b, j."
+      },
+      "examples": [
+        {
+          "hanzi": "달",
+          "pinyin": "dal",
+          "translation": {
+            "ru": "луна",
+            "kk": "ай",
+            "en": "moon"
+          }
+        },
+        {
+          "hanzi": "탈",
+          "pinyin": "tal",
+          "translation": {
+            "ru": "маска",
+            "kk": "маска",
+            "en": "mask"
+          }
+        },
+        {
+          "hanzi": "딸",
+          "pinyin": "ttal",
+          "translation": {
+            "ru": "дочь",
+            "kk": "қыз",
+            "en": "daughter"
+          }
+        }
+      ],
+      "lesson": "ko-hangul-strong"
+    },
+    {
+      "id": "final-seven",
+      "group": "letters",
+      "form": "옷 [옫], 꽃 [꼳], 부엌 [부억]",
+      "title": {
+        "ru": "В конце слога только семь звуков",
+        "kk": "Буын соңында тек жеті дыбыс",
+        "en": "Only seven sounds at the end"
+      },
+      "text": {
+        "ru": "Внизу слога можно написать почти любую согласную, но звучат лишь семь: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ и ㄲ читаются как [ㄱ]; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ — как [ㄷ]; ㅍ — как [ㅂ]. Звук не «выпускают»: рот закрылся, и всё.",
+        "kk": "Буын астына кез келген дерлік дауыссыз жазылады, бірақ жетеуі ғана естіледі: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ мен ㄲ [ㄱ] болып; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ [ㄷ] болып; ㅍ [ㅂ] болып оқылады. Дыбыс «шығарылмайды»: ауыз жабылады да қалады.",
+        "en": "Almost any consonant can be written at the bottom, but only seven are heard: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ and ㄲ sound like [ㄱ]; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ like [ㄷ]; ㅍ like [ㅂ]. The sound is not released: the mouth closes and stops."
+      },
+      "examples": [
+        {
+          "hanzi": "옷",
+          "pinyin": "ot",
+          "translation": {
+            "ru": "одежда [옫]",
+            "kk": "киім [옫]",
+            "en": "clothes [옫]"
+          }
+        },
+        {
+          "hanzi": "꽃",
+          "pinyin": "kkot",
+          "translation": {
+            "ru": "цветок [꼳]",
+            "kk": "гүл [꼳]",
+            "en": "flower [꼳]"
+          }
+        },
+        {
+          "hanzi": "앞",
+          "pinyin": "ap",
+          "translation": {
+            "ru": "перёд [압]",
+            "kk": "алды [압]",
+            "en": "front [압]"
+          }
+        }
+      ],
+      "lesson": "ko-hangul-final"
+    },
+    {
+      "id": "double-final",
+      "group": "letters",
+      "form": "닭 [닥], 값 [갑], 여덟 [여덜]",
+      "title": {
+        "ru": "Две согласные внизу",
+        "kk": "Астында екі дауыссыз",
+        "en": "Two consonants at the bottom"
+      },
+      "text": {
+        "ru": "Если внизу две буквы, а дальше нет гласной, звучит только одна. Обычно первая: 값 [갑], 여덟 [여덜], 앉다 [안따]. В ㄺ и ㄻ — вторая: 닭 [닥], 삶 [삼].",
+        "kk": "Астында екі әріп тұрып, артынан дауысты келмесе, біреуі ғана естіледі. Әдетте біріншісі: 값 [갑], 여덟 [여덜], 앉다 [안따]. ㄺ мен ㄻ-да екіншісі: 닭 [닥], 삶 [삼].",
+        "en": "With two letters at the bottom and no vowel after them, only one is heard. Usually the first: 값 [갑], 여덟 [여덜], 앉다 [안따]. In ㄺ and ㄻ it is the second: 닭 [닥], 삶 [삼]."
+      },
+      "examples": [
+        {
+          "hanzi": "닭",
+          "pinyin": "dak",
+          "translation": {
+            "ru": "курица [닥]",
+            "kk": "тауық [닥]",
+            "en": "chicken [닥]"
+          }
+        },
+        {
+          "hanzi": "값",
+          "pinyin": "gap",
+          "translation": {
+            "ru": "цена [갑]",
+            "kk": "баға [갑]",
+            "en": "price [갑]"
+          }
+        },
+        {
+          "hanzi": "여덟",
+          "pinyin": "yeodeol",
+          "translation": {
+            "ru": "восемь [여덜]",
+            "kk": "сегіз [여덜]",
+            "en": "eight [여덜]"
+          }
+        }
+      ],
+      "lesson": "ko-hangul-double-final"
+    },
+    {
+      "id": "linking",
+      "group": "sounds",
+      "form": "음악 → [으막]",
+      "title": {
+        "ru": "Согласная переходит к гласной",
+        "kk": "Дауыссыз дауыстыға көшеді",
+        "en": "The final moves to the vowel"
+      },
+      "text": {
+        "ru": "Если слог кончается на согласную, а следующий начинается с ㅇ, согласная переходит в начало следующего слога и звучит там полностью: 옷이 [오시]. Из двух согласных переходит вторая: 읽어요 [일거요]. Пишется всё по-прежнему.",
+        "kk": "Буын дауыссызбен аяқталып, келесісі ㅇ-дан басталса, дауыссыз келесі буынның басына көшіп, сонда толық естіледі: 옷이 [오시]. Екі дауыссыздың екіншісі көшеді: 읽어요 [일거요]. Жазылуы өзгермейді.",
+        "en": "When a syllable ends in a consonant and the next begins with ㅇ, the consonant moves to the start of the next syllable and is heard in full: 옷이 [오시]. Of two consonants the second one moves: 읽어요 [일거요]. The spelling stays the same."
+      },
+      "examples": [
+        {
+          "hanzi": "음악",
+          "pinyin": "eumak",
+          "translation": {
+            "ru": "музыка [으막]",
+            "kk": "музыка [으막]",
+            "en": "music [으막]"
+          }
+        },
+        {
+          "hanzi": "한국어",
+          "pinyin": "hangugeo",
+          "translation": {
+            "ru": "корейский язык [한구거]",
+            "kk": "корей тілі [한구거]",
+            "en": "Korean [한구거]"
+          }
+        },
+        {
+          "hanzi": "책을 읽어요.",
+          "pinyin": "chaegeul ilgeoyo.",
+          "translation": {
+            "ru": "Читаю книгу. [채글 일거요]",
+            "kk": "Кітап оқимын. [채글 일거요]",
+            "en": "I read a book. [채글 일거요]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-linking"
+    },
+    {
+      "id": "linking-ng",
+      "group": "sounds",
+      "form": "영어 [영어], 좋아요 [조아요]",
+      "title": {
+        "ru": "ㅇ остаётся, ㅎ исчезает",
+        "kk": "ㅇ қалады, ㅎ түсіп қалады",
+        "en": "ㅇ stays, ㅎ disappears"
+      },
+      "text": {
+        "ru": "Нижняя ㅇ никуда не переходит: 영어 [영어], 강아지 [강아지]. Нижняя ㅎ перед гласной не звучит вовсе: 좋아요 [조아요], 많이 [마니], 싫어요 [시러요].",
+        "kk": "Астыңғы ㅇ ешқайда көшпейді: 영어 [영어], 강아지 [강아지]. Астыңғы ㅎ дауысты алдында мүлде естілмейді: 좋아요 [조아요], 많이 [마니], 싫어요 [시러요].",
+        "en": "A final ㅇ does not move: 영어 [영어], 강아지 [강아지]. A final ㅎ is not heard at all before a vowel: 좋아요 [조아요], 많이 [마니], 싫어요 [시러요]."
+      },
+      "examples": [
+        {
+          "hanzi": "영어",
+          "pinyin": "yeongeo",
+          "translation": {
+            "ru": "английский язык [영어]",
+            "kk": "ағылшын тілі [영어]",
+            "en": "English [영어]"
+          }
+        },
+        {
+          "hanzi": "날씨가 좋아요.",
+          "pinyin": "nalssiga joayo.",
+          "translation": {
+            "ru": "Погода хорошая. [날씨가 조아요]",
+            "kk": "Ауа райы жақсы. [날씨가 조아요]",
+            "en": "The weather is nice. [날씨가 조아요]"
+          }
+        },
+        {
+          "hanzi": "많이 먹어요.",
+          "pinyin": "mani meogeoyo.",
+          "translation": {
+            "ru": "Много ем. [마니 머거요]",
+            "kk": "Көп жеймін. [마니 머거요]",
+            "en": "I eat a lot. [마니 머거요]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-linking"
+    },
+    {
+      "id": "tensing",
+      "group": "sounds",
+      "form": "학교 → [학꾜]",
+      "title": {
+        "ru": "После ㄱ, ㄷ, ㅂ звук напрягается",
+        "kk": "ㄱ, ㄷ, ㅂ-дан кейін дыбыс күшейеді",
+        "en": "Tense after ㄱ, ㄷ, ㅂ"
+      },
+      "text": {
+        "ru": "Если слог кончается звуком [ㄱ], [ㄷ] или [ㅂ], то следующие ㄱ, ㄷ, ㅂ, ㅅ, ㅈ становятся напряжёнными: ㄲ, ㄸ, ㅃ, ㅆ, ㅉ. Это происходит само собой, если не «выпускать» первый звук.",
+        "kk": "Буын [ㄱ], [ㄷ] не [ㅂ] дыбысымен аяқталса, келесі ㄱ, ㄷ, ㅂ, ㅅ, ㅈ күшейіп, ㄲ, ㄸ, ㅃ, ㅆ, ㅉ болады. Бірінші дыбысты «шығармасаңыз», бұл өздігінен болады.",
+        "en": "If a syllable ends in the sound [ㄱ], [ㄷ] or [ㅂ], a following ㄱ, ㄷ, ㅂ, ㅅ, ㅈ becomes tense: ㄲ, ㄸ, ㅃ, ㅆ, ㅉ. It happens by itself if you do not release the first sound."
+      },
+      "examples": [
+        {
+          "hanzi": "학교",
+          "pinyin": "hakgyo",
+          "translation": {
+            "ru": "школа [학꾜]",
+            "kk": "мектеп [학꾜]",
+            "en": "school [학꾜]"
+          }
+        },
+        {
+          "hanzi": "식당",
+          "pinyin": "sikdang",
+          "translation": {
+            "ru": "столовая [식땅]",
+            "kk": "асхана [식땅]",
+            "en": "restaurant [식땅]"
+          }
+        },
+        {
+          "hanzi": "숙제",
+          "pinyin": "sukje",
+          "translation": {
+            "ru": "домашнее задание [숙쩨]",
+            "kk": "үй тапсырмасы [숙쩨]",
+            "en": "homework [숙쩨]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-tensing"
+    },
+    {
+      "id": "tensing-future",
+      "group": "sounds",
+      "form": "갈 거예요 → [갈 꺼예요]",
+      "title": {
+        "ru": "Напряжение после -(으)ㄹ",
+        "kk": "-(으)ㄹ-дан кейінгі күшею",
+        "en": "Tense after -(으)ㄹ"
+      },
+      "text": {
+        "ru": "После окончания -(으)ㄹ следующие ㄱ, ㄷ, ㅂ, ㅅ, ㅈ тоже звучат напряжённо: 할 거예요 [할 꺼예요], 갈게요 [갈께요]. Так же в некоторых сложных словах: 한자 [한짜], 김밥 говорят и [김밥], и [김빱].",
+        "kk": "-(으)ㄹ жалғауынан кейін келесі ㄱ, ㄷ, ㅂ, ㅅ, ㅈ да күшейеді: 할 거예요 [할 꺼예요], 갈게요 [갈께요]. Кейбір күрделі сөздерде де солай: 한자 [한짜], ал 김밥 [김밥] те, [김빱] та болып айтылады.",
+        "en": "After the ending -(으)ㄹ a following ㄱ, ㄷ, ㅂ, ㅅ, ㅈ is tense too: 할 거예요 [할 꺼예요], 갈게요 [갈께요]. The same happens in some compounds: 한자 [한짜]; 김밥 is said both [김밥] and [김빱]."
+      },
+      "examples": [
+        {
+          "hanzi": "내일 갈 거예요.",
+          "pinyin": "naeil gal geoyeyo.",
+          "translation": {
+            "ru": "Завтра пойду. [내일 갈 꺼예요]",
+            "kk": "Ертең барамын. [내일 갈 꺼예요]",
+            "en": "I will go tomorrow. [내일 갈 꺼예요]"
+          }
+        },
+        {
+          "hanzi": "제가 할게요.",
+          "pinyin": "jega halgeyo.",
+          "translation": {
+            "ru": "Я сделаю. [제가 할께요]",
+            "kk": "Мен істеймін. [제가 할께요]",
+            "en": "I will do it. [제가 할께요]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-tensing"
+    },
+    {
+      "id": "nasal",
+      "group": "sounds",
+      "form": "국물 → [궁물], 합니다 → [함니다]",
+      "title": {
+        "ru": "Перед ㄴ и ㅁ звук уходит в нос",
+        "kk": "ㄴ мен ㅁ алдында дыбыс мұрынға өтеді",
+        "en": "Nasal before ㄴ and ㅁ"
+      },
+      "text": {
+        "ru": "Перед ㄴ и ㅁ звук [ㄱ] превращается в [ㅇ], [ㄷ] — в [ㄴ], [ㅂ] — в [ㅁ]. Самый частый пример — вежливое окончание: 합니다 [함니다], 입니다 [임니다].",
+        "kk": "ㄴ мен ㅁ алдында [ㄱ] дыбысы [ㅇ]-ға, [ㄷ] — [ㄴ]-ға, [ㅂ] — [ㅁ]-ға айналады. Ең жиі мысалы — сыпайы жалғау: 합니다 [함니다], 입니다 [임니다].",
+        "en": "Before ㄴ and ㅁ the sound [ㄱ] turns into [ㅇ], [ㄷ] into [ㄴ], and [ㅂ] into [ㅁ]. The most common case is the polite ending: 합니다 [함니다], 입니다 [임니다]."
+      },
+      "examples": [
+        {
+          "hanzi": "국물",
+          "pinyin": "gungmul",
+          "translation": {
+            "ru": "бульон [궁물]",
+            "kk": "сорпа суы [궁물]",
+            "en": "broth [궁물]"
+          }
+        },
+        {
+          "hanzi": "끝나요.",
+          "pinyin": "kkeunnayo.",
+          "translation": {
+            "ru": "Заканчивается. [끈나요]",
+            "kk": "Аяқталады. [끈나요]",
+            "en": "It ends. [끈나요]"
+          }
+        },
+        {
+          "hanzi": "감사합니다.",
+          "pinyin": "gamsahamnida.",
+          "translation": {
+            "ru": "Спасибо. [감사함니다]",
+            "kk": "Рахмет. [감사함니다]",
+            "en": "Thank you. [감사함니다]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-nasal"
+    },
+    {
+      "id": "r-to-n",
+      "group": "sounds",
+      "form": "종로 → [종노], 독립 → [동닙]",
+      "title": {
+        "ru": "ㄹ после согласной звучит как ㄴ",
+        "kk": "Дауыссыздан кейінгі ㄹ — ㄴ",
+        "en": "ㄹ sounds like ㄴ after a consonant"
+      },
+      "text": {
+        "ru": "После ㅁ, ㅇ, ㄱ, ㅂ буква ㄹ произносится как [ㄴ]. При этом ㄱ и ㅂ сами становятся носовыми, как в предыдущем правиле: 독립 → 독닙 → [동닙].",
+        "kk": "ㅁ, ㅇ, ㄱ, ㅂ-дан кейін ㄹ әрпі [ㄴ] болып айтылады. Бұл кезде ㄱ мен ㅂ алдыңғы ережедегідей мұрын дыбысына айналады: 독립 → 독닙 → [동닙].",
+        "en": "After ㅁ, ㅇ, ㄱ, ㅂ the letter ㄹ is pronounced [ㄴ]. ㄱ and ㅂ then become nasal, as in the previous rule: 독립 → 독닙 → [동닙]."
+      },
+      "examples": [
+        {
+          "hanzi": "종로",
+          "pinyin": "jongno",
+          "translation": {
+            "ru": "Чонно, улица в Сеуле [종노]",
+            "kk": "Чонно, Сеулдегі көше [종노]",
+            "en": "Jongno, a street in Seoul [종노]"
+          }
+        },
+        {
+          "hanzi": "음료수",
+          "pinyin": "eumnyosu",
+          "translation": {
+            "ru": "напиток [음뇨수]",
+            "kk": "сусын [음뇨수]",
+            "en": "drink [음뇨수]"
+          }
+        },
+        {
+          "hanzi": "독립",
+          "pinyin": "dongnip",
+          "translation": {
+            "ru": "независимость [동닙]",
+            "kk": "тәуелсіздік [동닙]",
+            "en": "independence [동닙]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-nasal"
+    },
+    {
+      "id": "liquid",
+      "group": "sounds",
+      "form": "신라 → [실라], 설날 → [설랄]",
+      "title": {
+        "ru": "ㄴ рядом с ㄹ звучит как ㄹ",
+        "kk": "ㄹ қасындағы ㄴ — ㄹ",
+        "en": "ㄴ next to ㄹ becomes ㄹ"
+      },
+      "text": {
+        "ru": "Когда ㄴ и ㄹ стоят рядом в любом порядке, получается двойной [ㄹㄹ], как «лл» в слове «алла».",
+        "kk": "ㄴ мен ㄹ кез келген ретпен қатар тұрса, қос [ㄹㄹ] шығады: «молла» сөзіндегі «лл» сияқты.",
+        "en": "When ㄴ and ㄹ meet in either order, the result is a double [ㄹㄹ], like the “ll” in “all love”."
+      },
+      "examples": [
+        {
+          "hanzi": "신라",
+          "pinyin": "silla",
+          "translation": {
+            "ru": "Силла, древнее государство [실라]",
+            "kk": "Силла, ежелгі мемлекет [실라]",
+            "en": "Silla, an old kingdom [실라]"
+          }
+        },
+        {
+          "hanzi": "설날",
+          "pinyin": "seollal",
+          "translation": {
+            "ru": "Новый год [설랄]",
+            "kk": "Жаңа жыл [설랄]",
+            "en": "New Year [설랄]"
+          }
+        },
+        {
+          "hanzi": "연락",
+          "pinyin": "yeollak",
+          "translation": {
+            "ru": "связь, контакт [열락]",
+            "kk": "байланыс [열락]",
+            "en": "contact [열락]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-liquid"
+    },
+    {
+      "id": "aspiration",
+      "group": "sounds",
+      "form": "축하 → [추카], 좋다 → [조타]",
+      "title": {
+        "ru": "ㅎ сливается с соседом",
+        "kk": "ㅎ көршісімен қосылады",
+        "en": "ㅎ merges with its neighbour"
+      },
+      "text": {
+        "ru": "Если ㅎ встречается с ㄱ, ㄷ, ㅂ, ㅈ, они сливаются в придыхательный звук ㅋ, ㅌ, ㅍ, ㅊ. Порядок не важен: 입학 [이팍], 좋고 [조코], 많다 [만타].",
+        "kk": "ㅎ әрпі ㄱ, ㄷ, ㅂ, ㅈ-мен кездессе, екеуі бірігіп, екпінді ㅋ, ㅌ, ㅍ, ㅊ болады. Реті маңызды емес: 입학 [이팍], 좋고 [조코], 많다 [만타].",
+        "en": "When ㅎ meets ㄱ, ㄷ, ㅂ, ㅈ, they merge into the aspirated ㅋ, ㅌ, ㅍ, ㅊ. The order does not matter: 입학 [이팍], 좋고 [조코], 많다 [만타]."
+      },
+      "examples": [
+        {
+          "hanzi": "축하해요!",
+          "pinyin": "chukahaeyo!",
+          "translation": {
+            "ru": "Поздравляю! [추카해요]",
+            "kk": "Құттықтаймын! [추카해요]",
+            "en": "Congratulations! [추카해요]"
+          }
+        },
+        {
+          "hanzi": "좋다",
+          "pinyin": "jota",
+          "translation": {
+            "ru": "хороший [조타]",
+            "kk": "жақсы [조타]",
+            "en": "to be good [조타]"
+          }
+        },
+        {
+          "hanzi": "못해요.",
+          "pinyin": "motaeyo.",
+          "translation": {
+            "ru": "Не умею. [모태요]",
+            "kk": "Істей алмаймын. [모태요]",
+            "en": "I cannot do it. [모태요]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-aspiration"
+    },
+    {
+      "id": "palatal",
+      "group": "sounds",
+      "form": "같이 → [가치], 굳이 → [구지]",
+      "title": {
+        "ru": "ㄷ, ㅌ перед 이 смягчаются",
+        "kk": "이 алдында ㄷ, ㅌ жіңішкереді",
+        "en": "ㄷ, ㅌ soften before 이"
+      },
+      "text": {
+        "ru": "Нижняя ㄷ перед 이 звучит как [ㅈ], а ㅌ — как [ㅊ]. То же, если к ㄷ присоединяется 히: 닫히다 [다치다]. Слово 같이 «вместе» вы будете говорить каждый день.",
+        "kk": "이 алдында астыңғы ㄷ [ㅈ], ал ㅌ [ㅊ] болып айтылады. ㄷ-ға 히 жалғанса да солай: 닫히다 [다치다]. 같이 «бірге» сөзін күн сайын айтасыз.",
+        "en": "Before 이 a final ㄷ sounds like [ㅈ] and ㅌ like [ㅊ]. The same happens when 히 follows ㄷ: 닫히다 [다치다]. You will say 같이 “together” every day."
+      },
+      "examples": [
+        {
+          "hanzi": "같이 가요.",
+          "pinyin": "gachi gayo.",
+          "translation": {
+            "ru": "Пойдём вместе. [가치 가요]",
+            "kk": "Бірге барайық. [가치 가요]",
+            "en": "Let us go together. [가치 가요]"
+          }
+        },
+        {
+          "hanzi": "굳이",
+          "pinyin": "guji",
+          "translation": {
+            "ru": "намеренно, специально [구지]",
+            "kk": "әдейі, арнайы [구지]",
+            "en": "deliberately [구지]"
+          }
+        },
+        {
+          "hanzi": "해돋이",
+          "pinyin": "haedoji",
+          "translation": {
+            "ru": "восход [해도지]",
+            "kk": "күннің шығуы [해도지]",
+            "en": "sunrise [해도지]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-palatal"
+    },
+    {
+      "id": "n-insert",
+      "group": "sounds",
+      "form": "꽃잎 → [꼰닙], 십육 → [심뉵]",
+      "title": {
+        "ru": "Вставка ㄴ",
+        "kk": "ㄴ қосылуы",
+        "en": "An extra ㄴ"
+      },
+      "text": {
+        "ru": "В сложных словах перед 이, 야, 여, 요, 유 иногда появляется лишний [ㄴ], и дальше работают уже знакомые правила: 꽃잎 → 꼳닙 → [꼰닙]. После ㄹ этот звук становится [ㄹ]: 서울역 [서울력]. Такие слова запоминают.",
+        "kk": "Күрделі сөздерде 이, 야, 여, 요, 유 алдында кейде артық [ㄴ] пайда болады, одан әрі таныс ережелер жұмыс істейді: 꽃잎 → 꼳닙 → [꼰닙]. ㄹ-дан кейін бұл дыбыс [ㄹ] болады: 서울역 [서울력]. Мұндай сөздерді жаттайды.",
+        "en": "In compounds an extra [ㄴ] sometimes appears before 이, 야, 여, 요, 유, and then the familiar rules apply: 꽃잎 → 꼳닙 → [꼰닙]. After ㄹ the sound becomes [ㄹ]: 서울역 [서울력]. Learn such words by heart."
+      },
+      "examples": [
+        {
+          "hanzi": "꽃잎",
+          "pinyin": "kkonnip",
+          "translation": {
+            "ru": "лепесток [꼰닙]",
+            "kk": "гүл жапырақшасы [꼰닙]",
+            "en": "petal [꼰닙]"
+          }
+        },
+        {
+          "hanzi": "십육",
+          "pinyin": "simnyuk",
+          "translation": {
+            "ru": "шестнадцать [심뉵]",
+            "kk": "он алты [심뉵]",
+            "en": "sixteen [심뉵]"
+          }
+        },
+        {
+          "hanzi": "서울역",
+          "pinyin": "seoullyeok",
+          "translation": {
+            "ru": "станция «Сеул» [서울력]",
+            "kk": "«Сеул» станциясы [서울력]",
+            "en": "Seoul Station [서울력]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-insert"
+    },
+    {
+      "id": "ui-sounds",
+      "group": "sounds",
+      "form": "의사 [의사], 희망 [히망], 나의 [나에]",
+      "title": {
+        "ru": "Три чтения ㅢ",
+        "kk": "ㅢ-ның үш оқылуы",
+        "en": "Three readings of ㅢ"
+      },
+      "text": {
+        "ru": "В начале слова 의 читается полностью: [ый]. После согласной — просто [и]: 희망 [히망]. Не в начале слова тоже допускают [и]: 주의 [주이]. Частицу 의 «чей» обычно говорят [에]: 나의 친구 [나에 친구].",
+        "kk": "Сөз басында 의 толық оқылады: [ый]. Дауыссыздан кейін — жай [и]: 희망 [히망]. Сөз басында болмаса да [и] деуге болады: 주의 [주이]. Ілік мәнді 의 шылауы әдетте [에] болып айтылады: 나의 친구 [나에 친구].",
+        "en": "At the start of a word 의 is read in full. After a consonant it is simply [i]: 희망 [히망]. Elsewhere in a word [i] is allowed too: 주의 [주이]. The possessive particle 의 is usually said [에]: 나의 친구 [나에 친구]."
+      },
+      "examples": [
+        {
+          "hanzi": "의사",
+          "pinyin": "uisa",
+          "translation": {
+            "ru": "врач [의사]",
+            "kk": "дәрігер [의사]",
+            "en": "doctor [의사]"
+          }
+        },
+        {
+          "hanzi": "희망",
+          "pinyin": "himang",
+          "translation": {
+            "ru": "надежда [히망]",
+            "kk": "үміт [히망]",
+            "en": "hope [히망]"
+          }
+        },
+        {
+          "hanzi": "나의 친구",
+          "pinyin": "naui chingu",
+          "translation": {
+            "ru": "мой друг [나에 친구]",
+            "kk": "менің досым [나에 친구]",
+            "en": "my friend [나에 친구]"
+          }
+        }
+      ],
+      "lesson": "ko-sounds-insert"
+    },
+    {
+      "id": "melody",
+      "group": "sounds",
+      "form": "가요. ↘  가요? ↗  가요! →",
+      "title": {
+        "ru": "Мелодия вместо порядка слов",
+        "kk": "Сөз ретінің орнына әуен",
+        "en": "Melody instead of word order"
+      },
+      "text": {
+        "ru": "В разговоре вопрос отличается от ответа только голосом: 가요? — голос вверх, 가요. — вниз. Одно и то же слово может быть вопросом, ответом и предложением «пойдём». Кроме того, в речи Сеула слова на ㅋ, ㄲ, ㅎ, ㅅ и подобные обычно начинают выше, чем слова на ㄱ, ㄴ, ㅁ или гласную.",
+        "kk": "Ауызекі сөйлеуде сұрақ пен жауап тек дауыспен ажыратылады: 가요? — дауыс жоғары, 가요. — төмен. Бір сөз сұрақ та, жауап та, «барайық» деген ұсыныс та бола алады. Сонымен қатар Сеул сөйлеуінде ㅋ, ㄲ, ㅎ, ㅅ сияқты дыбыстан басталатын сөздер ㄱ, ㄴ, ㅁ не дауыстыдан басталатындардан жоғарырақ басталады.",
+        "en": "In conversation only the voice tells a question from an answer: 가요? goes up, 가요. goes down. One word can be a question, an answer and a suggestion, “let us go”. Besides, in Seoul speech words beginning with ㅋ, ㄲ, ㅎ, ㅅ and the like usually start higher than words beginning with ㄱ, ㄴ, ㅁ or a vowel."
+      },
+      "examples": [
+        {
+          "hanzi": "지금 가요?",
+          "pinyin": "jigeum gayo?",
+          "translation": {
+            "ru": "Сейчас идёте?",
+            "kk": "Қазір барасыз ба?",
+            "en": "Are you going now?"
+          }
+        },
+        {
+          "hanzi": "네, 지금 가요.",
+          "pinyin": "ne, jigeum gayo.",
+          "translation": {
+            "ru": "Да, сейчас иду.",
+            "kk": "Иә, қазір барамын.",
+            "en": "Yes, I am going now."
+          }
+        }
+      ],
+      "lesson": "ko-sounds-melody"
+    },
+    {
+      "id": "ieyo",
+      "group": "verbs",
+      "form": "N + 이에요 / 예요",
+      "title": {
+        "ru": "Кто это? Что это?",
+        "kk": "Бұл кім? Бұл не?",
+        "en": "Who or what it is"
+      },
+      "text": {
+        "ru": "«Я студент», «это кофе»: к существительному добавляют 이에요 после согласной и 예요 после гласной. По смыслу похоже на казахские окончания «-мын, -сың»: 학생이에요 — «студентпін».",
+        "kk": "«Мен студентпін», «бұл кофе»: зат есімге дауыссыздан кейін 이에요, дауыстыдан кейін 예요 жалғанады. Қазақ тіліндегі «-мын, -сың» жіктік жалғауларына ұқсайды: 학생이에요 — «студентпін».",
+        "en": "“I am a student”, “it is coffee”: add 이에요 to a noun after a consonant and 예요 after a vowel."
+      },
+      "examples": [
+        {
+          "hanzi": "저는 학생이에요.",
+          "pinyin": "jeoneun haksaengieyo.",
+          "translation": {
+            "ru": "Я студент.",
+            "kk": "Мен студентпін.",
+            "en": "I am a student."
+          }
+        },
+        {
+          "hanzi": "이름이 뭐예요?",
+          "pinyin": "ireumi mwoyeyo?",
+          "translation": {
+            "ru": "Как вас зовут?",
+            "kk": "Есіміңіз кім?",
+            "en": "What is your name?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-introductions"
+    },
+    {
+      "id": "anieyo",
+      "group": "verbs",
+      "form": "N이/가 아니에요",
+      "title": {
+        "ru": "Это не…",
+        "kk": "Бұл … емес",
+        "en": "It is not…"
+      },
+      "text": {
+        "ru": "Отрицание к 이에요/예요. Перед 아니에요 стоит частица 이 (после согласной) или 가 (после гласной).",
+        "kk": "이에요/예요-ның болымсыз түрі. 아니에요 алдында 이 (дауыссыздан кейін) не 가 (дауыстыдан кейін) шылауы тұрады.",
+        "en": "The negative of 이에요/예요. Before 아니에요 comes the particle 이 (after a consonant) or 가 (after a vowel)."
+      },
+      "examples": [
+        {
+          "hanzi": "저는 의사가 아니에요.",
+          "pinyin": "jeoneun uisaga anieyo.",
+          "translation": {
+            "ru": "Я не врач.",
+            "kk": "Мен дәрігер емеспін.",
+            "en": "I am not a doctor."
+          }
+        },
+        {
+          "hanzi": "이것은 물이 아니에요.",
+          "pinyin": "igeoseun muri anieyo.",
+          "translation": {
+            "ru": "Это не вода.",
+            "kk": "Бұл су емес.",
+            "en": "This is not water."
+          }
+        }
+      ],
+      "lesson": "ko-t1-not"
+    },
+    {
+      "id": "isseoyo",
+      "group": "verbs",
+      "form": "N이/가 있어요 / 없어요",
+      "title": {
+        "ru": "Есть и нет",
+        "kk": "Бар және жоқ",
+        "en": "There is, there is not"
+      },
+      "text": {
+        "ru": "있어요 — «есть, имеется, находится», 없어요 — «нет». Так говорят и о вещах, и о людях, и о времени. Очень похоже на казахские «бар» и «жоқ».",
+        "kk": "있어요 — «бар», 없어요 — «жоқ». Зат, адам, уақыт туралы бірдей айтылады. Қазақ тіліндегі «бар» мен «жоқ» дәл осындай.",
+        "en": "있어요 means “there is, to have, to be somewhere”, 없어요 “there is not”. They work for things, people and time."
+      },
+      "examples": [
+        {
+          "hanzi": "시간이 있어요?",
+          "pinyin": "sigani isseoyo?",
+          "translation": {
+            "ru": "У вас есть время?",
+            "kk": "Уақытыңыз бар ма?",
+            "en": "Do you have time?"
+          }
+        },
+        {
+          "hanzi": "돈이 없어요.",
+          "pinyin": "doni eopseoyo.",
+          "translation": {
+            "ru": "Нет денег.",
+            "kk": "Ақшам жоқ.",
+            "en": "I have no money."
+          }
+        }
+      ],
+      "lesson": "ko-t1-things"
+    },
+    {
+      "id": "this-that",
+      "group": "particles",
+      "form": "이, 그, 저 + N",
+      "title": {
+        "ru": "Этот, тот, вон тот",
+        "kk": "Бұл, сол, анау",
+        "en": "This, that, that over there"
+      },
+      "text": {
+        "ru": "이 — рядом со мной, 그 — рядом с вами или уже упомянутое, 저 — далеко от обоих. Ровно как «бұл, сол, анау» в казахском. С вещью: 이것, 그것, 저것; в разговоре 이거, 그거, 저거.",
+        "kk": "이 — менің жанымда, 그 — сіздің жаныңызда немесе бұрын айтылған, 저 — екеумізден де алыс. Дәл «бұл, сол, анау» сияқты. Затпен: 이것, 그것, 저것; ауызекі тілде 이거, 그거, 저거.",
+        "en": "이 is near me, 그 is near you or already mentioned, 저 is far from both. For things: 이것, 그것, 저것; in speech 이거, 그거, 저거."
+      },
+      "examples": [
+        {
+          "hanzi": "이 사람은 누구예요?",
+          "pinyin": "i sarameun nuguyeyo?",
+          "translation": {
+            "ru": "Кто этот человек?",
+            "kk": "Бұл кісі кім?",
+            "en": "Who is this person?"
+          }
+        },
+        {
+          "hanzi": "저것은 뭐예요?",
+          "pinyin": "jeogeoseun mwoyeyo?",
+          "translation": {
+            "ru": "Что это вон там?",
+            "kk": "Анау не?",
+            "en": "What is that over there?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-things"
+    },
+    {
+      "id": "topic",
+      "group": "particles",
+      "form": "N + 은 / 는",
+      "title": {
+        "ru": "Тема: «что касается…»",
+        "kk": "Тақырып: «…ге келсек»",
+        "en": "Topic: “as for…”"
+      },
+      "text": {
+        "ru": "은 (после согласной) и 는 (после гласной) отмечают, о чём разговор, и противопоставляют: «а вот я…».",
+        "kk": "은 (дауыссыздан кейін) мен 는 (дауыстыдан кейін) сөз не туралы екенін білдіреді және салыстырады: «ал мен болсам…».",
+        "en": "은 (after a consonant) and 는 (after a vowel) mark what we are talking about and show contrast: “as for me…”."
+      },
+      "examples": [
+        {
+          "hanzi": "저는 카자흐스탄 사람이에요.",
+          "pinyin": "jeoneun kajaheuseutan saramieyo.",
+          "translation": {
+            "ru": "Я из Казахстана.",
+            "kk": "Мен Қазақстаннанмын.",
+            "en": "I am from Kazakhstan."
+          }
+        },
+        {
+          "hanzi": "오늘은 바빠요.",
+          "pinyin": "oneureun bappayo.",
+          "translation": {
+            "ru": "Сегодня (в отличие от других дней) я занят.",
+            "kk": "Бүгін қолым бос емес.",
+            "en": "Today I am busy."
+          }
+        }
+      ],
+      "lesson": "ko-t1-introductions"
+    },
+    {
+      "id": "subject",
+      "group": "particles",
+      "form": "N + 이 / 가",
+      "title": {
+        "ru": "Подлежащее: кто именно",
+        "kk": "Бастауыш: дәл кім",
+        "en": "Subject: who exactly"
+      },
+      "text": {
+        "ru": "이 (после согласной) и 가 (после гласной) показывают, кто или что делает действие, особенно если это новая информация или ответ на вопрос «кто?». 저 + 가 = 제가, 나 + 가 = 내가.",
+        "kk": "이 (дауыссыздан кейін) мен 가 (дауыстыдан кейін) әрекетті кім не не істейтінін көрсетеді, әсіресе жаңа ақпарат немесе «кім?» сұрағына жауап болса. 저 + 가 = 제가, 나 + 가 = 내가.",
+        "en": "이 (after a consonant) and 가 (after a vowel) show who or what does the action, especially as new information or an answer to “who?”. 저 + 가 = 제가, 나 + 가 = 내가."
+      },
+      "examples": [
+        {
+          "hanzi": "친구가 와요.",
+          "pinyin": "chinguga wayo.",
+          "translation": {
+            "ru": "Идёт друг.",
+            "kk": "Досым келе жатыр.",
+            "en": "My friend is coming."
+          }
+        },
+        {
+          "hanzi": "제가 할게요.",
+          "pinyin": "jega halgeyo.",
+          "translation": {
+            "ru": "Я сделаю.",
+            "kk": "Мен істеймін.",
+            "en": "I will do it."
+          }
+        }
+      ],
+      "lesson": "ko-t1-not"
+    },
+    {
+      "id": "object",
+      "group": "particles",
+      "form": "N + 을 / 를",
+      "title": {
+        "ru": "Объект действия",
+        "kk": "Әрекет нысаны",
+        "en": "Object of the action"
+      },
+      "text": {
+        "ru": "을 (после согласной) и 를 (после гласной) отмечают то, на что направлено действие. Это как казахский табыс септік: «нанды жеймін». В разговоре частицу часто опускают.",
+        "kk": "을 (дауыссыздан кейін) мен 를 (дауыстыдан кейін) әрекет бағытталған затты білдіреді. Бұл — қазақ тіліндегі табыс септік: «нанды жеймін». Ауызекі тілде шылау жиі түсіп қалады.",
+        "en": "을 (after a consonant) and 를 (after a vowel) mark what the action is directed at. In speech the particle is often dropped."
+      },
+      "examples": [
+        {
+          "hanzi": "빵을 먹어요.",
+          "pinyin": "ppangeul meogeoyo.",
+          "translation": {
+            "ru": "Ем хлеб.",
+            "kk": "Нан жеймін.",
+            "en": "I eat bread."
+          }
+        },
+        {
+          "hanzi": "커피를 마셔요.",
+          "pinyin": "keopireul masyeoyo.",
+          "translation": {
+            "ru": "Пью кофе.",
+            "kk": "Кофе ішемін.",
+            "en": "I drink coffee."
+          }
+        }
+      ],
+      "lesson": "ko-t1-now"
+    },
+    {
+      "id": "e-place",
+      "group": "particles",
+      "form": "N + 에",
+      "title": {
+        "ru": "Где находится, куда, когда",
+        "kk": "Қайда, қашан",
+        "en": "Where, where to, when"
+      },
+      "text": {
+        "ru": "Одна частица 에 на три вопроса: где находится (с 있어요, 없어요), куда (с 가다, 오다) и когда. Со словами 오늘, 어제, 내일, 지금 частица не нужна.",
+        "kk": "Бір 에 шылауы үш сұраққа жауап береді: қайда орналасқан (있어요, 없어요-мен), қайда барады (가다, 오다-мен) және қашан. 오늘, 어제, 내일, 지금 сөздерімен қажет емес.",
+        "en": "One particle 에 answers three questions: where something is (with 있어요, 없어요), where to (with 가다, 오다) and when. It is not used with 오늘, 어제, 내일, 지금."
+      },
+      "examples": [
+        {
+          "hanzi": "친구가 집에 있어요.",
+          "pinyin": "chinguga jibe isseoyo.",
+          "translation": {
+            "ru": "Друг дома.",
+            "kk": "Досым үйде.",
+            "en": "My friend is at home."
+          }
+        },
+        {
+          "hanzi": "학교에 가요.",
+          "pinyin": "hakgyoe gayo.",
+          "translation": {
+            "ru": "Иду в школу.",
+            "kk": "Мектепке барамын.",
+            "en": "I go to school."
+          }
+        },
+        {
+          "hanzi": "일곱 시에 일어나요.",
+          "pinyin": "ilgop sie ireonayo.",
+          "translation": {
+            "ru": "Встаю в семь.",
+            "kk": "Жетіде тұрамын.",
+            "en": "I get up at seven."
+          }
+        }
+      ],
+      "lesson": "ko-t1-things"
+    },
+    {
+      "id": "eseo",
+      "group": "particles",
+      "form": "N + 에서",
+      "title": {
+        "ru": "Место действия и «откуда»",
+        "kk": "Әрекет орны және «қайдан»",
+        "en": "Place of action and “from”"
+      },
+      "text": {
+        "ru": "에서 говорит, где происходит действие: 집에서 공부해요 — «занимаюсь дома». С 오다 это «откуда». Сравните: 집에 있어요 «нахожусь дома», но 집에서 쉬어요 «отдыхаю дома».",
+        "kk": "에서 әрекеттің қай жерде болатынын білдіреді: 집에서 공부해요 — «үйде сабақ оқимын». 오다-мен бірге «қайдан» деген мағына береді. Салыстырыңыз: 집에 있어요 «үйдемін», ал 집에서 쉬어요 «үйде демаламын».",
+        "en": "에서 says where an action happens: 집에서 공부해요, “I study at home”. With 오다 it means “from”. Compare 집에 있어요 “I am at home” and 집에서 쉬어요 “I rest at home”."
+      },
+      "examples": [
+        {
+          "hanzi": "도서관에서 책을 읽어요.",
+          "pinyin": "doseogwaneseo chaegeul ilgeoyo.",
+          "translation": {
+            "ru": "Читаю в библиотеке.",
+            "kk": "Кітапханада кітап оқимын.",
+            "en": "I read in the library."
+          }
+        },
+        {
+          "hanzi": "카자흐스탄에서 왔어요.",
+          "pinyin": "kajaheuseutaneseo wasseoyo.",
+          "translation": {
+            "ru": "Я приехал из Казахстана.",
+            "kk": "Қазақстаннан келдім.",
+            "en": "I came from Kazakhstan."
+          }
+        }
+      ],
+      "lesson": "ko-t1-going"
+    },
+    {
+      "id": "ro",
+      "group": "particles",
+      "form": "N + (으)로",
+      "title": {
+        "ru": "Чем и в какую сторону",
+        "kk": "Немен және қай жаққа",
+        "en": "By means of, towards"
+      },
+      "text": {
+        "ru": "(으)로 — это «на чём, чем, на каком языке» и «в сторону». После гласной и ㄹ — 로, после других согласных — 으로: 버스로, 지하철로, 오른쪽으로.",
+        "kk": "(으)로 — «немен, қай тілде» және «қай жаққа». Дауысты мен ㄹ-дан кейін 로, басқа дауыссыздан кейін 으로: 버스로, 지하철로, 오른쪽으로.",
+        "en": "(으)로 means “by, with, in a language” and “towards”. After a vowel or ㄹ use 로, after other consonants 으로: 버스로, 지하철로, 오른쪽으로."
+      },
+      "examples": [
+        {
+          "hanzi": "지하철로 가요.",
+          "pinyin": "jihacheollo gayo.",
+          "translation": {
+            "ru": "Еду на метро.",
+            "kk": "Метромен барамын.",
+            "en": "I go by underground."
+          }
+        },
+        {
+          "hanzi": "오른쪽으로 가세요.",
+          "pinyin": "oreunjjogeuro gaseyo.",
+          "translation": {
+            "ru": "Идите направо.",
+            "kk": "Оңға жүріңіз.",
+            "en": "Go to the right."
+          }
+        }
+      ],
+      "lesson": "ko-t1-going"
+    },
+    {
+      "id": "and-hago",
+      "group": "particles",
+      "form": "N하고 N, N와/과 N, N(이)랑 N",
+      "title": {
+        "ru": "«И» и «с кем»",
+        "kk": "«Және», «кіммен»",
+        "en": "“And” and “with”"
+      },
+      "text": {
+        "ru": "Три способа сказать «и» между существительными, они же значат «вместе с». 하고 годится всегда, 와/과 — письменное (와 после гласной, 과 после согласной), (이)랑 — дружеское.",
+        "kk": "Зат есімдер арасындағы «және» үш түрлі айтылады, олар «бірге» дегенді де білдіреді. 하고 әрқашан жарайды, 와/과 — жазба тілде (дауыстыдан кейін 와, дауыссыздан кейін 과), (이)랑 — достар арасында.",
+        "en": "Three ways to say “and” between nouns; they also mean “with”. 하고 always works, 와/과 is written style (와 after a vowel, 과 after a consonant), (이)랑 is casual."
+      },
+      "examples": [
+        {
+          "hanzi": "빵하고 우유를 사요.",
+          "pinyin": "ppanghago uyureul sayo.",
+          "translation": {
+            "ru": "Покупаю хлеб и молоко.",
+            "kk": "Нан мен сүт сатып аламын.",
+            "en": "I buy bread and milk."
+          }
+        },
+        {
+          "hanzi": "친구와 같이 가요.",
+          "pinyin": "chinguwa gachi gayo.",
+          "translation": {
+            "ru": "Иду вместе с другом.",
+            "kk": "Досыммен бірге барамын.",
+            "en": "I go with a friend."
+          }
+        }
+      ],
+      "lesson": "ko-t1-together"
+    },
+    {
+      "id": "do",
+      "group": "particles",
+      "form": "N + 도",
+      "title": {
+        "ru": "«Тоже»",
+        "kk": "«Да, де»",
+        "en": "“Too”"
+      },
+      "text": {
+        "ru": "도 заменяет 은/는, 이/가 и 을/를 и значит «тоже». Казахское «да/де» работает так же.",
+        "kk": "도 은/는, 이/가, 을/를 орнына қойылып, «да/де» деген мағына береді.",
+        "en": "도 replaces 은/는, 이/가 and 을/를 and means “too, also”."
+      },
+      "examples": [
+        {
+          "hanzi": "저도 학생이에요.",
+          "pinyin": "jeodo haksaengieyo.",
+          "translation": {
+            "ru": "Я тоже студент.",
+            "kk": "Мен де студентпін.",
+            "en": "I am a student too."
+          }
+        },
+        {
+          "hanzi": "커피도 주세요.",
+          "pinyin": "keopido juseyo.",
+          "translation": {
+            "ru": "И кофе, пожалуйста.",
+            "kk": "Кофе де беріңізші.",
+            "en": "Coffee too, please."
+          }
+        }
+      ],
+      "lesson": "ko-t1-together"
+    },
+    {
+      "id": "man",
+      "group": "particles",
+      "form": "N + 만",
+      "title": {
+        "ru": "«Только»",
+        "kk": "«Тек, ғана»",
+        "en": "“Only”"
+      },
+      "text": {
+        "ru": "만 ставят после слова, которое ограничивают: 물만 마셔요 — «пью только воду».",
+        "kk": "만 шектелетін сөзден кейін қойылады: 물만 마셔요 — «тек су ішемін».",
+        "en": "만 follows the word it limits: 물만 마셔요, “I drink only water”."
+      },
+      "examples": [
+        {
+          "hanzi": "물만 마셔요.",
+          "pinyin": "mulman masyeoyo.",
+          "translation": {
+            "ru": "Пью только воду.",
+            "kk": "Тек су ішемін.",
+            "en": "I drink only water."
+          }
+        },
+        {
+          "hanzi": "하나만 주세요.",
+          "pinyin": "hanaman juseyo.",
+          "translation": {
+            "ru": "Дайте только одну.",
+            "kk": "Біреуін ғана беріңізші.",
+            "en": "Just one, please."
+          }
+        }
+      ],
+      "lesson": "ko-t1-counting"
+    },
+    {
+      "id": "from-to",
+      "group": "particles",
+      "form": "N부터 N까지",
+      "title": {
+        "ru": "От и до",
+        "kk": "Бастап және дейін",
+        "en": "From and until"
+      },
+      "text": {
+        "ru": "О времени: 아홉 시부터 여섯 시까지 — «с девяти до шести». О месте: 집에서 학교까지 — «от дома до школы».",
+        "kk": "Уақыт туралы: 아홉 시부터 여섯 시까지 — «тоғыздан алтыға дейін». Орын туралы: 집에서 학교까지 — «үйден мектепке дейін».",
+        "en": "For time: 아홉 시부터 여섯 시까지, “from nine to six”. For places: 집에서 학교까지, “from home to school”."
+      },
+      "examples": [
+        {
+          "hanzi": "아홉 시부터 여섯 시까지 일해요.",
+          "pinyin": "ahop sibuteo yeoseot sikkaji ilhaeyo.",
+          "translation": {
+            "ru": "Работаю с девяти до шести.",
+            "kk": "Тоғыздан алтыға дейін жұмыс істеймін.",
+            "en": "I work from nine to six."
+          }
+        },
+        {
+          "hanzi": "집에서 회사까지 멀어요.",
+          "pinyin": "jibeseo hoesakkaji meoreoyo.",
+          "translation": {
+            "ru": "От дома до работы далеко.",
+            "kk": "Үйден жұмысқа дейін алыс.",
+            "en": "It is far from home to work."
+          }
+        }
+      ],
+      "lesson": "ko-t1-clock"
+    },
+    {
+      "id": "possessive",
+      "group": "particles",
+      "form": "제, 내, N의 N",
+      "title": {
+        "ru": "Чей",
+        "kk": "Кімнің",
+        "en": "Whose"
+      },
+      "text": {
+        "ru": "«Мой» — 제 (вежливо) и 내 (с друзьями). В остальных случаях — 의, но в разговоре её часто опускают: 친구 가방 «сумка друга». О семье и доме говорят 우리: 우리 엄마.",
+        "kk": "«Менің» — 제 (сыпайы) және 내 (достармен). Қалғанында — 의, бірақ ауызекі тілде жиі түсіп қалады: 친구 가방 «досымның сөмкесі». Отбасы мен үй туралы 우리 дейді: 우리 엄마.",
+        "en": "“My” is 제 (polite) or 내 (with friends). Otherwise use 의, though speech often drops it: 친구 가방 “a friend’s bag”. For family and home Koreans say 우리: 우리 엄마."
+      },
+      "examples": [
+        {
+          "hanzi": "제 이름은 아이다예요.",
+          "pinyin": "je ireumeun aidayeyo.",
+          "translation": {
+            "ru": "Меня зовут Аида.",
+            "kk": "Менің есімім — Аида.",
+            "en": "My name is Aida."
+          }
+        },
+        {
+          "hanzi": "우리 엄마는 의사예요.",
+          "pinyin": "uri eommaneun uisayeyo.",
+          "translation": {
+            "ru": "Моя мама врач.",
+            "kk": "Менің анам — дәрігер.",
+            "en": "My mum is a doctor."
+          }
+        }
+      ],
+      "lesson": "ko-t1-not"
+    },
+    {
+      "id": "to-person",
+      "group": "particles",
+      "form": "N에게 / 한테 / 께",
+      "title": {
+        "ru": "Кому",
+        "kk": "Кімге",
+        "en": "To whom"
+      },
+      "text": {
+        "ru": "«Дать другу, позвонить маме»: к человеку добавляют 한테 (разговорное) или 에게 (письменное), к старшим — 께. К месту — по-прежнему 에.",
+        "kk": "«Досқа беру, анаға телефон соғу»: адамға 한테 (ауызекі) не 에게 (жазба), үлкендерге 께 жалғанады. Орынға бұрынғыдай 에.",
+        "en": "“To give to a friend, to phone mum”: add 한테 (spoken) or 에게 (written) to a person, and 께 to seniors. A place still takes 에."
+      },
+      "examples": [
+        {
+          "hanzi": "친구한테 선물을 줘요.",
+          "pinyin": "chinguhante seonmureul jwoyo.",
+          "translation": {
+            "ru": "Дарю подарок другу.",
+            "kk": "Досыма сыйлық беремін.",
+            "en": "I give a present to my friend."
+          }
+        },
+        {
+          "hanzi": "선생님께 전화했어요.",
+          "pinyin": "seonsaengnimkke jeonhwahaesseoyo.",
+          "translation": {
+            "ru": "Я позвонил учителю.",
+            "kk": "Мұғалімге телефон соқтым.",
+            "en": "I phoned the teacher."
+          }
+        }
+      ],
+      "lesson": "ko-t1-requests"
+    },
+    {
+      "id": "than",
+      "group": "particles",
+      "form": "N보다 (더), 제일",
+      "title": {
+        "ru": "Сравнение",
+        "kk": "Салыстыру",
+        "en": "Comparing"
+      },
+      "text": {
+        "ru": "보다 ставят после того, с чем сравнивают: 어제보다 추워요 — «холоднее, чем вчера». 더 «более» можно добавить. «Самый» — 제일 или 가장. У прилагательных нет особых форм сравнения.",
+        "kk": "보다 салыстырылатын сөзден кейін қойылады: 어제보다 추워요 — «кешегіден суық». 더 «көбірек» қосуға болады. «Ең» — 제일 не 가장. Бұл — қазақша «-дан/-ден» сияқты.",
+        "en": "보다 follows the thing you compare with: 어제보다 추워요, “colder than yesterday”. You may add 더 “more”. “The most” is 제일 or 가장. Adjectives have no special comparative forms."
+      },
+      "examples": [
+        {
+          "hanzi": "오늘은 어제보다 더 추워요.",
+          "pinyin": "oneureun eojeboda deo chuwoyo.",
+          "translation": {
+            "ru": "Сегодня холоднее, чем вчера.",
+            "kk": "Бүгін кешегіден суық.",
+            "en": "Today is colder than yesterday."
+          }
+        },
+        {
+          "hanzi": "저는 봄을 제일 좋아해요.",
+          "pinyin": "jeoneun bomeul jeil joahaeyo.",
+          "translation": {
+            "ru": "Я больше всего люблю весну.",
+            "kk": "Мен бәрінен көктемді жақсы көремін.",
+            "en": "I like spring best."
+          }
+        }
+      ],
+      "lesson": "ko-t1-qualities"
+    },
+    {
+      "id": "haeyo",
+      "group": "verbs",
+      "form": "V/A + 아요 / 어요 / 해요",
+      "title": {
+        "ru": "Настоящее время, вежливо",
+        "kk": "Осы шақ, сыпайы",
+        "en": "Present, polite"
+      },
+      "text": {
+        "ru": "Уберите 다 у словарной формы. Если последняя гласная ㅏ или ㅗ — 아요, другая — 어요, 하다 превращается в 해요. Гласные сливаются: 가 + 아요 = 가요, 오 + 아요 = 와요, 마시 + 어요 = 마셔요, 배우 + 어요 = 배워요. По лицам глагол не меняется.",
+        "kk": "Сөздік түрінен 다-ны алып тастаңыз. Соңғы дауысты ㅏ не ㅗ болса — 아요, басқасы болса — 어요, 하다 해요-ға айналады. Дауыстылар бірігеді: 가 + 아요 = 가요, 오 + 아요 = 와요, 마시 + 어요 = 마셔요, 배우 + 어요 = 배워요. Етістік жаққа қарай өзгермейді. ㅏ, ㅗ мен 아요 — үндестік заңына ұқсайды.",
+        "en": "Drop 다 from the dictionary form. If the last vowel is ㅏ or ㅗ add 아요, otherwise 어요; 하다 becomes 해요. Vowels merge: 가 + 아요 = 가요, 오 + 아요 = 와요, 마시 + 어요 = 마셔요, 배우 + 어요 = 배워요. The verb does not change for person."
+      },
+      "examples": [
+        {
+          "hanzi": "밥을 먹어요.",
+          "pinyin": "babeul meogeoyo.",
+          "translation": {
+            "ru": "Ем.",
+            "kk": "Тамақ жеймін.",
+            "en": "I am eating."
+          }
+        },
+        {
+          "hanzi": "한국어를 공부해요.",
+          "pinyin": "hangugeoreul gongbuhaeyo.",
+          "translation": {
+            "ru": "Учу корейский.",
+            "kk": "Корей тілін оқимын.",
+            "en": "I study Korean."
+          }
+        },
+        {
+          "hanzi": "친구가 집에 와요.",
+          "pinyin": "chinguga jibe wayo.",
+          "translation": {
+            "ru": "Друг приходит домой.",
+            "kk": "Досым үйге келеді.",
+            "en": "My friend is coming over."
+          }
+        }
+      ],
+      "lesson": "ko-t1-now"
+    },
+    {
+      "id": "past",
+      "group": "verbs",
+      "form": "V/A + 았어요 / 었어요 / 했어요",
+      "title": {
+        "ru": "Прошедшее время",
+        "kk": "Өткен шақ",
+        "en": "Past tense"
+      },
+      "text": {
+        "ru": "Как в настоящем, только вместо 아요/어요 — 았어요/었어요: 가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요. После существительного: 이었어요 и 였어요.",
+        "kk": "Осы шақтағыдай, тек 아요/어요 орнына 았어요/었어요: 가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요. Зат есімнен кейін: 이었어요 және 였어요.",
+        "en": "As in the present, but with 았어요/었어요 instead of 아요/어요: 가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요. After a noun: 이었어요 and 였어요."
+      },
+      "examples": [
+        {
+          "hanzi": "어제 영화를 봤어요.",
+          "pinyin": "eoje yeonghwareul bwasseoyo.",
+          "translation": {
+            "ru": "Вчера я посмотрел фильм.",
+            "kk": "Кеше фильм көрдім.",
+            "en": "I watched a film yesterday."
+          }
+        },
+        {
+          "hanzi": "주말에 뭐 했어요?",
+          "pinyin": "jumare mwo haesseoyo?",
+          "translation": {
+            "ru": "Что вы делали в выходные?",
+            "kk": "Демалыста не істедіңіз?",
+            "en": "What did you do at the weekend?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-yesterday"
+    },
+    {
+      "id": "not-an",
+      "group": "verbs",
+      "form": "안 V/A, V/A + 지 않아요",
+      "title": {
+        "ru": "Отрицание",
+        "kk": "Болымсыздық",
+        "en": "Negation"
+      },
+      "text": {
+        "ru": "안 ставят прямо перед глаголом: 안 가요. Глаголы на 하다 разбивают: 공부 안 해요. Второй способ длиннее и книжнее: 가지 않아요.",
+        "kk": "안 етістіктің дәл алдына қойылады: 안 가요. 하다-мен аяқталатын етістік бөлінеді: 공부 안 해요. Екінші тәсіл ұзынырақ әрі кітабирақ: 가지 않아요.",
+        "en": "안 goes right before the verb: 안 가요. Verbs in 하다 are split: 공부 안 해요. The second way is longer and more formal: 가지 않아요."
+      },
+      "examples": [
+        {
+          "hanzi": "오늘 회사에 안 가요.",
+          "pinyin": "oneul hoesae an gayo.",
+          "translation": {
+            "ru": "Сегодня не иду на работу.",
+            "kk": "Бүгін жұмысқа бармаймын.",
+            "en": "I am not going to work today."
+          }
+        },
+        {
+          "hanzi": "이 김치는 맵지 않아요.",
+          "pinyin": "i gimchineun maepji anayo.",
+          "translation": {
+            "ru": "Это кимчи не острое.",
+            "kk": "Бұл кимчи ащы емес.",
+            "en": "This kimchi is not spicy."
+          }
+        }
+      ],
+      "lesson": "ko-t1-together"
+    },
+    {
+      "id": "cannot-mot",
+      "group": "verbs",
+      "form": "못 V, V + 지 못해요",
+      "title": {
+        "ru": "Не могу, не умею",
+        "kk": "Істей алмаймын",
+        "en": "Cannot"
+      },
+      "text": {
+        "ru": "못 перед глаголом — «не могу, не получается», а 안 — «не делаю, не хочу». Следите за звуками: 못 먹어요 [몬 머거요], 못 가요 [몯 까요].",
+        "kk": "Етістік алдындағы 못 — «істей алмаймын», ал 안 — «істемеймін». Дыбыстарға назар аударыңыз: 못 먹어요 [몬 머거요], 못 가요 [몯 까요].",
+        "en": "못 before a verb means “cannot”, while 안 means “do not”. Mind the sounds: 못 먹어요 [몬 머거요], 못 가요 [몯 까요]."
+      },
+      "examples": [
+        {
+          "hanzi": "매운 음식을 못 먹어요.",
+          "pinyin": "maeun eumsigeul mon meogeoyo.",
+          "translation": {
+            "ru": "Не могу есть острое.",
+            "kk": "Ащы тамақ жей алмаймын.",
+            "en": "I cannot eat spicy food."
+          }
+        },
+        {
+          "hanzi": "수영을 못해요.",
+          "pinyin": "suyeongeul motaeyo.",
+          "translation": {
+            "ru": "Не умею плавать.",
+            "kk": "Жүзе алмаймын.",
+            "en": "I cannot swim."
+          }
+        }
+      ],
+      "lesson": "ko-t1-cannot"
+    },
+    {
+      "id": "formal",
+      "group": "verbs",
+      "form": "V/A + ㅂ니다 / 습니다",
+      "title": {
+        "ru": "Официальный стиль",
+        "kk": "Ресми стиль",
+        "en": "Formal style"
+      },
+      "text": {
+        "ru": "На работе, в новостях и при знакомстве: после гласной ㅂ니다, после согласной 습니다, вопрос — ㅂ니까/습니까? У существительных 입니다. Говорите [함니다], [임니다].",
+        "kk": "Жұмыста, жаңалықтарда, танысқанда: дауыстыдан кейін ㅂ니다, дауыссыздан кейін 습니다, сұрақ — ㅂ니까/습니까? Зат есімде 입니다. [함니다], [임니다] деп айтыңыз.",
+        "en": "At work, in the news and when introducing yourself: ㅂ니다 after a vowel, 습니다 after a consonant, questions in ㅂ니까/습니까? With nouns, 입니다. Say [함니다], [임니다]."
+      },
+      "examples": [
+        {
+          "hanzi": "저는 회사원입니다.",
+          "pinyin": "jeoneun hoesawonimnida.",
+          "translation": {
+            "ru": "Я офисный служащий.",
+            "kk": "Мен компания қызметкерімін.",
+            "en": "I am an office worker."
+          }
+        },
+        {
+          "hanzi": "어디에서 일합니까?",
+          "pinyin": "eodieseo ilhamnikka?",
+          "translation": {
+            "ru": "Где вы работаете?",
+            "kk": "Қайда жұмыс істейсіз?",
+            "en": "Where do you work?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-formal"
+    },
+    {
+      "id": "adjective-noun",
+      "group": "verbs",
+      "form": "A + (으)ㄴ N, 있다 → 있는",
+      "title": {
+        "ru": "Прилагательное перед словом",
+        "kk": "Сөз алдындағы сын есім",
+        "en": "Adjective before a noun"
+      },
+      "text": {
+        "ru": "Корейские прилагательные ведут себя как глаголы: 커요 «(он) большой». Перед существительным добавьте ㄴ после гласной или 은 после согласной: 큰 가방, 작은 방. У слов на 있다/없다 — 는: 맛있는 빵.",
+        "kk": "Корей сын есімдері етістік сияқты: 커요 «үлкен екен». Зат есім алдында дауыстыдан кейін ㄴ, дауыссыздан кейін 은 жалғаңыз: 큰 가방, 작은 방. 있다/없다-мен аяқталатындарда — 는: 맛있는 빵.",
+        "en": "Korean adjectives behave like verbs: 커요 “it is big”. Before a noun add ㄴ after a vowel or 은 after a consonant: 큰 가방, 작은 방. Words in 있다/없다 take 는: 맛있는 빵."
+      },
+      "examples": [
+        {
+          "hanzi": "큰 가방을 샀어요.",
+          "pinyin": "keun gabangeul sasseoyo.",
+          "translation": {
+            "ru": "Я купил большую сумку.",
+            "kk": "Үлкен сөмке сатып алдым.",
+            "en": "I bought a big bag."
+          }
+        },
+        {
+          "hanzi": "맛있는 음식이 많아요.",
+          "pinyin": "masinneun eumsigi manayo.",
+          "translation": {
+            "ru": "Много вкусной еды.",
+            "kk": "Дәмді тағам көп.",
+            "en": "There is a lot of tasty food."
+          }
+        }
+      ],
+      "lesson": "ko-t1-qualities"
+    },
+    {
+      "id": "p-irregular",
+      "group": "verbs",
+      "form": "덥다 → 더워요, 춥다 → 추워요",
+      "title": {
+        "ru": "Слова на ㅂ",
+        "kk": "ㅂ-мен біткен сөздер",
+        "en": "Words in ㅂ"
+      },
+      "text": {
+        "ru": "У многих прилагательных на ㅂ перед гласной ㅂ превращается в 우: 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요; перед существительным 더운, 매운. Исключения: 입다 → 입어요, 돕다 → 도와요.",
+        "kk": "ㅂ-мен біткен көп сын есімде дауысты алдында ㅂ 우-ға айналады: 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요; зат есім алдында 더운, 매운. Ерекше: 입다 → 입어요, 돕다 → 도와요.",
+        "en": "In many adjectives in ㅂ the ㅂ turns into 우 before a vowel: 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요; before a noun 더운, 매운. Exceptions: 입다 → 입어요, 돕다 → 도와요."
+      },
+      "examples": [
+        {
+          "hanzi": "오늘은 더워요.",
+          "pinyin": "oneureun deowoyo.",
+          "translation": {
+            "ru": "Сегодня жарко.",
+            "kk": "Бүгін ыстық.",
+            "en": "It is hot today."
+          }
+        },
+        {
+          "hanzi": "한국어가 어려워요?",
+          "pinyin": "hangugeoga eoryeowoyo?",
+          "translation": {
+            "ru": "Корейский трудный?",
+            "kk": "Корей тілі қиын ба?",
+            "en": "Is Korean difficult?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-qualities"
+    },
+    {
+      "id": "eu-irregular",
+      "group": "verbs",
+      "form": "바쁘다 → 바빠요, 크다 → 커요, 듣다 → 들어요",
+      "title": {
+        "ru": "Выпадение ㅡ и смена ㄷ",
+        "kk": "ㅡ түсуі және ㄷ ауысуы",
+        "en": "Dropping ㅡ, changing ㄷ"
+      },
+      "text": {
+        "ru": "Перед 아/어 гласная ㅡ исчезает: 바쁘다 → 바빠요, 예쁘다 → 예뻐요, 크다 → 커요, 쓰다 → 써요. В глаголах 듣다, 걷다, 묻다 буква ㄷ меняется на ㄹ: 들어요, 걸어요, 물어요.",
+        "kk": "아/어 алдында ㅡ түсіп қалады: 바쁘다 → 바빠요, 예쁘다 → 예뻐요, 크다 → 커요, 쓰다 → 써요. 듣다, 걷다, 묻다 етістіктерінде ㄷ ㄹ-ға ауысады: 들어요, 걸어요, 물어요.",
+        "en": "Before 아/어 the vowel ㅡ drops: 바쁘다 → 바빠요, 예쁘다 → 예뻐요, 크다 → 커요, 쓰다 → 써요. In 듣다, 걷다, 묻다 the ㄷ becomes ㄹ: 들어요, 걸어요, 물어요."
+      },
+      "examples": [
+        {
+          "hanzi": "요즘 바빠요?",
+          "pinyin": "yojeum bappayo?",
+          "translation": {
+            "ru": "Вы сейчас заняты?",
+            "kk": "Қазір қолыңыз бос емес пе?",
+            "en": "Are you busy these days?"
+          }
+        },
+        {
+          "hanzi": "음악을 들어요.",
+          "pinyin": "eumageul deureoyo.",
+          "translation": {
+            "ru": "Слушаю музыку.",
+            "kk": "Музыка тыңдаймын.",
+            "en": "I listen to music."
+          }
+        }
+      ],
+      "lesson": "ko-t1-cannot"
+    },
+    {
+      "id": "progressive",
+      "group": "verbs",
+      "form": "V + 고 있어요",
+      "title": {
+        "ru": "Делаю прямо сейчас",
+        "kk": "Дәл қазір істеп жатырмын",
+        "en": "Doing right now"
+      },
+      "text": {
+        "ru": "«Ем (в эту минуту)», «сейчас читаю». По строению — как казахское «жеп жатырмын»: глагол + 고 + 있어요.",
+        "kk": "«Жеп жатырмын», «қазір оқып отырмын». Құрылысы қазақшаға ұқсайды: етістік + 고 + 있어요.",
+        "en": "“I am eating at this moment”, “I am reading now”: verb + 고 + 있어요."
+      },
+      "examples": [
+        {
+          "hanzi": "지금 밥을 먹고 있어요.",
+          "pinyin": "jigeum babeul meokgo isseoyo.",
+          "translation": {
+            "ru": "Я сейчас ем.",
+            "kk": "Қазір тамақ жеп жатырмын.",
+            "en": "I am eating now."
+          }
+        },
+        {
+          "hanzi": "뭐 하고 있어요?",
+          "pinyin": "mwo hago isseoyo?",
+          "translation": {
+            "ru": "Что вы делаете?",
+            "kk": "Не істеп жатырсыз?",
+            "en": "What are you doing?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-progress"
+    },
+    {
+      "id": "honorific",
+      "group": "verbs",
+      "form": "V/A + (으)세요, 께서",
+      "title": {
+        "ru": "Уважение к старшим",
+        "kk": "Үлкенге құрмет",
+        "en": "Respect for seniors"
+      },
+      "text": {
+        "ru": "О старших и незнакомых говорят особой формой: 가다 → 가세요, 읽다 → 읽으세요, в прошедшем 가셨어요. У частых слов есть отдельные пары: 먹다 → 드세요, 자다 → 주무세요, 있다 → 계세요. О себе так не говорят.",
+        "kk": "Үлкендер мен бейтаныс адамдар туралы ерекше түрмен айтады: 가다 → 가세요, 읽다 → 읽으세요, өткен шақта 가셨어요. Жиі сөздердің бөлек жұбы бар: 먹다 → 드세요, 자다 → 주무세요, 있다 → 계세요. Өзі туралы бұлай айтпайды.",
+        "en": "A special form is used about seniors and strangers: 가다 → 가세요, 읽다 → 읽으세요, past 가셨어요. Common words have their own pairs: 먹다 → 드세요, 자다 → 주무세요, 있다 → 계세요. Never use it about yourself."
+      },
+      "examples": [
+        {
+          "hanzi": "할머니께서 주무세요.",
+          "pinyin": "halmeonikkeseo jumuseyo.",
+          "translation": {
+            "ru": "Бабушка спит.",
+            "kk": "Әжем ұйықтап жатыр.",
+            "en": "Grandmother is sleeping."
+          }
+        },
+        {
+          "hanzi": "어디에 가세요?",
+          "pinyin": "eodie gaseyo?",
+          "translation": {
+            "ru": "Куда вы идёте?",
+            "kk": "Қайда барасыз?",
+            "en": "Where are you going?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-respect"
+    },
+    {
+      "id": "neyo-jiyo",
+      "group": "verbs",
+      "form": "V/A + 네요, V/A + 지요?",
+      "title": {
+        "ru": "«Надо же!» и «не так ли?»",
+        "kk": "«Екен!» және «солай ғой?»",
+        "en": "“Oh!” and “right?”"
+      },
+      "text": {
+        "ru": "네요 показывает, что вы только что заметили: 춥네요! «Как холодно!». По-казахски — «екен». 지요? (быстро 죠?) просит согласиться: 맛있지요? «Вкусно, правда?»",
+        "kk": "네요 жаңа ғана байқағаныңызды білдіреді: 춥네요! «Суық екен!». 지요? (тез айтқанда 죠?) келісуді сұрайды: 맛있지요? «Дәмді ғой, ә?»",
+        "en": "네요 shows you have just noticed something: 춥네요! “Oh, it is cold!”. 지요? (quickly 죠?) asks for agreement: 맛있지요? “Tasty, isn’t it?”"
+      },
+      "examples": [
+        {
+          "hanzi": "한국말을 잘하시네요!",
+          "pinyin": "hangungmareul jalhasineyo!",
+          "translation": {
+            "ru": "Как хорошо вы говорите по-корейски!",
+            "kk": "Корейше жақсы сөйлейді екенсіз!",
+            "en": "You speak Korean so well!"
+          }
+        },
+        {
+          "hanzi": "오늘 토요일이지요?",
+          "pinyin": "oneul toyoirijiyo?",
+          "translation": {
+            "ru": "Сегодня ведь суббота?",
+            "kk": "Бүгін сенбі ғой, ә?",
+            "en": "Today is Saturday, right?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-formal"
+    },
+    {
+      "id": "please-seyo",
+      "group": "wishes",
+      "form": "N 주세요, V + (으)세요",
+      "title": {
+        "ru": "Вежливая просьба",
+        "kk": "Сыпайы өтініш",
+        "en": "Polite request"
+      },
+      "text": {
+        "ru": "«Дайте, пожалуйста…» — 주세요. «Сделайте…» — глагол + 세요 после гласной, 으세요 после согласной: 앉으세요. Мягче: 아/어 주세요 — «сделайте для меня»: 도와주세요.",
+        "kk": "«Беріңізші…» — 주세요. «Істеңіз…» — дауыстыдан кейін етістік + 세요, дауыссыздан кейін 으세요: 앉으세요. Жұмсағырақ: 아/어 주세요 — «маған істеп беріңізші»: 도와주세요.",
+        "en": "“Please give me…” is 주세요. “Please do…” is the verb + 세요 after a vowel, 으세요 after a consonant: 앉으세요. Softer: 아/어 주세요, “do it for me”: 도와주세요."
+      },
+      "examples": [
+        {
+          "hanzi": "물 좀 주세요.",
+          "pinyin": "mul jom juseyo.",
+          "translation": {
+            "ru": "Дайте, пожалуйста, воды.",
+            "kk": "Су беріңізші.",
+            "en": "Some water, please."
+          }
+        },
+        {
+          "hanzi": "여기 앉으세요.",
+          "pinyin": "yeogi anjeuseyo.",
+          "translation": {
+            "ru": "Садитесь сюда.",
+            "kk": "Осында отырыңыз.",
+            "en": "Please sit here."
+          }
+        },
+        {
+          "hanzi": "사진을 찍어 주세요.",
+          "pinyin": "sajineul jjigeo juseyo.",
+          "translation": {
+            "ru": "Сфотографируйте меня, пожалуйста.",
+            "kk": "Мені суретке түсіріп жіберіңізші.",
+            "en": "Please take a photo of me."
+          }
+        }
+      ],
+      "lesson": "ko-t1-requests"
+    },
+    {
+      "id": "dont-jima",
+      "group": "wishes",
+      "form": "V + 지 마세요",
+      "title": {
+        "ru": "Не делайте",
+        "kk": "Істемеңіз",
+        "en": "Do not"
+      },
+      "text": {
+        "ru": "Просьба или запрет: глагол без 다 + 지 마세요. С друзьями — 지 마.",
+        "kk": "Өтініш не тыйым: 다-сыз етістік + 지 마세요. Достармен — 지 마.",
+        "en": "A request or a ban: the verb without 다 + 지 마세요. With friends, 지 마."
+      },
+      "examples": [
+        {
+          "hanzi": "걱정하지 마세요.",
+          "pinyin": "geokjeonghaji maseyo.",
+          "translation": {
+            "ru": "Не беспокойтесь.",
+            "kk": "Уайымдамаңыз.",
+            "en": "Do not worry."
+          }
+        },
+        {
+          "hanzi": "여기에서 사진을 찍지 마세요.",
+          "pinyin": "yeogieseo sajineul jjikji maseyo.",
+          "translation": {
+            "ru": "Не фотографируйте здесь.",
+            "kk": "Мұнда суретке түсірмеңіз.",
+            "en": "Do not take photos here."
+          }
+        }
+      ],
+      "lesson": "ko-t1-requests"
+    },
+    {
+      "id": "want-sipda",
+      "group": "wishes",
+      "form": "V + 고 싶어요",
+      "title": {
+        "ru": "Хочу",
+        "kk": "Қалаймын",
+        "en": "I want to"
+      },
+      "text": {
+        "ru": "Глагол + 고 싶어요 — «хочу сделать». О другом человеке: 고 싶어 해요. Если хочется вещь, а не действие, говорят 갖고 싶어요 или называют действие: 커피를 마시고 싶어요.",
+        "kk": "Етістік + 고 싶어요 — «істегім келеді». Басқа адам туралы: 고 싶어 해요. Әрекет емес, зат керек болса, 갖고 싶어요 дейді немесе әрекетті айтады: 커피를 마시고 싶어요.",
+        "en": "Verb + 고 싶어요 means “I want to do”. About someone else: 고 싶어 해요. If you want a thing, say 갖고 싶어요 or name the action: 커피를 마시고 싶어요."
+      },
+      "examples": [
+        {
+          "hanzi": "한국에 가고 싶어요.",
+          "pinyin": "hanguge gago sipeoyo.",
+          "translation": {
+            "ru": "Хочу поехать в Корею.",
+            "kk": "Кореяға барғым келеді.",
+            "en": "I want to go to Korea."
+          }
+        },
+        {
+          "hanzi": "동생은 가수가 되고 싶어 해요.",
+          "pinyin": "dongsaengeun gasuga doego sipeo haeyo.",
+          "translation": {
+            "ru": "Младший брат хочет стать певцом.",
+            "kk": "Інім әнші болғысы келеді.",
+            "en": "My brother wants to be a singer."
+          }
+        }
+      ],
+      "lesson": "ko-t1-want"
+    },
+    {
+      "id": "shall-we",
+      "group": "wishes",
+      "form": "V + (으)ㄹ까요?",
+      "title": {
+        "ru": "Может, сделаем?",
+        "kk": "Істейік пе?",
+        "en": "Shall we?"
+      },
+      "text": {
+        "ru": "Предложение сделать вместе или совет «мне сделать?»: 갈까요? «Пойдём?», 먹을까요? «Поедим?» Ответ: 네, 가요 или 좋아요.",
+        "kk": "Бірге істеуді ұсыну немесе «мен істейін бе?» деген сұрақ: 갈까요? «Барайық па?», 먹을까요? «Жейік пе?» Жауабы: 네, 가요 немесе 좋아요.",
+        "en": "Suggesting something together, or “shall I?”: 갈까요? “Shall we go?”, 먹을까요? “Shall we eat?” Reply: 네, 가요 or 좋아요."
+      },
+      "examples": [
+        {
+          "hanzi": "같이 영화를 볼까요?",
+          "pinyin": "gachi yeonghwareul bolkkayo?",
+          "translation": {
+            "ru": "Посмотрим вместе фильм?",
+            "kk": "Бірге фильм көрейік пе?",
+            "en": "Shall we watch a film together?"
+          }
+        },
+        {
+          "hanzi": "몇 시에 만날까요?",
+          "pinyin": "myeot sie mannalkkayo?",
+          "translation": {
+            "ru": "Во сколько встретимся?",
+            "kk": "Нешеде кездесейік?",
+            "en": "What time shall we meet?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-invite"
+    },
+    {
+      "id": "future-geoyeyo",
+      "group": "wishes",
+      "form": "V + (으)ㄹ 거예요",
+      "title": {
+        "ru": "План и будущее",
+        "kk": "Жоспар және келер шақ",
+        "en": "Plans and future"
+      },
+      "text": {
+        "ru": "«Собираюсь, буду»: 갈 거예요, 먹을 거예요. О другом человеке или погоде — предположение: 비가 올 거예요 «наверное, пойдёт дождь». Произносите [꺼예요].",
+        "kk": "«Істемекпін, істеймін»: 갈 거예요, 먹을 거예요. Басқа адам не ауа райы туралы — болжам: 비가 올 거예요 «жаңбыр жауатын шығар». [꺼예요] деп айтыңыз.",
+        "en": "“I am going to”: 갈 거예요, 먹을 거예요. About another person or the weather it is a guess: 비가 올 거예요 “it will probably rain”. Say [꺼예요]."
+      },
+      "examples": [
+        {
+          "hanzi": "주말에 쉴 거예요.",
+          "pinyin": "jumare swil geoyeyo.",
+          "translation": {
+            "ru": "В выходные буду отдыхать.",
+            "kk": "Демалыста дем аламын.",
+            "en": "I am going to rest at the weekend."
+          }
+        },
+        {
+          "hanzi": "내일은 추울 거예요.",
+          "pinyin": "naeireun chuul geoyeyo.",
+          "translation": {
+            "ru": "Завтра будет холодно.",
+            "kk": "Ертең суық болады.",
+            "en": "It will be cold tomorrow."
+          }
+        }
+      ],
+      "lesson": "ko-t1-plans"
+    },
+    {
+      "id": "promise-lge",
+      "group": "wishes",
+      "form": "V + (으)ㄹ게요",
+      "title": {
+        "ru": "Обещаю сделать",
+        "kk": "Істеймін деп уәде беру",
+        "en": "I will, I promise"
+      },
+      "text": {
+        "ru": "Решение или обещание, которое касается собеседника: 전화할게요 «я позвоню вам». Только о себе и только не в вопросе. Произносите [께요].",
+        "kk": "Әңгімелесушіге қатысты шешім не уәде: 전화할게요 «мен сізге қоңырау шаламын». Тек өзі туралы және сұрақта қолданылмайды. [께요] деп айтыңыз.",
+        "en": "A decision or promise that concerns the listener: 전화할게요 “I will call you”. Only about yourself and never in a question. Say [께요]."
+      },
+      "examples": [
+        {
+          "hanzi": "제가 전화할게요.",
+          "pinyin": "jega jeonhwahalgeyo.",
+          "translation": {
+            "ru": "Я вам позвоню.",
+            "kk": "Мен сізге қоңырау шаламын.",
+            "en": "I will call you."
+          }
+        },
+        {
+          "hanzi": "내일 일찍 올게요.",
+          "pinyin": "naeil iljjik olgeyo.",
+          "translation": {
+            "ru": "Завтра приду рано.",
+            "kk": "Ертең ерте келемін.",
+            "en": "I will come early tomorrow."
+          }
+        }
+      ],
+      "lesson": "ko-t1-plans"
+    },
+    {
+      "id": "can-su",
+      "group": "wishes",
+      "form": "V + (으)ㄹ 수 있어요 / 없어요",
+      "title": {
+        "ru": "Могу и не могу",
+        "kk": "Істей аламын, алмаймын",
+        "en": "Can and cannot"
+      },
+      "text": {
+        "ru": "Умение или возможность: буквально «есть способ». 할 수 있어요 «могу», 할 수 없어요 «не могу». Произносите [할 쑤 이써요].",
+        "kk": "Қабілет не мүмкіндік: сөзбе-сөз «амал бар». 할 수 있어요 «істей аламын», 할 수 없어요 «істей алмаймын». [할 쑤 이써요] деп айтыңыз.",
+        "en": "Skill or possibility, literally “there is a way”. 할 수 있어요 “I can”, 할 수 없어요 “I cannot”. Say [할 쑤 이써요]."
+      },
+      "examples": [
+        {
+          "hanzi": "한글을 읽을 수 있어요.",
+          "pinyin": "hangeureul ilgeul su isseoyo.",
+          "translation": {
+            "ru": "Я могу читать на хангыле.",
+            "kk": "Хангыльмен оқи аламын.",
+            "en": "I can read Hangul."
+          }
+        },
+        {
+          "hanzi": "오늘은 만날 수 없어요.",
+          "pinyin": "oneureun mannal su eopseoyo.",
+          "translation": {
+            "ru": "Сегодня не могу встретиться.",
+            "kk": "Бүгін кездесе алмаймын.",
+            "en": "I cannot meet today."
+          }
+        }
+      ],
+      "lesson": "ko-t1-ability"
+    },
+    {
+      "id": "must-may",
+      "group": "wishes",
+      "form": "아/어야 해요, 아/어도 돼요, (으)면 안 돼요",
+      "title": {
+        "ru": "Надо, можно, нельзя",
+        "kk": "Керек, болады, болмайды",
+        "en": "Must, may, must not"
+      },
+      "text": {
+        "ru": "Надо: 가야 해요. Можно: 가도 돼요 — буквально «даже если пойдёшь, годится». Нельзя: 가면 안 돼요 — «если пойдёшь, не годится». Казахские «баруға болады» и «баруға болмайды» — про то же.",
+        "kk": "Керек: 가야 해요. Болады: 가도 돼요 — сөзбе-сөз «барсаң да болады». Болмайды: 가면 안 돼요 — «барсаң болмайды».",
+        "en": "Must: 가야 해요. May: 가도 돼요, literally “even if you go, it is fine”. Must not: 가면 안 돼요, “if you go, it is not fine”."
+      },
+      "examples": [
+        {
+          "hanzi": "약을 먹어야 해요.",
+          "pinyin": "yageul meogeoya haeyo.",
+          "translation": {
+            "ru": "Нужно принять лекарство.",
+            "kk": "Дәрі ішу керек.",
+            "en": "I must take medicine."
+          }
+        },
+        {
+          "hanzi": "여기 앉아도 돼요?",
+          "pinyin": "yeogi anjado dwaeyo?",
+          "translation": {
+            "ru": "Можно здесь сесть?",
+            "kk": "Осында отыруға бола ма?",
+            "en": "May I sit here?"
+          }
+        },
+        {
+          "hanzi": "여기에서 담배를 피우면 안 돼요.",
+          "pinyin": "yeogieseo dambaereul piumyeon an dwaeyo.",
+          "translation": {
+            "ru": "Здесь нельзя курить.",
+            "kk": "Мұнда темекі шегуге болмайды.",
+            "en": "You must not smoke here."
+          }
+        }
+      ],
+      "lesson": "ko-t1-rules"
+    },
+    {
+      "id": "try-boda",
+      "group": "wishes",
+      "form": "V + 아/어 보세요, 아/어 봤어요",
+      "title": {
+        "ru": "Попробуйте",
+        "kk": "Істеп көріңіз",
+        "en": "Try doing"
+      },
+      "text": {
+        "ru": "Глагол + 아/어 보다 — «попробовать сделать», как казахское «істеп көру». В прошедшем — опыт: 가 봤어요 «я там бывал».",
+        "kk": "Етістік + 아/어 보다 — дәл қазақша «істеп көру». Өткен шақта — тәжірибе: 가 봤어요 «барып көрдім».",
+        "en": "Verb + 아/어 보다 means “to try doing”. In the past it is experience: 가 봤어요 “I have been there”."
+      },
+      "examples": [
+        {
+          "hanzi": "이 김치를 먹어 보세요.",
+          "pinyin": "i gimchireul meogeo boseyo.",
+          "translation": {
+            "ru": "Попробуйте это кимчи.",
+            "kk": "Мына кимчиді жеп көріңіз.",
+            "en": "Try this kimchi."
+          }
+        },
+        {
+          "hanzi": "한복을 입어 봤어요?",
+          "pinyin": "hanbogeul ibeo bwasseoyo?",
+          "translation": {
+            "ru": "Вы когда-нибудь надевали ханбок?",
+            "kk": "Ханбок киіп көрдіңіз бе?",
+            "en": "Have you ever worn a hanbok?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-ability"
+    },
+    {
+      "id": "go-and",
+      "group": "links",
+      "form": "V/A + 고",
+      "title": {
+        "ru": "«И» между действиями",
+        "kk": "Әрекеттер арасындағы «және»",
+        "en": "“And” between actions"
+      },
+      "text": {
+        "ru": "고 соединяет два действия или признака: 싸고 맛있어요 «дёшево и вкусно». Для действий — ещё и порядок: 숙제를 하고 자요 «сделаю уроки и лягу». Время ставят только в конце.",
+        "kk": "고 екі әрекетті не сипатты біріктіреді: 싸고 맛있어요 «арзан әрі дәмді». Әрекеттерде ретін де білдіреді: 숙제를 하고 자요 «сабағымды жасап, ұйықтаймын». Шақ тек соңында қойылады.",
+        "en": "고 joins two actions or qualities: 싸고 맛있어요 “cheap and tasty”. For actions it also shows order: 숙제를 하고 자요 “I do my homework and go to bed”. Tense goes only at the end."
+      },
+      "examples": [
+        {
+          "hanzi": "이 식당은 싸고 맛있어요.",
+          "pinyin": "i sikdangeun ssago masisseoyo.",
+          "translation": {
+            "ru": "В этом кафе дёшево и вкусно.",
+            "kk": "Бұл асхана арзан әрі дәмді.",
+            "en": "This place is cheap and good."
+          }
+        },
+        {
+          "hanzi": "밥을 먹고 커피를 마셨어요.",
+          "pinyin": "babeul meokgo keopireul masyeosseoyo.",
+          "translation": {
+            "ru": "Я поел и выпил кофе.",
+            "kk": "Тамақ жеп, кофе іштім.",
+            "en": "I ate and had coffee."
+          }
+        }
+      ],
+      "lesson": "ko-t1-linking"
+    },
+    {
+      "id": "but-jiman",
+      "group": "links",
+      "form": "V/A + 지만",
+      "title": {
+        "ru": "«Но»",
+        "kk": "«Бірақ»",
+        "en": "“But”"
+      },
+      "text": {
+        "ru": "지만 присоединяется к глаголу или прилагательному без 다: 비싸지만 좋아요 «дорого, но хорошо». Прошедшее: 갔지만. Отдельным предложением — 하지만.",
+        "kk": "지만 다-сыз етістікке не сын есімге жалғанады: 비싸지만 좋아요 «қымбат, бірақ жақсы». Өткен шақ: 갔지만. Бөлек сөйлемде — 하지만.",
+        "en": "지만 joins a verb or adjective without 다: 비싸지만 좋아요 “expensive but good”. Past: 갔지만. As a separate sentence, 하지만."
+      },
+      "examples": [
+        {
+          "hanzi": "한국어는 어렵지만 재미있어요.",
+          "pinyin": "hangugeoneun eoryeopjiman jaemiisseoyo.",
+          "translation": {
+            "ru": "Корейский трудный, но интересный.",
+            "kk": "Корей тілі қиын, бірақ қызық.",
+            "en": "Korean is difficult but interesting."
+          }
+        }
+      ],
+      "lesson": "ko-t1-linking"
+    },
+    {
+      "id": "because-aseo",
+      "group": "links",
+      "form": "V/A + 아서 / 어서",
+      "title": {
+        "ru": "Потому что; и затем",
+        "kk": "Сондықтан; содан соң",
+        "en": "Because; and then"
+      },
+      "text": {
+        "ru": "Причина: 바빠서 못 가요 «занят, поэтому не могу». Или действие, без которого нет второго: 친구를 만나서 영화를 봤어요 «встретил друга и (с ним) посмотрел фильм». Перед 아서/어서 прошедшее время не ставят, просьба после него невозможна.",
+        "kk": "Себеп: 바빠서 못 가요 «қолым бос емес, сондықтан бара алмаймын». Немесе екінші әрекетке жол ашатын бірінші әрекет: 친구를 만나서 영화를 봤어요 «досымды кездестіріп, фильм көрдік». 아서/어서 алдында өткен шақ қойылмайды, одан кейін өтініш айтылмайды.",
+        "en": "A reason: 바빠서 못 가요 “I am busy, so I cannot go”. Or an action the second one depends on: 친구를 만나서 영화를 봤어요 “I met a friend and we watched a film”. No past tense before 아서/어서 and no request after it."
+      },
+      "examples": [
+        {
+          "hanzi": "머리가 아파서 약을 먹었어요.",
+          "pinyin": "meoriga apaseo yageul meogeosseoyo.",
+          "translation": {
+            "ru": "Болела голова, поэтому я выпил лекарство.",
+            "kk": "Басым ауырып, дәрі іштім.",
+            "en": "I had a headache, so I took medicine."
+          }
+        },
+        {
+          "hanzi": "늦어서 죄송합니다.",
+          "pinyin": "neujeoseo joesonghamnida.",
+          "translation": {
+            "ru": "Простите за опоздание.",
+            "kk": "Кешіккеніме кешіріңіз.",
+            "en": "Sorry for being late."
+          }
+        }
+      ],
+      "lesson": "ko-t1-reasons"
+    },
+    {
+      "id": "because-nikka",
+      "group": "links",
+      "form": "V/A + (으)니까",
+      "title": {
+        "ru": "Причина для просьбы",
+        "kk": "Өтініштің себебі",
+        "en": "A reason for a request"
+      },
+      "text": {
+        "ru": "Если дальше просьба или предложение, причину выражают через 니까/으니까: 비가 오니까 택시를 타세요 «идёт дождь, поэтому возьмите такси». Прошедшее время возможно: 왔으니까.",
+        "kk": "Әрі қарай өтініш не ұсыныс айтылса, себеп 니까/으니까 арқылы беріледі: 비가 오니까 택시를 타세요 «жаңбыр жауып тұр, таксиге отырыңыз». Өткен шақ болады: 왔으니까.",
+        "en": "If a request or suggestion follows, give the reason with 니까/으니까: 비가 오니까 택시를 타세요 “it is raining, so take a taxi”. The past is possible: 왔으니까."
+      },
+      "examples": [
+        {
+          "hanzi": "추우니까 문을 닫아 주세요.",
+          "pinyin": "chuunikka muneul dada juseyo.",
+          "translation": {
+            "ru": "Холодно, закройте, пожалуйста, дверь.",
+            "kk": "Суық, есікті жауып жіберіңізші.",
+            "en": "It is cold, so please close the door."
+          }
+        },
+        {
+          "hanzi": "시간이 없으니까 빨리 가요.",
+          "pinyin": "sigani eopseunikka ppalli gayo.",
+          "translation": {
+            "ru": "Времени нет, пойдём быстрее.",
+            "kk": "Уақыт жоқ, тез барайық.",
+            "en": "There is no time, so let us hurry."
+          }
+        }
+      ],
+      "lesson": "ko-t1-reasons"
+    },
+    {
+      "id": "if-myeon",
+      "group": "links",
+      "form": "V/A + (으)면",
+      "title": {
+        "ru": "Если, когда",
+        "kk": "Егер, -са/-се",
+        "en": "If, when"
+      },
+      "text": {
+        "ru": "면 после гласной и ㄹ, 으면 после других согласных: 시간이 있으면 오세요 «если есть время, приходите». Точная пара казахскому «-са/-се».",
+        "kk": "Дауысты мен ㄹ-дан кейін 면, басқа дауыссыздан кейін 으면: 시간이 있으면 오세요 «уақытыңыз болса, келіңіз». Қазақша «-са/-се» жұрнағының дәл сыңары.",
+        "en": "면 after a vowel or ㄹ, 으면 after other consonants: 시간이 있으면 오세요 “come if you have time”."
+      },
+      "examples": [
+        {
+          "hanzi": "비가 오면 집에 있을 거예요.",
+          "pinyin": "biga omyeon jibe isseul geoyeyo.",
+          "translation": {
+            "ru": "Если пойдёт дождь, останусь дома.",
+            "kk": "Жаңбыр жауса, үйде боламын.",
+            "en": "If it rains, I will stay at home."
+          }
+        },
+        {
+          "hanzi": "돈이 많으면 뭐 하고 싶어요?",
+          "pinyin": "doni maneumyeon mwo hago sipeoyo?",
+          "translation": {
+            "ru": "Что бы вы хотели сделать, если бы было много денег?",
+            "kk": "Ақшаңыз көп болса, не істегіңіз келеді?",
+            "en": "What would you like to do if you had a lot of money?"
+          }
+        }
+      ],
+      "lesson": "ko-t1-if"
+    },
+    {
+      "id": "purpose-reo",
+      "group": "links",
+      "form": "V + (으)러 가요 / 와요",
+      "title": {
+        "ru": "Иду, чтобы…",
+        "kk": "…үшін барамын",
+        "en": "Going in order to"
+      },
+      "text": {
+        "ru": "Цель движения, только с глаголами «идти, приходить, посещать»: 밥을 먹으러 가요 «иду поесть».",
+        "kk": "Қозғалыс мақсаты, тек «бару, келу» етістіктерімен: 밥을 먹으러 가요 «тамақ ішуге барамын».",
+        "en": "The purpose of going, only with verbs of movement: 밥을 먹으러 가요 “I am going to eat”."
+      },
+      "examples": [
+        {
+          "hanzi": "책을 빌리러 도서관에 가요.",
+          "pinyin": "chaegeul billireo doseogwane gayo.",
+          "translation": {
+            "ru": "Иду в библиотеку взять книгу.",
+            "kk": "Кітап алуға кітапханаға барамын.",
+            "en": "I am going to the library to borrow a book."
+          }
+        },
+        {
+          "hanzi": "친구를 만나러 왔어요.",
+          "pinyin": "chingureul mannareo wasseoyo.",
+          "translation": {
+            "ru": "Я пришёл встретиться с другом.",
+            "kk": "Досымды көруге келдім.",
+            "en": "I came to meet a friend."
+          }
+        }
+      ],
+      "lesson": "ko-t1-want"
+    },
+    {
+      "id": "before-after",
+      "group": "links",
+      "form": "V + 기 전에, V + (으)ㄴ 후에, V + (으)ㄹ 때",
+      "title": {
+        "ru": "До, после, во время",
+        "kk": "Дейін, кейін, кезінде",
+        "en": "Before, after, while"
+      },
+      "text": {
+        "ru": "До: 자기 전에 «перед сном». После: 먹은 후에 «после того как поел». Когда: 쉴 때 «когда отдыхаю». С существительным: 식사 전에, 수업 후에, 방학 때.",
+        "kk": "Дейін: 자기 전에 «ұйықтар алдында». Кейін: 먹은 후에 «жегеннен кейін». Кезінде: 쉴 때 «демалғанда». Зат есіммен: 식사 전에, 수업 후에, 방학 때.",
+        "en": "Before: 자기 전에 “before going to bed”. After: 먹은 후에 “after eating”. When: 쉴 때 “when I rest”. With a noun: 식사 전에, 수업 후에, 방학 때."
+      },
+      "examples": [
+        {
+          "hanzi": "자기 전에 책을 읽어요.",
+          "pinyin": "jagi jeone chaegeul ilgeoyo.",
+          "translation": {
+            "ru": "Перед сном читаю.",
+            "kk": "Ұйықтар алдында кітап оқимын.",
+            "en": "I read before going to bed."
+          }
+        },
+        {
+          "hanzi": "수업이 끝난 후에 만나요.",
+          "pinyin": "sueobi kkeunnan hue mannayo.",
+          "translation": {
+            "ru": "Встретимся после занятий.",
+            "kk": "Сабақ біткен соң кездесейік.",
+            "en": "Let us meet after class."
+          }
+        },
+        {
+          "hanzi": "시간이 있을 때 전화하세요.",
+          "pinyin": "sigani isseul ttae jeonhwahaseyo.",
+          "translation": {
+            "ru": "Позвоните, когда будет время.",
+            "kk": "Уақытыңыз болғанда қоңырау шалыңыз.",
+            "en": "Call me when you have time."
+          }
+        }
+      ],
+      "lesson": "ko-t1-respect"
+    },
+    {
+      "id": "two-systems",
+      "group": "numbers",
+      "form": "일, 이, 삼 / 하나, 둘, 셋",
+      "title": {
+        "ru": "Два ряда чисел",
+        "kk": "Екі сан қатары",
+        "en": "Two sets of numbers"
+      },
+      "text": {
+        "ru": "Китайские числа (일, 이, 삼) — для денег, дат, минут, этажей и номеров телефонов. Корейские (하나, 둘, 셋) — для счёта вещей и людей, возраста и часов. Перед счётным словом 하나, 둘, 셋, 넷, 스물 превращаются в 한, 두, 세, 네, 스무.",
+        "kk": "Қытай сандары (일, 이, 삼) — ақша, күн, минут, қабат, телефон нөмірі үшін. Төл сандар (하나, 둘, 셋) — зат пен адам санау, жас және сағат үшін. Санау сөзінің алдында 하나, 둘, 셋, 넷, 스물 сөздері 한, 두, 세, 네, 스무 болады.",
+        "en": "Sino-Korean numbers (일, 이, 삼) are for money, dates, minutes, floors and phone numbers. Native ones (하나, 둘, 셋) are for counting things and people, age and hours. Before a counter 하나, 둘, 셋, 넷, 스물 become 한, 두, 세, 네, 스무."
+      },
+      "examples": [
+        {
+          "hanzi": "커피 두 잔 주세요.",
+          "pinyin": "keopi du jan juseyo.",
+          "translation": {
+            "ru": "Два кофе, пожалуйста.",
+            "kk": "Екі кофе беріңізші.",
+            "en": "Two coffees, please."
+          }
+        },
+        {
+          "hanzi": "저는 스무 살이에요.",
+          "pinyin": "jeoneun seumu sarieyo.",
+          "translation": {
+            "ru": "Мне двадцать лет.",
+            "kk": "Мен жиырмадамын.",
+            "en": "I am twenty."
+          }
+        },
+        {
+          "hanzi": "삼 층에 있어요.",
+          "pinyin": "sam cheunge isseoyo.",
+          "translation": {
+            "ru": "На третьем этаже.",
+            "kk": "Үшінші қабатта.",
+            "en": "It is on the third floor."
+          }
+        }
+      ],
+      "lesson": "ko-t1-clock"
+    },
+    {
+      "id": "money",
+      "group": "numbers",
+      "form": "만, 천, 백 + 원",
+      "title": {
+        "ru": "Деньги: считаем десятками тысяч",
+        "kk": "Ақша: он мыңдап санаймыз",
+        "en": "Money: count in ten thousands"
+      },
+      "text": {
+        "ru": "В корейском есть отдельное слово для 10 000 — 만. Поэтому 25 000 — это 이만 오천 («два вана пять тысяч»). «Один» перед 만, 천 и 백 не говорят: 천 원, 만 원.",
+        "kk": "Корей тілінде 10 000-ға бөлек сөз бар — 만. Сондықтан 25 000 — 이만 오천 («екі он мың, бес мың»). 만, 천, 백 алдында «бір» айтылмайды: 천 원, 만 원.",
+        "en": "Korean has a word for 10,000: 만. So 25,000 is 이만 오천 (“two ten-thousands five thousand”). “One” is not said before 만, 천 and 백: 천 원, 만 원."
+      },
+      "examples": [
+        {
+          "hanzi": "얼마예요?",
+          "pinyin": "eolmayeyo?",
+          "translation": {
+            "ru": "Сколько стоит?",
+            "kk": "Қанша тұрады?",
+            "en": "How much is it?"
+          }
+        },
+        {
+          "hanzi": "이만 오천 원이에요.",
+          "pinyin": "iman ocheon wonieyo.",
+          "translation": {
+            "ru": "Двадцать пять тысяч вон.",
+            "kk": "Жиырма бес мың вон.",
+            "en": "It is twenty-five thousand won."
+          }
+        }
+      ],
+      "lesson": "ko-t1-prices"
+    },
+    {
+      "id": "clock",
+      "group": "numbers",
+      "form": "두 시 삼십 분",
+      "title": {
+        "ru": "Который час",
+        "kk": "Сағат неше",
+        "en": "Telling the time"
+      },
+      "text": {
+        "ru": "Часы — корейскими числами, минуты — китайскими: 두 시 십오 분 «2:15». Половина — 반: 세 시 반. Утро и вечер: 오전, 오후.",
+        "kk": "Сағат төл сандармен, минут қытай сандарымен айтылады: 두 시 십오 분 «2:15». Жарым — 반: 세 시 반. Түске дейін және кейін: 오전, 오후.",
+        "en": "Hours take native numbers, minutes Sino-Korean ones: 두 시 십오 분 “2:15”. Half is 반: 세 시 반. Morning and afternoon: 오전, 오후."
+      },
+      "examples": [
+        {
+          "hanzi": "지금 몇 시예요?",
+          "pinyin": "jigeum myeot siyeyo?",
+          "translation": {
+            "ru": "Который сейчас час?",
+            "kk": "Қазір сағат неше?",
+            "en": "What time is it now?"
+          }
+        },
+        {
+          "hanzi": "오후 세 시 반이에요.",
+          "pinyin": "ohu se si banieyo.",
+          "translation": {
+            "ru": "Половина четвёртого дня.",
+            "kk": "Түскі үш жарым.",
+            "en": "It is half past three in the afternoon."
+          }
+        }
+      ],
+      "lesson": "ko-t1-clock"
+    },
+    {
+      "id": "dates",
+      "group": "numbers",
+      "form": "년, 월, 일",
+      "title": {
+        "ru": "Даты: от большого к малому",
+        "kk": "Күн: үлкеннен кішіге",
+        "en": "Dates from big to small"
+      },
+      "text": {
+        "ru": "Сначала год, потом месяц и день, всё китайскими числами: 십이월 이십오일 «25 декабря». Два месяца звучат особо: июнь 유월, октябрь 시월.",
+        "kk": "Алдымен жыл, сосын ай мен күн, бәрі қытай сандарымен: 십이월 이십오일 «25 желтоқсан». Екі ай ерекше айтылады: маусым 유월, қазан 시월.",
+        "en": "Year first, then month and day, all in Sino-Korean numbers: 십이월 이십오일 “25 December”. Two months are special: June is 유월 and October 시월."
+      },
+      "examples": [
+        {
+          "hanzi": "생일이 언제예요?",
+          "pinyin": "saengiri eonjeyeyo?",
+          "translation": {
+            "ru": "Когда у вас день рождения?",
+            "kk": "Туған күніңіз қашан?",
+            "en": "When is your birthday?"
+          }
+        },
+        {
+          "hanzi": "유월 삼일이에요.",
+          "pinyin": "yuwol samirieyo.",
+          "translation": {
+            "ru": "Третьего июня.",
+            "kk": "Үшінші маусым.",
+            "en": "It is on the third of June."
+          }
+        }
+      ],
+      "lesson": "ko-t1-prices"
+    },
+    {
+      "id": "counters",
+      "group": "numbers",
+      "form": "N + 두 개, 세 명, 한 잔",
+      "title": {
+        "ru": "Счётные слова",
+        "kk": "Санау сөздері",
+        "en": "Counters"
+      },
+      "text": {
+        "ru": "Порядок: предмет + корейское число + счётное слово. Вещи — 개, люди — 명 (вежливо 분), животные — 마리, книги — 권, напитки — 잔, бутылки — 병, листы и билеты — 장.",
+        "kk": "Реті: зат + төл сан + санау сөзі. Заттар — 개, адамдар — 명 (сыпайы 분), жануарлар — 마리, кітаптар — 권, сусындар — 잔, бөтелкелер — 병, парақтар мен билеттер — 장.",
+        "en": "Order: thing + native number + counter. Things take 개, people 명 (politely 분), animals 마리, books 권, drinks 잔, bottles 병, sheets and tickets 장."
+      },
+      "examples": [
+        {
+          "hanzi": "사과 세 개 주세요.",
+          "pinyin": "sagwa se gae juseyo.",
+          "translation": {
+            "ru": "Три яблока, пожалуйста.",
+            "kk": "Үш алма беріңізші.",
+            "en": "Three apples, please."
+          }
+        },
+        {
+          "hanzi": "고양이가 한 마리 있어요.",
+          "pinyin": "goyangiga han mari isseoyo.",
+          "translation": {
+            "ru": "У меня одна кошка.",
+            "kk": "Бір мысығым бар.",
+            "en": "I have one cat."
+          }
+        }
+      ],
+      "lesson": "ko-t1-counting"
+    }
+  ]
+}

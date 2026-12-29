@@ -56,7 +56,7 @@ const AppHeader = forwardRef<HTMLElement, {
       <div className="page-container flex h-16 items-center gap-3 tablet:h-[72px] desktop:gap-6">
         <button type="button" className="flex min-h-11 shrink-0 items-center gap-2 rounded-lg" onClick={() => onNavigate('dashboard')}>
           <span aria-hidden="true" lang={course.lang} className="sc-text flex size-9 items-center justify-center rounded-lg bg-primary text-xl font-bold text-primary-foreground">{course.glyph}</span>
-          <span className="text-xl font-bold tracking-tight text-dark-green max-[24rem]:hidden">ZhPath</span><span className="sr-only">{t('Главная')}</span>
+          <span className="text-xl font-bold tracking-tight text-dark-green max-[26rem]:hidden tablet:max-[56rem]:hidden">ZhPath</span><span className="sr-only">{t('Главная')}</span>
         </button>
 
         <nav aria-label={t('Основная навигация')} className="hidden items-center gap-1 tablet:flex">

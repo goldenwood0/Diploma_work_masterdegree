@@ -1,28 +1,29 @@
-// Japanese: sounds and reading rules, JLPT N5 grammar (modules 2 and 3), N5 words by theme and exam practice.
+// Japanese: sounds and reading rules, JLPT N5 grammar (modules 2 and 3) and the whole of N4 to N1 (scripts/ja/n4-*.mjs to n1-*.mjs),
+// words by theme and exam practice.
 // Offline content only: writes docs/ja-content/*.json and src/content/rules/ja.json; never touches the database.
 // DRAFT: needs a teacher's review of Japanese and ru/kk/en (Kazakh was not written by a native speaker).
 // Usage (after server:build): node scripts/ja-lessons.mjs, then python scripts/ja-audio.py for new recordings.
 import { mkdir, writeFile } from 'node:fs/promises';
-import { goal as start, l, match, quiz, reading, vocabulary, writeModule } from './lesson-kit.mjs';
-import { checkReading } from './ja-kit.mjs';
-import { build, dialogueTitle, dictation, fill, listen, matchWords, pick, pickOne, readingTitle, recordings, ruleBlock, spoken, themes, write, writeWord } from './ja/engine.mjs';
+import { l, match, quiz, writeModule } from './lesson-kit.mjs';
+import { build, dictation, fill, listen, matchWords, pick, recordings, themes, write, writeWord } from './ja/engine.mjs';
+import { about, lesson, lessonOf, test } from './ja/lesson.mjs';
+import n4First from './ja/n4-module1.mjs';
+import n4Second from './ja/n4-module2.mjs';
+import n4Third from './ja/n4-module3.mjs';
+import n4Exam from './ja/n4-exam.mjs';
+import n3First from './ja/n3-module1.mjs';
+import n3Second from './ja/n3-module2.mjs';
+import n3Third from './ja/n3-module3.mjs';
+import n3Exam from './ja/n3-exam.mjs';
+import n2First from './ja/n2-module1.mjs';
+import n2Second from './ja/n2-module2.mjs';
+import n2Third from './ja/n2-module3.mjs';
+import n2Exam from './ja/n2-exam.mjs';
+import n1First from './ja/n1-module1.mjs';
+import n1Second from './ja/n1-module2.mjs';
+import n1Third from './ja/n1-module3.mjs';
+import n1Exam from './ja/n1-exam.mjs';
 import { groups, rules } from './ja/rules.mjs';
-
-const lessonOf = {}; // rule id → lesson slug, for links from the rules page
-function lesson(slug, topic, title, { goal, example, words, rules: ruleIds, dialogue, text, minutes = 20 }, tasks) {
-  for (const id of ruleIds) lessonOf[id] ??= slug;
-  for (const [, japanese, kana] of [['', example[0], example[1]], ...dialogue]) if (/\p{Script=Han}/u.test(japanese)) checkReading(japanese, kana);
-  const list = words ? pick(words) : [];
-  return { slug, draft: { title: l(...title), minutes, blocks: [
-    start(l(...goal), example[0], example[1], l(...example.slice(2))),
-    ...(words ? [vocabulary(list)] : []),
-    ...ruleIds.map(ruleBlock),
-    spoken(dialogueTitle, dialogue),
-    ...(text ? [reading(readingTitle, l('Прочитайте текст без перевода, затем проверьте себя. В тесте будет вопрос по этому тексту.', 'Мәтінді аудармасыз оқып, содан кейін өзіңізді тексеріңіз. Тестте осы мәтін бойынша сұрақ болады.', 'Read the text without the translation, then check yourself. The test asks about it.'), text[0], text[1], l(...text.slice(2)))] : []),
-  ], quiz: quiz(tasks(list, topic)) } };
-}
-const test = (slug, title, text, example, minutes, questions) => ({ slug, draft: { title: l(...title), minutes, blocks: [start(l(...text), example[0], example[1], l(...example.slice(2)))], quiz: { ...quiz(questions), kind: 'module' } } });
-const about = (id, topic, prompt, options, note) => pickOne(id, topic, 'reading', l(...prompt), options, l(...note));
 
 // ───────────── Sounds and reading
 const sounds = [
@@ -367,9 +368,13 @@ const module3 = [
   ]),
 ];
 
-// ───────────── N5 words by theme: tasks are built from the list
+// ───────────── Words by theme: tasks are built from the list
 const at = (list, seed, count) => Array.from({ length: count }, (_, i) => list[(seed + i * 5) % list.length]);
-const wordLessons = themes.map(theme => {
+/** A theme of more than 32 words becomes two lessons; N5 and N4 keep one lesson per theme. */
+const lessonsOfTheme = theme => { if (theme.level === 'n5' || theme.level === 'n4' || theme.words.length <= 32) return [theme];
+  const half = Math.ceil(theme.words.length / 2);
+  return [0, 1].map(i => ({ ...theme, id: `${theme.id}-${i + 1}`, title: l(...['ru', 'kk', 'en'].map(lang => `${theme.title[lang]} (${i + 1})`)), words: theme.words.slice(i * half, (i + 1) * half) })); };
+const wordLessons = level => themes.filter(theme => theme.level === level).flatMap(lessonsOfTheme).map(theme => {
   const { id, topic, words } = theme, plain = words.filter(word => !word.hanzi.startsWith('〜')), kanji = plain.filter(word => /\p{Script=Han}/u.test(word.hanzi));
   const unique = (word, others, key) => [word, ...others.filter(other => key(other) !== key(word))].filter((x, i, all) => all.findIndex(y => key(y) === key(x)) === i);
   const half = Math.ceil(words.length / 2), title = part => l(`${theme.title.ru}: часть ${part}`, `${theme.title.kk}: ${part}-бөлім`, `${theme.title.en}: part ${part}`);
@@ -379,7 +384,7 @@ const wordLessons = themes.map(theme => {
   const read = (key, index) => { const word = kanji[index % kanji.length], other = unique(word, [...kanji.slice(index + 1), ...kanji], w => w.pinyin).slice(0, 4);
     return { ...about(`w-${id}-${key}`, topic, [`Как читается ${word.hanzi}?`, `${word.hanzi} қалай оқылады?`, `How is ${word.hanzi} read?`], other.map(w => w.pinyin), ['ru', 'kk', 'en'].map(lang => `${word.hanzi} ${word.pinyin} — ${word.translation[lang]}`)) }; };
   const tasks = [matchWords(`w-${id}-m1`, topic, at(pool, 0, 5)), matchWords(`w-${id}-m2`, topic, at(pool, 2, 5)), hear('l1', 1), hear('l2', 8), ...(kanji.length > 3 ? [read('r1', 3), read('r2', kanji.length - 2)] : []), dictation(`w-${id}-d`, topic, voiced[6 % voiced.length]), writeWord(`w-${id}-w`, topic, voiced[10 % voiced.length])];
-  return { slug: `ja-n5-words-${id}`, draft: { title: theme.title, minutes: 10, blocks: [
+  return { slug: `ja-${level}-words-${id.replace(/^n\d-/, '')}`, draft: { title: theme.title, minutes: 10, blocks: [
     { kind: 'vocabulary', content: { title: title(1), words: words.slice(0, half) } }, { kind: 'vocabulary', content: { title: title(2), words: words.slice(half) } },
   ], quiz: quiz(tasks) } };
 });
@@ -431,7 +436,11 @@ const exam = [
   ]),
 ];
 
-const files = [['sounds', 'ja-sounds', sounds], ['n5-module2', 'ja-n5-second', module2], ['n5-module3', 'ja-n5-third', module3], ['n5-words', 'ja-n5-words', wordLessons], ['n5-exam', 'ja-n5-exam', exam]];
+const files = [['sounds', 'ja-sounds', sounds], ['n5-module2', 'ja-n5-second', module2], ['n5-module3', 'ja-n5-third', module3], ['n5-words', 'ja-n5-words', wordLessons('n5')], ['n5-exam', 'ja-n5-exam', exam],
+  ['n4-module1', 'ja-n4-first', n4First], ['n4-module2', 'ja-n4-second', n4Second], ['n4-module3', 'ja-n4-third', n4Third], ['n4-words', 'ja-n4-words', wordLessons('n4')], ['n4-exam', 'ja-n4-exam', n4Exam],
+  ['n3-module1', 'ja-n3-first', n3First], ['n3-module2', 'ja-n3-second', n3Second], ['n3-module3', 'ja-n3-third', n3Third], ['n3-words', 'ja-n3-words', wordLessons('n3')], ['n3-exam', 'ja-n3-exam', n3Exam],
+  ['n2-module1', 'ja-n2-first', n2First], ['n2-module2', 'ja-n2-second', n2Second], ['n2-module3', 'ja-n2-third', n2Third], ['n2-words', 'ja-n2-words', wordLessons('n2')], ['n2-exam', 'ja-n2-exam', n2Exam],
+  ['n1-module1', 'ja-n1-first', n1First], ['n1-module2', 'ja-n1-second', n1Second], ['n1-module3', 'ja-n1-third', n1Third], ['n1-words', 'ja-n1-words', wordLessons('n1')], ['n1-exam', 'ja-n1-exam', n1Exam]];
 for (const [name, unit, lessons] of files) await writeModule(`docs/ja-content/${name}.json`, unit, lessons);
 // Rules that module 1 or a later lesson explains first; every rule links to a lesson.
 const missing = rules.filter(rule => !lessonOf[rule.id]); if (missing.length) throw new Error(`Rules without a lesson: ${missing.map(rule => rule.id)}`);

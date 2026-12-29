@@ -25,7 +25,8 @@ LEVEL = sys.argv[1] if len(sys.argv) > 1 else '1'
 if LEVEL != '1':
     MODULES = {'2': ['1–5', '6–10', '11–14'], '3': ['1–5', '6–10', '11–15', '16–20', '21–25'],
                '4': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(10)],
-               '5': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(22)]}[LEVEL]
+               '5': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(22)],
+               '6': [f'{n * 5 + 1}–{n * 5 + 5}' for n in range(41)]}[LEVEL]
     FILES = [(f'HSK {LEVEL}, модуль {n} (уроки {lessons} и тест)', f'docs/hsk{LEVEL}-content/module{n}.json')
              for n, lessons in enumerate(MODULES, 1)]
     OUT = sys.argv[2]

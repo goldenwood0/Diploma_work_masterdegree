@@ -33,7 +33,7 @@ export default function MemoryHint({ card, memory, onNote }: { card: Card; memor
     </li>)}
       <li className="flex items-center gap-2"><span aria-hidden="true" className="text-2xl text-muted-foreground">=</span><Tile image={memory.image} language={card.language} text={card.content.hanzi} meaning={card.content.translation[lang]} result /></li>
     </ul>}
-    {memory?.hint && <><p className="text-lg leading-relaxed">{memory.hint[lang]}</p><p className="text-xs text-muted-foreground">{t('Это образ для запоминания, а не история иероглифа.')}</p></>}
+    {memory?.hint && <><p className="text-lg leading-relaxed">{memory.hint[lang]}</p>{card.language !== 'ko' && <p className="text-xs text-muted-foreground">{t('Это образ для запоминания, а не история иероглифа.')}</p>}</>}
     {card.note && <p className="border-l-4 border-primary pl-3"><span className="text-sm text-muted-foreground">{t('Моя ассоциация')}: </span>{card.note}</p>}
     <details>
       <summary className="cursor-pointer py-2.5 text-sm text-primary underline">{t(card.note ? 'Изменить мою ассоциацию' : 'Придумать свою ассоциацию')}</summary>

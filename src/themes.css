@@ -19,6 +19,7 @@
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
+  --font-ko: 'Noto Sans KR', var(--font-sans);
   --radius-lg: 0.5rem;
   --radius-xl: 1rem;
   --radius-2xl: 1.5rem;
@@ -77,6 +78,7 @@
   --font-heading: 'Noto Serif', serif;
   --font-sc: 'Noto Serif SC', 'Noto Sans SC', serif;
   --font-ja: 'Noto Serif JP', 'Noto Sans JP', serif;
+  --font-ko: 'Noto Serif KR', 'Noto Sans KR', serif;
   --radius-lg: 0.125rem;
   --radius-xl: 0.25rem;
   --radius-2xl: 0.375rem;
@@ -135,6 +137,7 @@
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
+  --font-ko: 'Noto Sans KR', var(--font-sans);
   --radius-lg: 0.375rem;
   --radius-xl: 0.75rem;
   --radius-2xl: 1rem;
@@ -193,6 +196,7 @@
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
+  --font-ko: 'Noto Sans KR', var(--font-sans);
   --radius-lg: 0.75rem;
   --radius-xl: 1.25rem;
   --radius-2xl: 2rem;

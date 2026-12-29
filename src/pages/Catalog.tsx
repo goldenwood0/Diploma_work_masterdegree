@@ -21,6 +21,16 @@ const MOBILE_PAGE = 4
 
 // ПР4 user flow: «из урока — к поиску». The search and filters survive a trip to a lesson
 // and back within this browser tab; the header search still wins with its own ?q=.
+const pilot: Record<CourseLanguage, string> = {
+  zh: "Пилотный курс HSK. Материалы проходят методическую проверку.",
+  ja: "Пилотный курс японского: кана, JLPT N5, N4, N3, N2 и N1. Материалы проходят методическую проверку.",
+  ko: "Пилотный курс корейского: хангыль и TOPIK 1. Материалы проходят методическую проверку.",
+}
+const searchHint: Record<CourseLanguage, string> = {
+  zh: "Пиньинь можно вводить без тонов.",
+  ja: "Ищите по кандзи, кане или переводу.",
+  ko: "Ищите по хангылю, чтению латиницей или переводу.",
+}
 // Each course language keeps its own view: level numbers mean different exams.
 const viewKey = (language: CourseLanguage) => language === "zh" ? "zhpath:catalog-view" : `zhpath:catalog-view:${language}`
 type View = { query: string; levels: number[]; status: Status; sort: Sort }
@@ -156,9 +166,9 @@ export default function Catalog({
         </nav>
         <h1 className="text-3xl font-bold text-dark-green tablet:text-4xl">{t("Курсы")}</h1>
         <p className="text-muted-foreground tablet:text-lg">
-          {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана и JLPT N5. Материалы проходят методическую проверку.")}
+          {t(pilot[course.language])}
         </p>
-        {course.language === "ja" && <div className="flex flex-wrap gap-2 pt-1"><a href="#/kana" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
+        {course.language !== "zh" && <div className="flex flex-wrap gap-2 pt-1"><a href={course.language === "ko" ? "#/hangul" : "#/kana"} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t(course.language === "ko" ? "Таблица хангыля" : "Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
       {!simple && <LanguageIntroLink />}
 
@@ -383,7 +393,7 @@ function FilterFields({ prefix, searchRef, query, onQuery, levelNumbers, levels,
             placeholder={t(course.language === "zh" ? "Название, слово или пиньинь" : "Название, слово или чтение")} aria-describedby={`${prefix}-search-hint`}
             className="min-w-0 flex-1 bg-transparent py-2 outline-none placeholder:text-muted-foreground" />
         </span>
-        <span id={`${prefix}-search-hint`} className="block text-sm text-muted-foreground">{t(course.language === "zh" ? "Пиньинь можно вводить без тонов." : "Ищите по кандзи, кане или переводу.")}</span>
+        <span id={`${prefix}-search-hint`} className="block text-sm text-muted-foreground">{t(searchHint[course.language])}</span>
       </label>
       <fieldset className="space-y-1">
         <legend className="mb-2 font-bold text-dark-green">{t("Уровень")}</legend>

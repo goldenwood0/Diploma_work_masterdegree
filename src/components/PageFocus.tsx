@@ -4,7 +4,7 @@ import { useLanguage } from '../i18n/LanguageProvider';
 
 const titles: Partial<Record<Screen | 'not-found', string>> = {
   dashboard: 'Главная', catalog: 'Курсы', intro: 'О языке', lesson: 'Урок', profile: 'Профиль', card: 'Карточка друга',
-  dictionary: 'Словарь', rules: 'Правила', accessibility: 'Специальные возможности', reviews: 'Повторение',
+  dictionary: 'Словарь', rules: 'Правила', kana: 'Таблица каны', hangul: 'Таблица хангыля', accessibility: 'Специальные возможности', reviews: 'Повторение',
   content: 'Управление уроками', users: 'Пользователи и роли', media: 'Медиатека', login: 'Войти', register: 'Создать аккаунт',
   forgotPassword: 'Восстановить доступ', resetPassword: 'Новый пароль', verifyEmail: 'Подтверждение email',
   resendVerification: 'Письмо подтверждения', 'not-found': 'Страница не найдена',

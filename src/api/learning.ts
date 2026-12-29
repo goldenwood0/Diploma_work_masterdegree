@@ -17,7 +17,7 @@ const summary = z.object({
   searchText: z.string(),
   progress,
 })
-const courseLanguage = z.enum(["zh", "ja"])
+const courseLanguage = z.enum(["zh", "ja", "ko"])
 const catalogSchema = z.object({
   language: courseLanguage,
   curricula: z.array(

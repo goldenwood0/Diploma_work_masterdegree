@@ -54,6 +54,7 @@ function toneName(label?: string) {
 async function loadSounds(lang: SpeechLang): Promise<Sounds> {
   if (lang === "ja-JP")
     return { toKana: kanaConverter((await import("../api/jaReadings.json")).default) }
+  if (lang === "ko-KR") return {}
   const { pinyin } = await import("pinyin-pro")
   return { toPinyin: (text) => pinyin(text, { toneType: "num", type: "array", v: true }) }
 }

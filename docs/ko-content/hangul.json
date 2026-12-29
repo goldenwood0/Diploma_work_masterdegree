@@ -1,0 +1,4772 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "ko-hangul",
+  "lessons": [
+    {
+      "slug": "ko-hangul-vowels",
+      "draft": {
+        "title": {
+          "ru": "Шесть гласных и слог-квадрат",
+          "kk": "Алты дауысты және шаршы буын",
+          "en": "Six vowels and the square syllable"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: прочитать первые слоги. Хангыль придумали в XV веке так, чтобы его можно было быстро выучить: в нём всего 24 основные буквы.",
+                "kk": "Мақсат: алғашқы буындарды оқу. Хангыль XV ғасырда тез үйренуге болатындай етіп ойлап табылған: негізгі әрпі бар-жоғы 24.",
+                "en": "Goal: read your first syllables. Hangul was designed in the 15th century to be learned quickly: it has only 24 basic letters."
+              },
+              "hanzi": "아이",
+              "pinyin": "ai",
+              "translation": {
+                "ru": "ребёнок",
+                "kk": "бала",
+                "en": "child"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "아이",
+                  "pinyin": "ai",
+                  "translation": {
+                    "ru": "ребёнок",
+                    "kk": "бала",
+                    "en": "child"
+                  }
+                },
+                {
+                  "hanzi": "오이",
+                  "pinyin": "oi",
+                  "translation": {
+                    "ru": "огурец",
+                    "kk": "қияр",
+                    "en": "cucumber"
+                  }
+                },
+                {
+                  "hanzi": "아우",
+                  "pinyin": "au",
+                  "translation": {
+                    "ru": "младший брат или сестра (книжное)",
+                    "kk": "іні не сіңлі (кітаби)",
+                    "en": "younger sibling (bookish)"
+                  }
+                },
+                {
+                  "hanzi": "이",
+                  "pinyin": "i",
+                  "translation": {
+                    "ru": "два; зуб; этот",
+                    "kk": "екі; тіс; бұл",
+                    "en": "two; tooth; this"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые буквы",
+                "kk": "Жаңа әріптер",
+                "en": "New letters"
+              },
+              "words": [
+                {
+                  "hanzi": "ㅏ",
+                  "pinyin": "a",
+                  "translation": {
+                    "ru": "а",
+                    "kk": "а",
+                    "en": "a in father"
+                  }
+                },
+                {
+                  "hanzi": "ㅓ",
+                  "pinyin": "eo",
+                  "translation": {
+                    "ru": "о с раскрытыми губами",
+                    "kk": "еріндер ашық, о мен ә арасы",
+                    "en": "aw, lips relaxed"
+                  }
+                },
+                {
+                  "hanzi": "ㅗ",
+                  "pinyin": "o",
+                  "translation": {
+                    "ru": "о с округлёнными губами",
+                    "kk": "еріндер дөңгелек, о",
+                    "en": "o, lips rounded"
+                  }
+                },
+                {
+                  "hanzi": "ㅜ",
+                  "pinyin": "u",
+                  "translation": {
+                    "ru": "у",
+                    "kk": "у",
+                    "en": "oo"
+                  }
+                },
+                {
+                  "hanzi": "ㅡ",
+                  "pinyin": "eu",
+                  "translation": {
+                    "ru": "ы",
+                    "kk": "ы",
+                    "en": "like oo with spread lips"
+                  }
+                },
+                {
+                  "hanzi": "ㅣ",
+                  "pinyin": "i",
+                  "translation": {
+                    "ru": "и",
+                    "kk": "и",
+                    "en": "ee"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Перед гласной стоит немая ㅇ. Следите за губами: 어 — раскрыты, 오 — округлены.",
+                "kk": "Дауысты алдында үнсіз ㅇ тұрады. Ерінге назар аударыңыз: 어 — ашық, 오 — дөңгелек.",
+                "en": "A silent ㅇ stands before each vowel. Watch your lips: 어 open, 오 rounded."
+              },
+              "hanzi": "아 어 오 우 으 이",
+              "pinyin": "a eo o u eu i",
+              "translation": {
+                "ru": "шесть гласных",
+                "kk": "алты дауысты",
+                "en": "six vowels"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Слог — это квадрат",
+                "kk": "Буын — шаршы",
+                "en": "A syllable is a square"
+              },
+              "text": {
+                "ru": "ㅎ + ㅏ + ㄴ → 한\n\nБуквы собираются в квадратные слоги и читаются слева направо и сверху вниз. Вертикальная гласная (ㅏ, ㅓ, ㅣ) стоит справа от согласной, горизонтальная (ㅗ, ㅜ, ㅡ) — под ней. Последняя согласная пишется внизу.",
+                "kk": "ㅎ + ㅏ + ㄴ → 한\n\nӘріптер шаршы буындарға жиналып, солдан оңға және жоғарыдан төмен оқылады. Тік дауысты (ㅏ, ㅓ, ㅣ) дауыссыздың оң жағында, көлденеңі (ㅗ, ㅜ, ㅡ) астында тұрады. Соңғы дауыссыз төменге жазылады.",
+                "en": "ㅎ + ㅏ + ㄴ → 한\n\nLetters are packed into square syllables, read left to right and top to bottom. A vertical vowel (ㅏ, ㅓ, ㅣ) stands to the right of the consonant, a horizontal one (ㅗ, ㅜ, ㅡ) below it. A final consonant goes to the bottom."
+              },
+              "hanzi": "나\n소\n한국",
+              "pinyin": "na\nso\nhanguk",
+              "translation": {
+                "ru": "я\nкорова\nКорея",
+                "kk": "мен\nсиыр\nКорея",
+                "en": "I\ncow\nKorea"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "ㅇ: тишина или [ң]",
+                "kk": "ㅇ: үнсіз немесе [ң]",
+                "en": "ㅇ: silent or “ng”"
+              },
+              "text": {
+                "ru": "ㅇ\n\nСлог не может начинаться с гласной буквы, поэтому перед ней ставят ㅇ. В начале слога ㅇ не звучит. В конце слога это звук [ң], как в казахском «таң» или английском song.",
+                "kk": "ㅇ\n\nБуын дауысты әріптен басталмайды, сондықтан оның алдына ㅇ қойылады. Буын басында ㅇ оқылмайды. Буын соңында ол [ң] дыбысы: «таң» сөзіндегідей.",
+                "en": "ㅇ\n\nA syllable cannot begin with a vowel letter, so ㅇ is written before it. At the start of a syllable ㅇ is silent. At the end it is “ng”, as in song."
+              },
+              "hanzi": "아이\n강\n영어",
+              "pinyin": "ai\ngang\nyeongeo",
+              "translation": {
+                "ru": "ребёнок\nрека\nанглийский язык",
+                "kk": "бала\nөзен\nағылшын тілі",
+                "en": "child\nriver\nEnglish"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-vowels-1",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 오?",
+                "kk": "오 қалай оқылады?",
+                "en": "How is 오 read?"
+              },
+              "explanation": {
+                "ru": "오 — o",
+                "kk": "오 — o",
+                "en": "오 is o"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "o",
+                    "kk": "o",
+                    "en": "o"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "eo",
+                    "kk": "eo",
+                    "en": "eo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "u",
+                    "kk": "u",
+                    "en": "u"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "a",
+                    "kk": "a",
+                    "en": "a"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-vowels-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 어?",
+                "kk": "어 қалай оқылады?",
+                "en": "How is 어 read?"
+              },
+              "explanation": {
+                "ru": "어 — eo",
+                "kk": "어 — eo",
+                "en": "어 is eo"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "eu",
+                    "kk": "eu",
+                    "en": "eu"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "eo",
+                    "kk": "eo",
+                    "en": "eo"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "o",
+                    "kk": "o",
+                    "en": "o"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "a",
+                    "kk": "a",
+                    "en": "a"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-vowels-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается eu?",
+                "kk": "Қай буын eu деп оқылады?",
+                "en": "Which syllable is read eu?"
+              },
+              "explanation": {
+                "ru": "으 — eu",
+                "kk": "으 — eu",
+                "en": "으 is eu"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "어",
+                    "kk": "어",
+                    "en": "어"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "으",
+                    "kk": "으",
+                    "en": "으"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "우",
+                    "kk": "우",
+                    "en": "우"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "이",
+                    "kk": "이",
+                    "en": "이"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-vowels-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "우",
+                "kk": "우",
+                "en": "우"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/2afb5dddcd57.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "으",
+                    "kk": "으",
+                    "en": "으"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "이",
+                    "kk": "이",
+                    "en": "이"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "우",
+                    "kk": "우",
+                    "en": "우"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "오",
+                    "kk": "오",
+                    "en": "오"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-vowels-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "아이",
+                "kk": "아이",
+                "en": "아이"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/874839496e1c.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "아이",
+                    "kk": "아이",
+                    "en": "아이"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "오이",
+                    "kk": "오이",
+                    "en": "오이"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "아우",
+                    "kk": "아우",
+                    "en": "아우"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "우이",
+                    "kk": "우이",
+                    "en": "우이"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-vowels-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «огурец».",
+                "kk": "Хангылмен жазыңыз: «қияр».",
+                "en": "Write in Hangul: “cucumber”."
+              },
+              "explanation": {
+                "ru": "오이 — огурец",
+                "kk": "오이 — қияр",
+                "en": "오이 — cucumber"
+              },
+              "kind": "input",
+              "accepted": [
+                "오이"
+              ]
+            },
+            {
+              "id": "hangul-vowels-7",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "아이 — ребёнок",
+                "kk": "아이 — бала",
+                "en": "아이 — child"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "아이"
+              ],
+              "audioUrl": "/audio/ko/874839496e1c.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-consonants",
+      "draft": {
+        "title": {
+          "ru": "Простые согласные",
+          "kk": "Қарапайым дауыссыздар",
+          "en": "Plain consonants"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: читать слоги из согласной и гласной. Форма букв подсказывает, что делает рот: ㄴ — кончик языка у зубов, ㅁ — закрытые губы, ㅅ — зубы.",
+                "kk": "Мақсат: дауыссыз бен дауыстыдан тұратын буындарды оқу. Әріп пішіні ауыздың қимылын көрсетеді: ㄴ — тіл ұшы тіске тиеді, ㅁ — жабық ерін, ㅅ — тіс.",
+                "en": "Goal: read syllables made of a consonant and a vowel. The shapes show what the mouth does: ㄴ is the tongue tip at the teeth, ㅁ closed lips, ㅅ a tooth."
+              },
+              "hanzi": "나무",
+              "pinyin": "namu",
+              "translation": {
+                "ru": "дерево",
+                "kk": "ағаш",
+                "en": "tree"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "나무",
+                  "pinyin": "namu",
+                  "translation": {
+                    "ru": "дерево",
+                    "kk": "ағаш",
+                    "en": "tree"
+                  }
+                },
+                {
+                  "hanzi": "바다",
+                  "pinyin": "bada",
+                  "translation": {
+                    "ru": "море",
+                    "kk": "теңіз",
+                    "en": "sea"
+                  }
+                },
+                {
+                  "hanzi": "고기",
+                  "pinyin": "gogi",
+                  "translation": {
+                    "ru": "мясо",
+                    "kk": "ет",
+                    "en": "meat"
+                  }
+                },
+                {
+                  "hanzi": "구두",
+                  "pinyin": "gudu",
+                  "translation": {
+                    "ru": "туфли",
+                    "kk": "туфли",
+                    "en": "dress shoes"
+                  }
+                },
+                {
+                  "hanzi": "모자",
+                  "pinyin": "moja",
+                  "translation": {
+                    "ru": "шапка, шляпа",
+                    "kk": "бас киім",
+                    "en": "hat"
+                  },
+                  "cognate": {
+                    "hanzi": "帽子",
+                    "pinyin": "màozi"
+                  }
+                },
+                {
+                  "hanzi": "누구",
+                  "pinyin": "nugu",
+                  "translation": {
+                    "ru": "кто",
+                    "kk": "кім",
+                    "en": "who"
+                  }
+                },
+                {
+                  "hanzi": "가수",
+                  "pinyin": "gasu",
+                  "translation": {
+                    "ru": "певец, певица",
+                    "kk": "әнші",
+                    "en": "singer"
+                  },
+                  "cognate": {
+                    "hanzi": "歌手",
+                    "pinyin": "gēshǒu"
+                  }
+                },
+                {
+                  "hanzi": "라디오",
+                  "pinyin": "radio",
+                  "translation": {
+                    "ru": "радио",
+                    "kk": "радио",
+                    "en": "radio"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые буквы",
+                "kk": "Жаңа әріптер",
+                "en": "New letters"
+              },
+              "words": [
+                {
+                  "hanzi": "ㄱ",
+                  "pinyin": "g, k",
+                  "translation": {
+                    "ru": "к, между гласными г",
+                    "kk": "к, дауыстылар арасында г",
+                    "en": "k, between vowels g"
+                  }
+                },
+                {
+                  "hanzi": "ㄴ",
+                  "pinyin": "n",
+                  "translation": {
+                    "ru": "н",
+                    "kk": "н",
+                    "en": "n"
+                  }
+                },
+                {
+                  "hanzi": "ㄷ",
+                  "pinyin": "d, t",
+                  "translation": {
+                    "ru": "т, между гласными д",
+                    "kk": "т, дауыстылар арасында д",
+                    "en": "t, between vowels d"
+                  }
+                },
+                {
+                  "hanzi": "ㄹ",
+                  "pinyin": "r, l",
+                  "translation": {
+                    "ru": "р, в конце слога ль",
+                    "kk": "р, буын соңында л",
+                    "en": "r, at the end l"
+                  }
+                },
+                {
+                  "hanzi": "ㅁ",
+                  "pinyin": "m",
+                  "translation": {
+                    "ru": "м",
+                    "kk": "м",
+                    "en": "m"
+                  }
+                },
+                {
+                  "hanzi": "ㅂ",
+                  "pinyin": "b, p",
+                  "translation": {
+                    "ru": "п, между гласными б",
+                    "kk": "п, дауыстылар арасында б",
+                    "en": "p, between vowels b"
+                  }
+                },
+                {
+                  "hanzi": "ㅅ",
+                  "pinyin": "s",
+                  "translation": {
+                    "ru": "с, перед ㅣ мягкое щ",
+                    "kk": "с, ㅣ алдында щ-ға жақын",
+                    "en": "s, before ㅣ sh"
+                  }
+                },
+                {
+                  "hanzi": "ㅈ",
+                  "pinyin": "j",
+                  "translation": {
+                    "ru": "ч, между гласными дж",
+                    "kk": "ч, дауыстылар арасында дж",
+                    "en": "ch, between vowels j"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Читайте строками вслух. ㄱ, ㄷ, ㅂ, ㅈ в начале слова глухие, между гласными звонкие.",
+                "kk": "Жолдап дауыстап оқыңыз. ㄱ, ㄷ, ㅂ, ㅈ сөз басында қатаң, дауыстылар арасында ұяң.",
+                "en": "Read row by row aloud. ㄱ, ㄷ, ㅂ, ㅈ are voiceless at the start of a word and voiced between vowels."
+              },
+              "hanzi": "가 거 고 구 그 기\n나 너 노 누 느 니\n다 더 도 두 드 디\n라 러 로 루 르 리\n마 머 모 무 므 미\n바 버 보 부 브 비\n사 서 소 수 스 시\n자 저 조 주 즈 지",
+              "pinyin": "ga geo go gu geu gi\nna neo no nu neu ni\nda deo do du deu di\nra reo ro ru reu ri\nma meo mo mu meu mi\nba beo bo bu beu bi\nsa seo so su seu si\nja jeo jo ju jeu ji",
+              "translation": {
+                "ru": "слоги с простыми согласными",
+                "kk": "қарапайым дауыссыздары бар буындар",
+                "en": "syllables with plain consonants"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-consonants-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "나무 — дерево, 바다 — море, 고기 — мясо, 구두 — туфли, 모자 — шапка, шляпа.",
+                "kk": "나무 — ағаш, 바다 — теңіз, 고기 — ет, 구두 — туфли, 모자 — бас киім.",
+                "en": "나무 — tree, 바다 — sea, 고기 — meat, 구두 — dress shoes, 모자 — hat."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "나무",
+                    "kk": "나무",
+                    "en": "나무"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "바다",
+                    "kk": "바다",
+                    "en": "바다"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "고기",
+                    "kk": "고기",
+                    "en": "고기"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "구두",
+                    "kk": "구두",
+                    "en": "구두"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "모자",
+                    "kk": "모자",
+                    "en": "모자"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "море",
+                    "kk": "теңіз",
+                    "en": "sea"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "мясо",
+                    "kk": "ет",
+                    "en": "meat"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "туфли",
+                    "kk": "туфли",
+                    "en": "dress shoes"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "шапка, шляпа",
+                    "kk": "бас киім",
+                    "en": "hat"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "дерево",
+                    "kk": "ағаш",
+                    "en": "tree"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-consonants-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 버스?",
+                "kk": "버스 қалай оқылады?",
+                "en": "How is 버스 read?"
+              },
+              "explanation": {
+                "ru": "버스 — автобус (beoseu)",
+                "kk": "버스 — автобус (beoseu)",
+                "en": "버스 is a bus (beoseu)"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "meoseu",
+                    "kk": "meoseu",
+                    "en": "meoseu"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "beoseu",
+                    "kk": "beoseu",
+                    "en": "beoseu"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "boseu",
+                    "kk": "boseu",
+                    "en": "boseu"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "peoteu",
+                    "kk": "peoteu",
+                    "en": "peoteu"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-consonants-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается do?",
+                "kk": "Қай буын do деп оқылады?",
+                "en": "Which syllable is read do?"
+              },
+              "explanation": {
+                "ru": "도 — do",
+                "kk": "도 — do",
+                "en": "도 is do"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "로",
+                    "kk": "로",
+                    "en": "로"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "조",
+                    "kk": "조",
+                    "en": "조"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "도",
+                    "kk": "도",
+                    "en": "도"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "노",
+                    "kk": "노",
+                    "en": "노"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-consonants-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "나무",
+                "kk": "나무",
+                "en": "나무"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/4c3f26d47d1a.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "나무",
+                    "kk": "나무",
+                    "en": "나무"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "너무",
+                    "kk": "너무",
+                    "en": "너무"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "나비",
+                    "kk": "나비",
+                    "en": "나비"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "다모",
+                    "kk": "다모",
+                    "en": "다모"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-consonants-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "모자",
+                "kk": "모자",
+                "en": "모자"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/e04fabda0c2b.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "모자",
+                    "kk": "모자",
+                    "en": "모자"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "무지",
+                    "kk": "무지",
+                    "en": "무지"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "바다",
+                    "kk": "바다",
+                    "en": "바다"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "모기",
+                    "kk": "모기",
+                    "en": "모기"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-consonants-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «кто».",
+                "kk": "Хангылмен жазыңыз: «кім».",
+                "en": "Write in Hangul: “who”."
+              },
+              "explanation": {
+                "ru": "누구 — кто",
+                "kk": "누구 — кім",
+                "en": "누구 — who"
+              },
+              "kind": "input",
+              "accepted": [
+                "누구"
+              ]
+            },
+            {
+              "id": "hangul-consonants-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «море».",
+                "kk": "Хангылмен жазыңыз: «теңіз».",
+                "en": "Write in Hangul: “sea”."
+              },
+              "explanation": {
+                "ru": "바다 — море",
+                "kk": "바다 — теңіз",
+                "en": "바다 — sea"
+              },
+              "kind": "input",
+              "accepted": [
+                "바다"
+              ]
+            },
+            {
+              "id": "hangul-consonants-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "가수 — певец, певица",
+                "kk": "가수 — әнші",
+                "en": "가수 — singer"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "가수"
+              ],
+              "audioUrl": "/audio/ko/232f1dd2e22e.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-y-vowels",
+      "draft": {
+        "title": {
+          "ru": "Гласные с «й» и буква ㅎ",
+          "kk": "«Й» дыбысты дауыстылар және ㅎ",
+          "en": "Vowels with y and the letter ㅎ"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: ещё одна черта добавляет к гласной звук «й»: ㅏ → ㅑ, ㅓ → ㅕ, ㅗ → ㅛ, ㅜ → ㅠ.",
+                "kk": "Мақсат: тағы бір сызық дауыстыға «й» дыбысын қосады: ㅏ → ㅑ, ㅓ → ㅕ, ㅗ → ㅛ, ㅜ → ㅠ.",
+                "en": "Goal: one more stroke adds a y sound: ㅏ → ㅑ, ㅓ → ㅕ, ㅗ → ㅛ, ㅜ → ㅠ."
+              },
+              "hanzi": "여기요!",
+              "pinyin": "yeogiyo!",
+              "translation": {
+                "ru": "Извините! (позвать официанта)",
+                "kk": "Кешіріңіз! (даяшыны шақыру)",
+                "en": "Excuse me! (to call a waiter)"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "우유",
+                  "pinyin": "uyu",
+                  "translation": {
+                    "ru": "молоко",
+                    "kk": "сүт",
+                    "en": "milk"
+                  },
+                  "cognate": {
+                    "hanzi": "牛乳",
+                    "pinyin": "niúrǔ"
+                  }
+                },
+                {
+                  "hanzi": "여자",
+                  "pinyin": "yeoja",
+                  "translation": {
+                    "ru": "женщина",
+                    "kk": "әйел",
+                    "en": "woman"
+                  },
+                  "cognate": {
+                    "hanzi": "女子",
+                    "pinyin": "nǚzǐ"
+                  }
+                },
+                {
+                  "hanzi": "요리",
+                  "pinyin": "yori",
+                  "translation": {
+                    "ru": "готовка, блюдо",
+                    "kk": "тағам пісіру, тағам",
+                    "en": "cooking, dish"
+                  },
+                  "cognate": {
+                    "hanzi": "料理",
+                    "pinyin": "liàolǐ"
+                  }
+                },
+                {
+                  "hanzi": "야구",
+                  "pinyin": "yagu",
+                  "translation": {
+                    "ru": "бейсбол",
+                    "kk": "бейсбол",
+                    "en": "baseball"
+                  }
+                },
+                {
+                  "hanzi": "여기",
+                  "pinyin": "yeogi",
+                  "translation": {
+                    "ru": "здесь",
+                    "kk": "осында",
+                    "en": "here"
+                  }
+                },
+                {
+                  "hanzi": "하나",
+                  "pinyin": "hana",
+                  "translation": {
+                    "ru": "один",
+                    "kk": "бір",
+                    "en": "one"
+                  }
+                },
+                {
+                  "hanzi": "이야기",
+                  "pinyin": "iyagi",
+                  "translation": {
+                    "ru": "рассказ, разговор",
+                    "kk": "әңгіме",
+                    "en": "story, talk"
+                  }
+                },
+                {
+                  "hanzi": "휴지",
+                  "pinyin": "hyuji",
+                  "translation": {
+                    "ru": "бумажная салфетка, туалетная бумага",
+                    "kk": "қағаз майлық, дәретхана қағазы",
+                    "en": "tissue, toilet paper"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые буквы",
+                "kk": "Жаңа әріптер",
+                "en": "New letters"
+              },
+              "words": [
+                {
+                  "hanzi": "ㅑ",
+                  "pinyin": "ya",
+                  "translation": {
+                    "ru": "я",
+                    "kk": "я",
+                    "en": "ya"
+                  }
+                },
+                {
+                  "hanzi": "ㅕ",
+                  "pinyin": "yeo",
+                  "translation": {
+                    "ru": "ё с раскрытыми губами",
+                    "kk": "еріндер ашық, ё",
+                    "en": "yaw"
+                  }
+                },
+                {
+                  "hanzi": "ㅛ",
+                  "pinyin": "yo",
+                  "translation": {
+                    "ru": "ё с округлёнными губами",
+                    "kk": "еріндер дөңгелек, ё",
+                    "en": "yo"
+                  }
+                },
+                {
+                  "hanzi": "ㅠ",
+                  "pinyin": "yu",
+                  "translation": {
+                    "ru": "ю",
+                    "kk": "ю",
+                    "en": "yoo"
+                  }
+                },
+                {
+                  "hanzi": "ㅎ",
+                  "pinyin": "h",
+                  "translation": {
+                    "ru": "х",
+                    "kk": "һ",
+                    "en": "h"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Сравните пары.",
+                "kk": "Жұптарды салыстырыңыз.",
+                "en": "Compare the pairs."
+              },
+              "hanzi": "아 야\n어 여\n오 요\n우 유\n하 허 호 후 흐 히",
+              "pinyin": "a ya\neo yeo\no yo\nu yu\nha heo ho hu heu hi",
+              "translation": {
+                "ru": "пары гласных и слоги с ㅎ",
+                "kk": "дауысты жұптары және ㅎ буындары",
+                "en": "vowel pairs and syllables with ㅎ"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-y-vowels-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "우유 — молоко, 여자 — женщина, 요리 — готовка, блюдо, 야구 — бейсбол, 여기 — здесь.",
+                "kk": "우유 — сүт, 여자 — әйел, 요리 — тағам пісіру, тағам, 야구 — бейсбол, 여기 — осында.",
+                "en": "우유 — milk, 여자 — woman, 요리 — cooking, dish, 야구 — baseball, 여기 — here."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "우유",
+                    "kk": "우유",
+                    "en": "우유"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "여자",
+                    "kk": "여자",
+                    "en": "여자"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "요리",
+                    "kk": "요리",
+                    "en": "요리"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "야구",
+                    "kk": "야구",
+                    "en": "야구"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "여기",
+                    "kk": "여기",
+                    "en": "여기"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "женщина",
+                    "kk": "әйел",
+                    "en": "woman"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "готовка, блюдо",
+                    "kk": "тағам пісіру, тағам",
+                    "en": "cooking, dish"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "бейсбол",
+                    "kk": "бейсбол",
+                    "en": "baseball"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "здесь",
+                    "kk": "осында",
+                    "en": "here"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "молоко",
+                    "kk": "сүт",
+                    "en": "milk"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-y-vowels-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 유?",
+                "kk": "유 қалай оқылады?",
+                "en": "How is 유 read?"
+              },
+              "explanation": {
+                "ru": "유 — yu",
+                "kk": "유 — yu",
+                "en": "유 is yu"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "u",
+                    "kk": "u",
+                    "en": "u"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "yu",
+                    "kk": "yu",
+                    "en": "yu"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "yo",
+                    "kk": "yo",
+                    "en": "yo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "yeo",
+                    "kk": "yeo",
+                    "en": "yeo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-y-vowels-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается yeo?",
+                "kk": "Қай буын yeo деп оқылады?",
+                "en": "Which syllable is read yeo?"
+              },
+              "explanation": {
+                "ru": "여 — yeo",
+                "kk": "여 — yeo",
+                "en": "여 is yeo"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "어",
+                    "kk": "어",
+                    "en": "어"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "여",
+                    "kk": "여",
+                    "en": "여"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "요",
+                    "kk": "요",
+                    "en": "요"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "야",
+                    "kk": "야",
+                    "en": "야"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-y-vowels-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "여기",
+                "kk": "여기",
+                "en": "여기"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/16faf08e9bec.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "요리",
+                    "kk": "요리",
+                    "en": "요리"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "여기",
+                    "kk": "여기",
+                    "en": "여기"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "여자",
+                    "kk": "여자",
+                    "en": "여자"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "야구",
+                    "kk": "야구",
+                    "en": "야구"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-y-vowels-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "하나",
+                "kk": "하나",
+                "en": "하나"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/a0062256627a.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "호수",
+                    "kk": "호수",
+                    "en": "호수"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "허리",
+                    "kk": "허리",
+                    "en": "허리"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "휴지",
+                    "kk": "휴지",
+                    "en": "휴지"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "하나",
+                    "kk": "하나",
+                    "en": "하나"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-y-vowels-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «молоко».",
+                "kk": "Хангылмен жазыңыз: «сүт».",
+                "en": "Write in Hangul: “milk”."
+              },
+              "explanation": {
+                "ru": "우유 — молоко",
+                "kk": "우유 — сүт",
+                "en": "우유 — milk"
+              },
+              "kind": "input",
+              "accepted": [
+                "우유"
+              ]
+            },
+            {
+              "id": "hangul-y-vowels-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «готовка, блюдо».",
+                "kk": "Хангылмен жазыңыз: «тағам пісіру, тағам».",
+                "en": "Write in Hangul: “cooking, dish”."
+              },
+              "explanation": {
+                "ru": "요리 — готовка, блюдо",
+                "kk": "요리 — тағам пісіру, тағам",
+                "en": "요리 — cooking, dish"
+              },
+              "kind": "input",
+              "accepted": [
+                "요리"
+              ]
+            },
+            {
+              "id": "hangul-y-vowels-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "하나 — один",
+                "kk": "하나 — бір",
+                "en": "하나 — one"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "하나"
+              ],
+              "audioUrl": "/audio/ko/a0062256627a.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-strong",
+      "draft": {
+        "title": {
+          "ru": "С выдохом и с напряжением",
+          "kk": "Екпінді және күшейтілген",
+          "en": "Aspirated and tense"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: услышать разницу 가 — 카 — 까. Поднесите к губам лист бумаги: он должен качнуться только на 카.",
+                "kk": "Мақсат: 가 — 카 — 까 айырмасын есту. Еріннің алдына қағаз ұстаңыз: ол тек 카 дегенде қозғалуы керек.",
+                "en": "Goal: hear the difference 가 — 카 — 까. Hold a sheet of paper at your lips: it should move only on 카."
+              },
+              "hanzi": "커피 주세요.",
+              "pinyin": "keopi juseyo.",
+              "translation": {
+                "ru": "Кофе, пожалуйста.",
+                "kk": "Кофе беріңізші.",
+                "en": "Coffee, please."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "커피",
+                  "pinyin": "keopi",
+                  "translation": {
+                    "ru": "кофе",
+                    "kk": "кофе",
+                    "en": "coffee"
+                  }
+                },
+                {
+                  "hanzi": "기차",
+                  "pinyin": "gicha",
+                  "translation": {
+                    "ru": "поезд",
+                    "kk": "пойыз",
+                    "en": "train"
+                  },
+                  "cognate": {
+                    "hanzi": "汽车",
+                    "pinyin": "qìchē",
+                    "meaning": {
+                      "ru": "автомобиль",
+                      "kk": "автокөлік",
+                      "en": "car"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "포도",
+                  "pinyin": "podo",
+                  "translation": {
+                    "ru": "виноград",
+                    "kk": "жүзім",
+                    "en": "grapes"
+                  },
+                  "cognate": {
+                    "hanzi": "葡萄",
+                    "pinyin": "pútáo"
+                  }
+                },
+                {
+                  "hanzi": "치마",
+                  "pinyin": "chima",
+                  "translation": {
+                    "ru": "юбка",
+                    "kk": "юбка",
+                    "en": "skirt"
+                  }
+                },
+                {
+                  "hanzi": "토마토",
+                  "pinyin": "tomato",
+                  "translation": {
+                    "ru": "помидор",
+                    "kk": "қызанақ",
+                    "en": "tomato"
+                  }
+                },
+                {
+                  "hanzi": "아빠",
+                  "pinyin": "appa",
+                  "translation": {
+                    "ru": "папа",
+                    "kk": "әке (еркелетіп)",
+                    "en": "dad"
+                  }
+                },
+                {
+                  "hanzi": "오빠",
+                  "pinyin": "oppa",
+                  "translation": {
+                    "ru": "старший брат (для девушки)",
+                    "kk": "аға (қыз үшін)",
+                    "en": "older brother (of a woman)"
+                  }
+                },
+                {
+                  "hanzi": "싸요",
+                  "pinyin": "ssayo",
+                  "translation": {
+                    "ru": "дёшево",
+                    "kk": "арзан",
+                    "en": "it is cheap"
+                  }
+                },
+                {
+                  "hanzi": "토끼",
+                  "pinyin": "tokki",
+                  "translation": {
+                    "ru": "кролик, заяц",
+                    "kk": "қоян",
+                    "en": "rabbit"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые буквы",
+                "kk": "Жаңа әріптер",
+                "en": "New letters"
+              },
+              "words": [
+                {
+                  "hanzi": "ㅋ",
+                  "pinyin": "k",
+                  "translation": {
+                    "ru": "к с выдохом",
+                    "kk": "демді к",
+                    "en": "k with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "ㅌ",
+                  "pinyin": "t",
+                  "translation": {
+                    "ru": "т с выдохом",
+                    "kk": "демді т",
+                    "en": "t with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "ㅍ",
+                  "pinyin": "p",
+                  "translation": {
+                    "ru": "п с выдохом",
+                    "kk": "демді п",
+                    "en": "p with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "ㅊ",
+                  "pinyin": "ch",
+                  "translation": {
+                    "ru": "ч с выдохом",
+                    "kk": "демді ч",
+                    "en": "ch with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "ㄲ",
+                  "pinyin": "kk",
+                  "translation": {
+                    "ru": "к напряжённое, без выдоха",
+                    "kk": "күшейтілген к, демсіз",
+                    "en": "tense k, no air"
+                  }
+                },
+                {
+                  "hanzi": "ㄸ",
+                  "pinyin": "tt",
+                  "translation": {
+                    "ru": "т напряжённое, без выдоха",
+                    "kk": "күшейтілген т, демсіз",
+                    "en": "tense t, no air"
+                  }
+                },
+                {
+                  "hanzi": "ㅃ",
+                  "pinyin": "pp",
+                  "translation": {
+                    "ru": "п напряжённое, без выдоха",
+                    "kk": "күшейтілген п, демсіз",
+                    "en": "tense p, no air"
+                  }
+                },
+                {
+                  "hanzi": "ㅆ",
+                  "pinyin": "ss",
+                  "translation": {
+                    "ru": "с напряжённое",
+                    "kk": "күшейтілген с",
+                    "en": "tense s"
+                  }
+                },
+                {
+                  "hanzi": "ㅉ",
+                  "pinyin": "jj",
+                  "translation": {
+                    "ru": "ч напряжённое, без выдоха",
+                    "kk": "күшейтілген ч, демсіз",
+                    "en": "tense j, no air"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Читайте тройками: простой, с выдохом, напряжённый.",
+                "kk": "Үштен оқыңыз: қарапайым, екпінді, күшейтілген.",
+                "en": "Read in threes: plain, aspirated, tense."
+              },
+              "hanzi": "가 카 까\n다 타 따\n바 파 빠\n자 차 짜\n사 싸",
+              "pinyin": "ga ka kka\nda ta tta\nba pa ppa\nja cha jja\nsa ssa",
+              "translation": {
+                "ru": "тройки согласных",
+                "kk": "дауыссыздар үштігі",
+                "en": "consonant triplets"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Три вида согласных",
+                "kk": "Дауыссыздың үш түрі",
+                "en": "Three kinds of consonants"
+              },
+              "text": {
+                "ru": "ㄱ / ㅋ / ㄲ\n\nКорейцы различают простой, придыхательный и напряжённый звук. ㅋ, ㅌ, ㅍ, ㅊ произносят с сильным выдохом: лист бумаги у губ колышется. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ — без выдоха, горло напряжено. Простые ㄱ, ㄷ, ㅂ, ㅈ между гласными звучат звонко: г, д, б, дж.",
+                "kk": "ㄱ / ㅋ / ㄲ\n\nКорейлер қарапайым, екпінді және күшейтілген дыбыстарды ажыратады. ㅋ, ㅌ, ㅍ, ㅊ қатты дем шығарып айтылады: ерін алдындағы қағаз қозғалады. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ демсіз, тамақ қысылып айтылады. Қарапайым ㄱ, ㄷ, ㅂ, ㅈ дауыстылар арасында ұяң естіледі: г, д, б, дж.",
+                "en": "ㄱ / ㅋ / ㄲ\n\nKorean distinguishes plain, aspirated and tense sounds. ㅋ, ㅌ, ㅍ, ㅊ come with a strong puff of air: paper held at your lips moves. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ have no puff and a tight throat. Plain ㄱ, ㄷ, ㅂ, ㅈ are voiced between vowels: g, d, b, j."
+              },
+              "hanzi": "달\n탈\n딸",
+              "pinyin": "dal\ntal\nttal",
+              "translation": {
+                "ru": "луна\nмаска\nдочь",
+                "kk": "ай\nмаска\nқыз",
+                "en": "moon\nmask\ndaughter"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-strong-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "커피 — кофе, 기차 — поезд, 포도 — виноград, 치마 — юбка, 토마토 — помидор.",
+                "kk": "커피 — кофе, 기차 — пойыз, 포도 — жүзім, 치마 — юбка, 토마토 — қызанақ.",
+                "en": "커피 — coffee, 기차 — train, 포도 — grapes, 치마 — skirt, 토마토 — tomato."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "커피",
+                    "kk": "커피",
+                    "en": "커피"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "기차",
+                    "kk": "기차",
+                    "en": "기차"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "포도",
+                    "kk": "포도",
+                    "en": "포도"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "치마",
+                    "kk": "치마",
+                    "en": "치마"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "토마토",
+                    "kk": "토마토",
+                    "en": "토마토"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "поезд",
+                    "kk": "пойыз",
+                    "en": "train"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "виноград",
+                    "kk": "жүзім",
+                    "en": "grapes"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "юбка",
+                    "kk": "юбка",
+                    "en": "skirt"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "помидор",
+                    "kk": "қызанақ",
+                    "en": "tomato"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "кофе",
+                    "kk": "кофе",
+                    "en": "coffee"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-strong-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается kka?",
+                "kk": "Қай буын kka деп оқылады?",
+                "en": "Which syllable is read kka?"
+              },
+              "explanation": {
+                "ru": "까 — kka",
+                "kk": "까 — kka",
+                "en": "까 is kka"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "카",
+                    "kk": "카",
+                    "en": "카"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "따",
+                    "kk": "따",
+                    "en": "따"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "까",
+                    "kk": "까",
+                    "en": "까"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "가",
+                    "kk": "가",
+                    "en": "가"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-strong-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается cha?",
+                "kk": "Қай буын cha деп оқылады?",
+                "en": "Which syllable is read cha?"
+              },
+              "explanation": {
+                "ru": "차 — cha",
+                "kk": "차 — cha",
+                "en": "차 is cha"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "자",
+                    "kk": "자",
+                    "en": "자"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "짜",
+                    "kk": "짜",
+                    "en": "짜"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "카",
+                    "kk": "카",
+                    "en": "카"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "차",
+                    "kk": "차",
+                    "en": "차"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-strong-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "토끼",
+                "kk": "토끼",
+                "en": "토끼"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/8668b34408b5.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "도끼",
+                    "kk": "도끼",
+                    "en": "도끼"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "토기",
+                    "kk": "토기",
+                    "en": "토기"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "조끼",
+                    "kk": "조끼",
+                    "en": "조끼"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "토끼",
+                    "kk": "토끼",
+                    "en": "토끼"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-strong-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "커피",
+                "kk": "커피",
+                "en": "커피"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/e8cf58d54d13.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "코피",
+                    "kk": "코피",
+                    "en": "코피"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "거미",
+                    "kk": "거미",
+                    "en": "거미"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "고비",
+                    "kk": "고비",
+                    "en": "고비"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "커피",
+                    "kk": "커피",
+                    "en": "커피"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-strong-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «папа».",
+                "kk": "Хангылмен жазыңыз: «әке (еркелетіп)».",
+                "en": "Write in Hangul: “dad”."
+              },
+              "explanation": {
+                "ru": "아빠 — папа",
+                "kk": "아빠 — әке (еркелетіп)",
+                "en": "아빠 — dad"
+              },
+              "kind": "input",
+              "accepted": [
+                "아빠"
+              ]
+            },
+            {
+              "id": "hangul-strong-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «виноград».",
+                "kk": "Хангылмен жазыңыз: «жүзім».",
+                "en": "Write in Hangul: “grapes”."
+              },
+              "explanation": {
+                "ru": "포도 — виноград",
+                "kk": "포도 — жүзім",
+                "en": "포도 — grapes"
+              },
+              "kind": "input",
+              "accepted": [
+                "포도"
+              ]
+            },
+            {
+              "id": "hangul-strong-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "치마 — юбка",
+                "kk": "치마 — юбка",
+                "en": "치마 — skirt"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "치마"
+              ],
+              "audioUrl": "/audio/ko/d519a4c41eaf.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-compound",
+      "draft": {
+        "title": {
+          "ru": "Составные гласные",
+          "kk": "Құрама дауыстылар",
+          "en": "Compound vowels"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: прочитать оставшиеся 11 гласных. Они собраны из уже знакомых: ㅗ + ㅏ = ㅘ, ㅜ + ㅓ = ㅝ. В живой речи ㅐ и ㅔ звучат одинаково, ㅙ, ㅚ и ㅞ — тоже.",
+                "kk": "Мақсат: қалған 11 дауыстыны оқу. Олар таныс әріптерден жиналған: ㅗ + ㅏ = ㅘ, ㅜ + ㅓ = ㅝ. Ауызекі сөйлеуде ㅐ мен ㅔ бірдей естіледі, ㅙ, ㅚ, ㅞ да солай.",
+                "en": "Goal: read the remaining 11 vowels. They are built from familiar ones: ㅗ + ㅏ = ㅘ, ㅜ + ㅓ = ㅝ. In real speech ㅐ and ㅔ sound the same, and so do ㅙ, ㅚ and ㅞ."
+              },
+              "hanzi": "뭐예요?",
+              "pinyin": "mwoyeyo?",
+              "translation": {
+                "ru": "Что это?",
+                "kk": "Бұл не?",
+                "en": "What is it?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "가게",
+                  "pinyin": "gage",
+                  "translation": {
+                    "ru": "магазин, лавка",
+                    "kk": "дүкен",
+                    "en": "shop"
+                  }
+                },
+                {
+                  "hanzi": "시계",
+                  "pinyin": "sigye",
+                  "translation": {
+                    "ru": "часы",
+                    "kk": "сағат (құрал)",
+                    "en": "clock, watch"
+                  }
+                },
+                {
+                  "hanzi": "사과",
+                  "pinyin": "sagwa",
+                  "translation": {
+                    "ru": "яблоко",
+                    "kk": "алма",
+                    "en": "apple"
+                  },
+                  "cognate": {
+                    "hanzi": "沙果",
+                    "pinyin": "shāguǒ",
+                    "meaning": {
+                      "ru": "ранет, мелкое яблоко",
+                      "kk": "ұсақ алма",
+                      "en": "crab apple"
+                    }
+                  }
+                },
+                {
+                  "hanzi": "회사",
+                  "pinyin": "hoesa",
+                  "translation": {
+                    "ru": "компания, фирма",
+                    "kk": "компания, фирма",
+                    "en": "company"
+                  }
+                },
+                {
+                  "hanzi": "돼지",
+                  "pinyin": "dwaeji",
+                  "translation": {
+                    "ru": "свинья",
+                    "kk": "шошқа",
+                    "en": "pig"
+                  }
+                },
+                {
+                  "hanzi": "의자",
+                  "pinyin": "uija",
+                  "translation": {
+                    "ru": "стул",
+                    "kk": "орындық",
+                    "en": "chair"
+                  },
+                  "cognate": {
+                    "hanzi": "椅子",
+                    "pinyin": "yǐzi"
+                  }
+                },
+                {
+                  "hanzi": "귀",
+                  "pinyin": "gwi",
+                  "translation": {
+                    "ru": "ухо",
+                    "kk": "құлақ",
+                    "en": "ear"
+                  }
+                },
+                {
+                  "hanzi": "왜",
+                  "pinyin": "wae",
+                  "translation": {
+                    "ru": "почему",
+                    "kk": "неге",
+                    "en": "why"
+                  }
+                },
+                {
+                  "hanzi": "노래",
+                  "pinyin": "norae",
+                  "translation": {
+                    "ru": "песня",
+                    "kk": "ән",
+                    "en": "song"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые буквы",
+                "kk": "Жаңа әріптер",
+                "en": "New letters"
+              },
+              "words": [
+                {
+                  "hanzi": "ㅐ",
+                  "pinyin": "ae",
+                  "translation": {
+                    "ru": "э",
+                    "kk": "э",
+                    "en": "e in bed"
+                  }
+                },
+                {
+                  "hanzi": "ㅔ",
+                  "pinyin": "e",
+                  "translation": {
+                    "ru": "э, сейчас звучит как ㅐ",
+                    "kk": "э, қазір ㅐ сияқты естіледі",
+                    "en": "e in bed, now the same as ㅐ"
+                  }
+                },
+                {
+                  "hanzi": "ㅒ",
+                  "pinyin": "yae",
+                  "translation": {
+                    "ru": "е (йэ)",
+                    "kk": "е (йэ)",
+                    "en": "ye"
+                  }
+                },
+                {
+                  "hanzi": "ㅖ",
+                  "pinyin": "ye",
+                  "translation": {
+                    "ru": "е (йэ)",
+                    "kk": "е (йэ)",
+                    "en": "ye"
+                  }
+                },
+                {
+                  "hanzi": "ㅘ",
+                  "pinyin": "wa",
+                  "translation": {
+                    "ru": "ва (уа)",
+                    "kk": "уа",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "hanzi": "ㅝ",
+                  "pinyin": "wo",
+                  "translation": {
+                    "ru": "во (уо)",
+                    "kk": "уо",
+                    "en": "wo"
+                  }
+                },
+                {
+                  "hanzi": "ㅚ",
+                  "pinyin": "oe",
+                  "translation": {
+                    "ru": "ве (уэ)",
+                    "kk": "уэ",
+                    "en": "we"
+                  }
+                },
+                {
+                  "hanzi": "ㅙ",
+                  "pinyin": "wae",
+                  "translation": {
+                    "ru": "ве (уэ)",
+                    "kk": "уэ",
+                    "en": "we"
+                  }
+                },
+                {
+                  "hanzi": "ㅞ",
+                  "pinyin": "we",
+                  "translation": {
+                    "ru": "ве (уэ)",
+                    "kk": "уэ",
+                    "en": "we"
+                  }
+                },
+                {
+                  "hanzi": "ㅟ",
+                  "pinyin": "wi",
+                  "translation": {
+                    "ru": "ви (уи)",
+                    "kk": "уи",
+                    "en": "wi"
+                  }
+                },
+                {
+                  "hanzi": "ㅢ",
+                  "pinyin": "ui",
+                  "translation": {
+                    "ru": "ый",
+                    "kk": "ый",
+                    "en": "eu + i, said quickly"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Сначала читаются по частям, потом слитно и быстро.",
+                "kk": "Алдымен бөлшектеп, содан кейін бірге тез оқыңыз.",
+                "en": "Read the parts first, then quickly as one sound."
+              },
+              "hanzi": "애 에 얘 예\n와 워 외 왜 웨\n위 의",
+              "pinyin": "ae e yae ye\nwa wo oe wae we\nwi ui",
+              "translation": {
+                "ru": "составные гласные",
+                "kk": "құрама дауыстылар",
+                "en": "compound vowels"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-compound-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "가게 — магазин, лавка, 시계 — часы, 사과 — яблоко, 회사 — компания, фирма, 돼지 — свинья.",
+                "kk": "가게 — дүкен, 시계 — сағат (құрал), 사과 — алма, 회사 — компания, фирма, 돼지 — шошқа.",
+                "en": "가게 — shop, 시계 — clock, watch, 사과 — apple, 회사 — company, 돼지 — pig."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "가게",
+                    "kk": "가게",
+                    "en": "가게"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "시계",
+                    "kk": "시계",
+                    "en": "시계"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "사과",
+                    "kk": "사과",
+                    "en": "사과"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "회사",
+                    "kk": "회사",
+                    "en": "회사"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "돼지",
+                    "kk": "돼지",
+                    "en": "돼지"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "часы",
+                    "kk": "сағат (құрал)",
+                    "en": "clock, watch"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "яблоко",
+                    "kk": "алма",
+                    "en": "apple"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "компания, фирма",
+                    "kk": "компания, фирма",
+                    "en": "company"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "свинья",
+                    "kk": "шошқа",
+                    "en": "pig"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "магазин, лавка",
+                    "kk": "дүкен",
+                    "en": "shop"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-compound-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 와?",
+                "kk": "와 қалай оқылады?",
+                "en": "How is 와 read?"
+              },
+              "explanation": {
+                "ru": "와 — wa",
+                "kk": "와 — wa",
+                "en": "와 is wa"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "wi",
+                    "kk": "wi",
+                    "en": "wi"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "ui",
+                    "kk": "ui",
+                    "en": "ui"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "wa",
+                    "kk": "wa",
+                    "en": "wa"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "wo",
+                    "kk": "wo",
+                    "en": "wo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-compound-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается wi?",
+                "kk": "Қай буын wi деп оқылады?",
+                "en": "Which syllable is read wi?"
+              },
+              "explanation": {
+                "ru": "위 — wi",
+                "kk": "위 — wi",
+                "en": "위 is wi"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "외",
+                    "kk": "외",
+                    "en": "외"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "위",
+                    "kk": "위",
+                    "en": "위"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "의",
+                    "kk": "의",
+                    "en": "의"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "워",
+                    "kk": "워",
+                    "en": "워"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-compound-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "의자",
+                "kk": "의자",
+                "en": "의자"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/226cd3385850.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "의자",
+                    "kk": "의자",
+                    "en": "의자"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "의사",
+                    "kk": "의사",
+                    "en": "의사"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "여자",
+                    "kk": "여자",
+                    "en": "여자"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "이사",
+                    "kk": "이사",
+                    "en": "이사"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-compound-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "회사",
+                "kk": "회사",
+                "en": "회사"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/b584634ab626.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "회의",
+                    "kk": "회의",
+                    "en": "회의"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "사과",
+                    "kk": "사과",
+                    "en": "사과"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "화가",
+                    "kk": "화가",
+                    "en": "화가"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "회사",
+                    "kk": "회사",
+                    "en": "회사"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-compound-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «стул».",
+                "kk": "Хангылмен жазыңыз: «орындық».",
+                "en": "Write in Hangul: “chair”."
+              },
+              "explanation": {
+                "ru": "의자 — стул",
+                "kk": "의자 — орындық",
+                "en": "의자 — chair"
+              },
+              "kind": "input",
+              "accepted": [
+                "의자"
+              ]
+            },
+            {
+              "id": "hangul-compound-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «яблоко».",
+                "kk": "Хангылмен жазыңыз: «алма».",
+                "en": "Write in Hangul: “apple”."
+              },
+              "explanation": {
+                "ru": "사과 — яблоко",
+                "kk": "사과 — алма",
+                "en": "사과 — apple"
+              },
+              "kind": "input",
+              "accepted": [
+                "사과"
+              ]
+            },
+            {
+              "id": "hangul-compound-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "노래 — песня",
+                "kk": "노래 — ән",
+                "en": "노래 — song"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "노래"
+              ],
+              "audioUrl": "/audio/ko/4544fb89d22f.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-final",
+      "draft": {
+        "title": {
+          "ru": "Согласная внизу: патчхим",
+          "kk": "Астыңғы дауыссыз: патчхим",
+          "en": "The final consonant: batchim"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: прочитать слог из трёх букв. Нижняя согласная называется 받침 [патчхим]. Не добавляйте после неё гласный: 책 — это «чхэк», а не «чхэкы».",
+                "kk": "Мақсат: үш әріпті буынды оқу. Астыңғы дауыссыз 받침 [патчхим] деп аталады. Одан кейін дауысты қоспаңыз: 책 — «чхэк», «чхэкы» емес.",
+                "en": "Goal: read a three-letter syllable. The bottom consonant is called 받침 (batchim). Do not add a vowel after it: 책 is “chaek”, not “chaeku”."
+              },
+              "hanzi": "한국 사람",
+              "pinyin": "hanguk saram",
+              "translation": {
+                "ru": "кореец, кореянка",
+                "kk": "корей",
+                "en": "a Korean"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "책",
+                  "pinyin": "chaek",
+                  "translation": {
+                    "ru": "книга",
+                    "kk": "кітап",
+                    "en": "book"
+                  },
+                  "cognate": {
+                    "hanzi": "册",
+                    "pinyin": "cè"
+                  }
+                },
+                {
+                  "hanzi": "물",
+                  "pinyin": "mul",
+                  "translation": {
+                    "ru": "вода",
+                    "kk": "су",
+                    "en": "water"
+                  }
+                },
+                {
+                  "hanzi": "밥",
+                  "pinyin": "bap",
+                  "translation": {
+                    "ru": "варёный рис; еда",
+                    "kk": "пісірілген күріш; ас",
+                    "en": "cooked rice; meal"
+                  }
+                },
+                {
+                  "hanzi": "집",
+                  "pinyin": "jip",
+                  "translation": {
+                    "ru": "дом",
+                    "kk": "үй",
+                    "en": "home, house"
+                  }
+                },
+                {
+                  "hanzi": "한국",
+                  "pinyin": "hanguk",
+                  "translation": {
+                    "ru": "Корея",
+                    "kk": "Корея",
+                    "en": "Korea"
+                  },
+                  "cognate": {
+                    "hanzi": "韩国",
+                    "pinyin": "hánguó"
+                  }
+                },
+                {
+                  "hanzi": "빵",
+                  "pinyin": "ppang",
+                  "translation": {
+                    "ru": "хлеб",
+                    "kk": "нан",
+                    "en": "bread"
+                  }
+                },
+                {
+                  "hanzi": "꽃",
+                  "pinyin": "kkot",
+                  "translation": {
+                    "ru": "цветок",
+                    "kk": "гүл",
+                    "en": "flower"
+                  }
+                },
+                {
+                  "hanzi": "김치",
+                  "pinyin": "gimchi",
+                  "translation": {
+                    "ru": "кимчи",
+                    "kk": "кимчи",
+                    "en": "kimchi"
+                  }
+                },
+                {
+                  "hanzi": "선생님",
+                  "pinyin": "seonsaengnim",
+                  "translation": {
+                    "ru": "учитель",
+                    "kk": "мұғалім",
+                    "en": "teacher"
+                  },
+                  "cognate": {
+                    "hanzi": "先生",
+                    "pinyin": "xiānshēng",
+                    "meaning": {
+                      "ru": "господин",
+                      "kk": "мырза",
+                      "en": "Mr., sir"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Семь звуков в конце слога. Рот закрывается, но звук не «выпускается».",
+                "kk": "Буын соңындағы жеті дыбыс. Ауыз жабылады, бірақ дыбыс «шығарылмайды».",
+                "en": "The seven final sounds. The mouth closes, but the sound is not released."
+              },
+              "hanzi": "악 안 앋 알 암 압 앙\n박 반 받 발 밤 밥 방",
+              "pinyin": "ak an at al am ap ang\nbak ban bat bal bam bap bang",
+              "translation": {
+                "ru": "семь конечных звуков",
+                "kk": "соңғы жеті дыбыс",
+                "en": "seven final sounds"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "В конце слога только семь звуков",
+                "kk": "Буын соңында тек жеті дыбыс",
+                "en": "Only seven sounds at the end"
+              },
+              "text": {
+                "ru": "옷 [옫], 꽃 [꼳], 부엌 [부억]\n\nВнизу слога можно написать почти любую согласную, но звучат лишь семь: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ и ㄲ читаются как [ㄱ]; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ — как [ㄷ]; ㅍ — как [ㅂ]. Звук не «выпускают»: рот закрылся, и всё.",
+                "kk": "옷 [옫], 꽃 [꼳], 부엌 [부억]\n\nБуын астына кез келген дерлік дауыссыз жазылады, бірақ жетеуі ғана естіледі: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ мен ㄲ [ㄱ] болып; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ [ㄷ] болып; ㅍ [ㅂ] болып оқылады. Дыбыс «шығарылмайды»: ауыз жабылады да қалады.",
+                "en": "옷 [옫], 꽃 [꼳], 부엌 [부억]\n\nAlmost any consonant can be written at the bottom, but only seven are heard: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅋ and ㄲ sound like [ㄱ]; ㅅ, ㅆ, ㅈ, ㅊ, ㅌ, ㅎ like [ㄷ]; ㅍ like [ㅂ]. The sound is not released: the mouth closes and stops."
+              },
+              "hanzi": "옷\n꽃\n앞",
+              "pinyin": "ot\nkkot\nap",
+              "translation": {
+                "ru": "одежда [옫]\nцветок [꼳]\nперёд [압]",
+                "kk": "киім [옫]\nгүл [꼳]\nалды [압]",
+                "en": "clothes [옫]\nflower [꼳]\nfront [압]"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-final-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "책 — книга, 물 — вода, 밥 — варёный рис; еда, 집 — дом, 한국 — Корея.",
+                "kk": "책 — кітап, 물 — су, 밥 — пісірілген күріш; ас, 집 — үй, 한국 — Корея.",
+                "en": "책 — book, 물 — water, 밥 — cooked rice; meal, 집 — home, house, 한국 — Korea."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "책",
+                    "kk": "책",
+                    "en": "책"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "물",
+                    "kk": "물",
+                    "en": "물"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "밥",
+                    "kk": "밥",
+                    "en": "밥"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "집",
+                    "kk": "집",
+                    "en": "집"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "한국",
+                    "kk": "한국",
+                    "en": "한국"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вода",
+                    "kk": "су",
+                    "en": "water"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "варёный рис; еда",
+                    "kk": "пісірілген күріш; ас",
+                    "en": "cooked rice; meal"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "дом",
+                    "kk": "үй",
+                    "en": "home, house"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "Корея",
+                    "kk": "Корея",
+                    "en": "Korea"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "книга",
+                    "kk": "кітап",
+                    "en": "book"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-final-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 꽃?",
+                "kk": "꽃 қалай айтылады?",
+                "en": "How is 꽃 pronounced?"
+              },
+              "explanation": {
+                "ru": "꽃 → [꼳]\nВ конце слога только семь звуков",
+                "kk": "꽃 → [꼳]\nБуын соңында тек жеті дыбыс",
+                "en": "꽃 → [꼳]\nOnly seven sounds at the end"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[꼬]",
+                    "kk": "[꼬]",
+                    "en": "[꼬]"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[꼭]",
+                    "kk": "[꼭]",
+                    "en": "[꼭]"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[꼳]",
+                    "kk": "[꼳]",
+                    "en": "[꼳]"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[꼿]",
+                    "kk": "[꼿]",
+                    "en": "[꼿]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-final-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 부엌?",
+                "kk": "부엌 қалай айтылады?",
+                "en": "How is 부엌 pronounced?"
+              },
+              "explanation": {
+                "ru": "부엌 → [부억]\nВ конце слога только семь звуков",
+                "kk": "부엌 → [부억]\nБуын соңында тек жеті дыбыс",
+                "en": "부엌 → [부억]\nOnly seven sounds at the end"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[부얻]",
+                    "kk": "[부얻]",
+                    "en": "[부얻]"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[부억]",
+                    "kk": "[부억]",
+                    "en": "[부억]"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[부어]",
+                    "kk": "[부어]",
+                    "en": "[부어]"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[부업]",
+                    "kk": "[부업]",
+                    "en": "[부업]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-final-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "밤",
+                "kk": "밤",
+                "en": "밤"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/24049b8890dc.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "반",
+                    "kk": "반",
+                    "en": "반"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "밥",
+                    "kk": "밥",
+                    "en": "밥"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "밤",
+                    "kk": "밤",
+                    "en": "밤"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "방",
+                    "kk": "방",
+                    "en": "방"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-final-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "물",
+                "kk": "물",
+                "en": "물"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/f67873ec7960.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "무",
+                    "kk": "무",
+                    "en": "무"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "묵",
+                    "kk": "묵",
+                    "en": "묵"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "물",
+                    "kk": "물",
+                    "en": "물"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "문",
+                    "kk": "문",
+                    "en": "문"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-final-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «хлеб».",
+                "kk": "Хангылмен жазыңыз: «нан».",
+                "en": "Write in Hangul: “bread”."
+              },
+              "explanation": {
+                "ru": "빵 — хлеб",
+                "kk": "빵 — нан",
+                "en": "빵 — bread"
+              },
+              "kind": "input",
+              "accepted": [
+                "빵"
+              ]
+            },
+            {
+              "id": "hangul-final-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «Корея».",
+                "kk": "Хангылмен жазыңыз: «Корея».",
+                "en": "Write in Hangul: “Korea”."
+              },
+              "explanation": {
+                "ru": "한국 — Корея",
+                "kk": "한국 — Корея",
+                "en": "한국 — Korea"
+              },
+              "kind": "input",
+              "accepted": [
+                "한국"
+              ]
+            },
+            {
+              "id": "hangul-final-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "김치 — кимчи",
+                "kk": "김치 — кимчи",
+                "en": "김치 — kimchi"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "김치"
+              ],
+              "audioUrl": "/audio/ko/5acb445efdfa.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-double-final",
+      "draft": {
+        "title": {
+          "ru": "Две согласные внизу и первые фразы",
+          "kk": "Астында екі дауыссыз және алғашқы тіркестер",
+          "en": "Two consonants at the bottom and first phrases"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: прочитать любое корейское слово. Попробуйте набрать своё имя на экранной клавиатуре в заданиях: имена пишут по звучанию.",
+                "kk": "Мақсат: кез келген корей сөзін оқу. Тапсырмалардағы экран пернетақтасында өз есіміңізді теріп көріңіз: есімдер естілуі бойынша жазылады.",
+                "en": "Goal: read any Korean word. Try typing your name on the on-screen keyboard in the tasks: names are written as they sound."
+              },
+              "hanzi": "만나서 반가워요.",
+              "pinyin": "mannaseo bangawoyo.",
+              "translation": {
+                "ru": "Приятно познакомиться.",
+                "kk": "Танысқаныма қуаныштымын.",
+                "en": "Nice to meet you."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "닭",
+                  "pinyin": "dak",
+                  "translation": {
+                    "ru": "курица",
+                    "kk": "тауық",
+                    "en": "chicken (bird)"
+                  }
+                },
+                {
+                  "hanzi": "값",
+                  "pinyin": "gap",
+                  "translation": {
+                    "ru": "цена",
+                    "kk": "баға",
+                    "en": "price"
+                  }
+                },
+                {
+                  "hanzi": "여덟",
+                  "pinyin": "yeodeol",
+                  "translation": {
+                    "ru": "восемь (корейское)",
+                    "kk": "сегіз (төл)",
+                    "en": "eight (native)"
+                  }
+                },
+                {
+                  "hanzi": "앉다",
+                  "pinyin": "anda",
+                  "translation": {
+                    "ru": "садиться",
+                    "kk": "отыру",
+                    "en": "to sit"
+                  }
+                },
+                {
+                  "hanzi": "읽다",
+                  "pinyin": "ikda",
+                  "translation": {
+                    "ru": "читать",
+                    "kk": "оқу (мәтін)",
+                    "en": "to read"
+                  }
+                },
+                {
+                  "hanzi": "없다",
+                  "pinyin": "eopda",
+                  "translation": {
+                    "ru": "не быть, не иметься",
+                    "kk": "болмау, жоқ болу",
+                    "en": "not to be, not to have"
+                  }
+                },
+                {
+                  "hanzi": "카자흐스탄",
+                  "pinyin": "kajaheuseutan",
+                  "translation": {
+                    "ru": "Казахстан",
+                    "kk": "Қазақстан",
+                    "en": "Kazakhstan"
+                  }
+                },
+                {
+                  "hanzi": "안녕하세요",
+                  "pinyin": "annyeonghaseyo",
+                  "translation": {
+                    "ru": "здравствуйте",
+                    "kk": "сәлеметсіз бе",
+                    "en": "hello"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Две согласные внизу",
+                "kk": "Астында екі дауыссыз",
+                "en": "Two consonants at the bottom"
+              },
+              "text": {
+                "ru": "닭 [닥], 값 [갑], 여덟 [여덜]\n\nЕсли внизу две буквы, а дальше нет гласной, звучит только одна. Обычно первая: 값 [갑], 여덟 [여덜], 앉다 [안따]. В ㄺ и ㄻ — вторая: 닭 [닥], 삶 [삼].",
+                "kk": "닭 [닥], 값 [갑], 여덟 [여덜]\n\nАстында екі әріп тұрып, артынан дауысты келмесе, біреуі ғана естіледі. Әдетте біріншісі: 값 [갑], 여덟 [여덜], 앉다 [안따]. ㄺ мен ㄻ-да екіншісі: 닭 [닥], 삶 [삼].",
+                "en": "닭 [닥], 값 [갑], 여덟 [여덜]\n\nWith two letters at the bottom and no vowel after them, only one is heard. Usually the first: 값 [갑], 여덟 [여덜], 앉다 [안따]. In ㄺ and ㄻ it is the second: 닭 [닥], 삶 [삼]."
+              },
+              "hanzi": "닭\n값\n여덟",
+              "pinyin": "dak\ngap\nyeodeol",
+              "translation": {
+                "ru": "курица [닥]\nцена [갑]\nвосемь [여덜]",
+                "kk": "тауық [닥]\nбаға [갑]\nсегіз [여덜]",
+                "en": "chicken [닥]\nprice [갑]\neight [여덜]"
+              }
+            }
+          },
+          {
+            "kind": "audio",
+            "content": {
+              "title": {
+                "ru": "Диалог: слушайте и повторяйте",
+                "kk": "Диалог: тыңдап, қайталаңыз",
+                "en": "Dialogue: listen and repeat"
+              },
+              "hanzi": "A: 안녕하세요?\nB: 네, 안녕하세요?\nA: 이름이 뭐예요?\nB: 아이다예요. 만나서 반가워요.",
+              "pinyin": "A: annyeonghaseyo?\nB: ne, annyeonghaseyo?\nA: ireumi mwoyeyo?\nB: aidayeyo. mannaseo bangawoyo.",
+              "translation": {
+                "ru": "A: Здравствуйте!\nB: Здравствуйте!\nA: Как вас зовут?\nB: Аида. Приятно познакомиться.",
+                "kk": "A: Сәлеметсіз бе!\nB: Сәлеметсіз бе!\nA: Есіміңіз кім?\nB: Аида. Танысқаныма қуаныштымын.",
+                "en": "A: Hello!\nB: Hello!\nA: What is your name?\nB: Aida. Nice to meet you."
+              },
+              "audioUrl": "/audio/ko/65f81167c54a.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Чтение",
+                "kk": "Оқылым",
+                "en": "Reading"
+              },
+              "text": {
+                "ru": "Прочитайте текст без перевода, затем проверьте себя. В тесте будет вопрос по этому тексту.",
+                "kk": "Мәтінді аудармасыз оқып, содан кейін өзіңізді тексеріңіз. Тестте осы мәтін бойынша сұрақ болады.",
+                "en": "Read the text without the translation, then check yourself. The test asks about it."
+              },
+              "hanzi": "김치, 커피, 버스, 택시, 피자, 컴퓨터, 카메라, 바나나, 알마티, 서울",
+              "pinyin": "gimchi, keopi, beoseu, taeksi, pija, keompyuteo, kamera, banana, almati, seoul",
+              "translation": {
+                "ru": "кимчи, кофе, автобус, такси, пицца, компьютер, фотоаппарат, банан, Алматы, Сеул",
+                "kk": "кимчи, кофе, автобус, такси, пицца, компьютер, фотоаппарат, банан, Алматы, Сеул",
+                "en": "kimchi, coffee, bus, taxi, pizza, computer, camera, banana, Almaty, Seoul"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-double-final-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "닭 — курица, 값 — цена, 여덟 — восемь (корейское), 앉다 — садиться, 읽다 — читать.",
+                "kk": "닭 — тауық, 값 — баға, 여덟 — сегіз (төл), 앉다 — отыру, 읽다 — оқу (мәтін).",
+                "en": "닭 — chicken (bird), 값 — price, 여덟 — eight (native), 앉다 — to sit, 읽다 — to read."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "닭",
+                    "kk": "닭",
+                    "en": "닭"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "값",
+                    "kk": "값",
+                    "en": "값"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "여덟",
+                    "kk": "여덟",
+                    "en": "여덟"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "앉다",
+                    "kk": "앉다",
+                    "en": "앉다"
+                  }
+                },
+                {
+                  "id": "l4",
+                  "text": {
+                    "ru": "읽다",
+                    "kk": "읽다",
+                    "en": "읽다"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "цена",
+                    "kk": "баға",
+                    "en": "price"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "восемь (корейское)",
+                    "kk": "сегіз (төл)",
+                    "en": "eight (native)"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "садиться",
+                    "kk": "отыру",
+                    "en": "to sit"
+                  }
+                },
+                {
+                  "id": "r4",
+                  "text": {
+                    "ru": "читать",
+                    "kk": "оқу (мәтін)",
+                    "en": "to read"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "курица",
+                    "kk": "тауық",
+                    "en": "chicken (bird)"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            {
+              "id": "hangul-double-final-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 닭?",
+                "kk": "닭 қалай айтылады?",
+                "en": "How is 닭 pronounced?"
+              },
+              "explanation": {
+                "ru": "닭 → [닥]\nДве согласные внизу",
+                "kk": "닭 → [닥]\nАстында екі дауыссыз",
+                "en": "닭 → [닥]\nTwo consonants at the bottom"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[달그]",
+                    "kk": "[달그]",
+                    "en": "[달그]"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[당]",
+                    "kk": "[당]",
+                    "en": "[당]"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[닥]",
+                    "kk": "[닥]",
+                    "en": "[닥]"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[달]",
+                    "kk": "[달]",
+                    "en": "[달]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-double-final-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 값?",
+                "kk": "값 қалай айтылады?",
+                "en": "How is 값 pronounced?"
+              },
+              "explanation": {
+                "ru": "값 → [갑]\nДве согласные внизу",
+                "kk": "값 → [갑]\nАстында екі дауыссыз",
+                "en": "값 → [갑]\nTwo consonants at the bottom"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[갓]",
+                    "kk": "[갓]",
+                    "en": "[갓]"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[갑스]",
+                    "kk": "[갑스]",
+                    "en": "[갑스]"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[감]",
+                    "kk": "[감]",
+                    "en": "[감]"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[갑]",
+                    "kk": "[갑]",
+                    "en": "[갑]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-double-final-4",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какое слово значит «компьютер»?",
+                "kk": "Қай сөз «компьютер» дегенді білдіреді?",
+                "en": "Which word means “computer”?"
+              },
+              "explanation": {
+                "ru": "컴퓨터 — keompyuteo",
+                "kk": "컴퓨터 — keompyuteo",
+                "en": "컴퓨터 — keompyuteo"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "커피",
+                    "kk": "커피",
+                    "en": "커피"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "컴퓨터",
+                    "kk": "컴퓨터",
+                    "en": "컴퓨터"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "카메라",
+                    "kk": "카메라",
+                    "en": "카메라"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "택시",
+                    "kk": "택시",
+                    "en": "택시"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-double-final-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что сказал человек?",
+                "kk": "Адам не айтты?",
+                "en": "What did the person say?"
+              },
+              "explanation": {
+                "ru": "만나서 반가워요.",
+                "kk": "만나서 반가워요.",
+                "en": "만나서 반가워요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/7f37a2c6138b.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Как вас зовут?",
+                    "kk": "Есіміңіз кім?",
+                    "en": "What is your name?"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "До свидания.",
+                    "kk": "Сау болыңыз.",
+                    "en": "Goodbye."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Приятно познакомиться.",
+                    "kk": "Танысқаныма қуаныштымын.",
+                    "en": "Nice to meet you."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-double-final-6",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «восемь (корейское)».",
+                "kk": "Хангылмен жазыңыз: «сегіз (төл)».",
+                "en": "Write in Hangul: “eight (native)”."
+              },
+              "explanation": {
+                "ru": "여덟 [여덜] — восемь (корейское)",
+                "kk": "여덟 [여덜] — сегіз (төл)",
+                "en": "여덟 [여덜] — eight (native)"
+              },
+              "kind": "input",
+              "accepted": [
+                "여덟"
+              ]
+            },
+            {
+              "id": "hangul-double-final-7",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите хангылем: «Казахстан».",
+                "kk": "Хангылмен жазыңыз: «Қазақстан».",
+                "en": "Write in Hangul: “Kazakhstan”."
+              },
+              "explanation": {
+                "ru": "카자흐스탄 — Казахстан",
+                "kk": "카자흐스탄 — Қазақстан",
+                "en": "카자흐스탄 — Kazakhstan"
+              },
+              "kind": "input",
+              "accepted": [
+                "카자흐스탄"
+              ]
+            },
+            {
+              "id": "hangul-double-final-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "안녕하세요 — здравствуйте",
+                "kk": "안녕하세요 — сәлеметсіз бе",
+                "en": "안녕하세요 — hello"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "안녕하세요"
+              ],
+              "audioUrl": "/audio/ko/d9daed87ec27.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-hangul-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: хангыль",
+          "kk": "Қорытынды тест: хангыль",
+          "en": "Final quiz: Hangul"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Проверка всех букв: 12 заданий. Для зачёта нужно 80% верных ответов.",
+                "kk": "Барлық әріптерді тексеру: 12 тапсырма. Өту үшін 80% дұрыс жауап керек.",
+                "en": "A check of all the letters: 12 questions. You need 80% correct answers to pass."
+              },
+              "hanzi": "파이팅!",
+              "pinyin": "paiting!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hangul-test-1",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 구두?",
+                "kk": "구두 қалай оқылады?",
+                "en": "How is 구두 read?"
+              },
+              "explanation": {
+                "ru": "구두 — gudu",
+                "kk": "구두 — gudu",
+                "en": "구두 is gudu"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "gudo",
+                    "kk": "gudo",
+                    "en": "gudo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "nunu",
+                    "kk": "nunu",
+                    "en": "nunu"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "geodeo",
+                    "kk": "geodeo",
+                    "en": "geodeo"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "gudu",
+                    "kk": "gudu",
+                    "en": "gudu"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается 여름?",
+                "kk": "여름 қалай оқылады?",
+                "en": "How is 여름 read?"
+              },
+              "explanation": {
+                "ru": "여름 — лето (yeoreum)",
+                "kk": "여름 — жаз (yeoreum)",
+                "en": "여름 is summer (yeoreum)"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "eoreum",
+                    "kk": "eoreum",
+                    "en": "eoreum"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "yareum",
+                    "kk": "yareum",
+                    "en": "yareum"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "yeoreum",
+                    "kk": "yeoreum",
+                    "en": "yeoreum"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "yoreum",
+                    "kk": "yoreum",
+                    "en": "yoreum"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается hwa?",
+                "kk": "Қай буын hwa деп оқылады?",
+                "en": "Which syllable is read hwa?"
+              },
+              "explanation": {
+                "ru": "화 — hwa",
+                "kk": "화 — hwa",
+                "en": "화 is hwa"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "하",
+                    "kk": "하",
+                    "en": "하"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "화",
+                    "kk": "화",
+                    "en": "화"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "회",
+                    "kk": "회",
+                    "en": "회"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "휘",
+                    "kk": "휘",
+                    "en": "휘"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-4",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какой слог читается ppang?",
+                "kk": "Қай буын ppang деп оқылады?",
+                "en": "Which syllable is read ppang?"
+              },
+              "explanation": {
+                "ru": "빵 — ppang",
+                "kk": "빵 — ppang",
+                "en": "빵 is ppang"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "빤",
+                    "kk": "빤",
+                    "en": "빤"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "빵",
+                    "kk": "빵",
+                    "en": "빵"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "방",
+                    "kk": "방",
+                    "en": "방"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "팡",
+                    "kk": "팡",
+                    "en": "팡"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "까",
+                "kk": "까",
+                "en": "까"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/fe8e11f0dbac.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "까",
+                    "kk": "까",
+                    "en": "까"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "가",
+                    "kk": "가",
+                    "en": "가"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "카",
+                    "kk": "카",
+                    "en": "카"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "타",
+                    "kk": "타",
+                    "en": "타"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-6",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "사과",
+                "kk": "사과",
+                "en": "사과"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/1dcc9b5ad32a.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "회사",
+                    "kk": "회사",
+                    "en": "회사"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "의자",
+                    "kk": "의자",
+                    "en": "의자"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "사과",
+                    "kk": "사과",
+                    "en": "사과"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "시계",
+                    "kk": "시계",
+                    "en": "시계"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-7",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "강",
+                "kk": "강",
+                "en": "강"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/f11f9db6ba63.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "간",
+                    "kk": "간",
+                    "en": "간"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "감",
+                    "kk": "감",
+                    "en": "감"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "각",
+                    "kk": "각",
+                    "en": "각"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "강",
+                    "kk": "강",
+                    "en": "강"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "서울",
+                "kk": "서울",
+                "en": "서울"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/1f24cf8fbb7e.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "소울",
+                    "kk": "소울",
+                    "en": "소울"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "사울",
+                    "kk": "사울",
+                    "en": "사울"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "서을",
+                    "kk": "서을",
+                    "en": "서을"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "서울",
+                    "kk": "서울",
+                    "en": "서울"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-9",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 옷?",
+                "kk": "옷 қалай айтылады?",
+                "en": "How is 옷 pronounced?"
+              },
+              "explanation": {
+                "ru": "옷 → [옫]\nВ конце слога только семь звуков",
+                "kk": "옷 → [옫]\nБуын соңында тек жеті дыбыс",
+                "en": "옷 → [옫]\nOnly seven sounds at the end"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[옫]",
+                    "kk": "[옫]",
+                    "en": "[옫]"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[옫스]",
+                    "kk": "[옫스]",
+                    "en": "[옫스]"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[오]",
+                    "kk": "[오]",
+                    "en": "[오]"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[옥]",
+                    "kk": "[옥]",
+                    "en": "[옥]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-10",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносится 여덟?",
+                "kk": "여덟 қалай айтылады?",
+                "en": "How is 여덟 pronounced?"
+              },
+              "explanation": {
+                "ru": "여덟 → [여덜]\nДве согласные внизу",
+                "kk": "여덟 → [여덜]\nАстында екі дауыссыз",
+                "en": "여덟 → [여덜]\nTwo consonants at the bottom"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "[여더]",
+                    "kk": "[여더]",
+                    "en": "[여더]"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "[여덜브]",
+                    "kk": "[여덜브]",
+                    "en": "[여덜브]"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "[여덜]",
+                    "kk": "[여덜]",
+                    "en": "[여덜]"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "[여덥]",
+                    "kk": "[여덥]",
+                    "en": "[여덥]"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hangul-test-11",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите по-корейски: «Корея».",
+                "kk": "Корейше жазыңыз: «Корея».",
+                "en": "Write in Korean: “Korea”."
+              },
+              "explanation": {
+                "ru": "한국",
+                "kk": "한국",
+                "en": "한국"
+              },
+              "kind": "input",
+              "accepted": [
+                "한국"
+              ]
+            },
+            {
+              "id": "hangul-test-12",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Послушайте и запишите хангылем.",
+                "kk": "Тыңдап, хангылмен жазыңыз.",
+                "en": "Listen and write in Hangul."
+              },
+              "explanation": {
+                "ru": "안녕 — привет",
+                "kk": "안녕 — сәлем",
+                "en": "안녕 — hi"
+              },
+              "kind": "dictation",
+              "accepted": [
+                "안녕"
+              ],
+              "audioUrl": "/audio/ko/daf36bf563da.mp3",
+              "sourceUrl": "https://github.com/supertone-inc/supertonic",
+              "author": "Supertonic 3, Supertone Inc.",
+              "license": "OpenRAIL-M",
+              "licenseUrl": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
