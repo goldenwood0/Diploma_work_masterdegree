@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 // Word pronunciation by the voices of the device. Add a language here to support its cards.
-const tags: Record<string, string> = { zh: 'zh-CN', ja: 'ja-JP' };
+const tags: Record<string, string> = { zh: 'zh-CN', ja: 'ja-JP', ko: 'ko-KR' };
 export const languageTag = (language: string) => tags[language] ?? language;
 export function pickVoice<T extends { lang: string }>(voices: T[], language: string): T | undefined {
   const tag = languageTag(language).toLowerCase();

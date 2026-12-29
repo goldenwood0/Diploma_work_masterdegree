@@ -47,7 +47,7 @@ export default function SharedCard({ token, signedIn, onNavigate }: { token: str
       <div className="min-w-0 space-y-4">
         {error && <p role="alert" className="rounded-xl bg-danger-soft p-3 text-danger">{t(error)}</p>}
         {!comparison && <>
-          <p className="text-lg">{t('Учите китайский или японский в ZhPath и сравните свой уровень с этой карточкой.')}</p>
+          <p className="text-lg">{t('Учите китайский, японский или корейский в ZhPath и сравните свой уровень с этой карточкой.')}</p>
           <button type="button" className={primary} onClick={() => { rememberCard(token); onNavigate('login'); }}>{t('Войти и сравнить')}</button>
         </>}
         {comparison && comparison.relation !== 'self' && <>

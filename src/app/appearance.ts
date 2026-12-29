@@ -21,7 +21,7 @@ export const fonts = [
   { id: 'book', label: 'Книжный' },
   { id: 'casual', label: 'Дружелюбный' },
 ] as const;
-// Each choice is a pair of fonts, one for Chinese and one for Japanese: many characters differ in shape.
+// Each choice is a set of fonts for Chinese, Japanese and Korean: many characters differ in shape.
 export const hanziFonts = [
   { id: 'style', label: 'Как в стиле' },
   { id: 'print', label: 'Печатный' },

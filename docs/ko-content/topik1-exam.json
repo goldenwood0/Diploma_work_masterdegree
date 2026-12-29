@@ -1,0 +1,2335 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "ko-t1-exam",
+  "lessons": [
+    {
+      "slug": "ko-t1-exam-listening-1",
+      "draft": {
+        "title": {
+          "ru": "Тренировка TOPIK I: аудирование, часть 1",
+          "kk": "TOPIK I жаттығуы: тыңдалым, 1-бөлім",
+          "en": "TOPIK I practice: listening, part 1"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "На экзамене 30 заданий на слух за 40 минут, каждая запись звучит дважды. Здесь короткие задания: ответ на реплику, место и тема разговора.",
+                "kk": "Емтиханда 40 минутта 30 тыңдалым тапсырмасы беріледі, әр жазба екі рет беріледі. Мұнда қысқа тапсырмалар: жауап, орын және әңгіме тақырыбы.",
+                "en": "The exam has 30 listening questions in 40 minutes, and each recording is played twice. Here are the short tasks: replies, places and topics."
+              },
+              "hanzi": "파이팅!",
+              "pinyin": "paiting!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "t1-exam-listening-1-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Выберите подходящий ответ.",
+                "kk": "Сәйкес жауапты таңдаңыз.",
+                "en": "Choose the right reply."
+              },
+              "explanation": {
+                "ru": "학생이에요?",
+                "kk": "학생이에요?",
+                "en": "학생이에요?"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/1461b9f23dd2.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "아니요, 학교예요.",
+                    "kk": "아니요, 학교예요.",
+                    "en": "아니요, 학교예요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "아니요, 학생이 많아요.",
+                    "kk": "아니요, 학생이 많아요.",
+                    "en": "아니요, 학생이 많아요."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "네, 학생이에요.",
+                    "kk": "네, 학생이에요.",
+                    "en": "네, 학생이에요."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "네, 학생이 없어요.",
+                    "kk": "네, 학생이 없어요.",
+                    "en": "네, 학생이 없어요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Выберите подходящий ответ.",
+                "kk": "Сәйкес жауапты таңдаңыз.",
+                "en": "Choose the right reply."
+              },
+              "explanation": {
+                "ru": "가방이 비싸요?",
+                "kk": "가방이 비싸요?",
+                "en": "가방이 비싸요?"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/b790affe363d.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "네, 가방이에요.",
+                    "kk": "네, 가방이에요.",
+                    "en": "네, 가방이에요."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "네, 가방이 작아요.",
+                    "kk": "네, 가방이 작아요.",
+                    "en": "네, 가방이 작아요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "아니요, 가방이 있어요.",
+                    "kk": "아니요, 가방이 있어요.",
+                    "en": "아니요, 가방이 있어요."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "아니요, 싸요.",
+                    "kk": "아니요, 싸요.",
+                    "en": "아니요, 싸요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Выберите подходящий ответ.",
+                "kk": "Сәйкес жауапты таңдаңыз.",
+                "en": "Choose the right reply."
+              },
+              "explanation": {
+                "ru": "언제 한국에 왔어요?",
+                "kk": "언제 한국에 왔어요?",
+                "en": "언제 한국에 왔어요?"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/d89e87e8ccd6.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "지난달에 왔어요.",
+                    "kk": "지난달에 왔어요.",
+                    "en": "지난달에 왔어요."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "비행기로 왔어요.",
+                    "kk": "비행기로 왔어요.",
+                    "en": "비행기로 왔어요."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "친구하고 왔어요.",
+                    "kk": "친구하고 왔어요.",
+                    "en": "친구하고 왔어요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "서울에 왔어요.",
+                    "kk": "서울에 왔어요.",
+                    "en": "서울에 왔어요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Выберите подходящий ответ.",
+                "kk": "Сәйкес жауапты таңдаңыз.",
+                "en": "Choose the right reply."
+              },
+              "explanation": {
+                "ru": "뭐 먹을까요?",
+                "kk": "뭐 먹을까요?",
+                "en": "뭐 먹을까요?"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/8aa695f05cac.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "한 시에 먹어요.",
+                    "kk": "한 시에 먹어요.",
+                    "en": "한 시에 먹어요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "혼자 먹어요.",
+                    "kk": "혼자 먹어요.",
+                    "en": "혼자 먹어요."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "냉면을 먹어요.",
+                    "kk": "냉면을 먹어요.",
+                    "en": "냉면을 먹어요."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "식당에서 먹어요.",
+                    "kk": "식당에서 먹어요.",
+                    "en": "식당에서 먹어요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Выберите подходящий ответ.",
+                "kk": "Сәйкес жауапты таңдаңыз.",
+                "en": "Choose the right reply."
+              },
+              "explanation": {
+                "ru": "만나서 반갑습니다.",
+                "kk": "만나서 반갑습니다.",
+                "en": "만나서 반갑습니다."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/2499114b8063.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "아니요, 괜찮아요.",
+                    "kk": "아니요, 괜찮아요.",
+                    "en": "아니요, 괜찮아요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "네, 여기 있어요.",
+                    "kk": "네, 여기 있어요.",
+                    "en": "네, 여기 있어요."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "네, 저도 반갑습니다.",
+                    "kk": "네, 저도 반갑습니다.",
+                    "en": "네, 저도 반갑습니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "네, 안녕히 가세요.",
+                    "kk": "네, 안녕히 가세요.",
+                    "en": "네, 안녕히 가세요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-6",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Это разговор по телефону. Выберите ответ.",
+                "kk": "Бұл — телефон әңгімесі. Жауап таңдаңыз.",
+                "en": "This is a phone call. Choose the reply."
+              },
+              "explanation": {
+                "ru": "김 선생님 좀 바꿔 주세요.",
+                "kk": "김 선생님 좀 바꿔 주세요.",
+                "en": "김 선생님 좀 바꿔 주세요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/5da5e78048b6.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "네, 잘 먹겠습니다.",
+                    "kk": "네, 잘 먹겠습니다.",
+                    "en": "네, 잘 먹겠습니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "네, 어서 오세요.",
+                    "kk": "네, 어서 오세요.",
+                    "en": "네, 어서 오세요."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "네, 축하합니다.",
+                    "kk": "네, 축하합니다.",
+                    "en": "네, 축하합니다."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "네, 잠깐만 기다리세요.",
+                    "kk": "네, 잠깐만 기다리세요.",
+                    "en": "네, 잠깐만 기다리세요."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-7",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Где они разговаривают?",
+                "kk": "Олар қайда сөйлесіп тұр?",
+                "en": "Where are they talking?"
+              },
+              "explanation": {
+                "ru": "A: 어디가 아프세요?\nB: 어제부터 머리가 아프고 열이 나요.",
+                "kk": "A: 어디가 아프세요?\nB: 어제부터 머리가 아프고 열이 나요.",
+                "en": "A: 어디가 아프세요?\nB: 어제부터 머리가 아프고 열이 나요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/125e0866e432.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "в банке",
+                    "kk": "банкте",
+                    "en": "at a bank"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "в больнице",
+                    "kk": "ауруханада",
+                    "en": "at a hospital"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в аптеке",
+                    "kk": "дәріханада",
+                    "en": "at a pharmacy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в школе",
+                    "kk": "мектепте",
+                    "en": "at school"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Где они разговаривают?",
+                "kk": "Олар қайда сөйлесіп тұр?",
+                "en": "Where are they talking?"
+              },
+              "explanation": {
+                "ru": "A: 이 소포를 카자흐스탄에 보내고 싶어요.\nB: 네, 여기에 놓으세요.",
+                "kk": "A: 이 소포를 카자흐스탄에 보내고 싶어요.\nB: 네, 여기에 놓으세요.",
+                "en": "A: 이 소포를 카자흐스탄에 보내고 싶어요.\nB: 네, 여기에 놓으세요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/30563280e60c.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "в гостинице",
+                    "kk": "қонақүйде",
+                    "en": "at a hotel"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "на почте",
+                    "kk": "поштада",
+                    "en": "at a post office"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в аэропорту",
+                    "kk": "әуежайда",
+                    "en": "at an airport"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в магазине",
+                    "kk": "дүкенде",
+                    "en": "at a shop"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-9",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Где они разговаривают?",
+                "kk": "Олар қайда сөйлесіп тұр?",
+                "en": "Where are they talking?"
+              },
+              "explanation": {
+                "ru": "A: 책을 며칠 동안 빌릴 수 있어요?\nB: 이 주 동안 빌릴 수 있어요.",
+                "kk": "A: 책을 며칠 동안 빌릴 수 있어요?\nB: 이 주 동안 빌릴 수 있어요.",
+                "en": "A: 책을 며칠 동안 빌릴 수 있어요?\nB: 이 주 동안 빌릴 수 있어요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/576736b35e72.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в книжном магазине",
+                    "kk": "кітап дүкенінде",
+                    "en": "at a bookshop"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в музее",
+                    "kk": "мұражайда",
+                    "en": "at a museum"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "в классе",
+                    "kk": "сыныпта",
+                    "en": "in a classroom"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "в библиотеке",
+                    "kk": "кітапханада",
+                    "en": "at a library"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-10",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "О чём они говорят?",
+                "kk": "Олар не туралы айтып тұр?",
+                "en": "What are they talking about?"
+              },
+              "explanation": {
+                "ru": "A: 저는 여름을 좋아해요. 지우 씨는요?\nB: 저는 겨울이 좋아요.",
+                "kk": "A: 저는 여름을 좋아해요. 지우 씨는요?\nB: 저는 겨울이 좋아요.",
+                "en": "A: 저는 여름을 좋아해요. 지우 씨는요?\nB: 저는 겨울이 좋아요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/56bf53d078db.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "еда",
+                    "kk": "тамақ",
+                    "en": "food"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "спорт",
+                    "kk": "спорт",
+                    "en": "sport"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "времена года",
+                    "kk": "жыл мезгілдері",
+                    "en": "seasons"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "погода сегодня",
+                    "kk": "бүгінгі ауа райы",
+                    "en": "today’s weather"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-11",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "О чём они говорят?",
+                "kk": "Олар не туралы айтып тұр?",
+                "en": "What are they talking about?"
+              },
+              "explanation": {
+                "ru": "A: 저는 형이 한 명 있어요.\nB: 저는 언니하고 남동생이 있어요.",
+                "kk": "A: 저는 형이 한 명 있어요.\nB: 저는 언니하고 남동생이 있어요.",
+                "en": "A: 저는 형이 한 명 있어요.\nB: 저는 언니하고 남동생이 있어요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/28fe66ecdc4c.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "возраст",
+                    "kk": "жас",
+                    "en": "age"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "семья",
+                    "kk": "отбасы",
+                    "en": "family"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "друзья",
+                    "kk": "достар",
+                    "en": "friends"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "работа",
+                    "kk": "жұмыс",
+                    "en": "work"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-1-12",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "О чём они говорят?",
+                "kk": "Олар не туралы айтып тұр?",
+                "en": "What are they talking about?"
+              },
+              "explanation": {
+                "ru": "A: 저는 회사원이에요. 민수 씨는요?\nB: 저는 병원에서 일해요. 간호사예요.",
+                "kk": "A: 저는 회사원이에요. 민수 씨는요?\nB: 저는 병원에서 일해요. 간호사예요.",
+                "en": "A: 저는 회사원이에요. 민수 씨는요?\nB: 저는 병원에서 일해요. 간호사예요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/e9ac0df55824.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "страна",
+                    "kk": "ел",
+                    "en": "countries"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "дом",
+                    "kk": "үй",
+                    "en": "home"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "профессия",
+                    "kk": "мамандық",
+                    "en": "jobs"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "здоровье",
+                    "kk": "денсаулық",
+                    "en": "health"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-t1-exam-listening-2",
+      "draft": {
+        "title": {
+          "ru": "Тренировка TOPIK I: аудирование, часть 2",
+          "kk": "TOPIK I жаттығуы: тыңдалым, 2-бөлім",
+          "en": "TOPIK I practice: listening, part 2"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Задания труднее: длинные разговоры, объявление, главная мысль. Сначала прочитайте вопрос, потом слушайте.",
+                "kk": "Қиынырақ тапсырмалар: ұзақ әңгімелер, хабарландыру, негізгі ой. Алдымен сұрақты оқып, содан кейін тыңдаңыз.",
+                "en": "Harder tasks: longer talks, an announcement, the main idea. Read the question first, then listen."
+              },
+              "hanzi": "파이팅!",
+              "pinyin": "paiting!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "t1-exam-listening-2-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что верно по услышанному?",
+                "kk": "Естігенге қарай қайсысы дұрыс?",
+                "en": "Which is true according to what you heard?"
+              },
+              "explanation": {
+                "ru": "A: 토요일에 같이 등산을 갈까요?\nB: 토요일에는 아르바이트를 해요. 일요일은 어때요?\nA: 일요일도 좋아요. 아침 여덟 시에 만나요.",
+                "kk": "A: 토요일에 같이 등산을 갈까요?\nB: 토요일에는 아르바이트를 해요. 일요일은 어때요?\nA: 일요일도 좋아요. 아침 여덟 시에 만나요.",
+                "en": "A: 토요일에 같이 등산을 갈까요?\nB: 토요일에는 아르바이트를 해요. 일요일은 어때요?\nA: 일요일도 좋아요. 아침 여덟 시에 만나요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/0ee2aac7f26c.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "они встретятся в субботу",
+                    "kk": "олар сенбіде кездеседі",
+                    "en": "they will meet on Saturday"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в воскресенье женщина работает",
+                    "kk": "әйел жексенбіде жұмыс істейді",
+                    "en": "the woman works on Sunday"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "они встретятся в девять",
+                    "kk": "олар тоғызда кездеседі",
+                    "en": "they will meet at nine"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "они пойдут в горы в воскресенье",
+                    "kk": "олар жексенбіде тауға барады",
+                    "en": "they will go hiking on Sunday"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Чего хочет покупатель?",
+                "kk": "Сатып алушы не қалайды?",
+                "en": "What does the customer want?"
+              },
+              "explanation": {
+                "ru": "A: 이 바지를 어제 샀는데 좀 커요. 바꿀 수 있어요?\nB: 네, 영수증 있으세요?\nA: 여기 있어요. 작은 바지로 주세요.",
+                "kk": "A: 이 바지를 어제 샀는데 좀 커요. 바꿀 수 있어요?\nB: 네, 영수증 있으세요?\nA: 여기 있어요. 작은 바지로 주세요.",
+                "en": "A: 이 바지를 어제 샀는데 좀 커요. 바꿀 수 있어요?\nB: 네, 영수증 있으세요?\nA: 여기 있어요. 작은 바지로 주세요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/628e6b3f0dd0.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "вернуть деньги",
+                    "kk": "ақшасын қайтару",
+                    "en": "to get the money back"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "найти чек",
+                    "kk": "чекті табу",
+                    "en": "to find the receipt"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "обменять брюки на меньшие",
+                    "kk": "шалбарды кішірегіне ауыстыру",
+                    "en": "to swap the trousers for smaller ones"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "купить ещё одни брюки",
+                    "kk": "тағы бір шалбар сатып алу",
+                    "en": "to buy another pair"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Где банк?",
+                "kk": "Банк қайда?",
+                "en": "Where is the bank?"
+              },
+              "explanation": {
+                "ru": "A: 실례합니다. 은행이 어디에 있어요?\nB: 똑바로 가세요. 편의점이 나오면 왼쪽으로 가세요. 은행은 약국 옆에 있어요.",
+                "kk": "A: 실례합니다. 은행이 어디에 있어요?\nB: 똑바로 가세요. 편의점이 나오면 왼쪽으로 가세요. 은행은 약국 옆에 있어요.",
+                "en": "A: 실례합니다. 은행이 어디에 있어요?\nB: 똑바로 가세요. 편의점이 나오면 왼쪽으로 가세요. 은행은 약국 옆에 있어요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/645d33b6cf71.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "справа от магазина",
+                    "kk": "дүкеннің оң жағында",
+                    "en": "to the right of the shop"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "в аптеке",
+                    "kk": "дәріхананың ішінде",
+                    "en": "inside the pharmacy"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "рядом с аптекой",
+                    "kk": "дәріхананың жанында",
+                    "en": "next to the pharmacy"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "напротив магазина",
+                    "kk": "дүкеннің қарсысында",
+                    "en": "across from the shop"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Сколько заплатит покупатель?",
+                "kk": "Сатып алушы қанша төлейді?",
+                "en": "How much will the customer pay?"
+              },
+              "explanation": {
+                "ru": "A: 커피 한 잔에 얼마예요?\nB: 사천 원이에요.\nA: 그럼 두 잔 주세요.",
+                "kk": "A: 커피 한 잔에 얼마예요?\nB: 사천 원이에요.\nA: 그럼 두 잔 주세요.",
+                "en": "A: 커피 한 잔에 얼마예요?\nB: 사천 원이에요.\nA: 그럼 두 잔 주세요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/912d5593f2b9.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "6000 вон",
+                    "kk": "6000 вон",
+                    "en": "6,000 won"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "8000 вон",
+                    "kk": "8000 вон",
+                    "en": "8,000 won"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "4000 вон",
+                    "kk": "4000 вон",
+                    "en": "4,000 won"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "2000 вон",
+                    "kk": "2000 вон",
+                    "en": "2,000 won"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Какова главная мысль женщины (B)?",
+                "kk": "Әйелдің (B) негізгі ойы қандай?",
+                "en": "What is the main idea of the woman (B)?"
+              },
+              "explanation": {
+                "ru": "A: 저는 여행을 갈 때 책을 많이 가져가요.\nB: 저는 짐이 많으면 힘들어요. 가볍게 가는 것이 좋아요.",
+                "kk": "A: 저는 여행을 갈 때 책을 많이 가져가요.\nB: 저는 짐이 많으면 힘들어요. 가볍게 가는 것이 좋아요.",
+                "en": "A: 저는 여행을 갈 때 책을 많이 가져가요.\nB: 저는 짐이 많으면 힘들어요. 가볍게 가는 것이 좋아요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/24b84fa77e12.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "в поездку лучше брать мало вещей",
+                    "kk": "сапарға аз зат алған жақсы",
+                    "en": "it is better to travel light"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в поездке нужно читать",
+                    "kk": "сапарда кітап оқу керек",
+                    "en": "you should read on a trip"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "путешествовать утомительно",
+                    "kk": "саяхат шаршатады",
+                    "en": "travelling is tiring"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "книги дорогие",
+                    "kk": "кітап қымбат",
+                    "en": "books are expensive"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-6",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Какова главная мысль женщины (B)?",
+                "kk": "Әйелдің (B) негізгі ойы қандай?",
+                "en": "What is the main idea of the woman (B)?"
+              },
+              "explanation": {
+                "ru": "A: 저는 보통 인터넷으로 옷을 사요. 싸고 편해요.\nB: 저는 가게에 가서 사요. 옷은 입어 보고 사야 돼요.",
+                "kk": "A: 저는 보통 인터넷으로 옷을 사요. 싸고 편해요.\nB: 저는 가게에 가서 사요. 옷은 입어 보고 사야 돼요.",
+                "en": "A: 저는 보통 인터넷으로 옷을 사요. 싸고 편해요.\nB: 저는 가게에 가서 사요. 옷은 입어 보고 사야 돼요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/af791d3ffd2a.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "одежду лучше шить самому",
+                    "kk": "киімді өзің тіккен жақсы",
+                    "en": "it is better to sew your own clothes"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "одежду нужно примерить перед покупкой",
+                    "kk": "киімді сатып алар алдында киіп көру керек",
+                    "en": "clothes should be tried on before buying"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "в интернете дешевле",
+                    "kk": "интернетте арзанырақ",
+                    "en": "it is cheaper online"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "в магазине дорого",
+                    "kk": "дүкенде қымбат",
+                    "en": "shops are expensive"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-7",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Когда универмаг не работает?",
+                "kk": "Әмбебап дүкен қашан жұмыс істемейді?",
+                "en": "When is the department store closed?"
+              },
+              "explanation": {
+                "ru": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다.",
+                "kk": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다.",
+                "en": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/3747a301f6ca.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "завтра",
+                    "kk": "ертең",
+                    "en": "tomorrow"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "сегодня",
+                    "kk": "бүгін",
+                    "en": "today"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "послезавтра",
+                    "kk": "бүрсігүні",
+                    "en": "the day after tomorrow"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "каждый вечер",
+                    "kk": "күн сайын кешке",
+                    "en": "every evening"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что верно по услышанному?",
+                "kk": "Естігенге қарай қайсысы дұрыс?",
+                "en": "Which is true according to what you heard?"
+              },
+              "explanation": {
+                "ru": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다.",
+                "kk": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다.",
+                "en": "손님 여러분, 안녕하십니까? 저희 백화점은 오늘 저녁 여덟 시에 문을 닫습니다. 내일은 쉽니다. 모레 아침 열 시에 다시 뵙겠습니다. 감사합니다."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/3747a301f6ca.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "сегодня распродажа",
+                    "kk": "бүгін жеңілдік бар",
+                    "en": "there is a sale today"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "сегодня открыто до восьми вечера",
+                    "kk": "бүгін кешкі сегізге дейін ашық",
+                    "en": "today it is open until eight in the evening"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "послезавтра закрыто",
+                    "kk": "бүрсігүні жабық",
+                    "en": "it is closed the day after tomorrow"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "открывается в восемь утра",
+                    "kk": "таңғы сегізде ашылады",
+                    "en": "it opens at eight in the morning"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-9",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Как Аида учит слова?",
+                "kk": "Аида сөзді қалай жаттайды?",
+                "en": "How does Aida learn words?"
+              },
+              "explanation": {
+                "ru": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요.",
+                "kk": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요.",
+                "en": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/3f0e63609075.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "по десять слов каждый день",
+                    "kk": "күн сайын он сөзден",
+                    "en": "ten words every day"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "раз в неделю",
+                    "kk": "аптасына бір рет",
+                    "en": "once a week"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "только из сериалов",
+                    "kk": "тек сериалдан",
+                    "en": "only from dramas"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "с учителем",
+                    "kk": "мұғаліммен",
+                    "en": "with a teacher"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-listening-2-10",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что советует Аида?",
+                "kk": "Аида қандай кеңес береді?",
+                "en": "What does Aida advise?"
+              },
+              "explanation": {
+                "ru": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요.",
+                "kk": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요.",
+                "en": "A: 아이다 씨, 한국어를 어떻게 공부해요?\nB: 저는 매일 단어를 열 개 외워요. 그리고 한국 드라마를 보면서 들은 말을 따라 해요.\nA: 저도 드라마를 좋아하는데 말이 너무 빨라요.\nB: 처음에는 천천히 들으세요. 매일 조금씩 하면 잘할 수 있어요."
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/ko/3f0e63609075.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "заниматься понемногу каждый день",
+                    "kk": "күн сайын аздап айналысу",
+                    "en": "to practise a little every day"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "не смотреть сериалы",
+                    "kk": "сериал көрмеу",
+                    "en": "not to watch dramas"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "говорить быстрее",
+                    "kk": "тезірек сөйлеу",
+                    "en": "to speak faster"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "поехать в Корею",
+                    "kk": "Кореяға бару",
+                    "en": "to go to Korea"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-t1-exam-reading-1",
+      "draft": {
+        "title": {
+          "ru": "Тренировка TOPIK I: чтение, часть 1",
+          "kk": "TOPIK I жаттығуы: оқылым, 1-бөлім",
+          "en": "TOPIK I practice: reading, part 1"
+        },
+        "minutes": 20,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "На экзамене 40 заданий на чтение за 60 минут. Здесь первые типы: тема, пропуск в предложении, объявление.",
+                "kk": "Емтиханда 60 минутта 40 оқылым тапсырмасы беріледі. Мұнда алғашқы түрлері: тақырып, сөйлемдегі бос орын, хабарландыру.",
+                "en": "The exam has 40 reading questions in 60 minutes. Here are the first types: the topic, a gap in a sentence, a notice."
+              },
+              "hanzi": "파이팅!",
+              "pinyin": "paiting!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "t1-exam-reading-1-1",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "사과가 있습니다. 포도도 있습니다.\n\nО чём этот текст?",
+                "kk": "사과가 있습니다. 포도도 있습니다.\n\nБұл мәтін не туралы?",
+                "en": "사과가 있습니다. 포도도 있습니다.\n\nWhat is this text about?"
+              },
+              "explanation": {
+                "ru": "사과 — яблоко, 포도 — виноград.",
+                "kk": "사과 — алма, 포도 — жүзім.",
+                "en": "사과 is an apple, 포도 is grapes."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "погода",
+                    "kk": "ауа райы",
+                    "en": "weather"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "дата",
+                    "kk": "күн",
+                    "en": "a date"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "фрукты",
+                    "kk": "жемістер",
+                    "en": "fruit"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "одежда",
+                    "kk": "киім",
+                    "en": "clothes"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "저는 김민수입니다. 제 친구는 아이다입니다.\n\nО чём этот текст?",
+                "kk": "저는 김민수입니다. 제 친구는 아이다입니다.\n\nБұл мәтін не туралы?",
+                "en": "저는 김민수입니다. 제 친구는 아이다입니다.\n\nWhat is this text about?"
+              },
+              "explanation": {
+                "ru": "Оба предложения называют имена.",
+                "kk": "Екі сөйлем де есімді айтады.",
+                "en": "Both sentences give names."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "время",
+                    "kk": "уақыт",
+                    "en": "time"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "имена",
+                    "kk": "есімдер",
+                    "en": "names"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "страны",
+                    "kk": "елдер",
+                    "en": "countries"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "работа",
+                    "kk": "жұмыс",
+                    "en": "work"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "내일은 일요일입니다. 회사에 가지 않습니다.\n\nО чём этот текст?",
+                "kk": "내일은 일요일입니다. 회사에 가지 않습니다.\n\nБұл мәтін не туралы?",
+                "en": "내일은 일요일입니다. 회사에 가지 않습니다.\n\nWhat is this text about?"
+              },
+              "explanation": {
+                "ru": "Воскресенье, на работу не идут.",
+                "kk": "Жексенбі, жұмысқа бармайды.",
+                "en": "It is Sunday, no work."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "цена",
+                    "kk": "баға",
+                    "en": "a price"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "выходной",
+                    "kk": "демалыс күні",
+                    "en": "a day off"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "профессия",
+                    "kk": "мамандық",
+                    "en": "a job"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "место",
+                    "kk": "орын",
+                    "en": "a place"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-4",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит по смыслу: «Читаю книгу в библиотеке.»?\n도서관___ 책을 읽습니다.",
+                "kk": "Мағынасы бойынша қайсысы сәйкес келеді: «Кітапханада кітап оқимын.»?\n도서관___ 책을 읽습니다.",
+                "en": "Which one fits: «I read a book in the library.»?\n도서관___ 책을 읽습니다."
+              },
+              "explanation": {
+                "ru": "도서관에서 책을 읽습니다.\nЧитаю книгу в библиотеке.\nМесто действия и «откуда»: N + 에서",
+                "kk": "도서관에서 책을 읽습니다.\nКітапханада кітап оқимын.\nӘрекет орны және «қайдан»: N + 에서",
+                "en": "도서관에서 책을 읽습니다.\nI read a book in the library.\nPlace of action and “from”: N + 에서"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "에",
+                    "kk": "에",
+                    "en": "에"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "을",
+                    "kk": "을",
+                    "en": "을"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "이",
+                    "kk": "이",
+                    "en": "이"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "에서",
+                    "kk": "에서",
+                    "en": "에서"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-5",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит по смыслу: «Холодно, поэтому я купил перчатки.»?\n날씨가 춥습니다. 그래서 장갑을 ___.",
+                "kk": "Мағынасы бойынша қайсысы сәйкес келеді: «Суық, сондықтан қолғап сатып алдым.»?\n날씨가 춥습니다. 그래서 장갑을 ___.",
+                "en": "Which one fits: «It is cold, so I bought gloves.»?\n날씨가 춥습니다. 그래서 장갑을 ___."
+              },
+              "explanation": {
+                "ru": "날씨가 춥습니다. 그래서 장갑을 샀습니다.\nХолодно, поэтому я купил перчатки.\nПрошедшее время: V/A + 았어요 / 었어요 / 했어요",
+                "kk": "날씨가 춥습니다. 그래서 장갑을 샀습니다.\nСуық, сондықтан қолғап сатып алдым.\nӨткен шақ: V/A + 았어요 / 었어요 / 했어요",
+                "en": "날씨가 춥습니다. 그래서 장갑을 샀습니다.\nIt is cold, so I bought gloves.\nPast tense: V/A + 았어요 / 었어요 / 했어요"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "버렸습니다",
+                    "kk": "버렸습니다",
+                    "en": "버렸습니다"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "샀습니다",
+                    "kk": "샀습니다",
+                    "en": "샀습니다"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "벗었습니다",
+                    "kk": "벗었습니다",
+                    "en": "벗었습니다"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "팔았습니다",
+                    "kk": "팔았습니다",
+                    "en": "팔았습니다"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-6",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит по смыслу: «Старшей сестры у меня нет. Есть только младшая.»?\n저는 언니가 없습니다. 동생___ 있습니다.",
+                "kk": "Мағынасы бойынша қайсысы сәйкес келеді: «Әпкем жоқ. Тек сіңлім бар.»?\n저는 언니가 없습니다. 동생___ 있습니다.",
+                "en": "Which one fits: «I have no older sister. I only have a younger one.»?\n저는 언니가 없습니다. 동생___ 있습니다."
+              },
+              "explanation": {
+                "ru": "저는 언니가 없습니다. 동생만 있습니다.\nСтаршей сестры у меня нет. Есть только младшая.\n«Только»: N + 만",
+                "kk": "저는 언니가 없습니다. 동생만 있습니다.\nӘпкем жоқ. Тек сіңлім бар.\n«Тек, ғана»: N + 만",
+                "en": "저는 언니가 없습니다. 동생만 있습니다.\nI have no older sister. I only have a younger one.\n“Only”: N + 만"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "로",
+                    "kk": "로",
+                    "en": "로"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "만",
+                    "kk": "만",
+                    "en": "만"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "에",
+                    "kk": "에",
+                    "en": "에"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "를",
+                    "kk": "를",
+                    "en": "를"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-7",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что подходит по смыслу: «Я голоден. Хочу поскорее поесть.»?\n배가 고픕니다. 빨리 밥을 먹고 ___.",
+                "kk": "Мағынасы бойынша қайсысы сәйкес келеді: «Қарным ашты. Тезірек тамақ ішкім келеді.»?\n배가 고픕니다. 빨리 밥을 먹고 ___.",
+                "en": "Which one fits: «I am hungry. I want to eat soon.»?\n배가 고픕니다. 빨리 밥을 먹고 ___."
+              },
+              "explanation": {
+                "ru": "배가 고픕니다. 빨리 밥을 먹고 싶습니다.\nЯ голоден. Хочу поскорее поесть.\nХочу: V + 고 싶어요",
+                "kk": "배가 고픕니다. 빨리 밥을 먹고 싶습니다.\nҚарным ашты. Тезірек тамақ ішкім келеді.\nҚалаймын: V + 고 싶어요",
+                "en": "배가 고픕니다. 빨리 밥을 먹고 싶습니다.\nI am hungry. I want to eat soon.\nI want to: V + 고 싶어요"
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "없습니다",
+                    "kk": "없습니다",
+                    "en": "없습니다"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "아닙니다",
+                    "kk": "아닙니다",
+                    "en": "아닙니다"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "싶습니다",
+                    "kk": "싶습니다",
+                    "en": "싶습니다"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "계십니다",
+                    "kk": "계십니다",
+                    "en": "계십니다"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-8",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "[한국 음악 콘서트]\n날짜: 5월 10일 토요일\n시간: 오후 7시 ~ 9시\n장소: 서울 극장\n표: 20,000원\n\nЧто здесь НЕВЕРНО?",
+                "kk": "[한국 음악 콘서트]\n날짜: 5월 10일 토요일\n시간: 오후 7시 ~ 9시\n장소: 서울 극장\n표: 20,000원\n\nМұнда қайсысы ДҰРЫС ЕМЕС?",
+                "en": "[한국 음악 콘서트]\n날짜: 5월 10일 토요일\n시간: 오후 7시 ~ 9시\n장소: 서울 극장\n표: 20,000원\n\nWhich is NOT true?"
+              },
+              "explanation": {
+                "ru": "Концерт в семь вечера: 오후 7시.",
+                "kk": "Концерт кешкі жетіде: 오후 7시.",
+                "en": "The concert is at seven in the evening: 오후 7시."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "콘서트는 아침에 합니다.",
+                    "kk": "콘서트는 아침에 합니다.",
+                    "en": "콘서트는 아침에 합니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "토요일에 합니다.",
+                    "kk": "토요일에 합니다.",
+                    "en": "토요일에 합니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "두 시간 동안 합니다.",
+                    "kk": "두 시간 동안 합니다.",
+                    "en": "두 시간 동안 합니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "표는 이만 원입니다.",
+                    "kk": "표는 이만 원입니다.",
+                    "en": "표는 이만 원입니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-9",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "[맛나 식당]\n비빔밥 8,000원 · 냉면 9,000원 · 불고기 15,000원\n월요일은 쉽니다.\n전화: 02-123-4567\n\nЧто здесь НЕВЕРНО?",
+                "kk": "[맛나 식당]\n비빔밥 8,000원 · 냉면 9,000원 · 불고기 15,000원\n월요일은 쉽니다.\n전화: 02-123-4567\n\nМұнда қайсысы ДҰРЫС ЕМЕС?",
+                "en": "[맛나 식당]\n비빔밥 8,000원 · 냉면 9,000원 · 불고기 15,000원\n월요일은 쉽니다.\n전화: 02-123-4567\n\nWhich is NOT true?"
+              },
+              "explanation": {
+                "ru": "В понедельник ресторан закрыт: 월요일은 쉽니다.",
+                "kk": "Дүйсенбіде мейрамхана жабық: 월요일은 쉽니다.",
+                "en": "It is closed on Mondays: 월요일은 쉽니다."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "매일 문을 엽니다.",
+                    "kk": "매일 문을 엽니다.",
+                    "en": "매일 문을 엽니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "냉면은 구천 원입니다.",
+                    "kk": "냉면은 구천 원입니다.",
+                    "en": "냉면은 구천 원입니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "불고기가 제일 비쌉니다.",
+                    "kk": "불고기가 제일 비쌉니다.",
+                    "en": "불고기가 제일 비쌉니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "전화번호가 있습니다.",
+                    "kk": "전화번호가 있습니다.",
+                    "en": "전화번호가 있습니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-1-10",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "지우 씨, 저 먼저 집에 가요. 우산은 책상 위에 있어요. 내일 만나요. — 민수\n\nЧто верно по тексту?",
+                "kk": "지우 씨, 저 먼저 집에 가요. 우산은 책상 위에 있어요. 내일 만나요. — 민수\n\nМәтін бойынша қайсысы дұрыс?",
+                "en": "지우 씨, 저 먼저 집에 가요. 우산은 책상 위에 있어요. 내일 만나요. — 민수\n\nWhich is true according to the text?"
+              },
+              "explanation": {
+                "ru": "저 먼저 집에 가요 — «я ухожу домой первым».",
+                "kk": "저 먼저 집에 가요 — «мен үйге бұрын кетемін».",
+                "en": "저 먼저 집에 가요 is “I am going home first”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "두 사람은 오늘 만날 겁니다.",
+                    "kk": "두 사람은 오늘 만날 겁니다.",
+                    "en": "두 사람은 오늘 만날 겁니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "우산은 의자 위에 있습니다.",
+                    "kk": "우산은 의자 위에 있습니다.",
+                    "en": "우산은 의자 위에 있습니다."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "민수 씨는 집에 갔습니다.",
+                    "kk": "민수 씨는 집에 갔습니다.",
+                    "en": "민수 씨는 집에 갔습니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "지우 씨가 우산을 샀습니다.",
+                    "kk": "지우 씨가 우산을 샀습니다.",
+                    "en": "지우 씨가 우산을 샀습니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ko-t1-exam-reading-2",
+      "draft": {
+        "title": {
+          "ru": "Тренировка TOPIK I: чтение, часть 2",
+          "kk": "TOPIK I жаттығуы: оқылым, 2-бөлім",
+          "en": "TOPIK I practice: reading, part 2"
+        },
+        "minutes": 25,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Связные тексты: главная мысль, порядок предложений, пропуск в тексте. Незнакомые слова угадывайте по смыслу.",
+                "kk": "Байланысты мәтіндер: негізгі ой, сөйлемдер реті, мәтіндегі бос орын. Таныс емес сөздерді мағынасынан болжаңыз.",
+                "en": "Connected texts: the main idea, the order of sentences, a gap in a text. Guess new words from the context."
+              },
+              "hanzi": "파이팅!",
+              "pinyin": "paiting!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "t1-exam-reading-2-1",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "저는 매일 아침 공원에서 걷습니다. 나무가 많고 조용합니다. 아침에 걸으면 하루가 즐겁습니다.\n\nКакова главная мысль?",
+                "kk": "저는 매일 아침 공원에서 걷습니다. 나무가 많고 조용합니다. 아침에 걸으면 하루가 즐겁습니다.\n\nНегізгі ой қандай?",
+                "en": "저는 매일 아침 공원에서 걷습니다. 나무가 많고 조용합니다. 아침에 걸으면 하루가 즐겁습니다.\n\nWhat is the main idea?"
+              },
+              "explanation": {
+                "ru": "Утренняя прогулка делает день радостным.",
+                "kk": "Таңғы серуен күнді көңілді етеді.",
+                "en": "A morning walk makes the day happy."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "공원이 멉니다.",
+                    "kk": "공원이 멉니다.",
+                    "en": "공원이 멉니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "나무를 키우고 싶습니다.",
+                    "kk": "나무를 키우고 싶습니다.",
+                    "en": "나무를 키우고 싶습니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "아침에는 바쁩니다.",
+                    "kk": "아침에는 바쁩니다.",
+                    "en": "아침에는 바쁩니다."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "아침 산책이 좋습니다.",
+                    "kk": "아침 산책이 좋습니다.",
+                    "en": "아침 산책이 좋습니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-2",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "제 친구는 요리사입니다. 친구가 만든 음식은 정말 맛있습니다. 저도 친구처럼 요리를 잘하고 싶습니다.\n\nКакова главная мысль?",
+                "kk": "제 친구는 요리사입니다. 친구가 만든 음식은 정말 맛있습니다. 저도 친구처럼 요리를 잘하고 싶습니다.\n\nНегізгі ой қандай?",
+                "en": "제 친구는 요리사입니다. 친구가 만든 음식은 정말 맛있습니다. 저도 친구처럼 요리를 잘하고 싶습니다.\n\nWhat is the main idea?"
+              },
+              "explanation": {
+                "ru": "Главное — в последнем предложении: хочу готовить так же хорошо.",
+                "kk": "Негізгісі соңғы сөйлемде: мен де сондай жақсы пісіргім келеді.",
+                "en": "The point is in the last sentence: I want to cook as well."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "식당은 비쌉니다.",
+                    "kk": "식당은 비쌉니다.",
+                    "en": "식당은 비쌉니다."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "저는 요리를 잘하고 싶습니다.",
+                    "kk": "저는 요리를 잘하고 싶습니다.",
+                    "en": "저는 요리를 잘하고 싶습니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "저는 요리사입니다.",
+                    "kk": "저는 요리사입니다.",
+                    "en": "저는 요리사입니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "친구는 음식을 싫어합니다.",
+                    "kk": "친구는 음식을 싫어합니다.",
+                    "en": "친구는 음식을 싫어합니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-3",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "(가) 그래서 병원에 갔습니다.\n(나) 어제 아침에 배가 아팠습니다.\n(다) 약을 먹고 집에서 쉬었습니다.\n(라) 의사 선생님이 약을 주셨습니다.\n\nВыберите верный порядок предложений.",
+                "kk": "(가) 그래서 병원에 갔습니다.\n(나) 어제 아침에 배가 아팠습니다.\n(다) 약을 먹고 집에서 쉬었습니다.\n(라) 의사 선생님이 약을 주셨습니다.\n\nСөйлемдердің дұрыс ретін таңдаңыз.",
+                "en": "(가) 그래서 병원에 갔습니다.\n(나) 어제 아침에 배가 아팠습니다.\n(다) 약을 먹고 집에서 쉬었습니다.\n(라) 의사 선생님이 약을 주셨습니다.\n\nChoose the right order of the sentences."
+              },
+              "explanation": {
+                "ru": "Заболел живот, пошёл к врачу, врач дал лекарство, принял его и отдыхал.",
+                "kk": "Іші ауырды, дәрігерге барды, дәрігер дәрі берді, ішіп демалды.",
+                "en": "The stomach hurt, went to hospital, the doctor gave medicine, took it and rested."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "(나)-(다)-(가)-(라)",
+                    "kk": "(나)-(다)-(가)-(라)",
+                    "en": "(나)-(다)-(가)-(라)"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "(가)-(나)-(라)-(다)",
+                    "kk": "(가)-(나)-(라)-(다)",
+                    "en": "(가)-(나)-(라)-(다)"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "(라)-(나)-(가)-(다)",
+                    "kk": "(라)-(나)-(가)-(다)",
+                    "en": "(라)-(나)-(가)-(다)"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "(나)-(가)-(라)-(다)",
+                    "kk": "(나)-(가)-(라)-(다)",
+                    "en": "(나)-(가)-(라)-(다)"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-4",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "(가) 내일이 어머니 생신입니다.\n(나) 어머니가 좋아하시면 좋겠습니다.\n(다) 그래서 백화점에 갔습니다.\n(라) 거기에서 예쁜 가방을 샀습니다.\n\nВыберите верный порядок предложений.",
+                "kk": "(가) 내일이 어머니 생신입니다.\n(나) 어머니가 좋아하시면 좋겠습니다.\n(다) 그래서 백화점에 갔습니다.\n(라) 거기에서 예쁜 가방을 샀습니다.\n\nСөйлемдердің дұрыс ретін таңдаңыз.",
+                "en": "(가) 내일이 어머니 생신입니다.\n(나) 어머니가 좋아하시면 좋겠습니다.\n(다) 그래서 백화점에 갔습니다.\n(라) 거기에서 예쁜 가방을 샀습니다.\n\nChoose the right order of the sentences."
+              },
+              "explanation": {
+                "ru": "День рождения, поэтому универмаг, там сумка, надежда, что понравится.",
+                "kk": "Туған күн, сондықтан дүкен, сол жерде сөмке, ұнайды деген үміт.",
+                "en": "A birthday, so a department store, a bag there, the hope that she will like it."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "(다)-(가)-(나)-(라)",
+                    "kk": "(다)-(가)-(나)-(라)",
+                    "en": "(다)-(가)-(나)-(라)"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "(라)-(다)-(가)-(나)",
+                    "kk": "(라)-(다)-(가)-(나)",
+                    "en": "(라)-(다)-(가)-(나)"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "(가)-(다)-(라)-(나)",
+                    "kk": "(가)-(다)-(라)-(나)",
+                    "en": "(가)-(다)-(라)-(나)"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "(가)-(나)-(다)-(라)",
+                    "kk": "(가)-(나)-(다)-(라)",
+                    "en": "(가)-(나)-(다)-(라)"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-5",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. ( ㉠ ) 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nЧто подходит в пропуск?",
+                "kk": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. ( ㉠ ) 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nБос орынға не сәйкес келеді?",
+                "en": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. ( ㉠ ) 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nWhat fits the gap?"
+              },
+              "explanation": {
+                "ru": "Сначала было трудно, а теперь хорошо: нужно «но», 하지만.",
+                "kk": "Басында қиын еді, қазір жақсы: «бірақ», 하지만 керек.",
+                "en": "It was hard at first, now it is good: you need “but”, 하지만."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "그래서",
+                    "kk": "그래서",
+                    "en": "그래서"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "그리고",
+                    "kk": "그리고",
+                    "en": "그리고"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "그러면",
+                    "kk": "그러면",
+                    "en": "그러면"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "하지만",
+                    "kk": "하지만",
+                    "en": "하지만"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. 하지만 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nЧто верно по тексту?",
+                "kk": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. 하지만 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nМәтін бойынша қайсысы дұрыс?",
+                "en": "저는 작년에 한국에 왔습니다. 처음에는 한국말을 몰라서 힘들었습니다. 하지만 지금은 친구가 많고 한국말도 잘합니다. 그래서 한국 생활이 재미있습니다.\n\nWhich is true according to the text?"
+              },
+              "explanation": {
+                "ru": "재미있습니다 ≈ 즐겁습니다.",
+                "kk": "재미있습니다 ≈ 즐겁습니다.",
+                "en": "재미있습니다 ≈ 즐겁습니다."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "지금은 한국 생활이 즐겁습니다.",
+                    "kk": "지금은 한국 생활이 즐겁습니다.",
+                    "en": "지금은 한국 생활이 즐겁습니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "이 사람은 한국 사람입니다.",
+                    "kk": "이 사람은 한국 사람입니다.",
+                    "en": "이 사람은 한국 사람입니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "이 사람은 친구가 없습니다.",
+                    "kk": "이 사람은 친구가 없습니다.",
+                    "en": "이 사람은 친구가 없습니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "이 사람은 내년에 한국에 옵니다.",
+                    "kk": "이 사람은 내년에 한국에 옵니다.",
+                    "en": "이 사람은 내년에 한국에 옵니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-7",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 ( ㉠ ) 시간을 보냅니다.\n\nЧто подходит в пропуск?",
+                "kk": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 ( ㉠ ) 시간을 보냅니다.\n\nБос орынға не сәйкес келеді?",
+                "en": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 ( ㉠ ) 시간을 보냅니다.\n\nWhat fits the gap?"
+              },
+              "explanation": {
+                "ru": "Вся семья вместе проводит «весёлое» время.",
+                "kk": "Бүкіл отбасы бірге «көңілді» уақыт өткізеді.",
+                "en": "The whole family spends a “happy” time together."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "무서운",
+                    "kk": "무서운",
+                    "en": "무서운"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "비싼",
+                    "kk": "비싼",
+                    "en": "비싼"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "혼자",
+                    "kk": "혼자",
+                    "en": "혼자"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "즐거운",
+                    "kk": "즐거운",
+                    "en": "즐거운"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-8",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 즐거운 시간을 보냅니다.\n\nЧто верно по тексту?",
+                "kk": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 즐거운 시간을 보냅니다.\n\nМәтін бойынша қайсысы дұрыс?",
+                "en": "한국에서는 설날 아침에 떡국을 먹습니다. 떡국은 떡을 넣어서 만든 국입니다. 떡국을 먹으면 나이를 한 살 더 먹는다고 말합니다. 아이들은 할아버지와 할머니께 인사하고 돈을 받습니다. 가족이 모두 모여서 즐거운 시간을 보냅니다.\n\nWhich is true according to the text?"
+              },
+              "explanation": {
+                "ru": "아이들은 … 인사하고 돈을 받습니다.",
+                "kk": "아이들은 … 인사하고 돈을 받습니다.",
+                "en": "아이들은 … 인사하고 돈을 받습니다."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "설날에 아이들은 돈을 받습니다.",
+                    "kk": "설날에 아이들은 돈을 받습니다.",
+                    "en": "설날에 아이들은 돈을 받습니다."
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "떡국은 저녁에 먹습니다.",
+                    "kk": "떡국은 저녁에 먹습니다.",
+                    "en": "떡국은 저녁에 먹습니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "떡국에는 고기만 넣습니다.",
+                    "kk": "떡국에는 고기만 넣습니다.",
+                    "en": "떡국에는 고기만 넣습니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "설날에는 혼자 지냅니다.",
+                    "kk": "설날에는 혼자 지냅니다.",
+                    "en": "설날에는 혼자 지냅니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-9",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "요즘 자전거로 출근하는 사람이 많습니다. 자전거를 타면 건강에 좋고 돈도 안 듭니다. 길이 막히지 않아서 늦지도 않습니다. 하지만 비가 오는 날에는 조심해야 합니다.\n\nКакова главная мысль?",
+                "kk": "요즘 자전거로 출근하는 사람이 많습니다. 자전거를 타면 건강에 좋고 돈도 안 듭니다. 길이 막히지 않아서 늦지도 않습니다. 하지만 비가 오는 날에는 조심해야 합니다.\n\nНегізгі ой қандай?",
+                "en": "요즘 자전거로 출근하는 사람이 많습니다. 자전거를 타면 건강에 좋고 돈도 안 듭니다. 길이 막히지 않아서 늦지도 않습니다. 하지만 비가 오는 날에는 조심해야 합니다.\n\nWhat is the main idea?"
+              },
+              "explanation": {
+                "ru": "Перечислены плюсы: здоровье, деньги, нет пробок.",
+                "kk": "Артықшылықтары айтылған: денсаулық, ақша, кептеліс жоқ.",
+                "en": "The text lists the good sides: health, money, no traffic."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "자전거는 비쌉니다.",
+                    "kk": "자전거는 비쌉니다.",
+                    "en": "자전거는 비쌉니다."
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "비가 오면 자전거를 타야 합니다.",
+                    "kk": "비가 오면 자전거를 타야 합니다.",
+                    "en": "비가 오면 자전거를 타야 합니다."
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "회사가 너무 멉니다.",
+                    "kk": "회사가 너무 멉니다.",
+                    "en": "회사가 너무 멉니다."
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "자전거 출근은 좋은 점이 많습니다.",
+                    "kk": "자전거 출근은 좋은 점이 많습니다.",
+                    "en": "자전거 출근은 좋은 점이 많습니다."
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "t1-exam-reading-2-10",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "안녕하세요? 303호입니다. 이번 주 토요일에 이사를 합니다. 아침부터 조금 시끄러울 수 있습니다. 미안합니다. 오후 두 시까지 끝내겠습니다.\n\nЗачем написано это объявление?",
+                "kk": "안녕하세요? 303호입니다. 이번 주 토요일에 이사를 합니다. 아침부터 조금 시끄러울 수 있습니다. 미안합니다. 오후 두 시까지 끝내겠습니다.\n\nБұл хабарландыру не үшін жазылған?",
+                "en": "안녕하세요? 303호입니다. 이번 주 토요일에 이사를 합니다. 아침부터 조금 시끄러울 수 있습니다. 미안합니다. 오후 두 시까지 끝내겠습니다.\n\nWhy was this notice written?"
+              },
+              "explanation": {
+                "ru": "조금 시끄러울 수 있습니다 — «может быть немного шумно».",
+                "kk": "조금 시끄러울 수 있습니다 — «сәл шулы болуы мүмкін».",
+                "en": "조금 시끄러울 수 있습니다 is “it may be a little noisy”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "пригласить в гости",
+                    "kk": "қонаққа шақыру",
+                    "en": "to invite people"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "продать квартиру",
+                    "kk": "пәтер сату",
+                    "en": "to sell a flat"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "найти помощников",
+                    "kk": "көмекші табу",
+                    "en": "to find helpers"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "предупредить соседей о шуме",
+                    "kk": "көршілерге шу туралы ескерту",
+                    "en": "to warn the neighbours about noise"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

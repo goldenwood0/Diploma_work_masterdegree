@@ -11,7 +11,7 @@ const ownProfileSchema = z.object({ profile: profileSchema.nullable(), hidden: h
 const cardSchema = z.object({
   profile: profileSchema.nullable(),
   courses: z.array(z.object({
-    id: z.string(), language: z.enum(['zh', 'ja']), title: z.object({ ru: z.string(), kk: z.string(), en: z.string() }), courseLevel: count.nullable(),
+    id: z.string(), language: z.enum(['zh', 'ja', 'ko']), title: z.object({ ru: z.string(), kk: z.string(), en: z.string() }), courseLevel: count.nullable(),
     knownWords: count, totalWords: count, completedLessons: count, totalLessons: count,
   })),
   points: z.object({ xp: count, level: z.number().int().positive(), levelXp: count, nextLevelXp: z.number().int().positive() }),

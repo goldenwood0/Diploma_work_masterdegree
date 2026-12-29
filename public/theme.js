@@ -20,7 +20,7 @@
   const extraFonts = {
     'font:clear': 'Fira+Sans:wght@400;500;700',
     'font:casual': 'Balsamiq+Sans:wght@400;700',
-    'hanzi:brush': 'Ma+Shan+Zheng&family=Klee+One:wght@400;600',
+    'hanzi:brush': 'Ma+Shan+Zheng&family=Klee+One:wght@400;600&family=Gaegu:wght@400;700',
   };
   const loaded = new Set();
   const loadFont = id => {
