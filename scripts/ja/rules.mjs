@@ -1,4 +1,4 @@
-// Rules of the Japanese course: sounds, reading and JLPT N5 grammar; N4 and N3 are in rules-n4.mjs and rules-n3.mjs. The same texts appear in lessons and on the
+// Rules of the Japanese course: sounds, reading and JLPT N5 grammar; N4, N3 and N2 are in rules-n4.mjs, rules-n3.mjs and rules-n2.mjs. The same texts appear in lessons and on the
 // "Rules" page (src/content/rules/ja.json). Explanations and examples are our own; the choice of topics follows
 // the common beginner syllabus (Minna no Nihongo I, Marugoto A1, JLPT N5 study lists).
 // Example: [Japanese, reading, ru, kk, en]. Sentences with kanji are read in kana, sentences in kana in romaji.
@@ -6,6 +6,7 @@ import { l } from '../lesson-kit.mjs';
 import { rule } from './rule.mjs';
 import { rulesN4 } from './rules-n4.mjs';
 import { rulesN3 } from './rules-n3.mjs';
+import { rulesN2 } from './rules-n2.mjs';
 
 export const groups = [
   { id: 'sounds', title: l('Звуки и чтение', 'Дыбыстар және оқу', 'Sounds and reading') },
@@ -208,5 +209,5 @@ const rulesN5 = [
     ['明日は晴れるでしょう。', 'あしたは はれるでしょう。', 'Завтра, наверное, будет ясно.', 'Ертең ашық болатын шығар.', 'It will probably be sunny tomorrow.']),
 ];
 /** Every rule with the level that teaches it: 'kana' for sounds and reading. */
-export const rules = [...rulesN5.map(rule => ({ ...rule, level: rule.group === 'sounds' ? 'kana' : 'N5' })), ...rulesN4.map(rule => ({ ...rule, level: 'N4' })), ...rulesN3.map(rule => ({ ...rule, level: 'N3' }))];
+export const rules = [...rulesN5.map(rule => ({ ...rule, level: rule.group === 'sounds' ? 'kana' : 'N5' })), ...rulesN4.map(rule => ({ ...rule, level: 'N4' })), ...rulesN3.map(rule => ({ ...rule, level: 'N3' })), ...rulesN2.map(rule => ({ ...rule, level: 'N2' }))];
 export const ruleById = id => { const found = rules.find(rule => rule.id === id); if (!found) throw new Error(`Unknown rule ${id}`); return found; };

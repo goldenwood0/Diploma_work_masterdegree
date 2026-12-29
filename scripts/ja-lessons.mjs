@@ -1,4 +1,4 @@
-// Japanese: sounds and reading rules, JLPT N5 grammar (modules 2 and 3) and the whole of N4 and N3 (scripts/ja/n4-*.mjs, n3-*.mjs),
+// Japanese: sounds and reading rules, JLPT N5 grammar (modules 2 and 3) and the whole of N4, N3 and N2 (scripts/ja/n4-*.mjs, n3-*.mjs, n2-*.mjs),
 // words by theme and exam practice.
 // Offline content only: writes docs/ja-content/*.json and src/content/rules/ja.json; never touches the database.
 // DRAFT: needs a teacher's review of Japanese and ru/kk/en (Kazakh was not written by a native speaker).
@@ -15,6 +15,10 @@ import n3First from './ja/n3-module1.mjs';
 import n3Second from './ja/n3-module2.mjs';
 import n3Third from './ja/n3-module3.mjs';
 import n3Exam from './ja/n3-exam.mjs';
+import n2First from './ja/n2-module1.mjs';
+import n2Second from './ja/n2-module2.mjs';
+import n2Third from './ja/n2-module3.mjs';
+import n2Exam from './ja/n2-exam.mjs';
 import { groups, rules } from './ja/rules.mjs';
 
 // ───────────── Sounds and reading
@@ -430,7 +434,8 @@ const exam = [
 
 const files = [['sounds', 'ja-sounds', sounds], ['n5-module2', 'ja-n5-second', module2], ['n5-module3', 'ja-n5-third', module3], ['n5-words', 'ja-n5-words', wordLessons('n5')], ['n5-exam', 'ja-n5-exam', exam],
   ['n4-module1', 'ja-n4-first', n4First], ['n4-module2', 'ja-n4-second', n4Second], ['n4-module3', 'ja-n4-third', n4Third], ['n4-words', 'ja-n4-words', wordLessons('n4')], ['n4-exam', 'ja-n4-exam', n4Exam],
-  ['n3-module1', 'ja-n3-first', n3First], ['n3-module2', 'ja-n3-second', n3Second], ['n3-module3', 'ja-n3-third', n3Third], ['n3-words', 'ja-n3-words', wordLessons('n3')], ['n3-exam', 'ja-n3-exam', n3Exam]];
+  ['n3-module1', 'ja-n3-first', n3First], ['n3-module2', 'ja-n3-second', n3Second], ['n3-module3', 'ja-n3-third', n3Third], ['n3-words', 'ja-n3-words', wordLessons('n3')], ['n3-exam', 'ja-n3-exam', n3Exam],
+  ['n2-module1', 'ja-n2-first', n2First], ['n2-module2', 'ja-n2-second', n2Second], ['n2-module3', 'ja-n2-third', n2Third], ['n2-words', 'ja-n2-words', wordLessons('n2')], ['n2-exam', 'ja-n2-exam', n2Exam]];
 for (const [name, unit, lessons] of files) await writeModule(`docs/ja-content/${name}.json`, unit, lessons);
 // Rules that module 1 or a later lesson explains first; every rule links to a lesson.
 const missing = rules.filter(rule => !lessonOf[rule.id]); if (missing.length) throw new Error(`Rules without a lesson: ${missing.map(rule => rule.id)}`);
