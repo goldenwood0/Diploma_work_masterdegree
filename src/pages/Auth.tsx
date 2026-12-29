@@ -62,7 +62,7 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
         <a href="#/login" className="font-bold text-2xl text-primary"><span lang="zh-CN" aria-hidden="true">中</span> ZhPath</a>
         <AccessibilityLink />
         <LanguageSelect />
-        <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский и японский — шаг за шагом.")}</p></div>
+        <div><h1 className="text-2xl font-bold text-dark-green">{t(title)}</h1><p className="mt-2 text-muted-foreground">{t("Китайский, японский и корейский — шаг за шагом.")}</p></div>
         {error && <p role="alert" className="rounded-xl bg-coral/10 p-3 text-dark-green">{t(error)}</p>}
         {message && sentTo ? (
           <div role="status" className="space-y-3 rounded-xl bg-sage p-4">

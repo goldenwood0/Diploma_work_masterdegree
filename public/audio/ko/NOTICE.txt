@@ -1,0 +1,8 @@
+Recordings of the Korean course (public/audio/ko and public/audio/words/ko)
+
+Synthesised speech, not recordings of people. Model: Supertonic 3, Supertone Inc.,
+https://github.com/supertone-inc/supertonic (code: MIT; weights: OpenRAIL-M,
+https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE).
+Made with scripts/ko-audio.py: voices 2 (a woman) and 5 (a man), speed 0.8-0.9,
+silence at the edges cut, volume levelled, MP3 24 kHz.
+The texts are ZhPath's own.

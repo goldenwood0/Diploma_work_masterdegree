@@ -44,6 +44,7 @@ jobs:
       - run: pnpm test:accessibility
       - run: pnpm test:study
       - run: pnpm test:japanese
+      - run: pnpm test:korean
       - run: pnpm test:csv
       - run: pnpm test:excel
       - run: pnpm test:voice

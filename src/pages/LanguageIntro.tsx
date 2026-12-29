@@ -4,11 +4,12 @@ import { useCourse, type CourseLanguage } from '../app/course';
 import type { Screen } from '../app/routes';
 import { speak, useVoice } from '../app/speech';
 import ja from '../content/intro/ja';
+import ko from '../content/intro/ko';
 import type { LanguageIntro as Intro, PitchWord } from '../content/intro/types';
 import zh from '../content/intro/zh';
 import { useLanguage } from '../i18n/LanguageProvider';
 
-const intros: Record<CourseLanguage, Intro> = { zh, ja };
+const intros: Record<CourseLanguage, Intro> = { zh, ja, ko };
 const card = 'rounded-2xl border border-border bg-card p-5 tablet:p-6';
 
 // First page of a course: why learn the language, its short history and what a beginner must know at once.
@@ -86,7 +87,9 @@ export default function LanguageIntro({ onNavigate }: { onNavigate: (screen: Scr
       </ul>
       {course.language === 'ja' && <a href="#/kana" className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card p-5 font-bold text-primary hover:border-primary">
         <span className="min-w-0 flex-1">{t('Таблица каны: хирагана и катакана со звуком')}</span><ArrowRight size={20} className="shrink-0" aria-hidden="true" /></a>}
-      {course.language === 'ja' && <a href="#/rules" className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card p-5 font-bold text-primary hover:border-primary">
+      {course.language === 'ko' && <a href="#/hangul" className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card p-5 font-bold text-primary hover:border-primary">
+        <span className="min-w-0 flex-1">{t('Таблица хангыля: буквы и слоги со звуком')}</span><ArrowRight size={20} className="shrink-0" aria-hidden="true" /></a>}
+      {course.language !== 'zh' && <a href="#/rules" className="flex min-h-14 items-center gap-3 rounded-2xl border border-border bg-card p-5 font-bold text-primary hover:border-primary">
         <span className="min-w-0 flex-1">{t('Подробнее: правила звуков, чтения и грамматики')}</span><ArrowRight size={20} className="shrink-0" aria-hidden="true" /></a>}
     </Section>
 

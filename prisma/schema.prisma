@@ -111,7 +111,7 @@ model RoleChange {
 model Curriculum {
   id     String @id
   title  Json
-  // Language taught by the course: "zh" (Chinese) or "ja" (Japanese), see server/course-language.ts.
+  // Language taught by the course: "zh" (Chinese), "ja" (Japanese) or "ko" (Korean), see server/course-language.ts.
   language String @default("zh")
   levels CourseLevel[]
 }

@@ -14,9 +14,10 @@ const limit = 100
 export default function CharacterPractice({ text }: { text: string }) {
   const { t } = useLanguage()
   const course = useCourse()
-  const ja = course.language === "ja"
+  const signs = { zh: /\p{Script=Han}/u, ja: /[\p{Script=Han}ぁ-ヺー]/u, ko: /\p{Script=Hangul}/u }[course.language]
+  const chinese = course.language === "zh"
   const characters = [
-    ...new Set(Array.from(text).filter((char) => (ja ? /[\p{Script=Han}ぁ-ヺー]/u : /\p{Script=Han}/u).test(char))),
+    ...new Set(Array.from(text).filter((char) => signs.test(char))),
   ]
   const [selected, setSelected] = useState(0)
   const [guide, setGuide] = useState(true)
@@ -72,11 +73,11 @@ export default function CharacterPractice({ text }: { text: string }) {
       </h3>
       <p>
         {t(
-          ja ? "Выберите знак и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти." : "Выберите иероглиф и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.",
+          chinese ? "Выберите иероглиф и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти." : "Выберите знак и напишите его мышью, пальцем или стилусом. Скройте образец, чтобы писать по памяти.",
         )}
       </p>
       <label className="block space-y-2">
-        <span>{t(ja ? "Знак для практики" : "Иероглиф для практики")}</span>
+        <span>{t(chinese ? "Иероглиф для практики" : "Знак для практики")}</span>
         <select
           value={selected}
           onChange={(event) => {
@@ -225,7 +226,7 @@ export default function CharacterPractice({ text }: { text: string }) {
       </label>
       <p className="text-sm text-muted-foreground">
         {t(
-          ja ? "Можно также написать знак на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока." : "Можно также написать иероглиф на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.",
+          chinese ? "Можно также написать иероглиф на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока." : "Можно также написать знак на бумаге и сравнить с образцом. Рисунок и отметка не сохраняются после выхода из блока.",
         )}
       </p>
       <p className="text-sm text-muted-foreground">

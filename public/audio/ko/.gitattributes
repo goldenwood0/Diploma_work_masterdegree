@@ -1,0 +1,3 @@
+# Short lesson recordings served by the site: kept in plain git, not in LFS,
+# so that lessons have sound right after a clone.
+*.mp3 -filter -diff -merge -text

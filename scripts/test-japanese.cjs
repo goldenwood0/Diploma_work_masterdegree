@@ -10,7 +10,7 @@ function load(file, modules = {}) {
   return scope.exports;
 }
 const { toKana } = load('src/app/kana.ts');
-const { strokeSchema, hasStrokes } = load('src/api/strokes.ts', { zod: require('zod'), 'strokeManifest.json': require('../src/api/strokeManifest.json'), 'strokeManifestJa.json': require('../src/api/strokeManifestJa.json') });
+const { strokeSchema, hasStrokes } = load('src/api/strokes.ts', { zod: require('zod'), 'strokeManifest.json': require('../src/api/strokeManifest.json'), 'strokeManifestJa.json': require('../src/api/strokeManifestJa.json'), 'strokeManifestKo.json': require('../src/api/strokeManifestKo.json') });
 
 for (const [romaji, kana] of [['gakkou', 'がっこう'], ['konnichiwa', 'こんにちわ'], ['onna', 'おんな'], ['hon', 'ほん'], ["kin'en", 'きんえん'], ['matcha', 'まっちゃ'], ['zasshi', 'ざっし'], ['Tōkyō', 'とうきょう'], ['jisho', 'じしょ'], ['tsuzuku', 'つずく']])
   assert.equal(toKana(romaji).kana, kana, romaji);

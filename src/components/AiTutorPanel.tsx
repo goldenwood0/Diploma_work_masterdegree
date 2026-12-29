@@ -67,7 +67,7 @@ export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat'
     }}>
       <header className="p-4 flex items-center justify-between border-b border-border"><h2 id="tutor-title" className="font-bold flex items-center gap-2"><Sparkles size={20} />{t('Помощник ZhPath')}</h2><button ref={close} onClick={onClose} aria-label={t('Закрыть')} className="flex size-11 shrink-0 items-center justify-center rounded-lg"><X aria-hidden="true" /></button></header>
       <div className="p-4 flex-1 overflow-y-auto space-y-4 min-h-0" aria-live="polite">
-        {mode === 'chat' && !turns.length && <p>{t(course.language === 'zh' ? 'Спросите о китайском языке: слова, иероглифы, тоны, грамматика, перевод. На другие темы помощник не отвечает.' : 'Спросите о японском языке: слова, кана, кандзи, грамматика, перевод. На другие темы помощник не отвечает.')}</p>}
+        {mode === 'chat' && !turns.length && <p>{t(course.language === 'zh' ? 'Спросите о китайском языке: слова, иероглифы, тоны, грамматика, перевод. На другие темы помощник не отвечает.' : course.language === 'ja' ? 'Спросите о японском языке: слова, кана, кандзи, грамматика, перевод. На другие темы помощник не отвечает.' : 'Спросите о корейском языке: слова, хангыль, правила произношения, грамматика, перевод. На другие темы помощник не отвечает.')}</p>}
         {!lessonSlug && <p className="text-sm">{t('Чтобы разобрать материал урока или ошибки теста, откройте урок.')}</p>}
         {provider === null && !error && <p role="status">{t('Проверка доступности помощника…')}</p>}
         {provider === 'unconfigured' && <p role="status">{t('ИИ-провайдер пока не настроен. Ответы ИИ недоступны.')}</p>}
