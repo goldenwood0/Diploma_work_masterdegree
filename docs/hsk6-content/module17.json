@@ -1,0 +1,2858 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-thinking",
+      "draft": {
+        "title": {
+          "ru": "Размышления",
+          "kk": "Ой толғау",
+          "en": "Thinking"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о ходе мыслей и замыслах.",
+                "kk": "Мақсат: ой барысы мен ниет туралы айту.",
+                "en": "Goal: talk about trains of thought and ideas."
+              },
+              "hanzi": "他坐在窗前沉思。",
+              "pinyin": "Tā zuò zài chuāng qián chénsī.",
+              "translation": {
+                "ru": "Он сидит у окна в раздумьях.",
+                "kk": "Ол терезе алдында ойға шомып отыр.",
+                "en": "He sits by the window deep in thought."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "思维",
+                  "pinyin": "sīwéi",
+                  "translation": {
+                    "ru": "мышление",
+                    "kk": "ойлау",
+                    "en": "thinking"
+                  }
+                },
+                {
+                  "hanzi": "思索",
+                  "pinyin": "sīsuǒ",
+                  "translation": {
+                    "ru": "обдумывать",
+                    "kk": "ойлану",
+                    "en": "to ponder"
+                  }
+                },
+                {
+                  "hanzi": "沉思",
+                  "pinyin": "chénsī",
+                  "translation": {
+                    "ru": "погрузиться в раздумья",
+                    "kk": "терең ойға шому",
+                    "en": "to be deep in thought"
+                  }
+                },
+                {
+                  "hanzi": "琢磨",
+                  "pinyin": "zuómo",
+                  "translation": {
+                    "ru": "прикидывать, обмозговывать",
+                    "kk": "ой елегінен өткізу",
+                    "en": "to turn over in one’s mind"
+                  }
+                },
+                {
+                  "hanzi": "斟酌",
+                  "pinyin": "zhēnzhuó",
+                  "translation": {
+                    "ru": "взвешивать (слова, решение)",
+                    "kk": "таразылау, ойлап алу",
+                    "en": "to weigh carefully"
+                  }
+                },
+                {
+                  "hanzi": "联想",
+                  "pinyin": "liánxiǎng",
+                  "translation": {
+                    "ru": "ассоциация, вспомнить по связи",
+                    "kk": "еске түсіру, байланыстыру",
+                    "en": "to associate, association"
+                  }
+                },
+                {
+                  "hanzi": "妄想",
+                  "pinyin": "wàngxiǎng",
+                  "translation": {
+                    "ru": "несбыточная мечта, бредовая идея",
+                    "kk": "бос қиял",
+                    "en": "wishful thinking, delusion"
+                  }
+                },
+                {
+                  "hanzi": "空想",
+                  "pinyin": "kōngxiǎng",
+                  "translation": {
+                    "ru": "пустые мечтания",
+                    "kk": "құр қиял",
+                    "en": "idle dream"
+                  }
+                },
+                {
+                  "hanzi": "设想",
+                  "pinyin": "shèxiǎng",
+                  "translation": {
+                    "ru": "предположить, замысел",
+                    "kk": "болжау, жоба",
+                    "en": "to envisage; tentative plan"
+                  }
+                },
+                {
+                  "hanzi": "构思",
+                  "pinyin": "gòusī",
+                  "translation": {
+                    "ru": "обдумывать замысел (книги)",
+                    "kk": "шығарма ойластыру",
+                    "en": "to work out (a plot, design)"
+                  }
+                },
+                {
+                  "hanzi": "意识",
+                  "pinyin": "yìshí",
+                  "translation": {
+                    "ru": "сознание, осознать",
+                    "kk": "сана, ұғыну",
+                    "en": "awareness, to realise"
+                  }
+                },
+                {
+                  "hanzi": "理智",
+                  "pinyin": "lǐzhì",
+                  "translation": {
+                    "ru": "разум, рассудительный",
+                    "kk": "ақыл, сабырлы",
+                    "en": "reason, rational"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "意识到; 由…联想到…",
+                "kk": "意识到; 由…联想到…",
+                "en": "意识到; 由…联想到…"
+              },
+              "text": {
+                "ru": "意识到 + что — осознать: 他意识到自己错了. 由 A 联想到 B — A напомнило B. 琢磨 — разговорное; в значении «думать» читается zuómo. 斟酌词句 — подбирать слова. 妄想 и 空想 — с осуждением: 空想 не ведёт к делу, 妄想 — вовсе невозможно. 设想 нейтрально: 大胆的设想. 失去理智 — потерять голову. 环保意识 — экологическое сознание.",
+                "kk": "意识到 + не — ұғыну: 他意识到自己错了. 由 A 联想到 B — A B-ны еске түсірді. 琢磨 — ауызекі, «ойлау» мағынасында zuómo. 斟酌词句 — сөз таңдау. 妄想 мен 空想 — сынмен: 空想 іске жетпейді, 妄想 мүлде мүмкін емес. 设想 бейтарап: 大胆的设想. 失去理智 — ақылынан айырылу. 环保意识 — экологиялық сана.",
+                "en": "意识到 + what is to realise: 他意识到自己错了. 由 A 联想到 B is A brings B to mind. 琢磨 is colloquial, read zuómo when it means “think over”. 斟酌词句 is to choose one’s words. 妄想 and 空想 are critical: 空想 leads nowhere, 妄想 is quite impossible. 设想 is neutral: 大胆的设想. 失去理智 is to lose one’s head. 环保意识 is environmental awareness."
+              },
+              "hanzi": "他终于意识到自己错了。",
+              "pinyin": "Tā zhōngyú yìshí dào zìjǐ cuò le.",
+              "translation": {
+                "ru": "Он наконец осознал, что неправ.",
+                "kk": "Ол ақыры қателескенін ұғынды.",
+                "en": "He finally realised he was wrong."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你在琢磨什么？\nB：我在构思一个故事。看到这片海，我联想到小时候的家。\nA：有什么设想？\nB：主人公总是空想，妄想一天就成名。后来他沉思了很久，意识到自己错了。\nA：不错！他的思维变得理智了。\nB：可是结局我思索了一个星期，还没写好。\nA：慢慢来，每句话都值得斟酌。",
+              "pinyin": "A: Nǐ zài zuómo shénme?\nB: Wǒ zài gòusī yí ge gùshi. Kàndào zhè piàn hǎi, wǒ liánxiǎng dào xiǎoshíhou de jiā.\nA: Yǒu shénme shèxiǎng?\nB: Zhǔréngōng zǒngshì kōngxiǎng, wàngxiǎng yì tiān jiù chéngmíng. Hòulái tā chénsī le hěn jiǔ, yìshí dào zìjǐ cuò le.\nA: Búcuò! Tā de sīwéi biàn de lǐzhì le.\nB: Kěshì jiéjú wǒ sīsuǒ le yí ge xīngqī, hái méi xiě hǎo.\nA: Mànmān lái, měi jù huà dōu zhídé zhēnzhuó.",
+              "translation": {
+                "ru": "A: О чём ты думаешь?\nB: Обдумываю сюжет рассказа. Это море напомнило мне дом детства.\nA: И какой замысел?\nB: Герой всё мечтает впустую и хочет прославиться за день. Потом долго размышляет и осознаёт свою ошибку.\nA: Неплохо! Он начал мыслить разумно.\nB: Но над финалом я думаю уже неделю и всё не допишу.\nA: Не спеши, каждую фразу стоит взвесить.",
+                "kk": "A: Не ойлап отырсың?\nB: Әңгіме ойластырып отырмын. Мына теңіз балалық үйімді еске түсірді.\nA: Жобаң қандай?\nB: Кейіпкер құр қиялдап, бір күнде атақты болғысы келеді. Кейін көп ойланып, қателігін ұғынады.\nA: Жақсы! Ойлауы сабырлы болыпты.\nB: Бірақ соңын бір апта ойландым, әлі жаза алмадым.\nA: Асықпа, әр сөйлемді таразылаған жөн.",
+                "en": "A: What are you turning over in your mind?\nB: I’m working out a story. This sea made me think of my childhood home.\nA: What’s the idea?\nB: The hero daydreams, deluded that he’ll be famous in a day. Then he thinks long and hard and realises he was wrong.\nA: Nice! His thinking becomes rational.\nB: But I’ve pondered the ending for a week and it still isn’t written.\nA: Take your time, every sentence deserves weighing."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "thinking-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "思维 — мышление; 联想 — ассоциация, вспомнить по связи; 理智 — разум, рассудительный; 空想 — пустые мечтания.",
+                "kk": "思维 — ойлау; 联想 — еске түсіру, байланыстыру; 理智 — ақыл, сабырлы; 空想 — құр қиял.",
+                "en": "思维 — thinking; 联想 — to associate, association; 理智 — reason, rational; 空想 — idle dream."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "思维",
+                    "kk": "思维",
+                    "en": "思维"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "联想",
+                    "kk": "联想",
+                    "en": "联想"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "理智",
+                    "kk": "理智",
+                    "en": "理智"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "空想",
+                    "kk": "空想",
+                    "en": "空想"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ассоциация, вспомнить по связи",
+                    "kk": "еске түсіру, байланыстыру",
+                    "en": "to associate, association"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "разум, рассудительный",
+                    "kk": "ақыл, сабырлы",
+                    "en": "reason, rational"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "пустые мечтания",
+                    "kk": "құр қиял",
+                    "en": "idle dream"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "мышление",
+                    "kk": "ойлау",
+                    "en": "thinking"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "thinking-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 斟酌词句?",
+                "kk": "斟酌词句 нені білдіреді?",
+                "en": "What does 斟酌词句 mean?"
+              },
+              "explanation": {
+                "ru": "斟酌 — взвешивать.",
+                "kk": "斟酌 — таразылау.",
+                "en": "斟酌: to weigh."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учить слова",
+                    "kk": "Сөз жаттау",
+                    "en": "To memorise words"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Тщательно подбирать слова",
+                    "kk": "Сөзді мұқият таңдау",
+                    "en": "To choose one’s words"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Говорить без остановки",
+                    "kk": "Тоқтаусыз сөйлеу",
+                    "en": "To talk non-stop"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "thinking-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Песня напомнила мне родину».",
+                "kk": "«Ән туған жерімді еске түсірді» сөйлемін құрастырыңыз.",
+                "en": "Build “This song made me think of my home town”."
+              },
+              "explanation": {
+                "ru": "联想到 — вспомнить по связи.",
+                "kk": "联想到 — еске түсіру.",
+                "en": "联想到: to bring to mind."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "家乡",
+                    "kk": "家乡",
+                    "en": "家乡"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "联想到",
+                    "kk": "联想到",
+                    "en": "联想到"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "让我",
+                    "kk": "让我",
+                    "en": "让我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这首歌",
+                    "kk": "这首歌",
+                    "en": "这首歌"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "thinking-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не осознал опасности»: 我没有___到危险。",
+                "kk": "«Қауіпті ұғынбадым»: 我没有___到危险。",
+                "en": "“I didn’t realise the danger”: 我没有___到危险。"
+              },
+              "explanation": {
+                "ru": "意识到 — осознать.",
+                "kk": "意识到 — ұғыну.",
+                "en": "意识到: to realise."
+              },
+              "kind": "gap",
+              "accepted": [
+                "意识"
+              ]
+            },
+            {
+              "id": "thinking-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «сознание, осознать».",
+                "kk": "Иероглифпен жазыңыз: «сана, ұғыну».",
+                "en": "Write in Chinese characters: “awareness, to realise”."
+              },
+              "explanation": {
+                "ru": "意识 (yìshí) — сознание, осознать.",
+                "kk": "意识 (yìshí) — сана, ұғыну.",
+                "en": "意识 (yìshí) — awareness, to realise."
+              },
+              "kind": "input",
+              "accepted": [
+                "意识"
+              ]
+            },
+            {
+              "id": "thinking-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 光空想没有用，要行动。 Что советуют?",
+                "kk": "A: 光空想没有用，要行动。 Не кеңес береді?",
+                "en": "A: 光空想没有用，要行动。 What is the advice?"
+              },
+              "explanation": {
+                "ru": "行动 — действовать.",
+                "kk": "行动 — әрекет ету.",
+                "en": "行动: to act."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Больше мечтать",
+                    "kk": "Көбірек қиялдау",
+                    "en": "Dream more"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отдохнуть",
+                    "kk": "Демалу",
+                    "en": "Rest"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Действовать",
+                    "kk": "Әрекет ету",
+                    "en": "Act"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-understanding",
+      "draft": {
+        "title": {
+          "ru": "Понимание",
+          "kk": "Түсіну",
+          "en": "Understanding"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о понимании и о недоразумениях.",
+                "kk": "Мақсат: түсіну мен түсініспеушілік туралы айту.",
+                "en": "Goal: talk about insight and misunderstanding."
+              },
+              "hanzi": "对不起，我误解了你的意思。",
+              "pinyin": "Duìbuqǐ, wǒ wùjiě le nǐ de yìsi.",
+              "translation": {
+                "ru": "Прости, я неправильно тебя понял.",
+                "kk": "Кешір, сөзіңді қате түсініппін.",
+                "en": "Sorry, I misunderstood you."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "领会",
+                  "pinyin": "lǐnghuì",
+                  "translation": {
+                    "ru": "уяснить смысл",
+                    "kk": "мәнін ұғу",
+                    "en": "to grasp"
+                  }
+                },
+                {
+                  "hanzi": "领悟",
+                  "pinyin": "lǐngwù",
+                  "translation": {
+                    "ru": "постичь",
+                    "kk": "терең түсіну",
+                    "en": "to comprehend"
+                  }
+                },
+                {
+                  "hanzi": "觉悟",
+                  "pinyin": "juéwù",
+                  "translation": {
+                    "ru": "сознательность; прозреть",
+                    "kk": "саналылық; көзі ашылу",
+                    "en": "awareness; to awaken to"
+                  }
+                },
+                {
+                  "hanzi": "觉醒",
+                  "pinyin": "juéxǐng",
+                  "translation": {
+                    "ru": "пробудиться (о сознании)",
+                    "kk": "ояну (сана)",
+                    "en": "to awaken"
+                  }
+                },
+                {
+                  "hanzi": "见解",
+                  "pinyin": "jiànjiě",
+                  "translation": {
+                    "ru": "взгляд, мнение",
+                    "kk": "көзқарас, пікір",
+                    "en": "view, opinion"
+                  }
+                },
+                {
+                  "hanzi": "见闻",
+                  "pinyin": "jiànwén",
+                  "translation": {
+                    "ru": "увиденное и услышанное",
+                    "kk": "көрген-білген",
+                    "en": "what one sees and hears"
+                  }
+                },
+                {
+                  "hanzi": "见多识广",
+                  "pinyin": "jiàn duō shí guǎng",
+                  "translation": {
+                    "ru": "много повидавший",
+                    "kk": "көпті көрген",
+                    "en": "well-travelled and knowledgeable"
+                  }
+                },
+                {
+                  "hanzi": "启示",
+                  "pinyin": "qǐshì",
+                  "translation": {
+                    "ru": "урок, откровение",
+                    "kk": "сабақ, ой салу",
+                    "en": "inspiration, lesson"
+                  }
+                },
+                {
+                  "hanzi": "启蒙",
+                  "pinyin": "qǐméng",
+                  "translation": {
+                    "ru": "дать начальные знания; просвещение",
+                    "kk": "сауат ашу; ағартушылық",
+                    "en": "to initiate; enlightenment"
+                  }
+                },
+                {
+                  "hanzi": "误解",
+                  "pinyin": "wùjiě",
+                  "translation": {
+                    "ru": "неверно понять",
+                    "kk": "қате түсіну",
+                    "en": "to misunderstand"
+                  }
+                },
+                {
+                  "hanzi": "歪曲",
+                  "pinyin": "wāiqū",
+                  "translation": {
+                    "ru": "исказить",
+                    "kk": "бұрмалау",
+                    "en": "to distort"
+                  }
+                },
+                {
+                  "hanzi": "认可",
+                  "pinyin": "rènkě",
+                  "translation": {
+                    "ru": "одобрить, признать",
+                    "kk": "мойындау, мақұлдау",
+                    "en": "to approve, to accept"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "给…启示; 得到认可",
+                "kk": "给…启示; 得到认可",
+                "en": "给…启示; 得到认可"
+              },
+              "text": {
+                "ru": "这个故事给我很大的启示 — рассказ многому меня научил; не путать с 启事 «объявление». 得到大家的认可 — получить признание. 启蒙老师 — первый учитель. 领会 — понять чужую мысль, 领悟 — дойти самому. 独到的见解 — своеобразный взгляд. 歪曲事实 — искажать факты (нарочно), 误解 — понять неверно (случайно). 旅行见闻 — впечатления от поездки.",
+                "kk": "这个故事给我很大的启示 — әңгіме маған ой салды; 启事 «хабарландыру» сөзімен шатастырмаңыз. 得到大家的认可 — мойындалу. 启蒙老师 — алғашқы ұстаз. 领会 — өзгенің ойын ұғу, 领悟 — өзі жету. 独到的见解 — ерекше көзқарас. 歪曲事实 — әдейі бұрмалау, 误解 — байқаусыз қате түсіну. 旅行见闻 — сапар әсері.",
+                "en": "这个故事给我很大的启示 is the story taught me a lot; do not confuse with 启事, a notice. 得到大家的认可 is to win recognition. 启蒙老师 is one’s first teacher. 领会 is to grasp another’s idea, 领悟 to arrive at it oneself. 独到的见解 is an original view. 歪曲事实 is deliberate, 误解 accidental. 旅行见闻 are travel impressions."
+              },
+              "hanzi": "这个故事给了我很大的启示。",
+              "pinyin": "Zhège gùshi gěi le wǒ hěn dà de qǐshì.",
+              "translation": {
+                "ru": "Эта история многому меня научила.",
+                "kk": "Бұл оқиға маған көп ой салды.",
+                "en": "This story taught me a great deal."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你为什么这么感谢张老师？\nB：她是我的启蒙老师。她见多识广，常给我们讲旅行的见闻。\nA：你最大的收获是什么？\nB：她给我的启示是：要有自己的见解。\nA：同学们都能领会吗？\nB：开始有人误解，甚至歪曲她的话。后来大家慢慢领悟了，觉悟也提高了。\nA：现在她的方法得到学校认可了？\nB：对！她说，教育就是让人觉醒。",
+              "pinyin": "A: Nǐ wèi shénme zhème gǎnxiè Zhāng lǎoshī?\nB: Tā shì wǒ de qǐméng lǎoshī. Tā jiàn duō shí guǎng, cháng gěi wǒmen jiǎng lǚxíng de jiànwén.\nA: Nǐ zuì dà de shōuhuò shì shénme?\nB: Tā gěi wǒ de qǐshì shì: yào yǒu zìjǐ de jiànjiě.\nA: Tóngxuémen dōu néng lǐnghuì ma?\nB: Kāishǐ yǒu rén wùjiě, shènzhì wāiqū tā de huà. Hòulái dàjiā mànmān lǐngwù le, juéwù yě tígāo le.\nA: Xiànzài tā de fāngfǎ dédào xuéxiào rènkě le?\nB: Duì! Tā shuō, jiàoyù jiù shì ràng rén juéxǐng.",
+              "translation": {
+                "ru": "A: За что ты так благодарен учительнице Чжан?\nB: Она моя первая учительница. Много повидала и рассказывала нам о поездках.\nA: Что ты вынес главного?\nB: Она научила меня иметь собственный взгляд.\nA: Все ученики это понимали?\nB: Сначала кто-то понимал неверно и даже искажал её слова. Потом все постепенно прониклись и стали сознательнее.\nA: И школа признала её метод?\nB: Да! Она говорит, что учить — значит пробуждать.",
+                "kk": "A: Чжан мұғалімге неге сонша ризасың?\nB: Ол — алғашқы ұстазым. Көпті көрген, саяхаттарын жиі айтатын.\nA: Ең басты алғаның не?\nB: Өз көзқарасың болсын деген ой салды.\nA: Сыныптастарың түсінді ме?\nB: Басында біреулер қате түсініп, сөзін бұрмалады. Кейін бәрі ұғып, санасы өсті.\nA: Қазір әдісін мектеп мойындады ма?\nB: Иә! Ол: білім беру — адамды ояту дейді.",
+                "en": "A: Why are you so grateful to Teacher Zhang?\nB: She was my first teacher. She’s seen the world and often told us of her travels.\nA: What did you gain most?\nB: What she taught me is to have my own views.\nA: Could all your classmates grasp that?\nB: At first some misunderstood or even distorted her words. Later everyone came to see it and grew more aware.\nA: And the school now approves her method?\nB: Yes! She says education is waking people up."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "understanding-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "误解 — неверно понять; 见解 — взгляд, мнение; 歪曲 — исказить; 认可 — одобрить, признать.",
+                "kk": "误解 — қате түсіну; 见解 — көзқарас, пікір; 歪曲 — бұрмалау; 认可 — мойындау, мақұлдау.",
+                "en": "误解 — to misunderstand; 见解 — view, opinion; 歪曲 — to distort; 认可 — to approve, to accept."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "误解",
+                    "kk": "误解",
+                    "en": "误解"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "见解",
+                    "kk": "见解",
+                    "en": "见解"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "歪曲",
+                    "kk": "歪曲",
+                    "en": "歪曲"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "认可",
+                    "kk": "认可",
+                    "en": "认可"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "взгляд, мнение",
+                    "kk": "көзқарас, пікір",
+                    "en": "view, opinion"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "исказить",
+                    "kk": "бұрмалау",
+                    "en": "to distort"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "одобрить, признать",
+                    "kk": "мойындау, мақұлдау",
+                    "en": "to approve, to accept"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "неверно понять",
+                    "kk": "қате түсіну",
+                    "en": "to misunderstand"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "understanding-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Нарочно исказить факты:",
+                "kk": "Фактіні әдейі бұрмалау:",
+                "en": "To twist the facts on purpose:"
+              },
+              "explanation": {
+                "ru": "歪曲 — намеренно.",
+                "kk": "歪曲 — әдейі.",
+                "en": "歪曲 is deliberate."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "歪曲事实",
+                    "kk": "歪曲事实",
+                    "en": "歪曲事实"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "误解事实",
+                    "kk": "误解事实",
+                    "en": "误解事实"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "领会事实",
+                    "kk": "领会事实",
+                    "en": "领会事实"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "understanding-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Его работа получила признание».",
+                "kk": "«Оның жұмысы мойындалды» сөйлемін құрастырыңыз.",
+                "en": "Build “His work won everyone’s recognition”."
+              },
+              "explanation": {
+                "ru": "得到 + 认可.",
+                "kk": "得到 + 认可.",
+                "en": "得到 + 认可."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "认可",
+                    "kk": "认可",
+                    "en": "认可"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "大家的",
+                    "kk": "大家的",
+                    "en": "大家的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "得到了",
+                    "kk": "得到了",
+                    "en": "得到了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他的工作",
+                    "kk": "他的工作",
+                    "en": "他的工作"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "understanding-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Ты неправильно меня понял»: 你___我了。",
+                "kk": "«Мені қате түсіндің»: 你___我了。",
+                "en": "“You’ve misunderstood me”: 你___我了。"
+              },
+              "explanation": {
+                "ru": "误解 — неверно понять.",
+                "kk": "误解 — қате түсіну.",
+                "en": "误解: to misunderstand."
+              },
+              "kind": "gap",
+              "accepted": [
+                "误解",
+                "误会"
+              ]
+            },
+            {
+              "id": "understanding-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «урок, откровение».",
+                "kk": "Иероглифпен жазыңыз: «сабақ, ой салу».",
+                "en": "Write in Chinese characters: “inspiration, lesson”."
+              },
+              "explanation": {
+                "ru": "启示 (qǐshì) — урок, откровение.",
+                "kk": "启示 (qǐshì) — сабақ, ой салу.",
+                "en": "启示 (qǐshì) — inspiration, lesson."
+              },
+              "kind": "input",
+              "accepted": [
+                "启示"
+              ]
+            },
+            {
+              "id": "understanding-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 爷爷去过很多国家，见多识广。 Какой дедушка?",
+                "kk": "A: 爷爷去过很多国家，见多识广。 Атасы қандай?",
+                "en": "A: 爷爷去过很多国家，见多识广。 What is Grandpa like?"
+              },
+              "explanation": {
+                "ru": "见多识广 — бывалый.",
+                "kk": "见多识广 — көпті көрген.",
+                "en": "见多识广: experienced."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Упрямый",
+                    "kk": "Қыңыр",
+                    "en": "Stubborn"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Много повидавший",
+                    "kk": "Көпті көрген",
+                    "en": "Widely travelled"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Молчаливый",
+                    "kk": "Үндемейтін",
+                    "en": "Silent"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-education",
+      "draft": {
+        "title": {
+          "ru": "Образование",
+          "kk": "Білім беру",
+          "en": "Education"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить об учёбе в вузе и воспитании.",
+                "kk": "Мақсат: жоғары оқу мен тәрбие туралы айту.",
+                "en": "Goal: talk about higher education and upbringing."
+              },
+              "hanzi": "她已经拿到了博士学位。",
+              "pinyin": "Tā yǐjīng nádào le bóshì xuéwèi.",
+              "translation": {
+                "ru": "Она уже получила докторскую степень.",
+                "kk": "Ол докторлық дәреже алды.",
+                "en": "She has already got her doctorate."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "师范",
+                  "pinyin": "shīfàn",
+                  "translation": {
+                    "ru": "педагогический (вуз)",
+                    "kk": "педагогикалық (оқу орны)",
+                    "en": "teacher-training"
+                  }
+                },
+                {
+                  "hanzi": "旷课",
+                  "pinyin": "kuàngkè",
+                  "translation": {
+                    "ru": "прогуливать занятия",
+                    "kk": "сабақтан себепсіз қалу",
+                    "en": "to skip class"
+                  }
+                },
+                {
+                  "hanzi": "学位",
+                  "pinyin": "xuéwèi",
+                  "translation": {
+                    "ru": "учёная степень",
+                    "kk": "ғылыми дәреже",
+                    "en": "academic degree"
+                  }
+                },
+                {
+                  "hanzi": "文凭",
+                  "pinyin": "wénpíng",
+                  "translation": {
+                    "ru": "диплом",
+                    "kk": "диплом",
+                    "en": "diploma"
+                  }
+                },
+                {
+                  "hanzi": "课题",
+                  "pinyin": "kètí",
+                  "translation": {
+                    "ru": "тема исследования",
+                    "kk": "зерттеу тақырыбы",
+                    "en": "research topic"
+                  }
+                },
+                {
+                  "hanzi": "科目",
+                  "pinyin": "kēmù",
+                  "translation": {
+                    "ru": "учебный предмет",
+                    "kk": "пән",
+                    "en": "subject"
+                  }
+                },
+                {
+                  "hanzi": "考核",
+                  "pinyin": "kǎohé",
+                  "translation": {
+                    "ru": "проверять, аттестация",
+                    "kk": "тексеру, аттестация",
+                    "en": "to assess"
+                  }
+                },
+                {
+                  "hanzi": "教养",
+                  "pinyin": "jiàoyǎng",
+                  "translation": {
+                    "ru": "воспитанность",
+                    "kk": "тәрбиелілік",
+                    "en": "good breeding"
+                  }
+                },
+                {
+                  "hanzi": "培育",
+                  "pinyin": "péiyù",
+                  "translation": {
+                    "ru": "взращивать, воспитывать",
+                    "kk": "өсіру, тәрбиелеу",
+                    "en": "to cultivate, to nurture"
+                  }
+                },
+                {
+                  "hanzi": "专题",
+                  "pinyin": "zhuāntí",
+                  "translation": {
+                    "ru": "специальная тема",
+                    "kk": "арнайы тақырып",
+                    "en": "special topic"
+                  }
+                },
+                {
+                  "hanzi": "素质",
+                  "pinyin": "sùzhì",
+                  "translation": {
+                    "ru": "качества, уровень (человека)",
+                    "kk": "сапа, деңгей (адамның)",
+                    "en": "quality (of a person)"
+                  }
+                },
+                {
+                  "hanzi": "熏陶",
+                  "pinyin": "xūntáo",
+                  "translation": {
+                    "ru": "благотворное влияние",
+                    "kk": "жақсы ықпал",
+                    "en": "edifying influence"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "受…熏陶; 培育 и 培养",
+                "kk": "受…熏陶; 培育 және 培养",
+                "en": "受…熏陶; 培育 and 培养"
+              },
+              "text": {
+                "ru": "受音乐的熏陶 — вырасти в атмосфере музыки. 有教养 — воспитанный, 没有教养 — невоспитанный. 文凭 — бумага, 学位 — степень (学士, 硕士, 博士). 素质教育 — развитие всех способностей, а не натаскивание. 培育 — и о растениях: 培育新品种; 培养 — о людях и привычках. 专题讲座 — лекция на особую тему. 通过考核 — пройти аттестацию.",
+                "kk": "受音乐的熏陶 — музыка ортасында өсу. 有教养 — тәрбиелі, 没有教养 — тәрбиесіз. 文凭 — қағаз, 学位 — дәреже (学士, 硕士, 博士). 素质教育 — барлық қабілетті дамыту. 培育 — өсімдікке де: 培育新品种; 培养 — адам мен әдетке. 专题讲座 — арнайы дәріс. 通过考核 — аттестациядан өту.",
+                "en": "受音乐的熏陶 is to grow up steeped in music. 有教养 is well-bred, 没有教养 ill-bred. 文凭 is the paper, 学位 the degree (学士, 硕士, 博士). 素质教育 is all-round education. 培育 is also for plants: 培育新品种; 培养 for people and habits. 专题讲座 is a lecture on a special topic. 通过考核 is to pass an assessment."
+              },
+              "hanzi": "他从小受音乐的熏陶。",
+              "pinyin": "Tā cóngxiǎo shòu yīnyuè de xūntáo.",
+              "translation": {
+                "ru": "Он с детства рос в атмосфере музыки.",
+                "kk": "Ол кішкентайынан музыка ықпалында өсті.",
+                "en": "He grew up steeped in music."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你毕业于哪所大学？\nB：师范大学。我从小受父母熏陶，也想当老师。\nA：你读书时旷过课吗？\nB：从来没有！最难的科目我都通过了考核。\nA：现在的研究课题是什么？\nB：素质教育。拿文凭、学位固然重要，但是培育有教养的人更重要。\nA：说得真好！下周我们有一个专题讲座，请您来讲，好吗？\nB：没问题。",
+              "pinyin": "A: Nǐ bìyè yú nǎ suǒ dàxué?\nB: Shīfàn Dàxué. Wǒ cóngxiǎo shòu fùmǔ xūntáo, yě xiǎng dāng lǎoshī.\nA: Nǐ dúshū shí kuàng guo kè ma?\nB: Cónglái méiyǒu! Zuì nán de kēmù wǒ dōu tōngguò le kǎohé.\nA: Xiànzài de yánjiū kètí shì shénme?\nB: Sùzhì jiàoyù. Ná wénpíng, xuéwèi gùrán zhòngyào, dànshì péiyù yǒu jiàoyǎng de rén gèng zhòngyào.\nA: Shuō de zhēn hǎo! Xià zhōu wǒmen yǒu yí ge zhuāntí jiǎngzuò, qǐng nín lái jiǎng, hǎo ma?\nB: Méi wèntí.",
+              "translation": {
+                "ru": "A: Какой университет вы окончили?\nB: Педагогический. Я с детства рос под влиянием родителей и тоже хотел стать учителем.\nA: Вы прогуливали занятия?\nB: Никогда! Сдал даже самые трудные предметы.\nA: Какая у вас сейчас тема исследования?\nB: Всестороннее образование. Диплом и степень, конечно, важны, но важнее растить воспитанных людей.\nA: Прекрасно сказано! На следующей неделе у нас специальная лекция. Выступите?\nB: Без проблем.",
+                "kk": "A: Қай университетті бітірдіңіз?\nB: Педагогикалық. Ата-анам ықпалымен мұғалім болғым келді.\nA: Сабақтан қалған кезіңіз болды ма?\nB: Ешқашан! Ең қиын пәндерден де өттім.\nA: Қазір зерттеу тақырыбыңыз қандай?\nB: Жан-жақты білім беру. Диплом мен дәреже маңызды, бірақ тәрбиелі адам өсіру маңыздырақ.\nA: Жақсы айттыңыз! Келесі аптада арнайы дәріс бар, оқып бересіз бе?\nB: Әрине.",
+                "en": "A: Which university did you graduate from?\nB: A teacher-training one. Under my parents’ influence I wanted to teach too.\nA: Did you ever skip class?\nB: Never! I passed even the hardest subjects.\nA: What is your research topic now?\nB: All-round education. Diplomas and degrees matter, admittedly, but nurturing well-bred people matters more.\nA: Well said! We have a special lecture next week. Would you speak?\nB: No problem."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "education-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "学位 — учёная степень; 科目 — учебный предмет; 旷课 — прогуливать занятия; 教养 — воспитанность.",
+                "kk": "学位 — ғылыми дәреже; 科目 — пән; 旷课 — сабақтан себепсіз қалу; 教养 — тәрбиелілік.",
+                "en": "学位 — academic degree; 科目 — subject; 旷课 — to skip class; 教养 — good breeding."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "学位",
+                    "kk": "学位",
+                    "en": "学位"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "科目",
+                    "kk": "科目",
+                    "en": "科目"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "旷课",
+                    "kk": "旷课",
+                    "en": "旷课"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "教养",
+                    "kk": "教养",
+                    "en": "教养"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "учебный предмет",
+                    "kk": "пән",
+                    "en": "subject"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прогуливать занятия",
+                    "kk": "сабақтан себепсіз қалу",
+                    "en": "to skip class"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "воспитанность",
+                    "kk": "тәрбиелілік",
+                    "en": "good breeding"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "учёная степень",
+                    "kk": "ғылыми дәреже",
+                    "en": "academic degree"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "education-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он вежлив и воспитан:",
+                "kk": "Ол сыпайы, тәрбиелі:",
+                "en": "He is polite and well-bred:"
+              },
+              "explanation": {
+                "ru": "有教养 — воспитанный.",
+                "kk": "有教养 — тәрбиелі.",
+                "en": "有教养: well-bred."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他很有科目",
+                    "kk": "他很有科目",
+                    "en": "他很有科目"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他很有课题",
+                    "kk": "他很有课题",
+                    "en": "他很有课题"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他很有教养",
+                    "kk": "他很有教养",
+                    "en": "他很有教养"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "education-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он получил степень магистра».",
+                "kk": "«Ол магистр дәрежесін алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He got a master’s degree last year”."
+              },
+              "explanation": {
+                "ru": "拿到 + 学位.",
+                "kk": "拿到 + 学位.",
+                "en": "拿到 + 学位."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "硕士学位",
+                    "kk": "硕士学位",
+                    "en": "硕士学位"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "拿到了",
+                    "kk": "拿到了",
+                    "en": "拿到了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "去年",
+                    "kk": "去年",
+                    "en": "去年"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "education-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой любимый предмет — физика»: 我最喜欢的___是物理。",
+                "kk": "«Сүйікті пәнім — физика»: 我最喜欢的___是物理。",
+                "en": "“My favourite subject is physics”: 我最喜欢的___是物理。"
+              },
+              "explanation": {
+                "ru": "科目 — предмет.",
+                "kk": "科目 — пән.",
+                "en": "科目: subject."
+              },
+              "kind": "gap",
+              "accepted": [
+                "科目"
+              ]
+            },
+            {
+              "id": "education-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «диплом».",
+                "kk": "Иероглифпен жазыңыз: «диплом».",
+                "en": "Write in Chinese characters: “diploma”."
+              },
+              "explanation": {
+                "ru": "文凭 (wénpíng) — диплом.",
+                "kk": "文凭 (wénpíng) — диплом.",
+                "en": "文凭 (wénpíng) — diploma."
+              },
+              "kind": "input",
+              "accepted": [
+                "文凭"
+              ]
+            },
+            {
+              "id": "education-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他这个月旷课三次，老师很生气。 Почему сердится учитель?",
+                "kk": "A: 他这个月旷课三次，老师很生气。 Мұғалім неге ашулы?",
+                "en": "A: 他这个月旷课三次，老师很生气。 Why is the teacher angry?"
+              },
+              "explanation": {
+                "ru": "旷课 — прогул.",
+                "kk": "旷课 — сабақтан қалу.",
+                "en": "旷课: to skip class."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он прогуливал",
+                    "kk": "Ол сабақтан қалды",
+                    "en": "He skipped class"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он списал",
+                    "kk": "Ол көшірді",
+                    "en": "He cheated"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он опоздал с дипломом",
+                    "kk": "Дипломын кешіктірді",
+                    "en": "His thesis was late"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-study",
+      "draft": {
+        "title": {
+          "ru": "Учиться",
+          "kk": "Оқу жолы",
+          "en": "Learning"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о методах учёбы.",
+                "kk": "Мақсат: оқу әдістері туралы айту.",
+                "en": "Goal: talk about ways of learning."
+              },
+              "hanzi": "学语言要循序渐进。",
+              "pinyin": "Xué yǔyán yào xúnxù jiànjìn.",
+              "translation": {
+                "ru": "Язык надо учить постепенно.",
+                "kk": "Тілді біртіндеп үйрену керек.",
+                "en": "A language should be learned step by step."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "钻研",
+                  "pinyin": "zuānyán",
+                  "translation": {
+                    "ru": "глубоко изучать",
+                    "kk": "терең зерттеу",
+                    "en": "to study intensively"
+                  }
+                },
+                {
+                  "hanzi": "精通",
+                  "pinyin": "jīngtōng",
+                  "translation": {
+                    "ru": "владеть в совершенстве",
+                    "kk": "жетік білу",
+                    "en": "to master"
+                  }
+                },
+                {
+                  "hanzi": "精心",
+                  "pinyin": "jīngxīn",
+                  "translation": {
+                    "ru": "тщательно, с душой",
+                    "kk": "ыждағатпен",
+                    "en": "meticulously"
+                  }
+                },
+                {
+                  "hanzi": "循序渐进",
+                  "pinyin": "xúnxù jiànjìn",
+                  "translation": {
+                    "ru": "постепенно, шаг за шагом",
+                    "kk": "біртіндеп",
+                    "en": "step by step"
+                  }
+                },
+                {
+                  "hanzi": "潜移默化",
+                  "pinyin": "qián yí mò huà",
+                  "translation": {
+                    "ru": "незаметно влиять",
+                    "kk": "білінбей ықпал ету",
+                    "en": "to influence imperceptibly"
+                  }
+                },
+                {
+                  "hanzi": "聚精会神",
+                  "pinyin": "jù jīng huì shén",
+                  "translation": {
+                    "ru": "сосредоточенно",
+                    "kk": "бар зейінін салып",
+                    "en": "with rapt attention"
+                  }
+                },
+                {
+                  "hanzi": "废寝忘食",
+                  "pinyin": "fèi qǐn wàng shí",
+                  "translation": {
+                    "ru": "забыв о сне и еде",
+                    "kk": "ұйқы-тамақты ұмытып",
+                    "en": "forgetting to eat and sleep"
+                  }
+                },
+                {
+                  "hanzi": "拔苗助长",
+                  "pinyin": "bá miáo zhù zhǎng",
+                  "translation": {
+                    "ru": "навредить спешкой",
+                    "kk": "асығыстықпен бүлдіру",
+                    "en": "to spoil by haste"
+                  }
+                },
+                {
+                  "hanzi": "半途而废",
+                  "pinyin": "bàntú ér fèi",
+                  "translation": {
+                    "ru": "бросить на полпути",
+                    "kk": "жарты жолда тастау",
+                    "en": "to give up halfway"
+                  }
+                },
+                {
+                  "hanzi": "记性",
+                  "pinyin": "jìxing",
+                  "translation": {
+                    "ru": "память",
+                    "kk": "есте сақтау қабілеті",
+                    "en": "memory"
+                  }
+                },
+                {
+                  "hanzi": "窍门",
+                  "pinyin": "qiàomén",
+                  "translation": {
+                    "ru": "хитрость, секрет (как сделать)",
+                    "kk": "оңай тәсіл, қулық",
+                    "en": "knack, trick"
+                  }
+                },
+                {
+                  "hanzi": "学说",
+                  "pinyin": "xuéshuō",
+                  "translation": {
+                    "ru": "учение, теория",
+                    "kk": "ілім",
+                    "en": "doctrine, theory"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Чэнъюи об учёбе; 记性好",
+                "kk": "Оқу туралы чэнъюйлер; 记性好",
+                "en": "Idioms of learning; 记性好"
+              },
+              "text": {
+                "ru": "拔苗助长 — из притчи: крестьянин тянул ростки вверх, чтобы скорее выросли, и они засохли. 循序渐进 — совет, 半途而废 — упрёк: 不要半途而废. 聚精会神地听, 废寝忘食地工作 — перед глаголом с 地. 精通三门语言 — владеть тремя языками. 精心准备 — тщательно готовить. 记性好 / 差 — память хорошая / плохая. 学习的窍门 — секреты учёбы.",
+                "kk": "拔苗助长 — мысалдан: диқан өскіндерді тезірек өссін деп тартып, олар қурап қалған. 循序渐进 — кеңес, 半途而废 — сын: 不要半途而废. 聚精会神地听, 废寝忘食地工作 — етістік алдында 地-мен. 精通三门语言 — үш тілді жетік білу. 精心准备 — ыждағатпен дайындалу. 记性好 / 差 — есі жақсы / нашар. 学习的窍门 — оқу құпиясы.",
+                "en": "拔苗助长 comes from a fable: a farmer pulled his seedlings up to make them grow and they withered. 循序渐进 is advice, 半途而废 a reproach: 不要半途而废. 聚精会神地听, 废寝忘食地工作 stand before the verb with 地. 精通三门语言 is to master three languages. 精心准备 is to prepare with care. 记性好 / 差 is a good / poor memory. 学习的窍门 are study tricks."
+              },
+              "hanzi": "做事不要半途而废。",
+              "pinyin": "Zuòshì bú yào bàntú ér fèi.",
+              "translation": {
+                "ru": "Не бросай дело на полпути.",
+                "kk": "Істі жарты жолда тастама.",
+                "en": "Don’t give up halfway."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么精通这么多语言？有什么窍门？\nB：没有窍门，就是循序渐进，不要半途而废。\nA：我记性差，恨不得一天背一百个词！\nB：那是拔苗助长。每天二十个就够了。\nA：你学习时一定废寝忘食吧？\nB：有时候。我爸爸钻研古代学说，每天聚精会神地读书，我受了他潜移默化的影响。\nA：你还给我精心准备了学习计划，太感谢了！",
+              "pinyin": "A: Nǐ zěnme jīngtōng zhème duō yǔyán? Yǒu shénme qiàomén?\nB: Méiyǒu qiàomén, jiù shì xúnxù jiànjìn, bú yào bàntú ér fèi.\nA: Wǒ jìxing chà, hènbude yì tiān bèi yìbǎi ge cí!\nB: Nà shì bá miáo zhù zhǎng. Měi tiān èrshí ge jiù gòu le.\nA: Nǐ xuéxí shí yídìng fèi qǐn wàng shí ba?\nB: Yǒu shíhou. Wǒ bàba zuānyán gǔdài xuéshuō, měi tiān jù jīng huì shén de dúshū, wǒ shòu le tā qián yí mò huà de yǐngxiǎng.\nA: Nǐ hái gěi wǒ jīngxīn zhǔnbèi le xuéxí jìhuà, tài gǎnxiè le!",
+              "translation": {
+                "ru": "A: Как ты овладел столькими языками? В чём секрет?\nB: Секрета нет: постепенно и не бросать на полпути.\nA: Память у меня плохая, а хочется учить по сто слов в день!\nB: Так только навредишь. Двадцати в день достаточно.\nA: Ты, наверное, забывал о сне и еде?\nB: Иногда. Папа изучает древние учения, каждый день читает с полной отдачей, это незаметно повлияло и на меня.\nA: Ты ещё и план учёбы мне так тщательно составил, спасибо!",
+                "kk": "A: Осынша тілді қалай меңгердің? Құпиясы бар ма?\nB: Құпия жоқ: біртіндеп үйрену, жарты жолда тастамау.\nA: Есім нашар, күніне жүз сөз жаттағым келеді!\nB: Ол — асығыстық, зияны көп. Күніне жиырмасы жетеді.\nA: Оқығанда ұйқы-тамақты ұмытатын шығарсың?\nB: Кейде. Әкем ежелгі ілімді зерттейді, күнде зейін қойып оқиды, маған білінбей әсер етті.\nA: Маған оқу жоспарын да ыждағатпен жасапсың, рақмет!",
+                "en": "A: How did you master so many languages? What’s the trick?\nB: No trick: go step by step and don’t give up halfway.\nA: My memory is poor, and I’m dying to learn a hundred words a day!\nB: That’s pulling up seedlings. Twenty a day is enough.\nA: You must have forgotten to eat and sleep?\nB: Sometimes. My father studies ancient doctrines and reads with rapt attention daily, and it rubbed off on me.\nA: And you prepared a study plan for me so carefully, thank you!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "study-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "精通 — владеть в совершенстве; 窍门 — хитрость, секрет (как сделать); 记性 — память; 钻研 — глубоко изучать.",
+                "kk": "精通 — жетік білу; 窍门 — оңай тәсіл, қулық; 记性 — есте сақтау қабілеті; 钻研 — терең зерттеу.",
+                "en": "精通 — to master; 窍门 — knack, trick; 记性 — memory; 钻研 — to study intensively."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "精通",
+                    "kk": "精通",
+                    "en": "精通"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "窍门",
+                    "kk": "窍门",
+                    "en": "窍门"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "记性",
+                    "kk": "记性",
+                    "en": "记性"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "钻研",
+                    "kk": "钻研",
+                    "en": "钻研"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "хитрость, секрет (как сделать)",
+                    "kk": "оңай тәсіл, қулық",
+                    "en": "knack, trick"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "память",
+                    "kk": "есте сақтау қабілеті",
+                    "en": "memory"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "глубоко изучать",
+                    "kk": "терең зерттеу",
+                    "en": "to study intensively"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "владеть в совершенстве",
+                    "kk": "жетік білу",
+                    "en": "to master"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "study-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Поспешил и только навредил:",
+                "kk": "Асығып, бүлдіріп алды:",
+                "en": "He rushed and only did harm:"
+              },
+              "explanation": {
+                "ru": "拔苗助长 — тянуть ростки.",
+                "kk": "拔苗助长 — өскінді тарту.",
+                "en": "拔苗助长: pulling up seedlings."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "循序渐进",
+                    "kk": "循序渐进",
+                    "en": "循序渐进"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "拔苗助长",
+                    "kk": "拔苗助长",
+                    "en": "拔苗助长"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "聚精会神",
+                    "kk": "聚精会神",
+                    "en": "聚精会神"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "study-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он сосредоточенно слушает урок».",
+                "kk": "«Ол сабақты зейін қойып тыңдап отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “He is listening to the lesson with rapt attention”."
+              },
+              "explanation": {
+                "ru": "Выражение + 地 + глагол.",
+                "kk": "Тіркес + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "老师讲课",
+                    "kk": "老师讲课",
+                    "en": "老师讲课"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "听",
+                    "kk": "听",
+                    "en": "听"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "聚精会神地",
+                    "kk": "聚精会神地",
+                    "en": "聚精会神地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "study-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У бабушки хорошая память»: 奶奶的___很好。",
+                "kk": "«Әженің есі жақсы»: 奶奶的___很好。",
+                "en": "“Grandma has a good memory”: 奶奶的___很好。"
+              },
+              "explanation": {
+                "ru": "记性 — память.",
+                "kk": "记性 — ес.",
+                "en": "记性: memory."
+              },
+              "kind": "gap",
+              "accepted": [
+                "记性",
+                "记忆"
+              ]
+            },
+            {
+              "id": "study-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «учение, теория».",
+                "kk": "Иероглифпен жазыңыз: «ілім».",
+                "en": "Write in Chinese characters: “doctrine, theory”."
+              },
+              "explanation": {
+                "ru": "学说 (xuéshuō) — учение, теория.",
+                "kk": "学说 (xuéshuō) — ілім.",
+                "en": "学说 (xuéshuō) — doctrine, theory."
+              },
+              "kind": "input",
+              "accepted": [
+                "学说"
+              ]
+            },
+            {
+              "id": "study-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他学了两个月就不学了。 Какое выражение подходит?",
+                "kk": "A: 他学了两个月就不学了。 Қай тіркес сай келеді?",
+                "en": "A: 他学了两个月就不学了。 Which idiom fits?"
+              },
+              "explanation": {
+                "ru": "Бросил на полпути.",
+                "kk": "Жарты жолда тастады.",
+                "en": "He gave up halfway."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "废寝忘食",
+                    "kk": "废寝忘食",
+                    "en": "废寝忘食"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "潜移默化",
+                    "kk": "潜移默化",
+                    "en": "潜移默化"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "半途而废",
+                    "kk": "半途而废",
+                    "en": "半途而废"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-exam",
+      "draft": {
+        "title": {
+          "ru": "Экзамены и оценка",
+          "kk": "Емтихан мен баға",
+          "en": "Exams and grading"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить об экзаменах, уровнях и результатах.",
+                "kk": "Мақсат: емтихан, деңгей мен нәтиже туралы айту.",
+                "en": "Goal: talk about exams, levels and results."
+              },
+              "hanzi": "考试作弊会被取消成绩。",
+              "pinyin": "Kǎoshì zuòbì huì bèi qǔxiāo chéngjì.",
+              "translation": {
+                "ru": "За списывание на экзамене аннулируют результат.",
+                "kk": "Емтиханда көшірсе, нәтижесі жойылады.",
+                "en": "Cheating in an exam gets your result cancelled."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "作弊",
+                  "pinyin": "zuòbì",
+                  "translation": {
+                    "ru": "жульничать, списывать",
+                    "kk": "көшіру, алдау",
+                    "en": "to cheat"
+                  }
+                },
+                {
+                  "hanzi": "识别",
+                  "pinyin": "shíbié",
+                  "translation": {
+                    "ru": "распознавать",
+                    "kk": "тану",
+                    "en": "to identify"
+                  }
+                },
+                {
+                  "hanzi": "分辨",
+                  "pinyin": "fēnbiàn",
+                  "translation": {
+                    "ru": "различать",
+                    "kk": "ажырату",
+                    "en": "to distinguish"
+                  }
+                },
+                {
+                  "hanzi": "级别",
+                  "pinyin": "jíbié",
+                  "translation": {
+                    "ru": "ранг, уровень",
+                    "kk": "дәреже, деңгей",
+                    "en": "rank, level"
+                  }
+                },
+                {
+                  "hanzi": "等级",
+                  "pinyin": "děngjí",
+                  "translation": {
+                    "ru": "разряд, степень",
+                    "kk": "саты, разряд",
+                    "en": "grade"
+                  }
+                },
+                {
+                  "hanzi": "档次",
+                  "pinyin": "dàngcì",
+                  "translation": {
+                    "ru": "класс (товара, услуг)",
+                    "kk": "сапа деңгейі",
+                    "en": "class, quality grade"
+                  }
+                },
+                {
+                  "hanzi": "及早",
+                  "pinyin": "jízǎo",
+                  "translation": {
+                    "ru": "как можно раньше",
+                    "kk": "ертерек",
+                    "en": "as early as possible"
+                  }
+                },
+                {
+                  "hanzi": "名次",
+                  "pinyin": "míngcì",
+                  "translation": {
+                    "ru": "место (в списке)",
+                    "kk": "орын (тізімде)",
+                    "en": "place in a ranking"
+                  }
+                },
+                {
+                  "hanzi": "答复",
+                  "pinyin": "dáfù",
+                  "translation": {
+                    "ru": "ответ (официальный)",
+                    "kk": "жауап (ресми)",
+                    "en": "reply"
+                  }
+                },
+                {
+                  "hanzi": "落实",
+                  "pinyin": "luòshí",
+                  "translation": {
+                    "ru": "выполнить, воплотить",
+                    "kk": "іске асыру",
+                    "en": "to implement, to settle"
+                  }
+                },
+                {
+                  "hanzi": "算数",
+                  "pinyin": "suànshù",
+                  "translation": {
+                    "ru": "быть в силе, считаться",
+                    "kk": "күші болу, саналу",
+                    "en": "to count, to stand"
+                  }
+                },
+                {
+                  "hanzi": "检验",
+                  "pinyin": "jiǎnyàn",
+                  "translation": {
+                    "ru": "проверять, испытывать",
+                    "kk": "тексеру, сынау",
+                    "en": "to test, to inspect"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "说话算数; 级别 / 等级 / 档次",
+                "kk": "说话算数; 级别 / 等级 / 档次",
+                "en": "说话算数; 级别 / 等级 / 档次"
+              },
+              "text": {
+                "ru": "说话算数 — держать слово: 你说话要算数！ 级别 — должность и уровень экзамена, 等级 — разряд, сорт, 档次 — класс вещи: 高档次的饭店. 识别 — узнать (字, 假钱), 分辨 — отличить одно от другого: 分辨真假. 给我一个答复 — дайте мне ответ. 落实计划 — выполнить план. 及早 + глагол: 及早准备. 实践检验真理 — практика проверяет истину.",
+                "kk": "说话算数 — сөзінде тұру: 你说话要算数！ 级别 — лауазым мен емтихан деңгейі, 等级 — саты, сұрып, 档次 — зат сапасы: 高档次的饭店. 识别 — тану (字, 假钱), 分辨 — ажырату: 分辨真假. 给我一个答复 — маған жауап беріңіз. 落实计划 — жоспарды орындау. 及早 + етістік: 及早准备. 实践检验真理 — ақиқатты тәжірибе тексереді.",
+                "en": "说话算数 is to keep one’s word: 你说话要算数！ 级别 is for posts and exam levels, 等级 for grades, 档次 for class of goods: 高档次的饭店. 识别 is to recognise (字, 假钱), 分辨 to tell apart: 分辨真假. 给我一个答复 is give me an answer. 落实计划 is to carry out a plan. 及早 + verb: 及早准备. 实践检验真理 is practice tests truth."
+              },
+              "hanzi": "你说话要算数！",
+              "pinyin": "Nǐ shuōhuà yào suànshù!",
+              "translation": {
+                "ru": "Держи своё слово!",
+                "kk": "Сөзіңде тұр!",
+                "en": "You must keep your word!"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你报的是哪个级别？\nB：HSK六级。我得及早准备，每天检验自己学会了多少。\nA：这么多汉字，你能识别吗？\nB：大部分能。可是有些字很像，不容易分辨。\nA：考试的等级和名次什么时候知道？\nB：一个月以后有答复。我听说有人作弊，被取消了成绩。\nA：太不值得了！你要是考过了，我请你去高档次的饭店！\nB：说话算数？\nA：当然！快把你的学习计划落实吧！",
+              "pinyin": "A: Nǐ bào de shì nǎge jíbié?\nB: HSK liù jí. Wǒ děi jízǎo zhǔnbèi, měi tiān jiǎnyàn zìjǐ xuéhuì le duōshao.\nA: Zhème duō Hànzì, nǐ néng shíbié ma?\nB: Dà bùfen néng. Kěshì yǒuxiē zì hěn xiàng, bù róngyì fēnbiàn.\nA: Kǎoshì de děngjí hé míngcì shénme shíhou zhīdào?\nB: Yí ge yuè yǐhòu yǒu dáfù. Wǒ tīngshuō yǒu rén zuòbì, bèi qǔxiāo le chéngjì.\nA: Tài bù zhídé le! Nǐ yàoshi kǎo guò le, wǒ qǐng nǐ qù gāo dàngcì de fàndiàn!\nB: Shuōhuà suànshù?\nA: Dāngrán! Kuài bǎ nǐ de xuéxí jìhuà luòshí ba!",
+              "translation": {
+                "ru": "A: На какой уровень ты записался?\nB: HSK 6. Надо готовиться заранее и каждый день проверять, сколько выучил.\nA: Столько иероглифов, ты их узнаёшь?\nB: Большинство. Но некоторые очень похожи, трудно различить.\nA: Когда узнаешь уровень и место?\nB: Ответ придёт через месяц. Слышал, кто-то списывал, и результат отменили.\nA: Оно того не стоит! Сдашь, приглашу тебя в ресторан высшего класса!\nB: Слово держишь?\nA: Конечно! Скорее выполняй свой план!",
+                "kk": "A: Қай деңгейге тіркелдің?\nB: HSK 6. Ертерек дайындалып, күнде өзімді тексеруім керек.\nA: Осынша иероглифті тани аласың ба?\nB: Көбін танимын. Бірақ кейбірі ұқсас, ажырату қиын.\nA: Деңгейің мен орныңды қашан білесің?\nB: Бір айдан соң жауап келеді. Біреу көшіріп, нәтижесі жойылыпты.\nA: Оған тұрмайды! Өтсең, жоғары деңгейлі мейрамханаға шақырамын!\nB: Сөзіңде тұрасың ба?\nA: Әрине! Оқу жоспарыңды тезірек орында!",
+                "en": "A: Which level did you sign up for?\nB: HSK 6. I must prepare early and test myself daily on what I’ve learned.\nA: So many characters, can you recognise them?\nB: Most. But some look alike and are hard to tell apart.\nA: When will you know your grade and ranking?\nB: The reply comes in a month. I heard someone cheated and the result was cancelled.\nA: Not worth it! If you pass, I’ll take you to a high-class restaurant!\nB: Is that a promise?\nA: Of course! Now put your study plan into action!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "exam-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "作弊 — жульничать, списывать; 名次 — место (в списке); 级别 — ранг, уровень; 检验 — проверять, испытывать.",
+                "kk": "作弊 — көшіру, алдау; 名次 — орын (тізімде); 级别 — дәреже, деңгей; 检验 — тексеру, сынау.",
+                "en": "作弊 — to cheat; 名次 — place in a ranking; 级别 — rank, level; 检验 — to test, to inspect."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "作弊",
+                    "kk": "作弊",
+                    "en": "作弊"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "名次",
+                    "kk": "名次",
+                    "en": "名次"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "级别",
+                    "kk": "级别",
+                    "en": "级别"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "检验",
+                    "kk": "检验",
+                    "en": "检验"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "место (в списке)",
+                    "kk": "орын (тізімде)",
+                    "en": "place in a ranking"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ранг, уровень",
+                    "kk": "дәреже, деңгей",
+                    "en": "rank, level"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "проверять, испытывать",
+                    "kk": "тексеру, сынау",
+                    "en": "to test, to inspect"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "жульничать, списывать",
+                    "kk": "көшіру, алдау",
+                    "en": "to cheat"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "exam-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Держать слово»:",
+                "kk": "«Сөзінде тұру»:",
+                "en": "“To keep one’s word”:"
+              },
+              "explanation": {
+                "ru": "算数 — быть в силе.",
+                "kk": "算数 — күші болу.",
+                "en": "算数: to count."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "说话算数",
+                    "kk": "说话算数",
+                    "en": "说话算数"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "说话作弊",
+                    "kk": "说话作弊",
+                    "en": "说话作弊"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "说话等级",
+                    "kk": "说话等级",
+                    "en": "说话等级"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "exam-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дети не могут отличить правду от лжи».",
+                "kk": "«Балалар өтірік пен шынды ажырата алмайды» сөйлемін құрастырыңыз.",
+                "en": "Build “Small children can’t tell true from false”."
+              },
+              "explanation": {
+                "ru": "分辨 + 真假.",
+                "kk": "分辨 + 真假.",
+                "en": "分辨 + 真假."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "真假",
+                    "kk": "真假",
+                    "en": "真假"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "分辨",
+                    "kk": "分辨",
+                    "en": "分辨"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "不能",
+                    "kk": "不能",
+                    "en": "不能"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "小孩子",
+                    "kk": "小孩子",
+                    "en": "小孩子"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "exam-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Списывать нельзя»: 考试不能___。",
+                "kk": "«Емтиханда көшіруге болмайды»: 考试不能___。",
+                "en": "“You mustn’t cheat in exams”: 考试不能___。"
+              },
+              "explanation": {
+                "ru": "作弊 — жульничать.",
+                "kk": "作弊 — көшіру.",
+                "en": "作弊: to cheat."
+              },
+              "kind": "gap",
+              "accepted": [
+                "作弊"
+              ]
+            },
+            {
+              "id": "exam-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «ответ (официальный)».",
+                "kk": "Иероглифпен жазыңыз: «жауап (ресми)».",
+                "en": "Write in Chinese characters: “reply”."
+              },
+              "explanation": {
+                "ru": "答复 (dáfù) — ответ (официальный).",
+                "kk": "答复 (dáfù) — жауап (ресми).",
+                "en": "答复 (dáfù) — reply."
+              },
+              "kind": "input",
+              "accepted": [
+                "答复"
+              ]
+            },
+            {
+              "id": "exam-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这家酒店档次很高，房间也贵。 Какая гостиница?",
+                "kk": "A: 这家酒店档次很高，房间也贵。 Қонақүй қандай?",
+                "en": "A: 这家酒店档次很高，房间也贵。 What kind of hotel is it?"
+              },
+              "explanation": {
+                "ru": "档次 — класс.",
+                "kk": "档次 — деңгей.",
+                "en": "档次: class."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дешёвая",
+                    "kk": "Арзан",
+                    "en": "Cheap"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Высокого класса",
+                    "kk": "Жоғары деңгейлі",
+                    "en": "High-class"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Старая",
+                    "kk": "Ескі",
+                    "en": "Old"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module17-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 17",
+          "kk": "Қорытынды тест: HSK 6, 17-модуль",
+          "en": "Final quiz: HSK 6, module 17"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 81–85 раздела HSK 6: размышления, понимание, образование, учёба и экзамены. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 81–85 сабақтары бойынша 10 тапсырма бар: ой, түсіну, білім беру, оқу және емтихан. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 81–85 of the HSK 6 section: thinking, understanding, education, study and exams. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "thinking-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 斟酌词句?",
+                "kk": "斟酌词句 нені білдіреді?",
+                "en": "What does 斟酌词句 mean?"
+              },
+              "explanation": {
+                "ru": "斟酌 — взвешивать.",
+                "kk": "斟酌 — таразылау.",
+                "en": "斟酌: to weigh."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Учить слова",
+                    "kk": "Сөз жаттау",
+                    "en": "To memorise words"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Тщательно подбирать слова",
+                    "kk": "Сөзді мұқият таңдау",
+                    "en": "To choose one’s words"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Говорить без остановки",
+                    "kk": "Тоқтаусыз сөйлеу",
+                    "en": "To talk non-stop"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "thinking-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Песня напомнила мне родину».",
+                "kk": "«Ән туған жерімді еске түсірді» сөйлемін құрастырыңыз.",
+                "en": "Build “This song made me think of my home town”."
+              },
+              "explanation": {
+                "ru": "联想到 — вспомнить по связи.",
+                "kk": "联想到 — еске түсіру.",
+                "en": "联想到: to bring to mind."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "家乡",
+                    "kk": "家乡",
+                    "en": "家乡"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "联想到",
+                    "kk": "联想到",
+                    "en": "联想到"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "让我",
+                    "kk": "让我",
+                    "en": "让我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这首歌",
+                    "kk": "这首歌",
+                    "en": "这首歌"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "understanding-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Ты неправильно меня понял»: 你___我了。",
+                "kk": "«Мені қате түсіндің»: 你___我了。",
+                "en": "“You’ve misunderstood me”: 你___我了。"
+              },
+              "explanation": {
+                "ru": "误解 — неверно понять.",
+                "kk": "误解 — қате түсіну.",
+                "en": "误解: to misunderstand."
+              },
+              "kind": "gap",
+              "accepted": [
+                "误解",
+                "误会"
+              ]
+            },
+            {
+              "id": "understanding-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 爷爷去过很多国家，见多识广。 Какой дедушка?",
+                "kk": "A: 爷爷去过很多国家，见多识广。 Атасы қандай?",
+                "en": "A: 爷爷去过很多国家，见多识广。 What is Grandpa like?"
+              },
+              "explanation": {
+                "ru": "见多识广 — бывалый.",
+                "kk": "见多识广 — көпті көрген.",
+                "en": "见多识广: experienced."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Упрямый",
+                    "kk": "Қыңыр",
+                    "en": "Stubborn"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Много повидавший",
+                    "kk": "Көпті көрген",
+                    "en": "Widely travelled"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Молчаливый",
+                    "kk": "Үндемейтін",
+                    "en": "Silent"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "education-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "学位 — учёная степень; 科目 — учебный предмет; 旷课 — прогуливать занятия; 教养 — воспитанность.",
+                "kk": "学位 — ғылыми дәреже; 科目 — пән; 旷课 — сабақтан себепсіз қалу; 教养 — тәрбиелілік.",
+                "en": "学位 — academic degree; 科目 — subject; 旷课 — to skip class; 教养 — good breeding."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "学位",
+                    "kk": "学位",
+                    "en": "学位"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "科目",
+                    "kk": "科目",
+                    "en": "科目"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "旷课",
+                    "kk": "旷课",
+                    "en": "旷课"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "教养",
+                    "kk": "教养",
+                    "en": "教养"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "учебный предмет",
+                    "kk": "пән",
+                    "en": "subject"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прогуливать занятия",
+                    "kk": "сабақтан себепсіз қалу",
+                    "en": "to skip class"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "воспитанность",
+                    "kk": "тәрбиелілік",
+                    "en": "good breeding"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "учёная степень",
+                    "kk": "ғылыми дәреже",
+                    "en": "academic degree"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "education-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Он вежлив и воспитан:",
+                "kk": "Ол сыпайы, тәрбиелі:",
+                "en": "He is polite and well-bred:"
+              },
+              "explanation": {
+                "ru": "有教养 — воспитанный.",
+                "kk": "有教养 — тәрбиелі.",
+                "en": "有教养: well-bred."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他很有科目",
+                    "kk": "他很有科目",
+                    "en": "他很有科目"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他很有课题",
+                    "kk": "他很有课题",
+                    "en": "他很有课题"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他很有教养",
+                    "kk": "他很有教养",
+                    "en": "他很有教养"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "study-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он сосредоточенно слушает урок».",
+                "kk": "«Ол сабақты зейін қойып тыңдап отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “He is listening to the lesson with rapt attention”."
+              },
+              "explanation": {
+                "ru": "Выражение + 地 + глагол.",
+                "kk": "Тіркес + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "老师讲课",
+                    "kk": "老师讲课",
+                    "en": "老师讲课"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "听",
+                    "kk": "听",
+                    "en": "听"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "聚精会神地",
+                    "kk": "聚精会神地",
+                    "en": "聚精会神地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "study-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«У бабушки хорошая память»: 奶奶的___很好。",
+                "kk": "«Әженің есі жақсы»: 奶奶的___很好。",
+                "en": "“Grandma has a good memory”: 奶奶的___很好。"
+              },
+              "explanation": {
+                "ru": "记性 — память.",
+                "kk": "记性 — ес.",
+                "en": "记性: memory."
+              },
+              "kind": "gap",
+              "accepted": [
+                "记性",
+                "记忆"
+              ]
+            },
+            {
+              "id": "exam-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这家酒店档次很高，房间也贵。 Какая гостиница?",
+                "kk": "A: 这家酒店档次很高，房间也贵。 Қонақүй қандай?",
+                "en": "A: 这家酒店档次很高，房间也贵。 What kind of hotel is it?"
+              },
+              "explanation": {
+                "ru": "档次 — класс.",
+                "kk": "档次 — деңгей.",
+                "en": "档次: class."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дешёвая",
+                    "kk": "Арзан",
+                    "en": "Cheap"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Высокого класса",
+                    "kk": "Жоғары деңгейлі",
+                    "en": "High-class"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Старая",
+                    "kk": "Ескі",
+                    "en": "Old"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "exam-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «ответ (официальный)».",
+                "kk": "Иероглифпен жазыңыз: «жауап (ресми)».",
+                "en": "Write in Chinese characters: “reply”."
+              },
+              "explanation": {
+                "ru": "答复 (dáfù) — ответ (официальный).",
+                "kk": "答复 (dáfù) — жауап (ресми).",
+                "en": "答复 (dáfù) — reply."
+              },
+              "kind": "input",
+              "accepted": [
+                "答复"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

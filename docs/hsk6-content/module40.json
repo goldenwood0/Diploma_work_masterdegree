@@ -1,0 +1,2902 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-compare2",
+      "draft": {
+        "title": {
+          "ru": "Связи",
+          "kk": "Байланыстар",
+          "en": "Connections"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать связь предметов и событий.",
+                "kk": "Мақсат: заттар мен оқиғалар байланысын сипаттау.",
+                "en": "Goal: describe how things are connected."
+              },
+              "hanzi": "他们俩的水平不相上下。",
+              "pinyin": "Tāmen liǎ de shuǐpíng bù xiāng shàngxià.",
+              "translation": {
+                "ru": "Они примерно одного уровня.",
+                "kk": "Екеуінің деңгейі шамалас.",
+                "en": "The two are about equally good."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "对称",
+                  "pinyin": "duìchèn",
+                  "translation": {
+                    "ru": "симметричный",
+                    "kk": "симметриялы",
+                    "en": "symmetrical"
+                  }
+                },
+                {
+                  "hanzi": "不相上下",
+                  "pinyin": "bù xiāng shàngxià",
+                  "translation": {
+                    "ru": "примерно равны",
+                    "kk": "шамалас",
+                    "en": "about equal"
+                  }
+                },
+                {
+                  "hanzi": "相辅相成",
+                  "pinyin": "xiāng fǔ xiāng chéng",
+                  "translation": {
+                    "ru": "взаимно дополнять",
+                    "kk": "бірін-бірі толықтыру",
+                    "en": "to complement each other"
+                  }
+                },
+                {
+                  "hanzi": "衔接",
+                  "pinyin": "xiánjiē",
+                  "translation": {
+                    "ru": "стыковаться, связывать",
+                    "kk": "жалғасу, қиысу",
+                    "en": "to link up"
+                  }
+                },
+                {
+                  "hanzi": "重叠",
+                  "pinyin": "chóngdié",
+                  "translation": {
+                    "ru": "накладываться, удвоение",
+                    "kk": "қабаттасу",
+                    "en": "to overlap"
+                  }
+                },
+                {
+                  "hanzi": "堆积",
+                  "pinyin": "duījī",
+                  "translation": {
+                    "ru": "скопиться, нагромождаться",
+                    "kk": "үйілу",
+                    "en": "to pile up"
+                  }
+                },
+                {
+                  "hanzi": "缠绕",
+                  "pinyin": "chánrào",
+                  "translation": {
+                    "ru": "обвивать, опутывать",
+                    "kk": "оралу",
+                    "en": "to twine around"
+                  }
+                },
+                {
+                  "hanzi": "交代",
+                  "pinyin": "jiāodài",
+                  "translation": {
+                    "ru": "передать дела, объяснить",
+                    "kk": "тапсыру, түсіндіру",
+                    "en": "to hand over, to explain"
+                  }
+                },
+                {
+                  "hanzi": "牵扯",
+                  "pinyin": "qiānchě",
+                  "translation": {
+                    "ru": "втянуть, быть замешанным",
+                    "kk": "қатысы болу, іліктіру",
+                    "en": "to involve, to drag in"
+                  }
+                },
+                {
+                  "hanzi": "涉及",
+                  "pinyin": "shèjí",
+                  "translation": {
+                    "ru": "касаться, затрагивать",
+                    "kk": "қатысты болу",
+                    "en": "to involve, to touch on"
+                  }
+                },
+                {
+                  "hanzi": "伴随",
+                  "pinyin": "bànsuí",
+                  "translation": {
+                    "ru": "сопровождать",
+                    "kk": "қоса жүру",
+                    "en": "to accompany"
+                  }
+                },
+                {
+                  "hanzi": "迁徙",
+                  "pinyin": "qiānxǐ",
+                  "translation": {
+                    "ru": "мигрировать",
+                    "kk": "қоныс аудару",
+                    "en": "to migrate"
+                  }
+                },
+                {
+                  "hanzi": "靠拢",
+                  "pinyin": "kàolǒng",
+                  "translation": {
+                    "ru": "сблизиться",
+                    "kk": "жақындасу",
+                    "en": "to draw close"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "伴随着…; 涉及 — 牵扯",
+                "kk": "伴随着…; 涉及 — 牵扯",
+                "en": "伴随着…; 涉及 — 牵扯"
+              },
+              "text": {
+                "ru": "伴随着音乐 — под музыку. 涉及 — нейтрально «касаться»: 涉及很多问题; 牵扯 — втянуть, часто в неприятное: 别把我牵扯进去. 重叠 chóngdié — и термин грамматики: удвоение глагола 看看. 交代 — дать указания перед уходом: 交代工作; также «признаться». 前后衔接 — связность текста. 向中间靠拢 — сомкнуться к центру. 左右对称 — слева и справа одинаково.",
+                "kk": "伴随着音乐 — әуенмен. 涉及 — бейтарап «қатысты болу»: 涉及很多问题; 牵扯 — көбіне жағымсыз іске іліктіру: 别把我牵扯进去. 重叠 chóngdié — грамматика термині де: етістіктің қайталануы 看看. 交代 — кетерде тапсыру: 交代工作; «мойындау» да. 前后衔接 — мәтін байланысы. 向中间靠拢 — ортаға жақындасу. 左右对称 — сол мен оңы бірдей.",
+                "en": "伴随着音乐 is to music. 涉及 is a neutral “touch on”: 涉及很多问题; 牵扯 is to drag in, often into trouble: 别把我牵扯进去. 重叠 chóngdié is also a grammar term: verb reduplication like 看看. 交代 is to brief before leaving: 交代工作; also “to confess”. 前后衔接 is coherence. 向中间靠拢 is to close in to the centre. 左右对称 is the same on left and right."
+              },
+              "hanzi": "这件事涉及很多人。",
+              "pinyin": "Zhè jiàn shì shèjí hěn duō rén.",
+              "translation": {
+                "ru": "Это дело касается многих.",
+                "kk": "Бұл іс көп адамға қатысты.",
+                "en": "This matter involves many people."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你看过这部关于鸟类迁徙的纪录片吗？\nB：看过！它们飞行时队伍左右对称，风大就互相靠拢。\nA：画面伴随着音乐，相辅相成，太美了！\nB：可是第二集和第三集衔接得不好，内容有点儿重叠。\nA：是啊。你桌上怎么堆积了这么多书？\nB：老师交代我写影评，涉及的知识太多了，现在满脑子问题缠绕着我！\nA：需要帮忙吗？我们的水平不相上下。\nB：好啊！不过别把小李牵扯进来，他最近太忙。",
+              "pinyin": "A: Nǐ kàn guo zhè bù guānyú niǎolèi qiānxǐ de jìlùpiàn ma?\nB: Kàn guo! Tāmen fēixíng shí duìwu zuǒyòu duìchèn, fēng dà jiù hùxiāng kàolǒng.\nA: Huàmiàn bànsuízhe yīnyuè, xiāng fǔ xiāng chéng, tài měi le!\nB: Kěshì dì èr jí hé dì sān jí xiánjiē de bù hǎo, nèiróng yǒudiǎnr chóngdié.\nA: Shì a. Nǐ zhuō shang zěnme duījī le zhème duō shū?\nB: Lǎoshī jiāodài wǒ xiě yǐngpíng, shèjí de zhīshi tài duō le, xiànzài mǎn nǎozi wèntí chánràozhe wǒ!\nA: Xūyào bāngmáng ma? Wǒmen de shuǐpíng bù xiāng shàngxià.\nB: Hǎo a! Búguò bié bǎ Xiǎo Lǐ qiānchě jìnlai, tā zuìjìn tài máng.",
+              "translation": {
+                "ru": "A: Видел документальный фильм о миграции птиц?\nB: Видел! Они летят симметричным строем, а при сильном ветре сближаются.\nA: Картинка и музыка дополняют друг друга, так красиво!\nB: Но вторая и третья серии плохо связаны, содержание частично повторяется.\nA: Да. Почему у тебя на столе столько книг?\nB: Учитель поручил рецензию, а тем там слишком много, вопросы меня совсем опутали!\nA: Помочь? Мы ведь примерно одного уровня.\nB: Давай! Только не втягивай Сяо Ли, он очень занят.",
+                "kk": "A: Құстардың қоныс аударуы туралы деректі фильмді көрдің бе?\nB: Көрдім! Олар симметриялы сап түзеп ұшады, жел күшейсе жақындасады.\nA: Көрініс пен әуен бірін-бірі толықтырып тұр, өте әдемі!\nB: Бірақ екінші мен үшінші бөлім нашар жалғасқан, мазмұны біраз қабаттасады.\nA: Иә. Үстеліңде неге сонша кітап үйілген?\nB: Мұғалім пікір жазуды тапсырды, қатысты білім тым көп, басым сұраққа толды!\nA: Көмек керек пе? Деңгейіміз шамалас қой.\nB: Жақсы! Бірақ Сяо Лиді іліктірме, ол қазір қарбалас.",
+                "en": "A: Have you seen the documentary on bird migration?\nB: I have! They fly in symmetrical formation and close up when the wind is strong.\nA: The pictures and music complement each other. So beautiful!\nB: But episodes two and three don’t link up well, and the content overlaps a bit.\nA: True. Why are so many books piled on your desk?\nB: My teacher told me to write a review. It involves so much knowledge that I’m tangled up in questions!\nA: Need help? We’re at about the same level.\nB: Sure! But don’t drag Xiao Li into it, he’s too busy lately."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "compare2-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "对称 — симметричный; 重叠 — накладываться, удвоение; 堆积 — скопиться, нагромождаться; 迁徙 — мигрировать.",
+                "kk": "对称 — симметриялы; 重叠 — қабаттасу; 堆积 — үйілу; 迁徙 — қоныс аудару.",
+                "en": "对称 — symmetrical; 重叠 — to overlap; 堆积 — to pile up; 迁徙 — to migrate."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "对称",
+                    "kk": "对称",
+                    "en": "对称"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "重叠",
+                    "kk": "重叠",
+                    "en": "重叠"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "堆积",
+                    "kk": "堆积",
+                    "en": "堆积"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "迁徙",
+                    "kk": "迁徙",
+                    "en": "迁徙"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "накладываться, удвоение",
+                    "kk": "қабаттасу",
+                    "en": "to overlap"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "скопиться, нагромождаться",
+                    "kk": "үйілу",
+                    "en": "to pile up"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "мигрировать",
+                    "kk": "қоныс аудару",
+                    "en": "to migrate"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "симметричный",
+                    "kk": "симметриялы",
+                    "en": "symmetrical"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "compare2-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как читается 重 в 重叠?",
+                "kk": "重叠 ішіндегі 重 қалай оқылады?",
+                "en": "How is 重 read in 重叠?"
+              },
+              "explanation": {
+                "ru": "重 = «снова» — chóng.",
+                "kk": "重 = «қайта» — chóng.",
+                "en": "重 = “again” is chóng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "zhòng",
+                    "kk": "zhòng",
+                    "en": "zhòng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "chóng",
+                    "kk": "chóng",
+                    "en": "chóng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "cóng",
+                    "kk": "cóng",
+                    "en": "cóng"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "compare2-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Их уровень примерно одинаков».",
+                "kk": "«Олардың деңгейі шамалас» сөйлемін құрастырыңыз.",
+                "en": "Build “Their levels are about equal”."
+              },
+              "explanation": {
+                "ru": "不相上下 — сказуемое.",
+                "kk": "不相上下 — баяндауыш.",
+                "en": "不相上下 is the predicate."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "不相上下",
+                    "kk": "不相上下",
+                    "en": "不相上下"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "水平",
+                    "kk": "水平",
+                    "en": "水平"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "的",
+                    "kk": "的",
+                    "en": "的"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们俩",
+                    "kk": "他们俩",
+                    "en": "他们俩"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "compare2-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это касается многих»: 这件事___很多人。",
+                "kk": "«Бұл көп адамға қатысты»: 这件事___很多人。",
+                "en": "“This involves many people”: 这件事___很多人。"
+              },
+              "explanation": {
+                "ru": "涉及 — касаться.",
+                "kk": "涉及 — қатысты болу.",
+                "en": "涉及: to involve."
+              },
+              "kind": "gap",
+              "accepted": [
+                "涉及"
+              ]
+            },
+            {
+              "id": "compare2-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «касаться, затрагивать».",
+                "kk": "Иероглифпен жазыңыз: «қатысты болу».",
+                "en": "Write in Chinese characters: “to involve, to touch on”."
+              },
+              "explanation": {
+                "ru": "涉及 (shèjí) — касаться, затрагивать.",
+                "kk": "涉及 (shèjí) — қатысты болу.",
+                "en": "涉及 (shèjí) — to involve, to touch on."
+              },
+              "kind": "input",
+              "accepted": [
+                "涉及"
+              ]
+            },
+            {
+              "id": "compare2-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他走之前没交代清楚。 В чём проблема?",
+                "kk": "A: 他走之前没交代清楚。 Мәселе неде?",
+                "en": "A: 他走之前没交代清楚。 What’s the problem?"
+              },
+              "explanation": {
+                "ru": "交代 — объяснить, передать дела.",
+                "kk": "交代 — тапсыру, түсіндіру.",
+                "en": "交代: to brief."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он не ушёл",
+                    "kk": "Ол кетпеді",
+                    "en": "He didn’t leave"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он не убрал",
+                    "kk": "Ол жинамады",
+                    "en": "He didn’t tidy up"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он не объяснил толком",
+                    "kk": "Ол анық түсіндірмеді",
+                    "en": "He didn’t explain clearly"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-degree2",
+      "draft": {
+        "title": {
+          "ru": "Особое и обычное",
+          "kk": "Ерекше және қарапайым",
+          "en": "Special and ordinary"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: дать яркую оценку месту и вещи.",
+                "kk": "Мақсат: орын мен затқа айқын баға беру.",
+                "en": "Goal: give a vivid description of places and things."
+              },
+              "hanzi": "这是一次难得的机会。",
+              "pinyin": "Zhè shì yí cì nándé de jīhuì.",
+              "translation": {
+                "ru": "Это редкая возможность.",
+                "kk": "Бұл — сирек кездесетін мүмкіндік.",
+                "en": "This is a rare chance."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "浓厚",
+                  "pinyin": "nónghòu",
+                  "translation": {
+                    "ru": "густой, сильный (интерес)",
+                    "kk": "қою, зор (қызығушылық)",
+                    "en": "thick, strong (interest)"
+                  }
+                },
+                {
+                  "hanzi": "锋利",
+                  "pinyin": "fēnglì",
+                  "translation": {
+                    "ru": "острый (о ноже)",
+                    "kk": "өткір (пышақ)",
+                    "en": "sharp"
+                  }
+                },
+                {
+                  "hanzi": "尖锐",
+                  "pinyin": "jiānruì",
+                  "translation": {
+                    "ru": "острый (о критике)",
+                    "kk": "өткір (сын)",
+                    "en": "incisive, pointed"
+                  }
+                },
+                {
+                  "hanzi": "气概",
+                  "pinyin": "qìgài",
+                  "translation": {
+                    "ru": "дух, мужество",
+                    "kk": "рух, қайсарлық",
+                    "en": "spirit, mettle"
+                  }
+                },
+                {
+                  "hanzi": "异常",
+                  "pinyin": "yìcháng",
+                  "translation": {
+                    "ru": "необычный, чрезвычайно",
+                    "kk": "ерекше, аса",
+                    "en": "abnormal, extremely"
+                  }
+                },
+                {
+                  "hanzi": "壮丽",
+                  "pinyin": "zhuànglì",
+                  "translation": {
+                    "ru": "величественный",
+                    "kk": "айбынды, көрікті",
+                    "en": "magnificent"
+                  }
+                },
+                {
+                  "hanzi": "平凡",
+                  "pinyin": "píngfán",
+                  "translation": {
+                    "ru": "обыкновенный",
+                    "kk": "қарапайым",
+                    "en": "ordinary"
+                  }
+                },
+                {
+                  "hanzi": "通俗",
+                  "pinyin": "tōngsú",
+                  "translation": {
+                    "ru": "доступный, популярный",
+                    "kk": "көпшілікке түсінікті",
+                    "en": "popular, easy to understand"
+                  }
+                },
+                {
+                  "hanzi": "特定",
+                  "pinyin": "tèdìng",
+                  "translation": {
+                    "ru": "определённый, особый",
+                    "kk": "белгілі бір",
+                    "en": "specific"
+                  }
+                },
+                {
+                  "hanzi": "指定",
+                  "pinyin": "zhǐdìng",
+                  "translation": {
+                    "ru": "назначить, указанный",
+                    "kk": "белгілеу",
+                    "en": "to designate, designated"
+                  }
+                },
+                {
+                  "hanzi": "适宜",
+                  "pinyin": "shìyí",
+                  "translation": {
+                    "ru": "подходящий",
+                    "kk": "қолайлы",
+                    "en": "suitable"
+                  }
+                },
+                {
+                  "hanzi": "难得",
+                  "pinyin": "nándé",
+                  "translation": {
+                    "ru": "редкий, редко",
+                    "kk": "сирек",
+                    "en": "rare, hard to come by"
+                  }
+                },
+                {
+                  "hanzi": "难能可贵",
+                  "pinyin": "nán néng kě guì",
+                  "translation": {
+                    "ru": "достойно высокой оценки",
+                    "kk": "өте құнды, бағалы",
+                    "en": "rare and commendable"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "锋利 — 尖锐; 特定 — 指定",
+                "kk": "锋利 — 尖锐; 特定 — 指定",
+                "en": "锋利 — 尖锐; 特定 — 指定"
+              },
+              "text": {
+                "ru": "锋利的刀 — острый нож; 尖锐的批评 — острая критика. 特定 — именно такой, не любой: 特定的条件; 指定 — кем-то назначен: 指定的地点. 异常 — и «ненормальный»: 情况异常, и «чрезвычайно» перед прилагательным: 异常激动. 适宜居住 — удобно для жизни. 通俗易懂 — просто и понятно. 难得见面 — редко видимся. 兴趣浓厚 — сильный интерес. 男子气概 — мужество.",
+                "kk": "锋利的刀 — өткір пышақ; 尖锐的批评 — өткір сын. 特定 — дәл сондай: 特定的条件; 指定 — біреу белгілеген: 指定的地点. 异常 — «қалыпсыз»: 情况异常, әрі сын есім алдында «аса»: 异常激动. 适宜居住 — тұруға қолайлы. 通俗易懂 — қарапайым, түсінікті. 难得见面 — сирек көрісу. 兴趣浓厚 — қызығушылығы зор. 男子气概 — ер мінез.",
+                "en": "锋利的刀 is a sharp knife; 尖锐的批评 sharp criticism. 特定 is a particular kind: 特定的条件; 指定 is assigned by someone: 指定的地点. 异常 is “abnormal”: 情况异常, and “extremely” before an adjective: 异常激动. 适宜居住 is good to live in. 通俗易懂 is simple and clear. 难得见面 is rarely meet. 兴趣浓厚 is keen interest. 男子气概 is manliness."
+              },
+              "hanzi": "这本书通俗易懂。",
+              "pinyin": "Zhè běn shū tōngsú yì dǒng.",
+              "translation": {
+                "ru": "Эта книга написана просто и понятно.",
+                "kk": "Бұл кітап қарапайым әрі түсінікті.",
+                "en": "This book is easy to understand."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天的风景异常壮丽！\nB：难得来一次，多拍几张照片吧。\nA：这块石头像一把锋利的刀！\nB：当地人说，它代表英雄的气概。\nA：你对历史的兴趣真浓厚！\nB：我爷爷是个平凡的农民，但是他写的故事通俗易懂，难能可贵。\nA：有人批评过吗？\nB：有，有的意见很尖锐，他都接受。\nA：这里可以吃饭吗？\nB：只能在指定的地方。特定的季节才开放，现在的天气最适宜。",
+              "pinyin": "A: Jīntiān de fēngjǐng yìcháng zhuànglì!\nB: Nándé lái yí cì, duō pāi jǐ zhāng zhàopiàn ba.\nA: Zhè kuài shítou xiàng yì bǎ fēnglì de dāo!\nB: Dāngdì rén shuō, tā dàibiǎo yīngxióng de qìgài.\nA: Nǐ duì lìshǐ de xìngqù zhēn nónghòu!\nB: Wǒ yéye shì ge píngfán de nóngmín, dànshì tā xiě de gùshi tōngsú yì dǒng, nán néng kě guì.\nA: Yǒu rén pīpíng guo ma?\nB: Yǒu, yǒude yìjiàn hěn jiānruì, tā dōu jiēshòu.\nA: Zhèli kěyǐ chīfàn ma?\nB: Zhǐ néng zài zhǐdìng de dìfang. Tèdìng de jìjié cái kāifàng, xiànzài de tiānqì zuì shìyí.",
+              "translation": {
+                "ru": "A: Сегодня вид необычайно величественный!\nB: Мы здесь редко, сделай побольше снимков.\nA: Этот камень как острый нож!\nB: Местные говорят, он символ духа героев.\nA: У тебя сильный интерес к истории!\nB: Мой дедушка обычный крестьянин, но его рассказы просты и понятны, это очень ценно.\nA: Его критиковали?\nB: Да, порой остро, но он всё принимал.\nA: Здесь можно поесть?\nB: Только в отведённых местах. Открыто лишь в определённый сезон, и сейчас погода самая подходящая.",
+                "kk": "A: Бүгін көрініс аса айбынды!\nB: Сирек келеміз ғой, көбірек суретке түсір.\nA: Мына тас өткір пышақ сияқты!\nB: Жергілікті халық оны батырлар рухының белгісі дейді.\nA: Тарихқа қызығушылығың зор екен!\nB: Атам қарапайым шаруа, бірақ жазған әңгімелері түсінікті, бұл өте құнды.\nA: Сынағандар болды ма?\nB: Болды, кейбір пікір өткір еді, бәрін қабылдады.\nA: Мұнда тамақ ішуге бола ма?\nB: Тек белгіленген жерде. Белгілі бір маусымда ғана ашық, қазір ауа райы ең қолайлы.",
+                "en": "A: The scenery is extraordinarily magnificent today!\nB: We rarely come, so take plenty of photos.\nA: This rock’s like a sharp knife!\nB: Locals say it stands for the spirit of heroes.\nA: You have such a keen interest in history!\nB: My grandpa’s an ordinary farmer, but his stories are simple and clear, which is truly commendable.\nA: Has anyone criticised them?\nB: Yes, some comments were sharp, but he accepts them all.\nA: Can we eat here?\nB: Only in designated places. It’s open only in a specific season, and the weather’s most suitable now."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "degree2-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "壮丽 — величественный; 平凡 — обыкновенный; 难得 — редкий, редко; 适宜 — подходящий.",
+                "kk": "壮丽 — айбынды, көрікті; 平凡 — қарапайым; 难得 — сирек; 适宜 — қолайлы.",
+                "en": "壮丽 — magnificent; 平凡 — ordinary; 难得 — rare, hard to come by; 适宜 — suitable."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "壮丽",
+                    "kk": "壮丽",
+                    "en": "壮丽"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "平凡",
+                    "kk": "平凡",
+                    "en": "平凡"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "难得",
+                    "kk": "难得",
+                    "en": "难得"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "适宜",
+                    "kk": "适宜",
+                    "en": "适宜"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "обыкновенный",
+                    "kk": "қарапайым",
+                    "en": "ordinary"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "редкий, редко",
+                    "kk": "сирек",
+                    "en": "rare, hard to come by"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "подходящий",
+                    "kk": "қолайлы",
+                    "en": "suitable"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "величественный",
+                    "kk": "айбынды, көрікті",
+                    "en": "magnificent"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "degree2-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Острая критика»:",
+                "kk": "«Өткір сын»:",
+                "en": "“Sharp criticism”:"
+              },
+              "explanation": {
+                "ru": "О словах — 尖锐.",
+                "kk": "Сөз туралы — 尖锐.",
+                "en": "Words are 尖锐."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "尖锐的批评",
+                    "kk": "尖锐的批评",
+                    "en": "尖锐的批评"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "锋利的批评",
+                    "kk": "锋利的批评",
+                    "en": "锋利的批评"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "浓厚的批评",
+                    "kk": "浓厚的批评",
+                    "en": "浓厚的批评"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "degree2-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Встретимся в назначенном месте».",
+                "kk": "«Белгіленген жерде кездесейік» сөйлемін құрастырыңыз.",
+                "en": "Build “Let’s meet at the designated place”."
+              },
+              "explanation": {
+                "ru": "在 + место + 见面.",
+                "kk": "在 + орын + 见面.",
+                "en": "在 + place + 见面."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "见面",
+                    "kk": "见面",
+                    "en": "见面"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "地点",
+                    "kk": "地点",
+                    "en": "地点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "指定的",
+                    "kk": "指定的",
+                    "en": "指定的"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们在",
+                    "kk": "我们在",
+                    "en": "我们在"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "degree2-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это редкая возможность»: 这是一次___的机会。",
+                "kk": "«Бұл — сирек мүмкіндік»: 这是一次___的机会。",
+                "en": "“This is a rare chance”: 这是一次___的机会。"
+              },
+              "explanation": {
+                "ru": "难得 — редкий.",
+                "kk": "难得 — сирек.",
+                "en": "难得: rare."
+              },
+              "kind": "gap",
+              "accepted": [
+                "难得"
+              ]
+            },
+            {
+              "id": "degree2-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «острый (о ноже)».",
+                "kk": "Иероглифпен жазыңыз: «өткір (пышақ)».",
+                "en": "Write in Chinese characters: “sharp”."
+              },
+              "explanation": {
+                "ru": "锋利 (fēnglì) — острый (о ноже).",
+                "kk": "锋利 (fēnglì) — өткір (пышақ).",
+                "en": "锋利 (fēnglì) — sharp."
+              },
+              "kind": "input",
+              "accepted": [
+                "锋利"
+              ]
+            },
+            {
+              "id": "degree2-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他的演讲通俗易懂。 Какая это речь?",
+                "kk": "A: 他的演讲通俗易懂。 Бұл қандай сөз?",
+                "en": "A: 他的演讲通俗易懂。 What’s his speech like?"
+              },
+              "explanation": {
+                "ru": "通俗易懂 — просто и понятно.",
+                "kk": "通俗易懂 — түсінікті.",
+                "en": "通俗易懂: easy to understand."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Скучная",
+                    "kk": "Іш пыстырарлық",
+                    "en": "Dull"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Понятная всем",
+                    "kk": "Бәріне түсінікті",
+                    "en": "Clear to everyone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень длинная",
+                    "kk": "Өте ұзын",
+                    "en": "Very long"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-idioms",
+      "draft": {
+        "title": {
+          "ru": "Идиомы",
+          "kk": "Идиомалар",
+          "en": "Idioms"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: использовать частые идиомы из четырёх знаков.",
+                "kk": "Мақсат: төрт иероглифті жиі идиомаларды қолдану.",
+                "en": "Goal: use common four-character idioms."
+              },
+              "hanzi": "祝你一帆风顺！",
+              "pinyin": "Zhù nǐ yì fān fēng shùn!",
+              "translation": {
+                "ru": "Желаю удачи во всём!",
+                "kk": "Жолың болсын!",
+                "en": "Wishing you plain sailing!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "一帆风顺",
+                  "pinyin": "yì fān fēng shùn",
+                  "translation": {
+                    "ru": "всё идёт гладко",
+                    "kk": "ісі оңға басу",
+                    "en": "plain sailing"
+                  }
+                },
+                {
+                  "hanzi": "一举两得",
+                  "pinyin": "yì jǔ liǎng dé",
+                  "translation": {
+                    "ru": "убить двух зайцев",
+                    "kk": "бір оқпен екі қоян ату",
+                    "en": "to kill two birds with one stone"
+                  }
+                },
+                {
+                  "hanzi": "一如既往",
+                  "pinyin": "yì rú jì wǎng",
+                  "translation": {
+                    "ru": "как и прежде",
+                    "kk": "бұрынғысынша",
+                    "en": "as always"
+                  }
+                },
+                {
+                  "hanzi": "雪上加霜",
+                  "pinyin": "xuě shàng jiā shuāng",
+                  "translation": {
+                    "ru": "одна беда за другой",
+                    "kk": "жығылғанға жұдырық",
+                    "en": "to make matters worse"
+                  }
+                },
+                {
+                  "hanzi": "锦上添花",
+                  "pinyin": "jǐn shàng tiān huā",
+                  "translation": {
+                    "ru": "сделать хорошее ещё лучше",
+                    "kk": "жақсыны жақсарта түсу",
+                    "en": "icing on the cake"
+                  }
+                },
+                {
+                  "hanzi": "斩钉截铁",
+                  "pinyin": "zhǎn dīng jié tiě",
+                  "translation": {
+                    "ru": "решительно, категорично",
+                    "kk": "кесіп айту",
+                    "en": "resolute and decisive"
+                  }
+                },
+                {
+                  "hanzi": "层出不穷",
+                  "pinyin": "céng chū bù qióng",
+                  "translation": {
+                    "ru": "появляться без конца",
+                    "kk": "үздіксіз пайда болу",
+                    "en": "to emerge endlessly"
+                  }
+                },
+                {
+                  "hanzi": "空前绝后",
+                  "pinyin": "kōng qián jué hòu",
+                  "translation": {
+                    "ru": "небывалый, единственный",
+                    "kk": "бұрын-соңды болмаған",
+                    "en": "unprecedented and unrepeatable"
+                  }
+                },
+                {
+                  "hanzi": "南辕北辙",
+                  "pinyin": "nán yuán běi zhé",
+                  "translation": {
+                    "ru": "делать обратное цели",
+                    "kk": "мақсатқа кері әрекет",
+                    "en": "to act against one’s purpose"
+                  }
+                },
+                {
+                  "hanzi": "无穷无尽",
+                  "pinyin": "wú qióng wú jìn",
+                  "translation": {
+                    "ru": "бесконечный",
+                    "kk": "шексіз",
+                    "en": "endless"
+                  }
+                },
+                {
+                  "hanzi": "理所当然",
+                  "pinyin": "lǐ suǒ dāng rán",
+                  "translation": {
+                    "ru": "само собой разумеется",
+                    "kk": "өз-өзінен түсінікті",
+                    "en": "as a matter of course"
+                  }
+                },
+                {
+                  "hanzi": "力所能及",
+                  "pinyin": "lì suǒ néng jí",
+                  "translation": {
+                    "ru": "посильный",
+                    "kk": "қолдан келетін",
+                    "en": "within one’s power"
+                  }
+                },
+                {
+                  "hanzi": "得天独厚",
+                  "pinyin": "dé tiān dú hòu",
+                  "translation": {
+                    "ru": "щедро одарённый природой",
+                    "kk": "табиғаты бай",
+                    "en": "richly endowed by nature"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Роль идиомы в предложении",
+                "kk": "Идиоманың сөйлемдегі рөлі",
+                "en": "The role of an idiom"
+              },
+              "text": {
+                "ru": "Идиома бывает сказуемым: 新产品层出不穷; определением с 的: 力所能及的事; обстоятельством с 地: 斩钉截铁地说. 雪上加霜 (на снег ещё и иней) — плохое к плохому, 锦上添花 (на парчу цветы) — хорошее к хорошему. 南辕北辙: оглобли на юг, а колея на север. 一帆风顺 — пожелание. 别把帮助看作理所当然 — не считай помощь чем-то должным.",
+                "kk": "Идиома баяндауыш болады: 新产品层出不穷; 的 арқылы анықтауыш: 力所能及的事; 地 арқылы пысықтауыш: 斩钉截铁地说. 雪上加霜 (қар үстіне қырау) — жаманға жаман, 锦上添花 (кімхабқа гүл) — жақсыға жақсы. 南辕北辙: арба жетегі оңтүстікке, ізі солтүстікке. 一帆风顺 — тілек. 别把帮助看作理所当然 — көмекті міндетті деп санама.",
+                "en": "An idiom can be the predicate: 新产品层出不穷; an attribute with 的: 力所能及的事; an adverbial with 地: 斩钉截铁地说. 雪上加霜 (frost on snow) is bad on bad, 锦上添花 (flowers on brocade) good on good. 南辕北辙: shafts south, tracks north. 一帆风顺 is a wish. 别把帮助看作理所当然 is don’t take help for granted."
+              },
+              "hanzi": "做一些力所能及的事。",
+              "pinyin": "Zuò yìxiē lì suǒ néng jí de shì.",
+              "translation": {
+                "ru": "Делай то, что тебе по силам.",
+                "kk": "Қолыңнан келетін іс жаса.",
+                "en": "Do what is within your power."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的店开得一帆风顺吧？\nB：哪儿啊！开始时没有客人，后来又下大雨，真是雪上加霜。\nA：你没放弃？\nB：我斩钉截铁地说：不！家乡的水果得天独厚，做成果汁，又健康又帮助农民，一举两得。\nA：真好！现在新产品层出不穷！\nB：朋友们一如既往地支持我，我不能把这看作理所当然。\nA：我也想做点儿力所能及的事，帮你画张画儿？\nB：那是锦上添花！不过别画冰块，那就南辕北辙了，我们卖的是热果汁！\nA：哈哈，空前绝后的想法！你的主意真是无穷无尽！",
+              "pinyin": "A: Nǐ de diàn kāi de yì fān fēng shùn ba?\nB: Nǎr a! Kāishǐ shí méiyǒu kèrén, hòulái yòu xià dà yǔ, zhēn shì xuě shàng jiā shuāng.\nA: Nǐ méi fàngqì?\nB: Wǒ zhǎn dīng jié tiě de shuō: bù! Jiāxiāng de shuǐguǒ dé tiān dú hòu, zuò chéng guǒzhī, yòu jiànkāng yòu bāngzhù nóngmín, yì jǔ liǎng dé.\nA: Zhēn hǎo! Xiànzài xīn chǎnpǐn céng chū bù qióng!\nB: Péngyoumen yì rú jì wǎng de zhīchí wǒ, wǒ bù néng bǎ zhè kànzuò lǐ suǒ dāng rán.\nA: Wǒ yě xiǎng zuò diǎnr lì suǒ néng jí de shì, bāng nǐ huà zhāng huàr?\nB: Nà shì jǐn shàng tiān huā! Búguò bié huà bīngkuài, nà jiù nán yuán běi zhé le, wǒmen mài de shì rè guǒzhī!\nA: Hāhā, kōng qián jué hòu de xiǎngfǎ! Nǐ de zhǔyi zhēn shì wú qióng wú jìn!",
+              "translation": {
+                "ru": "A: Дела в магазине идут гладко?\nB: Куда там! Сначала не было клиентов, потом ещё и ливни, беда за бедой.\nA: И ты не бросил?\nB: Я твёрдо сказал: нет! Природа щедро одарила наши места фруктами; делаем сок: и полезно, и крестьянам помощь, двух зайцев сразу.\nA: Здорово! Теперь новинки появляются без конца!\nB: Друзья, как и прежде, поддерживают, и я не считаю это чем-то должным.\nA: Я тоже хочу помочь чем могу. Нарисовать тебе картинку?\nB: Это украсит хорошее дело! Только не рисуй лёд, выйдет наоборот: мы продаём горячий сок!\nA: Ха-ха, небывалая идея! Твоим выдумкам нет конца!",
+                "kk": "A: Дүкенің жақсы жүріп жатыр ма?\nB: Қайдағы! Басында клиент болмады, сосын нөсер жауып, жығылғанға жұдырық болды.\nA: Бас тартпадың ба?\nB: Кесіп айттым: жоқ! Туған жердің жемісі мол, шырын жасасақ, пайдалы әрі шаруаға көмек, бір оқпен екі қоян.\nA: Керемет! Қазір жаңа өнімдер үздіксіз шығып жатыр!\nB: Достарым бұрынғысынша қолдайды, мұны міндетті деп санамаймын.\nA: Мен де қолымнан келгенін жасайын, сурет салып берейін бе?\nB: Жақсыны жақсарта түседі! Бірақ мұз салма, мақсатқа кері болады: біз ыстық шырын сатамыз!\nA: Хаха, бұрын-соңды болмаған ой! Идеяларың шексіз!",
+                "en": "A: Is your shop plain sailing?\nB: Hardly! There were no customers at first, then heavy rain made matters worse.\nA: You didn’t give up?\nB: I said firmly: no! Our region is blessed with fruit, and making juice is both healthy and helps farmers. Two birds with one stone.\nA: Great! Now new products keep coming out!\nB: My friends support me as always, and I can’t take that for granted.\nA: I’d like to do what I can too. Shall I paint you a picture?\nB: That’d be the icing on the cake! Just don’t paint ice. That would defeat the purpose, we sell hot juice!\nA: Haha, a one-of-a-kind idea! Your ideas are endless!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "idioms-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "一举两得 — убить двух зайцев; 雪上加霜 — одна беда за другой; 理所当然 — само собой разумеется; 一帆风顺 — всё идёт гладко.",
+                "kk": "一举两得 — бір оқпен екі қоян ату; 雪上加霜 — жығылғанға жұдырық; 理所当然 — өз-өзінен түсінікті; 一帆风顺 — ісі оңға басу.",
+                "en": "一举两得 — to kill two birds with one stone; 雪上加霜 — to make matters worse; 理所当然 — as a matter of course; 一帆风顺 — plain sailing."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "一举两得",
+                    "kk": "一举两得",
+                    "en": "一举两得"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "雪上加霜",
+                    "kk": "雪上加霜",
+                    "en": "雪上加霜"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "理所当然",
+                    "kk": "理所当然",
+                    "en": "理所当然"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "一帆风顺",
+                    "kk": "一帆风顺",
+                    "en": "一帆风顺"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "одна беда за другой",
+                    "kk": "жығылғанға жұдырық",
+                    "en": "to make matters worse"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "само собой разумеется",
+                    "kk": "өз-өзінен түсінікті",
+                    "en": "as a matter of course"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "всё идёт гладко",
+                    "kk": "ісі оңға басу",
+                    "en": "plain sailing"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "убить двух зайцев",
+                    "kk": "бір оқпен екі қоян ату",
+                    "en": "to kill two birds with one stone"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "idioms-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Потерял работу, а потом заболел:",
+                "kk": "Жұмысынан айырылып, сосын ауырып қалды:",
+                "en": "He lost his job, then fell ill:"
+              },
+              "explanation": {
+                "ru": "Беда на беду — 雪上加霜.",
+                "kk": "Жаманға жаман — 雪上加霜.",
+                "en": "Bad on bad: 雪上加霜."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "锦上添花",
+                    "kk": "锦上添花",
+                    "en": "锦上添花"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "得天独厚",
+                    "kk": "得天独厚",
+                    "en": "得天独厚"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "雪上加霜",
+                    "kk": "雪上加霜",
+                    "en": "雪上加霜"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "idioms-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он решительно отказался».",
+                "kk": "«Ол кесіп бас тартты» сөйлемін құрастырыңыз.",
+                "en": "Build “He categorically refused”."
+              },
+              "explanation": {
+                "ru": "Идиома + 地 + глагол.",
+                "kk": "Идиома + 地 + етістік.",
+                "en": "Idiom + 地 + verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "了",
+                    "kk": "了",
+                    "en": "了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "拒绝",
+                    "kk": "拒绝",
+                    "en": "拒绝"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "斩钉截铁地",
+                    "kk": "斩钉截铁地",
+                    "en": "斩钉截铁地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "idioms-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Желаю, чтобы всё шло гладко»: 祝你___！",
+                "kk": "«Ісің оңға бассын»: 祝你___！",
+                "en": "“Wishing you plain sailing”: 祝你___！"
+              },
+              "explanation": {
+                "ru": "一帆风顺 — пожелание.",
+                "kk": "一帆风顺 — тілек.",
+                "en": "一帆风顺 is a wish."
+              },
+              "kind": "gap",
+              "accepted": [
+                "一帆风顺",
+                "顺利"
+              ]
+            },
+            {
+              "id": "idioms-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «как и прежде».",
+                "kk": "Иероглифпен жазыңыз: «бұрынғысынша».",
+                "en": "Write in Chinese characters: “as always”."
+              },
+              "explanation": {
+                "ru": "一如既往 (yì rú jì wǎng) — как и прежде.",
+                "kk": "一如既往 (yì rú jì wǎng) — бұрынғысынша.",
+                "en": "一如既往 (yì rú jì wǎng) — as always."
+              },
+              "kind": "input",
+              "accepted": [
+                "一如既往"
+              ]
+            },
+            {
+              "id": "idioms-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 骑车上班，又省钱又锻炼身体。 Подходящая идиома?",
+                "kk": "A: 骑车上班，又省钱又锻炼身体。 Қай идиома сай?",
+                "en": "A: 骑车上班，又省钱又锻炼身体。 Which idiom fits?"
+              },
+              "explanation": {
+                "ru": "Две пользы сразу.",
+                "kk": "Бірден екі пайда.",
+                "en": "Two benefits at once."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一举两得",
+                    "kk": "一举两得",
+                    "en": "一举两得"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "南辕北辙",
+                    "kk": "南辕北辙",
+                    "en": "南辕北辙"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "空前绝后",
+                    "kk": "空前绝后",
+                    "en": "空前绝后"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-verbs",
+      "draft": {
+        "title": {
+          "ru": "Действовать",
+          "kk": "Әрекет ету",
+          "en": "Taking action"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о смелом поступке.",
+                "kk": "Мақсат: батыл әрекет туралы айту.",
+                "en": "Goal: talk about a bold step."
+              },
+              "hanzi": "我想尝试新的事情。",
+              "pinyin": "Wǒ xiǎng chángshì xīn de shìqing.",
+              "translation": {
+                "ru": "Хочу пробовать новое.",
+                "kk": "Жаңа нәрсе байқап көргім келеді.",
+                "en": "I want to try new things."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "充当",
+                  "pinyin": "chōngdāng",
+                  "translation": {
+                    "ru": "выступать в роли",
+                    "kk": "рөлін атқару",
+                    "en": "to act as"
+                  }
+                },
+                {
+                  "hanzi": "举动",
+                  "pinyin": "jǔdòng",
+                  "translation": {
+                    "ru": "поступок",
+                    "kk": "әрекет, қылық",
+                    "en": "act, move"
+                  }
+                },
+                {
+                  "hanzi": "示意",
+                  "pinyin": "shìyì",
+                  "translation": {
+                    "ru": "подать знак",
+                    "kk": "белгі беру",
+                    "en": "to signal, to motion"
+                  }
+                },
+                {
+                  "hanzi": "应酬",
+                  "pinyin": "yìngchou",
+                  "translation": {
+                    "ru": "светские встречи, принимать гостей",
+                    "kk": "қонақасы, қарым-қатынас",
+                    "en": "social engagement"
+                  }
+                },
+                {
+                  "hanzi": "倾听",
+                  "pinyin": "qīngtīng",
+                  "translation": {
+                    "ru": "внимательно слушать",
+                    "kk": "ден қойып тыңдау",
+                    "en": "to listen attentively"
+                  }
+                },
+                {
+                  "hanzi": "响应",
+                  "pinyin": "xiǎngyìng",
+                  "translation": {
+                    "ru": "откликнуться",
+                    "kk": "үн қосу",
+                    "en": "to respond to, to answer (a call)"
+                  }
+                },
+                {
+                  "hanzi": "拥有",
+                  "pinyin": "yōngyǒu",
+                  "translation": {
+                    "ru": "обладать",
+                    "kk": "ие болу",
+                    "en": "to possess"
+                  }
+                },
+                {
+                  "hanzi": "超越",
+                  "pinyin": "chāoyuè",
+                  "translation": {
+                    "ru": "превзойти",
+                    "kk": "асып түсу",
+                    "en": "to surpass"
+                  }
+                },
+                {
+                  "hanzi": "攀登",
+                  "pinyin": "pāndēng",
+                  "translation": {
+                    "ru": "взбираться",
+                    "kk": "өрмелеу, шығу",
+                    "en": "to climb"
+                  }
+                },
+                {
+                  "hanzi": "尝试",
+                  "pinyin": "chángshì",
+                  "translation": {
+                    "ru": "пробовать, попытка",
+                    "kk": "байқап көру",
+                    "en": "to try, attempt"
+                  }
+                },
+                {
+                  "hanzi": "穿越",
+                  "pinyin": "chuānyuè",
+                  "translation": {
+                    "ru": "пересечь, пройти сквозь",
+                    "kk": "кесіп өту",
+                    "en": "to cross, to pass through"
+                  }
+                },
+                {
+                  "hanzi": "敞开",
+                  "pinyin": "chǎngkāi",
+                  "translation": {
+                    "ru": "распахнуть",
+                    "kk": "айқара ашу",
+                    "en": "to open wide"
+                  }
+                },
+                {
+                  "hanzi": "迸发",
+                  "pinyin": "bèngfā",
+                  "translation": {
+                    "ru": "вырваться наружу, брызнуть",
+                    "kk": "бұрқ ете шығу",
+                    "en": "to burst forth"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "倾听, 响应, 敞开",
+                "kk": "倾听, 响应, 敞开",
+                "en": "倾听, 响应, 敞开"
+              },
+              "text": {
+                "ru": "倾听 — слушать со вниманием, 听 — просто слышать. 响应号召 — откликнуться на призыв. 敞开心里的大门 — открыть душу. 超越自己 — превзойти себя. 拥有 — о ценном: 拥有健康. 充当翻译 — выступить переводчиком. 应酬 читается yìngchou: 下班还有应酬. 尝试 + глагол или 新方法. 迸发出热情 — вспыхнуть энтузиазмом. 他用眼睛示意我坐下 — взглядом показал сесть.",
+                "kk": "倾听 — ден қойып тыңдау, 听 — жай есту. 响应号召 — үндеуге үн қосу. 敞开心里的大门 — жан сырын ашу. 超越自己 — өзіңнен асып түсу. 拥有 — бағалы нәрсе туралы: 拥有健康. 充当翻译 — аудармашы болу. 应酬 yìngchou деп оқылады: 下班还有应酬. 尝试 + етістік не 新方法. 迸发出热情 — жігері бұрқ ету. 他用眼睛示意我坐下 — көзімен отыр деп белгі берді.",
+                "en": "倾听 is to listen attentively, 听 just to hear. 响应号召 is to answer a call. 敞开心里的大门 is to open one’s heart. 超越自己 is to surpass oneself. 拥有 is for what we value: 拥有健康. 充当翻译 is to act as interpreter. 应酬 is read yìngchou: 下班还有应酬. 尝试 + verb or 新方法. 迸发出热情 is to burst with enthusiasm. 他用眼睛示意我坐下 is he motioned with his eyes for me to sit."
+              },
+              "hanzi": "我来充当翻译。",
+              "pinyin": "Wǒ lái chōngdāng fānyì.",
+              "translation": {
+                "ru": "Я выступлю переводчиком.",
+                "kk": "Мен аудармашы боламын.",
+                "en": "I’ll act as interpreter."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：周末别应酬了，跟我们去攀登雪山吧！\nB：我没尝试过，行吗？\nA：没问题！老张充当导游，他穿越过三次沙漠！\nB：真的？他拥有这么多经验啊！\nA：对。他会认真倾听每个人的意见。去年有人累倒了，他示意大家停下，自己背着那个人走。\nB：这个举动真让人感动！好，我响应你们的号召！\nA：太好了！敞开心，享受大自然，你会迸发出想不到的力量。\nB：我要超越自己！",
+              "pinyin": "A: Zhōumò bié yìngchou le, gēn wǒmen qù pāndēng xuěshān ba!\nB: Wǒ méi chángshì guo, xíng ma?\nA: Méi wèntí! Lǎo Zhāng chōngdāng dǎoyóu, tā chuānyuè guo sān cì shāmò!\nB: Zhēn de? Tā yōngyǒu zhème duō jīngyàn a!\nA: Duì. Tā huì rènzhēn qīngtīng měi ge rén de yìjiàn. Qùnián yǒu rén lèi dǎo le, tā shìyì dàjiā tíng xia, zìjǐ bēizhe nàge rén zǒu.\nB: Zhège jǔdòng zhēn ràng rén gǎndòng! Hǎo, wǒ xiǎngyìng nǐmen de hàozhào!\nA: Tài hǎo le! Chǎngkāi xīn, xiǎngshòu dàzìrán, nǐ huì bèngfā chū xiǎng bu dào de lìliang.\nB: Wǒ yào chāoyuè zìjǐ!",
+              "translation": {
+                "ru": "A: Хватит светских встреч, пойдём в выходные на снежную гору!\nB: Я никогда не пробовал, получится?\nA: Конечно! Лао Чжан будет гидом, он трижды пересёк пустыню!\nB: Правда? Какой у него опыт!\nA: Да. Он внимательно слушает каждого. В прошлом году один обессилел, он дал знак остановиться и сам понёс его на спине.\nB: Какой трогательный поступок! Хорошо, откликаюсь на ваш призыв!\nA: Отлично! Открой сердце, наслаждайся природой, и в тебе проснутся неожиданные силы.\nB: Я превзойду себя!",
+                "kk": "A: Демалыста қонақасыны қой, бізбен қарлы тауға шық!\nB: Байқап көрмеп едім, бола ма?\nA: Мәселе жоқ! Лао Чжан гид болады, ол шөлді үш рет кесіп өткен!\nB: Шын ба? Тәжірибесі мол екен!\nA: Иә. Әркімнің пікірін ден қойып тыңдайды. Былтыр біреу шаршап құлағанда, тоқтаңдар деп белгі беріп, өзі арқалап жүрді.\nB: Бұл әрекеті әсерлі екен! Жақсы, үндеулеріңе үн қосамын!\nA: Керемет! Жүрегіңді ашып, табиғаттан ләззат ал, күтпеген күш бұрқ ете шығады.\nB: Өзімнен асып түсемін!",
+                "en": "A: No socialising this weekend. Come and climb a snowy mountain with us!\nB: I’ve never tried. Can I?\nA: No problem! Lao Zhang will act as guide. He’s crossed the desert three times!\nB: Really? He has so much experience!\nA: Yes. He listens carefully to everyone. Last year someone collapsed from tiredness; he motioned for us to stop and carried them on his back.\nB: What a moving act! All right, I’ll answer your call!\nA: Great! Open your heart and enjoy nature, and unexpected strength will burst out of you.\nB: I’m going to surpass myself!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "verbs-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "拥有 — обладать; 倾听 — внимательно слушать; 攀登 — взбираться; 超越 — превзойти.",
+                "kk": "拥有 — ие болу; 倾听 — ден қойып тыңдау; 攀登 — өрмелеу, шығу; 超越 — асып түсу.",
+                "en": "拥有 — to possess; 倾听 — to listen attentively; 攀登 — to climb; 超越 — to surpass."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "拥有",
+                    "kk": "拥有",
+                    "en": "拥有"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "倾听",
+                    "kk": "倾听",
+                    "en": "倾听"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "攀登",
+                    "kk": "攀登",
+                    "en": "攀登"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "超越",
+                    "kk": "超越",
+                    "en": "超越"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "внимательно слушать",
+                    "kk": "ден қойып тыңдау",
+                    "en": "to listen attentively"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "взбираться",
+                    "kk": "өрмелеу, шығу",
+                    "en": "to climb"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "превзойти",
+                    "kk": "асып түсу",
+                    "en": "to surpass"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "обладать",
+                    "kk": "ие болу",
+                    "en": "to possess"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "verbs-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Выступить переводчиком:",
+                "kk": "Аудармашы болу:",
+                "en": "To act as interpreter:"
+              },
+              "explanation": {
+                "ru": "充当 + роль.",
+                "kk": "充当 + рөл.",
+                "en": "充当 + role."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "响应翻译",
+                    "kk": "响应翻译",
+                    "en": "响应翻译"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "充当翻译",
+                    "kk": "充当翻译",
+                    "en": "充当翻译"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "敞开翻译",
+                    "kk": "敞开翻译",
+                    "en": "敞开翻译"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "verbs-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он внимательно слушает мнение каждого».",
+                "kk": "«Ол әркімнің пікірін ден қойып тыңдайды» сөйлемін құрастырыңыз.",
+                "en": "Build “He listens carefully to everyone’s opinion”."
+              },
+              "explanation": {
+                "ru": "倾听 + 意见.",
+                "kk": "倾听 + 意见.",
+                "en": "倾听 + 意见."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "意见",
+                    "kk": "意见",
+                    "en": "意见"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "每个人的",
+                    "kk": "每个人的",
+                    "en": "每个人的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "认真倾听",
+                    "kk": "认真倾听",
+                    "en": "认真倾听"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "verbs-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Хочу попробовать новый способ»: 我想___新的方法。",
+                "kk": "«Жаңа тәсілді байқап көргім келеді»: 我想___新的方法。",
+                "en": "“I want to try a new method”: 我想___新的方法。"
+              },
+              "explanation": {
+                "ru": "尝试 — пробовать.",
+                "kk": "尝试 — байқап көру.",
+                "en": "尝试: to try."
+              },
+              "kind": "gap",
+              "accepted": [
+                "尝试",
+                "试试"
+              ]
+            },
+            {
+              "id": "verbs-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пробовать, попытка».",
+                "kk": "Иероглифпен жазыңыз: «байқап көру».",
+                "en": "Write in Chinese characters: “to try, attempt”."
+              },
+              "explanation": {
+                "ru": "尝试 (chángshì) — пробовать, попытка.",
+                "kk": "尝试 (chángshì) — байқап көру.",
+                "en": "尝试 (chángshì) — to try, attempt."
+              },
+              "kind": "input",
+              "accepted": [
+                "尝试"
+              ]
+            },
+            {
+              "id": "verbs-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他晚上还有应酬。 Чем он занят вечером?",
+                "kk": "A: 他晚上还有应酬。 Кешке ол немен айналысады?",
+                "en": "A: 他晚上还有应酬。 What is he doing tonight?"
+              },
+              "explanation": {
+                "ru": "应酬 — деловые встречи.",
+                "kk": "应酬 — іскерлік кездесу.",
+                "en": "应酬: social engagement."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Спит дома",
+                    "kk": "Үйде ұйықтайды",
+                    "en": "Sleeping at home"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Бегает",
+                    "kk": "Жүгіреді",
+                    "en": "Running"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Идёт на деловой ужин",
+                    "kk": "Іскерлік кешкі асқа барады",
+                    "en": "Going to a business dinner"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-rest",
+      "draft": {
+        "title": {
+          "ru": "Подъёмы и преграды",
+          "kk": "Өрлеу мен кедергі",
+          "en": "Peaks and hurdles"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о пиках, моде и трудностях.",
+                "kk": "Мақсат: шарықтау, сән, қиындық туралы айту.",
+                "en": "Goal: talk about peaks, trends and setbacks."
+              },
+              "hanzi": "现在是上班高峰。",
+              "pinyin": "Xiànzài shì shàngbān gāofēng.",
+              "translation": {
+                "ru": "Сейчас час пик.",
+                "kk": "Қазір қарбалас уақыт.",
+                "en": "It’s rush hour now."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "盛产",
+                  "pinyin": "shèngchǎn",
+                  "translation": {
+                    "ru": "изобиловать (продукцией)",
+                    "kk": "мол өндіру",
+                    "en": "to abound in"
+                  }
+                },
+                {
+                  "hanzi": "盛行",
+                  "pinyin": "shèngxíng",
+                  "translation": {
+                    "ru": "быть в моде",
+                    "kk": "кең таралу",
+                    "en": "to be in vogue"
+                  }
+                },
+                {
+                  "hanzi": "盛",
+                  "pinyin": "chéng",
+                  "translation": {
+                    "ru": "накладывать, наливать",
+                    "kk": "құю, салу (тамақ)",
+                    "en": "to ladle, to fill"
+                  }
+                },
+                {
+                  "hanzi": "乘",
+                  "pinyin": "chéng",
+                  "translation": {
+                    "ru": "ехать (на транспорте); умножать",
+                    "kk": "міну (көлікке); көбейту",
+                    "en": "to ride; to multiply"
+                  }
+                },
+                {
+                  "hanzi": "高峰",
+                  "pinyin": "gāofēng",
+                  "translation": {
+                    "ru": "вершина, пик",
+                    "kk": "шың, шарықтау шегі",
+                    "en": "peak"
+                  }
+                },
+                {
+                  "hanzi": "高潮",
+                  "pinyin": "gāocháo",
+                  "translation": {
+                    "ru": "кульминация",
+                    "kk": "шарықтау шегі",
+                    "en": "climax"
+                  }
+                },
+                {
+                  "hanzi": "风气",
+                  "pinyin": "fēngqì",
+                  "translation": {
+                    "ru": "нравы, обычай",
+                    "kk": "қоғамдағы әдет",
+                    "en": "common practice, mood"
+                  }
+                },
+                {
+                  "hanzi": "现成",
+                  "pinyin": "xiànchéng",
+                  "translation": {
+                    "ru": "готовый",
+                    "kk": "дайын",
+                    "en": "ready-made"
+                  }
+                },
+                {
+                  "hanzi": "例外",
+                  "pinyin": "lìwài",
+                  "translation": {
+                    "ru": "исключение",
+                    "kk": "ерекше жағдай",
+                    "en": "exception"
+                  }
+                },
+                {
+                  "hanzi": "破例",
+                  "pinyin": "pòlì",
+                  "translation": {
+                    "ru": "сделать исключение",
+                    "kk": "тәртіптен тыс жасау",
+                    "en": "to make an exception"
+                  }
+                },
+                {
+                  "hanzi": "周折",
+                  "pinyin": "zhōuzhé",
+                  "translation": {
+                    "ru": "хлопоты, перипетии",
+                    "kk": "әуре, қиындық",
+                    "en": "twists and turns, trouble"
+                  }
+                },
+                {
+                  "hanzi": "屏障",
+                  "pinyin": "píngzhàng",
+                  "translation": {
+                    "ru": "преграда, заслон",
+                    "kk": "тосқауыл, қорған",
+                    "en": "protective barrier"
+                  }
+                },
+                {
+                  "hanzi": "运行",
+                  "pinyin": "yùnxíng",
+                  "translation": {
+                    "ru": "работать, двигаться",
+                    "kk": "жұмыс істеу, жүру",
+                    "en": "to run, to operate"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "盛: shèng или chéng",
+                "kk": "盛: shèng не chéng",
+                "en": "盛: shèng or chéng"
+              },
+              "text": {
+                "ru": "盛 chéng — наложить еду: 盛一碗汤; 盛 shèng — «пышный»: 盛产, 盛行. 乘 — 乘飞机 (книжн. «ехать»), 三乘五等于十五 — трижды пять пятнадцать. 高峰 — пик по количеству: 高峰期; 高潮 — кульминация сюжета. 例外 — исключение: 没有例外, 破例 — глагол: 为你破例. 费了很多周折 — стоило больших хлопот. 不良风气 — дурные нравы. 正常运行 — работает нормально.",
+                "kk": "盛 chéng — тамақ салу: 盛一碗汤; 盛 shèng — «мол»: 盛产, 盛行. 乘 — 乘飞机 (кітаби «міну»), 三乘五等于十五 — үш жерде бес он бес. 高峰 — саны бойынша шек: 高峰期; 高潮 — оқиғаның шарықтау шегі. 例外 — ерекше жағдай: 没有例外, 破例 — етістік: 为你破例. 费了很多周折 — көп әуре болды. 不良风气 — жаман әдет. 正常运行 — қалыпты жұмыс істеп тұр.",
+                "en": "盛 chéng is to ladle food: 盛一碗汤; 盛 shèng is “abundant”: 盛产, 盛行. 乘 is 乘飞机 (formal “to take”), 三乘五等于十五 is three times five is fifteen. 高峰 is a peak in number: 高峰期; 高潮 the climax of a story. 例外 is an exception: 没有例外, 破例 the verb: 为你破例. 费了很多周折 is it took a lot of trouble. 不良风气 is a bad social habit. 正常运行 is running normally."
+              },
+              "hanzi": "我给你盛碗汤。",
+              "pinyin": "Wǒ gěi nǐ chéng wǎn tāng.",
+              "translation": {
+                "ru": "Налью тебе супа.",
+                "kk": "Саған көже құйып берейін.",
+                "en": "I’ll ladle you a bowl of soup."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么来得这么晚？\nB：我乘地铁来的，正好是高峰，车还出了故障，费了不少周折。\nA：现在运行正常了吗？\nB：正常了。饭是现成的吗？\nA：是！我给你盛碗汤。这里盛产蔬菜，山是天然的屏障，空气特别好。\nB：你不是从来不喝酒吗？\nA：今天破例，就这一次例外！听说城里现在盛行晚睡？\nB：是啊，这种风气不好。来，看球赛吧！\nA：快看，比赛到高潮了！",
+              "pinyin": "A: Nǐ zěnme lái de zhème wǎn?\nB: Wǒ chéng dìtiě lái de, zhènghǎo shì gāofēng, chē hái chū le gùzhàng, fèi le bù shǎo zhōuzhé.\nA: Xiànzài yùnxíng zhèngcháng le ma?\nB: Zhèngcháng le. Fàn shì xiànchéng de ma?\nA: Shì! Wǒ gěi nǐ chéng wǎn tāng. Zhèli shèngchǎn shūcài, shān shì tiānrán de píngzhàng, kōngqì tèbié hǎo.\nB: Nǐ bú shì cónglái bù hē jiǔ ma?\nA: Jīntiān pòlì, jiù zhè yí cì lìwài! Tīngshuō chéng li xiànzài shèngxíng wǎn shuì?\nB: Shì a, zhè zhǒng fēngqì bù hǎo. Lái, kàn qiúsài ba!\nA: Kuài kàn, bǐsài dào gāocháo le!",
+              "translation": {
+                "ru": "A: Почему ты так поздно?\nB: Ехал на метро в самый час пик, да ещё поезд сломался, столько хлопот.\nA: Теперь всё работает?\nB: Да. Еда уже готова?\nA: Готова! Налью тебе супа. Здесь много овощей, а горы служат естественной преградой, воздух отличный.\nB: Ты же никогда не пьёшь?\nA: Сегодня сделаю исключение, один раз! Говорят, в городе модно поздно ложиться?\nB: Да, нехороший обычай. Давай смотреть матч!\nA: Смотри, самый кульминационный момент!",
+                "kk": "A: Неге сонша кеш келдің?\nB: Метромен келдім, дәл қарбалас уақыт, оған пойыз бұзылып, көп әуре болдым.\nA: Қазір қалыпты жүріп тұр ма?\nB: Иә. Тамақ дайын ба?\nA: Дайын! Көже құйып берейін. Мұнда көкөніс мол, тау табиғи қорған, ауасы тамаша.\nB: Сен ешқашан ішпейтін едің ғой?\nA: Бүгін бір жолға ғана ерекше жағдай! Қалада кеш ұйықтау кең таралған дейді?\nB: Иә, бұл жақсы әдет емес. Кел, матч көрейік!\nA: Қара, ойын шарықтау шегіне жетті!",
+                "en": "A: Why are you so late?\nB: I took the metro right at rush hour, and the train broke down too. What a hassle.\nA: Is it running normally now?\nB: Yes. Is dinner ready?\nA: It is! I’ll ladle you some soup. Vegetables are plentiful here, and the mountains are a natural barrier, so the air is wonderful.\nB: Don’t you never drink?\nA: I’ll make an exception today, just this once! I hear staying up late is in vogue in the city?\nB: Yes, it’s not a good habit. Come, let’s watch the match!\nA: Look, it’s reached its climax!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "rest-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "高峰 — вершина, пик; 例外 — исключение; 现成 — готовый; 屏障 — преграда, заслон.",
+                "kk": "高峰 — шың, шарықтау шегі; 例外 — ерекше жағдай; 现成 — дайын; 屏障 — тосқауыл, қорған.",
+                "en": "高峰 — peak; 例外 — exception; 现成 — ready-made; 屏障 — protective barrier."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "高峰",
+                    "kk": "高峰",
+                    "en": "高峰"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "例外",
+                    "kk": "例外",
+                    "en": "例外"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "现成",
+                    "kk": "现成",
+                    "en": "现成"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "屏障",
+                    "kk": "屏障",
+                    "en": "屏障"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "исключение",
+                    "kk": "ерекше жағдай",
+                    "en": "exception"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "готовый",
+                    "kk": "дайын",
+                    "en": "ready-made"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "преграда, заслон",
+                    "kk": "тосқауыл, қорған",
+                    "en": "protective barrier"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вершина, пик",
+                    "kk": "шың, шарықтау шегі",
+                    "en": "peak"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "rest-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как читается 盛 в 盛一碗饭?",
+                "kk": "盛一碗饭 ішіндегі 盛 қалай оқылады?",
+                "en": "How is 盛 read in 盛一碗饭?"
+              },
+              "explanation": {
+                "ru": "Накладывать — chéng.",
+                "kk": "Тамақ салу — chéng.",
+                "en": "To ladle is chéng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "chéng",
+                    "kk": "chéng",
+                    "en": "chéng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "shèng",
+                    "kk": "shèng",
+                    "en": "shèng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "chèng",
+                    "kk": "chèng",
+                    "en": "chèng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "rest-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эта местность богата фруктами».",
+                "kk": "«Бұл өңірде жеміс мол» сөйлемін құрастырыңыз.",
+                "en": "Build “This region abounds in various fruits”."
+              },
+              "explanation": {
+                "ru": "盛产 + продукт.",
+                "kk": "盛产 + өнім.",
+                "en": "盛产 + product."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "水果",
+                    "kk": "水果",
+                    "en": "水果"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "各种",
+                    "kk": "各种",
+                    "en": "各种"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "盛产",
+                    "kk": "盛产",
+                    "en": "盛产"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这个地区",
+                    "kk": "这个地区",
+                    "en": "这个地区"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "rest-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Поезд работает нормально»: 地铁___正常。",
+                "kk": "«Метро қалыпты жүріп тұр»: 地铁___正常。",
+                "en": "“The metro is running normally”: 地铁___正常。"
+              },
+              "explanation": {
+                "ru": "运行正常 — работает нормально.",
+                "kk": "运行正常 — қалыпты жұмыс істейді.",
+                "en": "运行正常: running normally."
+              },
+              "kind": "gap",
+              "accepted": [
+                "运行"
+              ]
+            },
+            {
+              "id": "rest-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «работать, двигаться».",
+                "kk": "Иероглифпен жазыңыз: «жұмыс істеу, жүру».",
+                "en": "Write in Chinese characters: “to run, to operate”."
+              },
+              "explanation": {
+                "ru": "运行 (yùnxíng) — работать, двигаться.",
+                "kk": "运行 (yùnxíng) — жұмыс істеу, жүру.",
+                "en": "运行 (yùnxíng) — to run, to operate."
+              },
+              "kind": "input",
+              "accepted": [
+                "运行"
+              ]
+            },
+            {
+              "id": "rest-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 每个人都要参加，没有例外。 Кто может не прийти?",
+                "kk": "A: 每个人都要参加，没有例外。 Кім келмеуі мүмкін?",
+                "en": "A: 每个人都要参加，没有例外。 Who may stay away?"
+              },
+              "explanation": {
+                "ru": "例外 — исключение.",
+                "kk": "例外 — ерекше жағдай.",
+                "en": "例外: exception."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дети",
+                    "kk": "Балалар",
+                    "en": "Children"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Никто",
+                    "kk": "Ешкім",
+                    "en": "No one"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Начальник",
+                    "kk": "Бастық",
+                    "en": "The boss"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module40-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 40",
+          "kk": "Қорытынды тест: HSK 6, 40-модуль",
+          "en": "Final quiz: HSK 6, module 40"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 196–200 раздела HSK 6: связи, оценки, идиомы, действия и преграды. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 196–200 сабақтары бойынша 10 тапсырма бар: байланыс, баға, идиома, әрекет және кедергі. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 196–200 of the HSK 6 section: connections, qualities, idioms, actions and hurdles. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "compare2-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как читается 重 в 重叠?",
+                "kk": "重叠 ішіндегі 重 қалай оқылады?",
+                "en": "How is 重 read in 重叠?"
+              },
+              "explanation": {
+                "ru": "重 = «снова» — chóng.",
+                "kk": "重 = «қайта» — chóng.",
+                "en": "重 = “again” is chóng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "zhòng",
+                    "kk": "zhòng",
+                    "en": "zhòng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "chóng",
+                    "kk": "chóng",
+                    "en": "chóng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "cóng",
+                    "kk": "cóng",
+                    "en": "cóng"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "compare2-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Их уровень примерно одинаков».",
+                "kk": "«Олардың деңгейі шамалас» сөйлемін құрастырыңыз.",
+                "en": "Build “Their levels are about equal”."
+              },
+              "explanation": {
+                "ru": "不相上下 — сказуемое.",
+                "kk": "不相上下 — баяндауыш.",
+                "en": "不相上下 is the predicate."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "不相上下",
+                    "kk": "不相上下",
+                    "en": "不相上下"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "水平",
+                    "kk": "水平",
+                    "en": "水平"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "的",
+                    "kk": "的",
+                    "en": "的"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们俩",
+                    "kk": "他们俩",
+                    "en": "他们俩"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "degree2-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Это редкая возможность»: 这是一次___的机会。",
+                "kk": "«Бұл — сирек мүмкіндік»: 这是一次___的机会。",
+                "en": "“This is a rare chance”: 这是一次___的机会。"
+              },
+              "explanation": {
+                "ru": "难得 — редкий.",
+                "kk": "难得 — сирек.",
+                "en": "难得: rare."
+              },
+              "kind": "gap",
+              "accepted": [
+                "难得"
+              ]
+            },
+            {
+              "id": "degree2-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他的演讲通俗易懂。 Какая это речь?",
+                "kk": "A: 他的演讲通俗易懂。 Бұл қандай сөз?",
+                "en": "A: 他的演讲通俗易懂。 What’s his speech like?"
+              },
+              "explanation": {
+                "ru": "通俗易懂 — просто и понятно.",
+                "kk": "通俗易懂 — түсінікті.",
+                "en": "通俗易懂: easy to understand."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Скучная",
+                    "kk": "Іш пыстырарлық",
+                    "en": "Dull"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Понятная всем",
+                    "kk": "Бәріне түсінікті",
+                    "en": "Clear to everyone"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Очень длинная",
+                    "kk": "Өте ұзын",
+                    "en": "Very long"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "idioms-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "一举两得 — убить двух зайцев; 雪上加霜 — одна беда за другой; 理所当然 — само собой разумеется; 一帆风顺 — всё идёт гладко.",
+                "kk": "一举两得 — бір оқпен екі қоян ату; 雪上加霜 — жығылғанға жұдырық; 理所当然 — өз-өзінен түсінікті; 一帆风顺 — ісі оңға басу.",
+                "en": "一举两得 — to kill two birds with one stone; 雪上加霜 — to make matters worse; 理所当然 — as a matter of course; 一帆风顺 — plain sailing."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "一举两得",
+                    "kk": "一举两得",
+                    "en": "一举两得"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "雪上加霜",
+                    "kk": "雪上加霜",
+                    "en": "雪上加霜"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "理所当然",
+                    "kk": "理所当然",
+                    "en": "理所当然"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "一帆风顺",
+                    "kk": "一帆风顺",
+                    "en": "一帆风顺"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "одна беда за другой",
+                    "kk": "жығылғанға жұдырық",
+                    "en": "to make matters worse"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "само собой разумеется",
+                    "kk": "өз-өзінен түсінікті",
+                    "en": "as a matter of course"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "всё идёт гладко",
+                    "kk": "ісі оңға басу",
+                    "en": "plain sailing"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "убить двух зайцев",
+                    "kk": "бір оқпен екі қоян ату",
+                    "en": "to kill two birds with one stone"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "idioms-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Потерял работу, а потом заболел:",
+                "kk": "Жұмысынан айырылып, сосын ауырып қалды:",
+                "en": "He lost his job, then fell ill:"
+              },
+              "explanation": {
+                "ru": "Беда на беду — 雪上加霜.",
+                "kk": "Жаманға жаман — 雪上加霜.",
+                "en": "Bad on bad: 雪上加霜."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "锦上添花",
+                    "kk": "锦上添花",
+                    "en": "锦上添花"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "得天独厚",
+                    "kk": "得天独厚",
+                    "en": "得天独厚"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "雪上加霜",
+                    "kk": "雪上加霜",
+                    "en": "雪上加霜"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "verbs-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он внимательно слушает мнение каждого».",
+                "kk": "«Ол әркімнің пікірін ден қойып тыңдайды» сөйлемін құрастырыңыз.",
+                "en": "Build “He listens carefully to everyone’s opinion”."
+              },
+              "explanation": {
+                "ru": "倾听 + 意见.",
+                "kk": "倾听 + 意见.",
+                "en": "倾听 + 意见."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "意见",
+                    "kk": "意见",
+                    "en": "意见"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "每个人的",
+                    "kk": "每个人的",
+                    "en": "每个人的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "认真倾听",
+                    "kk": "认真倾听",
+                    "en": "认真倾听"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "verbs-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Хочу попробовать новый способ»: 我想___新的方法。",
+                "kk": "«Жаңа тәсілді байқап көргім келеді»: 我想___新的方法。",
+                "en": "“I want to try a new method”: 我想___新的方法。"
+              },
+              "explanation": {
+                "ru": "尝试 — пробовать.",
+                "kk": "尝试 — байқап көру.",
+                "en": "尝试: to try."
+              },
+              "kind": "gap",
+              "accepted": [
+                "尝试",
+                "试试"
+              ]
+            },
+            {
+              "id": "rest-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 每个人都要参加，没有例外。 Кто может не прийти?",
+                "kk": "A: 每个人都要参加，没有例外。 Кім келмеуі мүмкін?",
+                "en": "A: 每个人都要参加，没有例外。 Who may stay away?"
+              },
+              "explanation": {
+                "ru": "例外 — исключение.",
+                "kk": "例外 — ерекше жағдай.",
+                "en": "例外: exception."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дети",
+                    "kk": "Балалар",
+                    "en": "Children"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Никто",
+                    "kk": "Ешкім",
+                    "en": "No one"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Начальник",
+                    "kk": "Бастық",
+                    "en": "The boss"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "rest-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «работать, двигаться».",
+                "kk": "Иероглифпен жазыңыз: «жұмыс істеу, жүру».",
+                "en": "Write in Chinese characters: “to run, to operate”."
+              },
+              "explanation": {
+                "ru": "运行 (yùnxíng) — работать, двигаться.",
+                "kk": "运行 (yùnxíng) — жұмыс істеу, жүру.",
+                "en": "运行 (yùnxíng) — to run, to operate."
+              },
+              "kind": "input",
+              "accepted": [
+                "运行"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

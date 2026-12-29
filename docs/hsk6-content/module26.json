@@ -1,0 +1,2859 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-contest",
+      "draft": {
+        "title": {
+          "ru": "Состязание",
+          "kk": "Жарыс",
+          "en": "Competition"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о соревновании и соперниках.",
+                "kk": "Мақсат: жарыс пен қарсыластар туралы айту.",
+                "en": "Goal: talk about a contest and rivals."
+              },
+              "hanzi": "红队暂时领先。",
+              "pinyin": "Hóng duì zànshí lǐngxiān.",
+              "translation": {
+                "ru": "Красная команда пока впереди.",
+                "kk": "Қызыл команда әзірге алда.",
+                "en": "The red team is in the lead for now."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "竞赛",
+                  "pinyin": "jìngsài",
+                  "translation": {
+                    "ru": "состязание, конкурс",
+                    "kk": "сайыс, жарыс",
+                    "en": "competition"
+                  }
+                },
+                {
+                  "hanzi": "选手",
+                  "pinyin": "xuǎnshǒu",
+                  "translation": {
+                    "ru": "участник (соревнований)",
+                    "kk": "қатысушы (жарысқа)",
+                    "en": "contestant"
+                  }
+                },
+                {
+                  "hanzi": "选拔",
+                  "pinyin": "xuǎnbá",
+                  "translation": {
+                    "ru": "отбирать (лучших)",
+                    "kk": "іріктеу",
+                    "en": "to select"
+                  }
+                },
+                {
+                  "hanzi": "较量",
+                  "pinyin": "jiàoliàng",
+                  "translation": {
+                    "ru": "мериться силами",
+                    "kk": "күш сынасу",
+                    "en": "to measure one’s strength"
+                  }
+                },
+                {
+                  "hanzi": "拼搏",
+                  "pinyin": "pīnbó",
+                  "translation": {
+                    "ru": "бороться изо всех сил",
+                    "kk": "бар күшпен күресу",
+                    "en": "to fight hard"
+                  }
+                },
+                {
+                  "hanzi": "裁判",
+                  "pinyin": "cáipàn",
+                  "translation": {
+                    "ru": "судья (спорт)",
+                    "kk": "төреші",
+                    "en": "referee"
+                  }
+                },
+                {
+                  "hanzi": "胜负",
+                  "pinyin": "shèngfù",
+                  "translation": {
+                    "ru": "победа или поражение",
+                    "kk": "жеңіс пен жеңіліс",
+                    "en": "victory or defeat"
+                  }
+                },
+                {
+                  "hanzi": "领先",
+                  "pinyin": "lǐngxiān",
+                  "translation": {
+                    "ru": "лидировать",
+                    "kk": "алда болу",
+                    "en": "to lead"
+                  }
+                },
+                {
+                  "hanzi": "优胜劣汰",
+                  "pinyin": "yōu shèng liè tài",
+                  "translation": {
+                    "ru": "сильный побеждает, слабый выбывает",
+                    "kk": "күшті жеңіп, әлсіз шығады",
+                    "en": "survival of the fittest"
+                  }
+                },
+                {
+                  "hanzi": "田径",
+                  "pinyin": "tiánjìng",
+                  "translation": {
+                    "ru": "лёгкая атлетика",
+                    "kk": "жеңіл атлетика",
+                    "en": "track and field"
+                  }
+                },
+                {
+                  "hanzi": "对付",
+                  "pinyin": "duìfu",
+                  "translation": {
+                    "ru": "справиться, сладить",
+                    "kk": "есебін табу, жеңу",
+                    "en": "to deal with"
+                  }
+                },
+                {
+                  "hanzi": "搏斗",
+                  "pinyin": "bódòu",
+                  "translation": {
+                    "ru": "схватиться, бороться",
+                    "kk": "алысу, айқасу",
+                    "en": "to wrestle, to fight"
+                  }
+                },
+                {
+                  "hanzi": "搭档",
+                  "pinyin": "dādàng",
+                  "translation": {
+                    "ru": "напарник",
+                    "kk": "серіктес",
+                    "en": "partner"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "以…领先; 分胜负",
+                "kk": "以…领先; 分胜负",
+                "en": "以…领先; 分胜负"
+              },
+              "text": {
+                "ru": "以 3 比 1 领先 — вести со счётом 3:1. 分出胜负 — выявить победителя, 不分胜负 — ничья. 跟他较量一下 — померяться с ним силами. 对付困难 — справиться с трудностью; 不好对付 — непростой соперник. 跟大火搏斗 — сражаться с огнём. 选手 — участник, 选拔选手 — отбирать участников. 优胜劣汰 — закон природы и рынка. 我们俩是老搭档 — мы давние напарники.",
+                "kk": "以 3 比 1 领先 — 3:1 есебімен алда. 分出胜负 — жеңімпазды анықтау, 不分胜负 — тең. 跟他较量一下 — онымен күш сынасу. 对付困难 — қиындықты еңсеру; 不好对付 — оңай қарсылас емес. 跟大火搏斗 — өртпен алысу. 选拔选手 — қатысушы іріктеу. 优胜劣汰 — табиғат пен нарық заңы. 我们俩是老搭档 — ескі серікпіз.",
+                "en": "以 3 比 1 领先 is to lead 3:1. 分出胜负 is to decide the winner, 不分胜负 a draw. 跟他较量一下 is to take him on. 对付困难 is to cope with difficulty; 不好对付 hard to beat. 跟大火搏斗 is to battle a blaze. 选拔选手 is to select contestants. 优胜劣汰 is a law of nature and the market. 我们俩是老搭档 is we’re old partners."
+              },
+              "hanzi": "两队打了两个小时，不分胜负。",
+              "pinyin": "Liǎng duì dǎ le liǎng ge xiǎoshí, bù fēn shèngfù.",
+              "translation": {
+                "ru": "Команды играли два часа и закончили вничью.",
+                "kk": "Екі команда екі сағат ойнап, тең түсті.",
+                "en": "The two teams played for two hours and drew."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：田径竞赛开始了！你支持哪位选手？\nB：三号！他是从两千人里选拔出来的。\nA：他现在领先，不过五号也不好对付。\nB：对，他们较量过很多次，每次都难分胜负。\nA：裁判举旗了！三号赢了！\nB：太精彩了！真是优胜劣汰。看他拼搏的样子，像在跟狮子搏斗！\nA：下一场是双打，我和你做搭档，去报名吧？\nB：好啊！",
+              "pinyin": "A: Tiánjìng jìngsài kāishǐ le! Nǐ zhīchí nǎ wèi xuǎnshǒu?\nB: Sān hào! Tā shì cóng liǎngqiān rén li xuǎnbá chūlai de.\nA: Tā xiànzài lǐngxiān, búguò wǔ hào yě bù hǎo duìfu.\nB: Duì, tāmen jiàoliàng guo hěn duō cì, měi cì dōu nán fēn shèngfù.\nA: Cáipàn jǔ qí le! Sān hào yíng le!\nB: Tài jīngcǎi le! Zhēn shì yōu shèng liè tài. Kàn tā pīnbó de yàngzi, xiàng zài gēn shīzi bódòu!\nA: Xià yì chǎng shì shuāngdǎ, wǒ hé nǐ zuò dādàng, qù bàomíng ba?\nB: Hǎo a!",
+              "translation": {
+                "ru": "A: Соревнования по лёгкой атлетике начались! За кого болеешь?\nB: За третий номер! Его отобрали из двух тысяч.\nA: Он сейчас впереди, но и пятый не прост.\nB: Да, они мерились силами много раз, и всегда почти вровень.\nA: Судья поднял флаг! Третий победил!\nB: Блестяще! Побеждает сильнейший. Он боролся так, будто со львом схватился!\nA: Дальше парные игры. Будем напарниками, запишемся?\nB: Давай!",
+                "kk": "A: Жеңіл атлетика жарысы басталды! Қай спортшыға жанкүйерсің?\nB: Үшінші нөмірге! Екі мың адамнан іріктелген.\nA: Қазір ол алда, бірақ бесінші де оңай емес.\nB: Иә, олар талай күш сынасты, үнемі шамалас.\nA: Төреші жалау көтерді! Үшінші жеңді!\nB: Тамаша! Күшті жеңеді. Арыстанмен алысқандай күресті!\nA: Келесі — жұптық ойын, серіктес болып тіркелейік пе?\nB: Жарайды!",
+                "en": "A: The track and field competition has begun! Which contestant do you support?\nB: Number three! He was selected from two thousand people.\nA: He’s leading now, but number five is hard to beat.\nB: Yes, they’ve faced each other many times and it’s always close.\nA: The referee raised the flag! Number three won!\nB: Superb! The best man wins. He fought as if wrestling a lion!\nA: Next is doubles. Shall we be partners and sign up?\nB: Sure!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "contest-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "选手 — участник (соревнований); 裁判 — судья (спорт); 领先 — лидировать; 搭档 — напарник.",
+                "kk": "选手 — қатысушы (жарысқа); 裁判 — төреші; 领先 — алда болу; 搭档 — серіктес.",
+                "en": "选手 — contestant; 裁判 — referee; 领先 — to lead; 搭档 — partner."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "选手",
+                    "kk": "选手",
+                    "en": "选手"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "裁判",
+                    "kk": "裁判",
+                    "en": "裁判"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "领先",
+                    "kk": "领先",
+                    "en": "领先"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "搭档",
+                    "kk": "搭档",
+                    "en": "搭档"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "судья (спорт)",
+                    "kk": "төреші",
+                    "en": "referee"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лидировать",
+                    "kk": "алда болу",
+                    "en": "to lead"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "напарник",
+                    "kk": "серіктес",
+                    "en": "partner"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "участник (соревнований)",
+                    "kk": "қатысушы (жарысқа)",
+                    "en": "contestant"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "contest-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Матч закончился вничью:",
+                "kk": "Ойын тең аяқталды:",
+                "en": "The match was a draw:"
+              },
+              "explanation": {
+                "ru": "不分胜负 — ничья.",
+                "kk": "不分胜负 — тең.",
+                "en": "不分胜负: a draw."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "优胜劣汰",
+                    "kk": "优胜劣汰",
+                    "en": "优胜劣汰"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "不分胜负",
+                    "kk": "不分胜负",
+                    "en": "不分胜负"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "不好对付",
+                    "kk": "不好对付",
+                    "en": "不好对付"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "contest-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы ведём со счётом два ноль».",
+                "kk": "«Біз екі-нөл есебімен алдамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We are leading two to zero”."
+              },
+              "explanation": {
+                "ru": "以 + счёт + 领先.",
+                "kk": "以 + есеп + 领先.",
+                "en": "以 + score + 领先."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "领先",
+                    "kk": "领先",
+                    "en": "领先"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "二比零",
+                    "kk": "二比零",
+                    "en": "二比零"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "以",
+                    "kk": "以",
+                    "en": "以"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "contest-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Судья сказал, что мяч вне игры»: ___说这个球不算。",
+                "kk": "«Төреші бұл доп саналмайды деді»: ___说这个球不算。",
+                "en": "“The referee says the goal doesn’t count”: ___说这个球不算。"
+              },
+              "explanation": {
+                "ru": "裁判 — судья.",
+                "kk": "裁判 — төреші.",
+                "en": "裁判: referee."
+              },
+              "kind": "gap",
+              "accepted": [
+                "裁判"
+              ]
+            },
+            {
+              "id": "contest-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «состязание, конкурс».",
+                "kk": "Иероглифпен жазыңыз: «сайыс, жарыс».",
+                "en": "Write in Chinese characters: “competition”."
+              },
+              "explanation": {
+                "ru": "竞赛 (jìngsài) — состязание, конкурс.",
+                "kk": "竞赛 (jìngsài) — сайыс, жарыс.",
+                "en": "竞赛 (jìngsài) — competition."
+              },
+              "kind": "input",
+              "accepted": [
+                "竞赛"
+              ]
+            },
+            {
+              "id": "contest-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这个对手不好对付。 Какой соперник?",
+                "kk": "A: 这个对手不好对付。 Қарсылас қандай?",
+                "en": "A: 这个对手不好对付。 What is the opponent like?"
+              },
+              "explanation": {
+                "ru": "不好对付 — трудно справиться.",
+                "kk": "不好对付 — жеңу қиын.",
+                "en": "不好对付: hard to handle."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Слабый",
+                    "kk": "Әлсіз",
+                    "en": "Weak"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вежливый",
+                    "kk": "Сыпайы",
+                    "en": "Polite"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Сильный",
+                    "kk": "Күшті",
+                    "en": "Tough"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-hardship",
+      "draft": {
+        "title": {
+          "ru": "Испытания",
+          "kk": "Сынақтар",
+          "en": "Hardship"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать о трудном пути.",
+                "kk": "Мақсат: қиын жол туралы айту.",
+                "en": "Goal: tell of a hard road."
+              },
+              "hanzi": "挫折是对我们的考验。",
+              "pinyin": "Cuòzhé shì duì wǒmen de kǎoyàn.",
+              "translation": {
+                "ru": "Неудачи испытывают нас.",
+                "kk": "Сәтсіздік — бізге сынақ.",
+                "en": "Setbacks are a test for us."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "艰难",
+                  "pinyin": "jiānnán",
+                  "translation": {
+                    "ru": "тяжёлый, трудный",
+                    "kk": "қиын, ауыр",
+                    "en": "arduous"
+                  }
+                },
+                {
+                  "hanzi": "贫困",
+                  "pinyin": "pínkùn",
+                  "translation": {
+                    "ru": "бедный, нужда",
+                    "kk": "кедей, жоқшылық",
+                    "en": "poor, poverty"
+                  }
+                },
+                {
+                  "hanzi": "贫乏",
+                  "pinyin": "pínfá",
+                  "translation": {
+                    "ru": "скудный",
+                    "kk": "жұтаң",
+                    "en": "meagre, lacking"
+                  }
+                },
+                {
+                  "hanzi": "饥饿",
+                  "pinyin": "jī’è",
+                  "translation": {
+                    "ru": "голод",
+                    "kk": "аштық",
+                    "en": "hunger"
+                  }
+                },
+                {
+                  "hanzi": "挫折",
+                  "pinyin": "cuòzhé",
+                  "translation": {
+                    "ru": "неудача",
+                    "kk": "сәтсіздік",
+                    "en": "setback"
+                  }
+                },
+                {
+                  "hanzi": "折腾",
+                  "pinyin": "zhēteng",
+                  "translation": {
+                    "ru": "мучить(ся), возиться",
+                    "kk": "әуреге салу, азаптану",
+                    "en": "to put through trouble, to fuss about"
+                  }
+                },
+                {
+                  "hanzi": "逆行",
+                  "pinyin": "nìxíng",
+                  "translation": {
+                    "ru": "двигаться против движения",
+                    "kk": "қарсы бағытта жүру",
+                    "en": "to go against the traffic"
+                  }
+                },
+                {
+                  "hanzi": "饱经沧桑",
+                  "pinyin": "bǎo jīng cāngsāng",
+                  "translation": {
+                    "ru": "многое пережить",
+                    "kk": "көпті бастан кешу",
+                    "en": "to have seen life’s changes"
+                  }
+                },
+                {
+                  "hanzi": "吃力",
+                  "pinyin": "chīlì",
+                  "translation": {
+                    "ru": "с трудом, утомительно",
+                    "kk": "қиналып, күш түсіп",
+                    "en": "strenuous"
+                  }
+                },
+                {
+                  "hanzi": "挣扎",
+                  "pinyin": "zhēngzhá",
+                  "translation": {
+                    "ru": "барахтаться, бороться",
+                    "kk": "жанталасу",
+                    "en": "to struggle"
+                  }
+                },
+                {
+                  "hanzi": "考验",
+                  "pinyin": "kǎoyàn",
+                  "translation": {
+                    "ru": "испытание",
+                    "kk": "сынақ",
+                    "en": "test, trial"
+                  }
+                },
+                {
+                  "hanzi": "处境",
+                  "pinyin": "chǔjìng",
+                  "translation": {
+                    "ru": "положение (обычно трудное)",
+                    "kk": "жағдай (көбіне қиын)",
+                    "en": "plight, situation"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "经受考验; 贫困 и 贫乏",
+                "kk": "经受考验; 贫困 және 贫乏",
+                "en": "经受考验; 贫困 and 贫乏"
+              },
+              "text": {
+                "ru": "经受考验 — выдержать испытание. 贫困 — о деньгах: 贫困地区, 贫乏 — о знаниях и содержании: 知识贫乏. 遇到挫折 — столкнуться с неудачей. 处境艰难 — положение тяжёлое. 折腾 (zhēteng, лёгкий тон) — разговорное: 折腾了一夜 — промучиться всю ночь. 饱经沧桑的老人 — старик, повидавший жизнь. 学得很吃力 — учиться с трудом. 在水里挣扎 — барахтаться в воде.",
+                "kk": "经受考验 — сынаққа төтеп беру. 贫困 — ақша туралы: 贫困地区, 贫乏 — білім мен мазмұн туралы: 知识贫乏. 遇到挫折 — сәтсіздікке ұшырау. 处境艰难 — жағдайы ауыр. 折腾 (zhēteng) — ауызекі: 折腾了一夜 — түні бойы әуре болу. 饱经沧桑的老人 — көпті көрген қарт. 学得很吃力 — қиналып оқу. 在水里挣扎 — суда жанталасу.",
+                "en": "经受考验 is to stand the test. 贫困 is about money: 贫困地区, 贫乏 about knowledge or content: 知识贫乏. 遇到挫折 is to meet setbacks. 处境艰难 is to be in a hard position. 折腾 (zhēteng) is colloquial: 折腾了一夜, a troubled night. 饱经沧桑的老人 is an old man who has seen it all. 学得很吃力 is to study with difficulty. 在水里挣扎 is to struggle in the water."
+              },
+              "hanzi": "他小时候家里很贫困。",
+              "pinyin": "Tā xiǎoshíhou jiā li hěn pínkùn.",
+              "translation": {
+                "ru": "В детстве его семья жила в бедности.",
+                "kk": "Бала кезінде үйі кедей болды.",
+                "en": "His family was poor when he was small."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这位饱经沧桑的老人是谁？\nB：是我爷爷。他小时候生活贫困，经历过饥饿。\nA：那时的处境一定很艰难。\nB：对。他白天干活儿，晚上看书，学得很吃力，因为学校的书很贫乏。\nA：遇到挫折怎么办？\nB：他说，每次挣扎都是一次考验。\nA：真了不起！我昨晚修电脑，折腾了两个小时就想放弃了。\nB：哈哈！对了，他还常说：骑车千万别逆行！",
+              "pinyin": "A: Zhè wèi bǎo jīng cāngsāng de lǎorén shì shéi?\nB: Shì wǒ yéye. Tā xiǎoshíhou shēnghuó pínkùn, jīnglì guo jī’è.\nA: Nà shí de chǔjìng yídìng hěn jiānnán.\nB: Duì. Tā báitiān gànhuór, wǎnshang kànshū, xué de hěn chīlì, yīnwèi xuéxiào de shū hěn pínfá.\nA: Yùdào cuòzhé zěnme bàn?\nB: Tā shuō, měi cì zhēngzhá dōu shì yí cì kǎoyàn.\nA: Zhēn liǎobuqǐ! Wǒ zuówǎn xiū diànnǎo, zhēteng le liǎng ge xiǎoshí jiù xiǎng fàngqì le.\nB: Hāhā! Duì le, tā hái cháng shuō: qí chē qiānwàn bié nìxíng!",
+              "translation": {
+                "ru": "A: Кто этот старик, повидавший жизнь?\nB: Мой дедушка. В детстве он жил в бедности и знал голод.\nA: Наверное, было очень тяжело.\nB: Да. Днём работал, вечером читал, учёба давалась с трудом: книг в школе почти не было.\nA: А что делал при неудачах?\nB: Говорит, что каждая борьба есть испытание.\nA: Удивительный человек! А я вчера два часа провозился с компьютером и хотел бросить.\nB: Ха-ха! А ещё он повторяет: на велосипеде никогда не езди против движения!",
+                "kk": "A: Мына көпті көрген қария кім?\nB: Атам. Бала кезінде кедей тұрып, аштық көрген.\nA: Ол кезде жағдай ауыр болған шығар.\nB: Иә. Күндіз жұмыс істеп, кешке оқыған, мектепте кітап аз болып, қиналып үйренген.\nA: Сәтсіздікте не істеген?\nB: Әр күрес — сынақ дейді.\nA: Керемет! Мен кеше компьютермен екі сағат әуре болып, тастағым келді.\nB: Хаха! Ол тағы: велосипедпен қарсы бағытта жүрме дейді!",
+                "en": "A: Who is this old man who has seen so much of life?\nB: My grandfather. As a child he lived in poverty and knew hunger.\nA: His situation must have been hard.\nB: Yes. He worked by day and read at night. Studying was a strain, as the school had so few books.\nA: What did he do about setbacks?\nB: He says every struggle is a test.\nA: Amazing! Last night I fussed over a computer for two hours and wanted to give up.\nB: Haha! He also often says: never cycle against the traffic!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hardship-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "挫折 — неудача; 考验 — испытание; 饥饿 — голод; 贫困 — бедный, нужда.",
+                "kk": "挫折 — сәтсіздік; 考验 — сынақ; 饥饿 — аштық; 贫困 — кедей, жоқшылық.",
+                "en": "挫折 — setback; 考验 — test, trial; 饥饿 — hunger; 贫困 — poor, poverty."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "挫折",
+                    "kk": "挫折",
+                    "en": "挫折"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "考验",
+                    "kk": "考验",
+                    "en": "考验"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "饥饿",
+                    "kk": "饥饿",
+                    "en": "饥饿"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "贫困",
+                    "kk": "贫困",
+                    "en": "贫困"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "испытание",
+                    "kk": "сынақ",
+                    "en": "test, trial"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "голод",
+                    "kk": "аштық",
+                    "en": "hunger"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "бедный, нужда",
+                    "kk": "кедей, жоқшылық",
+                    "en": "poor, poverty"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "неудача",
+                    "kk": "сәтсіздік",
+                    "en": "setback"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hardship-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Человек много пережил:",
+                "kk": "Адам көпті бастан кешкен:",
+                "en": "Someone who has been through a lot:"
+              },
+              "explanation": {
+                "ru": "饱经沧桑 — повидать жизнь.",
+                "kk": "饱经沧桑 — көпті көру.",
+                "en": "饱经沧桑: seasoned by life."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "饱经沧桑",
+                    "kk": "饱经沧桑",
+                    "en": "饱经沧桑"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "折腾一夜",
+                    "kk": "折腾一夜",
+                    "en": "折腾一夜"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "知识贫乏",
+                    "kk": "知识贫乏",
+                    "en": "知识贫乏"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hardship-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он с трудом поднялся на гору».",
+                "kk": "«Ол тауға қиналып шықты» сөйлемін құрастырыңыз.",
+                "en": "Build “He climbed the mountain with great effort”."
+              },
+              "explanation": {
+                "ru": "爬得很吃力 — с трудом.",
+                "kk": "爬得很吃力 — қиналып.",
+                "en": "爬得很吃力: with effort."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "很吃力",
+                    "kk": "很吃力",
+                    "en": "很吃力"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "爬得",
+                    "kk": "爬得",
+                    "en": "爬得"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "爬山",
+                    "kk": "爬山",
+                    "en": "爬山"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hardship-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не бойся неудач»: 不要怕___。",
+                "kk": "«Сәтсіздіктен қорықпа»: 不要怕___。",
+                "en": "“Don’t fear setbacks”: 不要怕___。"
+              },
+              "explanation": {
+                "ru": "挫折 — неудача.",
+                "kk": "挫折 — сәтсіздік.",
+                "en": "挫折: setback."
+              },
+              "kind": "gap",
+              "accepted": [
+                "挫折",
+                "失败",
+                "困难"
+              ]
+            },
+            {
+              "id": "hardship-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «тяжёлый, трудный».",
+                "kk": "Иероглифпен жазыңыз: «қиын, ауыр».",
+                "en": "Write in Chinese characters: “arduous”."
+              },
+              "explanation": {
+                "ru": "艰难 (jiānnán) — тяжёлый, трудный.",
+                "kk": "艰难 (jiānnán) — қиын, ауыр.",
+                "en": "艰难 (jiānnán) — arduous."
+              },
+              "kind": "input",
+              "accepted": [
+                "艰难"
+              ]
+            },
+            {
+              "id": "hardship-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 昨晚孩子发烧，我们折腾了一夜。 Как прошла ночь?",
+                "kk": "A: 昨晚孩子发烧，我们折腾了一夜。 Түн қалай өтті?",
+                "en": "A: 昨晚孩子发烧，我们折腾了一夜。 How was the night?"
+              },
+              "explanation": {
+                "ru": "折腾 — мучиться.",
+                "kk": "折腾 — әуре болу.",
+                "en": "折腾: a rough time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Спокойно",
+                    "kk": "Тыныш",
+                    "en": "Peaceful"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Без сна и в хлопотах",
+                    "kk": "Ұйқысыз, әуремен",
+                    "en": "Sleepless and busy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Весело",
+                    "kk": "Көңілді",
+                    "en": "Fun"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-effort",
+      "draft": {
+        "title": {
+          "ru": "Прилагать усилия",
+          "kk": "Күш салу",
+          "en": "Making an effort"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить об упорстве и общей работе.",
+                "kk": "Мақсат: табандылық пен бірлескен еңбек туралы айту.",
+                "en": "Goal: talk about perseverance and teamwork."
+              },
+              "hanzi": "我会竭尽全力帮你。",
+              "pinyin": "Wǒ huì jiéjìn quánlì bāng nǐ.",
+              "translation": {
+                "ru": "Я сделаю всё возможное, чтобы помочь.",
+                "kk": "Саған бар күшіммен көмектесемін.",
+                "en": "I’ll do my utmost to help you."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "竭尽全力",
+                  "pinyin": "jiéjìn quánlì",
+                  "translation": {
+                    "ru": "приложить все силы",
+                    "kk": "бар күшін салу",
+                    "en": "to do one’s utmost"
+                  }
+                },
+                {
+                  "hanzi": "全力以赴",
+                  "pinyin": "quánlì yǐ fù",
+                  "translation": {
+                    "ru": "отдаться делу целиком",
+                    "kk": "бар күшпен кірісу",
+                    "en": "to go all out"
+                  }
+                },
+                {
+                  "hanzi": "千方百计",
+                  "pinyin": "qiān fāng bǎi jì",
+                  "translation": {
+                    "ru": "всеми способами",
+                    "kk": "барлық амалмен",
+                    "en": "by every possible means"
+                  }
+                },
+                {
+                  "hanzi": "想方设法",
+                  "pinyin": "xiǎng fāng shè fǎ",
+                  "translation": {
+                    "ru": "искать всевозможные пути",
+                    "kk": "амалын іздеу",
+                    "en": "to try every means"
+                  }
+                },
+                {
+                  "hanzi": "齐心协力",
+                  "pinyin": "qí xīn xié lì",
+                  "translation": {
+                    "ru": "дружно, сообща",
+                    "kk": "бірлесіп, ауызбіршілікпен",
+                    "en": "to work as one"
+                  }
+                },
+                {
+                  "hanzi": "自力更生",
+                  "pinyin": "zìlì gēng shēng",
+                  "translation": {
+                    "ru": "опираться на свои силы",
+                    "kk": "өз күшіне сену",
+                    "en": "to rely on one’s own efforts"
+                  }
+                },
+                {
+                  "hanzi": "锲而不舍",
+                  "pinyin": "qiè ér bù shě",
+                  "translation": {
+                    "ru": "упорно, не отступая",
+                    "kk": "табандылықпен",
+                    "en": "to persevere"
+                  }
+                },
+                {
+                  "hanzi": "再接再厉",
+                  "pinyin": "zài jiē zài lì",
+                  "translation": {
+                    "ru": "не сбавлять усилий",
+                    "kk": "қарқынды бәсеңдетпеу",
+                    "en": "to keep up the good work"
+                  }
+                },
+                {
+                  "hanzi": "奉献",
+                  "pinyin": "fèngxiàn",
+                  "translation": {
+                    "ru": "посвятить, отдавать",
+                    "kk": "арнау, үлес қосу",
+                    "en": "to dedicate, to devote"
+                  }
+                },
+                {
+                  "hanzi": "致力",
+                  "pinyin": "zhìlì",
+                  "translation": {
+                    "ru": "посвятить себя (делу)",
+                    "kk": "бар күшін арнау",
+                    "en": "to devote oneself to"
+                  }
+                },
+                {
+                  "hanzi": "拼命",
+                  "pinyin": "pīnmìng",
+                  "translation": {
+                    "ru": "изо всех сил, отчаянно",
+                    "kk": "жанын салып",
+                    "en": "with all one’s might"
+                  }
+                },
+                {
+                  "hanzi": "着重",
+                  "pinyin": "zhuózhòng",
+                  "translation": {
+                    "ru": "делать упор на",
+                    "kk": "баса назар аудару",
+                    "en": "to emphasise"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "致力于; чэнъюи перед глаголом с 地",
+                "kk": "致力于; етістік алдындағы чэнъюй",
+                "en": "致力于; idioms before the verb"
+              },
+              "text": {
+                "ru": "致力于教育 — посвятить себя образованию. 千方百计地找, 想方设法解决 — с глаголом; 全力以赴, 竭尽全力 — и сами по себе. 齐心协力完成任务 — выполнить сообща. 再接再厉！ — похвала и призыв: так держать! 拼命工作 — работать на износ. 着重讲语法 — особо остановиться на грамматике (着 читается zhuó). 为…奉献 — отдавать ради: 为科学奉献一生.",
+                "kk": "致力于教育 — білімге өмірін арнау. 千方百计地找, 想方设法解决 — етістікпен; 全力以赴, 竭尽全力 — жеке де. 齐心协力完成任务 — бірлесіп орындау. 再接再厉！ — мақтау әрі шақыру. 拼命工作 — жанын салып істеу. 着重讲语法 — грамматикаға баса назар аудару (着 — zhuó). 为…奉献 — арнау: 为科学奉献一生.",
+                "en": "致力于教育 is to devote oneself to education. 千方百计地找, 想方设法解决 go with verbs; 全力以赴, 竭尽全力 stand alone too. 齐心协力完成任务 is to finish together. 再接再厉！ is praise and a call: keep it up! 拼命工作 is to work flat out. 着重讲语法 is to focus on grammar (着 is zhuó). 为…奉献 is to give to: 为科学奉献一生."
+              },
+              "hanzi": "她一生致力于教育。",
+              "pinyin": "Tā yìshēng zhìlì yú jiàoyù.",
+              "translation": {
+                "ru": "Она всю жизнь посвятила образованию.",
+                "kk": "Ол өмірін білім беруге арнады.",
+                "en": "She devoted her life to education."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：离考试只有一个月了，我要全力以赴！\nB：别太拼命，注意身体。我会竭尽全力帮你。\nA：今天复习什么？\nB：着重复习语法。昨天的题你都做对了，再接再厉！\nA：有的词我千方百计也记不住。\nB：学习要锲而不舍。我们老师致力于汉语教育三十年，把一生奉献给了学生，她总想方设法让课变得有意思。\nA：以前学校没有钱，教室也是老师们自力更生盖的吧？\nB：对，大家齐心协力！",
+              "pinyin": "A: Lí kǎoshì zhǐ yǒu yí ge yuè le, wǒ yào quánlì yǐ fù!\nB: Bié tài pīnmìng, zhùyì shēntǐ. Wǒ huì jiéjìn quánlì bāng nǐ.\nA: Jīntiān fùxí shénme?\nB: Zhuózhòng fùxí yǔfǎ. Zuótiān de tí nǐ dōu zuò duì le, zài jiē zài lì!\nA: Yǒude cí wǒ qiān fāng bǎi jì yě jì bu zhù.\nB: Xuéxí yào qiè ér bù shě. Wǒmen lǎoshī zhìlì yú Hànyǔ jiàoyù sānshí nián, bǎ yìshēng fèngxiàn gěi le xuésheng, tā zǒng xiǎng fāng shè fǎ ràng kè biàn de yǒu yìsi.\nA: Yǐqián xuéxiào méiyǒu qián, jiàoshì yě shì lǎoshīmen zìlì gēng shēng gài de ba?\nB: Duì, dàjiā qí xīn xié lì!",
+              "translation": {
+                "ru": "A: До экзамена месяц, выложусь полностью!\nB: Не надрывайся, береги здоровье. Я помогу всем, чем смогу.\nA: Что повторяем сегодня?\nB: Упор на грамматику. Вчера ты всё решил верно, так держать!\nA: Некоторые слова никак не запоминаются, что ни делай.\nB: Нужно упорство. Наша учительница тридцать лет отдала китайскому и ученикам и всегда ищет, как сделать урок интересным.\nA: Раньше у школы не было денег, и учителя сами построили классы?\nB: Да, все вместе!",
+                "kk": "A: Емтиханға бір ай қалды, бар күшімді саламын!\nB: Тым қиналма, денсаулығыңды күт. Бар күшіммен көмектесемін.\nA: Бүгін не қайталаймыз?\nB: Грамматикаға назар аударамыз. Кеше бәрін дұрыс шықтың, осылай жалғастыр!\nA: Кейбір сөзді не істесем де жаттай алмаймын.\nB: Табандылық керек. Ұстазымыз отыз жыл қытай тіліне арнап, өмірін шәкірттерге берді, сабақты қызықты етудің амалын іздейді.\nA: Бұрын мектепте ақша болмай, сыныпты мұғалімдер өздері салған ба?\nB: Иә, бәрі бірлесіп!",
+                "en": "A: Only a month to the exam. I’ll go all out!\nB: Don’t overdo it, mind your health. I’ll do my utmost to help.\nA: What shall we revise today?\nB: Let’s focus on grammar. You got everything right yesterday, keep it up!\nA: Some words won’t stick no matter what I try.\nB: Study takes perseverance. Our teacher has devoted thirty years to Chinese teaching, giving her life to her students, and always finds ways to make lessons fun.\nA: The school once had no money, so the teachers built the classrooms by themselves?\nB: Yes, everyone worked as one!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "effort-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "奉献 — посвятить, отдавать; 拼命 — изо всех сил, отчаянно; 齐心协力 — дружно, сообща; 自力更生 — опираться на свои силы.",
+                "kk": "奉献 — арнау, үлес қосу; 拼命 — жанын салып; 齐心协力 — бірлесіп, ауызбіршілікпен; 自力更生 — өз күшіне сену.",
+                "en": "奉献 — to dedicate, to devote; 拼命 — with all one’s might; 齐心协力 — to work as one; 自力更生 — to rely on one’s own efforts."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "奉献",
+                    "kk": "奉献",
+                    "en": "奉献"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "拼命",
+                    "kk": "拼命",
+                    "en": "拼命"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "齐心协力",
+                    "kk": "齐心协力",
+                    "en": "齐心协力"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "自力更生",
+                    "kk": "自力更生",
+                    "en": "自力更生"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "изо всех сил, отчаянно",
+                    "kk": "жанын салып",
+                    "en": "with all one’s might"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дружно, сообща",
+                    "kk": "бірлесіп, ауызбіршілікпен",
+                    "en": "to work as one"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "опираться на свои силы",
+                    "kk": "өз күшіне сену",
+                    "en": "to rely on one’s own efforts"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "посвятить, отдавать",
+                    "kk": "арнау, үлес қосу",
+                    "en": "to dedicate, to devote"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "effort-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Похвалить и призвать не сбавлять:",
+                "kk": "Мақтап, жалғастыруға шақыру:",
+                "en": "To praise and urge someone on:"
+              },
+              "explanation": {
+                "ru": "再接再厉 — так держать.",
+                "kk": "再接再厉 — осылай жалғастыр.",
+                "en": "再接再厉: keep it up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "半途而废",
+                    "kk": "半途而废",
+                    "en": "半途而废"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "千方百计",
+                    "kk": "千方百计",
+                    "en": "千方百计"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "再接再厉",
+                    "kk": "再接再厉",
+                    "en": "再接再厉"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "effort-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы сообща решили проблему».",
+                "kk": "«Біз бірлесіп мәселені шештік» сөйлемін құрастырыңыз.",
+                "en": "Build “Working as one, we solved the problem”."
+              },
+              "explanation": {
+                "ru": "Чэнъюй перед глаголом.",
+                "kk": "Чэнъюй етістік алдында.",
+                "en": "The idiom precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "问题",
+                    "kk": "问题",
+                    "en": "问题"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "解决了",
+                    "kk": "解决了",
+                    "en": "解决了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "齐心协力",
+                    "kk": "齐心协力",
+                    "en": "齐心协力"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "effort-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не работай на износ»: 别___工作。",
+                "kk": "«Жаныңды салып істеме»: 别___工作。",
+                "en": "“Don’t work yourself to death”: 别___工作。"
+              },
+              "explanation": {
+                "ru": "拼命 — изо всех сил.",
+                "kk": "拼命 — жанын салып.",
+                "en": "拼命: flat out."
+              },
+              "kind": "gap",
+              "accepted": [
+                "拼命"
+              ]
+            },
+            {
+              "id": "effort-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «делать упор на».",
+                "kk": "Иероглифпен жазыңыз: «баса назар аудару».",
+                "en": "Write in Chinese characters: “to emphasise”."
+              },
+              "explanation": {
+                "ru": "着重 (zhuózhòng) — делать упор на.",
+                "kk": "着重 (zhuózhòng) — баса назар аудару.",
+                "en": "着重 (zhuózhòng) — to emphasise."
+              },
+              "kind": "input",
+              "accepted": [
+                "着重"
+              ]
+            },
+            {
+              "id": "effort-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他一生致力于保护动物。 Чему он посвятил жизнь?",
+                "kk": "A: 他一生致力于保护动物。 Өмірін неге арнады?",
+                "en": "A: 他一生致力于保护动物。 What did he devote his life to?"
+              },
+              "explanation": {
+                "ru": "致力于 + дело.",
+                "kk": "致力于 + іс.",
+                "en": "致力于 + cause."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Защите животных",
+                    "kk": "Жануарларды қорғауға",
+                    "en": "Protecting animals"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Торговле",
+                    "kk": "Саудаға",
+                    "en": "Trade"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Спорту",
+                    "kk": "Спортқа",
+                    "en": "Sport"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-goals",
+      "draft": {
+        "title": {
+          "ru": "Цели",
+          "kk": "Мақсаттар",
+          "en": "Goals and mission"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о целях, миссии и перспективах.",
+                "kk": "Мақсат: мақсат, миссия мен болашақ туралы айту.",
+                "en": "Goal: talk about aims, mission and prospects."
+              },
+              "hanzi": "我的座右铭是“坚持”。",
+              "pinyin": "Wǒ de zuòyòumíng shì “jiānchí”.",
+              "translation": {
+                "ru": "Мой девиз: «Не сдаваться».",
+                "kk": "Ұраным: «Табандылық».",
+                "en": "My motto is “Persevere”."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "宗旨",
+                  "pinyin": "zōngzhǐ",
+                  "translation": {
+                    "ru": "основная цель, задача (организации)",
+                    "kk": "басты мақсат",
+                    "en": "aim, purpose"
+                  }
+                },
+                {
+                  "hanzi": "使命",
+                  "pinyin": "shǐmìng",
+                  "translation": {
+                    "ru": "миссия",
+                    "kk": "миссия",
+                    "en": "mission"
+                  }
+                },
+                {
+                  "hanzi": "任重道远",
+                  "pinyin": "rèn zhòng dào yuǎn",
+                  "translation": {
+                    "ru": "дело трудное, путь далёк",
+                    "kk": "жүк ауыр, жол алыс",
+                    "en": "a long way to go with a heavy task"
+                  }
+                },
+                {
+                  "hanzi": "座右铭",
+                  "pinyin": "zuòyòumíng",
+                  "translation": {
+                    "ru": "девиз",
+                    "kk": "ұран, өмірлік қағида",
+                    "en": "motto"
+                  }
+                },
+                {
+                  "hanzi": "指标",
+                  "pinyin": "zhǐbiāo",
+                  "translation": {
+                    "ru": "показатель, норма",
+                    "kk": "көрсеткіш",
+                    "en": "target, index"
+                  }
+                },
+                {
+                  "hanzi": "展望",
+                  "pinyin": "zhǎnwàng",
+                  "translation": {
+                    "ru": "смотреть в будущее, перспектива",
+                    "kk": "болашаққа көз салу",
+                    "en": "to look ahead, outlook"
+                  }
+                },
+                {
+                  "hanzi": "前景",
+                  "pinyin": "qiánjǐng",
+                  "translation": {
+                    "ru": "перспективы",
+                    "kk": "келешек",
+                    "en": "prospect"
+                  }
+                },
+                {
+                  "hanzi": "出路",
+                  "pinyin": "chūlù",
+                  "translation": {
+                    "ru": "выход (из положения)",
+                    "kk": "шығар жол",
+                    "en": "way out"
+                  }
+                },
+                {
+                  "hanzi": "终点",
+                  "pinyin": "zhōngdiǎn",
+                  "translation": {
+                    "ru": "финиш, конечный пункт",
+                    "kk": "мәре, соңғы нүкте",
+                    "en": "end point, finish"
+                  }
+                },
+                {
+                  "hanzi": "重心",
+                  "pinyin": "zhòngxīn",
+                  "translation": {
+                    "ru": "центр тяжести, главное",
+                    "kk": "ауырлық орталығы, басты назар",
+                    "en": "centre of gravity, focus"
+                  }
+                },
+                {
+                  "hanzi": "抱负",
+                  "pinyin": "bàofù",
+                  "translation": {
+                    "ru": "высокие стремления",
+                    "kk": "асқақ арман, мұрат",
+                    "en": "ambition"
+                  }
+                },
+                {
+                  "hanzi": "力争",
+                  "pinyin": "lìzhēng",
+                  "translation": {
+                    "ru": "стремиться изо всех сил",
+                    "kk": "бар күшпен ұмтылу",
+                    "en": "to strive for"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "以…为宗旨; 力争 + глагол",
+                "kk": "以…为宗旨; 力争 + етістік",
+                "en": "以…为宗旨; 力争 + verb"
+              },
+              "text": {
+                "ru": "以服务顾客为宗旨 — ставить целью служить клиентам. 力争第一 — бороться за первое место, 力争按时完成 — стараться успеть. 完成指标 — выполнить норму. 前景很好 — хорошие перспективы, 展望未来 — заглянуть в будущее. 有抱负的年轻人 — молодой человек с большими стремлениями. 工作的重心 — главное в работе. 找出路 — искать выход. 起点 — 终点: старт и финиш.",
+                "kk": "以服务顾客为宗旨 — клиентке қызметті мақсат ету. 力争第一 — бірінші орынға ұмтылу, 力争按时完成 — уақытында бітіруге тырысу. 完成指标 — норманы орындау. 前景很好 — келешегі жақсы, 展望未来 — болашаққа көз салу. 有抱负的年轻人 — мұраты биік жас. 工作的重心 — жұмыстағы басты нәрсе. 找出路 — жол іздеу. 起点 — 终点: сөре мен мәре.",
+                "en": "以服务顾客为宗旨 is to make serving customers one’s aim. 力争第一 is to strive for first, 力争按时完成 to try hard to finish on time. 完成指标 is to meet the target. 前景很好 is good prospects, 展望未来 to look to the future. 有抱负的年轻人 is an ambitious young person. 工作的重心 is the focus of work. 找出路 is to seek a way out. 起点 and 终点 are start and finish."
+              },
+              "hanzi": "展望未来，前景很好。",
+              "pinyin": "Zhǎnwàng wèilái, qiánjǐng hěn hǎo.",
+              "translation": {
+                "ru": "Если смотреть вперёд, перспективы хорошие.",
+                "kk": "Болашаққа қарасақ, келешек жақсы.",
+                "en": "Looking ahead, the prospects are good."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你们学校的宗旨是什么？\nB：以学生为中心，培养有抱负的年轻人。\nA：今年工作的重心呢？\nB：提高教学质量。我们力争完成所有指标。\nA：展望未来，你觉得学汉语的前景怎么样？\nB：很好！会汉语，毕业后就多一条出路。\nA：可是当老师任重道远啊。\nB：对，不过教育是我们的使命。我的座右铭是：学习没有终点！",
+              "pinyin": "A: Nǐmen xuéxiào de zōngzhǐ shì shénme?\nB: Yǐ xuésheng wéi zhōngxīn, péiyǎng yǒu bàofù de niánqīng rén.\nA: Jīnnián gōngzuò de zhòngxīn ne?\nB: Tígāo jiàoxué zhìliàng. Wǒmen lìzhēng wánchéng suǒyǒu zhǐbiāo.\nA: Zhǎnwàng wèilái, nǐ juéde xué Hànyǔ de qiánjǐng zěnmeyàng?\nB: Hěn hǎo! Huì Hànyǔ, bìyè hòu jiù duō yì tiáo chūlù.\nA: Kěshì dāng lǎoshī rèn zhòng dào yuǎn a.\nB: Duì, búguò jiàoyù shì wǒmen de shǐmìng. Wǒ de zuòyòumíng shì: xuéxí méiyǒu zhōngdiǎn!",
+              "translation": {
+                "ru": "A: Какова цель вашей школы?\nB: В центре ученик: мы растим молодых людей с высокими стремлениями.\nA: На чём сосредоточитесь в этом году?\nB: На качестве обучения. Постараемся выполнить все показатели.\nA: Если смотреть вперёд, каковы перспективы китайского?\nB: Отличные! С китайским после выпуска одной дорогой больше.\nA: Но путь учителя труден и долог.\nB: Да, но образование есть наша миссия. Мой девиз: у учёбы нет конечной точки!",
+                "kk": "A: Мектептеріңнің басты мақсаты не?\nB: Оқушыны орталыққа қойып, мұраты биік жастар тәрбиелеу.\nA: Биылғы басты назар ше?\nB: Оқыту сапасын арттыру. Барлық көрсеткішті орындауға ұмтыламыз.\nA: Болашаққа қарасақ, қытай тілінің келешегі қандай?\nB: Жақсы! Қытайша білсең, бітірген соң бір жол артық.\nA: Бірақ мұғалімнің жүгі ауыр, жолы алыс.\nB: Иә, бірақ білім беру — миссиямыз. Ұраным: оқудың соңы жоқ!",
+                "en": "A: What is your school’s aim?\nB: To put students at the centre and train ambitious young people.\nA: And this year’s focus?\nB: Better teaching. We’re striving to meet every target.\nA: Looking ahead, what are the prospects for learning Chinese?\nB: Very good! With Chinese you have one more way forward after graduation.\nA: But a teacher’s load is heavy and the road is long.\nB: True, but education is our mission. My motto: learning has no finish line!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "goals-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "使命 — миссия; 前景 — перспективы; 终点 — финиш, конечный пункт; 抱负 — высокие стремления.",
+                "kk": "使命 — миссия; 前景 — келешек; 终点 — мәре, соңғы нүкте; 抱负 — асқақ арман, мұрат.",
+                "en": "使命 — mission; 前景 — prospect; 终点 — end point, finish; 抱负 — ambition."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "使命",
+                    "kk": "使命",
+                    "en": "使命"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "前景",
+                    "kk": "前景",
+                    "en": "前景"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "终点",
+                    "kk": "终点",
+                    "en": "终点"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "抱负",
+                    "kk": "抱负",
+                    "en": "抱负"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "перспективы",
+                    "kk": "келешек",
+                    "en": "prospect"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "финиш, конечный пункт",
+                    "kk": "мәре, соңғы нүкте",
+                    "en": "end point, finish"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "высокие стремления",
+                    "kk": "асқақ арман, мұрат",
+                    "en": "ambition"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "миссия",
+                    "kk": "миссия",
+                    "en": "mission"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "goals-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Дело важное, но впереди долгий путь:",
+                "kk": "Іс маңызды, жол ұзақ:",
+                "en": "The task is great and the road long:"
+              },
+              "explanation": {
+                "ru": "任重 — ноша тяжела, 道远 — путь далёк.",
+                "kk": "任重 — жүк ауыр, 道远 — жол алыс.",
+                "en": "任重: heavy load, 道远: long road."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "任重道远",
+                    "kk": "任重道远",
+                    "en": "任重道远"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "日新月异",
+                    "kk": "日新月异",
+                    "en": "日新月异"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "自力更生",
+                    "kk": "自力更生",
+                    "en": "自力更生"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "goals-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стремимся закончить в этом году».",
+                "kk": "«Биыл осы жұмысты бітіруге ұмтыламыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We strive to finish this job this year”."
+              },
+              "explanation": {
+                "ru": "力争 + что сделать.",
+                "kk": "力争 + не істеу.",
+                "en": "力争 + what to do."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完成这项工作",
+                    "kk": "完成这项工作",
+                    "en": "完成这项工作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "今年",
+                    "kk": "今年",
+                    "en": "今年"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "力争",
+                    "kk": "力争",
+                    "en": "力争"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "goals-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой девиз — никогда не сдаваться»: 我的___是永不放弃。",
+                "kk": "«Ұраным — ешқашан берілмеу»: 我的___是永不放弃。",
+                "en": "“My motto is never give up”: 我的___是永不放弃。"
+              },
+              "explanation": {
+                "ru": "座右铭 — девиз.",
+                "kk": "座右铭 — ұран.",
+                "en": "座右铭: motto."
+              },
+              "kind": "gap",
+              "accepted": [
+                "座右铭"
+              ]
+            },
+            {
+              "id": "goals-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «основная цель, задача (организации)».",
+                "kk": "Иероглифпен жазыңыз: «басты мақсат».",
+                "en": "Write in Chinese characters: “aim, purpose”."
+              },
+              "explanation": {
+                "ru": "宗旨 (zōngzhǐ) — основная цель, задача (организации).",
+                "kk": "宗旨 (zōngzhǐ) — басты мақсат.",
+                "en": "宗旨 (zōngzhǐ) — aim, purpose."
+              },
+              "kind": "input",
+              "accepted": [
+                "宗旨"
+              ]
+            },
+            {
+              "id": "goals-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他跑到终点时是第一名。 Что произошло?",
+                "kk": "A: 他跑到终点时是第一名。 Не болды?",
+                "en": "A: 他跑到终点时是第一名。 What happened?"
+              },
+              "explanation": {
+                "ru": "终点 — финиш.",
+                "kk": "终点 — мәре.",
+                "en": "终点: finish."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он упал",
+                    "kk": "Құлап қалды",
+                    "en": "He fell"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он победил",
+                    "kk": "Жеңді",
+                    "en": "He won"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он только стартовал",
+                    "kk": "Енді бастады",
+                    "en": "He just started"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-improve",
+      "draft": {
+        "title": {
+          "ru": "Улучшать",
+          "kk": "Жақсарту",
+          "en": "Improving things"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о развитии и улучшениях.",
+                "kk": "Мақсат: даму мен жетілдіру туралы айту.",
+                "en": "Goal: talk about development and improvement."
+              },
+              "hanzi": "我们需要简化手续。",
+              "pinyin": "Wǒmen xūyào jiǎnhuà shǒuxù.",
+              "translation": {
+                "ru": "Нам нужно упростить процедуру.",
+                "kk": "Рәсімді жеңілдетуіміз керек.",
+                "en": "We need to simplify the procedure."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "改良",
+                  "pinyin": "gǎiliáng",
+                  "translation": {
+                    "ru": "улучшить (сорт, продукт)",
+                    "kk": "жетілдіру",
+                    "en": "to improve, to reform"
+                  }
+                },
+                {
+                  "hanzi": "完备",
+                  "pinyin": "wánbèi",
+                  "translation": {
+                    "ru": "полный, всё есть",
+                    "kk": "толық, бәрі бар",
+                    "en": "complete, well equipped"
+                  }
+                },
+                {
+                  "hanzi": "整顿",
+                  "pinyin": "zhěngdùn",
+                  "translation": {
+                    "ru": "навести порядок",
+                    "kk": "тәртіпке келтіру",
+                    "en": "to rectify, to put in order"
+                  }
+                },
+                {
+                  "hanzi": "巩固",
+                  "pinyin": "gǒnggù",
+                  "translation": {
+                    "ru": "закрепить, упрочить",
+                    "kk": "бекіту",
+                    "en": "to consolidate"
+                  }
+                },
+                {
+                  "hanzi": "扩充",
+                  "pinyin": "kuòchōng",
+                  "translation": {
+                    "ru": "расширить, пополнить",
+                    "kk": "толықтыру, көбейту",
+                    "en": "to expand (resources)"
+                  }
+                },
+                {
+                  "hanzi": "扩散",
+                  "pinyin": "kuòsàn",
+                  "translation": {
+                    "ru": "распространиться",
+                    "kk": "таралу",
+                    "en": "to spread, to diffuse"
+                  }
+                },
+                {
+                  "hanzi": "扩张",
+                  "pinyin": "kuòzhāng",
+                  "translation": {
+                    "ru": "расширять (территорию, влияние)",
+                    "kk": "кеңею (аумақ, ықпал)",
+                    "en": "to expand, expansion"
+                  }
+                },
+                {
+                  "hanzi": "简化",
+                  "pinyin": "jiǎnhuà",
+                  "translation": {
+                    "ru": "упростить",
+                    "kk": "жеңілдету",
+                    "en": "to simplify"
+                  }
+                },
+                {
+                  "hanzi": "优越",
+                  "pinyin": "yōuyuè",
+                  "translation": {
+                    "ru": "превосходный, выгодный",
+                    "kk": "артық, қолайлы",
+                    "en": "superior, advantageous"
+                  }
+                },
+                {
+                  "hanzi": "优异",
+                  "pinyin": "yōuyì",
+                  "translation": {
+                    "ru": "отличный (о результатах)",
+                    "kk": "үздік (нәтиже)",
+                    "en": "outstanding (results)"
+                  }
+                },
+                {
+                  "hanzi": "优先",
+                  "pinyin": "yōuxiān",
+                  "translation": {
+                    "ru": "в первую очередь",
+                    "kk": "бірінші кезекте",
+                    "en": "to have priority"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "扩充 / 扩散 / 扩张; 优越 / 优异 / 优先",
+                "kk": "扩充 / 扩散 / 扩张; 优越 / 优异 / 优先",
+                "en": "扩充 / 扩散 / 扩张; 优越 / 优异 / 优先"
+              },
+              "text": {
+                "ru": "扩充词汇 — пополнить словарный запас, 扩散 — о болезни и слухах: 防止疾病扩散, 扩张 — об экспансии. 优越 — об условиях: 条件优越, 优异 — об оценках: 成绩优异, 优先 — наречие и глагол: 老人优先. 巩固知识 — закрепить знания. 整顿市场 — навести порядок на рынке. 设备完备 — оборудование в полном составе. 改良品种 — улучшить сорт.",
+                "kk": "扩充词汇 — сөздік қорды толықтыру, 扩散 — ауру мен өсек туралы: 防止疾病扩散, 扩张 — экспансия. 优越 — жағдай туралы: 条件优越, 优异 — баға туралы: 成绩优异, 优先 — кезек: 老人优先. 巩固知识 — білімді бекіту. 整顿市场 — нарықты тәртіпке келтіру. 设备完备 — жабдық толық. 改良品种 — сұрыпты жетілдіру.",
+                "en": "扩充词汇 is to build vocabulary, 扩散 is for disease and rumours: 防止疾病扩散, 扩张 for expansion. 优越 is for conditions: 条件优越, 优异 for grades: 成绩优异, 优先 for priority: 老人优先. 巩固知识 is to consolidate knowledge. 整顿市场 is to clean up the market. 设备完备 is fully equipped. 改良品种 is to improve a breed."
+              },
+              "hanzi": "她的考试成绩优异。",
+              "pinyin": "Tā de kǎoshì chéngjì yōuyì.",
+              "translation": {
+                "ru": "У неё отличные результаты экзаменов.",
+                "kk": "Оның емтихан нәтижесі үздік.",
+                "en": "Her exam results are outstanding."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：新医院的条件真优越，设备也很完备！\nB：是啊，手续也简化了，老人和孩子优先看病。\nA：听说去年他们整顿了管理？\nB：对，还扩充了医生队伍，都是成绩优异的毕业生。\nA：流感有没有扩散？\nB：没有，控制得很好。他们还改良了治疗的方法。\nA：医院会继续扩张吗？\nB：先巩固现在的成果，再考虑建新楼。",
+              "pinyin": "A: Xīn yīyuàn de tiáojiàn zhēn yōuyuè, shèbèi yě hěn wánbèi!\nB: Shì a, shǒuxù yě jiǎnhuà le, lǎorén hé háizi yōuxiān kànbìng.\nA: Tīngshuō qùnián tāmen zhěngdùn le guǎnlǐ?\nB: Duì, hái kuòchōng le yīshēng duìwu, dōu shì chéngjì yōuyì de bìyèshēng.\nA: Liúgǎn yǒu méiyǒu kuòsàn?\nB: Méiyǒu, kòngzhì de hěn hǎo. Tāmen hái gǎiliáng le zhìliáo de fāngfǎ.\nA: Yīyuàn huì jìxù kuòzhāng ma?\nB: Xiān gǒnggù xiànzài de chéngguǒ, zài kǎolǜ jiàn xīn lóu.",
+              "translation": {
+                "ru": "A: В новой больнице превосходные условия, и всё оборудование есть!\nB: Да, и оформление упростили, а стариков и детей принимают вне очереди.\nA: Говорят, в прошлом году там навели порядок в управлении?\nB: Да, и набрали врачей, все выпускники с отличными оценками.\nA: Грипп не распространился?\nB: Нет, всё под контролем. И методы лечения улучшили.\nA: Больница будет расширяться дальше?\nB: Сначала закрепят успехи, потом подумают о новом корпусе.",
+                "kk": "A: Жаңа аурухананың жағдайы тамаша, жабдығы да толық!\nB: Иә, рәсім жеңілдеді, қариялар мен балалар кезексіз қаралады.\nA: Былтыр басқаруды тәртіпке келтірді ме?\nB: Иә, дәрігерлер қатарын толықтырды, бәрі үздік түлектер.\nA: Тұмау тараған жоқ па?\nB: Жоқ, бақылау жақсы. Емдеу әдісін де жетілдірді.\nA: Аурухана әрі қарай кеңейе ме?\nB: Алдымен қазіргі жетістікті бекітіп, сосын жаңа ғимаратты ойлайды.",
+                "en": "A: The new hospital has superb conditions and is fully equipped!\nB: Yes, and procedures are simplified, with the old and children seen first.\nA: I hear they overhauled the management last year?\nB: Yes, and expanded the team of doctors, all graduates with outstanding marks.\nA: Has the flu spread?\nB: No, it’s well under control. They’ve improved the treatment too.\nA: Will the hospital keep expanding?\nB: First consolidate what they’ve achieved, then think of a new building."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "improve-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "巩固 — закрепить, упрочить; 简化 — упростить; 优先 — в первую очередь; 整顿 — навести порядок.",
+                "kk": "巩固 — бекіту; 简化 — жеңілдету; 优先 — бірінші кезекте; 整顿 — тәртіпке келтіру.",
+                "en": "巩固 — to consolidate; 简化 — to simplify; 优先 — to have priority; 整顿 — to rectify, to put in order."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "巩固",
+                    "kk": "巩固",
+                    "en": "巩固"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "简化",
+                    "kk": "简化",
+                    "en": "简化"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "优先",
+                    "kk": "优先",
+                    "en": "优先"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "整顿",
+                    "kk": "整顿",
+                    "en": "整顿"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "упростить",
+                    "kk": "жеңілдету",
+                    "en": "to simplify"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "в первую очередь",
+                    "kk": "бірінші кезекте",
+                    "en": "to have priority"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "навести порядок",
+                    "kk": "тәртіпке келтіру",
+                    "en": "to rectify, to put in order"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "закрепить, упрочить",
+                    "kk": "бекіту",
+                    "en": "to consolidate"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "improve-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Пополнить словарный запас»:",
+                "kk": "«Сөздік қорды толықтыру»:",
+                "en": "“To build up vocabulary”:"
+              },
+              "explanation": {
+                "ru": "扩充 — пополнить.",
+                "kk": "扩充 — толықтыру.",
+                "en": "扩充: to add to."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "扩散词汇",
+                    "kk": "扩散词汇",
+                    "en": "扩散词汇"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "扩张词汇",
+                    "kk": "扩张词汇",
+                    "en": "扩张词汇"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "扩充词汇",
+                    "kk": "扩充词汇",
+                    "en": "扩充词汇"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "improve-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Повторение закрепляет знания».",
+                "kk": "«Қайталау білімді бекітеді» сөйлемін құрастырыңыз.",
+                "en": "Build “Revision can help us consolidate knowledge”."
+              },
+              "explanation": {
+                "ru": "巩固 + 知识.",
+                "kk": "巩固 + 知识.",
+                "en": "巩固 + 知识."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "巩固知识",
+                    "kk": "巩固知识",
+                    "en": "巩固知识"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "能帮助",
+                    "kk": "能帮助",
+                    "en": "能帮助"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "复习",
+                    "kk": "复习",
+                    "en": "复习"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "improve-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Пожилых сажают первыми»: 请让老人___上车。",
+                "kk": "«Қариялар бірінші отырсын»: 请让老人___上车。",
+                "en": "“Let the elderly board first”: 请让老人___上车。"
+              },
+              "explanation": {
+                "ru": "优先 — в первую очередь.",
+                "kk": "优先 — бірінші кезекте.",
+                "en": "优先: with priority."
+              },
+              "kind": "gap",
+              "accepted": [
+                "优先",
+                "先"
+              ]
+            },
+            {
+              "id": "improve-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «отличный (о результатах)».",
+                "kk": "Иероглифпен жазыңыз: «үздік (нәтиже)».",
+                "en": "Write in Chinese characters: “outstanding (results)”."
+              },
+              "explanation": {
+                "ru": "优异 (yōuyì) — отличный (о результатах).",
+                "kk": "优异 (yōuyì) — үздік (нәтиже).",
+                "en": "优异 (yōuyì) — outstanding (results)."
+              },
+              "kind": "input",
+              "accepted": [
+                "优异"
+              ]
+            },
+            {
+              "id": "improve-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 要防止疾病扩散。 О чём беспокоятся?",
+                "kk": "A: 要防止疾病扩散。 Неге алаңдайды?",
+                "en": "A: 要防止疾病扩散。 What is the worry?"
+              },
+              "explanation": {
+                "ru": "扩散 — распространяться.",
+                "kk": "扩散 — таралу.",
+                "en": "扩散: to spread."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Болезнь распространится",
+                    "kk": "Ауру таралады",
+                    "en": "The disease may spread"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Лекарств мало",
+                    "kk": "Дәрі аз",
+                    "en": "There is little medicine"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Врач уедет",
+                    "kk": "Дәрігер кетеді",
+                    "en": "The doctor may leave"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module26-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 26",
+          "kk": "Қорытынды тест: HSK 6, 26-модуль",
+          "en": "Final quiz: HSK 6, module 26"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 126–130 раздела HSK 6: состязание, испытания, усилия, цели и улучшения. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 126–130 сабақтары бойынша 10 тапсырма бар: жарыс, сынақ, күш салу, мақсат және жақсарту. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 126–130 of the HSK 6 section: competition, hardship, effort, goals and improvement. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "contest-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Матч закончился вничью:",
+                "kk": "Ойын тең аяқталды:",
+                "en": "The match was a draw:"
+              },
+              "explanation": {
+                "ru": "不分胜负 — ничья.",
+                "kk": "不分胜负 — тең.",
+                "en": "不分胜负: a draw."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "优胜劣汰",
+                    "kk": "优胜劣汰",
+                    "en": "优胜劣汰"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "不分胜负",
+                    "kk": "不分胜负",
+                    "en": "不分胜负"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "不好对付",
+                    "kk": "不好对付",
+                    "en": "不好对付"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "contest-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы ведём со счётом два ноль».",
+                "kk": "«Біз екі-нөл есебімен алдамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We are leading two to zero”."
+              },
+              "explanation": {
+                "ru": "以 + счёт + 领先.",
+                "kk": "以 + есеп + 领先.",
+                "en": "以 + score + 领先."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "领先",
+                    "kk": "领先",
+                    "en": "领先"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "二比零",
+                    "kk": "二比零",
+                    "en": "二比零"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "以",
+                    "kk": "以",
+                    "en": "以"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hardship-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не бойся неудач»: 不要怕___。",
+                "kk": "«Сәтсіздіктен қорықпа»: 不要怕___。",
+                "en": "“Don’t fear setbacks”: 不要怕___。"
+              },
+              "explanation": {
+                "ru": "挫折 — неудача.",
+                "kk": "挫折 — сәтсіздік.",
+                "en": "挫折: setback."
+              },
+              "kind": "gap",
+              "accepted": [
+                "挫折",
+                "失败",
+                "困难"
+              ]
+            },
+            {
+              "id": "hardship-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 昨晚孩子发烧，我们折腾了一夜。 Как прошла ночь?",
+                "kk": "A: 昨晚孩子发烧，我们折腾了一夜。 Түн қалай өтті?",
+                "en": "A: 昨晚孩子发烧，我们折腾了一夜。 How was the night?"
+              },
+              "explanation": {
+                "ru": "折腾 — мучиться.",
+                "kk": "折腾 — әуре болу.",
+                "en": "折腾: a rough time."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Спокойно",
+                    "kk": "Тыныш",
+                    "en": "Peaceful"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Без сна и в хлопотах",
+                    "kk": "Ұйқысыз, әуремен",
+                    "en": "Sleepless and busy"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Весело",
+                    "kk": "Көңілді",
+                    "en": "Fun"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "effort-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "奉献 — посвятить, отдавать; 拼命 — изо всех сил, отчаянно; 齐心协力 — дружно, сообща; 自力更生 — опираться на свои силы.",
+                "kk": "奉献 — арнау, үлес қосу; 拼命 — жанын салып; 齐心协力 — бірлесіп, ауызбіршілікпен; 自力更生 — өз күшіне сену.",
+                "en": "奉献 — to dedicate, to devote; 拼命 — with all one’s might; 齐心协力 — to work as one; 自力更生 — to rely on one’s own efforts."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "奉献",
+                    "kk": "奉献",
+                    "en": "奉献"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "拼命",
+                    "kk": "拼命",
+                    "en": "拼命"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "齐心协力",
+                    "kk": "齐心协力",
+                    "en": "齐心协力"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "自力更生",
+                    "kk": "自力更生",
+                    "en": "自力更生"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "изо всех сил, отчаянно",
+                    "kk": "жанын салып",
+                    "en": "with all one’s might"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дружно, сообща",
+                    "kk": "бірлесіп, ауызбіршілікпен",
+                    "en": "to work as one"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "опираться на свои силы",
+                    "kk": "өз күшіне сену",
+                    "en": "to rely on one’s own efforts"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "посвятить, отдавать",
+                    "kk": "арнау, үлес қосу",
+                    "en": "to dedicate, to devote"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "effort-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Похвалить и призвать не сбавлять:",
+                "kk": "Мақтап, жалғастыруға шақыру:",
+                "en": "To praise and urge someone on:"
+              },
+              "explanation": {
+                "ru": "再接再厉 — так держать.",
+                "kk": "再接再厉 — осылай жалғастыр.",
+                "en": "再接再厉: keep it up."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "半途而废",
+                    "kk": "半途而废",
+                    "en": "半途而废"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "千方百计",
+                    "kk": "千方百计",
+                    "en": "千方百计"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "再接再厉",
+                    "kk": "再接再厉",
+                    "en": "再接再厉"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "goals-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стремимся закончить в этом году».",
+                "kk": "«Биыл осы жұмысты бітіруге ұмтыламыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We strive to finish this job this year”."
+              },
+              "explanation": {
+                "ru": "力争 + что сделать.",
+                "kk": "力争 + не істеу.",
+                "en": "力争 + what to do."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完成这项工作",
+                    "kk": "完成这项工作",
+                    "en": "完成这项工作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "今年",
+                    "kk": "今年",
+                    "en": "今年"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "力争",
+                    "kk": "力争",
+                    "en": "力争"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "goals-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой девиз — никогда не сдаваться»: 我的___是永不放弃。",
+                "kk": "«Ұраным — ешқашан берілмеу»: 我的___是永不放弃。",
+                "en": "“My motto is never give up”: 我的___是永不放弃。"
+              },
+              "explanation": {
+                "ru": "座右铭 — девиз.",
+                "kk": "座右铭 — ұран.",
+                "en": "座右铭: motto."
+              },
+              "kind": "gap",
+              "accepted": [
+                "座右铭"
+              ]
+            },
+            {
+              "id": "improve-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 要防止疾病扩散。 О чём беспокоятся?",
+                "kk": "A: 要防止疾病扩散。 Неге алаңдайды?",
+                "en": "A: 要防止疾病扩散。 What is the worry?"
+              },
+              "explanation": {
+                "ru": "扩散 — распространяться.",
+                "kk": "扩散 — таралу.",
+                "en": "扩散: to spread."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Болезнь распространится",
+                    "kk": "Ауру таралады",
+                    "en": "The disease may spread"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Лекарств мало",
+                    "kk": "Дәрі аз",
+                    "en": "There is little medicine"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Врач уедет",
+                    "kk": "Дәрігер кетеді",
+                    "en": "The doctor may leave"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "improve-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «отличный (о результатах)».",
+                "kk": "Иероглифпен жазыңыз: «үздік (нәтиже)».",
+                "en": "Write in Chinese characters: “outstanding (results)”."
+              },
+              "explanation": {
+                "ru": "优异 (yōuyì) — отличный (о результатах).",
+                "kk": "优异 (yōuyì) — үздік (нәтиже).",
+                "en": "优异 (yōuyì) — outstanding (results)."
+              },
+              "kind": "input",
+              "accepted": [
+                "优异"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
