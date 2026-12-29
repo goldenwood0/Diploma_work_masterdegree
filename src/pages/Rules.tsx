@@ -12,6 +12,7 @@ export default function Rules() {
   const course = useCourse();
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('all');
+  const [level, setLevel] = useState('all');
   // "#/rules?rule=te-form" opens one rule, for links from other pages.
   useEffect(() => {
     const id = new URLSearchParams(window.location.hash.split('?')[1]).get('rule');
@@ -23,15 +24,19 @@ export default function Rules() {
     <p>{t('Справочник правил пока есть только для японского. Переключите язык в шапке, чтобы открыть его.')}</p>
   </section>;
   const key = normalize(query);
-  const found = data.rules.filter(rule => (group === 'all' || rule.group === group) && (!key ||
+  const found = data.rules.filter(rule => (group === 'all' || rule.group === group) && (level === 'all' || rule.level === level) && (!key ||
     normalize([rule.form, ...Object.values(rule.title), rule.text[lang], ...rule.examples.flatMap(e => [e.hanzi, e.pinyin, e.translation[lang]])].join(' ')).includes(key)));
   return <section className="mx-auto max-w-4xl space-y-6">
     <h1 className="text-3xl font-bold text-dark-green">{t('Правила')}</h1>
-    <p className="text-muted-foreground">{t('Звуки, чтение и грамматика уровня JLPT N5. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.')}</p>
+    <p className="text-muted-foreground">{t('Звуки, чтение и грамматика уровней JLPT N5 и N4. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.')}</p>
     <label className="flex min-h-12 items-center gap-2 rounded-xl border border-border bg-card px-3 focus-within:border-primary">
       <Search size={20} aria-hidden="true" className="shrink-0 text-muted-foreground" /><span className="sr-only">{t('Поиск правила')}</span>
       <input type="search" value={query} maxLength={100} onChange={event => setQuery(event.target.value)} placeholder={t('Например: て, частица, прошедшее')}
         className="min-w-0 flex-1 bg-transparent py-2 outline-none placeholder:text-muted-foreground" /></label>
+    <div role="group" aria-label={t('Уровень')} className="flex flex-wrap gap-2">
+      {['all', ...new Set(data.rules.map(rule => rule.level))].map(item => <button key={item} type="button" aria-pressed={level === item} onClick={() => setLevel(item)}
+        className={`min-h-11 rounded-xl border px-4 ${level === item ? 'border-primary bg-primary font-bold text-primary-foreground' : 'border-border bg-card hover:bg-secondary'}`}>{item === 'all' ? t('Все уровни') : item === 'kana' ? t('Кана') : item}</button>)}
+    </div>
     <div role="group" aria-label={t('Раздел')} className="flex flex-wrap gap-2">
       {[{ id: 'all', title: null }, ...data.groups].map(item => <button key={item.id} type="button" aria-pressed={group === item.id} onClick={() => setGroup(item.id)}
         className={`min-h-11 rounded-xl border px-4 ${group === item.id ? 'border-primary bg-primary font-bold text-primary-foreground' : 'border-border bg-card hover:bg-secondary'}`}>{item.title ? item.title[lang] : t('Все правила')}</button>)}
