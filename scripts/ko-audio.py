@@ -6,6 +6,8 @@ The model is Supertonic 3 for sherpa-onnx (Supertone Inc., weights under OpenRAI
 text_encoder.onnx, vector_estimator.onnx, vocoder.onnx, tts.json, unicode_indexer.bin and voice.bin.
 Usage: python scripts/ko-audio.py <model folder>     (existing files are kept, files no longer listed are removed)
 Speaker A is a man, speaker B and single words are a woman.
+Short words that speech recognition (whisper-small) misheard were voiced again with a full stop after the word, some with voice 0,
+and the clearest take was kept: do not delete those files without checking the new ones.
 """
 import hashlib, json, shutil, subprocess, sys, tempfile
 from pathlib import Path
