@@ -50,8 +50,8 @@ export function TextSettings() {
       sample={item => <span aria-hidden="true" className="font-bold" style={{ fontSize: `${Number(item.id) / 100}em` }}>А</span>} />
     <ChoiceGroup legend="Шрифт текста" items={fonts} value={font} onChange={setFont}
       sample={item => <span aria-hidden="true" lang="kk" data-font={item.id} {...own(item)} className="font-sans text-lg">Аәғқ</span>} />
-    <ChoiceGroup legend="Шрифт иероглифов и каны" items={hanziFonts} value={hanzi} onChange={setHanzi}
-      sample={item => <span aria-hidden="true" data-hanzi={item.id} {...own(item)} className="text-xl"><span lang="zh-CN" className="sc-text">汉</span><span lang="ja-JP">あ</span></span>} />
-    <p className="rounded-xl bg-secondary p-3">{t('Так выглядит текст.')} <span lang="zh-CN" className="sc-text">你好</span> <span lang="zh-Latn">nǐ hǎo</span> · <span lang="ja-JP">こんにちは</span></p>
+    <ChoiceGroup legend="Шрифт иероглифов, каны и хангыля" items={hanziFonts} value={hanzi} onChange={setHanzi}
+      sample={item => <span aria-hidden="true" data-hanzi={item.id} {...own(item)} className="text-xl"><span lang="zh-CN" className="sc-text">汉</span><span lang="ja-JP">あ</span><span lang="ko-KR">한</span></span>} />
+    <p className="rounded-xl bg-secondary p-3">{t('Так выглядит текст.')} <span lang="zh-CN" className="sc-text">你好</span> <span lang="zh-Latn">nǐ hǎo</span> · <span lang="ja-JP">こんにちは</span> · <span lang="ko-KR">안녕하세요</span></p>
   </>;
 }

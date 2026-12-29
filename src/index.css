@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;700&family=Nunito:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 @import "./themes.css";
 @import "./accessibility.css";
@@ -13,6 +13,7 @@
   --font-heading: var(--font-sans);
   --font-sc: 'Noto Sans SC', sans-serif;
   --font-ja: 'Noto Sans JP', var(--font-sans);
+  --font-ko: 'Noto Sans KR', var(--font-sans);
   --radius-lg: 0.5rem;
   --radius-xl: 1rem;
   --radius-2xl: 1.5rem;
@@ -96,6 +97,12 @@ body {
 /* Many characters share a code point but are drawn differently in Japanese (直, 今, 语/語). */
 :lang(ja) {
   font-family: var(--font-ja);
+}
+:lang(ko):not(:lang(ko-Latn)) {
+  font-family: var(--font-ko);
+  /* Korean separates words with spaces, so a line breaks between words, not inside them. */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 :lang(zh):not(:lang(zh-Latn)) {
   font-family: var(--font-sc);

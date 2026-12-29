@@ -33,7 +33,8 @@
     "test:accessibility": "node scripts/test-accessibility.cjs",
     "test:pinyin": "node scripts/test-pinyin-helper.cjs",
     "test:study": "node scripts/test-study-session.cjs",
-    "test:japanese": "node scripts/test-japanese.cjs"
+    "test:japanese": "node scripts/test-japanese.cjs",
+    "test:korean": "node scripts/test-korean.cjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

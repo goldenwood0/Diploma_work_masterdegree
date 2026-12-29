@@ -50,7 +50,7 @@ export function courseSummary(course: Course, cards: Card[]) {
   const levels = course.levels.map(level => ({ number: level.number, lessons: level.units.flatMap(unit => unit.lessons) })).filter(level => level.lessons.length);
   const lessons = levels.flatMap(level => level.lessons);
   const words = new Set<string>();
-  // Level 0 teaches an alphabet (kana): its cards are signs, not words.
+  // Level 0 teaches an alphabet (kana, Hangul): its cards are signs, not words.
   for (const block of levels.filter(level => level.number > 0).flatMap(level => level.lessons).flatMap(lesson => lesson.blocks)) {
     const parsed = z.object({ words: z.array(wordSchema) }).safeParse(block.content);
     if (parsed.success) for (const word of parsed.data.words) words.add(`${word.hanzi}|${word.pinyin}`);

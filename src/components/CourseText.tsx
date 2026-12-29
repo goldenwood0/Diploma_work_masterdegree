@@ -1,7 +1,7 @@
 import { useCourse } from '../app/course';
 import { useLanguage } from '../i18n/LanguageProvider';
 
-const script = /([\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々]+(?:[\s，。！？、：…]*[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー々]+)*[，。！？、…]*)/u;
+const script = /([\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}ー々]+(?:[\s，。！？、：…]*[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}ー々]+)*[，。！？、…]*)/u;
 
 /**
  * An explanation with words of the course language inside. Those words get their own `lang`:

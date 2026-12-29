@@ -12,7 +12,7 @@ import { TutorController } from './tutor.controller.js';
 import { TutorService, redact } from './tutor.service.js';
 import { QuizChecks } from './quiz-checks.js';
 import { gradeOne, questionsSchema } from './quiz.js';
-import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, japaneseChatInstructions, japaneseTutorInstructions, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
+import { TUTOR_PROVIDER, chatInstructions, fillMissingHanzi, japaneseChatInstructions, japaneseTutorInstructions, koreanChatInstructions, koreanTutorInstructions, missingHanzi, stripInsufficientOpening, tutorInput, tutorInstructions, unconfiguredProvider, type TutorProvider, type TutorEnvelope } from './tutor-provider.js';
 
 const localized = { ru: 'Приветствие', kk: 'Сәлемдесу', en: 'Greeting' };
 function fixture(provider?: TutorProvider) {
@@ -261,6 +261,19 @@ test('a failed provider call is retried once, a second failure is a provider err
   calls = 0;
   const broken = fixture({ kind: 'test', async generate() { calls++; throw new Error('length'); } });
   await assert.rejects(broken.service.ask('alice', input(), signal()), (e: any) => e.getStatus() === 502); assert.equal(calls, 2);
+});
+
+test('Korean course: own instructions and level', async () => {
+  const seen: TutorEnvelope[] = [];
+  const f = fixture({ kind: 'test', async generate(e) { seen.push(e); return { text: '감사합니다 (gamsahamnida).' }; } });
+  (f.lesson as any).unit = { level: { number: 1, curriculum: { language: 'ko' } } };
+  await f.service.ask('alice', input(), signal());
+  assert.equal(seen[0].system, koreanTutorInstructions); assert.equal(seen[0].data.course, 'TOPIK 1');
+  (f.lesson as any).unit.level.number = 0;
+  await f.service.ask('alice', input(), signal()); assert.equal(seen[1].data.course, 'Hangul');
+  (f.db.userSettings as any).findUnique = async () => ({ startLevel: 4, explanationLanguage: 'ru', learningLanguage: 'ko' });
+  await f.service.ask('alice', tutorInput.parse({ mode: 'chat', text: 'Спасибо?' }), signal());
+  assert.equal(seen[2].system, koreanChatInstructions); assert.equal(seen[2].data.level, 1);
 });
 
 test('Japanese course: own instructions and level, no pinyin checks; Chinese stays as it was', async () => {

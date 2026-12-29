@@ -55,7 +55,7 @@ export default function Dashboard({
           {t("Здравствуйте")}, {name}!
         </h1>
         {!simple && <p className="mt-3 text-muted-foreground tablet:text-lg">
-          {t(course.language === "zh" ? "Продолжайте изучать китайский шаг за шагом." : "Продолжайте изучать японский шаг за шагом.")}
+          {t(course.language === "zh" ? "Продолжайте изучать китайский шаг за шагом." : course.language === "ja" ? "Продолжайте изучать японский шаг за шагом." : "Продолжайте изучать корейский шаг за шагом.")}
         </p>}
       </header>
       {error ? (
