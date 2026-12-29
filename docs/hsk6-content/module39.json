@@ -1,0 +1,2905 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-strategy",
+      "draft": {
+        "title": {
+          "ru": "Продуманный план",
+          "kk": "Ойластырылған жоспар",
+          "en": "A well-made plan"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: обсудить план и меры.",
+                "kk": "Мақсат: жоспар мен шараларды талқылау.",
+                "en": "Goal: discuss a plan and measures."
+              },
+              "hanzi": "我们需要一个周密的计划。",
+              "pinyin": "Wǒmen xūyào yí ge zhōumì de jìhuà.",
+              "translation": {
+                "ru": "Нам нужен тщательный план.",
+                "kk": "Бізге мұқият жоспар керек.",
+                "en": "We need a careful plan."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "对策",
+                  "pinyin": "duìcè",
+                  "translation": {
+                    "ru": "контрмера, решение",
+                    "kk": "қарсы шара",
+                    "en": "countermeasure"
+                  }
+                },
+                {
+                  "hanzi": "决策",
+                  "pinyin": "juécè",
+                  "translation": {
+                    "ru": "решение (стратегическое)",
+                    "kk": "стратегиялық шешім",
+                    "en": "policy decision, to decide"
+                  }
+                },
+                {
+                  "hanzi": "规划",
+                  "pinyin": "guīhuà",
+                  "translation": {
+                    "ru": "план (долгосрочный)",
+                    "kk": "ұзақ мерзімді жоспар",
+                    "en": "long-term plan, to plan"
+                  }
+                },
+                {
+                  "hanzi": "筛选",
+                  "pinyin": "shāixuǎn",
+                  "translation": {
+                    "ru": "отбирать, отсеивать",
+                    "kk": "іріктеу",
+                    "en": "to screen, to select"
+                  }
+                },
+                {
+                  "hanzi": "调节",
+                  "pinyin": "tiáojié",
+                  "translation": {
+                    "ru": "регулировать",
+                    "kk": "реттеу",
+                    "en": "to regulate, to adjust"
+                  }
+                },
+                {
+                  "hanzi": "调动",
+                  "pinyin": "diàodòng",
+                  "translation": {
+                    "ru": "перевести (по работе), мобилизовать",
+                    "kk": "ауыстыру, жұмылдыру",
+                    "en": "to transfer, to mobilize"
+                  }
+                },
+                {
+                  "hanzi": "安置",
+                  "pinyin": "ānzhì",
+                  "translation": {
+                    "ru": "разместить, устроить",
+                    "kk": "орналастыру",
+                    "en": "to find a place for, to settle"
+                  }
+                },
+                {
+                  "hanzi": "处置",
+                  "pinyin": "chǔzhì",
+                  "translation": {
+                    "ru": "разобраться, распорядиться",
+                    "kk": "шара қолдану",
+                    "en": "to deal with, to dispose of"
+                  }
+                },
+                {
+                  "hanzi": "统筹兼顾",
+                  "pinyin": "tǒngchóu jiāngù",
+                  "translation": {
+                    "ru": "учитывать всё в целом",
+                    "kk": "бәрін ескере жоспарлау",
+                    "en": "to plan with all factors in mind"
+                  }
+                },
+                {
+                  "hanzi": "周密",
+                  "pinyin": "zhōumì",
+                  "translation": {
+                    "ru": "тщательный, продуманный",
+                    "kk": "мұқият ойластырылған",
+                    "en": "careful, thorough"
+                  }
+                },
+                {
+                  "hanzi": "力求",
+                  "pinyin": "lìqiú",
+                  "translation": {
+                    "ru": "стремиться",
+                    "kk": "тырысу",
+                    "en": "to strive for"
+                  }
+                },
+                {
+                  "hanzi": "导向",
+                  "pinyin": "dǎoxiàng",
+                  "translation": {
+                    "ru": "ориентир, направление",
+                    "kk": "бағдар",
+                    "en": "orientation, guidance"
+                  }
+                },
+                {
+                  "hanzi": "主导",
+                  "pinyin": "zhǔdǎo",
+                  "translation": {
+                    "ru": "ведущий, руководить",
+                    "kk": "жетекші",
+                    "en": "leading, to lead"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "调: tiáo или diào",
+                "kk": "调: tiáo не diào",
+                "en": "调: tiáo or diào"
+              },
+              "text": {
+                "ru": "调节 tiáojié — регулировать: 调节温度; 调动 diàodòng — переводить людей, пробуждать: 调动积极性. 计划 — любой план, 规划 — план на годы: 城市规划. 决策 — решение руководства, 对策 — ответ на проблему: 找出对策. 以市场为导向 — ориентируясь на рынок. 起主导作用 — играть ведущую роль. 力求完美 — стремиться к совершенству. 安置 — людей и вещи, 处置 — происшествие.",
+                "kk": "调节 tiáojié — реттеу: 调节温度; 调动 diàodòng — адам ауыстыру, ояту: 调动积极性. 计划 — кез келген жоспар, 规划 — жылдарға жоспар: 城市规划. 决策 — басшылық шешімі, 对策 — мәселеге жауап: 找出对策. 以市场为导向 — нарыққа бағдарлану. 起主导作用 — жетекші рөл атқару. 力求完美 — мінсіздікке ұмтылу. 安置 — адам мен зат, 处置 — оқиға туралы.",
+                "en": "调节 tiáojié is to regulate: 调节温度; 调动 diàodòng is to move people or stir up: 调动积极性. 计划 is any plan, 规划 a plan for years: 城市规划. 决策 is a leadership decision, 对策 a response to a problem: 找出对策. 以市场为导向 is market-oriented. 起主导作用 is to play the leading role. 力求完美 is to strive for perfection. 安置 is for people and things, 处置 for incidents."
+              },
+              "hanzi": "空调可以调节温度。",
+              "pinyin": "Kōngtiáo kěyǐ tiáojié wēndù.",
+              "translation": {
+                "ru": "Кондиционер регулирует температуру.",
+                "kk": "Кондиционер температураны реттейді.",
+                "en": "The air conditioner regulates the temperature."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：老城区的规划做好了吗？\nB：做好了。从十个方案里筛选出一个最周密的。\nA：居民怎么安置？\nB：先搬到新楼，力求让大家满意。旧房子由专家处置。\nA：交通呢？那边常堵车。\nB：我们有对策：用智能灯调节车流。\nA：谁主导这个项目？\nB：市政府。决策时以居民的需要为导向，统筹兼顾，也调动了大家的积极性。\nA：希望早日成功！",
+              "pinyin": "A: Lǎo chéngqū de guīhuà zuò hǎo le ma?\nB: Zuò hǎo le. Cóng shí ge fāng’àn li shāixuǎn chū yí ge zuì zhōumì de.\nA: Jūmín zěnme ānzhì?\nB: Xiān bān dào xīn lóu, lìqiú ràng dàjiā mǎnyì. Jiù fángzi yóu zhuānjiā chǔzhì.\nA: Jiāotōng ne? Nàbian cháng dǔchē.\nB: Wǒmen yǒu duìcè: yòng zhìnéng dēng tiáojié chēliú.\nA: Shéi zhǔdǎo zhège xiàngmù?\nB: Shì zhèngfǔ. Juécè shí yǐ jūmín de xūyào wéi dǎoxiàng, tǒngchóu jiāngù, yě diàodòng le dàjiā de jījíxìng.\nA: Xīwàng zǎorì chénggōng!",
+              "translation": {
+                "ru": "A: План старого района готов?\nB: Готов. Из десяти проектов отобрали самый продуманный.\nA: Как разместят жителей?\nB: Сначала переедут в новые дома, стараемся, чтобы все были довольны. Старыми домами займутся эксперты.\nA: А движение? Там часто пробки.\nB: Решение есть: поток машин регулируют умные светофоры.\nA: Кто ведёт проект?\nB: Власти города. Решения ориентированы на нужды жителей, учтено всё, и люди сами активно включились.\nA: Желаю скорого успеха!",
+                "kk": "A: Ескі ауданның жоспары дайын ба?\nB: Дайын. Он жобадан ең мұқиятын іріктедік.\nA: Тұрғындар қалай орналасады?\nB: Алдымен жаңа үйге көшеді, бәрі риза болсын деп тырысамыз. Ескі үйлермен мамандар айналысады.\nA: Көлік ше? Онда жиі кептеліс.\nB: Шара бар: ақылды бағдаршам ағынды реттейді.\nA: Жобаны кім жетекшілік етеді?\nB: Қала әкімдігі. Шешім тұрғындар қажетіне бағдарланып, бәрі ескерілді, жұрттың белсенділігі де оянды.\nA: Тезірек сәтті болсын!",
+                "en": "A: Is the plan for the old district ready?\nB: It is. We selected the most careful one out of ten.\nA: How will residents be settled?\nB: They’ll move into new buildings first. We’re striving to satisfy everyone. Experts will deal with the old houses.\nA: And traffic? It’s often jammed there.\nB: We have a solution: smart lights to regulate the flow.\nA: Who’s leading the project?\nB: The city government. Decisions are guided by residents’ needs, everything is taken into account, and people’s enthusiasm has been stirred.\nA: I hope it succeeds soon!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "strategy-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "规划 — план (долгосрочный); 对策 — контрмера, решение; 筛选 — отбирать, отсеивать; 安置 — разместить, устроить.",
+                "kk": "规划 — ұзақ мерзімді жоспар; 对策 — қарсы шара; 筛选 — іріктеу; 安置 — орналастыру.",
+                "en": "规划 — long-term plan, to plan; 对策 — countermeasure; 筛选 — to screen, to select; 安置 — to find a place for, to settle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "规划",
+                    "kk": "规划",
+                    "en": "规划"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "对策",
+                    "kk": "对策",
+                    "en": "对策"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "筛选",
+                    "kk": "筛选",
+                    "en": "筛选"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "安置",
+                    "kk": "安置",
+                    "en": "安置"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "контрмера, решение",
+                    "kk": "қарсы шара",
+                    "en": "countermeasure"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "отбирать, отсеивать",
+                    "kk": "іріктеу",
+                    "en": "to screen, to select"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "разместить, устроить",
+                    "kk": "орналастыру",
+                    "en": "to find a place for, to settle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "план (долгосрочный)",
+                    "kk": "ұзақ мерзімді жоспар",
+                    "en": "long-term plan, to plan"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "strategy-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "В каком слове 调 читается diào?",
+                "kk": "Қай сөзде 调 diào деп оқылады?",
+                "en": "In which word is 调 read diào?"
+              },
+              "explanation": {
+                "ru": "调动 — diàodòng.",
+                "kk": "调动 — diàodòng.",
+                "en": "调动: diàodòng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "调动",
+                    "kk": "调动",
+                    "en": "调动"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "调节",
+                    "kk": "调节",
+                    "en": "调节"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "空调",
+                    "kk": "空调",
+                    "en": "空调"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "strategy-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стремимся к совершенству».",
+                "kk": "«Біз мінсіздікке ұмтыламыз» сөйлемін құрастырыңыз.",
+                "en": "Build “In our work we strive for perfection”."
+              },
+              "explanation": {
+                "ru": "力求 + цель.",
+                "kk": "力求 + мақсат.",
+                "en": "力求 + goal."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完美",
+                    "kk": "完美",
+                    "en": "完美"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "力求",
+                    "kk": "力求",
+                    "en": "力求"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在工作中",
+                    "kk": "在工作中",
+                    "en": "在工作中"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "strategy-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«План очень тщательный»: 计划很___。",
+                "kk": "«Жоспар өте мұқият»: 计划很___。",
+                "en": "“The plan is very thorough”: 计划很___。"
+              },
+              "explanation": {
+                "ru": "周密 — продуманный.",
+                "kk": "周密 — мұқият.",
+                "en": "周密: careful."
+              },
+              "kind": "gap",
+              "accepted": [
+                "周密",
+                "详细"
+              ]
+            },
+            {
+              "id": "strategy-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «регулировать».",
+                "kk": "Иероглифпен жазыңыз: «реттеу».",
+                "en": "Write in Chinese characters: “to regulate, to adjust”."
+              },
+              "explanation": {
+                "ru": "调节 (tiáojié) — регулировать.",
+                "kk": "调节 (tiáojié) — реттеу.",
+                "en": "调节 (tiáojié) — to regulate, to adjust."
+              },
+              "kind": "input",
+              "accepted": [
+                "调节"
+              ]
+            },
+            {
+              "id": "strategy-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我被调动到北京工作了。 Что случилось?",
+                "kk": "A: 我被调动到北京工作了。 Не болды?",
+                "en": "A: 我被调动到北京工作了。 What happened?"
+              },
+              "explanation": {
+                "ru": "调动 — перевести.",
+                "kk": "调动 — ауыстыру.",
+                "en": "调动: to transfer."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Его уволили",
+                    "kk": "Жұмыстан шықты",
+                    "en": "A was fired"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Его перевели в Пекин",
+                    "kk": "Бейжіңге ауыстырылды",
+                    "en": "A was transferred to Beijing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он едет в отпуск",
+                    "kk": "Демалысқа барады",
+                    "en": "A is going on holiday"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-solve",
+      "draft": {
+        "title": {
+          "ru": "Менять и убирать",
+          "kk": "Өзгерту және жою",
+          "en": "Change and remove"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить об устранении проблем.",
+                "kk": "Мақсат: мәселені жою туралы айту.",
+                "en": "Goal: talk about getting rid of problems."
+              },
+              "hanzi": "请帮我纠正发音。",
+              "pinyin": "Qǐng bāng wǒ jiūzhèng fāyīn.",
+              "translation": {
+                "ru": "Исправьте, пожалуйста, моё произношение.",
+                "kk": "Айтылымымды түзетіңізші.",
+                "en": "Please correct my pronunciation."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "排除",
+                  "pinyin": "páichú",
+                  "translation": {
+                    "ru": "исключить, устранить",
+                    "kk": "жоққа шығару, жою",
+                    "en": "to rule out, to remove"
+                  }
+                },
+                {
+                  "hanzi": "消除",
+                  "pinyin": "xiāochú",
+                  "translation": {
+                    "ru": "устранить, снять",
+                    "kk": "жою, сейілту",
+                    "en": "to eliminate, to dispel"
+                  }
+                },
+                {
+                  "hanzi": "摆脱",
+                  "pinyin": "bǎituō",
+                  "translation": {
+                    "ru": "избавиться, вырваться",
+                    "kk": "құтылу",
+                    "en": "to break away from"
+                  }
+                },
+                {
+                  "hanzi": "纠正",
+                  "pinyin": "jiūzhèng",
+                  "translation": {
+                    "ru": "исправить",
+                    "kk": "түзету",
+                    "en": "to correct"
+                  }
+                },
+                {
+                  "hanzi": "还原",
+                  "pinyin": "huányuán",
+                  "translation": {
+                    "ru": "восстановить (прежний вид)",
+                    "kk": "қалпына келтіру",
+                    "en": "to restore"
+                  }
+                },
+                {
+                  "hanzi": "精简",
+                  "pinyin": "jīngjiǎn",
+                  "translation": {
+                    "ru": "сократить, упростить",
+                    "kk": "ықшамдау",
+                    "en": "to streamline"
+                  }
+                },
+                {
+                  "hanzi": "推翻",
+                  "pinyin": "tuīfān",
+                  "translation": {
+                    "ru": "опровергнуть, свергнуть",
+                    "kk": "теріске шығару, құлату",
+                    "en": "to overturn, to overthrow"
+                  }
+                },
+                {
+                  "hanzi": "淘汰",
+                  "pinyin": "táotài",
+                  "translation": {
+                    "ru": "отсеять, вытеснить",
+                    "kk": "сұрыптап шығару",
+                    "en": "to eliminate (in competition)"
+                  }
+                },
+                {
+                  "hanzi": "释放",
+                  "pinyin": "shìfàng",
+                  "translation": {
+                    "ru": "освободить, высвободить",
+                    "kk": "босату, шығару",
+                    "en": "to release"
+                  }
+                },
+                {
+                  "hanzi": "放大",
+                  "pinyin": "fàngdà",
+                  "translation": {
+                    "ru": "увеличить",
+                    "kk": "үлкейту",
+                    "en": "to enlarge"
+                  }
+                },
+                {
+                  "hanzi": "收缩",
+                  "pinyin": "shōusuō",
+                  "translation": {
+                    "ru": "сжаться, сократиться",
+                    "kk": "жиырылу, қысқару",
+                    "en": "to contract, to shrink"
+                  }
+                },
+                {
+                  "hanzi": "加剧",
+                  "pinyin": "jiājù",
+                  "translation": {
+                    "ru": "обостриться",
+                    "kk": "асқыну",
+                    "en": "to intensify, to worsen"
+                  }
+                },
+                {
+                  "hanzi": "加工",
+                  "pinyin": "jiāgōng",
+                  "translation": {
+                    "ru": "обрабатывать",
+                    "kk": "өңдеу",
+                    "en": "to process"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "排除, 消除, 摆脱",
+                "kk": "排除, 消除, 摆脱",
+                "en": "排除, 消除, 摆脱"
+              },
+              "text": {
+                "ru": "排除可能 — исключить вариант, 排除故障 — устранить поломку; 消除误会 — снять недоразумение, 消除疲劳 — снять усталость; 摆脱压力 — вырваться из-под давления. 纠正错误 — исправить ошибку (改正 — свою). 被淘汰 — вылететь из соревнования или устареть. 释放压力 — сбросить напряжение, 释放人质 — освободить заложников. 矛盾加剧 — противоречия обострились (только о плохом). 食品加工 — обработка продуктов.",
+                "kk": "排除可能 — нұсқаны жоққа шығару, 排除故障 — ақауды жою; 消除误会 — түсініспеушілікті сейілту, 消除疲劳 — шаршауды басу; 摆脱压力 — қысымнан құтылу. 纠正错误 — қатені түзету (改正 — өзінікін). 被淘汰 — жарыстан шығу не ескіру. 释放压力 — қысымды шығару, 释放人质 — кепіл адамды босату. 矛盾加剧 — қайшылық асқынды (тек жаман туралы). 食品加工 — азық өңдеу.",
+                "en": "排除可能 is to rule out a possibility, 排除故障 to clear a fault; 消除误会 to clear up a misunderstanding, 消除疲劳 to relieve tiredness; 摆脱压力 to escape pressure. 纠正错误 is to correct a mistake (改正 for your own). 被淘汰 is knocked out or outdated. 释放压力 is to release stress, 释放人质 to free hostages. 矛盾加剧 is conflicts worsened (only bad things). 食品加工 is food processing."
+              },
+              "hanzi": "跑步可以释放压力。",
+              "pinyin": "Pǎobù kěyǐ shìfàng yālì.",
+              "translation": {
+                "ru": "Бег помогает сбросить напряжение.",
+                "kk": "Жүгіру қысымды шығаруға көмектеседі.",
+                "en": "Running helps release stress."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这张老照片能还原吗？\nB：可以，先扫描，放大以后慢慢加工。\nA：太好了！机器不是坏了吗？\nB：故障已经排除了。旧软件被淘汰了，新的程序很精简。\nA：听说你最近工作压力加剧了？\nB：是啊，公司要收缩业务。我每天跑步释放压力，消除疲劳。\nA：我也想摆脱手机，可是老师说我的计划不现实。\nB：那就推翻重来，纠正错误不丢人！",
+              "pinyin": "A: Zhè zhāng lǎo zhàopiàn néng huányuán ma?\nB: Kěyǐ, xiān sǎomiáo, fàngdà yǐhòu mànmān jiāgōng.\nA: Tài hǎo le! Jīqì bú shì huài le ma?\nB: Gùzhàng yǐjīng páichú le. Jiù ruǎnjiàn bèi táotài le, xīn de chéngxù hěn jīngjiǎn.\nA: Tīngshuō nǐ zuìjìn gōngzuò yālì jiājù le?\nB: Shì a, gōngsī yào shōusuō yèwù. Wǒ měi tiān pǎobù shìfàng yālì, xiāochú píláo.\nA: Wǒ yě xiǎng bǎituō shǒujī, kěshì lǎoshī shuō wǒ de jìhuà bù xiànshí.\nB: Nà jiù tuīfān chóng lái, jiūzhèng cuòwù bù diūrén!",
+              "translation": {
+                "ru": "A: Можно восстановить это старое фото?\nB: Да: отсканируем, увеличим и не спеша обработаем.\nA: Отлично! А аппарат разве не сломан?\nB: Поломку устранили. Старая программа ушла в прошлое, новая очень простая.\nA: Говорят, давление на работе усилилось?\nB: Да, компания сокращает дела. Я каждый день бегаю, чтобы снять напряжение и усталость.\nA: Я тоже хочу избавиться от телефона, но учитель говорит, что мой план нереален.\nB: Тогда отбрось его и начни заново, исправлять ошибки не стыдно!",
+                "kk": "A: Мына ескі суретті қалпына келтіруге бола ма?\nB: Болады: сканерлеп, үлкейтіп, асықпай өңдейміз.\nA: Керемет! Аппарат бұзылған жоқ па еді?\nB: Ақауы жойылды. Ескі бағдарлама қолданыстан шықты, жаңасы өте ықшам.\nA: Жұмыстағы қысым асқынды дейді ғой?\nB: Иә, компания ісін қысқартпақ. Күнде жүгіріп, қысым мен шаршауды шығарамын.\nA: Мен де телефоннан құтылғым келеді, бірақ мұғалім жоспарың шындыққа жанаспайды дейді.\nB: Онда бәрін тастап қайта баста, қатені түзету ұят емес!",
+                "en": "A: Can this old photo be restored?\nB: Yes. We scan it, enlarge it and process it slowly.\nA: Great! Wasn’t the machine broken?\nB: The fault’s been cleared. The old software has been replaced, and the new program is very streamlined.\nA: I hear the pressure at work has got worse?\nB: It has. The company is cutting back. I run every day to release stress and shake off tiredness.\nA: I want to break free of my phone too, but my teacher says my plan’s unrealistic.\nB: Then scrap it and start over. There’s no shame in correcting mistakes!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "solve-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "纠正 — исправить; 放大 — увеличить; 淘汰 — отсеять, вытеснить; 摆脱 — избавиться, вырваться.",
+                "kk": "纠正 — түзету; 放大 — үлкейту; 淘汰 — сұрыптап шығару; 摆脱 — құтылу.",
+                "en": "纠正 — to correct; 放大 — to enlarge; 淘汰 — to eliminate (in competition); 摆脱 — to break away from."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "纠正",
+                    "kk": "纠正",
+                    "en": "纠正"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "放大",
+                    "kk": "放大",
+                    "en": "放大"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "淘汰",
+                    "kk": "淘汰",
+                    "en": "淘汰"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "摆脱",
+                    "kk": "摆脱",
+                    "en": "摆脱"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "увеличить",
+                    "kk": "үлкейту",
+                    "en": "to enlarge"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "отсеять, вытеснить",
+                    "kk": "сұрыптап шығару",
+                    "en": "to eliminate (in competition)"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "избавиться, вырваться",
+                    "kk": "құтылу",
+                    "en": "to break away from"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "исправить",
+                    "kk": "түзету",
+                    "en": "to correct"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "solve-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Снять недоразумение»:",
+                "kk": "«Түсініспеушілікті сейілту»:",
+                "en": "“To clear up a misunderstanding”:"
+              },
+              "explanation": {
+                "ru": "消除 — устранить.",
+                "kk": "消除 — жою.",
+                "en": "消除: to dispel."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "放大误会",
+                    "kk": "放大误会",
+                    "en": "放大误会"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "加剧误会",
+                    "kk": "加剧误会",
+                    "en": "加剧误会"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "消除误会",
+                    "kk": "消除误会",
+                    "en": "消除误会"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "solve-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Полиция исключила эту возможность».",
+                "kk": "«Полиция бұл мүмкіндікті жоққа шығарды» сөйлемін құрастырыңыз.",
+                "en": "Build “The police ruled out this possibility”."
+              },
+              "explanation": {
+                "ru": "排除 + 可能.",
+                "kk": "排除 + 可能.",
+                "en": "排除 + 可能."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "可能",
+                    "kk": "可能",
+                    "en": "可能"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "这种",
+                    "kk": "这种",
+                    "en": "这种"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "排除了",
+                    "kk": "排除了",
+                    "en": "排除了"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "警察",
+                    "kk": "警察",
+                    "en": "警察"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "solve-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Учитель исправил мою ошибку»: 老师___了我的错误。",
+                "kk": "«Мұғалім қатемді түзетті»: 老师___了我的错误。",
+                "en": "“The teacher corrected my mistake”: 老师___了我的错误。"
+              },
+              "explanation": {
+                "ru": "纠正 — исправить.",
+                "kk": "纠正 — түзету.",
+                "en": "纠正: to correct."
+              },
+              "kind": "gap",
+              "accepted": [
+                "纠正",
+                "改正"
+              ]
+            },
+            {
+              "id": "solve-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «обрабатывать».",
+                "kk": "Иероглифпен жазыңыз: «өңдеу».",
+                "en": "Write in Chinese characters: “to process”."
+              },
+              "explanation": {
+                "ru": "加工 (jiāgōng) — обрабатывать.",
+                "kk": "加工 (jiāgōng) — өңдеу.",
+                "en": "加工 (jiāgōng) — to process."
+              },
+              "kind": "input",
+              "accepted": [
+                "加工"
+              ]
+            },
+            {
+              "id": "solve-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们队第一轮就被淘汰了。 Что с командой?",
+                "kk": "A: 我们队第一轮就被淘汰了。 Командаға не болды?",
+                "en": "A: 我们队第一轮就被淘汰了。 What happened to the team?"
+              },
+              "explanation": {
+                "ru": "被淘汰 — выбыть.",
+                "kk": "被淘汰 — шығып қалу.",
+                "en": "被淘汰: knocked out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Выбыла сразу",
+                    "kk": "Бірден шығып қалды",
+                    "en": "Knocked out at once"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Победила",
+                    "kk": "Жеңді",
+                    "en": "It won"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не приехала",
+                    "kk": "Келмеді",
+                    "en": "It didn’t come"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-measure",
+      "draft": {
+        "title": {
+          "ru": "Показать и воплотить",
+          "kk": "Көрсету және іске асыру",
+          "en": "Show and realize"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о соглашениях и результатах.",
+                "kk": "Мақсат: келісім мен нәтиже туралы айту.",
+                "en": "Goal: talk about agreements and results."
+              },
+              "hanzi": "双方达成了协议。",
+              "pinyin": "Shuāngfāng dáchéng le xiéyì.",
+              "translation": {
+                "ru": "Стороны достигли соглашения.",
+                "kk": "Тараптар келісімге келді.",
+                "en": "The two sides reached an agreement."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "达成",
+                  "pinyin": "dáchéng",
+                  "translation": {
+                    "ru": "достичь (соглашения)",
+                    "kk": "келісімге келу",
+                    "en": "to reach (an agreement)"
+                  }
+                },
+                {
+                  "hanzi": "落成",
+                  "pinyin": "luòchéng",
+                  "translation": {
+                    "ru": "быть построенным",
+                    "kk": "салынып біту",
+                    "en": "to be completed (building)"
+                  }
+                },
+                {
+                  "hanzi": "完毕",
+                  "pinyin": "wánbì",
+                  "translation": {
+                    "ru": "завершиться",
+                    "kk": "аяқталу",
+                    "en": "to be finished"
+                  }
+                },
+                {
+                  "hanzi": "遵循",
+                  "pinyin": "zūnxún",
+                  "translation": {
+                    "ru": "следовать (принципу)",
+                    "kk": "ұстану (қағида)",
+                    "en": "to follow, to abide by"
+                  }
+                },
+                {
+                  "hanzi": "施加",
+                  "pinyin": "shījiā",
+                  "translation": {
+                    "ru": "оказывать (давление)",
+                    "kk": "жасау (қысым)",
+                    "en": "to exert (pressure)"
+                  }
+                },
+                {
+                  "hanzi": "施展",
+                  "pinyin": "shīzhǎn",
+                  "translation": {
+                    "ru": "проявить (талант)",
+                    "kk": "көрсету (қабілет)",
+                    "en": "to give play to"
+                  }
+                },
+                {
+                  "hanzi": "赋予",
+                  "pinyin": "fùyǔ",
+                  "translation": {
+                    "ru": "наделить",
+                    "kk": "беру (құқық, мән)",
+                    "en": "to endow with"
+                  }
+                },
+                {
+                  "hanzi": "蕴藏",
+                  "pinyin": "yùncáng",
+                  "translation": {
+                    "ru": "таить в себе",
+                    "kk": "қойнауында сақтау",
+                    "en": "to hold in store"
+                  }
+                },
+                {
+                  "hanzi": "酝酿",
+                  "pinyin": "yùnniàng",
+                  "translation": {
+                    "ru": "вынашивать (идею), назревать",
+                    "kk": "пісіп-жетілу (ой)",
+                    "en": "to brew, to deliberate"
+                  }
+                },
+                {
+                  "hanzi": "增添",
+                  "pinyin": "zēngtiān",
+                  "translation": {
+                    "ru": "добавить",
+                    "kk": "қосу",
+                    "en": "to add"
+                  }
+                },
+                {
+                  "hanzi": "展示",
+                  "pinyin": "zhǎnshì",
+                  "translation": {
+                    "ru": "показать, выставить",
+                    "kk": "көрсету",
+                    "en": "to display, to show"
+                  }
+                },
+                {
+                  "hanzi": "展现",
+                  "pinyin": "zhǎnxiàn",
+                  "translation": {
+                    "ru": "раскрыться, предстать",
+                    "kk": "көз алдына келу",
+                    "en": "to unfold, to emerge"
+                  }
+                },
+                {
+                  "hanzi": "呈现",
+                  "pinyin": "chéngxiàn",
+                  "translation": {
+                    "ru": "представать, являть",
+                    "kk": "көрініс табу",
+                    "en": "to present, to appear"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "展示, 展现, 呈现",
+                "kk": "展示, 展现, 呈现",
+                "en": "展示, 展现, 呈现"
+              },
+              "text": {
+                "ru": "展示 — человек показывает: 展示作品; 展现 — раскрывать взгляду, часто абстрактное: 展现才华; 呈现 — картина сама предстаёт: 呈现出新面貌. 达成协议 — прийти к соглашению. 对…施加压力 — давить на кого. 施展才华 — проявить талант. 赋予…权利 — наделить правом. 遵循规律 — следовать закономерностям. 准备完毕 — всё готово. 大楼落成 — здание сдано. 增添色彩 — добавить красок.",
+                "kk": "展示 — адам көрсетеді: 展示作品; 展现 — көзге ашу, көбіне дерексіз: 展现才华; 呈现 — көрініс өзі пайда болады: 呈现出新面貌. 达成协议 — келісімге келу. 对…施加压力 — қысым жасау. 施展才华 — қабілетін көрсету. 赋予…权利 — құқық беру. 遵循规律 — заңдылықты ұстану. 准备完毕 — бәрі дайын. 大楼落成 — ғимарат салынып бітті. 增添色彩 — өң беру.",
+                "en": "展示 is when someone shows: 展示作品; 展现 is to unfold, often abstract: 展现才华; 呈现 is when a scene presents itself: 呈现出新面貌. 达成协议 is to reach agreement. 对…施加压力 is to put pressure on. 施展才华 is to put one’s talent to use. 赋予…权利 is to grant a right. 遵循规律 is to follow the laws of. 准备完毕 is all ready. 大楼落成 is the building is complete. 增添色彩 is to add colour."
+              },
+              "hanzi": "他的作品展现了生活的美。",
+              "pinyin": "Tā de zuòpǐn zhǎnxiàn le shēnghuó de měi.",
+              "translation": {
+                "ru": "Его работы раскрывают красоту жизни.",
+                "kk": "Шығармалары өмір сұлулығын ашады.",
+                "en": "His works reveal the beauty of life."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：新的文化中心终于落成了！\nB：真漂亮，给城市增添了不少色彩！\nA：听说这个想法酝酿了十年？\nB：对。去年双方才达成协议，没有人施加压力，一切遵循大家的意见。\nA：里面展示什么？\nB：本地年轻人的作品。这里让他们施展才华，展现自己。\nA：这些旧材料也被赋予了新的意义！\nB：是啊，民间蕴藏着很多好东西。你看，大厅呈现出传统的样子。\nA：准备完毕，开门吧！",
+              "pinyin": "A: Xīn de wénhuà zhōngxīn zhōngyú luòchéng le!\nB: Zhēn piàoliang, gěi chéngshì zēngtiān le bù shǎo sècǎi!\nA: Tīngshuō zhège xiǎngfǎ yùnniàng le shí nián?\nB: Duì. Qùnián shuāngfāng cái dáchéng xiéyì, méiyǒu rén shījiā yālì, yíqiè zūnxún dàjiā de yìjiàn.\nA: Lǐmiàn zhǎnshì shénme?\nB: Běndì niánqīng rén de zuòpǐn. Zhèli ràng tāmen shīzhǎn cáihuá, zhǎnxiàn zìjǐ.\nA: Zhèxiē jiù cáiliào yě bèi fùyǔ le xīn de yìyì!\nB: Shì a, mínjiān yùncángzhe hěn duō hǎo dōngxi. Nǐ kàn, dàtīng chéngxiàn chū chuántǒng de yàngzi.\nA: Zhǔnbèi wánbì, kāi mén ba!",
+              "translation": {
+                "ru": "A: Новый культурный центр наконец построен!\nB: Какой красивый, городу прибавилось красок!\nA: Говорят, идею вынашивали десять лет?\nB: Да. Только в прошлом году стороны договорились: никто не давил, во всём следовали мнению людей.\nA: Что внутри показывают?\nB: Работы местной молодёжи. Здесь они могут проявить талант и раскрыть себя.\nA: И старые материалы получили новый смысл!\nB: Да, в народе таится много хорошего. Смотри, зал предстаёт в традиционном виде.\nA: Всё готово, открываем двери!",
+                "kk": "A: Жаңа мәдениет орталығы ақыры салынып бітті!\nB: Әдемі екен, қалаға өң қосты!\nA: Бұл ой он жыл пісіп-жетілді дейді ғой?\nB: Иә. Тараптар былтыр ғана келісті, ешкім қысым жасамады, бәрі жұрт пікірімен болды.\nA: Ішінде не көрсетіледі?\nB: Жергілікті жастардың жұмыстары. Мұнда олар қабілетін көрсетіп, өзін ашады.\nA: Ескі материалдарға да жаңа мән берілген!\nB: Иә, халық қойнауында жақсы нәрсе көп. Қара, зал дәстүрлі кейіпте.\nA: Бәрі дайын, есікті ашайық!",
+                "en": "A: The new cultural centre is finally complete!\nB: It’s beautiful, and adds a lot of colour to the city!\nA: I hear the idea was brewing for ten years?\nB: Yes. The two sides only reached agreement last year. No one exerted pressure, and everything followed people’s wishes.\nA: What’s on display?\nB: Works by local young people. Here they can use their talents and show who they are.\nA: Even the old materials have been given new meaning!\nB: Yes, there’s so much good hidden among ordinary people. Look, the hall has a traditional look.\nA: All ready. Let’s open the doors!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "measure-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "落成 — быть построенным; 增添 — добавить; 展示 — показать, выставить; 遵循 — следовать (принципу).",
+                "kk": "落成 — салынып біту; 增添 — қосу; 展示 — көрсету; 遵循 — ұстану (қағида).",
+                "en": "落成 — to be completed (building); 增添 — to add; 展示 — to display, to show; 遵循 — to follow, to abide by."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "落成",
+                    "kk": "落成",
+                    "en": "落成"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "增添",
+                    "kk": "增添",
+                    "en": "增添"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "展示",
+                    "kk": "展示",
+                    "en": "展示"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "遵循",
+                    "kk": "遵循",
+                    "en": "遵循"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "добавить",
+                    "kk": "қосу",
+                    "en": "to add"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "показать, выставить",
+                    "kk": "көрсету",
+                    "en": "to display, to show"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "следовать (принципу)",
+                    "kk": "ұстану (қағида)",
+                    "en": "to follow, to abide by"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "быть построенным",
+                    "kk": "салынып біту",
+                    "en": "to be completed (building)"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "measure-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Оказывать давление:",
+                "kk": "Қысым жасау:",
+                "en": "To put on pressure:"
+              },
+              "explanation": {
+                "ru": "施加 + 压力; 施展 + 才华.",
+                "kk": "施加 + 压力; 施展 + 才华.",
+                "en": "施加 + 压力; 施展 + 才华."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "施展压力",
+                    "kk": "施展压力",
+                    "en": "施展压力"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "施加压力",
+                    "kk": "施加压力",
+                    "en": "施加压力"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "蕴藏压力",
+                    "kk": "蕴藏压力",
+                    "en": "蕴藏压力"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "measure-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Цветы добавили комнате красок».",
+                "kk": "«Гүлдер бөлмеге өң қосты» сөйлемін құрастырыңыз.",
+                "en": "Build “The flowers added colour to the room”."
+              },
+              "explanation": {
+                "ru": "给 + чему + 增添.",
+                "kk": "给 + неге + 增添.",
+                "en": "给 + what + 增添."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "色彩",
+                    "kk": "色彩",
+                    "en": "色彩"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "增添了",
+                    "kk": "增添了",
+                    "en": "增添了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "给房间",
+                    "kk": "给房间",
+                    "en": "给房间"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "鲜花",
+                    "kk": "鲜花",
+                    "en": "鲜花"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "measure-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Стороны достигли соглашения»: 双方___了协议。",
+                "kk": "«Тараптар келісімге келді»: 双方___了协议。",
+                "en": "“The two sides reached an agreement”: 双方___了协议。"
+              },
+              "explanation": {
+                "ru": "达成协议.",
+                "kk": "达成协议.",
+                "en": "达成协议."
+              },
+              "kind": "gap",
+              "accepted": [
+                "达成"
+              ]
+            },
+            {
+              "id": "measure-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «достичь (соглашения)».",
+                "kk": "Иероглифпен жазыңыз: «келісімге келу».",
+                "en": "Write in Chinese characters: “to reach (an agreement)”."
+              },
+              "explanation": {
+                "ru": "达成 (dáchéng) — достичь (соглашения).",
+                "kk": "达成 (dáchéng) — келісімге келу.",
+                "en": "达成 (dáchéng) — to reach (an agreement)."
+              },
+              "kind": "input",
+              "accepted": [
+                "达成"
+              ]
+            },
+            {
+              "id": "measure-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 检查完毕，可以出发。 Что с проверкой?",
+                "kk": "A: 检查完毕，可以出发。 Тексеру қалай?",
+                "en": "A: 检查完毕，可以出发。 How’s the check going?"
+              },
+              "explanation": {
+                "ru": "完毕 — завершено.",
+                "kk": "完毕 — аяқталды.",
+                "en": "完毕: finished."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Ещё идёт",
+                    "kk": "Әлі жүріп жатыр",
+                    "en": "Still going on"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отменена",
+                    "kk": "Тоқтатылды",
+                    "en": "Cancelled"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Закончена",
+                    "kk": "Аяқталды",
+                    "en": "Finished"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-principle",
+      "draft": {
+        "title": {
+          "ru": "Суть и направление",
+          "kk": "Мән мен бағыт",
+          "en": "Essence and direction"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассуждать о культуре и тенденциях.",
+                "kk": "Мақсат: мәдениет пен үрдіс туралы пікір айту.",
+                "en": "Goal: discuss culture and trends."
+              },
+              "hanzi": "别只看外表。",
+              "pinyin": "Bié zhǐ kàn wàibiǎo.",
+              "translation": {
+                "ru": "Не суди только по внешности.",
+                "kk": "Тек сырт келбетіне қарама.",
+                "en": "Don’t judge only by appearances."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "原理",
+                  "pinyin": "yuánlǐ",
+                  "translation": {
+                    "ru": "принцип (действия)",
+                    "kk": "қағида, принцип",
+                    "en": "principle"
+                  }
+                },
+                {
+                  "hanzi": "原始",
+                  "pinyin": "yuánshǐ",
+                  "translation": {
+                    "ru": "первобытный, исходный",
+                    "kk": "алғашқы, бастапқы",
+                    "en": "primitive, original"
+                  }
+                },
+                {
+                  "hanzi": "主义",
+                  "pinyin": "zhǔyì",
+                  "translation": {
+                    "ru": "-изм, доктрина",
+                    "kk": "-изм, ілім",
+                    "en": "-ism, doctrine"
+                  }
+                },
+                {
+                  "hanzi": "主流",
+                  "pinyin": "zhǔliú",
+                  "translation": {
+                    "ru": "основное течение",
+                    "kk": "негізгі ағым",
+                    "en": "mainstream"
+                  }
+                },
+                {
+                  "hanzi": "内涵",
+                  "pinyin": "nèihán",
+                  "translation": {
+                    "ru": "содержание, глубина",
+                    "kk": "ішкі мазмұн",
+                    "en": "inner meaning, depth"
+                  }
+                },
+                {
+                  "hanzi": "内在",
+                  "pinyin": "nèizài",
+                  "translation": {
+                    "ru": "внутренний",
+                    "kk": "ішкі",
+                    "en": "inner, intrinsic"
+                  }
+                },
+                {
+                  "hanzi": "外表",
+                  "pinyin": "wàibiǎo",
+                  "translation": {
+                    "ru": "внешность",
+                    "kk": "сырт келбет",
+                    "en": "appearance"
+                  }
+                },
+                {
+                  "hanzi": "外界",
+                  "pinyin": "wàijiè",
+                  "translation": {
+                    "ru": "внешний мир",
+                    "kk": "сыртқы орта",
+                    "en": "the outside world"
+                  }
+                },
+                {
+                  "hanzi": "固有",
+                  "pinyin": "gùyǒu",
+                  "translation": {
+                    "ru": "присущий",
+                    "kk": "тән",
+                    "en": "inherent"
+                  }
+                },
+                {
+                  "hanzi": "倾向",
+                  "pinyin": "qīngxiàng",
+                  "translation": {
+                    "ru": "тенденция, склоняться",
+                    "kk": "бейімділік, үрдіс",
+                    "en": "tendency, to be inclined to"
+                  }
+                },
+                {
+                  "hanzi": "倾斜",
+                  "pinyin": "qīngxié",
+                  "translation": {
+                    "ru": "наклоняться",
+                    "kk": "қисаю, ойысу",
+                    "en": "to lean, to tilt"
+                  }
+                },
+                {
+                  "hanzi": "潮流",
+                  "pinyin": "cháoliú",
+                  "translation": {
+                    "ru": "течение, тренд",
+                    "kk": "ағым, тренд",
+                    "en": "trend, tide"
+                  }
+                },
+                {
+                  "hanzi": "多元化",
+                  "pinyin": "duōyuánhuà",
+                  "translation": {
+                    "ru": "разнообразие, многополярный",
+                    "kk": "сан алуандық",
+                    "en": "diversity, diversified"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "内在 ↔ 外在; -主义, -化",
+                "kk": "内在 ↔ 外在; -主义, -化",
+                "en": "内在 ↔ 外在; -主义, -化"
+              },
+              "text": {
+                "ru": "内在美 — внутренняя красота, 外表 — внешность. 有内涵 — содержательный. Суффиксы: 主义 — «-изм»: 现实主义 — реализм, 理想主义 — идеализм; 化 — «превращение»: 多元化, 现代化. 倾向于 + действие — склоняться к: 我倾向于同意. 倾斜 — крен здания или политики. 赶潮流 — гнаться за модой, 主流 — то, чего держится большинство. 工作原理 — принцип работы. 受外界影响 — под внешним влиянием.",
+                "kk": "内在美 — ішкі сұлулық, 外表 — сырт келбет. 有内涵 — мазмұнды. Жұрнақтар: 主义 — «-изм»: 现实主义 — реализм, 理想主义 — идеализм; 化 — «айналу»: 多元化, 现代化. 倾向于 + әрекет — бейім болу: 我倾向于同意. 倾斜 — ғимарат не саясаттың ойысуы. 赶潮流 — сәнге еру, 主流 — көпшілік ұстанатын бағыт. 工作原理 — жұмыс қағидасы. 受外界影响 — сырттан әсер алу.",
+                "en": "内在美 is inner beauty, 外表 outer looks. 有内涵 is having depth. Suffixes: 主义 is “-ism”: 现实主义 realism, 理想主义 idealism; 化 is “-ization”: 多元化, 现代化. 倾向于 + action is to lean towards: 我倾向于同意. 倾斜 is for tilting buildings or policy. 赶潮流 is to follow fashion, 主流 what most people hold. 工作原理 is how something works. 受外界影响 is influenced by the outside."
+              },
+              "hanzi": "我倾向于第二种方案。",
+              "pinyin": "Wǒ qīngxiàng yú dì èr zhǒng fāng’àn.",
+              "translation": {
+                "ru": "Я склоняюсь ко второму варианту.",
+                "kk": "Мен екінші нұсқаға бейіммін.",
+                "en": "I lean towards the second plan."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你觉得这位画家怎么样？\nB：他不赶潮流，也不受外界影响。\nA：可是他的画很难懂，看起来有点儿原始。\nB：别只看外表！他的画很有内涵。现实主义虽然是主流，但是现在艺术越来越多元化。\nA：这座房子怎么是倾斜的？\nB：他想表现内在的不安。\nA：哦！那我倾向于同意你的看法。\nB：打破固有的习惯，也是艺术的原理之一。",
+              "pinyin": "A: Nǐ juéde zhè wèi huàjiā zěnmeyàng?\nB: Tā bù gǎn cháoliú, yě bú shòu wàijiè yǐngxiǎng.\nA: Kěshì tā de huà hěn nán dǒng, kàn qǐlai yǒudiǎnr yuánshǐ.\nB: Bié zhǐ kàn wàibiǎo! Tā de huà hěn yǒu nèihán. Xiànshí zhǔyì suīrán shì zhǔliú, dànshì xiànzài yìshù yuè lái yuè duōyuánhuà.\nA: Zhè zuò fángzi zěnme shì qīngxié de?\nB: Tā xiǎng biǎoxiàn nèizài de bù’ān.\nA: Ò! Nà wǒ qīngxiàng yú tóngyì nǐ de kànfǎ.\nB: Dǎpò gùyǒu de xíguàn, yě shì yìshù de yuánlǐ zhī yī.",
+              "translation": {
+                "ru": "A: Как тебе этот художник?\nB: Он не гонится за модой и не поддаётся внешнему влиянию.\nA: Но его картины трудно понять, они немного первобытные.\nB: Не суди по внешнему виду! В них есть глубина. Реализм хоть и главное течение, но искусство всё разнообразнее.\nA: А почему этот дом наклонён?\nB: Он хочет передать внутреннюю тревогу.\nA: О! Тогда я склонен согласиться.\nB: Ломать укоренившиеся привычки тоже один из принципов искусства.",
+                "kk": "A: Бұл суретші қалай деп ойлайсың?\nB: Ол сәнге ермейді, сырттан әсер алмайды.\nA: Бірақ суреттері түсініксіз, біраз қарабайыр көрінеді.\nB: Сыртына ғана қарама! Мазмұны терең. Реализм негізгі ағым болғанымен, қазір өнер барған сайын сан алуан.\nA: Мына үй неге қисайған?\nB: Ішкі мазасыздықты көрсеткісі келген.\nA: О! Онда пікіріңе қосылуға бейіммін.\nB: Сіңген әдетті бұзу да өнер қағидаларының бірі.",
+                "en": "A: What do you think of this painter?\nB: He doesn’t chase trends and isn’t swayed by the outside world.\nA: But his paintings are hard to understand and look a bit primitive.\nB: Don’t just look at the surface! They have real depth. Realism may be the mainstream, but art is getting more diverse.\nA: Why is this house leaning?\nB: He wants to express inner unease.\nA: Oh! Then I’m inclined to agree with you.\nB: Breaking ingrained habits is one of the principles of art too."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "principle-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "外表 — внешность; 主流 — основное течение; 潮流 — течение, тренд; 内涵 — содержание, глубина.",
+                "kk": "外表 — сырт келбет; 主流 — негізгі ағым; 潮流 — ағым, тренд; 内涵 — ішкі мазмұн.",
+                "en": "外表 — appearance; 主流 — mainstream; 潮流 — trend, tide; 内涵 — inner meaning, depth."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "外表",
+                    "kk": "外表",
+                    "en": "外表"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "主流",
+                    "kk": "主流",
+                    "en": "主流"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "潮流",
+                    "kk": "潮流",
+                    "en": "潮流"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "内涵",
+                    "kk": "内涵",
+                    "en": "内涵"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "основное течение",
+                    "kk": "негізгі ағым",
+                    "en": "mainstream"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "течение, тренд",
+                    "kk": "ағым, тренд",
+                    "en": "trend, tide"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "содержание, глубина",
+                    "kk": "ішкі мазмұн",
+                    "en": "inner meaning, depth"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "внешность",
+                    "kk": "сырт келбет",
+                    "en": "appearance"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "principle-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Реализм» по-китайски:",
+                "kk": "«Реализм» қытайша:",
+                "en": "“Realism” in Chinese:"
+              },
+              "explanation": {
+                "ru": "主义 — «-изм».",
+                "kk": "主义 — «-изм».",
+                "en": "主义 = “-ism”."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "现实主义",
+                    "kk": "现实主义",
+                    "en": "现实主义"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "现实外界",
+                    "kk": "现实外界",
+                    "en": "现实外界"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "现实倾斜",
+                    "kk": "现实倾斜",
+                    "en": "现实倾斜"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "principle-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я склоняюсь ко второму варианту».",
+                "kk": "«Мен екінші нұсқаға бейіммін» сөйлемін құрастырыңыз.",
+                "en": "Build “I lean towards the second option”."
+              },
+              "explanation": {
+                "ru": "倾向于 + выбор.",
+                "kk": "倾向于 + таңдау.",
+                "en": "倾向于 + choice."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "方案",
+                    "kk": "方案",
+                    "en": "方案"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "第二种",
+                    "kk": "第二种",
+                    "en": "第二种"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "倾向于",
+                    "kk": "倾向于",
+                    "en": "倾向于"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "principle-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не смотри только на внешность»: 不要只看___。",
+                "kk": "«Тек сырт келбетіне қарама»: 不要只看___。",
+                "en": "“Don’t look only at appearances”: 不要只看___。"
+              },
+              "explanation": {
+                "ru": "外表 — внешность.",
+                "kk": "外表 — сырт келбет.",
+                "en": "外表: appearance."
+              },
+              "kind": "gap",
+              "accepted": [
+                "外表",
+                "表面"
+              ]
+            },
+            {
+              "id": "principle-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «принцип (действия)».",
+                "kk": "Иероглифпен жазыңыз: «қағида, принцип».",
+                "en": "Write in Chinese characters: “principle”."
+              },
+              "explanation": {
+                "ru": "原理 (yuánlǐ) — принцип (действия).",
+                "kk": "原理 (yuánlǐ) — қағида, принцип.",
+                "en": "原理 (yuánlǐ) — principle."
+              },
+              "kind": "input",
+              "accepted": [
+                "原理"
+              ]
+            },
+            {
+              "id": "principle-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 她喜欢赶潮流。 Какая она?",
+                "kk": "A: 她喜欢赶潮流。 Ол қандай?",
+                "en": "A: 她喜欢赶潮流。 What’s she like?"
+              },
+              "explanation": {
+                "ru": "赶潮流 — следовать моде.",
+                "kk": "赶潮流 — сәнге еру.",
+                "en": "赶潮流: to follow trends."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Любит старину",
+                    "kk": "Ескіні ұнатады",
+                    "en": "Loves old things"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Следит за модой",
+                    "kk": "Сәнге ереді",
+                    "en": "Follows trends"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Боится воды",
+                    "kk": "Судан қорқады",
+                    "en": "Is afraid of water"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-study2",
+      "draft": {
+        "title": {
+          "ru": "Метод",
+          "kk": "Әдіс",
+          "en": "Method"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, как ведётся исследование.",
+                "kk": "Мақсат: зерттеудің қалай жүретінін айту.",
+                "en": "Goal: explain how research is done."
+              },
+              "hanzi": "请列举三个案例。",
+              "pinyin": "Qǐng lièjǔ sān ge ànlì.",
+              "translation": {
+                "ru": "Приведите три примера.",
+                "kk": "Үш мысал келтіріңіз.",
+                "en": "Please list three cases."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "考察",
+                  "pinyin": "kǎochá",
+                  "translation": {
+                    "ru": "обследовать, изучать на месте",
+                    "kk": "барып зерттеу",
+                    "en": "to investigate on the spot"
+                  }
+                },
+                {
+                  "hanzi": "考古",
+                  "pinyin": "kǎogǔ",
+                  "translation": {
+                    "ru": "археология",
+                    "kk": "археология",
+                    "en": "archaeology"
+                  }
+                },
+                {
+                  "hanzi": "目睹",
+                  "pinyin": "mùdǔ",
+                  "translation": {
+                    "ru": "видеть своими глазами",
+                    "kk": "өз көзімен көру",
+                    "en": "to witness"
+                  }
+                },
+                {
+                  "hanzi": "辨认",
+                  "pinyin": "biànrèn",
+                  "translation": {
+                    "ru": "опознать, различить",
+                    "kk": "ажырату, тану",
+                    "en": "to identify"
+                  }
+                },
+                {
+                  "hanzi": "列举",
+                  "pinyin": "lièjǔ",
+                  "translation": {
+                    "ru": "перечислить",
+                    "kk": "тізіп айту",
+                    "en": "to list"
+                  }
+                },
+                {
+                  "hanzi": "演绎",
+                  "pinyin": "yǎnyì",
+                  "translation": {
+                    "ru": "дедукция; исполнять",
+                    "kk": "дедукция; орындау",
+                    "en": "deduction; to interpret"
+                  }
+                },
+                {
+                  "hanzi": "运算",
+                  "pinyin": "yùnsuàn",
+                  "translation": {
+                    "ru": "вычисление",
+                    "kk": "есептеу",
+                    "en": "calculation"
+                  }
+                },
+                {
+                  "hanzi": "技巧",
+                  "pinyin": "jìqiǎo",
+                  "translation": {
+                    "ru": "приём, техника",
+                    "kk": "тәсіл, шеберлік",
+                    "en": "technique, skill"
+                  }
+                },
+                {
+                  "hanzi": "案例",
+                  "pinyin": "ànlì",
+                  "translation": {
+                    "ru": "пример, случай",
+                    "kk": "нақты мысал",
+                    "en": "case, example"
+                  }
+                },
+                {
+                  "hanzi": "器材",
+                  "pinyin": "qìcái",
+                  "translation": {
+                    "ru": "аппаратура, оборудование",
+                    "kk": "құрал-жабдық",
+                    "en": "equipment"
+                  }
+                },
+                {
+                  "hanzi": "间接",
+                  "pinyin": "jiànjiē",
+                  "translation": {
+                    "ru": "косвенный",
+                    "kk": "жанама",
+                    "en": "indirect"
+                  }
+                },
+                {
+                  "hanzi": "借助",
+                  "pinyin": "jièzhù",
+                  "translation": {
+                    "ru": "с помощью",
+                    "kk": "…көмегімен",
+                    "en": "with the help of"
+                  }
+                },
+                {
+                  "hanzi": "寻觅",
+                  "pinyin": "xúnmì",
+                  "translation": {
+                    "ru": "искать",
+                    "kk": "іздеу",
+                    "en": "to seek"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "借助 + инструмент; 直接 ↔ 间接",
+                "kk": "借助 + құрал; 直接 ↔ 间接",
+                "en": "借助 + tool; 直接 ↔ 间接"
+              },
+              "text": {
+                "ru": "借助电脑分析 — анализировать с помощью компьютера. 间接 jiàn (4-й тон!) — косвенный, 直接 — прямой. 考察 — научная поездка, 观察 — наблюдать, 考试 — экзамен. 亲眼目睹 — увидеть своими глазами. 演绎 — и «дедукция», и «исполнить роль, песню». 辨认字迹 — разобрать почерк. 学习技巧 — приёмы учёбы. 体育器材 — спортинвентарь. 寻觅 — книжное 寻找.",
+                "kk": "借助电脑分析 — компьютер көмегімен талдау. 间接 jiàn (4-тон!) — жанама, 直接 — тікелей. 考察 — ғылыми сапар, 观察 — бақылау, 考试 — емтихан. 亲眼目睹 — өз көзімен көру. 演绎 — «дедукция» да, «рөл, ән орындау» да. 辨认字迹 — жазуды ажырату. 学习技巧 — оқу тәсілдері. 体育器材 — спорт құралдары. 寻觅 — 寻找 сөзінің кітаби түрі.",
+                "en": "借助电脑分析 is to analyse with a computer. 间接 jiàn (4th tone!) is indirect, 直接 direct. 考察 is a field study, 观察 to observe, 考试 an exam. 亲眼目睹 is to see with one’s own eyes. 演绎 is both “deduction” and “to perform a role or song”. 辨认字迹 is to make out handwriting. 学习技巧 are study skills. 体育器材 is sports equipment. 寻觅 is literary for 寻找."
+              },
+              "hanzi": "我亲眼目睹了这一切。",
+              "pinyin": "Wǒ qīnyǎn mùdǔ le zhè yíqiè.",
+              "translation": {
+                "ru": "Я видел всё это своими глазами.",
+                "kk": "Мұның бәрін өз көзіммен көрдім.",
+                "en": "I saw it all with my own eyes."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你暑假去哪儿考察了？\nB：跟考古队去了西安，寻觅古城的墙。\nA：找到了吗？\nB：找到了！我亲眼目睹了出土的过程，太激动了！\nA：那些古字怎么辨认？\nB：借助专业器材，还要有技巧。老师给我们列举了很多案例。\nA：年代是怎么知道的？\nB：有直接的证据，也有间接的。用电脑运算，再一步步演绎。\nA：听得我也想学考古了！",
+              "pinyin": "A: Nǐ shǔjià qù nǎr kǎochá le?\nB: Gēn kǎogǔ duì qù le Xī’ān, xúnmì gǔchéng de qiáng.\nA: Zhǎo dào le ma?\nB: Zhǎo dào le! Wǒ qīnyǎn mùdǔ le chūtǔ de guòchéng, tài jīdòng le!\nA: Nàxiē gǔ zì zěnme biànrèn?\nB: Jièzhù zhuānyè qìcái, hái yào yǒu jìqiǎo. Lǎoshī gěi wǒmen lièjǔ le hěn duō ànlì.\nA: Niándài shì zěnme zhīdào de?\nB: Yǒu zhíjiē de zhèngjù, yě yǒu jiànjiē de. Yòng diànnǎo yùnsuàn, zài yí bù bù yǎnyì.\nA: Tīng de wǒ yě xiǎng xué kǎogǔ le!",
+              "translation": {
+                "ru": "A: Куда ты ездил в экспедицию летом?\nB: С археологами в Сиань, искали стену древнего города.\nA: Нашли?\nB: Нашли! Я своими глазами видел раскопки, так волнительно!\nA: А как разбирают древние знаки?\nB: С помощью профессиональной аппаратуры, и нужна сноровка. Учитель привёл нам много примеров.\nA: Как узнали эпоху?\nB: Есть прямые доказательства и косвенные. Считаем на компьютере и шаг за шагом выводим.\nA: Мне тоже захотелось изучать археологию!",
+                "kk": "A: Жазда зерттеуге қайда бардың?\nB: Археологтармен Сианьға, көне қала қабырғасын іздедік.\nA: Таптыңдар ма?\nB: Таптық! Қазылып шыққанын өз көзіммен көрдім, қатты толқыдым!\nA: Көне жазуды қалай ажыратады?\nB: Арнайы құралдардың көмегімен, шеберлік те керек. Мұғалім көп мысал келтірді.\nA: Дәуірін қалай білдіңдер?\nB: Тікелей де, жанама да дәлел бар. Компьютермен есептеп, қадамдап қорытамыз.\nA: Менің де археология оқығым келіп кетті!",
+                "en": "A: Where did you do fieldwork in the summer?\nB: I went to Xi’an with an archaeology team to look for the ancient city’s wall.\nA: Did you find it?\nB: We did! I saw it being unearthed with my own eyes. So exciting!\nA: How do you identify the ancient characters?\nB: With the help of professional equipment, plus technique. Our teacher listed many cases.\nA: How do you know the period?\nB: There’s direct evidence and indirect evidence. We calculate by computer, then deduce step by step.\nA: Now I want to study archaeology too!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "study2-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "考古 — археология; 目睹 — видеть своими глазами; 案例 — пример, случай; 器材 — аппаратура, оборудование.",
+                "kk": "考古 — археология; 目睹 — өз көзімен көру; 案例 — нақты мысал; 器材 — құрал-жабдық.",
+                "en": "考古 — archaeology; 目睹 — to witness; 案例 — case, example; 器材 — equipment."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "考古",
+                    "kk": "考古",
+                    "en": "考古"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "目睹",
+                    "kk": "目睹",
+                    "en": "目睹"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "案例",
+                    "kk": "案例",
+                    "en": "案例"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "器材",
+                    "kk": "器材",
+                    "en": "器材"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "видеть своими глазами",
+                    "kk": "өз көзімен көру",
+                    "en": "to witness"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "пример, случай",
+                    "kk": "нақты мысал",
+                    "en": "case, example"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "аппаратура, оборудование",
+                    "kk": "құрал-жабдық",
+                    "en": "equipment"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "археология",
+                    "kk": "археология",
+                    "en": "archaeology"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "study2-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Противоположность 直接:",
+                "kk": "直接 сөзінің қарама-қарсысы:",
+                "en": "The opposite of 直接:"
+              },
+              "explanation": {
+                "ru": "间接 — косвенный.",
+                "kk": "间接 — жанама.",
+                "en": "间接: indirect."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "借助",
+                    "kk": "借助",
+                    "en": "借助"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "演绎",
+                    "kk": "演绎",
+                    "en": "演绎"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "间接",
+                    "kk": "间接",
+                    "en": "间接"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "study2-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он читает с помощью словаря».",
+                "kk": "«Ол сөздік көмегімен оқиды» сөйлемін құрастырыңыз.",
+                "en": "Build “He reads with the help of a dictionary”."
+              },
+              "explanation": {
+                "ru": "借助 + чем + действие.",
+                "kk": "借助 + немен + әрекет.",
+                "en": "借助 + tool + action."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "阅读",
+                    "kk": "阅读",
+                    "en": "阅读"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "词典",
+                    "kk": "词典",
+                    "en": "词典"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "借助",
+                    "kk": "借助",
+                    "en": "借助"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "study2-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Приведите три примера»: 请___三个例子。",
+                "kk": "«Үш мысал келтіріңіз»: 请___三个例子。",
+                "en": "“Please list three examples”: 请___三个例子。"
+              },
+              "explanation": {
+                "ru": "列举 — перечислить.",
+                "kk": "列举 — тізіп айту.",
+                "en": "列举: to list."
+              },
+              "kind": "gap",
+              "accepted": [
+                "列举",
+                "举"
+              ]
+            },
+            {
+              "id": "study2-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «приём, техника».",
+                "kk": "Иероглифпен жазыңыз: «тәсіл, шеберлік».",
+                "en": "Write in Chinese characters: “technique, skill”."
+              },
+              "explanation": {
+                "ru": "技巧 (jìqiǎo) — приём, техника.",
+                "kk": "技巧 (jìqiǎo) — тәсіл, шеберлік.",
+                "en": "技巧 (jìqiǎo) — technique, skill."
+              },
+              "kind": "input",
+              "accepted": [
+                "技巧"
+              ]
+            },
+            {
+              "id": "study2-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他的字我辨认不出来。 В чём трудность?",
+                "kk": "A: 他的字我辨认不出来。 Қиындығы неде?",
+                "en": "A: 他的字我辨认不出来。 What’s the difficulty?"
+              },
+              "explanation": {
+                "ru": "辨认 — разобрать.",
+                "kk": "辨认 — ажырату.",
+                "en": "辨认: to make out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Почерк не разобрать",
+                    "kk": "Жазуы танылмайды",
+                    "en": "The writing is illegible"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Нет ручки",
+                    "kk": "Қалам жоқ",
+                    "en": "There’s no pen"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Текст слишком длинный",
+                    "kk": "Мәтін тым ұзын",
+                    "en": "The text is too long"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module39-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 39",
+          "kk": "Қорытынды тест: HSK 6, 39-модуль",
+          "en": "Final quiz: HSK 6, module 39"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 191–195 раздела HSK 6: план, решение проблем, результаты, суть и метод. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 191–195 сабақтары бойынша 10 тапсырма бар: жоспар, мәселе шешу, нәтиже, мән және әдіс. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 191–195 of the HSK 6 section: planning, solving, results, essence and method. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "strategy-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "В каком слове 调 читается diào?",
+                "kk": "Қай сөзде 调 diào деп оқылады?",
+                "en": "In which word is 调 read diào?"
+              },
+              "explanation": {
+                "ru": "调动 — diàodòng.",
+                "kk": "调动 — diàodòng.",
+                "en": "调动: diàodòng."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "调动",
+                    "kk": "调动",
+                    "en": "调动"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "调节",
+                    "kk": "调节",
+                    "en": "调节"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "空调",
+                    "kk": "空调",
+                    "en": "空调"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "strategy-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы стремимся к совершенству».",
+                "kk": "«Біз мінсіздікке ұмтыламыз» сөйлемін құрастырыңыз.",
+                "en": "Build “In our work we strive for perfection”."
+              },
+              "explanation": {
+                "ru": "力求 + цель.",
+                "kk": "力求 + мақсат.",
+                "en": "力求 + goal."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "完美",
+                    "kk": "完美",
+                    "en": "完美"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "力求",
+                    "kk": "力求",
+                    "en": "力求"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在工作中",
+                    "kk": "在工作中",
+                    "en": "在工作中"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "solve-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Учитель исправил мою ошибку»: 老师___了我的错误。",
+                "kk": "«Мұғалім қатемді түзетті»: 老师___了我的错误。",
+                "en": "“The teacher corrected my mistake”: 老师___了我的错误。"
+              },
+              "explanation": {
+                "ru": "纠正 — исправить.",
+                "kk": "纠正 — түзету.",
+                "en": "纠正: to correct."
+              },
+              "kind": "gap",
+              "accepted": [
+                "纠正",
+                "改正"
+              ]
+            },
+            {
+              "id": "solve-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我们队第一轮就被淘汰了。 Что с командой?",
+                "kk": "A: 我们队第一轮就被淘汰了。 Командаға не болды?",
+                "en": "A: 我们队第一轮就被淘汰了。 What happened to the team?"
+              },
+              "explanation": {
+                "ru": "被淘汰 — выбыть.",
+                "kk": "被淘汰 — шығып қалу.",
+                "en": "被淘汰: knocked out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Выбыла сразу",
+                    "kk": "Бірден шығып қалды",
+                    "en": "Knocked out at once"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Победила",
+                    "kk": "Жеңді",
+                    "en": "It won"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не приехала",
+                    "kk": "Келмеді",
+                    "en": "It didn’t come"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "measure-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "落成 — быть построенным; 增添 — добавить; 展示 — показать, выставить; 遵循 — следовать (принципу).",
+                "kk": "落成 — салынып біту; 增添 — қосу; 展示 — көрсету; 遵循 — ұстану (қағида).",
+                "en": "落成 — to be completed (building); 增添 — to add; 展示 — to display, to show; 遵循 — to follow, to abide by."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "落成",
+                    "kk": "落成",
+                    "en": "落成"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "增添",
+                    "kk": "增添",
+                    "en": "增添"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "展示",
+                    "kk": "展示",
+                    "en": "展示"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "遵循",
+                    "kk": "遵循",
+                    "en": "遵循"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "добавить",
+                    "kk": "қосу",
+                    "en": "to add"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "показать, выставить",
+                    "kk": "көрсету",
+                    "en": "to display, to show"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "следовать (принципу)",
+                    "kk": "ұстану (қағида)",
+                    "en": "to follow, to abide by"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "быть построенным",
+                    "kk": "салынып біту",
+                    "en": "to be completed (building)"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "measure-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Оказывать давление:",
+                "kk": "Қысым жасау:",
+                "en": "To put on pressure:"
+              },
+              "explanation": {
+                "ru": "施加 + 压力; 施展 + 才华.",
+                "kk": "施加 + 压力; 施展 + 才华.",
+                "en": "施加 + 压力; 施展 + 才华."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "施展压力",
+                    "kk": "施展压力",
+                    "en": "施展压力"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "施加压力",
+                    "kk": "施加压力",
+                    "en": "施加压力"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "蕴藏压力",
+                    "kk": "蕴藏压力",
+                    "en": "蕴藏压力"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "principle-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я склоняюсь ко второму варианту».",
+                "kk": "«Мен екінші нұсқаға бейіммін» сөйлемін құрастырыңыз.",
+                "en": "Build “I lean towards the second option”."
+              },
+              "explanation": {
+                "ru": "倾向于 + выбор.",
+                "kk": "倾向于 + таңдау.",
+                "en": "倾向于 + choice."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "方案",
+                    "kk": "方案",
+                    "en": "方案"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "第二种",
+                    "kk": "第二种",
+                    "en": "第二种"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "倾向于",
+                    "kk": "倾向于",
+                    "en": "倾向于"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "principle-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не смотри только на внешность»: 不要只看___。",
+                "kk": "«Тек сырт келбетіне қарама»: 不要只看___。",
+                "en": "“Don’t look only at appearances”: 不要只看___。"
+              },
+              "explanation": {
+                "ru": "外表 — внешность.",
+                "kk": "外表 — сырт келбет.",
+                "en": "外表: appearance."
+              },
+              "kind": "gap",
+              "accepted": [
+                "外表",
+                "表面"
+              ]
+            },
+            {
+              "id": "study2-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他的字我辨认不出来。 В чём трудность?",
+                "kk": "A: 他的字我辨认不出来。 Қиындығы неде?",
+                "en": "A: 他的字我辨认不出来。 What’s the difficulty?"
+              },
+              "explanation": {
+                "ru": "辨认 — разобрать.",
+                "kk": "辨认 — ажырату.",
+                "en": "辨认: to make out."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Почерк не разобрать",
+                    "kk": "Жазуы танылмайды",
+                    "en": "The writing is illegible"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Нет ручки",
+                    "kk": "Қалам жоқ",
+                    "en": "There’s no pen"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Текст слишком длинный",
+                    "kk": "Мәтін тым ұзын",
+                    "en": "The text is too long"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "study2-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «приём, техника».",
+                "kk": "Иероглифпен жазыңыз: «тәсіл, шеберлік».",
+                "en": "Write in Chinese characters: “technique, skill”."
+              },
+              "explanation": {
+                "ru": "技巧 (jìqiǎo) — приём, техника.",
+                "kk": "技巧 (jìqiǎo) — тәсіл, шеберлік.",
+                "en": "技巧 (jìqiǎo) — technique, skill."
+              },
+              "kind": "input",
+              "accepted": [
+                "技巧"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

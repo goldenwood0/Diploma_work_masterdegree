@@ -1,0 +1,2854 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-geography",
+      "draft": {
+        "title": {
+          "ru": "География",
+          "kk": "География",
+          "en": "Geography"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать прогноз погоды и описание климата.",
+                "kk": "Мақсат: ауа райы болжамы мен климат сипатын түсіну.",
+                "en": "Goal: understand forecasts and descriptions of climate."
+              },
+              "hanzi": "今天最高气温三十摄氏度。",
+              "pinyin": "Jīntiān zuìgāo qìwēn sānshí shèshìdù.",
+              "translation": {
+                "ru": "Сегодня до тридцати градусов Цельсия.",
+                "kk": "Бүгін ең жоғары температура — отыз градус Цельсий.",
+                "en": "Today’s high is thirty degrees Celsius."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "地势",
+                  "pinyin": "dìshì",
+                  "translation": {
+                    "ru": "рельеф",
+                    "kk": "жер бедері",
+                    "en": "terrain"
+                  }
+                },
+                {
+                  "hanzi": "地质",
+                  "pinyin": "dìzhì",
+                  "translation": {
+                    "ru": "геология",
+                    "kk": "геология",
+                    "en": "geology"
+                  }
+                },
+                {
+                  "hanzi": "赤道",
+                  "pinyin": "chìdào",
+                  "translation": {
+                    "ru": "экватор",
+                    "kk": "экватор",
+                    "en": "equator"
+                  }
+                },
+                {
+                  "hanzi": "北极",
+                  "pinyin": "běijí",
+                  "translation": {
+                    "ru": "Северный полюс",
+                    "kk": "Солтүстік полюс",
+                    "en": "North Pole, Arctic"
+                  }
+                },
+                {
+                  "hanzi": "经纬",
+                  "pinyin": "jīngwěi",
+                  "translation": {
+                    "ru": "долгота и широта",
+                    "kk": "бойлық пен ендік",
+                    "en": "longitude and latitude"
+                  }
+                },
+                {
+                  "hanzi": "温带",
+                  "pinyin": "wēndài",
+                  "translation": {
+                    "ru": "умеренный пояс",
+                    "kk": "қоңыржай белдеу",
+                    "en": "temperate zone"
+                  }
+                },
+                {
+                  "hanzi": "气象",
+                  "pinyin": "qìxiàng",
+                  "translation": {
+                    "ru": "метеорология",
+                    "kk": "метеорология",
+                    "en": "meteorology"
+                  }
+                },
+                {
+                  "hanzi": "气压",
+                  "pinyin": "qìyā",
+                  "translation": {
+                    "ru": "атмосферное давление",
+                    "kk": "атмосфералық қысым",
+                    "en": "air pressure"
+                  }
+                },
+                {
+                  "hanzi": "台风",
+                  "pinyin": "táifēng",
+                  "translation": {
+                    "ru": "тайфун",
+                    "kk": "тайфун",
+                    "en": "typhoon"
+                  }
+                },
+                {
+                  "hanzi": "冰雹",
+                  "pinyin": "bīngbáo",
+                  "translation": {
+                    "ru": "град",
+                    "kk": "бұршақ",
+                    "en": "hail"
+                  }
+                },
+                {
+                  "hanzi": "摄氏度",
+                  "pinyin": "shèshìdù",
+                  "translation": {
+                    "ru": "градус Цельсия",
+                    "kk": "Цельсий градусы",
+                    "en": "degree Celsius"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Число + 摄氏度; 下冰雹, 刮台风",
+                "kk": "Сан + 摄氏度; 下冰雹, 刮台风",
+                "en": "Number + 摄氏度; 下冰雹, 刮台风"
+              },
+              "text": {
+                "ru": "Мороз — 零下: 零下五摄氏度. Град «идёт»: 下冰雹, тайфун «дует»: 刮台风. 地势 высокий или низкий: 西高东低 — на западе выше, на востоке ниже. 位于温带 — находится в умеренном поясе. 气象台 — метеостанция, 气象预报 — прогноз. 离赤道越近越热 — чем ближе к экватору, тем жарче.",
+                "kk": "Аяз — 零下: 零下五摄氏度. Бұршақ «жауады»: 下冰雹, тайфун «соғады»: 刮台风. 地势 биік не аласа: 西高东低 — батысы биік, шығысы аласа. 位于温带 — қоңыржай белдеуде орналасқан. 气象台 — метеостанция, 气象预报 — болжам. 离赤道越近越热 — экваторға жақындаған сайын ыстық.",
+                "en": "Below zero is 零下: 零下五摄氏度. Hail “falls”: 下冰雹, a typhoon “blows”: 刮台风. 地势 is high or low: 西高东低, high in the west and low in the east. 位于温带 is located in the temperate zone. 气象台 is a weather station, 气象预报 a forecast. 离赤道越近越热 is the nearer the equator, the hotter."
+              },
+              "hanzi": "离赤道越近，天气越热。",
+              "pinyin": "Lí chìdào yuè jìn, tiānqì yuè rè.",
+              "translation": {
+                "ru": "Чем ближе к экватору, тем жарче.",
+                "kk": "Экваторға жақындаған сайын ыстық.",
+                "en": "The closer to the equator, the hotter it is."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：气象台说明天有台风，还可能下冰雹！\nB：难怪我头疼，气压太低了。\nA：你不是学地质的吗？怎么对气象也这么了解？\nB：地理课都学过。经纬、地势、气候，都有关系。\nA：那我们这儿呢？\nB：我们在温带，离赤道和北极都很远，四季分明。\nA：今天多少度？\nB：二十五摄氏度，明天要降到十五度，多穿点儿！",
+              "pinyin": "A: Qìxiàngtái shuō míngtiān yǒu táifēng, hái kěnéng xià bīngbáo!\nB: Nánguài wǒ tóuténg, qìyā tài dī le.\nA: Nǐ bú shì xué dìzhì de ma? Zěnme duì qìxiàng yě zhème liǎojiě?\nB: Dìlǐ kè dōu xué guo. Jīngwěi, dìshì, qìhòu, dōu yǒu guānxi.\nA: Nà wǒmen zhèr ne?\nB: Wǒmen zài wēndài, lí chìdào hé běijí dōu hěn yuǎn, sìjì fēnmíng.\nA: Jīntiān duōshao dù?\nB: Èrshíwǔ shèshìdù, míngtiān yào jiàng dào shíwǔ dù, duō chuān diǎnr!",
+              "translation": {
+                "ru": "A: Метеослужба обещает завтра тайфун, возможен и град!\nB: То-то у меня голова болит, давление низкое.\nA: Ты же геолог. Откуда столько знаешь о погоде?\nB: Всё это проходили на географии: координаты, рельеф, климат связаны между собой.\nA: А у нас как?\nB: Мы в умеренном поясе, далеко и от экватора, и от полюса, все четыре сезона чёткие.\nA: Сколько сегодня градусов?\nB: Двадцать пять, а завтра упадёт до пятнадцати. Одевайся теплее!",
+                "kk": "A: Ертең тайфун болады, бұршақ та жаууы мүмкін дейді!\nB: Басымның ауырғаны содан екен, қысым төмен.\nA: Сен геология оқисың ғой, ауа райын қайдан білесің?\nB: Географияда өткенбіз: ендік-бойлық, жер бедері, климат — бәрі байланысты.\nA: Ал бізде ше?\nB: Біз қоңыржай белдеудеміз, экватор мен полюстен алыс, төрт мезгіл айқын.\nA: Бүгін неше градус?\nB: Жиырма бес, ертең он беске түседі, жылы киін!",
+                "en": "A: The weather station says there’ll be a typhoon tomorrow and maybe hail!\nB: No wonder my head aches, the pressure is so low.\nA: Don’t you study geology? How come you know so much about weather?\nB: We had it all in geography: position, terrain and climate are connected.\nA: And what about here?\nB: We’re in the temperate zone, far from both equator and pole, with four distinct seasons.\nA: How warm is it today?\nB: Twenty-five Celsius, dropping to fifteen tomorrow. Dress warmly!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "geography-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "赤道 — экватор; 台风 — тайфун; 冰雹 — град; 气压 — атмосферное давление.",
+                "kk": "赤道 — экватор; 台风 — тайфун; 冰雹 — бұршақ; 气压 — атмосфералық қысым.",
+                "en": "赤道 — equator; 台风 — typhoon; 冰雹 — hail; 气压 — air pressure."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "赤道",
+                    "kk": "赤道",
+                    "en": "赤道"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "台风",
+                    "kk": "台风",
+                    "en": "台风"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "冰雹",
+                    "kk": "冰雹",
+                    "en": "冰雹"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "气压",
+                    "kk": "气压",
+                    "en": "气压"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "тайфун",
+                    "kk": "тайфун",
+                    "en": "typhoon"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "град",
+                    "kk": "бұршақ",
+                    "en": "hail"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "атмосферное давление",
+                    "kk": "атмосфералық қысым",
+                    "en": "air pressure"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "экватор",
+                    "kk": "экватор",
+                    "en": "equator"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "geography-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Минус пять градусов»:",
+                "kk": "«Минус бес градус»:",
+                "en": "“Five below zero”:"
+              },
+              "explanation": {
+                "ru": "零下 + число + 摄氏度.",
+                "kk": "零下 + сан + 摄氏度.",
+                "en": "零下 + number + 摄氏度."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "零下五摄氏度",
+                    "kk": "零下五摄氏度",
+                    "en": "零下五摄氏度"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "五摄氏度下",
+                    "kk": "五摄氏度下",
+                    "en": "五摄氏度下"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "低五摄氏度",
+                    "kk": "低五摄氏度",
+                    "en": "低五摄氏度"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "geography-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Страна находится в умеренном поясе».",
+                "kk": "«Бұл ел қоңыржай белдеуде орналасқан» сөйлемін құрастырыңыз.",
+                "en": "Build “This country lies in the temperate zone”."
+              },
+              "explanation": {
+                "ru": "位于 + место.",
+                "kk": "位于 + орын.",
+                "en": "位于 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "温带",
+                    "kk": "温带",
+                    "en": "温带"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "位于",
+                    "kk": "位于",
+                    "en": "位于"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "国家",
+                    "kk": "国家",
+                    "en": "国家"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这个",
+                    "kk": "这个",
+                    "en": "这个"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "geography-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Завтра будет тайфун»: 明天有___。",
+                "kk": "«Ертең тайфун болады»: 明天有___。",
+                "en": "“There’ll be a typhoon tomorrow”: 明天有___。"
+              },
+              "explanation": {
+                "ru": "台风 — тайфун.",
+                "kk": "台风 — тайфун.",
+                "en": "台风: typhoon."
+              },
+              "kind": "gap",
+              "accepted": [
+                "台风"
+              ]
+            },
+            {
+              "id": "geography-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «Северный полюс».",
+                "kk": "Иероглифпен жазыңыз: «Солтүстік полюс».",
+                "en": "Write in Chinese characters: “North Pole, Arctic”."
+              },
+              "explanation": {
+                "ru": "北极 (běijí) — Северный полюс.",
+                "kk": "北极 (běijí) — Солтүстік полюс.",
+                "en": "北极 (běijí) — North Pole, Arctic."
+              },
+              "kind": "input",
+              "accepted": [
+                "北极"
+              ]
+            },
+            {
+              "id": "geography-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 中国的地势西高东低。 Где земля выше?",
+                "kk": "A: 中国的地势西高东低。 Қай жақ биік?",
+                "en": "A: 中国的地势西高东低。 Where is the land higher?"
+              },
+              "explanation": {
+                "ru": "西高 — запад выше.",
+                "kk": "西高 — батысы биік.",
+                "en": "西高: the west is high."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "На востоке",
+                    "kk": "Шығыста",
+                    "en": "In the east"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "На западе",
+                    "kk": "Батыста",
+                    "en": "In the west"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На севере",
+                    "kk": "Солтүстікте",
+                    "en": "In the north"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-weather",
+      "draft": {
+        "title": {
+          "ru": "Погода",
+          "kk": "Ауа райы",
+          "en": "Weather"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать погоду и её последствия.",
+                "kk": "Мақсат: ауа райы мен оның салдарын сипаттау.",
+                "en": "Goal: describe weather and its effects."
+              },
+              "hanzi": "大雾笼罩着整个城市。",
+              "pinyin": "Dàwù lǒngzhào zhe zhěnggè chéngshì.",
+              "translation": {
+                "ru": "Густой туман окутал весь город.",
+                "kk": "Қалың тұман бүкіл қаланы басты.",
+                "en": "Thick fog shrouds the whole city."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "晴朗",
+                  "pinyin": "qínglǎng",
+                  "translation": {
+                    "ru": "ясный (о погоде)",
+                    "kk": "ашық (ауа райы)",
+                    "en": "sunny, clear"
+                  }
+                },
+                {
+                  "hanzi": "严寒",
+                  "pinyin": "yánhán",
+                  "translation": {
+                    "ru": "лютый мороз",
+                    "kk": "қақаған аяз",
+                    "en": "bitter cold"
+                  }
+                },
+                {
+                  "hanzi": "炎热",
+                  "pinyin": "yánrè",
+                  "translation": {
+                    "ru": "знойный",
+                    "kk": "аптап ыстық",
+                    "en": "scorching"
+                  }
+                },
+                {
+                  "hanzi": "干旱",
+                  "pinyin": "gānhàn",
+                  "translation": {
+                    "ru": "засуха, засушливый",
+                    "kk": "қуаңшылық",
+                    "en": "drought, arid"
+                  }
+                },
+                {
+                  "hanzi": "霞",
+                  "pinyin": "xiá",
+                  "translation": {
+                    "ru": "заря (розовые облака)",
+                    "kk": "шапақ",
+                    "en": "rosy clouds"
+                  }
+                },
+                {
+                  "hanzi": "灾难",
+                  "pinyin": "zāinàn",
+                  "translation": {
+                    "ru": "бедствие",
+                    "kk": "апат",
+                    "en": "disaster"
+                  }
+                },
+                {
+                  "hanzi": "气势",
+                  "pinyin": "qìshì",
+                  "translation": {
+                    "ru": "мощь, внушительность",
+                    "kk": "айбар, екпін",
+                    "en": "imposing manner"
+                  }
+                },
+                {
+                  "hanzi": "淋",
+                  "pinyin": "lín",
+                  "translation": {
+                    "ru": "мокнуть под дождём",
+                    "kk": "жаңбырда малмандай болу",
+                    "en": "to get drenched"
+                  }
+                },
+                {
+                  "hanzi": "弥漫",
+                  "pinyin": "mímàn",
+                  "translation": {
+                    "ru": "заполнять (о дыме, тумане)",
+                    "kk": "жайылу (түтін, тұман)",
+                    "en": "to pervade"
+                  }
+                },
+                {
+                  "hanzi": "笼罩",
+                  "pinyin": "lǒngzhào",
+                  "translation": {
+                    "ru": "окутывать",
+                    "kk": "қоршау, басу",
+                    "en": "to shroud"
+                  }
+                },
+                {
+                  "hanzi": "蒸发",
+                  "pinyin": "zhēngfā",
+                  "translation": {
+                    "ru": "испаряться",
+                    "kk": "булану",
+                    "en": "to evaporate"
+                  }
+                },
+                {
+                  "hanzi": "融化",
+                  "pinyin": "rónghuà",
+                  "translation": {
+                    "ru": "таять",
+                    "kk": "еру",
+                    "en": "to melt"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "淋湿了; 弥漫 и 笼罩",
+                "kk": "淋湿了; 弥漫 және 笼罩",
+                "en": "淋湿了; 弥漫 and 笼罩"
+              },
+              "text": {
+                "ru": "被雨淋湿了 — промок под дождём. 弥漫 — дым, запах, туман внутри пространства: 空气中弥漫着花香; 笼罩 — сверху, как колпаком: 雾笼罩着城市. 蒸发 — вода стала паром, 融化 — лёд стал водой. 炎热的夏天, 严寒的冬天 — книжные пары. 朝霞 — утренняя заря, 晚霞 — вечерняя. 气势 — о горах, реке, толпе.",
+                "kk": "被雨淋湿了 — жаңбырда су болды. 弥漫 — түтін, иіс, тұман кеңістік ішінде: 空气中弥漫着花香; 笼罩 — үстінен жапқандай: 雾笼罩着城市. 蒸发 — су буға айналды, 融化 — мұз суға айналды. 炎热的夏天, 严寒的冬天 — кітаби тіркес. 朝霞 — таңғы, 晚霞 — кешкі шапақ. 气势 — тау, өзен, жиын туралы.",
+                "en": "被雨淋湿了 is got soaked in the rain. 弥漫 is smoke, smell or fog within a space: 空气中弥漫着花香; 笼罩 covers from above: 雾笼罩着城市. 蒸发 is water to vapour, 融化 ice to water. 炎热的夏天 and 严寒的冬天 are formal pairs. 朝霞 is the morning glow, 晚霞 the evening one. 气势 is for mountains, rivers, crowds."
+              },
+              "hanzi": "春天来了，冰雪开始融化。",
+              "pinyin": "Chūntiān lái le, bīngxuě kāishǐ rónghuà.",
+              "translation": {
+                "ru": "Пришла весна, лёд и снег начали таять.",
+                "kk": "Көктем келіп, мұз бен қар ери бастады.",
+                "en": "Spring has come and the ice and snow have begun to melt."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你老家的冬天怎么样？\nB：严寒！可是天气晴朗，早上的朝霞很美。\nA：夏天呢？\nB：很炎热，有时候干旱，河水都快蒸发完了。\nA：听说去年有一场灾难？\nB：对，春天雪融化得太快，大水冲下来，气势非常可怕。\nA：我们这儿最近总有大雾笼罩着城市，空气里弥漫着烟味。\nB：昨天我又被雨淋了，还是说点儿开心的吧！",
+              "pinyin": "A: Nǐ lǎojiā de dōngtiān zěnmeyàng?\nB: Yánhán! Kěshì tiānqì qínglǎng, zǎoshang de zhāoxiá hěn měi.\nA: Xiàtiān ne?\nB: Hěn yánrè, yǒu shíhou gānhàn, héshuǐ dōu kuài zhēngfā wán le.\nA: Tīngshuō qùnián yǒu yì chǎng zāinàn?\nB: Duì, chūntiān xuě rónghuà de tài kuài, dàshuǐ chōng xiàlai, qìshì fēicháng kěpà.\nA: Wǒmen zhèr zuìjìn zǒng yǒu dàwù lǒngzhào zhe chéngshì, kōngqì li mímàn zhe yānwèi.\nB: Zuótiān wǒ yòu bèi yǔ lín le, háishi shuō diǎnr kāixīn de ba!",
+              "translation": {
+                "ru": "A: Какая зима у тебя на родине?\nB: Лютая! Но небо ясное, и утренняя заря прекрасна.\nA: А лето?\nB: Знойное, иногда засуха, реки почти испаряются.\nA: Говорят, в прошлом году было бедствие?\nB: Да, весной снег растаял слишком быстро, и вода хлынула со страшной силой.\nA: А у нас город всё время в тумане, и в воздухе запах дыма.\nB: А я вчера ещё и под дождь попал. Давай лучше о хорошем!",
+                "kk": "A: Туған жеріңнің қысы қандай?\nB: Қақаған аяз! Бірақ аспан ашық, таңғы шапақ әдемі.\nA: Жазы ше?\nB: Аптап ыстық, кейде қуаңшылық, өзен суы буланып кете жаздайды.\nA: Былтыр апат болды дейді ғой?\nB: Иә, көктемде қар тым тез еріп, су қорқынышты екпінмен ақты.\nA: Бізде соңғы кезде қаланы тұман басып, ауада түтін иісі жүр.\nB: Кеше мен жаңбырда су болдым, одан да қуанышты нәрсе айтайық!",
+                "en": "A: What is winter like in your home town?\nB: Bitterly cold! But the sky is clear and the morning glow is beautiful.\nA: And summer?\nB: Scorching, sometimes drought, with rivers nearly evaporating.\nA: I heard there was a disaster last year?\nB: Yes, the snow melted too fast in spring and the water rushed down with terrifying force.\nA: Here fog keeps shrouding the city, and the air is full of a smoky smell.\nB: And I got drenched yesterday. Let’s talk about something cheerful!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "weather-match",
+              "topic": "weather",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "晴朗 — ясный (о погоде); 炎热 — знойный; 融化 — таять; 灾难 — бедствие.",
+                "kk": "晴朗 — ашық (ауа райы); 炎热 — аптап ыстық; 融化 — еру; 灾难 — апат.",
+                "en": "晴朗 — sunny, clear; 炎热 — scorching; 融化 — to melt; 灾难 — disaster."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "晴朗",
+                    "kk": "晴朗",
+                    "en": "晴朗"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "炎热",
+                    "kk": "炎热",
+                    "en": "炎热"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "融化",
+                    "kk": "融化",
+                    "en": "融化"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "灾难",
+                    "kk": "灾难",
+                    "en": "灾难"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "знойный",
+                    "kk": "аптап ыстық",
+                    "en": "scorching"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "таять",
+                    "kk": "еру",
+                    "en": "to melt"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "бедствие",
+                    "kk": "апат",
+                    "en": "disaster"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ясный (о погоде)",
+                    "kk": "ашық (ауа райы)",
+                    "en": "sunny, clear"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "weather-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я промок под дождём»:",
+                "kk": "«Мен жаңбырда су болдым»:",
+                "en": "“I got soaked in the rain”:"
+              },
+              "explanation": {
+                "ru": "淋湿 — промокнуть.",
+                "kk": "淋湿 — малмандай су болу.",
+                "en": "淋湿: soaked."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我被雨笼罩了",
+                    "kk": "我被雨笼罩了",
+                    "en": "我被雨笼罩了"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我被雨蒸发了",
+                    "kk": "我被雨蒸发了",
+                    "en": "我被雨蒸发了"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我被雨淋湿了",
+                    "kk": "我被雨淋湿了",
+                    "en": "我被雨淋湿了"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "weather-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В воздухе разлит аромат цветов».",
+                "kk": "«Ауада гүл иісі жайылған» сөйлемін құрастырыңыз.",
+                "en": "Build “The scent of flowers fills the air”."
+              },
+              "explanation": {
+                "ru": "Место + 弥漫着 + что.",
+                "kk": "Орын + 弥漫着 + не.",
+                "en": "Place + 弥漫着 + what."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "香味",
+                    "kk": "香味",
+                    "en": "香味"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "花的",
+                    "kk": "花的",
+                    "en": "花的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "弥漫着",
+                    "kk": "弥漫着",
+                    "en": "弥漫着"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "空气中",
+                    "kk": "空气中",
+                    "en": "空气中"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "weather-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Вышло солнце, снег растаял»: 太阳出来，雪___了。",
+                "kk": "«Күн шығып, қар еріді»: 太阳出来，雪___了。",
+                "en": "“The sun came out and the snow melted”: 太阳出来，雪___了。"
+              },
+              "explanation": {
+                "ru": "融化 — таять.",
+                "kk": "融化 — еру.",
+                "en": "融化: to melt."
+              },
+              "kind": "gap",
+              "accepted": [
+                "融化"
+              ]
+            },
+            {
+              "id": "weather-input",
+              "topic": "weather",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «испаряться».",
+                "kk": "Иероглифпен жазыңыз: «булану».",
+                "en": "Write in Chinese characters: “to evaporate”."
+              },
+              "explanation": {
+                "ru": "蒸发 (zhēngfā) — испаряться.",
+                "kk": "蒸发 (zhēngfā) — булану.",
+                "en": "蒸发 (zhēngfā) — to evaporate."
+              },
+              "kind": "input",
+              "accepted": [
+                "蒸发"
+              ]
+            },
+            {
+              "id": "weather-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 三个月没下雨了，树都干死了。 Как это называется?",
+                "kk": "A: 三个月没下雨了，树都干死了。 Бұл не?",
+                "en": "A: 三个月没下雨了，树都干死了。 What is this called?"
+              },
+              "explanation": {
+                "ru": "干旱 — засуха.",
+                "kk": "干旱 — қуаңшылық.",
+                "en": "干旱: drought."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "洪水",
+                    "kk": "洪水",
+                    "en": "洪水"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "干旱",
+                    "kk": "干旱",
+                    "en": "干旱"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "严寒",
+                    "kk": "严寒",
+                    "en": "严寒"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-light",
+      "draft": {
+        "title": {
+          "ru": "Свет и время суток",
+          "kk": "Жарық пен тәулік мезгілі",
+          "en": "Light and times of day"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать время суток и описать свет.",
+                "kk": "Мақсат: тәулік мезгілін атап, жарықты сипаттау.",
+                "en": "Goal: name parts of the day and describe light."
+              },
+              "hanzi": "清晨的阳光照耀着大地。",
+              "pinyin": "Qīngchén de yángguāng zhàoyào zhe dàdì.",
+              "translation": {
+                "ru": "Утреннее солнце освещает землю.",
+                "kk": "Таңғы күн жерге шуағын төгеді.",
+                "en": "The early morning sun shines on the earth."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "光芒",
+                  "pinyin": "guāngmáng",
+                  "translation": {
+                    "ru": "лучи, сияние",
+                    "kk": "нұр, сәуле",
+                    "en": "rays of light"
+                  }
+                },
+                {
+                  "hanzi": "光辉",
+                  "pinyin": "guānghuī",
+                  "translation": {
+                    "ru": "сияние, блистательный",
+                    "kk": "жарқын, шұғыла",
+                    "en": "radiance, brilliant"
+                  }
+                },
+                {
+                  "hanzi": "闪烁",
+                  "pinyin": "shǎnshuò",
+                  "translation": {
+                    "ru": "мерцать",
+                    "kk": "жымыңдау",
+                    "en": "to twinkle"
+                  }
+                },
+                {
+                  "hanzi": "照耀",
+                  "pinyin": "zhàoyào",
+                  "translation": {
+                    "ru": "освещать",
+                    "kk": "нұр шашу",
+                    "en": "to shine on"
+                  }
+                },
+                {
+                  "hanzi": "耀眼",
+                  "pinyin": "yàoyǎn",
+                  "translation": {
+                    "ru": "ослепительный",
+                    "kk": "көз қаратпас",
+                    "en": "dazzling"
+                  }
+                },
+                {
+                  "hanzi": "灿烂",
+                  "pinyin": "cànlàn",
+                  "translation": {
+                    "ru": "сияющий, блестящий",
+                    "kk": "жарқын, жайнаған",
+                    "en": "splendid, bright"
+                  }
+                },
+                {
+                  "hanzi": "黎明",
+                  "pinyin": "límíng",
+                  "translation": {
+                    "ru": "рассвет",
+                    "kk": "таң ату",
+                    "en": "dawn"
+                  }
+                },
+                {
+                  "hanzi": "凌晨",
+                  "pinyin": "língchén",
+                  "translation": {
+                    "ru": "раннее утро (после полуночи)",
+                    "kk": "түннің соңы, таң алды",
+                    "en": "small hours"
+                  }
+                },
+                {
+                  "hanzi": "清晨",
+                  "pinyin": "qīngchén",
+                  "translation": {
+                    "ru": "раннее утро",
+                    "kk": "таңсәрі",
+                    "en": "early morning"
+                  }
+                },
+                {
+                  "hanzi": "黄昏",
+                  "pinyin": "huánghūn",
+                  "translation": {
+                    "ru": "сумерки",
+                    "kk": "іңір",
+                    "en": "dusk"
+                  }
+                },
+                {
+                  "hanzi": "夕阳",
+                  "pinyin": "xīyáng",
+                  "translation": {
+                    "ru": "заходящее солнце",
+                    "kk": "батар күн",
+                    "en": "setting sun"
+                  }
+                },
+                {
+                  "hanzi": "昼夜",
+                  "pinyin": "zhòuyè",
+                  "translation": {
+                    "ru": "день и ночь",
+                    "kk": "күні-түні",
+                    "en": "day and night"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "凌晨, 黎明, 清晨, 黄昏",
+                "kk": "凌晨, 黎明, 清晨, 黄昏",
+                "en": "凌晨, 黎明, 清晨, 黄昏"
+              },
+              "text": {
+                "ru": "По порядку: 凌晨 — с полуночи до рассвета (凌晨两点), 黎明 — светает, 清晨 — солнце только встало, 黄昏 — темнеет. 昼夜 как наречие — «днём и ночью»: 昼夜工作. 灿烂 — о солнце, улыбке, культуре: 灿烂的笑容. 星星闪烁 — звёзды мерцают. 光芒 — лучи: 发出光芒; 光辉 — ещё и о славе: 光辉的历史.",
+                "kk": "Реті: 凌晨 — түн ортасынан таңға дейін (凌晨两点), 黎明 — таң атып келеді, 清晨 — күн жаңа шықты, 黄昏 — қараңғы түсіп келеді. 昼夜 үстеу ретінде — «күні-түні»: 昼夜工作. 灿烂 — күн, күлкі, мәдениет: 灿烂的笑容. 星星闪烁 — жұлдыз жымыңдайды. 光芒 — сәуле: 发出光芒; 光辉 — даңққа да: 光辉的历史.",
+                "en": "In order: 凌晨 is from midnight to dawn (凌晨两点), 黎明 when light appears, 清晨 just after sunrise, 黄昏 when it gets dark. 昼夜 as an adverb is “day and night”: 昼夜工作. 灿烂 is for sun, smiles, culture: 灿烂的笑容. 星星闪烁 is stars twinkle. 光芒 are rays: 发出光芒; 光辉 also glory: 光辉的历史."
+              },
+              "hanzi": "我凌晨两点才睡着。",
+              "pinyin": "Wǒ língchén liǎng diǎn cái shuìzháo.",
+              "translation": {
+                "ru": "Я уснул только в два часа ночи.",
+                "kk": "Мен түнгі екіде ғана ұйықтадым.",
+                "en": "I only fell asleep at two in the morning."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你昼夜都在拍照，不累吗？\nB：不累！凌晨星星闪烁，黎明天空变红，每分钟都不一样。\nA：你最喜欢什么时候？\nB：清晨。太阳刚出来，光芒照耀着雪山，特别耀眼。\nA：我喜欢黄昏，夕阳灿烂，大家都回家了。\nB：看这张，夕阳的光辉照在你脸上，你笑得多灿烂！\nA：真好看，发给我吧！",
+              "pinyin": "A: Nǐ zhòuyè dōu zài pāizhào, bú lèi ma?\nB: Bú lèi! Língchén xīngxing shǎnshuò, límíng tiānkōng biàn hóng, měi fēnzhōng dōu bù yíyàng.\nA: Nǐ zuì xǐhuan shénme shíhou?\nB: Qīngchén. Tàiyáng gāng chūlai, guāngmáng zhàoyào zhe xuěshān, tèbié yàoyǎn.\nA: Wǒ xǐhuan huánghūn, xīyáng cànlàn, dàjiā dōu huíjiā le.\nB: Kàn zhè zhāng, xīyáng de guānghuī zhào zài nǐ liǎn shang, nǐ xiào de duō cànlàn!\nA: Zhēn hǎokàn, fā gěi wǒ ba!",
+              "translation": {
+                "ru": "A: Ты снимаешь день и ночь, не устаёшь?\nB: Нет! Ночью мерцают звёзды, на рассвете небо краснеет, каждая минута другая.\nA: Какое время любишь больше всего?\nB: Раннее утро. Солнце только встало, лучи освещают снежные горы, просто ослепительно.\nA: А я люблю сумерки: закат сияет, все идут домой.\nB: Смотри: свет заката на твоём лице и такая сияющая улыбка!\nA: Красиво, пришли мне!",
+                "kk": "A: Күні-түні сурет түсіресің, шаршамайсың ба?\nB: Жоқ! Түнде жұлдыз жымыңдайды, таңда аспан қызарады, әр минут бөлек.\nA: Қай мезгілді ұнатасың?\nB: Таңсәріні. Күн жаңа шығып, сәулесі қарлы тауға түскенде көз қаратпайды.\nA: Мен іңірді ұнатамын: батар күн жарқырап, жұрт үйге қайтады.\nB: Мынаны қара, батар күннің нұры жүзіңде, күлкің жарқын-ай!\nA: Әдемі екен, маған жіберші!",
+                "en": "A: You take photos day and night. Aren’t you tired?\nB: Not at all! In the small hours stars twinkle, at dawn the sky reddens, every minute differs.\nA: Which time do you like best?\nB: Early morning. The sun has just risen and its rays shine on the snowy mountains, dazzling.\nA: I like dusk, with a splendid sunset and everyone going home.\nB: Look at this one: the glow of the sunset on your face and such a bright smile!\nA: Lovely, send it to me!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "light-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "黎明 — рассвет; 黄昏 — сумерки; 夕阳 — заходящее солнце; 闪烁 — мерцать.",
+                "kk": "黎明 — таң ату; 黄昏 — іңір; 夕阳 — батар күн; 闪烁 — жымыңдау.",
+                "en": "黎明 — dawn; 黄昏 — dusk; 夕阳 — setting sun; 闪烁 — to twinkle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "黎明",
+                    "kk": "黎明",
+                    "en": "黎明"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "黄昏",
+                    "kk": "黄昏",
+                    "en": "黄昏"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "夕阳",
+                    "kk": "夕阳",
+                    "en": "夕阳"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "闪烁",
+                    "kk": "闪烁",
+                    "en": "闪烁"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сумерки",
+                    "kk": "іңір",
+                    "en": "dusk"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "заходящее солнце",
+                    "kk": "батар күн",
+                    "en": "setting sun"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "мерцать",
+                    "kk": "жымыңдау",
+                    "en": "to twinkle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "рассвет",
+                    "kk": "таң ату",
+                    "en": "dawn"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "light-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Два часа ночи — это:",
+                "kk": "Түнгі сағат екі — бұл:",
+                "en": "Two in the morning is:"
+              },
+              "explanation": {
+                "ru": "凌晨 — после полуночи.",
+                "kk": "凌晨 — түн ортасынан кейін.",
+                "en": "凌晨: after midnight."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "黄昏两点",
+                    "kk": "黄昏两点",
+                    "en": "黄昏两点"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "凌晨两点",
+                    "kk": "凌晨两点",
+                    "en": "凌晨两点"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "清晨两点",
+                    "kk": "清晨两点",
+                    "en": "清晨两点"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "light-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Врачи работают день и ночь».",
+                "kk": "«Дәрігерлер күні-түні жұмыс істейді» сөйлемін құрастырыңыз.",
+                "en": "Build “The doctors work day and night”."
+              },
+              "explanation": {
+                "ru": "昼夜 — перед глаголом.",
+                "kk": "昼夜 — етістік алдында.",
+                "en": "昼夜 precedes the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "工作",
+                    "kk": "工作",
+                    "en": "工作"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "不停地",
+                    "kk": "不停地",
+                    "en": "不停地"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "昼夜",
+                    "kk": "昼夜",
+                    "en": "昼夜"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "医生们",
+                    "kk": "医生们",
+                    "en": "医生们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "light-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сияющая улыбка»: ___的笑容。",
+                "kk": "«Жарқын күлкі»: ___的笑容。",
+                "en": "“A radiant smile”: ___的笑容。"
+              },
+              "explanation": {
+                "ru": "灿烂 — и об улыбке.",
+                "kk": "灿烂 — күлкіге де.",
+                "en": "灿烂 also fits smiles."
+              },
+              "kind": "gap",
+              "accepted": [
+                "灿烂"
+              ]
+            },
+            {
+              "id": "light-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «раннее утро».",
+                "kk": "Иероглифпен жазыңыз: «таңсәрі».",
+                "en": "Write in Chinese characters: “early morning”."
+              },
+              "explanation": {
+                "ru": "清晨 (qīngchén) — раннее утро.",
+                "kk": "清晨 (qīngchén) — таңсәрі.",
+                "en": "清晨 (qīngchén) — early morning."
+              },
+              "kind": "input",
+              "accepted": [
+                "清晨"
+              ]
+            },
+            {
+              "id": "light-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 夕阳快下山了，咱们走吧。 Какое время суток?",
+                "kk": "A: 夕阳快下山了，咱们走吧。 Қай мезгіл?",
+                "en": "A: 夕阳快下山了，咱们走吧。 What time of day is it?"
+              },
+              "explanation": {
+                "ru": "夕阳 — заходящее солнце.",
+                "kk": "夕阳 — батар күн.",
+                "en": "夕阳: setting sun."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Вечер",
+                    "kk": "Кеш",
+                    "en": "Evening"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Полдень",
+                    "kk": "Түс",
+                    "en": "Noon"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Рассвет",
+                    "kk": "Таң",
+                    "en": "Dawn"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-space",
+      "draft": {
+        "title": {
+          "ru": "Космос",
+          "kk": "Ғарыш",
+          "en": "Space"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: понимать новости о космосе.",
+                "kk": "Мақсат: ғарыш туралы жаңалықты түсіну.",
+                "en": "Goal: understand news about space."
+              },
+              "hanzi": "人类一直在探索宇宙的奥秘。",
+              "pinyin": "Rénlèi yìzhí zài tànsuǒ yǔzhòu de àomì.",
+              "translation": {
+                "ru": "Человечество всегда исследует тайны вселенной.",
+                "kk": "Адамзат әрдайым ғаламның құпиясын зерттейді.",
+                "en": "Humankind keeps exploring the mysteries of the universe."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "太空",
+                  "pinyin": "tàikōng",
+                  "translation": {
+                    "ru": "космос",
+                    "kk": "ғарыш",
+                    "en": "outer space"
+                  }
+                },
+                {
+                  "hanzi": "宇宙",
+                  "pinyin": "yǔzhòu",
+                  "translation": {
+                    "ru": "вселенная",
+                    "kk": "ғалам",
+                    "en": "universe"
+                  }
+                },
+                {
+                  "hanzi": "卫星",
+                  "pinyin": "wèixīng",
+                  "translation": {
+                    "ru": "спутник",
+                    "kk": "жер серігі",
+                    "en": "satellite"
+                  }
+                },
+                {
+                  "hanzi": "火箭",
+                  "pinyin": "huǒjiàn",
+                  "translation": {
+                    "ru": "ракета",
+                    "kk": "зымыран",
+                    "en": "rocket"
+                  }
+                },
+                {
+                  "hanzi": "航天",
+                  "pinyin": "hángtiān",
+                  "translation": {
+                    "ru": "космонавтика",
+                    "kk": "ғарышкерлік",
+                    "en": "spaceflight"
+                  }
+                },
+                {
+                  "hanzi": "航空",
+                  "pinyin": "hángkōng",
+                  "translation": {
+                    "ru": "авиация",
+                    "kk": "авиация",
+                    "en": "aviation"
+                  }
+                },
+                {
+                  "hanzi": "发射",
+                  "pinyin": "fāshè",
+                  "translation": {
+                    "ru": "запускать",
+                    "kk": "ұшыру",
+                    "en": "to launch"
+                  }
+                },
+                {
+                  "hanzi": "天文",
+                  "pinyin": "tiānwén",
+                  "translation": {
+                    "ru": "астрономия",
+                    "kk": "астрономия",
+                    "en": "astronomy"
+                  }
+                },
+                {
+                  "hanzi": "轨道",
+                  "pinyin": "guǐdào",
+                  "translation": {
+                    "ru": "орбита; рельсы",
+                    "kk": "орбита; рельс",
+                    "en": "orbit; track"
+                  }
+                },
+                {
+                  "hanzi": "登陆",
+                  "pinyin": "dēnglù",
+                  "translation": {
+                    "ru": "высадиться",
+                    "kk": "қону, жағаға шығу",
+                    "en": "to land"
+                  }
+                },
+                {
+                  "hanzi": "探索",
+                  "pinyin": "tànsuǒ",
+                  "translation": {
+                    "ru": "исследовать",
+                    "kk": "зерттеу",
+                    "en": "to explore"
+                  }
+                },
+                {
+                  "hanzi": "奥秘",
+                  "pinyin": "àomì",
+                  "translation": {
+                    "ru": "тайна",
+                    "kk": "құпия",
+                    "en": "mystery"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "航天 / 航空; 围绕…轨道",
+                "kk": "航天 / 航空; 围绕…轨道",
+                "en": "航天 / 航空; 围绕…轨道"
+              },
+              "text": {
+                "ru": "航空 — в пределах атмосферы: 航空公司, 航天 — за её пределами: 航天员. 发射卫星 / 火箭 — запустить. 进入轨道 — выйти на орбиту; 走上轨道 переносно — «наладилось». 登陆月球 — высадиться на Луне, а 台风登陆 — тайфун дошёл до суши. 对天文感兴趣 — интересоваться астрономией. 探索 + 宇宙 / 奥秘.",
+                "kk": "航空 — атмосфера ішінде: 航空公司, 航天 — одан тыс: 航天员. 发射卫星 / 火箭 — ұшыру. 进入轨道 — орбитаға шығу; 走上轨道 ауыспалы — «жолға қойылды». 登陆月球 — Айға қону, 台风登陆 — тайфун жағаға жетті. 对天文感兴趣 — астрономияға қызығу. 探索 + 宇宙 / 奥秘.",
+                "en": "航空 stays in the atmosphere: 航空公司, 航天 goes beyond: 航天员. 发射卫星 / 火箭 is to launch. 进入轨道 is to enter orbit; 走上轨道 figuratively is “to be on track”. 登陆月球 is to land on the Moon, 台风登陆 a typhoon makes landfall. 对天文感兴趣 is interested in astronomy. 探索 + 宇宙 / 奥秘."
+              },
+              "hanzi": "卫星已经进入轨道。",
+              "pinyin": "Wèixīng yǐjīng jìnrù guǐdào.",
+              "translation": {
+                "ru": "Спутник уже вышел на орбиту.",
+                "kk": "Жер серігі орбитаға шықты.",
+                "en": "The satellite has entered orbit."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今晚发射火箭，你看直播吗？\nB：当然！火箭要把一颗新卫星送上轨道。\nA：你从小就对天文感兴趣吧？\nB：对，我梦想当航天员，去太空看地球。\nA：你爸爸不是在航空公司工作吗？\nB：是啊，他开飞机，我想飞得更高，登陆月球！\nA：为什么呢？\nB：宇宙有太多奥秘，等着我们去探索。",
+              "pinyin": "A: Jīnwǎn fāshè huǒjiàn, nǐ kàn zhíbō ma?\nB: Dāngrán! Huǒjiàn yào bǎ yì kē xīn wèixīng sòng shàng guǐdào.\nA: Nǐ cóngxiǎo jiù duì tiānwén gǎn xìngqù ba?\nB: Duì, wǒ mèngxiǎng dāng hángtiānyuán, qù tàikōng kàn dìqiú.\nA: Nǐ bàba bú shì zài hángkōng gōngsī gōngzuò ma?\nB: Shì a, tā kāi fēijī, wǒ xiǎng fēi de gèng gāo, dēnglù yuèqiú!\nA: Wèi shénme ne?\nB: Yǔzhòu yǒu tài duō àomì, děngzhe wǒmen qù tànsuǒ.",
+              "translation": {
+                "ru": "A: Сегодня вечером запускают ракету. Будешь смотреть трансляцию?\nB: Конечно! Ракета выведет на орбиту новый спутник.\nA: Ты с детства увлекаешься астрономией?\nB: Да, мечтаю стать космонавтом и увидеть Землю из космоса.\nA: А папа у тебя в авиакомпании?\nB: Да, он пилот, а я хочу летать выше и высадиться на Луне!\nA: Почему?\nB: Во вселенной столько тайн, и они ждут нас.",
+                "kk": "A: Бүгін кешке зымыран ұшырады, тікелей эфирді көресің бе?\nB: Әрине! Жаңа жер серігін орбитаға шығарады.\nA: Кішкентайыңнан астрономияға қызығасың ба?\nB: Иә, ғарышкер болып, Жерді ғарыштан көргім келеді.\nA: Әкең авиакомпанияда істейді ғой?\nB: Иә, ұшақ жүргізеді, мен одан биік ұшып, Айға қонғым келеді!\nA: Неге?\nB: Ғаламда құпия көп, бәрі зерттеуді күтіп тұр.",
+                "en": "A: A rocket is being launched tonight. Will you watch it live?\nB: Of course! It will put a new satellite into orbit.\nA: You’ve been into astronomy since childhood, haven’t you?\nB: Yes, I dream of being an astronaut and seeing Earth from space.\nA: Doesn’t your dad work for an airline?\nB: Yes, he flies planes. I want to fly higher and land on the Moon!\nA: Why?\nB: The universe has so many mysteries waiting for us to explore."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "space-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "火箭 — ракета; 卫星 — спутник; 宇宙 — вселенная; 探索 — исследовать.",
+                "kk": "火箭 — зымыран; 卫星 — жер серігі; 宇宙 — ғалам; 探索 — зерттеу.",
+                "en": "火箭 — rocket; 卫星 — satellite; 宇宙 — universe; 探索 — to explore."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "火箭",
+                    "kk": "火箭",
+                    "en": "火箭"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "卫星",
+                    "kk": "卫星",
+                    "en": "卫星"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "宇宙",
+                    "kk": "宇宙",
+                    "en": "宇宙"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "探索",
+                    "kk": "探索",
+                    "en": "探索"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "спутник",
+                    "kk": "жер серігі",
+                    "en": "satellite"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вселенная",
+                    "kk": "ғалам",
+                    "en": "universe"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "исследовать",
+                    "kk": "зерттеу",
+                    "en": "to explore"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ракета",
+                    "kk": "зымыран",
+                    "en": "rocket"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "space-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Авиакомпания»:",
+                "kk": "«Авиакомпания»:",
+                "en": "“Airline”:"
+              },
+              "explanation": {
+                "ru": "航空 — авиация.",
+                "kk": "航空 — авиация.",
+                "en": "航空: aviation."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "航天公司",
+                    "kk": "航天公司",
+                    "en": "航天公司"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "天文公司",
+                    "kk": "天文公司",
+                    "en": "天文公司"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "航空公司",
+                    "kk": "航空公司",
+                    "en": "航空公司"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "space-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Китай успешно запустил спутник».",
+                "kk": "«Қытай жер серігін сәтті ұшырды» сөйлемін құрастырыңыз.",
+                "en": "Build “China successfully launched a satellite”."
+              },
+              "explanation": {
+                "ru": "颗 — счётное слово для спутников.",
+                "kk": "颗 — серікке есептік сөз.",
+                "en": "颗 counts satellites."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一颗卫星",
+                    "kk": "一颗卫星",
+                    "en": "一颗卫星"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "发射了",
+                    "kk": "发射了",
+                    "en": "发射了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "成功",
+                    "kk": "成功",
+                    "en": "成功"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "中国",
+                    "kk": "中国",
+                    "en": "中国"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "space-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он интересуется астрономией»: 他对___很感兴趣。",
+                "kk": "«Ол астрономияға қызығады»: 他对___很感兴趣。",
+                "en": "“He is interested in astronomy”: 他对___很感兴趣。"
+              },
+              "explanation": {
+                "ru": "天文 — астрономия.",
+                "kk": "天文 — астрономия.",
+                "en": "天文: astronomy."
+              },
+              "kind": "gap",
+              "accepted": [
+                "天文"
+              ]
+            },
+            {
+              "id": "space-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «космос».",
+                "kk": "Иероглифпен жазыңыз: «ғарыш».",
+                "en": "Write in Chinese characters: “outer space”."
+              },
+              "explanation": {
+                "ru": "太空 (tàikōng) — космос.",
+                "kk": "太空 (tàikōng) — ғарыш.",
+                "en": "太空 (tàikōng) — outer space."
+              },
+              "kind": "input",
+              "accepted": [
+                "太空"
+              ]
+            },
+            {
+              "id": "space-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 台风将于今晚登陆。 Что произойдёт вечером?",
+                "kk": "A: 台风将于今晚登陆。 Кешке не болады?",
+                "en": "A: 台风将于今晚登陆。 What happens tonight?"
+              },
+              "explanation": {
+                "ru": "登陆 — выйти на сушу.",
+                "kk": "登陆 — құрлыққа шығу.",
+                "en": "登陆: to reach land."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Запустят ракету",
+                    "kk": "Зымыран ұшырылады",
+                    "en": "A rocket launch"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Тайфун дойдёт до суши",
+                    "kk": "Тайфун жағаға жетеді",
+                    "en": "The typhoon makes landfall"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Прилетит самолёт",
+                    "kk": "Ұшақ келеді",
+                    "en": "A plane arrives"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-plants",
+      "draft": {
+        "title": {
+          "ru": "Растения",
+          "kk": "Өсімдіктер",
+          "en": "Plants"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о цветах и уходе за садом.",
+                "kk": "Мақсат: гүл мен бақ күтімі туралы айту.",
+                "en": "Goal: talk about flowers and gardening."
+              },
+              "hanzi": "种子已经萌芽了。",
+              "pinyin": "Zhǒngzi yǐjīng méngyá le.",
+              "translation": {
+                "ru": "Семена уже проросли.",
+                "kk": "Тұқым көктеп шықты.",
+                "en": "The seeds have already sprouted."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "枝",
+                  "pinyin": "zhī",
+                  "translation": {
+                    "ru": "ветка; счётное слово для веток",
+                    "kk": "бұтақ; бұтаққа есептік сөз",
+                    "en": "branch; measure word for sprays"
+                  }
+                },
+                {
+                  "hanzi": "茎",
+                  "pinyin": "jīng",
+                  "translation": {
+                    "ru": "стебель",
+                    "kk": "сабақ (өсімдік)",
+                    "en": "stem"
+                  }
+                },
+                {
+                  "hanzi": "梢",
+                  "pinyin": "shāo",
+                  "translation": {
+                    "ru": "кончик ветки",
+                    "kk": "бұтақтың ұшы",
+                    "en": "tip of a branch"
+                  }
+                },
+                {
+                  "hanzi": "花瓣",
+                  "pinyin": "huābàn",
+                  "translation": {
+                    "ru": "лепесток",
+                    "kk": "гүл күлтесі",
+                    "en": "petal"
+                  }
+                },
+                {
+                  "hanzi": "花蕾",
+                  "pinyin": "huālěi",
+                  "translation": {
+                    "ru": "бутон",
+                    "kk": "гүл шанағы",
+                    "en": "bud"
+                  }
+                },
+                {
+                  "hanzi": "株",
+                  "pinyin": "zhū",
+                  "translation": {
+                    "ru": "счётное слово для растений",
+                    "kk": "өсімдікке есептік сөз",
+                    "en": "measure word for plants"
+                  }
+                },
+                {
+                  "hanzi": "种子",
+                  "pinyin": "zhǒngzi",
+                  "translation": {
+                    "ru": "семя",
+                    "kk": "тұқым",
+                    "en": "seed"
+                  }
+                },
+                {
+                  "hanzi": "萌芽",
+                  "pinyin": "méngyá",
+                  "translation": {
+                    "ru": "прорасти; зародыш",
+                    "kk": "көктеу; бастама",
+                    "en": "to sprout; beginnings"
+                  }
+                },
+                {
+                  "hanzi": "枯萎",
+                  "pinyin": "kūwěi",
+                  "translation": {
+                    "ru": "увянуть",
+                    "kk": "қурау, солу",
+                    "en": "to wither"
+                  }
+                },
+                {
+                  "hanzi": "茂盛",
+                  "pinyin": "màoshèng",
+                  "translation": {
+                    "ru": "пышный, густой",
+                    "kk": "жайқалған",
+                    "en": "lush"
+                  }
+                },
+                {
+                  "hanzi": "盛开",
+                  "pinyin": "shèngkāi",
+                  "translation": {
+                    "ru": "пышно цвести",
+                    "kk": "жайнап гүлдеу",
+                    "en": "to be in full bloom"
+                  }
+                },
+                {
+                  "hanzi": "稠密",
+                  "pinyin": "chóumì",
+                  "translation": {
+                    "ru": "густой, плотный",
+                    "kk": "қалың, тығыз",
+                    "en": "dense"
+                  }
+                },
+                {
+                  "hanzi": "丛",
+                  "pinyin": "cóng",
+                  "translation": {
+                    "ru": "куст, заросли",
+                    "kk": "шоғыр, бұта",
+                    "en": "clump, thicket"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Счётные слова: 枝, 株, 丛, 朵",
+                "kk": "Есептік сөздер: 枝, 株, 丛, 朵",
+                "en": "Measure words: 枝, 株, 丛, 朵"
+              },
+              "text": {
+                "ru": "一朵花 — один цветок, 一枝花 — веточка с цветком, 一株花 — растение целиком, 一丛花 — куст, много вместе. 茂盛 — о листве и траве, 稠密 — ещё и о населении: 人口稠密. 花盛开 — цветы в полном цвету, 枯萎 — увяли. 树梢 — верхушка дерева. 萌芽 переносно: 爱情的萌芽 — зарождение любви.",
+                "kk": "一朵花 — бір гүл, 一枝花 — гүлді бұтақ, 一株花 — өсімдік түгел, 一丛花 — шоғыр. 茂盛 — жапырақ пен шөп, 稠密 — халыққа да: 人口稠密. 花盛开 — гүл жайнап тұр, 枯萎 — солып қалды. 树梢 — ағаш ұшы. 萌芽 ауыспалы: 爱情的萌芽 — махаббаттың басталуы.",
+                "en": "一朵花 is one flower, 一枝花 a spray, 一株花 the whole plant, 一丛花 a clump. 茂盛 is for foliage and grass, 稠密 also for population: 人口稠密. 花盛开 is in full bloom, 枯萎 withered. 树梢 is a treetop. 萌芽 figuratively: 爱情的萌芽, the budding of love."
+              },
+              "hanzi": "公园里的花都盛开了。",
+              "pinyin": "Gōngyuán li de huā dōu shèngkāi le.",
+              "translation": {
+                "ru": "В парке распустились все цветы.",
+                "kk": "Саябақта гүлдер жайнап ашылды.",
+                "en": "The flowers in the park are all in full bloom."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的花园真漂亮，花都盛开了！\nB：谢谢！春天我种下种子，两个星期就萌芽了。\nA：这株是什么？茎这么细，花瓣却这么大！\nB：你看，树梢上还有花蕾呢，过几天就开。\nA：那边那丛草长得好茂盛。\nB：太稠密了，我得剪一剪。\nA：我养的花怎么总是枯萎呢？\nB：你水浇得太多了。来，送你一枝，插在水里吧。",
+              "pinyin": "A: Nǐ de huāyuán zhēn piàoliang, huā dōu shèngkāi le!\nB: Xièxie! Chūntiān wǒ zhòng xià zhǒngzi, liǎng ge xīngqī jiù méngyá le.\nA: Zhè zhū shì shénme? Jīng zhème xì, huābàn què zhème dà!\nB: Nǐ kàn, shùshāo shang hái yǒu huālěi ne, guò jǐ tiān jiù kāi.\nA: Nàbiān nà cóng cǎo zhǎng de hǎo màoshèng.\nB: Tài chóumì le, wǒ děi jiǎn yi jiǎn.\nA: Wǒ yǎng de huā zěnme zǒngshì kūwěi ne?\nB: Nǐ shuǐ jiāo de tài duō le. Lái, sòng nǐ yì zhī, chā zài shuǐ li ba.",
+              "translation": {
+                "ru": "A: Какой красивый сад, всё в цвету!\nB: Спасибо! Весной посадил семена, и через две недели они проросли.\nA: А это что? Стебель такой тонкий, а лепестки огромные!\nB: Смотри, на верхушке ещё бутоны, через пару дней раскроются.\nA: Вон та трава такая пышная.\nB: Слишком густая, надо подстричь.\nA: Почему мои цветы всегда вянут?\nB: Ты их слишком много поливаешь. Держи веточку, поставь в воду.",
+                "kk": "A: Бағың әдемі екен, гүлдер жайнап тұр!\nB: Рақмет! Көктемде тұқым септім, екі аптада көктеп шықты.\nA: Мынау не? Сабағы жіңішке, күлтесі үлкен!\nB: Қара, ұшында әлі шанағы бар, бірнеше күнде ашылады.\nA: Анау шөп жайқалып өсіпті.\nB: Тым қалың, қырқу керек.\nA: Менің гүлдерім неге сола береді?\nB: Суды тым көп құясың. Мә, бір бұтақ, суға салып қой.",
+                "en": "A: Your garden is lovely, everything is in bloom!\nB: Thanks! I sowed seeds in spring and they sprouted in two weeks.\nA: What is this one? Such a thin stem and such big petals!\nB: Look, there are still buds at the tip, they’ll open in a few days.\nA: That clump of grass is so lush.\nB: Too dense, I must trim it.\nA: Why do my flowers always wither?\nB: You water them too much. Here, take a spray and put it in water."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "plants-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "花瓣 — лепесток; 种子 — семя; 枯萎 — увянуть; 茎 — стебель.",
+                "kk": "花瓣 — гүл күлтесі; 种子 — тұқым; 枯萎 — қурау, солу; 茎 — сабақ (өсімдік).",
+                "en": "花瓣 — petal; 种子 — seed; 枯萎 — to wither; 茎 — stem."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "花瓣",
+                    "kk": "花瓣",
+                    "en": "花瓣"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "种子",
+                    "kk": "种子",
+                    "en": "种子"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "枯萎",
+                    "kk": "枯萎",
+                    "en": "枯萎"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "茎",
+                    "kk": "茎",
+                    "en": "茎"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "семя",
+                    "kk": "тұқым",
+                    "en": "seed"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "увянуть",
+                    "kk": "қурау, солу",
+                    "en": "to wither"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "стебель",
+                    "kk": "сабақ (өсімдік)",
+                    "en": "stem"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "лепесток",
+                    "kk": "гүл күлтесі",
+                    "en": "petal"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "plants-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Густонаселённый»:",
+                "kk": "«Халқы тығыз»:",
+                "en": "“Densely populated”:"
+              },
+              "explanation": {
+                "ru": "稠密 — и о населении.",
+                "kk": "稠密 — халыққа да.",
+                "en": "稠密 also fits population."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "人口稠密",
+                    "kk": "人口稠密",
+                    "en": "人口稠密"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "人口茂盛",
+                    "kk": "人口茂盛",
+                    "en": "人口茂盛"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "人口盛开",
+                    "kk": "人口盛开",
+                    "en": "人口盛开"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "plants-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он подарил ей ветку цветов».",
+                "kk": "«Ол оған бір бұтақ гүл сыйлады» сөйлемін құрастырыңыз.",
+                "en": "Build “He gave her a spray of flowers”."
+              },
+              "explanation": {
+                "ru": "枝 — счётное слово.",
+                "kk": "枝 — есептік сөз.",
+                "en": "枝 is the measure word."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "花",
+                    "kk": "花",
+                    "en": "花"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一枝",
+                    "kk": "一枝",
+                    "en": "一枝"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "送给她",
+                    "kk": "送给她",
+                    "en": "送给她"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "plants-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Без воды цветы завяли»: 没有水，花都___了。",
+                "kk": "«Сусыз гүлдер солып қалды»: 没有水，花都___了。",
+                "en": "“Without water the flowers withered”: 没有水，花都___了。"
+              },
+              "explanation": {
+                "ru": "枯萎 — завянуть.",
+                "kk": "枯萎 — солу.",
+                "en": "枯萎: to wither."
+              },
+              "kind": "gap",
+              "accepted": [
+                "枯萎"
+              ]
+            },
+            {
+              "id": "plants-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пышно цвести».",
+                "kk": "Иероглифпен жазыңыз: «жайнап гүлдеу».",
+                "en": "Write in Chinese characters: “to be in full bloom”."
+              },
+              "explanation": {
+                "ru": "盛开 (shèngkāi) — пышно цвести.",
+                "kk": "盛开 (shèngkāi) — жайнап гүлдеу.",
+                "en": "盛开 (shèngkāi) — to be in full bloom."
+              },
+              "kind": "input",
+              "accepted": [
+                "盛开"
+              ]
+            },
+            {
+              "id": "plants-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 花蕾这么多，下周一定很好看。 Что сейчас с цветами?",
+                "kk": "A: 花蕾这么多，下周一定很好看。 Гүлдер қазір қандай?",
+                "en": "A: 花蕾这么多，下周一定很好看。 What state are the flowers in?"
+              },
+              "explanation": {
+                "ru": "花蕾 — бутон.",
+                "kk": "花蕾 — шанақ.",
+                "en": "花蕾: bud."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Увяли",
+                    "kk": "Солып қалды",
+                    "en": "Withered"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Полностью раскрылись",
+                    "kk": "Толық ашылды",
+                    "en": "Fully open"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ещё в бутонах",
+                    "kk": "Әлі шанағында",
+                    "en": "Still in bud"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module11-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 11",
+          "kk": "Қорытынды тест: HSK 6, 11-модуль",
+          "en": "Final quiz: HSK 6, module 11"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 51–55 раздела HSK 6: география, погода, свет, космос и растения. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 51–55 сабақтары бойынша 10 тапсырма бар: география, ауа райы, жарық, ғарыш және өсімдіктер. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 51–55 of the HSK 6 section: geography, weather, light, space and plants. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "geography-grammar",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Минус пять градусов»:",
+                "kk": "«Минус бес градус»:",
+                "en": "“Five below zero”:"
+              },
+              "explanation": {
+                "ru": "零下 + число + 摄氏度.",
+                "kk": "零下 + сан + 摄氏度.",
+                "en": "零下 + number + 摄氏度."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "零下五摄氏度",
+                    "kk": "零下五摄氏度",
+                    "en": "零下五摄氏度"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "五摄氏度下",
+                    "kk": "五摄氏度下",
+                    "en": "五摄氏度下"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "低五摄氏度",
+                    "kk": "低五摄氏度",
+                    "en": "低五摄氏度"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "geography-order",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Страна находится в умеренном поясе».",
+                "kk": "«Бұл ел қоңыржай белдеуде орналасқан» сөйлемін құрастырыңыз.",
+                "en": "Build “This country lies in the temperate zone”."
+              },
+              "explanation": {
+                "ru": "位于 + место.",
+                "kk": "位于 + орын.",
+                "en": "位于 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "温带",
+                    "kk": "温带",
+                    "en": "温带"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "位于",
+                    "kk": "位于",
+                    "en": "位于"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "国家",
+                    "kk": "国家",
+                    "en": "国家"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这个",
+                    "kk": "这个",
+                    "en": "这个"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "weather-gap",
+              "topic": "weather",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Вышло солнце, снег растаял»: 太阳出来，雪___了。",
+                "kk": "«Күн шығып, қар еріді»: 太阳出来，雪___了。",
+                "en": "“The sun came out and the snow melted”: 太阳出来，雪___了。"
+              },
+              "explanation": {
+                "ru": "融化 — таять.",
+                "kk": "融化 — еру.",
+                "en": "融化: to melt."
+              },
+              "kind": "gap",
+              "accepted": [
+                "融化"
+              ]
+            },
+            {
+              "id": "weather-reading",
+              "topic": "weather",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 三个月没下雨了，树都干死了。 Как это называется?",
+                "kk": "A: 三个月没下雨了，树都干死了。 Бұл не?",
+                "en": "A: 三个月没下雨了，树都干死了。 What is this called?"
+              },
+              "explanation": {
+                "ru": "干旱 — засуха.",
+                "kk": "干旱 — қуаңшылық.",
+                "en": "干旱: drought."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "洪水",
+                    "kk": "洪水",
+                    "en": "洪水"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "干旱",
+                    "kk": "干旱",
+                    "en": "干旱"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "严寒",
+                    "kk": "严寒",
+                    "en": "严寒"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "light-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "黎明 — рассвет; 黄昏 — сумерки; 夕阳 — заходящее солнце; 闪烁 — мерцать.",
+                "kk": "黎明 — таң ату; 黄昏 — іңір; 夕阳 — батар күн; 闪烁 — жымыңдау.",
+                "en": "黎明 — dawn; 黄昏 — dusk; 夕阳 — setting sun; 闪烁 — to twinkle."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "黎明",
+                    "kk": "黎明",
+                    "en": "黎明"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "黄昏",
+                    "kk": "黄昏",
+                    "en": "黄昏"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "夕阳",
+                    "kk": "夕阳",
+                    "en": "夕阳"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "闪烁",
+                    "kk": "闪烁",
+                    "en": "闪烁"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "сумерки",
+                    "kk": "іңір",
+                    "en": "dusk"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "заходящее солнце",
+                    "kk": "батар күн",
+                    "en": "setting sun"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "мерцать",
+                    "kk": "жымыңдау",
+                    "en": "to twinkle"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "рассвет",
+                    "kk": "таң ату",
+                    "en": "dawn"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "light-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Два часа ночи — это:",
+                "kk": "Түнгі сағат екі — бұл:",
+                "en": "Two in the morning is:"
+              },
+              "explanation": {
+                "ru": "凌晨 — после полуночи.",
+                "kk": "凌晨 — түн ортасынан кейін.",
+                "en": "凌晨: after midnight."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "黄昏两点",
+                    "kk": "黄昏两点",
+                    "en": "黄昏两点"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "凌晨两点",
+                    "kk": "凌晨两点",
+                    "en": "凌晨两点"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "清晨两点",
+                    "kk": "清晨两点",
+                    "en": "清晨两点"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "space-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Китай успешно запустил спутник».",
+                "kk": "«Қытай жер серігін сәтті ұшырды» сөйлемін құрастырыңыз.",
+                "en": "Build “China successfully launched a satellite”."
+              },
+              "explanation": {
+                "ru": "颗 — счётное слово для спутников.",
+                "kk": "颗 — серікке есептік сөз.",
+                "en": "颗 counts satellites."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "一颗卫星",
+                    "kk": "一颗卫星",
+                    "en": "一颗卫星"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "发射了",
+                    "kk": "发射了",
+                    "en": "发射了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "成功",
+                    "kk": "成功",
+                    "en": "成功"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "中国",
+                    "kk": "中国",
+                    "en": "中国"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "space-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он интересуется астрономией»: 他对___很感兴趣。",
+                "kk": "«Ол астрономияға қызығады»: 他对___很感兴趣。",
+                "en": "“He is interested in astronomy”: 他对___很感兴趣。"
+              },
+              "explanation": {
+                "ru": "天文 — астрономия.",
+                "kk": "天文 — астрономия.",
+                "en": "天文: astronomy."
+              },
+              "kind": "gap",
+              "accepted": [
+                "天文"
+              ]
+            },
+            {
+              "id": "plants-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 花蕾这么多，下周一定很好看。 Что сейчас с цветами?",
+                "kk": "A: 花蕾这么多，下周一定很好看。 Гүлдер қазір қандай?",
+                "en": "A: 花蕾这么多，下周一定很好看。 What state are the flowers in?"
+              },
+              "explanation": {
+                "ru": "花蕾 — бутон.",
+                "kk": "花蕾 — шанақ.",
+                "en": "花蕾: bud."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Увяли",
+                    "kk": "Солып қалды",
+                    "en": "Withered"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Полностью раскрылись",
+                    "kk": "Толық ашылды",
+                    "en": "Fully open"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ещё в бутонах",
+                    "kk": "Әлі шанағында",
+                    "en": "Still in bud"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "plants-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «пышно цвести».",
+                "kk": "Иероглифпен жазыңыз: «жайнап гүлдеу».",
+                "en": "Write in Chinese characters: “to be in full bloom”."
+              },
+              "explanation": {
+                "ru": "盛开 (shèngkāi) — пышно цвести.",
+                "kk": "盛开 (shèngkāi) — жайнап гүлдеу.",
+                "en": "盛开 (shèngkāi) — to be in full bloom."
+              },
+              "kind": "input",
+              "accepted": [
+                "盛开"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

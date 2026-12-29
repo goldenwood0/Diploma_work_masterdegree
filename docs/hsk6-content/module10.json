@@ -1,0 +1,2867 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk6-main",
+  "lessons": [
+    {
+      "slug": "hsk6-handmoves3",
+      "draft": {
+        "title": {
+          "ru": "Режем и стучим",
+          "kk": "Кесу және соғу",
+          "en": "Cutting and hammering"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о мелком ремонте и опасных предметах.",
+                "kk": "Мақсат: ұсақ жөндеу мен қауіпті заттар туралы айту.",
+                "en": "Goal: talk about small repairs and sharp objects."
+              },
+              "hanzi": "小心，别刺到手！",
+              "pinyin": "Xiǎoxīn, bié cì dào shǒu!",
+              "translation": {
+                "ru": "Осторожно, не уколи руку!",
+                "kk": "Абайла, қолыңа кіріп кетпесін!",
+                "en": "Careful, don’t prick your hand!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "割",
+                  "pinyin": "gē",
+                  "translation": {
+                    "ru": "резать, косить",
+                    "kk": "кесу, ору",
+                    "en": "to cut"
+                  }
+                },
+                {
+                  "hanzi": "削",
+                  "pinyin": "xiāo",
+                  "translation": {
+                    "ru": "чистить ножом, строгать",
+                    "kk": "аршу, жону",
+                    "en": "to peel, to sharpen"
+                  }
+                },
+                {
+                  "hanzi": "锤",
+                  "pinyin": "chuí",
+                  "translation": {
+                    "ru": "молоток; бить молотком",
+                    "kk": "балға; балғалау",
+                    "en": "hammer; to hammer"
+                  }
+                },
+                {
+                  "hanzi": "砸",
+                  "pinyin": "zá",
+                  "translation": {
+                    "ru": "разбить; ударить тяжёлым",
+                    "kk": "сындыру; ауыр затпен ұру",
+                    "en": "to smash; to hit with something heavy"
+                  }
+                },
+                {
+                  "hanzi": "刺",
+                  "pinyin": "cì",
+                  "translation": {
+                    "ru": "колоть; шип, рыбья кость",
+                    "kk": "шаншу; тікен, қылқан",
+                    "en": "to prick; thorn, fish bone"
+                  }
+                },
+                {
+                  "hanzi": "磕",
+                  "pinyin": "kē",
+                  "translation": {
+                    "ru": "удариться, стукнуть обо что-то",
+                    "kk": "соғылу",
+                    "en": "to knock against"
+                  }
+                },
+                {
+                  "hanzi": "捆绑",
+                  "pinyin": "kǔnbǎng",
+                  "translation": {
+                    "ru": "связывать",
+                    "kk": "байлап тастау",
+                    "en": "to tie up"
+                  }
+                },
+                {
+                  "hanzi": "串",
+                  "pinyin": "chuàn",
+                  "translation": {
+                    "ru": "нанизывать; связка",
+                    "kk": "тізу; тізбек",
+                    "en": "to string; a string of"
+                  }
+                },
+                {
+                  "hanzi": "钩子",
+                  "pinyin": "gōuzi",
+                  "translation": {
+                    "ru": "крючок",
+                    "kk": "ілгек",
+                    "en": "hook"
+                  }
+                },
+                {
+                  "hanzi": "垫",
+                  "pinyin": "diàn",
+                  "translation": {
+                    "ru": "подложить",
+                    "kk": "астына төсеу",
+                    "en": "to put under, to pad"
+                  }
+                },
+                {
+                  "hanzi": "舔",
+                  "pinyin": "tiǎn",
+                  "translation": {
+                    "ru": "лизать",
+                    "kk": "жалау",
+                    "en": "to lick"
+                  }
+                },
+                {
+                  "hanzi": "抚摸",
+                  "pinyin": "fǔmō",
+                  "translation": {
+                    "ru": "гладить",
+                    "kk": "сипау",
+                    "en": "to stroke"
+                  }
+                },
+                {
+                  "hanzi": "叼",
+                  "pinyin": "diāo",
+                  "translation": {
+                    "ru": "держать в зубах",
+                    "kk": "тістеп алу",
+                    "en": "to hold in the mouth"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "被 / 让 и результат: 割破, 砸坏",
+                "kk": "被 / 让 және нәтиже: 割破, 砸坏",
+                "en": "被 / 让 and results: 割破, 砸坏"
+              },
+              "text": {
+                "ru": "Результат стоит сразу за глаголом: 割破手 — порезать руку, 砸坏手机 — разбить телефон, 削好苹果 — почистить яблоко. 磕到头 — удариться головой. 一串钥匙 — связка ключей, 一串葡萄 — гроздь винограда. 鱼刺 — рыбья кость. 削 в быту читается xiāo: 削苹果. 在下面垫一张纸 — подложить лист бумаги.",
+                "kk": "Нәтиже етістіктен кейін бірден: 割破手 — қолды кесіп алу, 砸坏手机 — телефонды сындыру, 削好苹果 — алманы аршу. 磕到头 — басын соғып алу. 一串钥匙 — бір бау кілт, 一串葡萄 — бір шоқ жүзім. 鱼刺 — балық қылқаны. 削 тұрмыста xiāo: 削苹果. 在下面垫一张纸 — астына қағаз төсеу.",
+                "en": "The result follows the verb: 割破手 to cut one’s hand, 砸坏手机 to smash a phone, 削好苹果 to peel an apple. 磕到头 is to bump one’s head. 一串钥匙 is a bunch of keys, 一串葡萄 a bunch of grapes. 鱼刺 is a fish bone. In daily use 削 is xiāo: 削苹果. 在下面垫一张纸 is to put a sheet underneath."
+              },
+              "hanzi": "我切菜时不小心割破了手。",
+              "pinyin": "Wǒ qiē cài shí bù xiǎoxīn gē pò le shǒu.",
+              "translation": {
+                "ru": "Я резал овощи и нечаянно порезал руку.",
+                "kk": "Көкөніс турап жатып, байқамай қолымды кесіп алдым.",
+                "en": "I accidentally cut my hand while chopping vegetables."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你的手怎么了？\nB：削苹果的时候割破了。修桌子时又被锤子砸了一下！\nA：你头上呢？\nB：刚才磕在墙上了。\nA：坐下休息吧，我来。墙上的钩子歪了，下面垫一张纸就好。\nB：小心那根绳子，我刚把箱子捆绑好。\nA：小狗叼着什么？一串钥匙！\nB：哎，那是我找了半天的！\nA：它还舔我的手呢，真可爱，让我抚摸一下。\nB：别给它吃鱼，有刺。",
+              "pinyin": "A: Nǐ de shǒu zěnme le?\nB: Xiāo píngguǒ de shíhou gē pò le. Xiū zhuōzi shí yòu bèi chuízi zá le yíxià!\nA: Nǐ tóu shang ne?\nB: Gāngcái kē zài qiáng shang le.\nA: Zuòxia xiūxi ba, wǒ lái. Qiáng shang de gōuzi wāi le, xiàmiàn diàn yì zhāng zhǐ jiù hǎo.\nB: Xiǎoxīn nà gēn shéngzi, wǒ gāng bǎ xiāngzi kǔnbǎng hǎo.\nA: Xiǎogǒu diāozhe shénme? Yí chuàn yàoshi!\nB: Āi, nà shì wǒ zhǎo le bàntiān de!\nA: Tā hái tiǎn wǒ de shǒu ne, zhēn kě’ài, ràng wǒ fǔmō yíxià.\nB: Bié gěi tā chī yú, yǒu cì.",
+              "translation": {
+                "ru": "A: Что с рукой?\nB: Порезался, когда чистил яблоко. А когда чинил стол, ещё и молотком попал!\nA: А на голове?\nB: Только что ударился о стену.\nA: Садись отдыхай, я сам. Крючок на стене перекосился, подложим бумагу, и всё.\nB: Осторожно с верёвкой, я только что связал коробку.\nA: Что это щенок держит в зубах? Связку ключей!\nB: Ой, я их полдня искал!\nA: Ещё и руку мне лижет. Какой милый, дай поглажу.\nB: Рыбу ему не давай, там кости.",
+                "kk": "A: Қолыңа не болды?\nB: Алма аршып жатып кесіп алдым. Үстел жөндегенде балғамен де ұрып алдым!\nA: Басыңа ше?\nB: Жаңа қабырғаға соғып алдым.\nA: Отырып демал, өзім істейін. Қабырғадағы ілгек қисайыпты, астына қағаз төсесе болды.\nB: Анау жіпке абайла, қорапты жаңа ғана байладым.\nA: Күшік не тістеп алған? Бір бау кілт!\nB: Ой, оны қанша іздедім!\nA: Қолымды жалап жатыр, сүйкімді екен, сипайыншы.\nB: Балық берме, қылқаны бар.",
+                "en": "A: What happened to your hand?\nB: I cut it peeling an apple. Then I hit it with a hammer mending the table!\nA: And your head?\nB: I just knocked it on the wall.\nA: Sit and rest, let me. The hook on the wall is crooked, some paper under it will do.\nB: Mind that rope, I’ve just tied up the box.\nA: What’s the puppy got in its mouth? A bunch of keys!\nB: Oh, I’d been looking for those for ages!\nA: It’s licking my hand, how sweet, let me stroke it.\nB: Don’t give it fish, there are bones."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "handmoves3-match",
+              "topic": "home",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "削 — чистить ножом, строгать; 砸 — разбить; ударить тяжёлым; 舔 — лизать; 叼 — держать в зубах.",
+                "kk": "削 — аршу, жону; 砸 — сындыру; ауыр затпен ұру; 舔 — жалау; 叼 — тістеп алу.",
+                "en": "削 — to peel, to sharpen; 砸 — to smash; to hit with something heavy; 舔 — to lick; 叼 — to hold in the mouth."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "削",
+                    "kk": "削",
+                    "en": "削"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "砸",
+                    "kk": "砸",
+                    "en": "砸"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "舔",
+                    "kk": "舔",
+                    "en": "舔"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "叼",
+                    "kk": "叼",
+                    "en": "叼"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "разбить; ударить тяжёлым",
+                    "kk": "сындыру; ауыр затпен ұру",
+                    "en": "to smash; to hit with something heavy"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "лизать",
+                    "kk": "жалау",
+                    "en": "to lick"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "держать в зубах",
+                    "kk": "тістеп алу",
+                    "en": "to hold in the mouth"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "чистить ножом, строгать",
+                    "kk": "аршу, жону",
+                    "en": "to peel, to sharpen"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "handmoves3-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Связка ключей»:",
+                "kk": "«Бір бау кілт»:",
+                "en": "“A bunch of keys”:"
+              },
+              "explanation": {
+                "ru": "串 — счётное слово для связок.",
+                "kk": "串 — байламға есептік сөз.",
+                "en": "串: a string or bunch."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一串钥匙",
+                    "kk": "一串钥匙",
+                    "en": "一串钥匙"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一锤钥匙",
+                    "kk": "一锤钥匙",
+                    "en": "一锤钥匙"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一刺钥匙",
+                    "kk": "一刺钥匙",
+                    "en": "一刺钥匙"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "handmoves3-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он порезал палец ножом».",
+                "kk": "«Ол пышақпен саусағын кесіп алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He cut his finger with a knife”."
+              },
+              "explanation": {
+                "ru": "割 + 破 — порезать до раны.",
+                "kk": "割 + 破 — жаралап кесу.",
+                "en": "割 + 破: cut open."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "手指",
+                    "kk": "手指",
+                    "en": "手指"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "割破了",
+                    "kk": "割破了",
+                    "en": "割破了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "用刀",
+                    "kk": "用刀",
+                    "en": "用刀"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "handmoves3-gap",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Повесь пальто на крючок»: 把大衣挂在___上。",
+                "kk": "«Пальтоны ілгекке іл»: 把大衣挂在___上。",
+                "en": "“Hang your coat on the hook”: 把大衣挂在___上。"
+              },
+              "explanation": {
+                "ru": "钩子 — крючок.",
+                "kk": "钩子 — ілгек.",
+                "en": "钩子: hook."
+              },
+              "kind": "gap",
+              "accepted": [
+                "钩子",
+                "墙"
+              ]
+            },
+            {
+              "id": "handmoves3-input",
+              "topic": "home",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «гладить».",
+                "kk": "Иероглифпен жазыңыз: «сипау».",
+                "en": "Write in Chinese characters: “to stroke”."
+              },
+              "explanation": {
+                "ru": "抚摸 (fǔmō) — гладить.",
+                "kk": "抚摸 (fǔmō) — сипау.",
+                "en": "抚摸 (fǔmō) — to stroke."
+              },
+              "kind": "input",
+              "accepted": [
+                "抚摸"
+              ]
+            },
+            {
+              "id": "handmoves3-reading",
+              "topic": "home",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 桌子不平，在桌腿下面垫点儿纸吧。 Что предлагают?",
+                "kk": "A: 桌子不平，在桌腿下面垫点儿纸吧。 Не ұсынады?",
+                "en": "A: 桌子不平，在桌腿下面垫点儿纸吧。 What is suggested?"
+              },
+              "explanation": {
+                "ru": "垫 — подложить.",
+                "kk": "垫 — астына қою.",
+                "en": "垫: to put under."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Купить новый стол",
+                    "kk": "Жаңа үстел алу",
+                    "en": "Buy a new table"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Подложить бумагу под ножку",
+                    "kk": "Аяғының астына қағаз төсеу",
+                    "en": "Put paper under the leg"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Написать письмо",
+                    "kk": "Хат жазу",
+                    "en": "Write a letter"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-legmoves",
+      "draft": {
+        "title": {
+          "ru": "Движения ног",
+          "kk": "Аяқ қимылдары",
+          "en": "Leg movements"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описывать прыжки, шаги и падения.",
+                "kk": "Мақсат: секіру, қадам мен құлауды сипаттау.",
+                "en": "Goal: describe jumps, steps and falls."
+              },
+              "hanzi": "他跌倒了，马上又站了起来。",
+              "pinyin": "Tā diēdǎo le, mǎshàng yòu zhàn le qǐlai.",
+              "translation": {
+                "ru": "Он упал и тут же снова встал.",
+                "kk": "Ол жығылып, бірден қайта тұрды.",
+                "en": "He fell and got up again at once."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "蹦",
+                  "pinyin": "bèng",
+                  "translation": {
+                    "ru": "прыгать, подпрыгивать",
+                    "kk": "секіру, ыршу",
+                    "en": "to jump, to hop"
+                  }
+                },
+                {
+                  "hanzi": "蹬",
+                  "pinyin": "dēng",
+                  "translation": {
+                    "ru": "крутить педали, отталкиваться ногой",
+                    "kk": "аяқпен тебу, педаль айналдыру",
+                    "en": "to pedal, to push with the foot"
+                  }
+                },
+                {
+                  "hanzi": "跨",
+                  "pinyin": "kuà",
+                  "translation": {
+                    "ru": "перешагнуть; охватывать",
+                    "kk": "аттап өту; қамту",
+                    "en": "to stride over; to span"
+                  }
+                },
+                {
+                  "hanzi": "趴",
+                  "pinyin": "pā",
+                  "translation": {
+                    "ru": "лежать на животе",
+                    "kk": "етпетінен жату",
+                    "en": "to lie on one’s stomach"
+                  }
+                },
+                {
+                  "hanzi": "跪",
+                  "pinyin": "guì",
+                  "translation": {
+                    "ru": "стоять на коленях",
+                    "kk": "тізерлеу",
+                    "en": "to kneel"
+                  }
+                },
+                {
+                  "hanzi": "跳跃",
+                  "pinyin": "tiàoyuè",
+                  "translation": {
+                    "ru": "прыжок, прыгать",
+                    "kk": "секіру",
+                    "en": "to leap"
+                  }
+                },
+                {
+                  "hanzi": "跌",
+                  "pinyin": "diē",
+                  "translation": {
+                    "ru": "упасть; снизиться (о цене)",
+                    "kk": "құлау; түсу (баға)",
+                    "en": "to fall; to drop (price)"
+                  }
+                },
+                {
+                  "hanzi": "溜",
+                  "pinyin": "liū",
+                  "translation": {
+                    "ru": "скользить; улизнуть",
+                    "kk": "сырғанау; жылысып кету",
+                    "en": "to slide; to sneak off"
+                  }
+                },
+                {
+                  "hanzi": "窜",
+                  "pinyin": "cuàn",
+                  "translation": {
+                    "ru": "метаться, шмыгнуть",
+                    "kk": "зыту",
+                    "en": "to scurry, to dart"
+                  }
+                },
+                {
+                  "hanzi": "践踏",
+                  "pinyin": "jiàntà",
+                  "translation": {
+                    "ru": "топтать; попирать",
+                    "kk": "таптау; аяққа басу",
+                    "en": "to trample"
+                  }
+                },
+                {
+                  "hanzi": "迈",
+                  "pinyin": "mài",
+                  "translation": {
+                    "ru": "сделать шаг",
+                    "kk": "қадам басу",
+                    "en": "to step, to stride"
+                  }
+                },
+                {
+                  "hanzi": "鞠躬",
+                  "pinyin": "jūgōng",
+                  "translation": {
+                    "ru": "кланяться",
+                    "kk": "иіліп тағзым ету",
+                    "en": "to bow"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "跨 / 迈 / 蹦; 向…鞠躬",
+                "kk": "跨 / 迈 / 蹦; 向…鞠躬",
+                "en": "跨 / 迈 / 蹦; 向…鞠躬"
+              },
+              "text": {
+                "ru": "迈 — шагнуть: 迈出第一步; 跨 — через преграду или границу: 跨过小河, 跨国公司. 蹦 — подпрыгивать, 跳跃 — книжное и спортивное. 跌 — и о цене: 价格下跌. 溜走 — незаметно уйти, 溜冰 — кататься на коньках. 向观众鞠躬 — поклониться зрителям; 鞠了一个躬 — слово разделяется. На газоне пишут 请勿践踏草地.",
+                "kk": "迈 — қадам басу: 迈出第一步; 跨 — кедергі не шекарадан өту: 跨过小河, 跨国公司. 蹦 — ыршу, 跳跃 — кітаби, спортта. 跌 — бағаға да: 价格下跌. 溜走 — білдірмей кету, 溜冰 — коньки тебу. 向观众鞠躬 — көрерменге тағзым; 鞠了一个躬 — сөз бөлінеді. Көгалда: 请勿践踏草地.",
+                "en": "迈 is to step: 迈出第一步; 跨 is over an obstacle or border: 跨过小河, 跨国公司. 蹦 is to hop, 跳跃 formal and used in sport. 跌 is also for prices: 价格下跌. 溜走 is to slip away, 溜冰 to skate. 向观众鞠躬 is to bow to the audience; 鞠了一个躬 splits. A lawn sign says 请勿践踏草地."
+              },
+              "hanzi": "演员向观众鞠了一个躬。",
+              "pinyin": "Yǎnyuán xiàng guānzhòng jū le yí ge gōng.",
+              "translation": {
+                "ru": "Актёр поклонился зрителям.",
+                "kk": "Әртіс көрерменге тағзым етті.",
+                "en": "The actor bowed to the audience."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：孩子学会走路了吗？\nB：昨天迈出了第一步！跌倒了，跪在地上，又自己站起来。\nA：真棒！以后就会到处蹦了。\nB：现在他最爱趴在地上看小猫窜来窜去。\nA：公园里可以跳跃、溜冰，不过那块草地不能践踏。\nB：昨天有人跨过绳子，被保安批评了。\nA：我儿子蹬自行车蹬得很快，看完表演还学演员鞠躬呢！\nB：哈哈，真可爱！",
+              "pinyin": "A: Háizi xuéhuì zǒulù le ma?\nB: Zuótiān màichū le dì yī bù! Diēdǎo le, guì zài dìshang, yòu zìjǐ zhàn qǐlai.\nA: Zhēn bàng! Yǐhòu jiù huì dàochù bèng le.\nB: Xiànzài tā zuì ài pā zài dìshang kàn xiǎomāo cuàn lái cuàn qù.\nA: Gōngyuán li kěyǐ tiàoyuè, liūbīng, búguò nà kuài cǎodì bù néng jiàntà.\nB: Zuótiān yǒu rén kuàguò shéngzi, bèi bǎo’ān pīpíng le.\nA: Wǒ érzi dēng zìxíngchē dēng de hěn kuài, kàn wán biǎoyǎn hái xué yǎnyuán jūgōng ne!\nB: Hāhā, zhēn kě’ài!",
+              "translation": {
+                "ru": "A: Малыш уже ходит?\nB: Вчера сделал первый шаг! Упал, встал на колени и сам поднялся.\nA: Молодец! Скоро будет скакать повсюду.\nB: Сейчас он любит лежать на животе и смотреть, как носится котёнок.\nA: В парке можно прыгать и кататься на коньках, но ту траву топтать нельзя.\nB: Вчера кто-то перешагнул через верёвку, и охранник его отругал.\nA: Мой сын быстро гоняет на велосипеде, а после спектакля кланяется, как артист!\nB: Ха-ха, прелесть!",
+                "kk": "A: Балаң жүре бастады ма?\nB: Кеше алғашқы қадамын басты! Құлап, тізерлеп, өзі қайта тұрды.\nA: Жарайды! Енді барлық жерде секіреді.\nB: Қазір етпетінен жатып, мысықтың зытқанын көргенді ұнатады.\nA: Саябақта секіруге, коньки тебуге болады, бірақ анау көгалды таптауға болмайды.\nB: Кеше біреу жіптен аттап өтіп, күзетші ұрысты.\nA: Ұлым велосипедті жылдам тебеді, қойылымнан соң әртіске ұқсап тағзым етеді!\nB: Ха-ха, сүйкімді!",
+                "en": "A: Can your little one walk yet?\nB: He took his first step yesterday! He fell, knelt on the floor and got up by himself.\nA: Great! Soon he’ll be hopping everywhere.\nB: Right now he loves lying on his tummy watching the kitten dart about.\nA: You can leap and skate in the park, but that lawn mustn’t be trampled.\nB: Yesterday someone stepped over the rope and the guard told him off.\nA: My son pedals very fast, and after a show he bows like the actors!\nB: Haha, how cute!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "legmoves-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "蹦 — прыгать, подпрыгивать; 趴 — лежать на животе; 跪 — стоять на коленях; 跌 — упасть; снизиться (о цене).",
+                "kk": "蹦 — секіру, ыршу; 趴 — етпетінен жату; 跪 — тізерлеу; 跌 — құлау; түсу (баға).",
+                "en": "蹦 — to jump, to hop; 趴 — to lie on one’s stomach; 跪 — to kneel; 跌 — to fall; to drop (price)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "蹦",
+                    "kk": "蹦",
+                    "en": "蹦"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "趴",
+                    "kk": "趴",
+                    "en": "趴"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "跪",
+                    "kk": "跪",
+                    "en": "跪"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "跌",
+                    "kk": "跌",
+                    "en": "跌"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "лежать на животе",
+                    "kk": "етпетінен жату",
+                    "en": "to lie on one’s stomach"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "стоять на коленях",
+                    "kk": "тізерлеу",
+                    "en": "to kneel"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "упасть; снизиться (о цене)",
+                    "kk": "құлау; түсу (баға)",
+                    "en": "to fall; to drop (price)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "прыгать, подпрыгивать",
+                    "kk": "секіру, ыршу",
+                    "en": "to jump, to hop"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "legmoves-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что значит 价格下跌?",
+                "kk": "价格下跌 нені білдіреді?",
+                "en": "What does 价格下跌 mean?"
+              },
+              "explanation": {
+                "ru": "跌 — падать.",
+                "kk": "跌 — түсу.",
+                "en": "跌: to fall."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Цена выросла",
+                    "kk": "Баға өсті",
+                    "en": "The price rose"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Цена не изменилась",
+                    "kk": "Баға өзгермеді",
+                    "en": "The price held"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Цена упала",
+                    "kk": "Баға түсті",
+                    "en": "The price fell"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "legmoves-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он незаметно ушёл с собрания».",
+                "kk": "«Ол жиналыстан жылысып кетті» сөйлемін құрастырыңыз.",
+                "en": "Build “He quietly slipped out of the meeting”."
+              },
+              "explanation": {
+                "ru": "溜走 — улизнуть.",
+                "kk": "溜走 — жылысып кету.",
+                "en": "溜走: to slip away."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "溜走了",
+                    "kk": "溜走了",
+                    "en": "溜走了"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "从会议室",
+                    "kk": "从会议室",
+                    "en": "从会议室"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "悄悄地",
+                    "kk": "悄悄地",
+                    "en": "悄悄地"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "legmoves-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не топчите траву»: 请不要___草地。",
+                "kk": "«Көгалды таптамаңыз»: 请不要___草地。",
+                "en": "“Please don’t trample the grass”: 请不要___草地。"
+              },
+              "explanation": {
+                "ru": "践踏 — топтать.",
+                "kk": "践踏 — таптау.",
+                "en": "践踏: to trample."
+              },
+              "kind": "gap",
+              "accepted": [
+                "践踏",
+                "踩"
+              ]
+            },
+            {
+              "id": "legmoves-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «кланяться».",
+                "kk": "Иероглифпен жазыңыз: «иіліп тағзым ету».",
+                "en": "Write in Chinese characters: “to bow”."
+              },
+              "explanation": {
+                "ru": "鞠躬 (jūgōng) — кланяться.",
+                "kk": "鞠躬 (jūgōng) — иіліп тағзым ету.",
+                "en": "鞠躬 (jūgōng) — to bow."
+              },
+              "kind": "input",
+              "accepted": [
+                "鞠躬"
+              ]
+            },
+            {
+              "id": "legmoves-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他趴在床上看书。 Как он читает?",
+                "kk": "A: 他趴在床上看书。 Ол қалай оқып жатыр?",
+                "en": "A: 他趴在床上看书。 How is he reading?"
+              },
+              "explanation": {
+                "ru": "趴 — лежать лицом вниз.",
+                "kk": "趴 — етпетінен жату.",
+                "en": "趴: face down."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лёжа на животе",
+                    "kk": "Етпетінен жатып",
+                    "en": "Lying on his stomach"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Стоя",
+                    "kk": "Тұрып",
+                    "en": "Standing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На коленях",
+                    "kk": "Тізерлеп",
+                    "en": "Kneeling"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-posture",
+      "draft": {
+        "title": {
+          "ru": "Движение и поза",
+          "kk": "Қимыл мен қалып",
+          "en": "Movement and posture"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать, как что-то качается и движется.",
+                "kk": "Мақсат: заттың қалай тербеліп, қозғалатынын сипаттау.",
+                "en": "Goal: describe how things sway and move."
+              },
+              "hanzi": "山路颠簸，车晃得很厉害。",
+              "pinyin": "Shānlù diānbǒ, chē huàng de hěn lìhai.",
+              "translation": {
+                "ru": "Горная дорога ухабистая, машину сильно трясёт.",
+                "kk": "Тау жолы соқпа, көлік қатты шайқалады.",
+                "en": "The mountain road is bumpy and the car is swaying badly."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "竖",
+                  "pinyin": "shù",
+                  "translation": {
+                    "ru": "ставить вертикально; вертикальный",
+                    "kk": "тігінен қою; тік",
+                    "en": "to set upright; vertical"
+                  }
+                },
+                {
+                  "hanzi": "耸",
+                  "pinyin": "sǒng",
+                  "translation": {
+                    "ru": "возвышаться; пожать (плечами)",
+                    "kk": "биік тұру; (иық) қиқаң ету",
+                    "en": "to tower; to shrug"
+                  }
+                },
+                {
+                  "hanzi": "晃",
+                  "pinyin": "huàng",
+                  "translation": {
+                    "ru": "качаться, шататься",
+                    "kk": "шайқалу",
+                    "en": "to sway, to shake"
+                  }
+                },
+                {
+                  "hanzi": "摇摆",
+                  "pinyin": "yáobǎi",
+                  "translation": {
+                    "ru": "раскачиваться; колебаться",
+                    "kk": "тербелу; екіұдай болу",
+                    "en": "to swing, to waver"
+                  }
+                },
+                {
+                  "hanzi": "徘徊",
+                  "pinyin": "páihuái",
+                  "translation": {
+                    "ru": "бродить взад и вперёд",
+                    "kk": "ары-бері жүру",
+                    "en": "to pace up and down"
+                  }
+                },
+                {
+                  "hanzi": "动静",
+                  "pinyin": "dòngjing",
+                  "translation": {
+                    "ru": "шорох, движение",
+                    "kk": "дыбыс, қимыл",
+                    "en": "sound of activity"
+                  }
+                },
+                {
+                  "hanzi": "动身",
+                  "pinyin": "dòngshēn",
+                  "translation": {
+                    "ru": "отправляться в путь",
+                    "kk": "жолға шығу",
+                    "en": "to set off"
+                  }
+                },
+                {
+                  "hanzi": "起伏",
+                  "pinyin": "qǐfú",
+                  "translation": {
+                    "ru": "подниматься и опускаться",
+                    "kk": "бірде көтеріліп, бірде түсу",
+                    "en": "to rise and fall"
+                  }
+                },
+                {
+                  "hanzi": "颠簸",
+                  "pinyin": "diānbǒ",
+                  "translation": {
+                    "ru": "трястись (в пути)",
+                    "kk": "соқтыру, селкілдеу",
+                    "en": "to jolt, bumpy"
+                  }
+                },
+                {
+                  "hanzi": "翘",
+                  "pinyin": "qiào",
+                  "translation": {
+                    "ru": "задираться, торчать вверх",
+                    "kk": "қайқаю, көтерілу",
+                    "en": "to stick up, to curl up"
+                  }
+                },
+                {
+                  "hanzi": "俯视",
+                  "pinyin": "fǔshì",
+                  "translation": {
+                    "ru": "смотреть сверху вниз",
+                    "kk": "жоғарыдан төмен қарау",
+                    "en": "to look down from above"
+                  }
+                },
+                {
+                  "hanzi": "挪",
+                  "pinyin": "nuó",
+                  "translation": {
+                    "ru": "передвинуть",
+                    "kk": "жылжыту",
+                    "en": "to move, to shift"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "挪一下; 竖起 + часть тела",
+                "kk": "挪一下; 竖起 + дене мүшесі",
+                "en": "挪一下; 竖起 + body part"
+              },
+              "text": {
+                "ru": "把椅子挪一下 — сдвинь стул: 挪 легче и разговорнее, чем 搬. 竖起手指 — поднять палец, 竖起耳朵 — навострить уши. 耸耸肩 — пожать плечами. 翘起腿 — задрать ногу. 没有动静 — ни звука. 几点动身？ — «во сколько выезжаем?» 心情起伏 — перепады настроения. 在门口徘徊 — ходить у двери, не решаясь войти.",
+                "kk": "把椅子挪一下 — орындықты жылжыт: 挪 搬-нан жеңіл әрі ауызекі. 竖起手指 — саусақты көтеру, 竖起耳朵 — құлақ түру. 耸耸肩 — иық қиқаң ету. 翘起腿 — аяқты көтеріп отыру. 没有动静 — тырс еткен дыбыс жоқ. 几点动身？ — «қашан шығамыз?» 心情起伏 — көңіл күйдің құбылуы. 在门口徘徊 — есік алдында ары-бері жүру.",
+                "en": "把椅子挪一下 is “move the chair a bit”: 挪 is lighter and more colloquial than 搬. 竖起手指 is to hold up a finger, 竖起耳朵 to prick up one’s ears. 耸耸肩 is to shrug. 翘起腿 is to stick up one’s leg. 没有动静 is not a sound. 几点动身？ is “when do we set off?” 心情起伏 is mood swings. 在门口徘徊 is to hover at the door."
+              },
+              "hanzi": "请把椅子往旁边挪一下。",
+              "pinyin": "Qǐng bǎ yǐzi wǎng pángbiān nuó yíxià.",
+              "translation": {
+                "ru": "Подвиньте, пожалуйста, стул в сторону.",
+                "kk": "Орындықты шетке жылжытыңызшы.",
+                "en": "Please move the chair aside a little."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：几点动身？\nB：已经出发了！你睡着了，一点儿动静都没有。\nA：车怎么晃得这么厉害？\nB：山路起伏，很颠簸。你往这边挪一点儿，扶好。\nA：看，那座高高耸起的山！从上面俯视，一定很美。\nB：树都在风里摇摆。你看，那只小狗的尾巴翘着，耳朵也竖起来了！\nA：它在路边徘徊，是不是找不到家了？\nB：停车看看吧！",
+              "pinyin": "A: Jǐ diǎn dòngshēn?\nB: Yǐjīng chūfā le! Nǐ shuìzháo le, yìdiǎnr dòngjing dōu méiyǒu.\nA: Chē zěnme huàng de zhème lìhai?\nB: Shānlù qǐfú, hěn diānbǒ. Nǐ wǎng zhèbiān nuó yìdiǎnr, fú hǎo.\nA: Kàn, nà zuò gāogāo sǒngqǐ de shān! Cóng shàngmiàn fǔshì, yídìng hěn měi.\nB: Shù dōu zài fēng li yáobǎi. Nǐ kàn, nà zhī xiǎogǒu de wěiba qiàozhe, ěrduo yě shù qǐlai le!\nA: Tā zài lùbiān páihuái, shì bu shì zhǎo bu dào jiā le?\nB: Tíngchē kànkan ba!",
+              "translation": {
+                "ru": "A: Во сколько выезжаем?\nB: Мы уже едем! Ты уснул и ни звука.\nA: Почему машину так качает?\nB: Дорога то вверх, то вниз, трясёт. Подвинься сюда и держись.\nA: Смотри, какая высокая гора! Сверху, наверное, красивый вид.\nB: Деревья качаются на ветру. Гляди, у собачки хвост торчком и уши навострила!\nA: Она бродит у дороги. Может, потеряла дом?\nB: Остановимся и посмотрим!",
+                "kk": "A: Қашан жолға шығамыз?\nB: Шығып кеттік! Сен ұйықтап қалдың, тырс етпедің.\nA: Көлік неге сонша шайқалады?\nB: Жол бірде өр, бірде еңіс, соқтырады. Бері жылжып, ұстан.\nA: Қара, анау биік тау! Жоғарыдан қарасаң, көрікті шығар.\nB: Ағаштар желге тербеліп тұр. Күшіктің құйрығы қайқайып, құлағы тігілді!\nA: Жол шетінде ары-бері жүр, үйін таба алмай жүр ме?\nB: Тоқтап, қарайық!",
+                "en": "A: When do we set off?\nB: We already have! You fell asleep without a sound.\nA: Why is the car swaying so much?\nB: The road goes up and down, very bumpy. Shift over here and hold on.\nA: Look at that towering mountain! It must be lovely looking down from there.\nB: The trees are swinging in the wind. See that puppy, tail up and ears pricked!\nA: It’s pacing by the road. Is it lost?\nB: Let’s stop and see!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "posture-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "晃 — качаться, шататься; 徘徊 — бродить взад и вперёд; 颠簸 — трястись (в пути); 俯视 — смотреть сверху вниз.",
+                "kk": "晃 — шайқалу; 徘徊 — ары-бері жүру; 颠簸 — соқтыру, селкілдеу; 俯视 — жоғарыдан төмен қарау.",
+                "en": "晃 — to sway, to shake; 徘徊 — to pace up and down; 颠簸 — to jolt, bumpy; 俯视 — to look down from above."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "晃",
+                    "kk": "晃",
+                    "en": "晃"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "徘徊",
+                    "kk": "徘徊",
+                    "en": "徘徊"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "颠簸",
+                    "kk": "颠簸",
+                    "en": "颠簸"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "俯视",
+                    "kk": "俯视",
+                    "en": "俯视"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "бродить взад и вперёд",
+                    "kk": "ары-бері жүру",
+                    "en": "to pace up and down"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "трястись (в пути)",
+                    "kk": "соқтыру, селкілдеу",
+                    "en": "to jolt, bumpy"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "смотреть сверху вниз",
+                    "kk": "жоғарыдан төмен қарау",
+                    "en": "to look down from above"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "качаться, шататься",
+                    "kk": "шайқалу",
+                    "en": "to sway, to shake"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "posture-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Передвинь стол немного»:",
+                "kk": "«Үстелді сәл жылжыт»:",
+                "en": "“Shift the table a bit”:"
+              },
+              "explanation": {
+                "ru": "挪 — сдвинуть.",
+                "kk": "挪 — жылжыту.",
+                "en": "挪: to shift."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把桌子耸一下",
+                    "kk": "把桌子耸一下",
+                    "en": "把桌子耸一下"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "把桌子挪一下",
+                    "kk": "把桌子挪一下",
+                    "en": "把桌子挪一下"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "把桌子翘一下",
+                    "kk": "把桌子翘一下",
+                    "en": "把桌子翘一下"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "posture-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы выезжаем завтра рано утром».",
+                "kk": "«Біз ертең таңертең жолға шығамыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We set off for Shanghai tomorrow morning”."
+              },
+              "explanation": {
+                "ru": "动身 + 去 + место.",
+                "kk": "动身 + 去 + жер.",
+                "en": "动身 + 去 + place."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "去上海",
+                    "kk": "去上海",
+                    "en": "去上海"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "动身",
+                    "kk": "动身",
+                    "en": "动身"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "明天早上",
+                    "kk": "明天早上",
+                    "en": "明天早上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "posture-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В комнате ни звука»: 屋里没有一点儿___。",
+                "kk": "«Бөлмеде тырс еткен дыбыс жоқ»: 屋里没有一点儿___。",
+                "en": "“Not a sound in the room”: 屋里没有一点儿___。"
+              },
+              "explanation": {
+                "ru": "动静 — признаки жизни.",
+                "kk": "动静 — қимыл-дыбыс.",
+                "en": "动静: sound or movement."
+              },
+              "kind": "gap",
+              "accepted": [
+                "动静",
+                "声音"
+              ]
+            },
+            {
+              "id": "posture-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «отправляться в путь».",
+                "kk": "Иероглифпен жазыңыз: «жолға шығу».",
+                "en": "Write in Chinese characters: “to set off”."
+              },
+              "explanation": {
+                "ru": "动身 (dòngshēn) — отправляться в путь.",
+                "kk": "动身 (dòngshēn) — жолға шығу.",
+                "en": "动身 (dòngshēn) — to set off."
+              },
+              "kind": "input",
+              "accepted": [
+                "动身"
+              ]
+            },
+            {
+              "id": "posture-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他在她家门口徘徊了很久。 Что он делал?",
+                "kk": "A: 他在她家门口徘徊了很久。 Ол не істеді?",
+                "en": "A: 他在她家门口徘徊了很久。 What did he do?"
+              },
+              "explanation": {
+                "ru": "徘徊 — не решаться войти.",
+                "kk": "徘徊 — кіруге батылы бармау.",
+                "en": "徘徊: to pace, to hover."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Стучал в дверь",
+                    "kk": "Есік қақты",
+                    "en": "Knocked"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Чинил дверь",
+                    "kk": "Есік жөндеді",
+                    "en": "Fixed the door"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Долго ходил взад и вперёд",
+                    "kk": "Ұзақ ары-бері жүрді",
+                    "en": "Paced for a long time"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-water",
+      "draft": {
+        "title": {
+          "ru": "Вода",
+          "kk": "Су",
+          "en": "Water"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать реки, озёра и море.",
+                "kk": "Мақсат: өзен, көл мен теңізді сипаттау.",
+                "en": "Goal: describe rivers, lakes and the sea."
+              },
+              "hanzi": "山里有一条干净的小溪。",
+              "pinyin": "Shān li yǒu yì tiáo gānjìng de xiǎo xī.",
+              "translation": {
+                "ru": "В горах течёт чистый ручей.",
+                "kk": "Тауда таза бұлақ ағады.",
+                "en": "There is a clear stream in the mountains."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "溪",
+                  "pinyin": "xī",
+                  "translation": {
+                    "ru": "ручей",
+                    "kk": "жылға, бұлақ",
+                    "en": "stream"
+                  }
+                },
+                {
+                  "hanzi": "湖泊",
+                  "pinyin": "húpō",
+                  "translation": {
+                    "ru": "озёра",
+                    "kk": "көлдер",
+                    "en": "lakes"
+                  }
+                },
+                {
+                  "hanzi": "瀑布",
+                  "pinyin": "pùbù",
+                  "translation": {
+                    "ru": "водопад",
+                    "kk": "сарқырама",
+                    "en": "waterfall"
+                  }
+                },
+                {
+                  "hanzi": "波浪",
+                  "pinyin": "bōlàng",
+                  "translation": {
+                    "ru": "волна",
+                    "kk": "толқын",
+                    "en": "wave"
+                  }
+                },
+                {
+                  "hanzi": "波涛",
+                  "pinyin": "bōtāo",
+                  "translation": {
+                    "ru": "большие волны",
+                    "kk": "алып толқын",
+                    "en": "great waves"
+                  }
+                },
+                {
+                  "hanzi": "洪水",
+                  "pinyin": "hóngshuǐ",
+                  "translation": {
+                    "ru": "наводнение",
+                    "kk": "су тасқыны",
+                    "en": "flood"
+                  }
+                },
+                {
+                  "hanzi": "井",
+                  "pinyin": "jǐng",
+                  "translation": {
+                    "ru": "колодец",
+                    "kk": "құдық",
+                    "en": "well"
+                  }
+                },
+                {
+                  "hanzi": "淡水",
+                  "pinyin": "dànshuǐ",
+                  "translation": {
+                    "ru": "пресная вода",
+                    "kk": "тұщы су",
+                    "en": "fresh water"
+                  }
+                },
+                {
+                  "hanzi": "海滨",
+                  "pinyin": "hǎibīn",
+                  "translation": {
+                    "ru": "взморье",
+                    "kk": "теңіз жағасы",
+                    "en": "seaside"
+                  }
+                },
+                {
+                  "hanzi": "沿海",
+                  "pinyin": "yánhǎi",
+                  "translation": {
+                    "ru": "приморский",
+                    "kk": "теңіз жағалауындағы",
+                    "en": "coastal"
+                  }
+                },
+                {
+                  "hanzi": "港湾",
+                  "pinyin": "gǎngwān",
+                  "translation": {
+                    "ru": "гавань",
+                    "kk": "айлақ",
+                    "en": "harbour"
+                  }
+                },
+                {
+                  "hanzi": "源泉",
+                  "pinyin": "yuánquán",
+                  "translation": {
+                    "ru": "источник (и переносно)",
+                    "kk": "бастау, қайнар",
+                    "en": "source"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Собирательные слова и образы",
+                "kk": "Жинақтаушы сөздер мен бейнелер",
+                "en": "Collective words and images"
+              },
+              "text": {
+                "ru": "湖泊 — озёра вообще, поэтому не считают по одному: говорят 一个湖, но 很多湖泊. 沿海 — определение: 沿海城市, 沿海地区. 海滨 — место для отдыха. 波浪 — волны, 波涛 — бурные, высокие. 淡水 ↔ 海水: 淡水鱼. Образно: 家是温暖的港湾 — дом как гавань; 生命的源泉 — источник жизни. 打井 — рыть колодец.",
+                "kk": "湖泊 — жалпы көлдер, жеке саналмайды: 一个湖, бірақ 很多湖泊. 沿海 — анықтауыш: 沿海城市, 沿海地区. 海滨 — демалыс орны. 波浪 — толқын, 波涛 — дауылды, биік. 淡水 ↔ 海水: 淡水鱼. Бейнелі: 家是温暖的港湾 — үй — жылы айлақ; 生命的源泉 — өмір бастауы. 打井 — құдық қазу.",
+                "en": "湖泊 means lakes in general, not counted singly: 一个湖, but 很多湖泊. 沿海 modifies nouns: 沿海城市, 沿海地区. 海滨 is a place to relax. 波浪 are waves, 波涛 stormy high ones. 淡水 ↔ 海水: 淡水鱼. Figuratively: 家是温暖的港湾, home is a warm harbour; 生命的源泉, the source of life. 打井 is to dig a well."
+              },
+              "hanzi": "水是生命的源泉。",
+              "pinyin": "Shuǐ shì shēngmìng de yuánquán.",
+              "translation": {
+                "ru": "Вода — источник жизни.",
+                "kk": "Су — тіршілік көзі.",
+                "en": "Water is the source of life."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：暑假你去哪儿了？\nB：先去沿海城市，住在海滨，天天看波浪。\nA：有没有遇到大风？\nB：有一天波涛很大，船都躲进港湾了。后来我们去了山里，喝小溪的水，还看了瀑布！\nA：真好。我老家缺淡水，以前全村就靠一口井。\nB：现在呢？\nA：现在修好了水管。不过去年夏天又发了洪水。\nB：水是生命的源泉，也很可怕。应该好好保护湖泊和河流。",
+              "pinyin": "A: Shǔjià nǐ qù nǎr le?\nB: Xiān qù yánhǎi chéngshì, zhù zài hǎibīn, tiāntiān kàn bōlàng.\nA: Yǒu méiyǒu yùdào dàfēng?\nB: Yǒu yì tiān bōtāo hěn dà, chuán dōu duǒ jìn gǎngwān le. Hòulái wǒmen qù le shān li, hē xiǎo xī de shuǐ, hái kàn le pùbù!\nA: Zhēn hǎo. Wǒ lǎojiā quē dànshuǐ, yǐqián quán cūn jiù kào yì kǒu jǐng.\nB: Xiànzài ne?\nA: Xiànzài xiū hǎo le shuǐguǎn. Búguò qùnián xiàtiān yòu fā le hóngshuǐ.\nB: Shuǐ shì shēngmìng de yuánquán, yě hěn kěpà. Yīnggāi hǎohāo bǎohù húpō hé héliú.",
+              "translation": {
+                "ru": "A: Куда ездил на каникулах?\nB: Сначала в приморский город, жил у моря и каждый день смотрел на волны.\nA: Сильный ветер был?\nB: Однажды поднялись огромные волны, и суда укрылись в гавани. Потом мы поехали в горы, пили из ручья и видели водопад!\nA: Здорово. А у нас на родине не хватает пресной воды, раньше вся деревня жила одним колодцем.\nB: А теперь?\nA: Провели водопровод. Зато прошлым летом было наводнение.\nB: Вода — источник жизни, но и страшная сила. Озёра и реки надо беречь.",
+                "kk": "A: Каникулда қайда бардың?\nB: Алдымен теңіз жағасындағы қалаға, күнде толқынға қарадым.\nA: Дауыл болды ма?\nB: Бір күні алып толқын көтеріліп, кемелер айлаққа тығылды. Кейін тауға барып, бұлақ суын іштік, сарқырама көрдік!\nA: Жақсы екен. Біздің ауылда тұщы су жетіспейді, бұрын бүкіл ауыл бір құдықпен күн көрді.\nB: Қазір ше?\nA: Су құбыры тартылды. Бірақ былтыр жазда су тасыды.\nB: Су — тіршілік көзі, әрі қауіпті. Көлдер мен өзендерді қорғау керек.",
+                "en": "A: Where did you go in the holidays?\nB: First to a coastal city, staying by the sea and watching the waves daily.\nA: Any strong winds?\nB: One day the waves were huge and the boats sheltered in the harbour. Then we went to the mountains, drank from a stream and saw a waterfall!\nA: Lovely. My home village lacks fresh water; the whole village used to rely on one well.\nB: And now?\nA: Pipes have been laid. But last summer there was a flood.\nB: Water is the source of life, and frightening too. We should protect lakes and rivers."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "water-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "瀑布 — водопад; 洪水 — наводнение; 港湾 — гавань; 井 — колодец.",
+                "kk": "瀑布 — сарқырама; 洪水 — су тасқыны; 港湾 — айлақ; 井 — құдық.",
+                "en": "瀑布 — waterfall; 洪水 — flood; 港湾 — harbour; 井 — well."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "瀑布",
+                    "kk": "瀑布",
+                    "en": "瀑布"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "洪水",
+                    "kk": "洪水",
+                    "en": "洪水"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "港湾",
+                    "kk": "港湾",
+                    "en": "港湾"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "井",
+                    "kk": "井",
+                    "en": "井"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "наводнение",
+                    "kk": "су тасқыны",
+                    "en": "flood"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "гавань",
+                    "kk": "айлақ",
+                    "en": "harbour"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "колодец",
+                    "kk": "құдық",
+                    "en": "well"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "водопад",
+                    "kk": "сарқырама",
+                    "en": "waterfall"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "water-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Приморские города»:",
+                "kk": "«Теңіз жағалауындағы қалалар»:",
+                "en": "“Coastal cities”:"
+              },
+              "explanation": {
+                "ru": "沿海 — вдоль моря.",
+                "kk": "沿海 — теңіз бойы.",
+                "en": "沿海: along the sea."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "沿海城市",
+                    "kk": "沿海城市",
+                    "en": "沿海城市"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "淡水城市",
+                    "kk": "淡水城市",
+                    "en": "淡水城市"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "波涛城市",
+                    "kk": "波涛城市",
+                    "en": "波涛城市"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "water-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дом — тёплая гавань».",
+                "kk": "«Үй — жылы айлақ» сөйлемін құрастырыңыз.",
+                "en": "Build “Home is a warm harbour”."
+              },
+              "explanation": {
+                "ru": "Образ: дом как гавань.",
+                "kk": "Бейне: үй — айлақ.",
+                "en": "An image: home as harbour."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "港湾",
+                    "kk": "港湾",
+                    "en": "港湾"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一个温暖的",
+                    "kk": "一个温暖的",
+                    "en": "一个温暖的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "家",
+                    "kk": "家",
+                    "en": "家"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "water-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Эта рыба живёт в пресной воде»: 这是___鱼。",
+                "kk": "«Бұл — тұщы су балығы»: 这是___鱼。",
+                "en": "“This is a freshwater fish”: 这是___鱼。"
+              },
+              "explanation": {
+                "ru": "淡水 — пресная вода.",
+                "kk": "淡水 — тұщы су.",
+                "en": "淡水: fresh water."
+              },
+              "kind": "gap",
+              "accepted": [
+                "淡水"
+              ]
+            },
+            {
+              "id": "water-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «волна».",
+                "kk": "Иероглифпен жазыңыз: «толқын».",
+                "en": "Write in Chinese characters: “wave”."
+              },
+              "explanation": {
+                "ru": "波浪 (bōlàng) — волна.",
+                "kk": "波浪 (bōlàng) — толқын.",
+                "en": "波浪 (bōlàng) — wave."
+              },
+              "kind": "input",
+              "accepted": [
+                "波浪"
+              ]
+            },
+            {
+              "id": "water-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 连下了十天大雨，洪水进了村子。 Что случилось?",
+                "kk": "A: 连下了十天大雨，洪水进了村子。 Не болды?",
+                "en": "A: 连下了十天大雨，洪水进了村子。 What happened?"
+              },
+              "explanation": {
+                "ru": "洪水 — наводнение.",
+                "kk": "洪水 — су тасқыны.",
+                "en": "洪水: flood."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Засуха",
+                    "kk": "Қуаңшылық",
+                    "en": "A drought"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Наводнение",
+                    "kk": "Су тасқыны",
+                    "en": "A flood"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Пожар",
+                    "kk": "Өрт",
+                    "en": "A fire"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-mountains",
+      "draft": {
+        "title": {
+          "ru": "Горы и равнины",
+          "kk": "Таулар мен жазықтар",
+          "en": "Mountains and plains"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: описать рельеф местности.",
+                "kk": "Мақсат: жер бедерін сипаттау.",
+                "en": "Goal: describe the landscape."
+              },
+              "hanzi": "这座山海拔三千米，非常陡峭。",
+              "pinyin": "Zhè zuò shān hǎibá sānqiān mǐ, fēicháng dǒuqiào.",
+              "translation": {
+                "ru": "Эта гора высотой три тысячи метров, очень крутая.",
+                "kk": "Бұл таудың биіктігі үш мың метр, өте тік.",
+                "en": "This mountain is 3,000 metres high and very steep."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "山脉",
+                  "pinyin": "shānmài",
+                  "translation": {
+                    "ru": "горный хребет",
+                    "kk": "тау жотасы",
+                    "en": "mountain range"
+                  }
+                },
+                {
+                  "hanzi": "丘陵",
+                  "pinyin": "qiūlíng",
+                  "translation": {
+                    "ru": "холмы",
+                    "kk": "төбелер",
+                    "en": "hills"
+                  }
+                },
+                {
+                  "hanzi": "平原",
+                  "pinyin": "píngyuán",
+                  "translation": {
+                    "ru": "равнина",
+                    "kk": "жазық",
+                    "en": "plain"
+                  }
+                },
+                {
+                  "hanzi": "盆地",
+                  "pinyin": "péndì",
+                  "translation": {
+                    "ru": "котловина",
+                    "kk": "ойпат",
+                    "en": "basin"
+                  }
+                },
+                {
+                  "hanzi": "峡谷",
+                  "pinyin": "xiágǔ",
+                  "translation": {
+                    "ru": "ущелье",
+                    "kk": "шатқал",
+                    "en": "gorge, canyon"
+                  }
+                },
+                {
+                  "hanzi": "岩石",
+                  "pinyin": "yánshí",
+                  "translation": {
+                    "ru": "скала, порода",
+                    "kk": "жартас",
+                    "en": "rock"
+                  }
+                },
+                {
+                  "hanzi": "悬崖峭壁",
+                  "pinyin": "xuányá qiàobì",
+                  "translation": {
+                    "ru": "отвесные скалы",
+                    "kk": "құз-жартас",
+                    "en": "sheer cliffs"
+                  }
+                },
+                {
+                  "hanzi": "陡峭",
+                  "pinyin": "dǒuqiào",
+                  "translation": {
+                    "ru": "крутой",
+                    "kk": "тік",
+                    "en": "steep"
+                  }
+                },
+                {
+                  "hanzi": "海拔",
+                  "pinyin": "hǎibá",
+                  "translation": {
+                    "ru": "высота над уровнем моря",
+                    "kk": "теңіз деңгейінен биіктік",
+                    "en": "altitude"
+                  }
+                },
+                {
+                  "hanzi": "坡",
+                  "pinyin": "pō",
+                  "translation": {
+                    "ru": "склон",
+                    "kk": "беткей",
+                    "en": "slope"
+                  }
+                },
+                {
+                  "hanzi": "沼泽",
+                  "pinyin": "zhǎozé",
+                  "translation": {
+                    "ru": "болото",
+                    "kk": "батпақ",
+                    "en": "swamp"
+                  }
+                },
+                {
+                  "hanzi": "土壤",
+                  "pinyin": "tǔrǎng",
+                  "translation": {
+                    "ru": "почва",
+                    "kk": "топырақ",
+                    "en": "soil"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "海拔 + число; 上坡 / 下坡",
+                "kk": "海拔 + сан; 上坡 / 下坡",
+                "en": "海拔 + number; 上坡 / 下坡"
+              },
+              "text": {
+                "ru": "海拔 ставят прямо перед числом: 海拔三千米. 上坡 — подъём, 下坡 — спуск: 骑车下坡要小心. 华北平原 — в названиях 平原 стоит в конце. 陡峭 — о горе и лестнице. 土壤很好 — земля плодородная. 一条山脉 — хребет, 一座山 — гора. 陷进沼泽 — увязнуть в болоте.",
+                "kk": "海拔 бірден сан алдында: 海拔三千米. 上坡 — өр, 下坡 — еңіс: 骑车下坡要小心. 华北平原 — атауларда 平原 соңында тұрады. 陡峭 — тау мен баспалдақ туралы. 土壤很好 — жері құнарлы. 一条山脉 — жота, 一座山 — тау. 陷进沼泽 — батпаққа бату.",
+                "en": "海拔 comes right before the number: 海拔三千米. 上坡 is uphill, 下坡 downhill: 骑车下坡要小心. In names such as 华北平原 the word 平原 comes last. 陡峭 is for mountains and stairs. 土壤很好 means good soil. 一条山脉 is a range, 一座山 a mountain. 陷进沼泽 is to sink into a swamp."
+              },
+              "hanzi": "骑车下坡的时候要小心。",
+              "pinyin": "Qíchē xiàpō de shíhou yào xiǎoxīn.",
+              "translation": {
+                "ru": "На велосипеде под гору надо ехать осторожно.",
+                "kk": "Велосипедпен еңіске түскенде абайлау керек.",
+                "en": "Be careful when cycling downhill."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你们的旅行路线真特别！\nB：对，从平原出发，经过丘陵，第三天才到大山脉。\nA：那儿海拔多少？\nB：四千多米。最难的是一段悬崖峭壁，岩石又陡峭又滑。\nA：有没有危险？\nB：下坡时差点儿走进沼泽！幸亏当地人带路。\nA：峡谷漂亮吗？\nB：太美了！过了峡谷是一个盆地，土壤好，种满了水果。",
+              "pinyin": "A: Nǐmen de lǚxíng lùxiàn zhēn tèbié!\nB: Duì, cóng píngyuán chūfā, jīngguò qiūlíng, dì sān tiān cái dào dà shānmài.\nA: Nàr hǎibá duōshao?\nB: Sìqiān duō mǐ. Zuì nán de shì yí duàn xuányá qiàobì, yánshí yòu dǒuqiào yòu huá.\nA: Yǒu méiyǒu wēixiǎn?\nB: Xiàpō shí chàdiǎnr zǒu jìn zhǎozé! Xìngkuī dāngdì rén dài lù.\nA: Xiágǔ piàoliang ma?\nB: Tài měi le! Guò le xiágǔ shì yí ge péndì, tǔrǎng hǎo, zhòng mǎn le shuǐguǒ.",
+              "translation": {
+                "ru": "A: Какой у вас необычный маршрут!\nB: Да, начали с равнины, прошли холмы и только на третий день дошли до большого хребта.\nA: Какая там высота?\nB: Больше четырёх тысяч метров. Труднее всего был участок с отвесными скалами, круто и скользко.\nA: Опасно было?\nB: На спуске мы чуть не зашли в болото! Хорошо, что вели местные.\nA: Ущелье красивое?\nB: Очень! За ним котловина с хорошей почвой, вся в фруктовых садах.",
+                "kk": "A: Маршруттарың ерекше екен!\nB: Иә, жазықтан шығып, төбелерден өтіп, үшінші күні ғана үлкен жотаға жеттік.\nA: Биіктігі қанша?\nB: Төрт мың метрден астам. Ең қиыны — құз-жартас, тік әрі тайғақ.\nA: Қауіпті болды ма?\nB: Түскенде батпаққа кіріп кете жаздадық! Абырой болғанда, жергілікті адамдар жол көрсетті.\nA: Шатқал әдемі ме?\nB: Керемет! Шатқалдан өтсең, топырағы жақсы ойпат, толған жеміс.",
+                "en": "A: What an unusual route you took!\nB: Yes, we started on the plain, crossed the hills and only reached the great range on day three.\nA: What’s the altitude there?\nB: Over 4,000 metres. The hardest part was a stretch of sheer cliffs, steep and slippery.\nA: Was it dangerous?\nB: Going down we nearly walked into a swamp! Luckily locals led the way.\nA: Was the gorge beautiful?\nB: So beautiful! Beyond it is a basin with good soil, full of fruit."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "mountains-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "平原 — равнина; 峡谷 — ущелье; 沼泽 — болото; 岩石 — скала, порода.",
+                "kk": "平原 — жазық; 峡谷 — шатқал; 沼泽 — батпақ; 岩石 — жартас.",
+                "en": "平原 — plain; 峡谷 — gorge, canyon; 沼泽 — swamp; 岩石 — rock."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "平原",
+                    "kk": "平原",
+                    "en": "平原"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "峡谷",
+                    "kk": "峡谷",
+                    "en": "峡谷"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "沼泽",
+                    "kk": "沼泽",
+                    "en": "沼泽"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "岩石",
+                    "kk": "岩石",
+                    "en": "岩石"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "ущелье",
+                    "kk": "шатқал",
+                    "en": "gorge, canyon"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "болото",
+                    "kk": "батпақ",
+                    "en": "swamp"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "скала, порода",
+                    "kk": "жартас",
+                    "en": "rock"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "равнина",
+                    "kk": "жазық",
+                    "en": "plain"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "mountains-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Высота 2000 метров над уровнем моря»:",
+                "kk": "«Теңіз деңгейінен 2000 метр»:",
+                "en": "“2,000 metres above sea level”:"
+              },
+              "explanation": {
+                "ru": "海拔 + число.",
+                "kk": "海拔 + сан.",
+                "en": "海拔 + number."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "两千米海拔高",
+                    "kk": "两千米海拔高",
+                    "en": "两千米海拔高"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "山坡两千米",
+                    "kk": "山坡两千米",
+                    "en": "山坡两千米"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "海拔两千米",
+                    "kk": "海拔两千米",
+                    "en": "海拔两千米"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "mountains-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дорога в горы очень крутая».",
+                "kk": "«Таудың жолы өте тік» сөйлемін құрастырыңыз.",
+                "en": "Build “The road up the mountain is very steep”."
+              },
+              "explanation": {
+                "ru": "陡峭 — крутой.",
+                "kk": "陡峭 — тік.",
+                "en": "陡峭: steep."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "陡峭",
+                    "kk": "陡峭",
+                    "en": "陡峭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "非常",
+                    "kk": "非常",
+                    "en": "非常"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "路",
+                    "kk": "路",
+                    "en": "路"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "上山的",
+                    "kk": "上山的",
+                    "en": "上山的"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "mountains-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«На равнине гор нет»: ___上没有山。",
+                "kk": "«Жазықта тау жоқ»: ___上没有山。",
+                "en": "“There are no mountains on the plain”: ___上没有山。"
+              },
+              "explanation": {
+                "ru": "平原 — равнина.",
+                "kk": "平原 — жазық.",
+                "en": "平原: plain."
+              },
+              "kind": "gap",
+              "accepted": [
+                "平原"
+              ]
+            },
+            {
+              "id": "mountains-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «почва».",
+                "kk": "Иероглифпен жазыңыз: «топырақ».",
+                "en": "Write in Chinese characters: “soil”."
+              },
+              "explanation": {
+                "ru": "土壤 (tǔrǎng) — почва.",
+                "kk": "土壤 (tǔrǎng) — топырақ.",
+                "en": "土壤 (tǔrǎng) — soil."
+              },
+              "kind": "input",
+              "accepted": [
+                "土壤"
+              ]
+            },
+            {
+              "id": "mountains-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这里的土壤不适合种蔬菜。 О чём речь?",
+                "kk": "A: 这里的土壤不适合种蔬菜。 Не туралы?",
+                "en": "A: 这里的土壤不适合种蔬菜。 What is it about?"
+              },
+              "explanation": {
+                "ru": "土壤 — почва.",
+                "kk": "土壤 — топырақ.",
+                "en": "土壤: soil."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "О почве",
+                    "kk": "Топырақ туралы",
+                    "en": "The soil"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "О погоде",
+                    "kk": "Ауа райы туралы",
+                    "en": "The weather"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "О высоте горы",
+                    "kk": "Тау биіктігі туралы",
+                    "en": "The height of a mountain"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk6-module10-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 6, модуль 10",
+          "kk": "Қорытынды тест: HSK 6, 10-модуль",
+          "en": "Final quiz: HSK 6, module 10"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 46–50 раздела HSK 6: ремонт, движения, вода и горы. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 6.",
+                "kk": "Тестте HSK 6 бөлімінің 46–50 сабақтары бойынша 10 тапсырма бар: жөндеу, қимыл, су және таулар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 6 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 46–50 of the HSK 6 section: repairs, movement, water and mountains. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 6 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "handmoves3-grammar",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Связка ключей»:",
+                "kk": "«Бір бау кілт»:",
+                "en": "“A bunch of keys”:"
+              },
+              "explanation": {
+                "ru": "串 — счётное слово для связок.",
+                "kk": "串 — байламға есептік сөз.",
+                "en": "串: a string or bunch."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一串钥匙",
+                    "kk": "一串钥匙",
+                    "en": "一串钥匙"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一锤钥匙",
+                    "kk": "一锤钥匙",
+                    "en": "一锤钥匙"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一刺钥匙",
+                    "kk": "一刺钥匙",
+                    "en": "一刺钥匙"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "handmoves3-order",
+              "topic": "home",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он порезал палец ножом».",
+                "kk": "«Ол пышақпен саусағын кесіп алды» сөйлемін құрастырыңыз.",
+                "en": "Build “He cut his finger with a knife”."
+              },
+              "explanation": {
+                "ru": "割 + 破 — порезать до раны.",
+                "kk": "割 + 破 — жаралап кесу.",
+                "en": "割 + 破: cut open."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "手指",
+                    "kk": "手指",
+                    "en": "手指"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "割破了",
+                    "kk": "割破了",
+                    "en": "割破了"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "用刀",
+                    "kk": "用刀",
+                    "en": "用刀"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "legmoves-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Не топчите траву»: 请不要___草地。",
+                "kk": "«Көгалды таптамаңыз»: 请不要___草地。",
+                "en": "“Please don’t trample the grass”: 请不要___草地。"
+              },
+              "explanation": {
+                "ru": "践踏 — топтать.",
+                "kk": "践踏 — таптау.",
+                "en": "践踏: to trample."
+              },
+              "kind": "gap",
+              "accepted": [
+                "践踏",
+                "踩"
+              ]
+            },
+            {
+              "id": "legmoves-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 他趴在床上看书。 Как он читает?",
+                "kk": "A: 他趴在床上看书。 Ол қалай оқып жатыр?",
+                "en": "A: 他趴在床上看书。 How is he reading?"
+              },
+              "explanation": {
+                "ru": "趴 — лежать лицом вниз.",
+                "kk": "趴 — етпетінен жату.",
+                "en": "趴: face down."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Лёжа на животе",
+                    "kk": "Етпетінен жатып",
+                    "en": "Lying on his stomach"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Стоя",
+                    "kk": "Тұрып",
+                    "en": "Standing"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "На коленях",
+                    "kk": "Тізерлеп",
+                    "en": "Kneeling"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "posture-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "晃 — качаться, шататься; 徘徊 — бродить взад и вперёд; 颠簸 — трястись (в пути); 俯视 — смотреть сверху вниз.",
+                "kk": "晃 — шайқалу; 徘徊 — ары-бері жүру; 颠簸 — соқтыру, селкілдеу; 俯视 — жоғарыдан төмен қарау.",
+                "en": "晃 — to sway, to shake; 徘徊 — to pace up and down; 颠簸 — to jolt, bumpy; 俯视 — to look down from above."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "晃",
+                    "kk": "晃",
+                    "en": "晃"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "徘徊",
+                    "kk": "徘徊",
+                    "en": "徘徊"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "颠簸",
+                    "kk": "颠簸",
+                    "en": "颠簸"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "俯视",
+                    "kk": "俯视",
+                    "en": "俯视"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "бродить взад и вперёд",
+                    "kk": "ары-бері жүру",
+                    "en": "to pace up and down"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "трястись (в пути)",
+                    "kk": "соқтыру, селкілдеу",
+                    "en": "to jolt, bumpy"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "смотреть сверху вниз",
+                    "kk": "жоғарыдан төмен қарау",
+                    "en": "to look down from above"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "качаться, шататься",
+                    "kk": "шайқалу",
+                    "en": "to sway, to shake"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "posture-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Передвинь стол немного»:",
+                "kk": "«Үстелді сәл жылжыт»:",
+                "en": "“Shift the table a bit”:"
+              },
+              "explanation": {
+                "ru": "挪 — сдвинуть.",
+                "kk": "挪 — жылжыту.",
+                "en": "挪: to shift."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "把桌子耸一下",
+                    "kk": "把桌子耸一下",
+                    "en": "把桌子耸一下"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "把桌子挪一下",
+                    "kk": "把桌子挪一下",
+                    "en": "把桌子挪一下"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "把桌子翘一下",
+                    "kk": "把桌子翘一下",
+                    "en": "把桌子翘一下"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "water-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дом — тёплая гавань».",
+                "kk": "«Үй — жылы айлақ» сөйлемін құрастырыңыз.",
+                "en": "Build “Home is a warm harbour”."
+              },
+              "explanation": {
+                "ru": "Образ: дом как гавань.",
+                "kk": "Бейне: үй — айлақ.",
+                "en": "An image: home as harbour."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "港湾",
+                    "kk": "港湾",
+                    "en": "港湾"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "一个温暖的",
+                    "kk": "一个温暖的",
+                    "en": "一个温暖的"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "家",
+                    "kk": "家",
+                    "en": "家"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "water-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Эта рыба живёт в пресной воде»: 这是___鱼。",
+                "kk": "«Бұл — тұщы су балығы»: 这是___鱼。",
+                "en": "“This is a freshwater fish”: 这是___鱼。"
+              },
+              "explanation": {
+                "ru": "淡水 — пресная вода.",
+                "kk": "淡水 — тұщы су.",
+                "en": "淡水: fresh water."
+              },
+              "kind": "gap",
+              "accepted": [
+                "淡水"
+              ]
+            },
+            {
+              "id": "mountains-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这里的土壤不适合种蔬菜。 О чём речь?",
+                "kk": "A: 这里的土壤不适合种蔬菜。 Не туралы?",
+                "en": "A: 这里的土壤不适合种蔬菜。 What is it about?"
+              },
+              "explanation": {
+                "ru": "土壤 — почва.",
+                "kk": "土壤 — топырақ.",
+                "en": "土壤: soil."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "О почве",
+                    "kk": "Топырақ туралы",
+                    "en": "The soil"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "О погоде",
+                    "kk": "Ауа райы туралы",
+                    "en": "The weather"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "О высоте горы",
+                    "kk": "Тау биіктігі туралы",
+                    "en": "The height of a mountain"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "mountains-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «почва».",
+                "kk": "Иероглифпен жазыңыз: «топырақ».",
+                "en": "Write in Chinese characters: “soil”."
+              },
+              "explanation": {
+                "ru": "土壤 (tǔrǎng) — почва.",
+                "kk": "土壤 (tǔrǎng) — топырақ.",
+                "en": "土壤 (tǔrǎng) — soil."
+              },
+              "kind": "input",
+              "accepted": [
+                "土壤"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
