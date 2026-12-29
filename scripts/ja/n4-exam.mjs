@@ -1,15 +1,6 @@
 // Exam practice in the JLPT N4 format: vocabulary 25 minutes, grammar and reading 55, listening 35
 // (https://www.jlpt.jp/e/guideline/pdf/n4_e_revised.pdf). The tasks are our own, not taken from past papers.
-import { makeTasks, test } from './lesson.mjs';
-
-const exam = (slug, title, text, example, tasks) => test(slug, title, text, example, 15, makeTasks(slug, 'study', tasks, []));
-const same = text => [text, text, text];
-// Task types of the vocabulary part.
-const read = (sentence, word, right, wrong) => ['pick', [`Как читается ${word}?\n${sentence}`, `${word} қалай оқылады?\n${sentence}`, `How is ${word} read?\n${sentence}`], [right, ...wrong], same(`${word} — ${right}`)];
-const spell = (sentence, word, right, wrong) => ['pick', [`Как пишется ${word}?\n${sentence}`, `${word} қалай жазылады?\n${sentence}`, `How is ${word} written?\n${sentence}`], [right, ...wrong], same(`${word} — ${right}`)];
-const fits = (sentence, right, wrong, translation) => ['pick', [`Какое слово подходит?\n${sentence}`, `Қай сөз сәйкес келеді?\n${sentence}`, `Which word fits?\n${sentence}`], [right, ...wrong], translation.map(text => `${sentence.replace('___', right)}\n${text}`)];
-const sameMeaning = (sentence, right, wrong, note) => ['pick', [`Что значит то же самое?\n${sentence}`, `Мағынасы бірдей сөйлем қайсы?\n${sentence}`, `Which has the same meaning?\n${sentence}`], [right, ...wrong], note];
-const usage = (word, right, wrong, note) => ['pick', [`В каком предложении слово 「${word}」 употреблено правильно?`, `「${word}」 сөзі қай сөйлемде дұрыс қолданылған?`, `In which sentence is 「${word}」 used correctly?`], [right, ...wrong], note];
+import { exam, fits, read, same, sameMeaning, spell, usage } from './exam.mjs';
 
 const mail = '山田さん\n明日の会議の場所が変わりました。二階の会議室ではなく、五階の会議室で行います。時間は同じで、二時からです。資料は私がコピーしておきますから、持って来なくてもいいです。もし出席できない場合は、今日中に連絡してください。\n田中';
 const essay = '私は三年前に日本へ来ました。来たばかりの時は、日本語があまり話せなくて、買い物をするのも大変でした。ある日、近所のおばあさんが「一緒にお茶を飲みませんか」と誘ってくれました。それから、毎週日曜日におばあさんの家へ行くようになりました。おばあさんは昔の話をたくさんしてくれました。私も国の料理を作ってあげました。おばあさんのおかげで、日本語が上手になっただけでなく、日本の習慣も分かるようになりました。来月、私は国へ帰ることになりました。おばあさんと別れるのは寂しいですが、手紙を書こうと思っています。';

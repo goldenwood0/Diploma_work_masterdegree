@@ -19,9 +19,9 @@ export function record(lines) {
   return `/audio/ja/${file}.mp3`;
 }
 
-// Words: scripts/ja/n5-words.txt, n4-words.txt
+// Words: scripts/ja/n5-words.txt, n4-words.txt, n3-words.txt
 export const themes = [];
-for (const level of ['n5', 'n4']) for (const line of readFileSync(new URL(`./${level}-words.txt`, import.meta.url), 'utf8').split('\n')) {
+for (const level of ['n5', 'n4', 'n3']) for (const line of readFileSync(new URL(`./${level}-words.txt`, import.meta.url), 'utf8').split('\n')) {
   if (line.startsWith('## ')) { const [id, topic, ...title] = line.slice(3).split('|').map(x => x.trim()); themes.push({ level, id, topic, title: l(...title), words: [] }); continue; }
   if (!line.trim() || line.startsWith('#')) continue;
   const [japanese, ...translation] = line.split('|').map(x => x.trim());

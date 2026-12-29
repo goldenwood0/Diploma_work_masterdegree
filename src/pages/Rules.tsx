@@ -28,7 +28,7 @@ export default function Rules() {
     normalize([rule.form, ...Object.values(rule.title), rule.text[lang], ...rule.examples.flatMap(e => [e.hanzi, e.pinyin, e.translation[lang]])].join(' ')).includes(key)));
   return <section className="mx-auto max-w-4xl space-y-6">
     <h1 className="text-3xl font-bold text-dark-green">{t('Правила')}</h1>
-    <p className="text-muted-foreground">{t('Звуки, чтение и грамматика уровней JLPT N5 и N4. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.')}</p>
+    <p className="text-muted-foreground">{t('Звуки, чтение и грамматика уровней JLPT N5, N4 и N3. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.')}</p>
     <label className="flex min-h-12 items-center gap-2 rounded-xl border border-border bg-card px-3 focus-within:border-primary">
       <Search size={20} aria-hidden="true" className="shrink-0 text-muted-foreground" /><span className="sr-only">{t('Поиск правила')}</span>
       <input type="search" value={query} maxLength={100} onChange={event => setQuery(event.target.value)} placeholder={t('Например: て, частица, прошедшее')}

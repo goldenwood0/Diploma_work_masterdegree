@@ -278,6 +278,11 @@ try {
       { id: "ja-n4-third", levelId: "jlpt-n4", position: 2, title: l("Залоги, впечатления, вежливая речь", "Етіс, әсер, сыпайы сөйлеу", "Voices, impressions, polite language") },
       { id: "ja-n4-words", levelId: "jlpt-n4", position: 3, title: l("Слова N4 по темам", "Тақырыптар бойынша N4 сөздері", "N4 words by theme") },
       { id: "ja-n4-exam", levelId: "jlpt-n4", position: 4, title: l("Тренировка экзамена JLPT N4", "JLPT N4 емтиханына жаттығу", "JLPT N4 exam practice") },
+      { id: "ja-n3-first", levelId: "jlpt-n3", position: 0, title: l("Мнения, новости, причины", "Пікір, жаңалық, себеп", "Opinions, news, reasons") },
+      { id: "ja-n3-second", levelId: "jlpt-n3", position: 1, title: l("Сравнения, выводы, советы", "Салыстыру, қорытынды, кеңес", "Comparisons, conclusions, advice") },
+      { id: "ja-n3-third", levelId: "jlpt-n3", position: 2, title: l("Живая речь и язык статей", "Ауызекі сөйлеу және мақала тілі", "Casual speech and written style") },
+      { id: "ja-n3-words", levelId: "jlpt-n3", position: 3, title: l("Слова N3 по темам", "Тақырыптар бойынша N3 сөздері", "N3 words by theme") },
+      { id: "ja-n3-exam", levelId: "jlpt-n3", position: 4, title: l("Тренировка экзамена JLPT N3", "JLPT N3 емтиханына жаттығу", "JLPT N3 exam practice") },
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })

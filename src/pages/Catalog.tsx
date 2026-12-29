@@ -156,7 +156,7 @@ export default function Catalog({
         </nav>
         <h1 className="text-3xl font-bold text-dark-green tablet:text-4xl">{t("Курсы")}</h1>
         <p className="text-muted-foreground tablet:text-lg">
-          {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана, JLPT N5 и N4. Материалы проходят методическую проверку.")}
+          {t(course.language === "zh" ? "Пилотный курс HSK. Материалы проходят методическую проверку." : "Пилотный курс японского: кана, JLPT N5, N4 и N3. Материалы проходят методическую проверку.")}
         </p>
         {course.language === "ja" && <div className="flex flex-wrap gap-2 pt-1"><a href="#/kana" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
