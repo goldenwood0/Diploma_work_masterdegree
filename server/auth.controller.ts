@@ -2,7 +2,7 @@ import { Body, Controller, Get, HttpCode, Post, Req, Res, UseGuards } from '@nes
 import type { Response } from 'express';
 import { z } from 'zod';
 import { AuthService } from './auth.service.js';
-import { AuthRateGuard, cookieName, SessionGuard, type AuthRequest } from './security.js';
+import { AuthRateGuard, cookieName, SessionGuard, setSessionCookie, type AuthRequest } from './security.js';
 import { credentialsSchema, emailSchema, parse, passwordSchema, registerSchema, tokenSchema } from './validation.js';
 import { getConfig } from './config.js';
 import { MailAvailableGuard } from './hosted.js';
@@ -23,7 +23,7 @@ export class AuthController {
   async login(@Body() body: unknown, @Res({ passthrough: true }) res: Response) {
     const { email, password } = parse(credentialsSchema, body);
     const session = await this.auth.login(email, password);
-    res.cookie(cookieName(), session.token, { httpOnly: true, secure: getConfig().NODE_ENV === 'production', sameSite: 'strict', path: '/', expires: session.expiresAt });
+    setSessionCookie(res, session);
     return { user: withNameCheck((await this.auth.session(session.token)).user) };
   }
 

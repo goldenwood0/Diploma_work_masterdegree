@@ -5,6 +5,8 @@ import ReadAloud from '../components/ReadAloud';
 import { useState, type FormEvent } from 'react';
 import { z } from 'zod';
 import { authAction } from '../api/auth';
+import { googleResult } from '../app/googleResult';
+import GoogleButton, { useGoogleAvailable } from '../components/GoogleButton';
 import type { Screen } from '../app/routes';
 
 const modes = {
@@ -23,7 +25,8 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
 }) {
   const { t, language } = useLanguage();
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState(() => googleResult()?.text ?? '');
+  const google = useGoogleAvailable();
   const [message, setMessage] = useState('');
   const [sentTo, setSentTo] = useState('');
   const [title, button, endpoint] = modes[mode];
@@ -86,6 +89,10 @@ export default function Auth({ mode, onNavigate, onSignedIn }: {
             </fieldset>
           </form>
         )}
+        {google && !message && (mode === 'login' || mode === 'register') && <>
+          <p className="flex items-center gap-3 text-sm text-muted-foreground before:h-px before:flex-1 before:bg-border after:h-px after:flex-1 after:bg-border">{t('или')}</p>
+          <GoogleButton action="start" label="Продолжить с Google" body={{ uiLanguage: language, ...(invite ? { invite } : {}) }} onError={setError} />
+        </>}
         {message && (mode === 'verifyEmail' || mode === 'resetPassword') && (
           <a href="#/login" className="flex min-h-12 w-full items-center justify-center rounded-xl bg-primary p-3 font-bold text-primary-foreground">{t("Войти")}</a>
         )}

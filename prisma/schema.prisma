@@ -22,7 +22,11 @@ model User {
   id              String    @id @default(uuid())
   email           String    @unique
   name            String
-  passwordHash    String
+  // Null for an account created with Google.
+  passwordHash    String?
+  // Permanent Google account id; the address is kept only to show which account is connected.
+  googleId        String?   @unique
+  googleEmail     String?
   role            Role      @default(STUDENT)
   roleVersion     Int       @default(0)
   emailVerifiedAt DateTime?

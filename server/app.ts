@@ -10,6 +10,7 @@ import { Database } from './database.js';
 import { AuthService } from './auth.service.js';
 import { Mailer } from './mailer.js';
 import { AuthController } from './auth.controller.js';
+import { GoogleController } from './google.controller.js';
 import { AdminController } from './admin.controller.js';
 import { AuthRateGuard, OriginGuard, SessionGuard } from './security.js';
 import { getConfig } from './config.js';
@@ -34,7 +35,7 @@ class HealthController {
 }
 
 @Module({
-  controllers: [TutorController, StudyTimeController, AnalyticsController, LevelCardController, SharedCardController, MediaController, AuthController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
+  controllers: [TutorController, StudyTimeController, AnalyticsController, LevelCardController, SharedCardController, MediaController, AuthController, GoogleController, AdminController, HealthController, ProfileController, LearningController, ReviewController, ContentController],
   providers: [QuizChecks, TutorService, { provide: TUTOR_PROVIDER, useFactory: createTutorProvider, inject: [Database] }, { provide: PHOTO_CHECK, useFactory: createPhotoCheck, inject: [Database] }, Database, AuthService, Mailer, ReminderService, SessionGuard, AuthRateGuard, { provide: APP_GUARD, useClass: OriginGuard }],
 })
 class AppModule {}

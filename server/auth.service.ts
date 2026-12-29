@@ -2,11 +2,13 @@ import { BadRequestException, Injectable, ServiceUnavailableException, Unauthori
 import { Prisma, TokenPurpose } from '@prisma/client';
 import { Database } from './database.js';
 import { checkInvite, emailTaken, isHosted } from './hosted.js';
+import type { GoogleFlow, GooglePerson } from './google.js';
 import { Mailer } from './mailer.js';
 import { digest, hashPassword, newToken, verifyPassword } from './passwords.js';
 
-export const publicUser = { id: true, email: true, name: true, role: true, emailVerifiedAt: true, settings: true } as const;
+export const publicUser = { id: true, email: true, name: true, role: true, emailVerifiedAt: true, googleEmail: true, settings: true } as const;
 const genericMessage = { message: 'Если адрес подходит для этого действия, письмо отправлено. Проверьте почту.' };
+const sessionMs = 7 * 24 * 60 * 60 * 1000;
 
 @Injectable()
 export class AuthService {
@@ -46,13 +48,58 @@ export class AuthService {
     if (!await verifyPassword(password, user?.passwordHash ?? fallback) || !user) throw new UnauthorizedException('Неверный email или пароль.');
     if (!user.emailVerifiedAt) throw new UnauthorizedException('Сначала подтвердите email. Можно запросить письмо повторно.');
     const token = newToken();
-    const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
+    const expiresAt = new Date(Date.now() + sessionMs);
     await this.transaction(async tx => {
       const current = await tx.user.findUnique({ where: { id: user.id } });
       if (current?.passwordHash !== user.passwordHash) throw new UnauthorizedException('Пароль изменён. Войдите ещё раз.');
       await tx.session.create({ data: { userId: user.id, tokenHash: digest(token), expiresAt } });
     });
     return { token, expiresAt };
+  }
+
+  // A string is the reason shown on the sign-in page.
+  async loginWithGoogle(person: GooglePerson, flow: Pick<GoogleFlow, 'uiLanguage' | 'invited'>) {
+    const known = () => this.db.user.findUnique({ where: { googleId: person.sub }, select: { id: true } });
+    let user = await known();
+    if (!user) {
+      // Never joined by address alone: on the hosted site addresses are not confirmed by mail,
+      // so someone else could have registered this one. The owner connects Google in the profile.
+      if (await this.db.user.findUnique({ where: { email: person.email }, select: { id: true } })) return 'exists';
+      if (!flow.invited) return 'invite';
+      const name = person.name?.trim().slice(0, 80).trim() || person.email.split('@')[0];
+      try {
+        user = await this.db.user.create({ select: { id: true }, data: {
+          email: person.email, name, googleId: person.sub, googleEmail: person.email, emailVerifiedAt: new Date(),
+          settings: { create: { uiLanguage: flow.uiLanguage, explanationLanguage: flow.uiLanguage } },
+        } });
+      } catch (error) {
+        if (!(error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002')) throw error;
+        user = await known();
+        if (!user) return 'exists';
+      }
+    }
+    const token = newToken();
+    const expiresAt = new Date(Date.now() + sessionMs);
+    await this.db.session.create({ data: { userId: user.id, tokenHash: digest(token), expiresAt } });
+    return { token, expiresAt };
+  }
+
+  async linkGoogle(link: NonNullable<GoogleFlow['link']>, person: GooglePerson) {
+    // The learner may have signed out while the Google page was open.
+    const session = await this.db.session.findFirst({ where: { id: link.sessionId, userId: link.userId, expiresAt: { gt: new Date() } } });
+    if (!session) return 'expired';
+    try { await this.db.user.update({ where: { id: link.userId }, data: { googleId: person.sub, googleEmail: person.email } }); }
+    catch (error) {
+      if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') return 'taken';
+      throw error;
+    }
+    return 'linked';
+  }
+
+  async unlinkGoogle(userId: string) {
+    const changed = await this.db.user.updateMany({ where: { id: userId, passwordHash: { not: null } }, data: { googleId: null, googleEmail: null } });
+    if (!changed.count) throw new BadRequestException('У аккаунта нет пароля, поэтому Google отключить нельзя: войти будет нечем.');
+    return this.db.user.findUniqueOrThrow({ where: { id: userId }, select: publicUser });
   }
 
   async session(raw: unknown) {

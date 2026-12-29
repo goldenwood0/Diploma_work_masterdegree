@@ -16,6 +16,9 @@ const schema = z.object({
   ZHPATH_TUTOR_BUDGET_CENTS: z.coerce.number().int().min(0).max(500).default(200),
   ZHPATH_TUTOR_DAILY_LIMIT: z.coerce.number().int().min(0).max(200).default(20),
   ZHPATH_INVITE_CODE: z.string().min(16).optional(),
+  // Sign-in with Google appears when both are set.
+  GOOGLE_CLIENT_ID: z.string().trim().optional(),
+  GOOGLE_CLIENT_SECRET: z.string().trim().optional(),
   REMINDERS_ENABLED: z.enum(['true', 'false']).default('false'),
 });
 
