@@ -2,7 +2,7 @@
 // and the tasks shared by many lessons.
 import { choice, input, l, match, order, vocabulary } from './lesson-kit.mjs';
 
-const kanaOnly = /^[\p{Script=Hiragana}\p{Script=Katakana}ー\s、。・？！…A-Z：\n〜]+$/u;
+const kanaOnly = /^[\p{Script=Hiragana}\p{Script=Katakana}ー\s、。・？！…A-Z：「」\n〜]+$/u;
 const latinOnly = /^[\p{Script=Latin}\p{M}\s'’.,?!:~-]+$/u;
 /** Words with kanji are read in kana, words written in kana are read in romaji. */
 export function checkReading(text, reading) {

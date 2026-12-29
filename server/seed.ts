@@ -273,6 +273,11 @@ try {
       { id: "ja-n5-third", levelId: "jlpt-n5", position: 2, title: l("Формы глагола", "Етістік түрлері", "Verb forms") },
       { id: "ja-n5-words", levelId: "jlpt-n5", position: 3, title: l("Слова N5 по темам", "Тақырыптар бойынша N5 сөздері", "N5 words by theme") },
       { id: "ja-n5-exam", levelId: "jlpt-n5", position: 4, title: l("Тренировка экзамена JLPT N5", "JLPT N5 емтиханына жаттығу", "JLPT N5 exam practice") },
+      { id: "ja-n4-first", levelId: "jlpt-n4", position: 0, title: l("Умения, планы, результаты", "Қабілет, жоспар, нәтиже", "Abilities, plans, results") },
+      { id: "ja-n4-second", levelId: "jlpt-n4", position: 1, title: l("Условия, просьбы, цели", "Шарт, өтініш, мақсат", "Conditions, requests, goals") },
+      { id: "ja-n4-third", levelId: "jlpt-n4", position: 2, title: l("Залоги, впечатления, вежливая речь", "Етіс, әсер, сыпайы сөйлеу", "Voices, impressions, polite language") },
+      { id: "ja-n4-words", levelId: "jlpt-n4", position: 3, title: l("Слова N4 по темам", "Тақырыптар бойынша N4 сөздері", "N4 words by theme") },
+      { id: "ja-n4-exam", levelId: "jlpt-n4", position: 4, title: l("Тренировка экзамена JLPT N4", "JLPT N4 емтиханына жаттығу", "JLPT N4 exam practice") },
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })

@@ -1,18 +1,22 @@
-// Rules of the Japanese course: sounds, reading and JLPT N5 grammar. The same texts appear in lessons and on the
+// Rules of the Japanese course: sounds, reading and JLPT N5 grammar; N4 is in rules-n4.mjs. The same texts appear in lessons and on the
 // "Rules" page (src/content/rules/ja.json). Explanations and examples are our own; the choice of topics follows
 // the common beginner syllabus (Minna no Nihongo I, Marugoto A1, JLPT N5 study lists).
 // Example: [Japanese, reading, ru, kk, en]. Sentences with kanji are read in kana, sentences in kana in romaji.
 import { l } from '../lesson-kit.mjs';
+import { rule } from './rule.mjs';
+import { rulesN4 } from './rules-n4.mjs';
 
-const rule = (id, group, form, title, text, ...examples) => ({ id, group, form, title: l(...title), text: l(...text), examples: examples.map(([hanzi, pinyin, ...translation]) => ({ hanzi, pinyin, translation: l(...translation) })) });
 export const groups = [
   { id: 'sounds', title: l('Звуки и чтение', 'Дыбыстар және оқу', 'Sounds and reading') },
   { id: 'particles', title: l('Частицы', 'Шылаулар', 'Particles') },
   { id: 'verbs', title: l('Глаголы', 'Етістіктер', 'Verbs') },
   { id: 'adjectives', title: l('Прилагательные', 'Сын есімдер', 'Adjectives') },
   { id: 'patterns', title: l('Конструкции', 'Құрылымдар', 'Patterns') },
+  { id: 'conditions', title: l('Условия и время', 'Шарт және уақыт', 'Conditions and time') },
+  { id: 'giving', title: l('Дать, получить, попросить', 'Беру, алу, өтіну', 'Giving, receiving, asking') },
+  { id: 'keigo', title: l('Вежливая речь', 'Сыпайы сөйлеу', 'Polite language') },
 ];
-export const rules = [
+const rulesN5 = [
   // Sounds
   rule('mora', 'sounds', 'に・ほ・ん = 3', ['Мора: ритм японской речи', 'Мора: жапон тілінің ырғағы', 'The mora: Japanese rhythm'],
     ['Японский ритм держится на морах — равных по длине долях. Каждый знак каны занимает одну мору, в том числе ん, маленькая っ и знак долготы ー. Сочетания с маленькими ゃ, ゅ, ょ занимают одну мору. Хлопайте на каждую мору: に・ほ・ん — три хлопка, とう・きょう — четыре.', 'Жапон ырғағы мораға — ұзақтығы тең бөліктерге сүйенеді. Кананың әр таңбасы бір мора, оның ішінде ん, кіші っ және созылу белгісі ー. Кіші ゃ, ゅ, ょ бар тіркес — бір мора. Әр мораға қол шапалақтаңыз: に・ほ・ん — үш рет, とう・きょう — төрт рет.', 'Japanese rhythm is built from morae, beats of equal length. Every kana takes one beat, including ん, small っ and the long mark ー. Combinations with small ゃ, ゅ, ょ take one beat. Clap for each: に・ほ・ん is three claps, とう・きょう is four.'],
@@ -202,4 +206,6 @@ export const rules = [
     ['でしょう с ровной интонацией — вероятность, как в прогнозе погоды: 明日は雨でしょう. С подъёмом — «правда ведь?»: きれいでしょう？ Глагол и прилагательное ставятся в простую форму: 雨が降るでしょう.', 'Бірқалыпты интонациямен でしょう — ықтималдық, ауа райы болжамындағыдай: 明日は雨でしょう. Көтеріңкі айтылса — «солай ғой?»: きれいでしょう？ Етістік пен сын есім қарапайым түрде: 雨が降るでしょう.', 'With flat intonation でしょう means “probably”, as in weather forecasts: 明日は雨でしょう. With rising intonation it means “right?”: きれいでしょう？ Verbs and adjectives stay plain: 雨が降るでしょう.'],
     ['明日は晴れるでしょう。', 'あしたは はれるでしょう。', 'Завтра, наверное, будет ясно.', 'Ертең ашық болатын шығар.', 'It will probably be sunny tomorrow.']),
 ];
+/** Every rule with the level that teaches it: 'kana' for sounds and reading. */
+export const rules = [...rulesN5.map(rule => ({ ...rule, level: rule.group === 'sounds' ? 'kana' : 'N5' })), ...rulesN4.map(rule => ({ ...rule, level: 'N4' }))];
 export const ruleById = id => { const found = rules.find(rule => rule.id === id); if (!found) throw new Error(`Unknown rule ${id}`); return found; };
