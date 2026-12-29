@@ -38,6 +38,11 @@ services:
       # Friends register at https://<site>/#/register?invite=<this code>. Change it to stop new accounts.
       - key: ZHPATH_INVITE_CODE
         generateValue: true
+      # Sign-in with Google; the button stays hidden until both are filled in. See docs/DEPLOY.md.
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
       # AI requests per account per day.
       - key: ZHPATH_TUTOR_DAILY_LIMIT
         value: "20"

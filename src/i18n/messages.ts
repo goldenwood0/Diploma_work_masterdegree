@@ -614,6 +614,70 @@ export const messages: Record<string, { en: string; kk: string }> = {
     "en": "This email is already registered. Sign in to your account.",
     "kk": "Бұл email тіркелген. Аккаунтыңызға кіріңіз."
   },
+  "Вход через Google отменён.": {
+    "en": "Google sign-in was cancelled.",
+    "kk": "Google арқылы кіру тоқтатылды."
+  },
+  "Вход через Google занял слишком много времени. Попробуйте ещё раз.": {
+    "en": "Google sign-in took too long. Please try again.",
+    "kk": "Google арқылы кіру тым ұзаққа созылды. Қайталап көріңіз."
+  },
+  "Не удалось войти через Google. Попробуйте ещё раз.": {
+    "en": "Could not sign in with Google. Please try again.",
+    "kk": "Google арқылы кіру мүмкін болмады. Қайталап көріңіз."
+  },
+  "Аккаунт с этим email уже есть. Войдите по паролю и подключите Google в профиле.": {
+    "en": "An account with this email already exists. Sign in with your password and connect Google in your profile.",
+    "kk": "Бұл email-мен аккаунт бар. Құпиясөзбен кіріп, профильде Google-ды қосыңыз."
+  },
+  "Аккаунта с этим Google ещё нет, а регистрация только по приглашению. Если аккаунт у вас уже есть, войдите по паролю и подключите Google в профиле.": {
+    "en": "There is no account for this Google yet, and registration is by invitation only. If you already have an account, sign in with your password and connect Google in your profile.",
+    "kk": "Бұл Google үшін аккаунт әлі жоқ, ал тіркелу тек шақыру бойынша. Аккаунтыңыз болса, құпиясөзбен кіріп, профильде Google-ды қосыңыз."
+  },
+  "Этот Google уже подключён к другому аккаунту.": {
+    "en": "This Google account is already connected to another account.",
+    "kk": "Бұл Google басқа аккаунтқа қосылған."
+  },
+  "Google подключён. Теперь можно входить через него.": {
+    "en": "Google is connected. You can now sign in with it.",
+    "kk": "Google қосылды. Енді ол арқылы кіруге болады."
+  },
+  "Вход через Google": {
+    "en": "Google sign-in",
+    "kk": "Google арқылы кіру"
+  },
+  "Подключён": {
+    "en": "Connected",
+    "kk": "Қосылған"
+  },
+  "Отключить Google": {
+    "en": "Disconnect Google",
+    "kk": "Google-ды ажырату"
+  },
+  "Подключить Google": {
+    "en": "Connect Google",
+    "kk": "Google-ды қосу"
+  },
+  "Продолжить с Google": {
+    "en": "Continue with Google",
+    "kk": "Google арқылы жалғастыру"
+  },
+  "Подключите Google, чтобы входить без пароля. Прогресс и настройки останутся.": {
+    "en": "Connect Google to sign in without a password. Your progress and settings stay.",
+    "kk": "Құпиясөзсіз кіру үшін Google-ды қосыңыз. Прогресс пен баптаулар сақталады."
+  },
+  "или": {
+    "en": "or",
+    "kk": "немесе"
+  },
+  "Вход через Google пока не настроен.": {
+    "en": "Google sign-in is not set up yet.",
+    "kk": "Google арқылы кіру әлі бапталмаған."
+  },
+  "У аккаунта нет пароля, поэтому Google отключить нельзя: войти будет нечем.": {
+    "en": "This account has no password, so Google cannot be disconnected: there would be no way to sign in.",
+    "kk": "Бұл аккаунтта құпиясөз жоқ, сондықтан Google-ды ажыратуға болмайды: кіру мүмкін болмай қалады."
+  },
   "Аккаунт создан. Теперь можно войти.": {
     "en": "Your account is ready. You can sign in now.",
     "kk": "Аккаунт жасалды. Енді кіруге болады."

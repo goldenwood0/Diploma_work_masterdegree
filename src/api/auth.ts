@@ -4,6 +4,8 @@ import { request } from './client';
 const userSchema = z.object({
   id: z.string(), email: z.string(), name: z.string(),
   role: z.enum(['STUDENT', 'EDITOR', 'ADMIN']), emailVerifiedAt: z.string().nullable(),
+  // Address of the connected Google account.
+  googleEmail: z.string().nullable().default(null),
   // The saved name did not pass the check for rude words.
   nameNeedsChange: z.boolean().default(false),
   settings: z.object({
@@ -39,4 +41,14 @@ export async function currentAccount() {
 }
 export async function authAction(action: string, body: Record<string, string> = {}) {
   return request(`/auth/${action}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+}
+export async function googleAvailable() {
+  return z.object({ google: z.boolean() }).parse(await request('/auth/providers')).google;
+}
+// Opens the Google page; Google returns the learner to the site.
+export async function openGoogle(action: 'start' | 'link', body: Record<string, string> = {}) {
+  window.location.assign(z.object({ url: z.string().startsWith('https://accounts.google.com/') }).parse(await authAction(`google/${action}`, body)).url);
+}
+export async function unlinkGoogle() {
+  return z.object({ user: userSchema }).parse(await authAction('google/unlink')).user;
 }

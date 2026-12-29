@@ -1,11 +1,13 @@
 import { CanActivate, ExecutionContext, ForbiddenException, HttpException, Injectable, SetMetadata } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import type { Request } from 'express';
+import type { Request, Response } from 'express';
 import { AuthService } from './auth.service.js';
 import { getConfig } from './config.js';
 import { digest } from './passwords.js';
 
 export const cookieName = () => getConfig().NODE_ENV === 'production' ? '__Host-zhpath' : 'zhpath_session';
+export const setSessionCookie = (res: Response, session: { token: string; expiresAt: Date }) =>
+  res.cookie(cookieName(), session.token, { httpOnly: true, secure: getConfig().NODE_ENV === 'production', sameSite: 'strict', path: '/', expires: session.expiresAt });
 export type AuthRequest = Request & { session?: Awaited<ReturnType<AuthService['session']>> };
 export type Permission = 'users:read' | 'users:manage' | 'content:edit' | 'content:publish';
 export const permissions = { STUDENT: [], EDITOR: ['content:edit'], ADMIN: ['users:read', 'users:manage', 'content:edit', 'content:publish'] } satisfies Record<string, Permission[]>;
