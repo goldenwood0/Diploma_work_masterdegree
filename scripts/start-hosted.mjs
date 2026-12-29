@@ -34,7 +34,7 @@ const modules = [
   ...['module2', 'module3'].map(name => `docs/hsk1-content/${name}.json`),
   // HSK 2–5: module1.json, module2.json, … in each level's folder.
   ...[2, 3, 4, 5].flatMap(level => Array.from({ length: 60 }, (_, i) => `docs/hsk${level}-content/module${i + 1}.json`)),
-  ...['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam', 'n4-module1', 'n4-module2', 'n4-module3', 'n4-words', 'n4-exam', 'n3-module1', 'n3-module2', 'n3-module3', 'n3-words', 'n3-exam', 'n2-module1', 'n2-module2', 'n2-module3', 'n2-words', 'n2-exam'].map(name => `docs/ja-content/${name}.json`),
+  ...['hiragana', 'katakana', 'sounds', 'n5-module1', 'n5-module2', 'n5-module3', 'n5-words', 'n5-exam', 'n4-module1', 'n4-module2', 'n4-module3', 'n4-words', 'n4-exam', 'n3-module1', 'n3-module2', 'n3-module3', 'n3-words', 'n3-exam', 'n2-module1', 'n2-module2', 'n2-module3', 'n2-words', 'n2-exam', 'n1-module1', 'n1-module2', 'n1-module3', 'n1-words', 'n1-exam'].map(name => `docs/ja-content/${name}.json`),
 ].filter(file => existsSync(file));
 async function pendingModules() {
   const published = new Set((await db.lesson.findMany({ where: { published: true }, select: { slug: true } })).map(lesson => lesson.slug));
