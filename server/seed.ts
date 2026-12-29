@@ -279,6 +279,21 @@ try {
       { id: "ja-n4-third", levelId: "jlpt-n4", position: 2, title: l("Залоги, впечатления, вежливая речь", "Етіс, әсер, сыпайы сөйлеу", "Voices, impressions, polite language") },
       { id: "ja-n4-words", levelId: "jlpt-n4", position: 3, title: l("Слова N4 по темам", "Тақырыптар бойынша N4 сөздері", "N4 words by theme") },
       { id: "ja-n4-exam", levelId: "jlpt-n4", position: 4, title: l("Тренировка экзамена JLPT N4", "JLPT N4 емтиханына жаттығу", "JLPT N4 exam practice") },
+      { id: "ja-n3-first", levelId: "jlpt-n3", position: 0, title: l("Мнения, новости, причины", "Пікір, жаңалық, себеп", "Opinions, news, reasons") },
+      { id: "ja-n3-second", levelId: "jlpt-n3", position: 1, title: l("Сравнения, выводы, советы", "Салыстыру, қорытынды, кеңес", "Comparisons, conclusions, advice") },
+      { id: "ja-n3-third", levelId: "jlpt-n3", position: 2, title: l("Живая речь и язык статей", "Ауызекі сөйлеу және мақала тілі", "Casual speech and written style") },
+      { id: "ja-n3-words", levelId: "jlpt-n3", position: 3, title: l("Слова N3 по темам", "Тақырыптар бойынша N3 сөздері", "N3 words by theme") },
+      { id: "ja-n3-exam", levelId: "jlpt-n3", position: 4, title: l("Тренировка экзамена JLPT N3", "JLPT N3 емтиханына жаттығу", "JLPT N3 exam practice") },
+      { id: "ja-n2-first", levelId: "jlpt-n2", position: 0, title: l("Основания, перемены, споры", "Негіз, өзгеріс, дау", "Basis, change, disputes") },
+      { id: "ja-n2-second", levelId: "jlpt-n2", position: 1, title: l("Причины, долг, уступки", "Себеп, міндет, қарсылық", "Reasons, obligation, concession") },
+      { id: "ja-n2-third", levelId: "jlpt-n2", position: 2, title: l("Условия, деловой и научный язык", "Шарт, іскери және ғылыми тіл", "Conditions, business and academic language") },
+      { id: "ja-n2-words", levelId: "jlpt-n2", position: 3, title: l("Слова N2 по темам", "Тақырыптар бойынша N2 сөздері", "N2 words by theme") },
+      { id: "ja-n2-exam", levelId: "jlpt-n2", position: 4, title: l("Тренировка экзамена JLPT N2", "JLPT N2 емтиханына жаттығу", "JLPT N2 exam practice") },
+      { id: "ja-n1-first", levelId: "jlpt-n1", position: 0, title: l("Мгновение, пределы, опора", "Сәт, шек, негіз", "The moment, limits, basis") },
+      { id: "ja-n1-second", levelId: "jlpt-n1", position: 1, title: l("Уступка, запрет, сильные чувства", "Қарсылық, тыйым, күшті сезім", "Concession, bans, strong feelings") },
+      { id: "ja-n1-third", levelId: "jlpt-n1", position: 2, title: l("Цель, официальный и книжный язык", "Мақсат, ресми және кітаби тіл", "Purpose, formal and written language") },
+      { id: "ja-n1-words", levelId: "jlpt-n1", position: 3, title: l("Слова N1 по темам", "Тақырыптар бойынша N1 сөздері", "N1 words by theme") },
+      { id: "ja-n1-exam", levelId: "jlpt-n1", position: 4, title: l("Тренировка экзамена JLPT N1", "JLPT N1 емтиханына жаттығу", "JLPT N1 exam practice") },
     ]
     for (const unit of japaneseUnits)
       await tx.courseUnit.upsert({ where: { id: unit.id }, update: {}, create: unit })

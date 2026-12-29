@@ -46,7 +46,7 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Например: 은/는, частица, прошедшее": { en: "For example: 은/는, particle, past", kk: "Мысалы: 은/는, шылау, өткен шақ" },
   // Second course language (Japanese).
   "Правила": { en: "Rules", kk: "Ережелер" },
-  "Звуки, чтение и грамматика уровней JLPT N5 и N4. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.": { en: "Sounds, reading and JLPT N5 and N4 grammar. Each rule is practised in a lesson; the link is inside the card.", kk: "JLPT N5 және N4 деңгейлерінің дыбыстары, оқылуы және грамматикасы. Әр ереже сабақта пысықталады, сілтемесі карточка ішінде." },
+  "Звуки, чтение и грамматика уровней JLPT N5, N4, N3, N2 и N1. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.": { en: "Sounds, reading and JLPT N5, N4, N3, N2 and N1 grammar. Each rule is practised in a lesson; the link is inside the card.", kk: "JLPT N5, N4, N3, N2 және N1 деңгейлерінің дыбыстары, оқылуы және грамматикасы. Әр ереже сабақта пысықталады, сілтемесі карточка ішінде." },
   "Уровень": { en: "Level", kk: "Деңгей" },
   "Поиск правила": { en: "Search rules", kk: "Ереже іздеу" },
   "Например: て, частица, прошедшее": { en: "For example: て, particle, past", kk: "Мысалы: て, шылау, өткен шақ" },
@@ -84,7 +84,7 @@ export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
   "Уже изучаю этот язык": { en: "Already learning this language", kk: "Бұл тілді үйреніп жүрмін" },
   "Экзамен": { en: "Exam", kk: "Емтихан" },
   "Пилотный курс HSK. Материалы проходят методическую проверку.": { en: "HSK pilot course. Materials are pending educational review.", kk: "HSK пилоттық курсы. Материалдар әдістемелік тексеруді күтуде." },
-  "Пилотный курс японского: кана, JLPT N5 и N4. Материалы проходят методическую проверку.": { en: "Japanese pilot course: kana, JLPT N5 and N4. Materials are pending educational review.", kk: "Жапон тілінің пилоттық курсы: кана, JLPT N5 және N4. Материалдар әдістемелік тексеруді күтуде." },
+  "Пилотный курс японского: кана, JLPT N5, N4, N3, N2 и N1. Материалы проходят методическую проверку.": { en: "Japanese pilot course: kana, JLPT N5, N4, N3, N2 and N1. Materials are pending educational review.", kk: "Жапон тілінің пилоттық курсы: кана, JLPT N5, N4, N3, N2 және N1. Материалдар әдістемелік тексеруді күтуде." },
   "Название, слово или чтение": { en: "Title, word or reading", kk: "Атауы, сөз немесе оқылуы" },
   "Ищите по кандзи, кане или переводу.": { en: "Search by kanji, kana or translation.", kk: "Кандзи, кана немесе аударма бойынша іздеңіз." },
   "Результат сохранён. Это итог модуля, а не всего уровня. Следующий шаг — повторение изученных слов.": { en: "Your result is saved. This completes the module, not the whole level. Next, review the words you have learned.", kk: "Нәтиже сақталды. Бұл бүкіл деңгейдің емес, модульдің қорытындысы. Келесі қадам — үйренген сөздерді қайталау." },

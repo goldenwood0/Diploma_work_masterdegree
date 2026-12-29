@@ -11,7 +11,7 @@ type Rule = Omit<(typeof jaRules.rules)[number], 'level'> & { level?: string };
 type Data = { groups: typeof jaRules.groups; rules: Rule[] };
 // Rules of each course; the texts name the exam level and give an example of a search.
 const references: Partial<Record<CourseLanguage, { data: Data; lead: string; example: string }>> = {
-  ja: { data: jaRules, lead: 'Звуки, чтение и грамматика уровней JLPT N5 и N4. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.', example: 'Например: て, частица, прошедшее' },
+  ja: { data: jaRules, lead: 'Звуки, чтение и грамматика уровней JLPT N5, N4, N3, N2 и N1. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.', example: 'Например: て, частица, прошедшее' },
   ko: { data: koRules, lead: 'Письмо, звуки и грамматика уровня TOPIK 1. Каждое правило отрабатывается в уроке, ссылка — внутри карточки.', example: 'Например: 은/는, частица, прошедшее' },
 };
 

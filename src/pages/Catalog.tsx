@@ -23,7 +23,7 @@ const MOBILE_PAGE = 4
 // and back within this browser tab; the header search still wins with its own ?q=.
 const pilot: Record<CourseLanguage, string> = {
   zh: "Пилотный курс HSK. Материалы проходят методическую проверку.",
-  ja: "Пилотный курс японского: кана, JLPT N5 и N4. Материалы проходят методическую проверку.",
+  ja: "Пилотный курс японского: кана, JLPT N5, N4, N3, N2 и N1. Материалы проходят методическую проверку.",
   ko: "Пилотный курс корейского: хангыль и TOPIK 1. Материалы проходят методическую проверку.",
 }
 const searchHint: Record<CourseLanguage, string> = {
