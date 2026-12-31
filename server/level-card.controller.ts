@@ -9,6 +9,7 @@ import { parse } from './validation.js';
 import { claimDaily } from './hosted.js';
 import { courseSummary, hiddenParts, jpegPrefix, levelCardSchema, ownProfile, publicProfile } from './level-card.js';
 import { checkName } from './names.js';
+import { toHskProgram } from './course-language.js';
 import { PHOTO_CHECK, type PhotoCheck } from './photo-check.js';
 
 const savedProfile = { nickname: true, avatar: true, photo: true, photoCheckedAt: true, background: true } as const;
@@ -22,9 +23,9 @@ const pair = (a: string, b: string) => a < b ? { firstId: a, secondId: b } : { f
 // What a card shows; only the viewer's own card comes with the parts hidden from others. No account name, email or user id: the same data goes to people without an account.
 async function cards(db: Database, userIds: string[], viewerId?: string) {
   const now = new Date();
-  const users = await db.user.findMany({ where: { id: { in: userIds } }, select: { id: true, settings: { select: { timezone: true } }, levelCard: { select: savedProfile } } });
+  const users = await db.user.findMany({ where: { id: { in: userIds } }, select: { id: true, settings: { select: { timezone: true, hskProgram: true } }, levelCard: { select: savedProfile } } });
   const [curricula, reviewCards] = await db.$transaction([
-    db.curriculum.findMany({ orderBy: { id: 'asc' }, select: { id: true, language: true, title: true, levels: { orderBy: { number: 'asc' }, select: { number: true, units: { select: { lessons: {
+    db.curriculum.findMany({ orderBy: { id: 'asc' }, select: { id: true, language: true, title: true, levels: { orderBy: { number: 'asc' }, select: { number: true, units: { select: { program: true, lessons: {
       where: { published: true, blocks: { some: {} } },
       select: { progress: { where: { userId: { in: userIds } }, select: { userId: true, completedAt: true } }, blocks: { where: { kind: 'vocabulary' }, select: { content: true } } },
     } } } } } } }),
@@ -33,10 +34,11 @@ async function cards(db: Database, userIds: string[], viewerId?: string) {
   const result = new Map<string, Awaited<ReturnType<typeof summary>>>();
   async function summary(user: (typeof users)[number]) {
     const timezone = user.settings?.timezone ?? 'UTC';
+    const program = toHskProgram(user.settings?.hskProgram);
     const [days, best, reviews] = await db.$transaction([studyDays(db, user.id, timezone, now), quizBest(db, user.id), scoredReviews(db, user.id)]);
     const today = localDay(now, timezone);
     const own = reviewCards.filter(card => card.userId === user.id);
-    const courses = curricula.map(course => courseSummary({ ...course, levels: course.levels.map(level => ({ ...level, units: level.units.map(unit => ({
+    const courses = curricula.map(course => courseSummary({ ...course, levels: course.levels.map(level => ({ ...level, units: level.units.filter(unit => !unit.program || unit.program === program).map(unit => ({
       lessons: unit.lessons.map(lesson => ({ ...lesson, progress: lesson.progress.filter(progress => progress.userId === user.id) })),
     })) })) }, own)).filter(course => course.totalLessons > 0);
     const saved = user.levelCard;

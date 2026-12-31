@@ -5,7 +5,7 @@ import { Database } from './database.js';
 import { publicUser } from './auth.service.js';
 import { SessionGuard, type AuthRequest } from './security.js';
 import { parse } from './validation.js';
-import { courseLanguage } from './course-language.js';
+import { courseLanguage, hskProgram } from './course-language.js';
 import { checkName, withNameCheck } from './names.js';
 
 const language = z.enum(['ru', 'kk', 'en']);
@@ -14,6 +14,7 @@ const schema = z.object({
   name: accountName,
   uiLanguage: language, explanationLanguage: language,
   learningLanguage: courseLanguage.optional(),
+  hskProgram: hskProgram.optional(),
   timezone: z.string().min(1).max(80).refine(value => {
     try { new Intl.DateTimeFormat('en', { timeZone: value }); return true; } catch { return false; }
   }),
@@ -41,6 +42,16 @@ export class ProfileController {
     const user = await this.db.user.update({
       where: { id: req.session!.userId },
       data: { settings: { upsert: { create: { learningLanguage }, update: { learningLanguage } } } }, select: publicUser,
+    });
+    return { user: withNameCheck(user) };
+  }
+  // The choice above the catalog: which HSK word list the Chinese course follows. Progress is kept in both.
+  @Patch('hsk-program')
+  async program(@Req() req: AuthRequest, @Body() body: unknown) {
+    const input = parse(z.object({ hskProgram }).strict(), body, 'Проверьте настройки профиля.');
+    const user = await this.db.user.update({
+      where: { id: req.session!.userId },
+      data: { settings: { upsert: { create: input, update: input } } }, select: publicUser,
     });
     return { user: withNameCheck(user) };
   }

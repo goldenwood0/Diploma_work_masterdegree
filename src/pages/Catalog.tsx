@@ -4,8 +4,10 @@ import { useLanguage } from "../i18n/LanguageProvider"
 import { useSimple } from "../app/appearance"
 import { levelLabel, useCourse, type CourseLanguage } from "../app/course"
 import useCatalog from "../app/useCatalog"
+import HskProgramSwitch from "../components/HskProgramSwitch"
 import LanguageIntroLink from "../components/LanguageIntroLink"
 import type { Screen } from "../app/routes"
+import type { Account } from "../api/auth"
 import type { CatalogData } from "../api/learning"
 
 type Lesson = CatalogData["curricula"][number]["levels"][number]["units"][number]["lessons"][number]
@@ -50,8 +52,10 @@ function readView(language: CourseLanguage): Partial<View> {
 // tablet has a "Filters · N" button and 2 per row, phone starts with "Continue learning".
 export default function Catalog({
   onNavigate,
+  onSwitched,
 }: {
   onNavigate: (screen: Screen, slug?: string) => void
+  onSwitched: (account: Account) => void
 }) {
   const { t, language } = useLanguage()
   const course = useCourse()
@@ -171,6 +175,7 @@ export default function Catalog({
         {course.language !== "zh" && <div className="flex flex-wrap gap-2 pt-1"><a href={course.language === "ko" ? "#/hangul" : "#/kana"} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t(course.language === "ko" ? "Таблица хангыля" : "Таблица каны")}</a><a href="#/rules" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-primary px-4 font-bold text-primary hover:bg-secondary">{t("Правила: звуки и грамматика")}</a></div>}
       </div>
       {!simple && <LanguageIntroLink />}
+      {!simple && course.language === "zh" && <HskProgramSwitch onSwitched={onSwitched} />}
 
       {error ? (
         <div role="alert" className="space-y-2">

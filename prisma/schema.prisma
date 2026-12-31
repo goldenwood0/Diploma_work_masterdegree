@@ -162,6 +162,8 @@ model CourseUnit {
   level   CourseLevel @relation(fields: [levelId], references: [id], onDelete: Cascade)
   position Int
   title   Json
+  // Set only when the unit belongs to one HSK program (UserSettings.hskProgram); null: taught in all.
+  program String?
   lessons Lesson[]
   @@unique([levelId, position])
 }
@@ -304,6 +306,8 @@ model UserSettings {
   explanationLanguage String @default("ru")
   // The language being learned; uiLanguage and explanationLanguage stay independent of it.
   learningLanguage    String @default("zh")
+  // Word list of the Chinese course: hsk3 (HSK 3.0, the current exam) or hsk2015.
+  hskProgram          String @default("hsk3")
   timezone            String @default("UTC")
   dailyGoalMinutes    Int    @default(20)
   experience          String @default("beginner")

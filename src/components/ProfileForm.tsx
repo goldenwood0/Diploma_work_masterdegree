@@ -3,6 +3,7 @@ import { saveProfile, type Account, type ProfileInput } from '../api/auth';
 import { useLanguage } from '../i18n/LanguageProvider';
 import { courseLanguages, courses } from '../app/course';
 import { isLanguage } from '../i18n/translate';
+import HskProgramPicker from './HskProgramPicker';
 import ReminderStatus from './ReminderStatus';
 
 export default function ProfileForm({ account, onboarding = false, onSaved }: {
@@ -12,6 +13,7 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
   const [form, setForm] = useState<ProfileInput>(() => ({
     name: account.name, uiLanguage: account.settings?.uiLanguage ?? language,
     learningLanguage: account.settings?.learningLanguage ?? 'zh',
+    hskProgram: account.settings?.hskProgram ?? 'hsk3',
     explanationLanguage: account.settings?.explanationLanguage ?? language,
     timezone: account.settings?.onboardingCompletedAt ? account.settings.timezone : Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
     dailyGoalMinutes: account.settings?.dailyGoalMinutes ?? 20,
@@ -47,6 +49,7 @@ export default function ProfileForm({ account, onboarding = false, onSaved }: {
       <label className="block font-medium">{t('Изучаемый язык')}<select className={field} value={form.learningLanguage} onChange={e => update('learningLanguage', e.target.value as ProfileInput['learningLanguage'])}>
         {courseLanguages.map(code => <option key={code} value={code}>{courses[code].glyph} {t(courses[code].name)}</option>)}
       </select></label>
+      {form.learningLanguage === 'zh' && <HskProgramPicker value={form.hskProgram} onChange={value => update('hskProgram', value)} />}
       <div className="grid sm:grid-cols-2 gap-5">
         <label className="block font-medium">{t('Язык интерфейса')}<select className={field} value={form.uiLanguage} onChange={e => { const value = e.target.value; if (isLanguage(value)) { update('uiLanguage', value); if (onboarding) update('explanationLanguage', value); setLanguage(value); } }}>
           <option value="ru">Русский</option><option value="kk">Қазақша</option><option value="en">English</option>

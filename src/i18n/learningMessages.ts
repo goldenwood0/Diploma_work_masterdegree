@@ -1,4 +1,12 @@
 export const learningMessages: Record<string, Record<'en' | 'kk', string>> = {
+  // Choice of the HSK program (src/components/HskProgramPicker.tsx).
+  "Программа HSK": { en: "HSK program", kk: "HSK бағдарламасы" },
+  "Рекомендуем": { en: "Recommended", kk: "Ұсынамыз" },
+  "Новая программа: экзамен идёт по ней с декабря 2026 года. Уровень 1 полный, 300 слов. На уровнях 2–6 пока уроки по списку 2015 года.": { en: "The new program: the exam has followed it since December 2026. Level 1 is complete, 300 words. Levels 2–6 still use lessons from the 2015 list.", kk: "Жаңа бағдарлама: емтихан 2026 жылғы желтоқсаннан бері осы бойынша өтеді. 1-деңгей толық, 300 сөз. 2–6 деңгейлерде әзірге 2015 жылғы тізім бойынша сабақтар." },
+  "Прежняя программа, 5000 слов. Подойдёт, если вы занимаетесь по старым учебникам.": { en: "The previous program, 5,000 words. Choose it if you study with older textbooks.", kk: "Бұрынғы бағдарлама, 5000 сөз. Ескі оқулықтармен оқысаңыз, осыны таңдаңыз." },
+  "Каталог и словарь показывают слова выбранной программы. Пройденные уроки и карточки повторения остаются при вас, программу можно сменить в любой момент.": { en: "The catalog and the dictionary show the words of the chosen program. Your completed lessons and review cards stay with you, and you can change the program at any time.", kk: "Каталог пен сөздік таңдалған бағдарламаның сөздерін көрсетеді. Аяқталған сабақтар мен қайталау карточкалары сақталады, бағдарламаны кез келген уақытта ауыстыруға болады." },
+  "Не удалось сменить программу. Попробуйте ещё раз.": { en: "Could not change the program. Please try again.", kk: "Бағдарламаны ауыстыру мүмкін болмады. Қайталап көріңіз." },
+  "Уровни HSK: программа 3.0": { en: "HSK levels: 3.0 syllabus", kk: "HSK деңгейлері: 3.0 бағдарламасы" },
   // Introduction to the language of the course.
   "Введение в китайский язык": { en: "Introduction to Chinese", kk: "Қытай тіліне кіріспе" },
   "Введение в японский язык": { en: "Introduction to Japanese", kk: "Жапон тіліне кіріспе" },

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import type { Prisma } from '@prisma/client';
-import { toCourseLanguage, type CourseLanguage } from './course-language.js';
+import { toCourseLanguage, unitsOf, type CourseLanguage, type HskProgram } from './course-language.js';
 const text = z.object({ ru: z.string(), kk: z.string(), en: z.string() });
 export const wordSchema = z.object({ hanzi: z.string(), pinyin: z.string(), translation: text, cognate: z.object({ hanzi: z.string(), pinyin: z.string(), meaning: text.optional() }).optional() });
 export function isKnown(content: unknown): boolean {
@@ -8,8 +8,8 @@ export function isKnown(content: unknown): boolean {
   if (knowledge.success) return knowledge.data.knowledge.status === 'known';
   return z.object({ selfReportedKnown: z.literal(true) }).safeParse(content).success;
 }
-export async function publishedWords(db: Prisma.TransactionClient, language: CourseLanguage) {
-  const lessons = await db.lesson.findMany({ where: { published: true, unit: { level: { curriculum: { language } } } }, include: { blocks: { where: { kind: 'vocabulary' }, orderBy: { position: 'asc' } } }, orderBy: { id: 'asc' } });
+export async function publishedWords(db: Prisma.TransactionClient, language: CourseLanguage, program: HskProgram) {
+  const lessons = await db.lesson.findMany({ where: { published: true, unit: { level: { curriculum: { language } }, ...unitsOf(program) } }, include: { blocks: { where: { kind: 'vocabulary' }, orderBy: { position: 'asc' } } }, orderBy: { id: 'asc' } });
   const words = new Map<string, z.infer<typeof wordSchema>>();
   for (const lesson of lessons) for (const block of lesson.blocks) {
     const parsed = z.object({ words: z.array(wordSchema) }).safeParse(block.content);

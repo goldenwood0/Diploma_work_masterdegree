@@ -13,9 +13,15 @@ function load(file, deps) {
   vm.runInNewContext(code, scope); return scope.exports;
 }
 const language = { useLanguage: () => ({ t: x => x, explanationLanguage: 'ru' }) };
-const hsk = load('src/components/HskBadge.tsx', { '../api/hsk2015.json': require('../src/api/hsk2015.json'), '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN' }) }, '../i18n/LanguageProvider': language });
-assert.equal(hsk.hskLevel('你'), 1);
-assert.equal(hsk.hskLevel('你好世界'), undefined);
+let program = 'hsk2015';
+const hsk = load('src/components/HskBadge.tsx', { '../api/hsk2015.json': require('../src/api/hsk2015.json'), '../api/hsk30.json': require('../src/api/hsk30.json'), '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN', program }), readingLang: () => 'zh-Latn' }, '../i18n/LanguageProvider': language });
+assert.equal(hsk.hskLevel('你', 'hsk2015'), 1);
+assert.equal(hsk.hskLevel('你好世界', 'hsk2015'), undefined);
+// Each program reads only its own list: 大学 is a word of HSK 3.0 only, 得 is annotated in the 2015 list.
+assert.equal(hsk.hskLevel('大学', 'hsk3'), 1); assert.equal(hsk.hskLevel('大学', 'hsk2015'), undefined);
+assert.equal(hsk.hskLevel('姐姐', 'hsk3'), 1); assert.equal(hsk.hskLevel('姐姐', 'hsk2015'), 2);
+assert.equal(hsk.hskLevel('得', 'hsk2015'), 2); assert.equal(hsk.hskLevel('面条', 'hsk3'), 1);
+assert.equal(hsk.hskLabel(7, 'hsk3'), 'HSK 7–9 · 3.0');
 const { normalizeSearch } = load('src/api/vocabulary.ts', { './client': {} });
 assert.equal(normalizeSearch('nǐ hǎo'), normalizeSearch('ni3hao3'));
 assert.equal(normalizeSearch('lǜ'), normalizeSearch('lu:4'));
@@ -26,7 +32,7 @@ const page = load('src/pages/Dictionary.tsx', {
   '../i18n/LanguageProvider': language,
   '../api/vocabulary': { normalizeSearch, loadVocabulary: async () => [{ ...word }], markKnowledge: async (_, known) => { writes++; word.known = known; word.inReviews = true; } },
   '../components/HskBadge': hsk,
-  '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN' }) },
+  '../app/course': { useCourse: () => ({ language: 'zh', lang: 'zh-CN', program }), readingLang: () => 'zh-Latn' },
   '../components/Cognate': { __esModule: true, default: () => null },
   '../components/study/WordPicture': { __esModule: true, default: () => null },
   '../components/study/PictureCredits': { __esModule: true, default: () => null },
@@ -49,6 +55,9 @@ const page = load('src/pages/Dictionary.tsx', {
   await React.act(async () => { select.value = 'known'; select.dispatchEvent(new dom.window.Event('change', { bubbles: true })); });
   assert.equal(document.querySelectorAll('article').length, 1);
   await click('Вернуть в изучение'); assert.equal(document.querySelectorAll('article').length, 0);
+  await React.act(async () => root.unmount());
+  program = 'hsk3'; root = createRoot(document.getElementById('root')); await mount();
+  assert.match(document.body.textContent, /HSK 1 · 3\.0/); assert.doesNotMatch(document.body.textContent, /· 2015/);
   await React.act(async () => root.unmount());
   console.log('PASS dictionary: HSK exact matches, pinyin search, no auto-import, known state, remount, filtering, undo, lazy writing');
 })().catch(error => { console.error(error); process.exitCode = 1; });

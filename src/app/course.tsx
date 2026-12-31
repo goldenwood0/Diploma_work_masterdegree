@@ -1,4 +1,4 @@
-import { createContext, useContext, type ReactNode } from 'react';
+import { createContext, useContext, useMemo, type ReactNode } from 'react';
 
 // Languages a learner can study. To add one: extend this table, server/course-language.ts and levelLabel.
 // Lesson words keep one shape for every language: `hanzi` is the written form, `pinyin` its reading
@@ -33,9 +33,18 @@ export function levelLabel(language: CourseLanguage, number: number) {
 export const readingLang = (language: string, reading: string) =>
   language === 'zh' ? 'zh-Latn' : language === 'ko' ? 'ko-Latn' : /[ぁ-ヺ]/.test(reading) ? 'ja-JP' : 'ja-Latn';
 
-const Context = createContext<Course>(courses.zh);
+// Word lists of the Chinese course (server/course-language.ts). Lessons of one program are hidden in the other.
+export type HskProgram = 'hsk3' | 'hsk2015';
+export const hskPrograms: readonly { id: HskProgram; name: string; about: string; recommended: boolean }[] = [
+  { id: 'hsk3', name: 'HSK 3.0', recommended: true, about: 'Новая программа: экзамен идёт по ней с декабря 2026 года. Уровень 1 полный, 300 слов. На уровнях 2–6 пока уроки по списку 2015 года.' },
+  { id: 'hsk2015', name: 'HSK 2015', recommended: false, about: 'Прежняя программа, 5000 слов. Подойдёт, если вы занимаетесь по старым учебникам.' },
+];
+
+const Context = createContext<Course & { program: HskProgram }>({ ...courses.zh, program: 'hsk3' });
 /** The learner's current course; a lesson page provides the language of the opened lesson. */
-export function CourseProvider({ language, children }: { language: CourseLanguage; children: ReactNode }) {
-  return <Context.Provider value={courses[language]}>{children}</Context.Provider>;
+export function CourseProvider({ language, program, children }: { language: CourseLanguage; program?: HskProgram; children: ReactNode }) {
+  const outer = useContext(Context).program;
+  const value = useMemo(() => ({ ...courses[language], program: program ?? outer }), [language, program, outer]);
+  return <Context.Provider value={value}>{children}</Context.Provider>;
 }
 export const useCourse = () => useContext(Context);

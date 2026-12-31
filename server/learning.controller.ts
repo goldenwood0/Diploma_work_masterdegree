@@ -22,7 +22,7 @@ import { QuizChecks } from './quiz-checks.js'
 import { digest } from './passwords.js'
 import { collectWords } from './review.service.js'
 import { searchableContent } from './content-search.js'
-import { toCourseLanguage } from './course-language.js'
+import { toCourseLanguage, toHskProgram, unitsOf } from './course-language.js'
 
 const checkpoint = z
   .object({
@@ -45,6 +45,7 @@ export class LearningController {
   async catalog(@Req() req: AuthRequest) {
     const userId = req.session!.user.id
     const language = toCourseLanguage(req.session!.user.settings?.learningLanguage)
+    const program = toHskProgram(req.session!.user.settings?.hskProgram)
     const [curricula, progress] = await this.db.$transaction([
       this.db.curriculum.findMany({
         where: { language },
@@ -54,6 +55,7 @@ export class LearningController {
             orderBy: { number: "asc" },
             include: {
               units: {
+                where: unitsOf(program),
                 orderBy: { position: "asc" },
                 include: {
                   lessons: {

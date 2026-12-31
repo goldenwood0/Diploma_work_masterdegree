@@ -1,0 +1,2821 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk30-level1",
+  "lessons": [
+    {
+      "slug": "hsk30-we-they",
+      "draft": {
+        "title": {
+          "ru": "Мы, вы, они",
+          "kk": "Біз, сендер, олар",
+          "en": "We, you, they"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: говорить о нескольких людях, вежливо обращаться к человеку и называть животных «оно».",
+                "kk": "Мақсат: бірнеше адам туралы айту, адамға сыпайы сөйлеу және жануарды «ол» деп атау.",
+                "en": "Goal: talk about several people, address someone politely and say “it” about animals."
+              },
+              "hanzi": "大家好！",
+              "pinyin": "Dàjiā hǎo!",
+              "translation": {
+                "ru": "Всем привет!",
+                "kk": "Бәріңе сәлем!",
+                "en": "Hello, everyone!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "们",
+                  "pinyin": "men",
+                  "translation": {
+                    "ru": "окончание множественного числа для людей",
+                    "kk": "адамдарға арналған көптік жалғауы",
+                    "en": "plural ending for people"
+                  }
+                },
+                {
+                  "hanzi": "你们",
+                  "pinyin": "nǐmen",
+                  "translation": {
+                    "ru": "вы (несколько человек)",
+                    "kk": "сендер",
+                    "en": "you (plural)"
+                  }
+                },
+                {
+                  "hanzi": "他们",
+                  "pinyin": "tāmen",
+                  "translation": {
+                    "ru": "они",
+                    "kk": "олар",
+                    "en": "they"
+                  }
+                },
+                {
+                  "hanzi": "她们",
+                  "pinyin": "tāmen",
+                  "translation": {
+                    "ru": "они (только женщины)",
+                    "kk": "олар (тек әйелдер)",
+                    "en": "they (women only)"
+                  }
+                },
+                {
+                  "hanzi": "它",
+                  "pinyin": "tā",
+                  "translation": {
+                    "ru": "он, она, оно (о животных и вещах)",
+                    "kk": "ол (жануар, зат туралы)",
+                    "en": "it"
+                  }
+                },
+                {
+                  "hanzi": "它们",
+                  "pinyin": "tāmen",
+                  "translation": {
+                    "ru": "они (о животных и вещах)",
+                    "kk": "олар (жануарлар, заттар туралы)",
+                    "en": "they (animals and things)"
+                  }
+                },
+                {
+                  "hanzi": "大家",
+                  "pinyin": "dàjiā",
+                  "translation": {
+                    "ru": "все (люди)",
+                    "kk": "бәрі, барлығы",
+                    "en": "everyone"
+                  }
+                },
+                {
+                  "hanzi": "您",
+                  "pinyin": "nín",
+                  "translation": {
+                    "ru": "вы (вежливо)",
+                    "kk": "сіз (сыпайы)",
+                    "en": "you (polite)"
+                  }
+                },
+                {
+                  "hanzi": "也",
+                  "pinyin": "yě",
+                  "translation": {
+                    "ru": "тоже",
+                    "kk": "да/де, сондай-ақ",
+                    "en": "also, too"
+                  }
+                },
+                {
+                  "hanzi": "小朋友",
+                  "pinyin": "xiǎopéngyǒu",
+                  "translation": {
+                    "ru": "ребёнок, малыш (обращение)",
+                    "kk": "балақай, бүлдіршін",
+                    "en": "child, little friend"
+                  }
+                },
+                {
+                  "hanzi": "只",
+                  "pinyin": "zhī",
+                  "translation": {
+                    "ru": "счётное слово для животных",
+                    "kk": "жануарларға арналған есептік сөз",
+                    "en": "measure word for animals"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Окончание 们 и слово 也",
+                "kk": "们 жалғауы және 也 сөзі",
+                "en": "The ending 们 and the word 也"
+              },
+              "text": {
+                "ru": "们 делает множественными местоимения и слова о людях: 你 — 你们, 他 — 他们, 学生们 — ученики. С числом 们 не ставят: 三个学生. 也 (тоже) стоит перед глаголом: 我也是学生 — я тоже ученик. 也 вместе с 都 идёт первым: 他们也都是学生.",
+                "kk": "们 есімдіктер мен адамды білдіретін сөздерді көпше етеді: 你 — 你们, 他 — 他们, 学生们 — оқушылар. Санмен бірге 们 қойылмайды: 三个学生. 也 (да/де) етістіктің алдында тұрады: 我也是学生 — мен де оқушымын. 都 сөзімен бірге 也 бірінші тұрады: 他们也都是学生.",
+                "en": "们 makes pronouns and words for people plural: 你 becomes 你们, 他 becomes 他们, 学生们 is students. Do not use it with a number: 三个学生. 也 (also) goes before the verb: 我也是学生, I am a student too. Together with 都, 也 comes first: 他们也都是学生."
+              },
+              "hanzi": "他们是老师，我也是老师。",
+              "pinyin": "Tāmen shì lǎoshī, wǒ yě shì lǎoshī.",
+              "translation": {
+                "ru": "Они учителя, я тоже учитель.",
+                "kk": "Олар мұғалім, мен де мұғаліммін.",
+                "en": "They are teachers, and I am a teacher too."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：您好！他们是谁？\nB：他们是我的学生。\nA：她们也是学生吗？\nB：是，她们也是学生。这个小朋友是我儿子。\nA：小朋友，你好！那是什么？\nB：那是一只小猫，大家都很喜欢它。",
+              "pinyin": "A: Nín hǎo! Tāmen shì shéi?\nB: Tāmen shì wǒ de xuésheng.\nA: Tāmen yě shì xuésheng ma?\nB: Shì, tāmen yě shì xuésheng. Zhège xiǎopéngyǒu shì wǒ érzi.\nA: Xiǎopéngyǒu, nǐ hǎo! Nà shì shénme?\nB: Nà shì yì zhī xiǎo māo, dàjiā dōu hěn xǐhuan tā.",
+              "translation": {
+                "ru": "A: Здравствуйте! Кто они?\nB: Это мои ученики.\nA: А они (девушки) тоже ученицы?\nB: Да, они тоже ученицы. Этот малыш — мой сын.\nA: Привет, малыш! А это кто?\nB: Это котёнок, его все очень любят.",
+                "kk": "A: Сәлеметсіз бе! Олар кім?\nB: Олар менің оқушыларым.\nA: Ана қыздар да оқушы ма?\nB: Иә, олар да оқушы. Мына балақай — менің ұлым.\nA: Сәлем, балақай! Анау не?\nB: Ол — кішкентай мысық, оны бәрі жақсы көреді.",
+                "en": "A: Hello! Who are they?\nB: They are my students.\nA: Are they (the girls) students too?\nB: Yes, they are students too. This little one is my son.\nA: Hello, little friend! What is that?\nB: That’s a kitten, everyone likes it a lot."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-we-they-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "你们 — вы (несколько человек); 他们 — они; 大家 — все (люди); 小朋友 — ребёнок, малыш (обращение).",
+                "kk": "你们 — сендер; 他们 — олар; 大家 — бәрі, барлығы; 小朋友 — балақай, бүлдіршін.",
+                "en": "你们 — you (plural); 他们 — they; 大家 — everyone; 小朋友 — child, little friend."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "你们",
+                    "kk": "你们",
+                    "en": "你们"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "他们",
+                    "kk": "他们",
+                    "en": "他们"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "大家",
+                    "kk": "大家",
+                    "en": "大家"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "小朋友",
+                    "kk": "小朋友",
+                    "en": "小朋友"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "они",
+                    "kk": "олар",
+                    "en": "they"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "все (люди)",
+                    "kk": "бәрі, барлығы",
+                    "en": "everyone"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ребёнок, малыш (обращение)",
+                    "kk": "балақай, бүлдіршін",
+                    "en": "child, little friend"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вы (несколько человек)",
+                    "kk": "сендер",
+                    "en": "you (plural)"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-we-they-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я тоже ученик»?",
+                "kk": "«Мен де оқушымын» қалай айтылады?",
+                "en": "How do you say “I am a student too”?"
+              },
+              "explanation": {
+                "ru": "也 стоит после подлежащего и перед глаголом.",
+                "kk": "也 бастауыштан кейін, етістіктің алдында тұрады.",
+                "en": "也 goes after the subject and before the verb."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我是也学生。",
+                    "kk": "我是也学生。",
+                    "en": "我是也学生。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "也我是学生。",
+                    "kk": "也我是学生。",
+                    "en": "也我是学生。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我也是学生。",
+                    "kk": "我也是学生。",
+                    "en": "我也是学生。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-we-they-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они тоже любят пить чай».",
+                "kk": "«Олар да шай ішкенді жақсы көреді» сөйлемін құрастырыңыз.",
+                "en": "Build “They like drinking tea too”."
+              },
+              "explanation": {
+                "ru": "也 стоит перед глаголом 喜欢.",
+                "kk": "也 — 喜欢 етістігінің алдында.",
+                "en": "也 goes before the verb 喜欢."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "喝茶",
+                    "kk": "喝茶",
+                    "en": "喝茶"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "喜欢",
+                    "kk": "喜欢",
+                    "en": "喜欢"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "也",
+                    "kk": "也",
+                    "en": "也"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们",
+                    "kk": "他们",
+                    "en": "他们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-we-they-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одна кошка»: 一___猫。",
+                "kk": "«Бір мысық»: 一___猫。",
+                "en": "“One cat”: 一___猫。"
+              },
+              "explanation": {
+                "ru": "Животных считают словом 只.",
+                "kk": "Жануарларды 只 сөзімен санайды.",
+                "en": "Animals are counted with 只."
+              },
+              "kind": "gap",
+              "accepted": [
+                "只"
+              ]
+            },
+            {
+              "id": "hsk30-we-they-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вы (вежливо)».",
+                "kk": "Иероглифпен жазыңыз: «сіз (сыпайы)».",
+                "en": "Write in Chinese characters: “you (polite)”."
+              },
+              "explanation": {
+                "ru": "您 (nín) — вы (вежливо).",
+                "kk": "您 (nín) — сіз (сыпайы).",
+                "en": "您 (nín) — you (polite)."
+              },
+              "kind": "input",
+              "accepted": [
+                "您"
+              ]
+            },
+            {
+              "id": "hsk30-we-they-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我有一只狗，它很大。 О ком говорит A?",
+                "kk": "A: 我有一只狗，它很大。 A кім туралы айтып тұр?",
+                "en": "A: 我有一只狗，它很大。 Who is A talking about?"
+              },
+              "explanation": {
+                "ru": "一只狗 — одна собака; 它 говорят о животных.",
+                "kk": "一只狗 — бір ит; 它 жануарлар туралы айтылады.",
+                "en": "一只狗 is a dog; 它 is used for animals."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "О собаке",
+                    "kk": "Ит туралы",
+                    "en": "A dog"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "О друге",
+                    "kk": "Досы туралы",
+                    "en": "A friend"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Об учителе",
+                    "kk": "Мұғалім туралы",
+                    "en": "A teacher"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-this-that",
+      "draft": {
+        "title": {
+          "ru": "Этот, тот, какой?",
+          "kk": "Мына, ана, қайсы?",
+          "en": "This, that, which?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: показывать на предметы, спрашивать «который?» и говорить «некоторые».",
+                "kk": "Мақсат: заттарды көрсету, «қайсы?» деп сұрау және «кейбірі» деп айту.",
+                "en": "Goal: point at things, ask “which one?” and say “some”."
+              },
+              "hanzi": "你喜欢哪个？",
+              "pinyin": "Nǐ xǐhuan nǎge?",
+              "translation": {
+                "ru": "Какой тебе нравится?",
+                "kk": "Саған қайсысы ұнайды?",
+                "en": "Which one do you like?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "这个",
+                  "pinyin": "zhège",
+                  "translation": {
+                    "ru": "этот",
+                    "kk": "мына, осы",
+                    "en": "this one"
+                  }
+                },
+                {
+                  "hanzi": "那个",
+                  "pinyin": "nàge",
+                  "translation": {
+                    "ru": "тот",
+                    "kk": "ана, анау",
+                    "en": "that one"
+                  }
+                },
+                {
+                  "hanzi": "哪个",
+                  "pinyin": "nǎge",
+                  "translation": {
+                    "ru": "который, какой",
+                    "kk": "қайсы",
+                    "en": "which one"
+                  }
+                },
+                {
+                  "hanzi": "这些",
+                  "pinyin": "zhèxiē",
+                  "translation": {
+                    "ru": "эти",
+                    "kk": "мыналар",
+                    "en": "these"
+                  }
+                },
+                {
+                  "hanzi": "那些",
+                  "pinyin": "nàxiē",
+                  "translation": {
+                    "ru": "те",
+                    "kk": "аналар",
+                    "en": "those"
+                  }
+                },
+                {
+                  "hanzi": "哪些",
+                  "pinyin": "nǎxiē",
+                  "translation": {
+                    "ru": "какие (несколько)",
+                    "kk": "қайсылары, қандай",
+                    "en": "which ones"
+                  }
+                },
+                {
+                  "hanzi": "一些",
+                  "pinyin": "yìxiē",
+                  "translation": {
+                    "ru": "несколько, немного",
+                    "kk": "біраз, бірнеше",
+                    "en": "some, a few"
+                  }
+                },
+                {
+                  "hanzi": "有些",
+                  "pinyin": "yǒuxiē",
+                  "translation": {
+                    "ru": "некоторые",
+                    "kk": "кейбір",
+                    "en": "some (of them)"
+                  }
+                },
+                {
+                  "hanzi": "有的",
+                  "pinyin": "yǒude",
+                  "translation": {
+                    "ru": "некоторые, одни…",
+                    "kk": "біреулері, кейбірі",
+                    "en": "some, certain ones"
+                  }
+                },
+                {
+                  "hanzi": "两",
+                  "pinyin": "liǎng",
+                  "translation": {
+                    "ru": "два (перед счётным словом)",
+                    "kk": "екі (есептік сөздің алдында)",
+                    "en": "two (before a measure word)"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "个, 些 и слово 两",
+                "kk": "个, 些 және 两 сөзі",
+                "en": "个, 些 and the word 两"
+              },
+              "text": {
+                "ru": "Один предмет — 个, несколько — 些: 这个 — этот, 这些 — эти; 哪个 — который, 哪些 — какие. После 些 счётное слово не нужно: 这些书. «Одни… другие…» — 有的……有的……: 有的大，有的小. Перед счётным словом «два» — 两, а не 二: 两个苹果.",
+                "kk": "Бір зат — 个, бірнешеуі — 些: 这个 — мына, 这些 — мыналар; 哪个 — қайсы, 哪些 — қайсылары. 些 сөзінен кейін есептік сөз керек емес: 这些书. «Біреулері… біреулері…» — 有的……有的……: 有的大，有的小. Есептік сөздің алдында «екі» — 二 емес, 两: 两个苹果.",
+                "en": "One thing takes 个, several take 些: 这个 is this, 这些 is these; 哪个 is which one, 哪些 is which ones. No measure word after 些: 这些书. “Some… others…” is 有的……有的……: 有的大，有的小. Before a measure word “two” is 两, not 二: 两个苹果."
+              },
+              "hanzi": "这两个杯子很漂亮，那些不漂亮。",
+              "pinyin": "Zhè liǎng ge bēizi hěn piàoliang, nàxiē bú piàoliang.",
+              "translation": {
+                "ru": "Эти две чашки красивые, а те некрасивые.",
+                "kk": "Мына екі кесе әдемі, аналары әдемі емес.",
+                "en": "These two cups are pretty, those are not."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你想买哪个？\nB：我喜欢这个，那个太大了。\nA：这些苹果怎么样？\nB：有的大，有的小。我买两个。\nA：你家有哪些水果？\nB：有一些苹果。",
+              "pinyin": "A: Nǐ xiǎng mǎi nǎge?\nB: Wǒ xǐhuan zhège, nàge tài dà le.\nA: Zhèxiē píngguǒ zěnmeyàng?\nB: Yǒude dà, yǒude xiǎo. Wǒ mǎi liǎng ge.\nA: Nǐ jiā yǒu nǎxiē shuǐguǒ?\nB: Yǒu yìxiē píngguǒ.",
+              "translation": {
+                "ru": "A: Какой ты хочешь купить?\nB: Мне нравится этот, тот слишком большой.\nA: Как тебе эти яблоки?\nB: Одни большие, другие маленькие. Куплю два.\nA: А какие фрукты есть у тебя дома?\nB: Есть немного яблок.",
+                "kk": "A: Қайсысын сатып алғың келеді?\nB: Маған мынау ұнайды, анау тым үлкен.\nA: Мына алмалар қалай?\nB: Біреулері үлкен, біреулері кішкентай. Екеуін аламын.\nA: Үйіңде қандай жемістер бар?\nB: Біраз алма бар.",
+                "en": "A: Which one do you want to buy?\nB: I like this one, that one is too big.\nA: How about these apples?\nB: Some are big, some are small. I’ll buy two.\nA: What fruit do you have at home?\nB: There are a few apples."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-this-that-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "这个 — этот; 那些 — те; 哪个 — который, какой; 一些 — несколько, немного.",
+                "kk": "这个 — мына, осы; 那些 — аналар; 哪个 — қайсы; 一些 — біраз, бірнеше.",
+                "en": "这个 — this one; 那些 — those; 哪个 — which one; 一些 — some, a few."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "这个",
+                    "kk": "这个",
+                    "en": "这个"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "那些",
+                    "kk": "那些",
+                    "en": "那些"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "哪个",
+                    "kk": "哪个",
+                    "en": "哪个"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "一些",
+                    "kk": "一些",
+                    "en": "一些"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "те",
+                    "kk": "аналар",
+                    "en": "those"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "который, какой",
+                    "kk": "қайсы",
+                    "en": "which one"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "несколько, немного",
+                    "kk": "біраз, бірнеше",
+                    "en": "some, a few"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "этот",
+                    "kk": "мына, осы",
+                    "en": "this one"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «две чашки»?",
+                "kk": "«Екі кесе» қалай айтылады?",
+                "en": "How do you say “two cups”?"
+              },
+              "explanation": {
+                "ru": "Перед счётным словом 个 говорят 两.",
+                "kk": "个 есептік сөзінің алдында 两 айтылады.",
+                "en": "Before the measure word 个, use 两."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "二个杯子",
+                    "kk": "二个杯子",
+                    "en": "二个杯子"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "两个杯子",
+                    "kk": "两个杯子",
+                    "en": "两个杯子"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "两些杯子",
+                    "kk": "两些杯子",
+                    "en": "两些杯子"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-this-that-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Эти книги очень красивые».",
+                "kk": "«Мына кітаптар өте әдемі» сөйлемін құрастырыңыз.",
+                "en": "Build “These books are very pretty”."
+              },
+              "explanation": {
+                "ru": "После 这些 сразу идёт предмет, счётное слово не нужно.",
+                "kk": "这些 сөзінен кейін бірден зат тұрады, есептік сөз керек емес.",
+                "en": "The noun follows 这些 directly, with no measure word."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "漂亮",
+                    "kk": "漂亮",
+                    "en": "漂亮"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "这些",
+                    "kk": "这些",
+                    "en": "这些"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одни люди любят чай, другие любят воду»: 有的人喜欢茶，___人喜欢水。",
+                "kk": "«Біреулер шайды, біреулер суды жақсы көреді»: 有的人喜欢茶，___人喜欢水。",
+                "en": "“Some people like tea, others like water”: 有的人喜欢茶，___人喜欢水。"
+              },
+              "explanation": {
+                "ru": "有的……有的…… — одни… другие…; 有些 тоже подходит.",
+                "kk": "有的……有的…… — біреулері… біреулері…; 有些 де жарайды.",
+                "en": "有的……有的…… means some… others…; 有些 is also fine."
+              },
+              "kind": "gap",
+              "accepted": [
+                "有的",
+                "有些"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «эти».",
+                "kk": "Иероглифпен жазыңыз: «мыналар».",
+                "en": "Write in Chinese characters: “these”."
+              },
+              "explanation": {
+                "ru": "这些 (zhèxiē) — эти.",
+                "kk": "这些 (zhèxiē) — мыналар.",
+                "en": "这些 (zhèxiē) — these."
+              },
+              "kind": "input",
+              "accepted": [
+                "这些"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 那个太大了，我买这两个小的。 Что покупает A?",
+                "kk": "A: 那个太大了，我买这两个小的。 A не сатып алады?",
+                "en": "A: 那个太大了，我买这两个小的。 What does A buy?"
+              },
+              "explanation": {
+                "ru": "这两个小的 — эти два маленьких.",
+                "kk": "这两个小的 — мына екі кішкентайы.",
+                "en": "这两个小的 means these two small ones."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Один большой",
+                    "kk": "Бір үлкенін",
+                    "en": "One big one"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Два больших",
+                    "kk": "Екі үлкенін",
+                    "en": "Two big ones"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Два маленьких",
+                    "kk": "Екі кішкентайын",
+                    "en": "Two small ones"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-where",
+      "draft": {
+        "title": {
+          "ru": "Здесь, там, снаружи",
+          "kk": "Мұнда, анда, сыртта",
+          "en": "Here, there, outside"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: спросить, где человек или вещь, и объяснить, с какой стороны.",
+                "kk": "Мақсат: адамның не заттың қайда екенін сұрау және қай жақта екенін түсіндіру.",
+                "en": "Goal: ask where someone or something is and say on which side."
+              },
+              "hanzi": "你在哪里？",
+              "pinyin": "Nǐ zài nǎlǐ?",
+              "translation": {
+                "ru": "Где ты?",
+                "kk": "Сен қайдасың?",
+                "en": "Where are you?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "这里",
+                  "pinyin": "zhèlǐ",
+                  "translation": {
+                    "ru": "здесь",
+                    "kk": "мұнда, осында",
+                    "en": "here"
+                  }
+                },
+                {
+                  "hanzi": "那里",
+                  "pinyin": "nàlǐ",
+                  "translation": {
+                    "ru": "там",
+                    "kk": "анда, сонда",
+                    "en": "there"
+                  }
+                },
+                {
+                  "hanzi": "哪里",
+                  "pinyin": "nǎlǐ",
+                  "translation": {
+                    "ru": "где, куда",
+                    "kk": "қайда",
+                    "en": "where"
+                  }
+                },
+                {
+                  "hanzi": "那儿",
+                  "pinyin": "nàr",
+                  "translation": {
+                    "ru": "там (в разговоре)",
+                    "kk": "анда (ауызекі)",
+                    "en": "there (spoken)"
+                  }
+                },
+                {
+                  "hanzi": "边",
+                  "pinyin": "biān",
+                  "translation": {
+                    "ru": "сторона, край",
+                    "kk": "жақ, шет",
+                    "en": "side, edge"
+                  }
+                },
+                {
+                  "hanzi": "这边",
+                  "pinyin": "zhèbiān",
+                  "translation": {
+                    "ru": "эта сторона, сюда",
+                    "kk": "бұл жақ",
+                    "en": "this side, over here"
+                  }
+                },
+                {
+                  "hanzi": "那边",
+                  "pinyin": "nàbiān",
+                  "translation": {
+                    "ru": "та сторона, вон там",
+                    "kk": "ана жақ",
+                    "en": "that side, over there"
+                  }
+                },
+                {
+                  "hanzi": "里",
+                  "pinyin": "lǐ",
+                  "translation": {
+                    "ru": "внутри, в",
+                    "kk": "ішінде",
+                    "en": "inside, in"
+                  }
+                },
+                {
+                  "hanzi": "外",
+                  "pinyin": "wài",
+                  "translation": {
+                    "ru": "снаружи, вне",
+                    "kk": "сырт, тыс",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "hanzi": "外边",
+                  "pinyin": "wàibian",
+                  "translation": {
+                    "ru": "снаружи, на улице",
+                    "kk": "сыртта, далада",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "hanzi": "房间",
+                  "pinyin": "fángjiān",
+                  "translation": {
+                    "ru": "комната, номер",
+                    "kk": "бөлме",
+                    "en": "room"
+                  }
+                },
+                {
+                  "hanzi": "找",
+                  "pinyin": "zhǎo",
+                  "translation": {
+                    "ru": "искать",
+                    "kk": "іздеу",
+                    "en": "to look for"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Место: 里, 外边, 那边",
+                "kk": "Орын: 里, 外边, 那边",
+                "en": "Place words: 里, 外边, 那边"
+              },
+              "text": {
+                "ru": "这里 и 这儿, 那里 и 那儿, 哪里 и 哪儿 значат одно и то же; варианты с 儿 чаще слышны в разговоре. Слово места стоит после предмета: 房间里 — в комнате, 学校外边 — снаружи школы. 这边 и 那边 показывают сторону: 商店在那边 — магазин вон там.",
+                "kk": "这里 мен 这儿, 那里 мен 那儿, 哪里 мен 哪儿 мағынасы бірдей; 儿 бар түрі ауызекі сөйлеуде жиі айтылады. Орын сөзі заттан кейін тұрады: 房间里 — бөлмеде, 学校外边 — мектептің сыртында. 这边 және 那边 жақты көрсетеді: 商店在那边 — дүкен ана жақта.",
+                "en": "这里 and 这儿, 那里 and 那儿, 哪里 and 哪儿 mean the same; the forms with 儿 are more common in speech. The place word follows the noun: 房间里 is in the room, 学校外边 is outside the school. 这边 and 那边 show the side: 商店在那边, the shop is over there."
+              },
+              "hanzi": "你在哪里？　我在房间外边。",
+              "pinyin": "Nǐ zài nǎlǐ?　Wǒ zài fángjiān wàibian.",
+              "translation": {
+                "ru": "Где ты?　Я снаружи, возле комнаты.",
+                "kk": "Сен қайдасың?　Мен бөлменің сыртындамын.",
+                "en": "Where are you?　I am outside the room."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：喂，你在哪里？\nB：我在学校外边。你在房间里吗？\nA：我不在那儿，我在商店里。\nB：商店在哪边？\nA：在医院那边。你来这里找我。\nB：好，我去找你。",
+              "pinyin": "A: Wéi, nǐ zài nǎlǐ?\nB: Wǒ zài xuéxiào wàibian. Nǐ zài fángjiān lǐ ma?\nA: Wǒ bú zài nàr, wǒ zài shāngdiàn lǐ.\nB: Shāngdiàn zài nǎ biān?\nA: Zài yīyuàn nàbiān. Nǐ lái zhèlǐ zhǎo wǒ.\nB: Hǎo, wǒ qù zhǎo nǐ.",
+              "translation": {
+                "ru": "A: Алло, ты где?\nB: Я снаружи, возле школы. Ты в комнате?\nA: Нет, я не там, я в магазине.\nB: А с какой стороны магазин?\nA: В той стороне, где больница. Приходи сюда, найди меня.\nB: Хорошо, иду к тебе.",
+                "kk": "A: Алло, қайдасың?\nB: Мектептің сыртындамын. Сен бөлмедесің бе?\nA: Жоқ, мен онда емеспін, дүкендемін.\nB: Дүкен қай жақта?\nA: Аурухана жақта. Осында кел, мені тауып ал.\nB: Жарайды, саған барамын.",
+                "en": "A: Hello, where are you?\nB: I’m outside the school. Are you in the room?\nA: I’m not there, I’m in the shop.\nB: Which side is the shop on?\nA: Over by the hospital. Come and find me here.\nB: OK, I’m coming to find you."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-where-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "这里 — здесь; 那边 — та сторона, вон там; 外边 — снаружи, на улице; 房间 — комната, номер.",
+                "kk": "这里 — мұнда, осында; 那边 — ана жақ; 外边 — сыртта, далада; 房间 — бөлме.",
+                "en": "这里 — here; 那边 — that side, over there; 外边 — outside; 房间 — room."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "这里",
+                    "kk": "这里",
+                    "en": "这里"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "那边",
+                    "kk": "那边",
+                    "en": "那边"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "外边",
+                    "kk": "外边",
+                    "en": "外边"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "房间",
+                    "kk": "房间",
+                    "en": "房间"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "та сторона, вон там",
+                    "kk": "ана жақ",
+                    "en": "that side, over there"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "снаружи, на улице",
+                    "kk": "сыртта, далада",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "комната, номер",
+                    "kk": "бөлме",
+                    "en": "room"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "здесь",
+                    "kk": "мұнда, осында",
+                    "en": "here"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-where-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «в комнате»?",
+                "kk": "«Бөлмеде» қалай айтылады?",
+                "en": "How do you say “in the room”?"
+              },
+              "explanation": {
+                "ru": "Слово 里 стоит после предмета: 房间里.",
+                "kk": "里 сөзі заттан кейін тұрады: 房间里.",
+                "en": "里 follows the noun: 房间里."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "在房间里",
+                    "kk": "在房间里",
+                    "en": "在房间里"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "在里房间",
+                    "kk": "在里房间",
+                    "en": "在里房间"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "里在房间",
+                    "kk": "里在房间",
+                    "en": "里在房间"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-where-order",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Он ищет меня в школе».",
+                "kk": "«Ол мені мектептен іздеп жүр» сөйлемін құрастырыңыз.",
+                "en": "Build “He is looking for me at school”."
+              },
+              "explanation": {
+                "ru": "Место с 在 стоит перед глаголом: 在学校找.",
+                "kk": "在 бар орын етістіктің алдында тұрады: 在学校找.",
+                "en": "The place with 在 goes before the verb: 在学校找."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "找",
+                    "kk": "找",
+                    "en": "找"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "学校",
+                    "kk": "学校",
+                    "en": "学校"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他",
+                    "kk": "他",
+                    "en": "他"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "hsk30-where-gap",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Собака на улице, снаружи»: 狗在外___。",
+                "kk": "«Ит сыртта»: 狗在外___。",
+                "en": "“The dog is outside”: 狗在外___。"
+              },
+              "explanation": {
+                "ru": "外边 и 外面 — снаружи.",
+                "kk": "外边 және 外面 — сыртта.",
+                "en": "外边 and 外面 both mean outside."
+              },
+              "kind": "gap",
+              "accepted": [
+                "边",
+                "面"
+              ]
+            },
+            {
+              "id": "hsk30-where-input",
+              "topic": "places",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «где, куда».",
+                "kk": "Иероглифпен жазыңыз: «қайда».",
+                "en": "Write in Chinese characters: “where”."
+              },
+              "explanation": {
+                "ru": "哪里 (nǎlǐ) — где, куда.",
+                "kk": "哪里 (nǎlǐ) — қайда.",
+                "en": "哪里 (nǎlǐ) — where."
+              },
+              "kind": "input",
+              "accepted": [
+                "哪里"
+              ]
+            },
+            {
+              "id": "hsk30-where-reading",
+              "topic": "places",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我的书不在桌子上，也不在房间里。 Где книги нет?",
+                "kk": "A: 我的书不在桌子上，也不在房间里。 Кітап қай жерде жоқ?",
+                "en": "A: 我的书不在桌子上，也不在房间里。 Where is the book not?"
+              },
+              "explanation": {
+                "ru": "不在桌子上，也不在房间里 — нет ни на столе, ни в комнате.",
+                "kk": "不在桌子上，也不在房间里 — үстелде де, бөлмеде де жоқ.",
+                "en": "不在桌子上，也不在房间里 means neither on the desk nor in the room."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В магазине",
+                    "kk": "Дүкенде",
+                    "en": "In the shop"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "На столе и в комнате",
+                    "kk": "Үстелде де, бөлмеде де",
+                    "en": "On the desk or in the room"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В школе",
+                    "kk": "Мектепте",
+                    "en": "At school"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-my-family",
+      "draft": {
+        "title": {
+          "ru": "Братья и сёстры",
+          "kk": "Аға-іні, апа-сіңлі",
+          "en": "Brothers and sisters"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, сколько человек в семье, и назвать братьев и сестёр.",
+                "kk": "Мақсат: отбасында неше адам бар екенін айту, аға-іні мен апа-сіңліні атау.",
+                "en": "Goal: say how many people are in the family and name brothers and sisters."
+              },
+              "hanzi": "你家有几口人？",
+              "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+              "translation": {
+                "ru": "Сколько человек в твоей семье?",
+                "kk": "Отбасыңда неше адам бар?",
+                "en": "How many people are in your family?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "家人",
+                  "pinyin": "jiārén",
+                  "translation": {
+                    "ru": "семья, родные",
+                    "kk": "отбасы мүшелері, туыстар",
+                    "en": "family members"
+                  }
+                },
+                {
+                  "hanzi": "哥哥",
+                  "pinyin": "gēge",
+                  "translation": {
+                    "ru": "старший брат",
+                    "kk": "аға",
+                    "en": "older brother"
+                  }
+                },
+                {
+                  "hanzi": "姐姐",
+                  "pinyin": "jiějie",
+                  "translation": {
+                    "ru": "старшая сестра",
+                    "kk": "әпке",
+                    "en": "older sister"
+                  }
+                },
+                {
+                  "hanzi": "弟弟",
+                  "pinyin": "dìdi",
+                  "translation": {
+                    "ru": "младший брат",
+                    "kk": "іні",
+                    "en": "younger brother"
+                  }
+                },
+                {
+                  "hanzi": "妹妹",
+                  "pinyin": "mèimei",
+                  "translation": {
+                    "ru": "младшая сестра",
+                    "kk": "қарындас, сіңлі",
+                    "en": "younger sister"
+                  }
+                },
+                {
+                  "hanzi": "孩子",
+                  "pinyin": "háizi",
+                  "translation": {
+                    "ru": "ребёнок",
+                    "kk": "бала",
+                    "en": "child"
+                  }
+                },
+                {
+                  "hanzi": "男",
+                  "pinyin": "nán",
+                  "translation": {
+                    "ru": "мужской",
+                    "kk": "ер",
+                    "en": "male"
+                  }
+                },
+                {
+                  "hanzi": "女",
+                  "pinyin": "nǚ",
+                  "translation": {
+                    "ru": "женский",
+                    "kk": "әйел (жыныс)",
+                    "en": "female"
+                  }
+                },
+                {
+                  "hanzi": "男朋友",
+                  "pinyin": "nánpéngyou",
+                  "translation": {
+                    "ru": "парень, молодой человек",
+                    "kk": "жігіті (сүйгені)",
+                    "en": "boyfriend"
+                  }
+                },
+                {
+                  "hanzi": "女朋友",
+                  "pinyin": "nǚpéngyou",
+                  "translation": {
+                    "ru": "девушка, подруга",
+                    "kk": "қызы (сүйгені)",
+                    "en": "girlfriend"
+                  }
+                },
+                {
+                  "hanzi": "口",
+                  "pinyin": "kǒu",
+                  "translation": {
+                    "ru": "рот; счётное слово для членов семьи",
+                    "kk": "ауыз; отбасы мүшелеріне арналған есептік сөз",
+                    "en": "mouth; measure word for family members"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "几口人 и порядок в семье",
+                "kk": "几口人 және отбасындағы реті",
+                "en": "几口人 and family order"
+              },
+              "text": {
+                "ru": "Членов семьи считают словом 口: 我家有五口人. Об отдельных людях говорят 个: 两个孩子. Для старших и младших слова разные: 哥哥 — старший брат, 弟弟 — младший. 男 и 女 стоят перед словом о человеке: 男老师, 女学生. 男朋友 — это именно «парень», а не просто друг.",
+                "kk": "Отбасы мүшелерін 口 сөзімен санайды: 我家有五口人. Жеке адамдар туралы 个 айтылады: 两个孩子. Үлкені мен кішісіне сөз бөлек: 哥哥 — аға, 弟弟 — іні. 男 мен 女 адам туралы сөздің алдында тұрады: 男老师, 女学生. 男朋友 — жай дос емес, сүйген жігіті.",
+                "en": "Family members are counted with 口: 我家有五口人. For individual people use 个: 两个孩子. Older and younger have different words: 哥哥 is an older brother, 弟弟 a younger one. 男 and 女 go before the word for a person: 男老师, 女学生. 男朋友 means a boyfriend, not just a friend who is male."
+              },
+              "hanzi": "我家有五口人，我有一个哥哥和一个妹妹。",
+              "pinyin": "Wǒ jiā yǒu wǔ kǒu rén, wǒ yǒu yí ge gēge hé yí ge mèimei.",
+              "translation": {
+                "ru": "В моей семье пять человек, у меня есть старший брат и младшая сестра.",
+                "kk": "Отбасымда бес адам бар, бір ағам және бір қарындасым бар.",
+                "en": "There are five people in my family; I have an older brother and a younger sister."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你家有几口人？\nB：四口人：爸爸、妈妈、姐姐和我。\nA：你有哥哥和弟弟吗？\nB：没有，也没有妹妹。\nA：这个人是谁？\nB：他是我姐姐的男朋友，他的家人都在北京。",
+              "pinyin": "A: Nǐ jiā yǒu jǐ kǒu rén?\nB: Sì kǒu rén: bàba, māma, jiějie hé wǒ.\nA: Nǐ yǒu gēge hé dìdi ma?\nB: Méiyǒu, yě méiyǒu mèimei.\nA: Zhège rén shì shéi?\nB: Tā shì wǒ jiějie de nánpéngyou, tā de jiārén dōu zài Běijīng.",
+              "translation": {
+                "ru": "A: Сколько человек в твоей семье?\nB: Четверо: папа, мама, старшая сестра и я.\nA: А братья у тебя есть, старший или младший?\nB: Нет, и младшей сестры тоже нет.\nA: Кто этот человек?\nB: Это молодой человек моей сестры, его родные все в Пекине.",
+                "kk": "A: Отбасыңда неше адам бар?\nB: Төрт адам: әкем, анам, әпкем және мен.\nA: Ағаң мен інің бар ма?\nB: Жоқ, сіңлім де жоқ.\nA: Мына кісі кім?\nB: Ол әпкемнің жігіті, оның туыстарының бәрі Бейжіңде.",
+                "en": "A: How many people are in your family?\nB: Four: dad, mum, my older sister and me.\nA: Do you have an older or younger brother?\nB: No, and no younger sister either.\nA: Who is this person?\nB: He is my sister’s boyfriend; his family are all in Beijing."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-my-family-match",
+              "topic": "family",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "哥哥 — старший брат; 姐姐 — старшая сестра; 弟弟 — младший брат; 妹妹 — младшая сестра.",
+                "kk": "哥哥 — аға; 姐姐 — әпке; 弟弟 — іні; 妹妹 — қарындас, сіңлі.",
+                "en": "哥哥 — older brother; 姐姐 — older sister; 弟弟 — younger brother; 妹妹 — younger sister."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "哥哥",
+                    "kk": "哥哥",
+                    "en": "哥哥"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "姐姐",
+                    "kk": "姐姐",
+                    "en": "姐姐"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "弟弟",
+                    "kk": "弟弟",
+                    "en": "弟弟"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "妹妹",
+                    "kk": "妹妹",
+                    "en": "妹妹"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "старшая сестра",
+                    "kk": "әпке",
+                    "en": "older sister"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "младший брат",
+                    "kk": "іні",
+                    "en": "younger brother"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "младшая сестра",
+                    "kk": "қарындас, сіңлі",
+                    "en": "younger sister"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "старший брат",
+                    "kk": "аға",
+                    "en": "older brother"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-my-family-grammar",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«В моей семье три человека»: 我家有三___人。 Какое слово нужно?",
+                "kk": "«Отбасымда үш адам бар»: 我家有三___人。 Қай сөз керек?",
+                "en": "“There are three people in my family”: 我家有三___人。 Which word fits?"
+              },
+              "explanation": {
+                "ru": "Членов семьи считают словом 口; 只 — для животных.",
+                "kk": "Отбасы мүшелерін 口 сөзімен санайды; 只 — жануарларға.",
+                "en": "Family members take 口; 只 is for animals."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "只",
+                    "kk": "只",
+                    "en": "只"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "口",
+                    "kk": "口",
+                    "en": "口"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "些",
+                    "kk": "些",
+                    "en": "些"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-my-family-order",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Моя старшая сестра — врач».",
+                "kk": "«Менің әпкем — дәрігер» сөйлемін құрастырыңыз.",
+                "en": "Build “My older sister is a doctor”."
+              },
+              "explanation": {
+                "ru": "О родных говорят без 的: 我姐姐.",
+                "kk": "Туыстар туралы 的 қойылмай айтылады: 我姐姐.",
+                "en": "With relatives 的 is usually dropped: 我姐姐."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "医生",
+                    "kk": "医生",
+                    "en": "医生"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "姐姐",
+                    "kk": "姐姐",
+                    "en": "姐姐"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-my-family-gap",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой младший брат очень маленький»: 我___很小。",
+                "kk": "«Менің інім өте кішкентай»: 我___很小。",
+                "en": "“My younger brother is very young”: 我___很小。"
+              },
+              "explanation": {
+                "ru": "弟弟 — младший брат, 哥哥 — старший.",
+                "kk": "弟弟 — іні, 哥哥 — аға.",
+                "en": "弟弟 is a younger brother, 哥哥 an older one."
+              },
+              "kind": "gap",
+              "accepted": [
+                "弟弟"
+              ]
+            },
+            {
+              "id": "hsk30-my-family-input",
+              "topic": "family",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «ребёнок».",
+                "kk": "Иероглифпен жазыңыз: «бала».",
+                "en": "Write in Chinese characters: “child”."
+              },
+              "explanation": {
+                "ru": "孩子 (háizi) — ребёнок.",
+                "kk": "孩子 (háizi) — бала.",
+                "en": "孩子 (háizi) — child."
+              },
+              "kind": "input",
+              "accepted": [
+                "孩子"
+              ]
+            },
+            {
+              "id": "hsk30-my-family-reading",
+              "topic": "family",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我有两个孩子，一个男孩子，一个女孩子。 Кто есть у A?",
+                "kk": "A: 我有两个孩子，一个男孩子，一个女孩子。 A-ның кімі бар?",
+                "en": "A: 我有两个孩子，一个男孩子，一个女孩子。 Who does A have?"
+              },
+              "explanation": {
+                "ru": "男孩子 — мальчик, 女孩子 — девочка.",
+                "kk": "男孩子 — ұл бала, 女孩子 — қыз бала.",
+                "en": "男孩子 is a boy, 女孩子 a girl."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Два сына",
+                    "kk": "Екі ұлы",
+                    "en": "Two sons"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Брат и сестра",
+                    "kk": "Ағасы мен қарындасы",
+                    "en": "A brother and a sister"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Мальчик и девочка",
+                    "kk": "Бір ұл, бір қыз",
+                    "en": "A boy and a girl"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-excuse-me",
+      "draft": {
+        "title": {
+          "ru": "Можно спросить?",
+          "kk": "Сұрауға бола ма?",
+          "en": "May I ask?"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: вежливо обратиться к незнакомому человеку, спросить разрешения и предложить что-то.",
+                "kk": "Мақсат: бейтаныс адамға сыпайы сөйлеу, рұқсат сұрау және ұсыныс айту.",
+                "en": "Goal: speak politely to a stranger, ask permission and make a suggestion."
+              },
+              "hanzi": "请问，我可以坐这儿吗？",
+              "pinyin": "Qǐngwèn, wǒ kěyǐ zuò zhèr ma?",
+              "translation": {
+                "ru": "Скажите, можно здесь сесть?",
+                "kk": "Кешіріңіз, осында отыруға бола ма?",
+                "en": "Excuse me, may I sit here?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "问",
+                  "pinyin": "wèn",
+                  "translation": {
+                    "ru": "спрашивать",
+                    "kk": "сұрау",
+                    "en": "to ask"
+                  }
+                },
+                {
+                  "hanzi": "请问",
+                  "pinyin": "qǐngwèn",
+                  "translation": {
+                    "ru": "скажите, пожалуйста; извините (перед вопросом)",
+                    "kk": "айтыңызшы (сұрақ алдында)",
+                    "en": "excuse me, may I ask"
+                  }
+                },
+                {
+                  "hanzi": "问题",
+                  "pinyin": "wèntí",
+                  "translation": {
+                    "ru": "вопрос, проблема",
+                    "kk": "сұрақ, мәселе",
+                    "en": "question, problem"
+                  }
+                },
+                {
+                  "hanzi": "知道",
+                  "pinyin": "zhīdào",
+                  "translation": {
+                    "ru": "знать",
+                    "kk": "білу",
+                    "en": "to know"
+                  }
+                },
+                {
+                  "hanzi": "可以",
+                  "pinyin": "kěyǐ",
+                  "translation": {
+                    "ru": "можно, мочь",
+                    "kk": "болады, мүмкін",
+                    "en": "may, can"
+                  }
+                },
+                {
+                  "hanzi": "一下",
+                  "pinyin": "yíxià",
+                  "translation": {
+                    "ru": "немного, разок",
+                    "kk": "біраз, бір рет",
+                    "en": "a bit, briefly"
+                  }
+                },
+                {
+                  "hanzi": "吧",
+                  "pinyin": "ba",
+                  "translation": {
+                    "ru": "частица предложения: давай",
+                    "kk": "ұсыныс білдіретін көмекші сөз",
+                    "en": "particle for suggestions"
+                  }
+                },
+                {
+                  "hanzi": "对",
+                  "pinyin": "duì",
+                  "translation": {
+                    "ru": "верно, правильный",
+                    "kk": "дұрыс",
+                    "en": "right, correct"
+                  }
+                },
+                {
+                  "hanzi": "没事",
+                  "pinyin": "méishì",
+                  "translation": {
+                    "ru": "ничего, всё в порядке",
+                    "kk": "оқасы жоқ",
+                    "en": "it’s fine, no problem"
+                  }
+                },
+                {
+                  "hanzi": "女士",
+                  "pinyin": "nǚshì",
+                  "translation": {
+                    "ru": "госпожа, дама",
+                    "kk": "ханым",
+                    "en": "lady, Ms"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "可以, 一下 и 吧",
+                "kk": "可以, 一下 және 吧",
+                "en": "可以, 一下 and 吧"
+              },
+              "text": {
+                "ru": "可以 + глагол — просьба о разрешении: 我可以坐这儿吗？ Ответ: 可以 или 不可以. 一下 после глагола смягчает просьбу: 你看一下 — взгляни. 吧 в конце превращает фразу в предложение: 我们去吧 — пойдём. 请问 говорят только перед вопросом, это не «простите» за ошибку.",
+                "kk": "可以 + етістік — рұқсат сұрау: 我可以坐这儿吗？ Жауабы: 可以 немесе 不可以. Етістіктен кейінгі 一下 өтінішті жұмсартады: 你看一下 — қарап жіберші. Соңындағы 吧 сөйлемді ұсынысқа айналдырады: 我们去吧 — барайық. 请问 тек сұрақ алдында айтылады, ол қате үшін «кешіріңіз» емес.",
+                "en": "可以 + verb asks permission: 我可以坐这儿吗？ The answer is 可以 or 不可以. 一下 after a verb softens a request: 你看一下, have a look. 吧 at the end makes a suggestion: 我们去吧, let’s go. 请问 is said only before a question; it is not an apology."
+              },
+              "hanzi": "我可以问一下吗？　可以，你问吧。",
+              "pinyin": "Wǒ kěyǐ wèn yíxià ma?　Kěyǐ, nǐ wèn ba.",
+              "translation": {
+                "ru": "Можно спросить?　Можно, спрашивай.",
+                "kk": "Сұрауға бола ма?　Болады, сұрай бер.",
+                "en": "May I ask something?　Yes, go ahead."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：女士，请问，医院在哪儿？\nB：对不起，我不知道。你问一下那个人吧。\nA：好，谢谢您！\nB：没事。\nA：先生，我可以问一个问题吗？\nC：可以。\nA：医院在那边，对吗？\nC：对，在学校后面。",
+              "pinyin": "A: Nǚshì, qǐngwèn, yīyuàn zài nǎr?\nB: Duìbuqǐ, wǒ bù zhīdào. Nǐ wèn yíxià nàge rén ba.\nA: Hǎo, xièxie nín!\nB: Méishì.\nA: Xiānsheng, wǒ kěyǐ wèn yí ge wèntí ma?\nC: Kěyǐ.\nA: Yīyuàn zài nàbiān, duì ma?\nC: Duì, zài xuéxiào hòumiàn.",
+              "translation": {
+                "ru": "A: Скажите, пожалуйста, где больница?\nB: Извините, я не знаю. Спросите вон того человека.\nA: Хорошо, спасибо вам!\nB: Не за что.\nA: Господин, можно задать вопрос?\nC: Можно.\nA: Больница в той стороне, верно?\nC: Верно, за школой.",
+                "kk": "A: Ханым, айтыңызшы, аурухана қайда?\nB: Кешіріңіз, білмеймін. Ана кісіден сұраңызшы.\nA: Жақсы, рақмет сізге!\nB: Оқасы жоқ.\nA: Мырза, бір сұрақ қоюға бола ма?\nC: Болады.\nA: Аурухана ана жақта, дұрыс па?\nC: Дұрыс, мектептің артында.",
+                "en": "A: Excuse me, madam, where is the hospital?\nB: Sorry, I don’t know. Ask that person.\nA: OK, thank you!\nB: No problem.\nA: Sir, may I ask a question?\nC: Yes.\nA: The hospital is over there, right?\nC: Right, behind the school."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-excuse-me-match",
+              "topic": "courtesy",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "问题 — вопрос, проблема; 知道 — знать; 请问 — скажите, пожалуйста; извините (перед вопросом); 没事 — ничего, всё в порядке.",
+                "kk": "问题 — сұрақ, мәселе; 知道 — білу; 请问 — айтыңызшы (сұрақ алдында); 没事 — оқасы жоқ.",
+                "en": "问题 — question, problem; 知道 — to know; 请问 — excuse me, may I ask; 没事 — it’s fine, no problem."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "问题",
+                    "kk": "问题",
+                    "en": "问题"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "知道",
+                    "kk": "知道",
+                    "en": "知道"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "请问",
+                    "kk": "请问",
+                    "en": "请问"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "没事",
+                    "kk": "没事",
+                    "en": "没事"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "знать",
+                    "kk": "білу",
+                    "en": "to know"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "скажите, пожалуйста; извините (перед вопросом)",
+                    "kk": "айтыңызшы (сұрақ алдында)",
+                    "en": "excuse me, may I ask"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ничего, всё в порядке",
+                    "kk": "оқасы жоқ",
+                    "en": "it’s fine, no problem"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "вопрос, проблема",
+                    "kk": "сұрақ, мәселе",
+                    "en": "question, problem"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-excuse-me-grammar",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как предложить «Пойдём в магазин»?",
+                "kk": "«Дүкенге барайық» деп қалай ұсынасыз?",
+                "en": "How do you suggest “Let’s go to the shop”?"
+              },
+              "explanation": {
+                "ru": "吧 в конце — предложение, 吗 — вопрос.",
+                "kk": "Соңындағы 吧 — ұсыныс, 吗 — сұрақ.",
+                "en": "吧 at the end makes a suggestion, 吗 a question."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我们去商店吗？",
+                    "kk": "我们去商店吗？",
+                    "en": "我们去商店吗？"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我们去商店吧。",
+                    "kk": "我们去商店吧。",
+                    "en": "我们去商店吧。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "吧我们去商店。",
+                    "kk": "吧我们去商店。",
+                    "en": "吧我们去商店。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-excuse-me-order",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Можно взглянуть на твою книгу?».",
+                "kk": "«Кітабыңа қарап көруге бола ма?» сөйлемін құрастырыңыз.",
+                "en": "Build “May I have a look at your book?”."
+              },
+              "explanation": {
+                "ru": "可以 стоит перед глаголом, 一下 — сразу после него.",
+                "kk": "可以 етістіктің алдында, 一下 одан кейін бірден тұрады.",
+                "en": "可以 goes before the verb, 一下 right after it."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "吗",
+                    "kk": "吗",
+                    "en": "吗"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "你的书",
+                    "kk": "你的书",
+                    "en": "你的书"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "看一下",
+                    "kk": "看一下",
+                    "en": "看一下"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "可以",
+                    "kk": "可以",
+                    "en": "可以"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "hsk30-excuse-me-gap",
+              "topic": "courtesy",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не знаю»: 我不___。",
+                "kk": "«Мен білмеймін»: 我不___。",
+                "en": "“I don’t know”: 我不___。"
+              },
+              "explanation": {
+                "ru": "知道 — знать, 不知道 — не знать.",
+                "kk": "知道 — білу, 不知道 — білмеу.",
+                "en": "知道 is to know, 不知道 not to know."
+              },
+              "kind": "gap",
+              "accepted": [
+                "知道"
+              ]
+            },
+            {
+              "id": "hsk30-excuse-me-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «можно, мочь».",
+                "kk": "Иероглифпен жазыңыз: «болады, мүмкін».",
+                "en": "Write in Chinese characters: “may, can”."
+              },
+              "explanation": {
+                "ru": "可以 (kěyǐ) — можно, мочь.",
+                "kk": "可以 (kěyǐ) — болады, мүмкін.",
+                "en": "可以 (kěyǐ) — may, can."
+              },
+              "kind": "input",
+              "accepted": [
+                "可以"
+              ]
+            },
+            {
+              "id": "hsk30-excuse-me-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 Что ответил B?",
+                "kk": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 B не деп жауап берді?",
+                "en": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 What did B answer?"
+              },
+              "explanation": {
+                "ru": "可以 — можно; 你喝吧 — пей.",
+                "kk": "可以 — болады; 你喝吧 — іше бер.",
+                "en": "可以 means yes, you may; 你喝吧, go ahead and drink."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Разрешил",
+                    "kk": "Рұқсат берді",
+                    "en": "B agreed"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отказал",
+                    "kk": "Бас тартты",
+                    "en": "B refused"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не знает",
+                    "kk": "Білмейді",
+                    "en": "B does not know"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-module1-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 3.0, модуль 1",
+          "kk": "Қорытынды тест: HSK 3.0, 1-модуль",
+          "en": "Final quiz: HSK 3.0, module 1"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 1–5 раздела HSK 3.0: местоимения, предметы, места, семья и вежливые вопросы. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 3.0.",
+                "kk": "Тестте HSK 3.0 бөлімінің 1–5 сабақтары бойынша 10 тапсырма бар: есімдіктер, заттар, орындар, отбасы және сыпайы сұрақтар. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 3.0 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 1–5 of the HSK 3.0 section: pronouns, objects, places, family and polite questions. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 3.0 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-we-they-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я тоже ученик»?",
+                "kk": "«Мен де оқушымын» қалай айтылады?",
+                "en": "How do you say “I am a student too”?"
+              },
+              "explanation": {
+                "ru": "也 стоит после подлежащего и перед глаголом.",
+                "kk": "也 бастауыштан кейін, етістіктің алдында тұрады.",
+                "en": "也 goes after the subject and before the verb."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我是也学生。",
+                    "kk": "我是也学生。",
+                    "en": "我是也学生。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "也我是学生。",
+                    "kk": "也我是学生。",
+                    "en": "也我是学生。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我也是学生。",
+                    "kk": "我也是学生。",
+                    "en": "我也是学生。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-we-they-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Они тоже любят пить чай».",
+                "kk": "«Олар да шай ішкенді жақсы көреді» сөйлемін құрастырыңыз.",
+                "en": "Build “They like drinking tea too”."
+              },
+              "explanation": {
+                "ru": "也 стоит перед глаголом 喜欢.",
+                "kk": "也 — 喜欢 етістігінің алдында.",
+                "en": "也 goes before the verb 喜欢."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "喝茶",
+                    "kk": "喝茶",
+                    "en": "喝茶"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "喜欢",
+                    "kk": "喜欢",
+                    "en": "喜欢"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "也",
+                    "kk": "也",
+                    "en": "也"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "他们",
+                    "kk": "他们",
+                    "en": "他们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одни люди любят чай, другие любят воду»: 有的人喜欢茶，___人喜欢水。",
+                "kk": "«Біреулер шайды, біреулер суды жақсы көреді»: 有的人喜欢茶，___人喜欢水。",
+                "en": "“Some people like tea, others like water”: 有的人喜欢茶，___人喜欢水。"
+              },
+              "explanation": {
+                "ru": "有的……有的…… — одни… другие…; 有些 тоже подходит.",
+                "kk": "有的……有的…… — біреулері… біреулері…; 有些 де жарайды.",
+                "en": "有的……有的…… means some… others…; 有些 is also fine."
+              },
+              "kind": "gap",
+              "accepted": [
+                "有的",
+                "有些"
+              ]
+            },
+            {
+              "id": "hsk30-this-that-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 那个太大了，我买这两个小的。 Что покупает A?",
+                "kk": "A: 那个太大了，我买这两个小的。 A не сатып алады?",
+                "en": "A: 那个太大了，我买这两个小的。 What does A buy?"
+              },
+              "explanation": {
+                "ru": "这两个小的 — эти два маленьких.",
+                "kk": "这两个小的 — мына екі кішкентайы.",
+                "en": "这两个小的 means these two small ones."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Один большой",
+                    "kk": "Бір үлкенін",
+                    "en": "One big one"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Два больших",
+                    "kk": "Екі үлкенін",
+                    "en": "Two big ones"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Два маленьких",
+                    "kk": "Екі кішкентайын",
+                    "en": "Two small ones"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-where-match",
+              "topic": "places",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "这里 — здесь; 那边 — та сторона, вон там; 外边 — снаружи, на улице; 房间 — комната, номер.",
+                "kk": "这里 — мұнда, осында; 那边 — ана жақ; 外边 — сыртта, далада; 房间 — бөлме.",
+                "en": "这里 — here; 那边 — that side, over there; 外边 — outside; 房间 — room."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "这里",
+                    "kk": "这里",
+                    "en": "这里"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "那边",
+                    "kk": "那边",
+                    "en": "那边"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "外边",
+                    "kk": "外边",
+                    "en": "外边"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "房间",
+                    "kk": "房间",
+                    "en": "房间"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "та сторона, вон там",
+                    "kk": "ана жақ",
+                    "en": "that side, over there"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "снаружи, на улице",
+                    "kk": "сыртта, далада",
+                    "en": "outside"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "комната, номер",
+                    "kk": "бөлме",
+                    "en": "room"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "здесь",
+                    "kk": "мұнда, осында",
+                    "en": "here"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-where-grammar",
+              "topic": "places",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «в комнате»?",
+                "kk": "«Бөлмеде» қалай айтылады?",
+                "en": "How do you say “in the room”?"
+              },
+              "explanation": {
+                "ru": "Слово 里 стоит после предмета: 房间里.",
+                "kk": "里 сөзі заттан кейін тұрады: 房间里.",
+                "en": "里 follows the noun: 房间里."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "在房间里",
+                    "kk": "在房间里",
+                    "en": "在房间里"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "在里房间",
+                    "kk": "在里房间",
+                    "en": "在里房间"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "里在房间",
+                    "kk": "里在房间",
+                    "en": "里在房间"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-my-family-order",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Моя старшая сестра — врач».",
+                "kk": "«Менің әпкем — дәрігер» сөйлемін құрастырыңыз.",
+                "en": "Build “My older sister is a doctor”."
+              },
+              "explanation": {
+                "ru": "О родных говорят без 的: 我姐姐.",
+                "kk": "Туыстар туралы 的 қойылмай айтылады: 我姐姐.",
+                "en": "With relatives 的 is usually dropped: 我姐姐."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "医生",
+                    "kk": "医生",
+                    "en": "医生"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "是",
+                    "kk": "是",
+                    "en": "是"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "姐姐",
+                    "kk": "姐姐",
+                    "en": "姐姐"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-my-family-gap",
+              "topic": "family",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Мой младший брат очень маленький»: 我___很小。",
+                "kk": "«Менің інім өте кішкентай»: 我___很小。",
+                "en": "“My younger brother is very young”: 我___很小。"
+              },
+              "explanation": {
+                "ru": "弟弟 — младший брат, 哥哥 — старший.",
+                "kk": "弟弟 — іні, 哥哥 — аға.",
+                "en": "弟弟 is a younger brother, 哥哥 an older one."
+              },
+              "kind": "gap",
+              "accepted": [
+                "弟弟"
+              ]
+            },
+            {
+              "id": "hsk30-excuse-me-reading",
+              "topic": "courtesy",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 Что ответил B?",
+                "kk": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 B не деп жауап берді?",
+                "en": "A: 我可以喝你的水吗？ B: 可以，你喝吧。 What did B answer?"
+              },
+              "explanation": {
+                "ru": "可以 — можно; 你喝吧 — пей.",
+                "kk": "可以 — болады; 你喝吧 — іше бер.",
+                "en": "可以 means yes, you may; 你喝吧, go ahead and drink."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Разрешил",
+                    "kk": "Рұқсат берді",
+                    "en": "B agreed"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Отказал",
+                    "kk": "Бас тартты",
+                    "en": "B refused"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не знает",
+                    "kk": "Білмейді",
+                    "en": "B does not know"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-excuse-me-input",
+              "topic": "courtesy",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «можно, мочь».",
+                "kk": "Иероглифпен жазыңыз: «болады, мүмкін».",
+                "en": "Write in Chinese characters: “may, can”."
+              },
+              "explanation": {
+                "ru": "可以 (kěyǐ) — можно, мочь.",
+                "kk": "可以 (kěyǐ) — болады, мүмкін.",
+                "en": "可以 (kěyǐ) — may, can."
+              },
+              "kind": "input",
+              "accepted": [
+                "可以"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
