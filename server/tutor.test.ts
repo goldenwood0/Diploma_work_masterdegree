@@ -22,7 +22,7 @@ function fixture(provider?: TutorProvider) {
     blocks: [{ kind: 'reading', content: { title: localized, text: localized, hanzi: '你好', pinyin: 'nǐ hǎo', translation: localized, secret: 'PRIVATE_METADATA' } },
       { kind: 'reading', content: { hanzi: 'UNREACHED_CONTENT' } }] };
   const db = {
-    lesson: { findFirst: async (q: any) => { queries.push(q); assert.equal(q.where.published, true); assert.equal(q.select.draft, undefined); return q.where.slug === 'draft' || q.where.slug === 'missing' ? null : lesson; } },
+    lesson: { findMany: async () => [], findFirst: async (q: any) => { queries.push(q); assert.equal(q.where.published, true); assert.equal(q.select.draft, undefined); return q.where.slug === 'draft' || q.where.slug === 'missing' ? null : lesson; } },
     lessonProgress: { findUnique: async (q: any) => { queries.push(q); return q.where.userId_lessonId.lessonId === 'prior' && q.where.userId_lessonId.userId === 'alice' ? { completedAt: new Date(), revision: 1, nextBlock: 1 } : null; } },
     userSettings: { findUnique: async (q: any) => { queries.push(q); return { startLevel: q.where.userId === 'alice' ? 2 : 1, explanationLanguage: q.where.userId === 'alice' ? 'kk' : 'en' }; } },
     quizAttempt: { findMany: async (q: any) => { queries.push(q); assert.equal(q.where.lessonRevision, 2); assert.equal(q.where.quizRevision, 3); return q.where.userId === 'alice' ? [{ result: { items: [{ correct: false, question: { kind: 'input', topic: 'greetings', skill: 'grammar', prompt: 'PRIVATE_PROMPT' }, value: 'PRIVATE_ANSWER' }] } }] : []; } },

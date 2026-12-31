@@ -14,6 +14,8 @@ const summary = z.object({
   minutes: z.number(),
   blockCount: z.number(),
   locked: z.boolean(),
+  // A lesson on letters the learner has already passed the test on: open, but not the next step.
+  optional: z.boolean().optional(),
   searchText: z.string(),
   progress,
 })
@@ -24,6 +26,8 @@ const catalogSchema = z.object({
     z.object({
       id: z.string(),
       title: localized,
+      // Tests on the letters that still close the lessons with words (server/alphabet.ts).
+      alphabetTests: z.array(z.object({ slug: z.string(), title: localized })).optional(),
       levels: z.array(
         z.object({
           id: z.string(),

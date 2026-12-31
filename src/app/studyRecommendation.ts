@@ -16,7 +16,7 @@ export default function studyRecommendation(
     mistakeLessonIds.includes(lesson.id),
   )
   if (mistake) return { kind: "mistakes" as const, lesson: mistake }
-  const next = accessible.find((lesson) => !lesson.progress.completedAt)
+  const next = accessible.find((lesson) => !lesson.progress.completedAt && !lesson.optional)
   if (next) return { kind: "start" as const, lesson: next }
   return {
     kind:

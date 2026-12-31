@@ -4,6 +4,7 @@ import { Database } from './database.js';
 import { searchableContent } from './content-search.js';
 import { TutorBudgetError } from './tutor-budget.js';
 import { QuizChecks } from './quiz-checks.js';
+import { isAlphabetTest, wordsClosed } from './alphabet.js';
 import { levelName, toCourseLanguage, type CourseLanguage } from './course-language.js';
 import { TUTOR_PROVIDER, fillMissingHanzi, instructionsFor, missingHanzi, stripInsufficientOpening, tutorOutput, type TutorInput, type TutorProvider } from './tutor-provider.js';
 
@@ -66,10 +67,11 @@ export class TutorService {
       select: { id: true, revision: true, prerequisiteId: true, prerequisite: { select: { revision: true } },
         blocks: { orderBy: { position: 'asc' }, select: { kind: true, content: true } },
         quiz: { select: { id: true, revision: true } },
-        unit: { select: { level: { select: { number: true, curriculum: { select: { language: true } } } } } } },
+        unit: { select: { level: { select: { number: true, curriculumId: true, curriculum: { select: { language: true } } } } } } },
     });
     if (!lesson) throw new NotFoundException('TUTOR_LESSON_UNAVAILABLE');
-    if (lesson.prerequisiteId) {
+    if (lesson.unit && await wordsClosed(this.db, userId, lesson.unit.level)) throw new ForbiddenException('TUTOR_LESSON_LOCKED');
+    if (lesson.prerequisiteId && !isAlphabetTest(input.lessonSlug)) {
       const prior = await this.db.lessonProgress.findUnique({ where: { userId_lessonId: { userId, lessonId: lesson.prerequisiteId } } });
       if (!prior?.completedAt || prior.revision !== lesson.prerequisite?.revision) throw new ForbiddenException('TUTOR_LESSON_LOCKED');
     }

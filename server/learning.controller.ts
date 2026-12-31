@@ -19,6 +19,7 @@ import { SessionGuard, type AuthRequest } from "./security.js"
 import { parse } from "./validation.js"
 import { answerSchema, grade, gradeOne, publicQuestion, questionsSchema, submissionSchema } from './quiz.js'
 import { QuizChecks } from './quiz-checks.js'
+import { isAlphabetTest, testsToPass, wordsClosed } from './alphabet.js'
 import { digest } from './passwords.js'
 import { collectWords } from './review.service.js'
 import { searchableContent } from './content-search.js'
@@ -74,33 +75,41 @@ export class LearningController {
       this.db.lessonProgress.findMany({ where: { userId } }),
     ])
     const byLesson = new Map(progress.map((p) => [p.lessonId, p]))
-    const locked = (lesson: { prerequisiteId: string | null; prerequisite: { revision: number } | null }) =>
-      !!lesson.prerequisiteId && (!byLesson.get(lesson.prerequisiteId)?.completedAt ||
+    const locked = (lesson: { slug: string; prerequisiteId: string | null; prerequisite: { revision: number } | null }) =>
+      !isAlphabetTest(lesson.slug) && !!lesson.prerequisiteId && (!byLesson.get(lesson.prerequisiteId)?.completedAt ||
         byLesson.get(lesson.prerequisiteId)?.revision !== lesson.prerequisite?.revision)
     return {
       language,
-      curricula: curricula.map((c) => ({
+      curricula: curricula.map((c) => {
+        const tests = testsToPass(c.levels, byLesson)
+        return {
         ...c,
+        alphabetTests: tests.map(({ slug, title }) => ({ slug, title })),
         levels: c.levels.map((level) => ({
           ...level,
           units: level.units.map((unit) => ({
             ...unit,
-            lessons: unit.lessons.map((lesson) => ({
+            lessons: unit.lessons.map((lesson) => {
+              const closed = (level.number > 0 && tests.length > 0) || locked(lesson)
+              const done = byLesson.get(lesson.id)?.completedAt
+              return {
               id: lesson.id,
               slug: lesson.slug,
               title: lesson.title,
               minutes: lesson.minutes,
               blockCount: lesson._count.blocks,
-              locked: locked(lesson),
-              searchText: locked(lesson) ? "" : searchableContent(lesson.blocks),
+              locked: closed,
+              // The test on these letters is passed: the lesson stays open but is no longer the next step.
+              optional: level.number === 0 && !done && unit.lessons.some((other) => isAlphabetTest(other.slug) && !!byLesson.get(other.id)?.completedAt),
+              searchText: closed ? "" : searchableContent(lesson.blocks),
               progress:
                 byLesson.get(lesson.id)?.revision === lesson.revision
                   ? byLesson.get(lesson.id)
                   : emptyProgress(lesson.revision),
-            })),
+            }}),
           })),
         })),
-      })),
+      }}),
     }
   }
 
@@ -115,12 +124,14 @@ export class LearningController {
         blocks: { orderBy: { position: "asc" } },
         prerequisite: { select: { revision: true } },
         quiz: { select: { id: true, revision: true, passPercent: true, kind: true } },
-        unit: { select: { level: { select: { curriculum: { select: { language: true } } } } } },
+        unit: { select: { level: { select: { number: true, curriculumId: true, curriculum: { select: { language: true } } } } } },
       },
     })
     if (!lesson?.published || !lesson.blocks.length)
       throw new NotFoundException("Урок недоступен.")
-    if (lesson.prerequisiteId) {
+    if (await wordsClosed(db, userId, lesson.unit.level))
+      throw new ForbiddenException("Сначала сдайте тест по алфавиту.")
+    if (lesson.prerequisiteId && !isAlphabetTest(slug)) {
       const prior = await db.lessonProgress.findUnique({
         where: { userId_lessonId: { userId, lessonId: lesson.prerequisiteId } },
       })

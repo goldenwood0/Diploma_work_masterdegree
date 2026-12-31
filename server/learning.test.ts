@@ -15,6 +15,7 @@ import { uncovered, timeByDay } from './study-time.js';
 import { ReminderService } from './reminder.service.js';
 import { Mailer } from './mailer.js';
 import { reminderDate, reminderMessage } from './reminders.js';
+import { alphabetTests } from './alphabet.js'
 
 let app: INestApplication
 let db: Database
@@ -189,6 +190,44 @@ test("catalog and lesson enforce sessions, publication and prerequisite access",
   await put(second, { blockId: blocks[0], revision: 1 }).expect(403)
   await get(`lessons/${fixture}-draft`).expect(404)
   await get("lessons/nonexistent").expect(404)
+})
+
+test("words stay closed until the test on the letters is passed; a learner who reads takes the test at once", async () => {
+  const slug = `${fixture}-letters`, letters = `${slug}-test`
+  const curriculumId = fixture
+  const level = await db.courseLevel.create({ data: { curriculumId, number: 0, id: `${fixture}-0`, units: { create: { id: `${fixture}-0`, title, position: 0 } } } })
+  const block = { position: 0, kind: "reading", content: { title, text: title, hanzi: "a", pinyin: "a", translation: title } }
+  const lesson = await db.lesson.create({ data: { slug, unitId: level.id, position: 0, title, published: true, blocks: { create: block } } })
+  const gate = await db.lesson.create({ data: { slug: letters, unitId: level.id, position: 1, title, published: true, prerequisiteId: lesson.id, blocks: { create: block } }, include: { blocks: true } })
+  alphabetTests.push(letters)
+  try {
+    const course = async (cookie = session) => (await get("catalog", cookie).expect(200)).body.curricula.find((c: { id: string }) => c.id === fixture)
+    const find = (c: any, wanted: string) => c.levels.flatMap((l: any) => l.units.flatMap((u: any) => u.lessons)).find((l: any) => l.slug === wanted)
+    let closed = await course()
+    assert.deepEqual(closed.alphabetTests.map((x: any) => x.slug), [letters])
+    assert.equal(find(closed, first).locked, true); assert.equal(find(closed, first).searchText, "")
+    assert.equal(find(closed, slug).locked, false); assert.equal(find(closed, letters).locked, false)
+    await get(`lessons/${first}`).expect(403)
+    await put(first, { blockId: blocks[0], revision: 1 }).expect(403)
+    // Straight to the test, without the lesson before it.
+    await put(letters, { blockId: gate.blocks[0].id, revision: 1 }).expect(200)
+    const open = await course()
+    assert.deepEqual(open.alphabetTests, [])
+    assert.equal(find(open, first).locked, false); assert.equal(find(open, second).locked, true)
+    assert.equal(find(open, slug).optional, true)
+    await get(`lessons/${first}`).expect(200)
+    // Another learner is still closed out, unless the words were started before the rule.
+    await get(`lessons/${first}`, other).expect(403)
+    const started = await db.lesson.findUniqueOrThrow({ where: { slug: first } })
+    await db.lessonProgress.create({ data: { userId: users[1], lessonId: started.id, nextBlock: 1, revision: 1 } })
+    await get(`lessons/${first}`, other).expect(200)
+    assert.equal(find(await course(other), first).locked, false)
+    // An unpublished test closes nothing.
+    await db.lessonProgress.deleteMany({ where: { userId: users[1] } })
+    await db.lesson.update({ where: { slug: letters }, data: { published: false } })
+    await get(`lessons/${first}`, other).expect(200)
+  } finally { alphabetTests.pop() }
+  await db.lesson.updateMany({ where: { unitId: level.id }, data: { prerequisiteId: null } })
 })
 
 test("catalog search indexes only accessible published learning fields and refreshes after unlocking", async () => {

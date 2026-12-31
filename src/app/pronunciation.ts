@@ -224,7 +224,8 @@ export function kanaConverter(readings: Record<string, string>) {
 
 /** Recognizers return words, so a lone kana sign cannot be checked fairly. */
 export function canCheck(text: string, lang: SpeechLang): boolean {
-  if (lang === "zh-CN") return normalize(text, lang) !== ""
+  // Letters and syllables of pinyin are not words a recognizer can return.
+  if (lang === "zh-CN") return /\p{Script=Han}/u.test(text)
   // A separate letter or one syllable is too short to check fairly.
   if (lang === "ko-KR") return (text.match(/[가-힣]/g) ?? []).length > 1 && text.split(/\s+/).some((part) => (part.match(/[가-힣]/g) ?? []).length > 1)
   return text.split(/\s+/).some((part) => {
