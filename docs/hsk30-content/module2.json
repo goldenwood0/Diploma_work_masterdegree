@@ -1,0 +1,2764 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk30-level1",
+  "lessons": [
+    {
+      "slug": "hsk30-prices",
+      "draft": {
+        "title": {
+          "ru": "Цены и большие числа",
+          "kk": "Бағалар мен үлкен сандар",
+          "en": "Prices and big numbers"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: называть числа с сотнями и тысячами, понимать цену и просить дешевле.",
+                "kk": "Мақсат: жүздік пен мыңдық сандарды айту, бағаны түсіну және арзандатуды сұрау.",
+                "en": "Goal: say numbers with hundreds and thousands, understand a price and ask for a lower one."
+              },
+              "hanzi": "太贵了！",
+              "pinyin": "Tài guì le!",
+              "translation": {
+                "ru": "Слишком дорого!",
+                "kk": "Тым қымбат!",
+                "en": "Too expensive!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "零",
+                  "pinyin": "líng",
+                  "translation": {
+                    "ru": "ноль",
+                    "kk": "нөл",
+                    "en": "zero"
+                  }
+                },
+                {
+                  "hanzi": "百",
+                  "pinyin": "bǎi",
+                  "translation": {
+                    "ru": "сто",
+                    "kk": "жүз",
+                    "en": "hundred"
+                  }
+                },
+                {
+                  "hanzi": "千",
+                  "pinyin": "qiān",
+                  "translation": {
+                    "ru": "тысяча",
+                    "kk": "мың",
+                    "en": "thousand"
+                  }
+                },
+                {
+                  "hanzi": "元",
+                  "pinyin": "yuán",
+                  "translation": {
+                    "ru": "юань (в ценах и документах)",
+                    "kk": "юань (баға мен құжатта)",
+                    "en": "yuan (in prices and documents)"
+                  }
+                },
+                {
+                  "hanzi": "分",
+                  "pinyin": "fēn",
+                  "translation": {
+                    "ru": "фэнь, 1/100 юаня; минута",
+                    "kk": "фэнь, юаньның 1/100 бөлігі; минут",
+                    "en": "fen, 1/100 of a yuan; minute"
+                  }
+                },
+                {
+                  "hanzi": "第",
+                  "pinyin": "dì",
+                  "translation": {
+                    "ru": "приставка порядкового числа: 第一 — первый",
+                    "kk": "реттік сан қосымшасы: 第一 — бірінші",
+                    "en": "prefix for ordinal numbers: 第一 is first"
+                  }
+                },
+                {
+                  "hanzi": "半",
+                  "pinyin": "bàn",
+                  "translation": {
+                    "ru": "половина",
+                    "kk": "жарты",
+                    "en": "half"
+                  }
+                },
+                {
+                  "hanzi": "一半",
+                  "pinyin": "yíbàn",
+                  "translation": {
+                    "ru": "половина (чего-то)",
+                    "kk": "жартысы",
+                    "en": "one half (of something)"
+                  }
+                },
+                {
+                  "hanzi": "卖",
+                  "pinyin": "mài",
+                  "translation": {
+                    "ru": "продавать",
+                    "kk": "сату",
+                    "en": "to sell"
+                  }
+                },
+                {
+                  "hanzi": "贵",
+                  "pinyin": "guì",
+                  "translation": {
+                    "ru": "дорогой (о цене)",
+                    "kk": "қымбат",
+                    "en": "expensive"
+                  }
+                },
+                {
+                  "hanzi": "便宜",
+                  "pinyin": "piányi",
+                  "translation": {
+                    "ru": "дешёвый",
+                    "kk": "арзан",
+                    "en": "cheap"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Сотни, тысячи и 第",
+                "kk": "Жүздік, мыңдық және 第",
+                "en": "Hundreds, thousands and 第"
+              },
+              "text": {
+                "ru": "Число читают слева направо: 三百五十 — 350, 两千 — 2000. Если внутри числа пропущен разряд, говорят 零: 一百零五 — 105. 第 делает число порядковым: 第二个 — второй. 半 стоит после меры: 两点半 — половина третьего, 三块半 — 3,5 юаня. 买 (mǎi) — покупать, 卖 (mài) — продавать: различаются тоном.",
+                "kk": "Сан солдан оңға оқылады: 三百五十 — 350, 两千 — 2000. Сан ішінде бір разряд болмаса, 零 айтылады: 一百零五 — 105. 第 санды реттік етеді: 第二个 — екінші. 半 өлшемнен кейін тұрады: 两点半 — екі жарым, 三块半 — үш жарым юань. 买 (mǎi) — сатып алу, 卖 (mài) — сату: тоны бөлек.",
+                "en": "Read a number from left to right: 三百五十 is 350, 两千 is 2000. If a place inside the number is empty, say 零: 一百零五 is 105. 第 makes an ordinal: 第二个 is the second one. 半 follows the unit: 两点半 is half past two, 三块半 is 3.5 yuan. 买 (mǎi) is to buy and 卖 (mài) is to sell: only the tone differs."
+              },
+              "hanzi": "这个多少钱？　两百零五元。",
+              "pinyin": "Zhège duōshao qián?　Liǎngbǎi líng wǔ yuán.",
+              "translation": {
+                "ru": "Сколько это стоит?　Двести пять юаней.",
+                "kk": "Бұл қанша тұрады?　Екі жүз бес юань.",
+                "en": "How much is this?　Two hundred and five yuan."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：这个杯子怎么卖？\nB：一百零五块。\nA：太贵了！便宜一点儿吧。\nB：第二个便宜，六十块。\nA：那个大桌子多少钱？\nB：一千元。今天便宜一半，五百元。\nA：好，我买！",
+              "pinyin": "A: Zhège bēizi zěnme mài?\nB: Yìbǎi líng wǔ kuài.\nA: Tài guì le! Piányi yìdiǎnr ba.\nB: Dì-èr ge piányi, liùshí kuài.\nA: Nàge dà zhuōzi duōshao qián?\nB: Yìqiān yuán. Jīntiān piányi yíbàn, wǔbǎi yuán.\nA: Hǎo, wǒ mǎi!",
+              "translation": {
+                "ru": "A: Почём эта чашка?\nB: Сто пять юаней.\nA: Слишком дорого! Давайте немного дешевле.\nB: Вторая дешевле, шестьдесят.\nA: А сколько стоит тот большой стол?\nB: Тысячу юаней. Сегодня в два раза дешевле, пятьсот.\nA: Хорошо, беру!",
+                "kk": "A: Мына кесе қанша тұрады?\nB: Жүз бес юань.\nA: Тым қымбат! Сәл арзандатыңызшы.\nB: Екіншісі арзан, алпыс юань.\nA: Ана үлкен үстел қанша?\nB: Мың юань. Бүгін екі есе арзан, бес жүз юань.\nA: Жақсы, аламын!",
+                "en": "A: How much is this cup?\nB: A hundred and five yuan.\nA: Too expensive! Make it a bit cheaper.\nB: The second one is cheaper, sixty yuan.\nA: How much is that big table?\nB: A thousand yuan. Today it’s half price, five hundred.\nA: OK, I’ll buy it!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-prices-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "百 — сто; 千 — тысяча; 零 — ноль; 一半 — половина (чего-то).",
+                "kk": "百 — жүз; 千 — мың; 零 — нөл; 一半 — жартысы.",
+                "en": "百 — hundred; 千 — thousand; 零 — zero; 一半 — one half (of something)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "百",
+                    "kk": "百",
+                    "en": "百"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "千",
+                    "kk": "千",
+                    "en": "千"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "零",
+                    "kk": "零",
+                    "en": "零"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "一半",
+                    "kk": "一半",
+                    "en": "一半"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "тысяча",
+                    "kk": "мың",
+                    "en": "thousand"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ноль",
+                    "kk": "нөл",
+                    "en": "zero"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "половина (чего-то)",
+                    "kk": "жартысы",
+                    "en": "one half (of something)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "сто",
+                    "kk": "жүз",
+                    "en": "hundred"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-prices-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать число 105?",
+                "kk": "105 санын қалай айтамыз?",
+                "en": "How do you say 105?"
+              },
+              "explanation": {
+                "ru": "Пропущенный разряд десятков читают как 零: 一百零五.",
+                "kk": "Жоқ ондық разряды 零 деп оқылады: 一百零五.",
+                "en": "The empty tens place is read as 零: 一百零五."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一百五",
+                    "kk": "一百五",
+                    "en": "一百五"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一百零五",
+                    "kk": "一百零五",
+                    "en": "一百零五"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一千零五",
+                    "kk": "一千零五",
+                    "en": "一千零五"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-prices-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Вторая книга очень дорогая».",
+                "kk": "«Екінші кітап өте қымбат» сөйлемін құрастырыңыз.",
+                "en": "Build “The second book is very expensive”."
+              },
+              "explanation": {
+                "ru": "第 + число + счётное слово + предмет: 第二本书.",
+                "kk": "第 + сан + есептік сөз + зат: 第二本书.",
+                "en": "第 + number + measure word + noun: 第二本书."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "贵",
+                    "kk": "贵",
+                    "en": "贵"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "第二本",
+                    "kk": "第二本",
+                    "en": "第二本"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-prices-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сейчас половина четвёртого»: 现在三点___。",
+                "kk": "«Қазір үш жарым»: 现在三点___。",
+                "en": "“It is half past three”: 现在三点___。"
+              },
+              "explanation": {
+                "ru": "Полчаса называют словом 半: 三点半.",
+                "kk": "Жарты сағат 半 сөзімен айтылады: 三点半.",
+                "en": "Half an hour is 半: 三点半."
+              },
+              "kind": "gap",
+              "accepted": [
+                "半"
+              ]
+            },
+            {
+              "id": "hsk30-prices-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «дешёвый».",
+                "kk": "Иероглифпен жазыңыз: «арзан».",
+                "en": "Write in Chinese characters: “cheap”."
+              },
+              "explanation": {
+                "ru": "便宜 (piányi) — дешёвый.",
+                "kk": "便宜 (piányi) — арзан.",
+                "en": "便宜 (piányi) — cheap."
+              },
+              "kind": "input",
+              "accepted": [
+                "便宜"
+              ]
+            },
+            {
+              "id": "hsk30-prices-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这本书五十块。 B: 太贵了，便宜一半吧！ Сколько хочет заплатить B?",
+                "kk": "A: 这本书五十块。 B: 太贵了，便宜一半吧！ B қанша төлегісі келеді?",
+                "en": "A: 这本书五十块。 B: 太贵了，便宜一半吧！ How much does B want to pay?"
+              },
+              "explanation": {
+                "ru": "便宜一半 — вдвое дешевле: 50 : 2 = 25.",
+                "kk": "便宜一半 — екі есе арзан: 50 : 2 = 25.",
+                "en": "便宜一半 means half price: 50 ÷ 2 = 25."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "50",
+                    "kk": "50",
+                    "en": "50"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "15",
+                    "kk": "15",
+                    "en": "15"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "25",
+                    "kk": "25",
+                    "en": "25"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-years",
+      "draft": {
+        "title": {
+          "ru": "Этот год и прошлый",
+          "kk": "Биыл және былтыр",
+          "en": "This year and last year"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: называть полную дату, говорить о прошлом и будущем годе, считать дни «назад» и «через».",
+                "kk": "Мақсат: толық күнді айту, былтырғы мен келесі жыл туралы сөйлеу, «бұрын» және «кейін» деп күн санау.",
+                "en": "Goal: say a full date, talk about last and next year, count days “ago” and “later”."
+              },
+              "hanzi": "三天后见！",
+              "pinyin": "Sān tiān hòu jiàn!",
+              "translation": {
+                "ru": "Увидимся через три дня!",
+                "kk": "Үш күннен кейін көрісеміз!",
+                "en": "See you in three days!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "日",
+                  "pinyin": "rì",
+                  "translation": {
+                    "ru": "число, день (в дате)",
+                    "kk": "күн (датада)",
+                    "en": "day (in dates)"
+                  }
+                },
+                {
+                  "hanzi": "天",
+                  "pinyin": "tiān",
+                  "translation": {
+                    "ru": "день, сутки",
+                    "kk": "күн, тәулік",
+                    "en": "day"
+                  }
+                },
+                {
+                  "hanzi": "今年",
+                  "pinyin": "jīnnián",
+                  "translation": {
+                    "ru": "этот год",
+                    "kk": "биыл",
+                    "en": "this year"
+                  }
+                },
+                {
+                  "hanzi": "明年",
+                  "pinyin": "míngnián",
+                  "translation": {
+                    "ru": "следующий год",
+                    "kk": "келесі жыл",
+                    "en": "next year"
+                  }
+                },
+                {
+                  "hanzi": "去年",
+                  "pinyin": "qùnián",
+                  "translation": {
+                    "ru": "прошлый год",
+                    "kk": "былтыр",
+                    "en": "last year"
+                  }
+                },
+                {
+                  "hanzi": "星期日",
+                  "pinyin": "xīngqīrì",
+                  "translation": {
+                    "ru": "воскресенье",
+                    "kk": "жексенбі",
+                    "en": "Sunday"
+                  }
+                },
+                {
+                  "hanzi": "星期天",
+                  "pinyin": "xīngqītiān",
+                  "translation": {
+                    "ru": "воскресенье (в разговоре)",
+                    "kk": "жексенбі (ауызекі)",
+                    "en": "Sunday (spoken)"
+                  }
+                },
+                {
+                  "hanzi": "前",
+                  "pinyin": "qián",
+                  "translation": {
+                    "ru": "назад, до; перед",
+                    "kk": "бұрын, дейін; алды",
+                    "en": "ago, before; front"
+                  }
+                },
+                {
+                  "hanzi": "后",
+                  "pinyin": "hòu",
+                  "translation": {
+                    "ru": "через, после; позади",
+                    "kk": "кейін; арты",
+                    "en": "later, after; back"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Дата и слова 前, 后",
+                "kk": "Күн-ай және 前, 后 сөздері",
+                "en": "Dates and the words 前 and 后"
+              },
+              "text": {
+                "ru": "Дату называют от большего к меньшему: 五月十日，星期日. Пишут 日, в речи чаще 号. 前 и 后 стоят после срока: 三天前 — три дня назад, 两年后 — через два года. Дни и годы считают без 个: 三天, 两年. 星期日 и 星期天 — один и тот же день, воскресенье.",
+                "kk": "Күн-ай үлкенінен кішісіне қарай айтылады: 五月十日，星期日. Жазуда 日, сөйлегенде көбіне 号. 前 мен 后 мерзімнен кейін тұрады: 三天前 — үш күн бұрын, 两年后 — екі жылдан кейін. Күн мен жыл 个 сөзінсіз саналады: 三天, 两年. 星期日 мен 星期天 — бір күн, жексенбі.",
+                "en": "Dates go from the largest unit to the smallest: 五月十日，星期日. 日 is written, 号 is more common in speech. 前 and 后 follow the period: 三天前 is three days ago, 两年后 in two years. Days and years are counted without 个: 三天, 两年. 星期日 and 星期天 are the same day, Sunday."
+              },
+              "hanzi": "三天前我在北京，两天后我回家。",
+              "pinyin": "Sān tiān qián wǒ zài Běijīng, liǎng tiān hòu wǒ huí jiā.",
+              "translation": {
+                "ru": "Три дня назад я был в Пекине, через два дня вернусь домой.",
+                "kk": "Үш күн бұрын Бейжіңде болдым, екі күннен кейін үйге қайтамын.",
+                "en": "Three days ago I was in Beijing; in two days I am going home."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天几号？\nB：今天是五月十日，星期日。\nA：你去年在哪儿学习？\nB：去年我在北京学习，今年在家。\nA：明年呢？\nB：明年我想去中国工作。\nA：今天你做什么？\nB：我去看爸爸妈妈，两天后回来。",
+              "pinyin": "A: Jīntiān jǐ hào?\nB: Jīntiān shì wǔ yuè shí rì, xīngqīrì.\nA: Nǐ qùnián zài nǎr xuéxí?\nB: Qùnián wǒ zài Běijīng xuéxí, jīnnián zài jiā.\nA: Míngnián ne?\nB: Míngnián wǒ xiǎng qù Zhōngguó gōngzuò.\nA: Jīntiān nǐ zuò shénme?\nB: Wǒ qù kàn bàba māma, liǎng tiān hòu huílái.",
+              "translation": {
+                "ru": "A: Какое сегодня число?\nB: Сегодня десятое мая, воскресенье.\nA: Где ты учился в прошлом году?\nB: В прошлом году учился в Пекине, а в этом году дома.\nA: А в следующем?\nB: В следующем году хочу поехать работать в Китай.\nA: Что ты сегодня делаешь?\nB: Еду к родителям, вернусь через два дня.",
+                "kk": "A: Бүгін нешесі?\nB: Бүгін оныншы мамыр, жексенбі.\nA: Былтыр қайда оқыдың?\nB: Былтыр Бейжіңде оқыдым, биыл үйдемін.\nA: Ал келесі жылы?\nB: Келесі жылы Қытайға жұмыс істеуге барғым келеді.\nA: Бүгін не істейсің?\nB: Ата-анама барамын, екі күннен кейін қайтамын.",
+                "en": "A: What’s the date today?\nB: Today is the tenth of May, Sunday.\nA: Where did you study last year?\nB: Last year I studied in Beijing; this year I’m at home.\nA: And next year?\nB: Next year I want to go to China to work.\nA: What are you doing today?\nB: I’m going to see my parents; I’ll be back in two days."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-years-match",
+              "topic": "dates",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "今年 — этот год; 明年 — следующий год; 去年 — прошлый год; 星期天 — воскресенье (в разговоре).",
+                "kk": "今年 — биыл; 明年 — келесі жыл; 去年 — былтыр; 星期天 — жексенбі (ауызекі).",
+                "en": "今年 — this year; 明年 — next year; 去年 — last year; 星期天 — Sunday (spoken)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "今年",
+                    "kk": "今年",
+                    "en": "今年"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "明年",
+                    "kk": "明年",
+                    "en": "明年"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "去年",
+                    "kk": "去年",
+                    "en": "去年"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "星期天",
+                    "kk": "星期天",
+                    "en": "星期天"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "следующий год",
+                    "kk": "келесі жыл",
+                    "en": "next year"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "прошлый год",
+                    "kk": "былтыр",
+                    "en": "last year"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "воскресенье (в разговоре)",
+                    "kk": "жексенбі (ауызекі)",
+                    "en": "Sunday (spoken)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "этот год",
+                    "kk": "биыл",
+                    "en": "this year"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-years-grammar",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «три дня назад»?",
+                "kk": "«Үш күн бұрын» қалай айтылады?",
+                "en": "How do you say “three days ago”?"
+              },
+              "explanation": {
+                "ru": "Срок стоит первым, 前 — после него.",
+                "kk": "Алдымен мерзім, содан кейін 前 тұрады.",
+                "en": "The period comes first, then 前."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "前三天",
+                    "kk": "前三天",
+                    "en": "前三天"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "三天后",
+                    "kk": "三天后",
+                    "en": "三天后"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "三天前",
+                    "kk": "三天前",
+                    "en": "三天前"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-years-order",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «В следующем году я еду в Китай».",
+                "kk": "«Келесі жылы мен Қытайға барамын» сөйлемін құрастырыңыз.",
+                "en": "Build “Next year I am going to China”."
+              },
+              "explanation": {
+                "ru": "Время можно поставить в начало фразы: 明年我去中国.",
+                "kk": "Уақытты сөйлемнің басына қоюға болады: 明年我去中国.",
+                "en": "The time can open the sentence: 明年我去中国."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "中国",
+                    "kk": "中国",
+                    "en": "中国"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "去",
+                    "kk": "去",
+                    "en": "去"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "明年",
+                    "kk": "明年",
+                    "en": "明年"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-years-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Через два дня он вернётся»: 两天___他回来。",
+                "kk": "«Екі күннен кейін ол қайтады»: 两天___他回来。",
+                "en": "“He will be back in two days”: 两天___他回来。"
+              },
+              "explanation": {
+                "ru": "后 — через, после; 前 — назад.",
+                "kk": "后 — кейін; 前 — бұрын.",
+                "en": "后 is later, after; 前 is ago."
+              },
+              "kind": "gap",
+              "accepted": [
+                "后"
+              ]
+            },
+            {
+              "id": "hsk30-years-input",
+              "topic": "dates",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «прошлый год».",
+                "kk": "Иероглифпен жазыңыз: «былтыр».",
+                "en": "Write in Chinese characters: “last year”."
+              },
+              "explanation": {
+                "ru": "去年 (qùnián) — прошлый год.",
+                "kk": "去年 (qùnián) — былтыр.",
+                "en": "去年 (qùnián) — last year."
+              },
+              "kind": "input",
+              "accepted": [
+                "去年"
+              ]
+            },
+            {
+              "id": "hsk30-years-reading",
+              "topic": "dates",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 今天星期六，明天我不工作。 В какой день A не работает?",
+                "kk": "A: 今天星期六，明天我不工作。 A қай күні жұмыс істемейді?",
+                "en": "A: 今天星期六，明天我不工作。 On which day does A not work?"
+              },
+              "explanation": {
+                "ru": "После субботы 星期六 идёт воскресенье, 星期天.",
+                "kk": "星期六 (сенбі) күнінен кейін 星期天 (жексенбі) келеді.",
+                "en": "After Saturday, 星期六, comes Sunday, 星期天."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "星期六",
+                    "kk": "星期六",
+                    "en": "星期六"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "星期天",
+                    "kk": "星期天",
+                    "en": "星期天"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "星期五",
+                    "kk": "星期五",
+                    "en": "星期五"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-daily-routine",
+      "draft": {
+        "title": {
+          "ru": "Мой день",
+          "kk": "Менің күнім",
+          "en": "My day"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, когда вы встаёте, ложитесь и отдыхаете.",
+                "kk": "Мақсат: қашан тұратыныңызды, жататыныңызды және демалатыныңызды айту.",
+                "en": "Goal: say when you get up, go to bed and rest."
+              },
+              "hanzi": "早上好！",
+              "pinyin": "Zǎoshang hǎo!",
+              "translation": {
+                "ru": "Доброе утро!",
+                "kk": "Қайырлы таң!",
+                "en": "Good morning!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "早上",
+                  "pinyin": "zǎoshang",
+                  "translation": {
+                    "ru": "утро, утром",
+                    "kk": "таң, таңертең",
+                    "en": "morning"
+                  }
+                },
+                {
+                  "hanzi": "晚上",
+                  "pinyin": "wǎnshang",
+                  "translation": {
+                    "ru": "вечер, вечером",
+                    "kk": "кеш, кешке",
+                    "en": "evening"
+                  }
+                },
+                {
+                  "hanzi": "白天",
+                  "pinyin": "báitiān",
+                  "translation": {
+                    "ru": "день, днём",
+                    "kk": "күндіз",
+                    "en": "daytime"
+                  }
+                },
+                {
+                  "hanzi": "早",
+                  "pinyin": "zǎo",
+                  "translation": {
+                    "ru": "рано; доброе утро",
+                    "kk": "ерте; қайырлы таң",
+                    "en": "early; good morning"
+                  }
+                },
+                {
+                  "hanzi": "晚",
+                  "pinyin": "wǎn",
+                  "translation": {
+                    "ru": "поздно",
+                    "kk": "кеш",
+                    "en": "late"
+                  }
+                },
+                {
+                  "hanzi": "起床",
+                  "pinyin": "qǐ chuáng",
+                  "translation": {
+                    "ru": "вставать с постели",
+                    "kk": "төсектен тұру",
+                    "en": "to get up"
+                  }
+                },
+                {
+                  "hanzi": "睡",
+                  "pinyin": "shuì",
+                  "translation": {
+                    "ru": "спать",
+                    "kk": "ұйықтау",
+                    "en": "to sleep"
+                  }
+                },
+                {
+                  "hanzi": "休息",
+                  "pinyin": "xiūxi",
+                  "translation": {
+                    "ru": "отдыхать",
+                    "kk": "демалу",
+                    "en": "to rest"
+                  }
+                },
+                {
+                  "hanzi": "小时",
+                  "pinyin": "xiǎoshí",
+                  "translation": {
+                    "ru": "час (длительность)",
+                    "kk": "сағат (ұзақтық)",
+                    "en": "hour (duration)"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Когда и как долго",
+                "kk": "Қашан және қанша уақыт",
+                "en": "When and how long"
+              },
+              "text": {
+                "ru": "Момент времени стоит перед глаголом: 我七点起床 — я встаю в семь. Длительность стоит после глагола: 我睡八个小时 — я сплю восемь часов. 点 — «час на часах», 小时 — «час как отрезок», его считают словом 个. Утром можно просто сказать 早！",
+                "kk": "Уақыт мезгілі етістіктің алдында тұрады: 我七点起床 — мен жетіде тұрамын. Ұзақтық етістіктен кейін тұрады: 我睡八个小时 — мен сегіз сағат ұйықтаймын. 点 — сағат тіліндегі уақыт, 小时 — ұзақтық, ол 个 сөзімен саналады. Таңертең жай ғана 早！ деуге болады.",
+                "en": "A point in time goes before the verb: 我七点起床, I get up at seven. A length of time goes after the verb: 我睡八个小时, I sleep for eight hours. 点 is o’clock, 小时 is an hour as a period and is counted with 个. In the morning you can simply say 早！"
+              },
+              "hanzi": "我早上七点起床，晚上睡八个小时。",
+              "pinyin": "Wǒ zǎoshang qī diǎn qǐ chuáng, wǎnshang shuì bā ge xiǎoshí.",
+              "translation": {
+                "ru": "Утром я встаю в семь, ночью сплю восемь часов.",
+                "kk": "Таңертең жетіде тұрамын, түнде сегіз сағат ұйықтаймын.",
+                "en": "I get up at seven in the morning and sleep eight hours at night."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：早！你早上几点起床？\nB：六点。\nA：太早了！你晚上几点睡？\nB：十点，我睡八个小时。你呢？\nA：我睡觉很晚，白天很想睡。\nB：星期天你休息吗？\nA：休息，我上午十点起床。",
+              "pinyin": "A: Zǎo! Nǐ zǎoshang jǐ diǎn qǐ chuáng?\nB: Liù diǎn.\nA: Tài zǎo le! Nǐ wǎnshang jǐ diǎn shuì?\nB: Shí diǎn, wǒ shuì bā ge xiǎoshí. Nǐ ne?\nA: Wǒ shuì jiào hěn wǎn, báitiān hěn xiǎng shuì.\nB: Xīngqītiān nǐ xiūxi ma?\nA: Xiūxi, wǒ shàngwǔ shí diǎn qǐ chuáng.",
+              "translation": {
+                "ru": "A: Доброе утро! Во сколько ты встаёшь?\nB: В шесть.\nA: Как рано! А вечером во сколько ложишься?\nB: В десять, я сплю восемь часов. А ты?\nA: Я ложусь поздно, днём очень хочется спать.\nB: В воскресенье ты отдыхаешь?\nA: Отдыхаю, встаю в десять утра.",
+                "kk": "A: Қайырлы таң! Таңертең нешеде тұрасың?\nB: Алтыда.\nA: Тым ерте! Кешке нешеде жатасың?\nB: Онда, сегіз сағат ұйықтаймын. Ал сен?\nA: Мен кеш жатамын, күндіз ұйқым келеді.\nB: Жексенбіде демаласың ба?\nA: Демаламын, таңғы онда тұрамын.",
+                "en": "A: Morning! What time do you get up?\nB: At six.\nA: So early! What time do you go to bed?\nB: At ten; I sleep eight hours. And you?\nA: I go to bed late and feel sleepy during the day.\nB: Do you rest on Sunday?\nA: Yes, I get up at ten in the morning."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-daily-routine-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "早上 — утро, утром; 晚上 — вечер, вечером; 白天 — день, днём; 小时 — час (длительность).",
+                "kk": "早上 — таң, таңертең; 晚上 — кеш, кешке; 白天 — күндіз; 小时 — сағат (ұзақтық).",
+                "en": "早上 — morning; 晚上 — evening; 白天 — daytime; 小时 — hour (duration)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "早上",
+                    "kk": "早上",
+                    "en": "早上"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "晚上",
+                    "kk": "晚上",
+                    "en": "晚上"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "白天",
+                    "kk": "白天",
+                    "en": "白天"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "小时",
+                    "kk": "小时",
+                    "en": "小时"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вечер, вечером",
+                    "kk": "кеш, кешке",
+                    "en": "evening"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "день, днём",
+                    "kk": "күндіз",
+                    "en": "daytime"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "час (длительность)",
+                    "kk": "сағат (ұзақтық)",
+                    "en": "hour (duration)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "утро, утром",
+                    "kk": "таң, таңертең",
+                    "en": "morning"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-daily-routine-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я сплю семь часов»?",
+                "kk": "«Мен жеті сағат ұйықтаймын» қалай айтылады?",
+                "en": "How do you say “I sleep for seven hours”?"
+              },
+              "explanation": {
+                "ru": "Длительность стоит после глагола; 七点 — это «в семь».",
+                "kk": "Ұзақтық етістіктен кейін тұрады; 七点 — «сағат жетіде».",
+                "en": "The length of time follows the verb; 七点 means at seven o’clock."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我睡七个小时。",
+                    "kk": "我睡七个小时。",
+                    "en": "我睡七个小时。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我七个小时睡。",
+                    "kk": "我七个小时睡。",
+                    "en": "我七个小时睡。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我睡七点。",
+                    "kk": "我睡七点。",
+                    "en": "我睡七点。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-daily-routine-order",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Папа встаёт в шесть утра».",
+                "kk": "«Әкем таңғы алтыда тұрады» сөйлемін құрастырыңыз.",
+                "en": "Build “Dad gets up at six in the morning”."
+              },
+              "explanation": {
+                "ru": "Сначала часть дня, потом час, потом глагол.",
+                "kk": "Алдымен тәулік бөлігі, содан кейін сағат, содан кейін етістік.",
+                "en": "First the part of the day, then the hour, then the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "起床",
+                    "kk": "起床",
+                    "en": "起床"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "六点",
+                    "kk": "六点",
+                    "en": "六点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "早上",
+                    "kk": "早上",
+                    "en": "早上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "爸爸",
+                    "kk": "爸爸",
+                    "en": "爸爸"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-daily-routine-gap",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я учусь два часа»: 我学习两个___。",
+                "kk": "«Мен екі сағат оқимын»: 我学习两个___。",
+                "en": "“I study for two hours”: 我学习两个___。"
+              },
+              "explanation": {
+                "ru": "Длительность в часах — 小时: 两个小时.",
+                "kk": "Сағатпен ұзақтық — 小时: 两个小时.",
+                "en": "Duration in hours is 小时: 两个小时."
+              },
+              "kind": "gap",
+              "accepted": [
+                "小时"
+              ]
+            },
+            {
+              "id": "hsk30-daily-routine-input",
+              "topic": "time",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «отдыхать».",
+                "kk": "Иероглифпен жазыңыз: «демалу».",
+                "en": "Write in Chinese characters: “to rest”."
+              },
+              "explanation": {
+                "ru": "休息 (xiūxi) — отдыхать.",
+                "kk": "休息 (xiūxi) — демалу.",
+                "en": "休息 (xiūxi) — to rest."
+              },
+              "kind": "input",
+              "accepted": [
+                "休息"
+              ]
+            },
+            {
+              "id": "hsk30-daily-routine-reading",
+              "topic": "time",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我白天工作，晚上学习，星期天休息。 Когда A учится?",
+                "kk": "A: 我白天工作，晚上学习，星期天休息。 A қашан оқиды?",
+                "en": "A: 我白天工作，晚上学习，星期天休息。 When does A study?"
+              },
+              "explanation": {
+                "ru": "晚上学习 — вечером учится.",
+                "kk": "晚上学习 — кешке оқиды.",
+                "en": "晚上学习 means studies in the evening."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Днём",
+                    "kk": "Күндіз",
+                    "en": "In the daytime"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Вечером",
+                    "kk": "Кешке",
+                    "en": "In the evening"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В воскресенье",
+                    "kk": "Жексенбіде",
+                    "en": "On Sunday"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-school",
+      "draft": {
+        "title": {
+          "ru": "Школа и университет",
+          "kk": "Мектеп пен университет",
+          "en": "School and university"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, где вы учитесь, и когда начинаются и кончаются занятия.",
+                "kk": "Мақсат: қайда оқитыныңызды, сабақтың қашан басталып, қашан бітетінін айту.",
+                "en": "Goal: say where you study and when classes start and end."
+              },
+              "hanzi": "我是大学生。",
+              "pinyin": "Wǒ shì dàxuéshēng.",
+              "translation": {
+                "ru": "Я студент.",
+                "kk": "Мен студентпін.",
+                "en": "I am a university student."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "学",
+                  "pinyin": "xué",
+                  "translation": {
+                    "ru": "учить, учиться",
+                    "kk": "үйрену, оқу",
+                    "en": "to learn, to study"
+                  }
+                },
+                {
+                  "hanzi": "课",
+                  "pinyin": "kè",
+                  "translation": {
+                    "ru": "урок, занятие",
+                    "kk": "сабақ",
+                    "en": "lesson, class"
+                  }
+                },
+                {
+                  "hanzi": "上课",
+                  "pinyin": "shàng kè",
+                  "translation": {
+                    "ru": "быть на уроке, начинать урок",
+                    "kk": "сабақта болу, сабақ бастау",
+                    "en": "to have class, to start class"
+                  }
+                },
+                {
+                  "hanzi": "下课",
+                  "pinyin": "xià kè",
+                  "translation": {
+                    "ru": "заканчивать урок",
+                    "kk": "сабақты аяқтау",
+                    "en": "to finish class"
+                  }
+                },
+                {
+                  "hanzi": "上学",
+                  "pinyin": "shàng xué",
+                  "translation": {
+                    "ru": "ходить в школу, учиться",
+                    "kk": "мектепке бару, оқу",
+                    "en": "to go to school"
+                  }
+                },
+                {
+                  "hanzi": "小学",
+                  "pinyin": "xiǎoxué",
+                  "translation": {
+                    "ru": "начальная школа",
+                    "kk": "бастауыш мектеп",
+                    "en": "primary school"
+                  }
+                },
+                {
+                  "hanzi": "小学生",
+                  "pinyin": "xiǎoxuéshēng",
+                  "translation": {
+                    "ru": "ученик начальной школы",
+                    "kk": "бастауыш сынып оқушысы",
+                    "en": "primary school pupil"
+                  }
+                },
+                {
+                  "hanzi": "中学",
+                  "pinyin": "zhōngxué",
+                  "translation": {
+                    "ru": "средняя школа",
+                    "kk": "орта мектеп",
+                    "en": "secondary school"
+                  }
+                },
+                {
+                  "hanzi": "中学生",
+                  "pinyin": "zhōngxuéshēng",
+                  "translation": {
+                    "ru": "ученик средней школы",
+                    "kk": "орта мектеп оқушысы",
+                    "en": "secondary school pupil"
+                  }
+                },
+                {
+                  "hanzi": "大学",
+                  "pinyin": "dàxué",
+                  "translation": {
+                    "ru": "университет",
+                    "kk": "университет",
+                    "en": "university"
+                  }
+                },
+                {
+                  "hanzi": "大学生",
+                  "pinyin": "dàxuéshēng",
+                  "translation": {
+                    "ru": "студент",
+                    "kk": "студент",
+                    "en": "university student"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "上 со словами об учёбе",
+                "kk": "Оқу туралы сөздермен 上",
+                "en": "上 with study words"
+              },
+              "text": {
+                "ru": "上 + ступень значит «учиться там»: 上小学, 上中学, 上大学. 上课 — урок идёт или начинается, 下课 — урок кончился. Добавьте 生, и получится человек: 大学 — университет, 大学生 — студент. 学 и 学习 близки: перед предметом изучения говорят и 学汉语, и 学习汉语.",
+                "kk": "上 + оқу сатысы «сонда оқу» дегенді білдіреді: 上小学, 上中学, 上大学. 上课 — сабақ жүріп жатыр немесе басталады, 下课 — сабақ бітті. 生 қосылса, адам болады: 大学 — университет, 大学生 — студент. 学 мен 学习 жақын: 学汉语 де, 学习汉语 де айтылады.",
+                "en": "上 + a stage of school means to study there: 上小学, 上中学, 上大学. 上课 means class is on or starting, 下课 that it is over. Add 生 to get the person: 大学 is a university, 大学生 a university student. 学 and 学习 are close: both 学汉语 and 学习汉语 are fine."
+              },
+              "hanzi": "我弟弟上小学，我妹妹上中学。",
+              "pinyin": "Wǒ dìdi shàng xiǎoxué, wǒ mèimei shàng zhōngxué.",
+              "translation": {
+                "ru": "Мой младший брат учится в начальной школе, а младшая сестра — в средней.",
+                "kk": "Інім бастауыш мектепте, қарындасым орта мектепте оқиды.",
+                "en": "My younger brother is in primary school and my younger sister is in secondary school."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你是大学生吗？\nB：是，我在北京上大学。你呢？\nA：我是中学生，我弟弟是小学生。\nB：你们几点上课？\nA：我们早上八点上课，下午三点下课。\nB：今天有汉语课吗？\nA：有，我很喜欢学汉语。",
+              "pinyin": "A: Nǐ shì dàxuéshēng ma?\nB: Shì, wǒ zài Běijīng shàng dàxué. Nǐ ne?\nA: Wǒ shì zhōngxuéshēng, wǒ dìdi shì xiǎoxuéshēng.\nB: Nǐmen jǐ diǎn shàng kè?\nA: Wǒmen zǎoshang bā diǎn shàng kè, xiàwǔ sān diǎn xià kè.\nB: Jīntiān yǒu Hànyǔ kè ma?\nA: Yǒu, wǒ hěn xǐhuan xué Hànyǔ.",
+              "translation": {
+                "ru": "A: Ты студент?\nB: Да, я учусь в университете в Пекине. А ты?\nA: Я учусь в средней школе, а мой младший брат — в начальной.\nB: Во сколько у вас начинаются уроки?\nA: Уроки начинаются в восемь утра и кончаются в три дня.\nB: Сегодня есть урок китайского?\nA: Есть, мне очень нравится учить китайский.",
+                "kk": "A: Сен студентсің бе?\nB: Иә, Бейжіңдегі университетте оқимын. Ал сен?\nA: Мен орта мектепте, інім бастауыш мектепте оқиды.\nB: Сабақтарың нешеде басталады?\nA: Сабақ таңғы сегізде басталып, түстен кейін үште бітеді.\nB: Бүгін қытай тілі сабағы бар ма?\nA: Бар, маған қытай тілін үйрену өте ұнайды.",
+                "en": "A: Are you a university student?\nB: Yes, I’m at university in Beijing. And you?\nA: I’m in secondary school and my younger brother is in primary school.\nB: What time do your classes start?\nA: Classes start at eight in the morning and finish at three in the afternoon.\nB: Is there a Chinese class today?\nA: Yes, I really like learning Chinese."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-school-match",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "小学 — начальная школа; 中学 — средняя школа; 大学 — университет; 下课 — заканчивать урок.",
+                "kk": "小学 — бастауыш мектеп; 中学 — орта мектеп; 大学 — университет; 下课 — сабақты аяқтау.",
+                "en": "小学 — primary school; 中学 — secondary school; 大学 — university; 下课 — to finish class."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "小学",
+                    "kk": "小学",
+                    "en": "小学"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "中学",
+                    "kk": "中学",
+                    "en": "中学"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "大学",
+                    "kk": "大学",
+                    "en": "大学"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "下课",
+                    "kk": "下课",
+                    "en": "下课"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "средняя школа",
+                    "kk": "орта мектеп",
+                    "en": "secondary school"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "университет",
+                    "kk": "университет",
+                    "en": "university"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "заканчивать урок",
+                    "kk": "сабақты аяқтау",
+                    "en": "to finish class"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "начальная школа",
+                    "kk": "бастауыш мектеп",
+                    "en": "primary school"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-school-grammar",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Он учится в университете»?",
+                "kk": "«Ол университетте оқиды» қалай айтылады?",
+                "en": "How do you say “He is at university”?"
+              },
+              "explanation": {
+                "ru": "Учиться на ступени — 上 + ступень: 上大学.",
+                "kk": "Белгілі сатыда оқу — 上 + саты: 上大学.",
+                "en": "To study at a stage is 上 + the stage: 上大学."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "他下大学。",
+                    "kk": "他下大学。",
+                    "en": "他下大学。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "他上大学。",
+                    "kk": "他上大学。",
+                    "en": "他上大学。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "他大学上。",
+                    "kk": "他大学上。",
+                    "en": "他大学上。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-school-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы заканчиваем уроки в три часа дня».",
+                "kk": "«Біз сабақты түскі үште аяқтаймыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We finish class at three in the afternoon”."
+              },
+              "explanation": {
+                "ru": "Время стоит перед глаголом: 下午三点下课.",
+                "kk": "Уақыт етістіктің алдында: 下午三点下课.",
+                "en": "The time goes before the verb: 下午三点下课."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "下课",
+                    "kk": "下课",
+                    "en": "下课"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "三点",
+                    "kk": "三点",
+                    "en": "三点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "下午",
+                    "kk": "下午",
+                    "en": "下午"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-school-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Моя сестра — студентка»: 我姐姐是大学___。",
+                "kk": "«Менің әпкем — студент»: 我姐姐是大学___。",
+                "en": "“My sister is a university student”: 我姐姐是大学___。"
+              },
+              "explanation": {
+                "ru": "生 означает учащегося: 大学生, 中学生, 小学生.",
+                "kk": "生 оқушыны білдіреді: 大学生, 中学生, 小学生.",
+                "en": "生 marks a learner: 大学生, 中学生, 小学生."
+              },
+              "kind": "gap",
+              "accepted": [
+                "生"
+              ]
+            },
+            {
+              "id": "hsk30-school-input",
+              "topic": "study",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «быть на уроке, начинать урок».",
+                "kk": "Иероглифпен жазыңыз: «сабақта болу, сабақ бастау».",
+                "en": "Write in Chinese characters: “to have class, to start class”."
+              },
+              "explanation": {
+                "ru": "上课 (shàng kè) — быть на уроке, начинать урок.",
+                "kk": "上课 (shàng kè) — сабақта болу, сабақ бастау.",
+                "en": "上课 (shàng kè) — to have class, to start class."
+              },
+              "kind": "input",
+              "accepted": [
+                "上课"
+              ]
+            },
+            {
+              "id": "hsk30-school-reading",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我儿子上小学，我女儿上大学。 Где учится дочь A?",
+                "kk": "A: 我儿子上小学，我女儿上大学。 A-ның қызы қайда оқиды?",
+                "en": "A: 我儿子上小学，我女儿上大学。 Where does A’s daughter study?"
+              },
+              "explanation": {
+                "ru": "我女儿上大学 — моя дочь учится в университете.",
+                "kk": "我女儿上大学 — қызым университетте оқиды.",
+                "en": "我女儿上大学 means my daughter is at university."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "В университете",
+                    "kk": "Университетте",
+                    "en": "At university"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "В начальной школе",
+                    "kk": "Бастауыш мектепте",
+                    "en": "In primary school"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "В средней школе",
+                    "kk": "Орта мектепте",
+                    "en": "In secondary school"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-at-work",
+      "draft": {
+        "title": {
+          "ru": "На работе и по телефону",
+          "kk": "Жұмыста және телефонда",
+          "en": "At work and on the phone"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, что вы сейчас заняты, и договориться о звонке.",
+                "kk": "Мақсат: қазір қолыңыз бос емес екенін айту және қоңырау туралы келісу.",
+                "en": "Goal: say that you are busy right now and agree on a call."
+              },
+              "hanzi": "我正在上班。",
+              "pinyin": "Wǒ zhèngzài shàng bān.",
+              "translation": {
+                "ru": "Я сейчас на работе.",
+                "kk": "Мен қазір жұмыстамын.",
+                "en": "I am at work right now."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "公司",
+                  "pinyin": "gōngsī",
+                  "translation": {
+                    "ru": "компания, фирма",
+                    "kk": "компания",
+                    "en": "company"
+                  }
+                },
+                {
+                  "hanzi": "上班",
+                  "pinyin": "shàng bān",
+                  "translation": {
+                    "ru": "идти на работу, быть на работе",
+                    "kk": "жұмысқа бару, жұмыста болу",
+                    "en": "to go to work, to be at work"
+                  }
+                },
+                {
+                  "hanzi": "下班",
+                  "pinyin": "xià bān",
+                  "translation": {
+                    "ru": "заканчивать работу",
+                    "kk": "жұмысты аяқтау",
+                    "en": "to finish work"
+                  }
+                },
+                {
+                  "hanzi": "忙",
+                  "pinyin": "máng",
+                  "translation": {
+                    "ru": "занятой",
+                    "kk": "қолы бос емес",
+                    "en": "busy"
+                  }
+                },
+                {
+                  "hanzi": "事",
+                  "pinyin": "shì",
+                  "translation": {
+                    "ru": "дело, событие",
+                    "kk": "іс, шаруа",
+                    "en": "matter, thing to do"
+                  }
+                },
+                {
+                  "hanzi": "正在",
+                  "pinyin": "zhèngzài",
+                  "translation": {
+                    "ru": "как раз сейчас (делать)",
+                    "kk": "дәл қазір (істеп жатыр)",
+                    "en": "in the middle of doing"
+                  }
+                },
+                {
+                  "hanzi": "说话",
+                  "pinyin": "shuō huà",
+                  "translation": {
+                    "ru": "говорить, разговаривать",
+                    "kk": "сөйлеу",
+                    "en": "to speak, to talk"
+                  }
+                },
+                {
+                  "hanzi": "电话",
+                  "pinyin": "diànhuà",
+                  "translation": {
+                    "ru": "телефон, звонок",
+                    "kk": "телефон, қоңырау",
+                    "en": "telephone, call"
+                  }
+                },
+                {
+                  "hanzi": "手机",
+                  "pinyin": "shǒujī",
+                  "translation": {
+                    "ru": "мобильный телефон",
+                    "kk": "ұялы телефон",
+                    "en": "mobile phone"
+                  }
+                },
+                {
+                  "hanzi": "给",
+                  "pinyin": "gěi",
+                  "translation": {
+                    "ru": "давать; кому-либо",
+                    "kk": "беру; біреуге",
+                    "en": "to give; to, for"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "正在 и 给 + человек",
+                "kk": "正在 және 给 + адам",
+                "en": "正在 and 给 + person"
+              },
+              "text": {
+                "ru": "正在 перед глаголом показывает, что действие идёт прямо сейчас: 他正在吃饭. 给 + человек + глагол значит «кому»: 我给你打电话 — я позвоню тебе. Сам по себе 给 — «давать»: 他给我一本书. 上班 и 下班 говорят о работе, 上课 и 下课 — об учёбе.",
+                "kk": "Етістіктің алдындағы 正在 әрекеттің дәл қазір болып жатқанын көрсетеді: 他正在吃饭. 给 + адам + етістік «кімге» дегенді білдіреді: 我给你打电话 — мен саған қоңырау шаламын. 给 жеке тұрғанда — «беру»: 他给我一本书. 上班, 下班 — жұмыс туралы, 上课, 下课 — оқу туралы.",
+                "en": "正在 before a verb shows that an action is going on right now: 他正在吃饭. 给 + person + verb means “to someone”: 我给你打电话, I’ll call you. On its own 给 is to give: 他给我一本书. Use 上班 and 下班 for work, 上课 and 下课 for school."
+              },
+              "hanzi": "他正在给妈妈打电话。",
+              "pinyin": "Tā zhèngzài gěi māma dǎ diànhuà.",
+              "translation": {
+                "ru": "Он сейчас звонит маме.",
+                "kk": "Ол қазір анасына қоңырау шалып жатыр.",
+                "en": "He is calling his mum right now."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：喂，你忙吗？\nB：我正在上班，公司里事很多。\nA：我的手机在你那儿吗？\nB：在，在我的桌子上。\nA：好。你几点下班？\nB：六点。现在我不能说话。\nA：没事，你下班后给我打电话吧。",
+              "pinyin": "A: Wéi, nǐ máng ma?\nB: Wǒ zhèngzài shàng bān, gōngsī lǐ shì hěn duō.\nA: Wǒ de shǒujī zài nǐ nàr ma?\nB: Zài, zài wǒ de zhuōzi shàng.\nA: Hǎo. Nǐ jǐ diǎn xià bān?\nB: Liù diǎn. Xiànzài wǒ bù néng shuō huà.\nA: Méishì, nǐ xià bān hòu gěi wǒ dǎ diànhuà ba.",
+              "translation": {
+                "ru": "A: Алло, ты занят?\nB: Я сейчас на работе, в компании много дел.\nA: Мой мобильный у тебя?\nB: Да, лежит на моём столе.\nA: Хорошо. Во сколько ты заканчиваешь?\nB: В шесть. Сейчас я не могу говорить.\nA: Ничего, позвони мне после работы.",
+                "kk": "A: Алло, қолың бос па?\nB: Қазір жұмыстамын, компанияда шаруа көп.\nA: Менің ұялы телефоным сенде ме?\nB: Иә, менің үстелімнің үстінде.\nA: Жақсы. Жұмысты нешеде аяқтайсың?\nB: Алтыда. Қазір сөйлесе алмаймын.\nA: Оқасы жоқ, жұмыстан кейін маған қоңырау шал.",
+                "en": "A: Hello, are you busy?\nB: I’m at work right now, there is a lot to do at the company.\nA: Is my mobile at your place?\nB: Yes, it’s on my desk.\nA: Good. What time do you finish?\nB: At six. I can’t talk now.\nA: No problem, call me after work."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-at-work-match",
+              "topic": "people",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "公司 — компания, фирма; 手机 — мобильный телефон; 下班 — заканчивать работу; 说话 — говорить, разговаривать.",
+                "kk": "公司 — компания; 手机 — ұялы телефон; 下班 — жұмысты аяқтау; 说话 — сөйлеу.",
+                "en": "公司 — company; 手机 — mobile phone; 下班 — to finish work; 说话 — to speak, to talk."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "公司",
+                    "kk": "公司",
+                    "en": "公司"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "手机",
+                    "kk": "手机",
+                    "en": "手机"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "下班",
+                    "kk": "下班",
+                    "en": "下班"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "说话",
+                    "kk": "说话",
+                    "en": "说话"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "мобильный телефон",
+                    "kk": "ұялы телефон",
+                    "en": "mobile phone"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "заканчивать работу",
+                    "kk": "жұмысты аяқтау",
+                    "en": "to finish work"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "говорить, разговаривать",
+                    "kk": "сөйлеу",
+                    "en": "to speak, to talk"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "компания, фирма",
+                    "kk": "компания",
+                    "en": "company"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-at-work-grammar",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я позвоню тебе»?",
+                "kk": "«Мен саған қоңырау шаламын» қалай айтылады?",
+                "en": "How do you say “I’ll call you”?"
+              },
+              "explanation": {
+                "ru": "给 + человек стоит перед глаголом: 给你打电话.",
+                "kk": "给 + адам етістіктің алдында тұрады: 给你打电话.",
+                "en": "给 + person goes before the verb: 给你打电话."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我打你给电话。",
+                    "kk": "我打你给电话。",
+                    "en": "我打你给电话。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我你给打电话。",
+                    "kk": "我你给打电话。",
+                    "en": "我你给打电话。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我给你打电话。",
+                    "kk": "我给你打电话。",
+                    "en": "我给你打电话。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-at-work-order",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Папа сейчас читает книгу».",
+                "kk": "«Әкем қазір кітап оқып отыр» сөйлемін құрастырыңыз.",
+                "en": "Build “Dad is reading a book right now”."
+              },
+              "explanation": {
+                "ru": "正在 стоит перед глаголом.",
+                "kk": "正在 етістіктің алдында тұрады.",
+                "en": "正在 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "看",
+                    "kk": "看",
+                    "en": "看"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "正在",
+                    "kk": "正在",
+                    "en": "正在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "爸爸",
+                    "kk": "爸爸",
+                    "en": "爸爸"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-at-work-gap",
+              "topic": "people",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сегодня у меня нет дел, я не занят»: 今天我没有事，不___。",
+                "kk": "«Бүгін шаруам жоқ, қолым бос»: 今天我没有事，不___。",
+                "en": "“I have nothing to do today, I am not busy”: 今天我没有事，不___。"
+              },
+              "explanation": {
+                "ru": "忙 — занятой, 不忙 — свободен.",
+                "kk": "忙 — қолы бос емес, 不忙 — бос.",
+                "en": "忙 is busy, 不忙 not busy."
+              },
+              "kind": "gap",
+              "accepted": [
+                "忙"
+              ]
+            },
+            {
+              "id": "hsk30-at-work-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «телефон, звонок».",
+                "kk": "Иероглифпен жазыңыз: «телефон, қоңырау».",
+                "en": "Write in Chinese characters: “telephone, call”."
+              },
+              "explanation": {
+                "ru": "电话 (diànhuà) — телефон, звонок.",
+                "kk": "电话 (diànhuà) — телефон, қоңырау.",
+                "en": "电话 (diànhuà) — telephone, call."
+              },
+              "kind": "input",
+              "accepted": [
+                "电话"
+              ]
+            },
+            {
+              "id": "hsk30-at-work-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我现在不能说话，我正在上课。 Почему A не может говорить?",
+                "kk": "A: 我现在不能说话，我正在上课。 A неге сөйлесе алмайды?",
+                "en": "A: 我现在不能说话，我正在上课。 Why can’t A talk?"
+              },
+              "explanation": {
+                "ru": "正在上课 — сейчас на уроке.",
+                "kk": "正在上课 — қазір сабақта.",
+                "en": "正在上课 means in class right now."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он обедает",
+                    "kk": "Тамақ ішіп отыр",
+                    "en": "A is having lunch"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он на уроке",
+                    "kk": "Сабақта отыр",
+                    "en": "A is in class"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он спит",
+                    "kk": "Ұйықтап жатыр",
+                    "en": "A is asleep"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-module2-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 3.0, модуль 2",
+          "kk": "Қорытынды тест: HSK 3.0, 2-модуль",
+          "en": "Final quiz: HSK 3.0, module 2"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 6–10 раздела HSK 3.0: цены, даты, распорядок дня, учёба и работа. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 3.0.",
+                "kk": "Тестте HSK 3.0 бөлімінің 6–10 сабақтары бойынша 10 тапсырма бар: бағалар, күн-ай, күн тәртібі, оқу және жұмыс. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 3.0 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 6–10 of the HSK 3.0 section: prices, dates, daily routine, study and work. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 3.0 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-prices-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать число 105?",
+                "kk": "105 санын қалай айтамыз?",
+                "en": "How do you say 105?"
+              },
+              "explanation": {
+                "ru": "Пропущенный разряд десятков читают как 零: 一百零五.",
+                "kk": "Жоқ ондық разряды 零 деп оқылады: 一百零五.",
+                "en": "The empty tens place is read as 零: 一百零五."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "一百五",
+                    "kk": "一百五",
+                    "en": "一百五"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "一百零五",
+                    "kk": "一百零五",
+                    "en": "一百零五"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "一千零五",
+                    "kk": "一千零五",
+                    "en": "一千零五"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-prices-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Вторая книга очень дорогая».",
+                "kk": "«Екінші кітап өте қымбат» сөйлемін құрастырыңыз.",
+                "en": "Build “The second book is very expensive”."
+              },
+              "explanation": {
+                "ru": "第 + число + счётное слово + предмет: 第二本书.",
+                "kk": "第 + сан + есептік сөз + зат: 第二本书.",
+                "en": "第 + number + measure word + noun: 第二本书."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "贵",
+                    "kk": "贵",
+                    "en": "贵"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "很",
+                    "kk": "很",
+                    "en": "很"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "书",
+                    "kk": "书",
+                    "en": "书"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "第二本",
+                    "kk": "第二本",
+                    "en": "第二本"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-years-gap",
+              "topic": "dates",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Через два дня он вернётся»: 两天___他回来。",
+                "kk": "«Екі күннен кейін ол қайтады»: 两天___他回来。",
+                "en": "“He will be back in two days”: 两天___他回来。"
+              },
+              "explanation": {
+                "ru": "后 — через, после; 前 — назад.",
+                "kk": "后 — кейін; 前 — бұрын.",
+                "en": "后 is later, after; 前 is ago."
+              },
+              "kind": "gap",
+              "accepted": [
+                "后"
+              ]
+            },
+            {
+              "id": "hsk30-years-reading",
+              "topic": "dates",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 今天星期六，明天我不工作。 В какой день A не работает?",
+                "kk": "A: 今天星期六，明天我不工作。 A қай күні жұмыс істемейді?",
+                "en": "A: 今天星期六，明天我不工作。 On which day does A not work?"
+              },
+              "explanation": {
+                "ru": "После субботы 星期六 идёт воскресенье, 星期天.",
+                "kk": "星期六 (сенбі) күнінен кейін 星期天 (жексенбі) келеді.",
+                "en": "After Saturday, 星期六, comes Sunday, 星期天."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "星期六",
+                    "kk": "星期六",
+                    "en": "星期六"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "星期天",
+                    "kk": "星期天",
+                    "en": "星期天"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "星期五",
+                    "kk": "星期五",
+                    "en": "星期五"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-daily-routine-match",
+              "topic": "time",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "早上 — утро, утром; 晚上 — вечер, вечером; 白天 — день, днём; 小时 — час (длительность).",
+                "kk": "早上 — таң, таңертең; 晚上 — кеш, кешке; 白天 — күндіз; 小时 — сағат (ұзақтық).",
+                "en": "早上 — morning; 晚上 — evening; 白天 — daytime; 小时 — hour (duration)."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "早上",
+                    "kk": "早上",
+                    "en": "早上"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "晚上",
+                    "kk": "晚上",
+                    "en": "晚上"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "白天",
+                    "kk": "白天",
+                    "en": "白天"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "小时",
+                    "kk": "小时",
+                    "en": "小时"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вечер, вечером",
+                    "kk": "кеш, кешке",
+                    "en": "evening"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "день, днём",
+                    "kk": "күндіз",
+                    "en": "daytime"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "час (длительность)",
+                    "kk": "сағат (ұзақтық)",
+                    "en": "hour (duration)"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "утро, утром",
+                    "kk": "таң, таңертең",
+                    "en": "morning"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-daily-routine-grammar",
+              "topic": "time",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Я сплю семь часов»?",
+                "kk": "«Мен жеті сағат ұйықтаймын» қалай айтылады?",
+                "en": "How do you say “I sleep for seven hours”?"
+              },
+              "explanation": {
+                "ru": "Длительность стоит после глагола; 七点 — это «в семь».",
+                "kk": "Ұзақтық етістіктен кейін тұрады; 七点 — «сағат жетіде».",
+                "en": "The length of time follows the verb; 七点 means at seven o’clock."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我睡七个小时。",
+                    "kk": "我睡七个小时。",
+                    "en": "我睡七个小时。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我七个小时睡。",
+                    "kk": "我七个小时睡。",
+                    "en": "我七个小时睡。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我睡七点。",
+                    "kk": "我睡七点。",
+                    "en": "我睡七点。"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-school-order",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мы заканчиваем уроки в три часа дня».",
+                "kk": "«Біз сабақты түскі үште аяқтаймыз» сөйлемін құрастырыңыз.",
+                "en": "Build “We finish class at three in the afternoon”."
+              },
+              "explanation": {
+                "ru": "Время стоит перед глаголом: 下午三点下课.",
+                "kk": "Уақыт етістіктің алдында: 下午三点下课.",
+                "en": "The time goes before the verb: 下午三点下课."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "下课",
+                    "kk": "下课",
+                    "en": "下课"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "三点",
+                    "kk": "三点",
+                    "en": "三点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "下午",
+                    "kk": "下午",
+                    "en": "下午"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我们",
+                    "kk": "我们",
+                    "en": "我们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-school-gap",
+              "topic": "study",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Моя сестра — студентка»: 我姐姐是大学___。",
+                "kk": "«Менің әпкем — студент»: 我姐姐是大学___。",
+                "en": "“My sister is a university student”: 我姐姐是大学___。"
+              },
+              "explanation": {
+                "ru": "生 означает учащегося: 大学生, 中学生, 小学生.",
+                "kk": "生 оқушыны білдіреді: 大学生, 中学生, 小学生.",
+                "en": "生 marks a learner: 大学生, 中学生, 小学生."
+              },
+              "kind": "gap",
+              "accepted": [
+                "生"
+              ]
+            },
+            {
+              "id": "hsk30-at-work-reading",
+              "topic": "people",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我现在不能说话，我正在上课。 Почему A не может говорить?",
+                "kk": "A: 我现在不能说话，我正在上课。 A неге сөйлесе алмайды?",
+                "en": "A: 我现在不能说话，我正在上课。 Why can’t A talk?"
+              },
+              "explanation": {
+                "ru": "正在上课 — сейчас на уроке.",
+                "kk": "正在上课 — қазір сабақта.",
+                "en": "正在上课 means in class right now."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Он обедает",
+                    "kk": "Тамақ ішіп отыр",
+                    "en": "A is having lunch"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Он на уроке",
+                    "kk": "Сабақта отыр",
+                    "en": "A is in class"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Он спит",
+                    "kk": "Ұйықтап жатыр",
+                    "en": "A is asleep"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-at-work-input",
+              "topic": "people",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «телефон, звонок».",
+                "kk": "Иероглифпен жазыңыз: «телефон, қоңырау».",
+                "en": "Write in Chinese characters: “telephone, call”."
+              },
+              "explanation": {
+                "ru": "电话 (diànhuà) — телефон, звонок.",
+                "kk": "电话 (diànhuà) — телефон, қоңырау.",
+                "en": "电话 (diànhuà) — telephone, call."
+              },
+              "kind": "input",
+              "accepted": [
+                "电话"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

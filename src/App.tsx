@@ -86,9 +86,9 @@ export default function App() {
     <a href="#/" className="mx-auto flex min-h-11 max-w-3xl items-center text-primary underline">{t('Назад')}</a><Accessibility /></main></>;
   if (!account.settings?.onboardingCompletedAt) return <main id="content" tabIndex={-1} className="max-w-2xl mx-auto space-y-4 px-4 py-10"><AccessibilityLink /><ProfileForm account={account} onboarding onSaved={user => { accept(user); setCurrentScreen('dashboard'); }} /></main>;
 
-  const learningLanguage = account.settings.learningLanguage;
+  const { learningLanguage, hskProgram } = account.settings;
   return (
-    <CourseProvider language={learningLanguage}>
+    <CourseProvider language={learningLanguage} program={hskProgram}>
     <div className="app-shell flex flex-col min-h-dvh bg-background relative font-sans">
       <SkipLink />
       <AppHeader ref={header} name={account.name} avatar={avatar} current={currentScreen} aiOpen={isAiTutorOpen}
@@ -96,8 +96,8 @@ export default function App() {
         onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
 
       {/* Main Content Area */}
-      {/* Every page reloads its data for the newly chosen course. */}
-      <main key={learningLanguage} id="content" tabIndex={-1} className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
+      {/* Every page reloads its data for the newly chosen course or HSK program. */}
+      <main key={`${learningLanguage}:${hskProgram}`} id="content" tabIndex={-1} className="page-container min-w-0 flex-1 w-full py-6 tablet:py-10">
         {account.role !== 'STUDENT' && <div className="mb-6 flex flex-wrap justify-end gap-2">
           {([
             ['content', 'Управление уроками'],
@@ -112,7 +112,7 @@ export default function App() {
         {currentScreen === 'users' && <UsersAdmin role={account.role} currentUserId={account.id} />}
         {currentScreen === 'content' && <ContentAdmin role={account.role} />}
         {currentScreen === 'dashboard' && <Dashboard name={account.name} dailyGoalMinutes={account.settings?.dailyGoalMinutes} onNavigate={setCurrentScreen} />}
-        {currentScreen === 'catalog' && <Catalog onNavigate={setCurrentScreen} />}
+        {currentScreen === 'catalog' && <Catalog onNavigate={setCurrentScreen} onSwitched={accept} />}
         {currentScreen === 'intro' && <LanguageIntro onNavigate={setCurrentScreen} />}
         {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'profile' && <Profile account={account} card={card} onSignedOut={refresh} onSaved={accept} />}

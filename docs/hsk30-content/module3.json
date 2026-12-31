@@ -1,0 +1,2777 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "hsk30-level1",
+  "lessons": [
+    {
+      "slug": "hsk30-meals",
+      "draft": {
+        "title": {
+          "ru": "Завтрак, обед и ужин",
+          "kk": "Таңғы, түскі және кешкі ас",
+          "en": "Breakfast, lunch and dinner"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, что вы едите в течение дня, и попросить еду.",
+                "kk": "Мақсат: күн бойы не жейтініңізді айту және тамақ сұрау.",
+                "en": "Goal: say what you eat during the day and ask for food."
+              },
+              "hanzi": "我要一杯牛奶。",
+              "pinyin": "Wǒ yào yì bēi niúnǎi.",
+              "translation": {
+                "ru": "Мне стакан молока.",
+                "kk": "Маған бір стақан сүт керек.",
+                "en": "I’d like a glass of milk."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "饭",
+                  "pinyin": "fàn",
+                  "translation": {
+                    "ru": "еда; варёный рис",
+                    "kk": "тамақ; піскен күріш",
+                    "en": "meal; cooked rice"
+                  }
+                },
+                {
+                  "hanzi": "早饭",
+                  "pinyin": "zǎofàn",
+                  "translation": {
+                    "ru": "завтрак",
+                    "kk": "таңғы ас",
+                    "en": "breakfast"
+                  }
+                },
+                {
+                  "hanzi": "午饭",
+                  "pinyin": "wǔfàn",
+                  "translation": {
+                    "ru": "обед",
+                    "kk": "түскі ас",
+                    "en": "lunch"
+                  }
+                },
+                {
+                  "hanzi": "晚饭",
+                  "pinyin": "wǎnfàn",
+                  "translation": {
+                    "ru": "ужин",
+                    "kk": "кешкі ас",
+                    "en": "dinner"
+                  }
+                },
+                {
+                  "hanzi": "做饭",
+                  "pinyin": "zuò fàn",
+                  "translation": {
+                    "ru": "готовить еду",
+                    "kk": "тамақ пісіру",
+                    "en": "to cook"
+                  }
+                },
+                {
+                  "hanzi": "面包",
+                  "pinyin": "miànbāo",
+                  "translation": {
+                    "ru": "хлеб",
+                    "kk": "нан",
+                    "en": "bread"
+                  }
+                },
+                {
+                  "hanzi": "牛奶",
+                  "pinyin": "niúnǎi",
+                  "translation": {
+                    "ru": "молоко",
+                    "kk": "сиыр сүті",
+                    "en": "milk"
+                  }
+                },
+                {
+                  "hanzi": "鸡蛋",
+                  "pinyin": "jīdàn",
+                  "translation": {
+                    "ru": "куриное яйцо",
+                    "kk": "тауық жұмыртқасы",
+                    "en": "egg"
+                  }
+                },
+                {
+                  "hanzi": "好吃",
+                  "pinyin": "hǎochī",
+                  "translation": {
+                    "ru": "вкусный",
+                    "kk": "дәмді",
+                    "en": "tasty"
+                  }
+                },
+                {
+                  "hanzi": "要",
+                  "pinyin": "yào",
+                  "translation": {
+                    "ru": "нужно; хотеть",
+                    "kk": "керек; қалау",
+                    "en": "need to; to want"
+                  }
+                },
+                {
+                  "hanzi": "少",
+                  "pinyin": "shǎo",
+                  "translation": {
+                    "ru": "мало, немного",
+                    "kk": "аз",
+                    "en": "few, little"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "要 и названия еды за день",
+                "kk": "要 және күндік ас атаулары",
+                "en": "要 and the meals of the day"
+              },
+              "text": {
+                "ru": "要 + предмет — «мне нужно, я возьму»: 我要两个鸡蛋. 要 + глагол — намерение: 我要做饭 — я собираюсь готовить. Чтобы сказать «не хочу», говорят 不想: 我不想吃. Часть дня + 饭 — приём пищи: 早饭, 午饭, 晚饭. 好 + глагол оценивает: 好吃 — вкусный, 好喝 — вкусный о напитке.",
+                "kk": "要 + зат — «маған керек, аламын»: 我要两个鸡蛋. 要 + етістік — ниет: 我要做饭 — тамақ пісірмекпін. «Қаламаймын» деу үшін 不想 айтылады: 我不想吃. Тәулік бөлігі + 饭 — ас атауы: 早饭, 午饭, 晚饭. 好 + етістік баға береді: 好吃 — дәмді, 好喝 — сусын туралы дәмді.",
+                "en": "要 + noun means “I need, I’ll take”: 我要两个鸡蛋. 要 + verb is an intention: 我要做饭, I am going to cook. To say you don’t want to, use 不想: 我不想吃. Part of the day + 饭 names the meal: 早饭, 午饭, 晚饭. 好 + verb gives an opinion: 好吃 is tasty, 好喝 is good to drink."
+              },
+              "hanzi": "早饭你要吃什么？　我要一个鸡蛋和一杯牛奶。",
+              "pinyin": "Zǎofàn nǐ yào chī shénme?　Wǒ yào yí ge jīdàn hé yì bēi niúnǎi.",
+              "translation": {
+                "ru": "Что ты будешь на завтрак?　Мне яйцо и стакан молока.",
+                "kk": "Таңғы асқа не жейсің?　Маған бір жұмыртқа мен бір стақан сүт.",
+                "en": "What will you have for breakfast?　An egg and a glass of milk, please."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你早饭吃什么？\nB：面包、鸡蛋和牛奶。\nA：午饭呢？\nB：我在公司吃午饭，饭很少。\nA：今天谁做晚饭？\nB：我正在做饭，你要吃米饭吗？\nA：要！你做的饭很好吃。",
+              "pinyin": "A: Nǐ zǎofàn chī shénme?\nB: Miànbāo, jīdàn hé niúnǎi.\nA: Wǔfàn ne?\nB: Wǒ zài gōngsī chī wǔfàn, fàn hěn shǎo.\nA: Jīntiān shéi zuò wǎnfàn?\nB: Wǒ zhèngzài zuò fàn, nǐ yào chī mǐfàn ma?\nA: Yào! Nǐ zuò de fàn hěn hǎochī.",
+              "translation": {
+                "ru": "A: Что ты ешь на завтрак?\nB: Хлеб, яйца и молоко.\nA: А на обед?\nB: Обедаю на работе, еды там мало.\nA: Кто сегодня готовит ужин?\nB: Я как раз готовлю. Будешь рис?\nA: Буду! Ты вкусно готовишь.",
+                "kk": "A: Таңғы асқа не жейсің?\nB: Нан, жұмыртқа және сүт.\nA: Ал түскі асқа?\nB: Түскі асты жұмыста ішемін, тамақ аз.\nA: Бүгін кешкі асты кім пісіреді?\nB: Мен қазір пісіріп жатырмын, күріш жейсің бе?\nA: Жеймін! Сенің пісірген тамағың өте дәмді.",
+                "en": "A: What do you have for breakfast?\nB: Bread, eggs and milk.\nA: And lunch?\nB: I have lunch at work; the portions are small.\nA: Who is making dinner today?\nB: I’m cooking right now. Do you want rice?\nA: Yes! Your cooking is delicious."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-meals-match",
+              "topic": "food",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "早饭 — завтрак; 午饭 — обед; 晚饭 — ужин; 鸡蛋 — куриное яйцо.",
+                "kk": "早饭 — таңғы ас; 午饭 — түскі ас; 晚饭 — кешкі ас; 鸡蛋 — тауық жұмыртқасы.",
+                "en": "早饭 — breakfast; 午饭 — lunch; 晚饭 — dinner; 鸡蛋 — egg."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "早饭",
+                    "kk": "早饭",
+                    "en": "早饭"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "午饭",
+                    "kk": "午饭",
+                    "en": "午饭"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "晚饭",
+                    "kk": "晚饭",
+                    "en": "晚饭"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "鸡蛋",
+                    "kk": "鸡蛋",
+                    "en": "鸡蛋"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "обед",
+                    "kk": "түскі ас",
+                    "en": "lunch"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ужин",
+                    "kk": "кешкі ас",
+                    "en": "dinner"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "куриное яйцо",
+                    "kk": "тауық жұмыртқасы",
+                    "en": "egg"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "завтрак",
+                    "kk": "таңғы ас",
+                    "en": "breakfast"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-meals-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как попросить «Мне хлеб»?",
+                "kk": "«Маған нан керек» деп қалай сұрайсыз?",
+                "en": "How do you ask for bread?"
+              },
+              "explanation": {
+                "ru": "要 + предмет: 我要面包.",
+                "kk": "要 + зат: 我要面包.",
+                "en": "要 + noun: 我要面包."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我好吃面包。",
+                    "kk": "我好吃面包。",
+                    "en": "我好吃面包。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我面包要。",
+                    "kk": "我面包要。",
+                    "en": "我面包要。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我要面包。",
+                    "kk": "我要面包。",
+                    "en": "我要面包。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-meals-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мама готовит дома ужин».",
+                "kk": "«Анам үйде кешкі ас пісіреді» сөйлемін құрастырыңыз.",
+                "en": "Build “Mum cooks dinner at home”."
+              },
+              "explanation": {
+                "ru": "Место с 在 стоит перед глаголом 做.",
+                "kk": "在 бар орын 做 етістігінің алдында тұрады.",
+                "en": "The place with 在 goes before the verb 做."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "晚饭",
+                    "kk": "晚饭",
+                    "en": "晚饭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "做",
+                    "kk": "做",
+                    "en": "做"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在家",
+                    "kk": "在家",
+                    "en": "在家"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-meals-gap",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Утром я пью молоко»: 我早上喝___。",
+                "kk": "«Таңертең сүт ішемін»: 我早上喝___。",
+                "en": "“I drink milk in the morning”: 我早上喝___。"
+              },
+              "explanation": {
+                "ru": "牛奶 — молоко, буквально «коровье молоко».",
+                "kk": "牛奶 — сиыр сүті.",
+                "en": "牛奶 is milk, literally cow’s milk."
+              },
+              "kind": "gap",
+              "accepted": [
+                "牛奶"
+              ]
+            },
+            {
+              "id": "hsk30-meals-input",
+              "topic": "food",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «вкусный».",
+                "kk": "Иероглифпен жазыңыз: «дәмді».",
+                "en": "Write in Chinese characters: “tasty”."
+              },
+              "explanation": {
+                "ru": "好吃 (hǎochī) — вкусный.",
+                "kk": "好吃 (hǎochī) — дәмді.",
+                "en": "好吃 (hǎochī) — tasty."
+              },
+              "kind": "input",
+              "accepted": [
+                "好吃"
+              ]
+            },
+            {
+              "id": "hsk30-meals-reading",
+              "topic": "food",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我不想吃面包，我要吃米饭。 Что будет есть A?",
+                "kk": "A: 我不想吃面包，我要吃米饭。 A не жейді?",
+                "en": "A: 我不想吃面包，我要吃米饭。 What will A eat?"
+              },
+              "explanation": {
+                "ru": "我要吃米饭 — я буду рис.",
+                "kk": "我要吃米饭 — күріш жеймін.",
+                "en": "我要吃米饭 means I’ll have rice."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Рис",
+                    "kk": "Күріш",
+                    "en": "Rice"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Хлеб",
+                    "kk": "Нан",
+                    "en": "Bread"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Яйцо",
+                    "kk": "Жұмыртқа",
+                    "en": "An egg"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-shops",
+      "draft": {
+        "title": {
+          "ru": "Магазины и новая одежда",
+          "kk": "Дүкендер және жаңа киім",
+          "en": "Shops and new clothes"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: назвать разные магазины, похвалить одежду и сказать, что хочется купить.",
+                "kk": "Мақсат: әртүрлі дүкендерді атау, киімді мақтау және не алғыңыз келетінін айту.",
+                "en": "Goal: name different shops, compliment clothes and say what you want to buy."
+              },
+              "hanzi": "这件衣服真漂亮！",
+              "pinyin": "Zhè jiàn yīfu zhēn piàoliang!",
+              "translation": {
+                "ru": "Эта вещь очень красивая!",
+                "kk": "Мына киім шынымен әдемі!",
+                "en": "This is really pretty!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "店",
+                  "pinyin": "diàn",
+                  "translation": {
+                    "ru": "магазин, лавка",
+                    "kk": "дүкен",
+                    "en": "shop"
+                  }
+                },
+                {
+                  "hanzi": "书店",
+                  "pinyin": "shūdiàn",
+                  "translation": {
+                    "ru": "книжный магазин",
+                    "kk": "кітап дүкені",
+                    "en": "bookshop"
+                  }
+                },
+                {
+                  "hanzi": "超市",
+                  "pinyin": "chāoshì",
+                  "translation": {
+                    "ru": "супермаркет",
+                    "kk": "супермаркет",
+                    "en": "supermarket"
+                  }
+                },
+                {
+                  "hanzi": "包子",
+                  "pinyin": "bāozi",
+                  "translation": {
+                    "ru": "паровой пирожок",
+                    "kk": "буға піскен бәліш",
+                    "en": "steamed bun"
+                  }
+                },
+                {
+                  "hanzi": "饺子",
+                  "pinyin": "jiǎozi",
+                  "translation": {
+                    "ru": "пельмени",
+                    "kk": "тұшпара",
+                    "en": "dumplings"
+                  }
+                },
+                {
+                  "hanzi": "面条儿",
+                  "pinyin": "miàntiáor",
+                  "translation": {
+                    "ru": "лапша",
+                    "kk": "кеспе",
+                    "en": "noodles"
+                  }
+                },
+                {
+                  "hanzi": "穿",
+                  "pinyin": "chuān",
+                  "translation": {
+                    "ru": "надевать, носить",
+                    "kk": "кию",
+                    "en": "to wear, to put on"
+                  }
+                },
+                {
+                  "hanzi": "件",
+                  "pinyin": "jiàn",
+                  "translation": {
+                    "ru": "счётное слово для одежды и дел",
+                    "kk": "киім мен іске арналған есептік сөз",
+                    "en": "measure word for clothes and matters"
+                  }
+                },
+                {
+                  "hanzi": "新",
+                  "pinyin": "xīn",
+                  "translation": {
+                    "ru": "новый",
+                    "kk": "жаңа",
+                    "en": "new"
+                  }
+                },
+                {
+                  "hanzi": "真",
+                  "pinyin": "zhēn",
+                  "translation": {
+                    "ru": "действительно, правда",
+                    "kk": "шынымен, расында",
+                    "en": "really"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "件, 真 и слова на 店",
+                "kk": "件, 真 және 店 бар сөздер",
+                "en": "件, 真 and words with 店"
+              },
+              "text": {
+                "ru": "Одежду считают словом 件: 一件衣服, 这件衣服. 真 + признак выражает чувство: 真漂亮 — правда красиво! Предмет можно опустить, если он понятен: 新的 — новый, новая. 店 в конце слова — вид магазина: 书店 — книжный, 饭店 — ресторан или гостиница. Лапшу пишут и коротко: 面条.",
+                "kk": "Киімді 件 сөзімен санайды: 一件衣服, 这件衣服. 真 + сапа сезімді білдіреді: 真漂亮 — шынымен әдемі! Зат түсінікті болса, оны айтпауға болады: 新的 — жаңасы. Сөз соңындағы 店 дүкен түрін көрсетеді: 书店 — кітап дүкені, 饭店 — мейрамхана немесе қонақүй. Кеспе қысқаша да жазылады: 面条.",
+                "en": "Clothes are counted with 件: 一件衣服, 这件衣服. 真 + adjective shows feeling: 真漂亮, really pretty! Drop the noun when it is clear: 新的 is a new one. 店 at the end names a kind of shop: 书店 is a bookshop, 饭店 a restaurant or hotel. Noodles are also written without 儿: 面条."
+              },
+              "hanzi": "你穿的衣服真漂亮，是新的吗？",
+              "pinyin": "Nǐ chuān de yīfu zhēn piàoliang, shì xīn de ma?",
+              "translation": {
+                "ru": "На тебе такая красивая одежда, она новая?",
+                "kk": "Киген киімің шынымен әдемі, жаңа ма?",
+                "en": "The clothes you are wearing are really pretty. Are they new?"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你穿的衣服真漂亮！是新的吗？\nB：是，我昨天在那个店买的。\nA：我也想买一件。\nB：我们去吧！店后面有一个书店，书店前面是超市。\nA：我们在超市买一些饺子吧。\nB：好，我也想吃包子和面条儿。",
+              "pinyin": "A: Nǐ chuān de yīfu zhēn piàoliang! Shì xīn de ma?\nB: Shì, wǒ zuótiān zài nàge diàn mǎi de.\nA: Wǒ yě xiǎng mǎi yí jiàn.\nB: Wǒmen qù ba! Diàn hòumiàn yǒu yí ge shūdiàn, shūdiàn qiánmiàn shì chāoshì.\nA: Wǒmen zài chāoshì mǎi yìxiē jiǎozi ba.\nB: Hǎo, wǒ yě xiǎng chī bāozi hé miàntiáor.",
+              "translation": {
+                "ru": "A: Какая на тебе красивая одежда! Новая?\nB: Да, вчера купила в том магазине.\nA: Я тоже хочу такую.\nB: Пойдём! За магазином есть книжный, а перед книжным супермаркет.\nA: Давай купим в супермаркете пельменей.\nB: Давай, я ещё хочу пирожков и лапши.",
+                "kk": "A: Киген киімің шынымен әдемі! Жаңа ма?\nB: Иә, кеше ана дүкеннен алдым.\nA: Менің де біреуін алғым келеді.\nB: Барайық! Дүкеннің артында кітап дүкені, оның алдында супермаркет бар.\nA: Супермаркеттен біраз тұшпара алайық.\nB: Жарайды, менің бәліш пен кеспе де жегім келеді.",
+                "en": "A: Your clothes are really pretty! Are they new?\nB: Yes, I bought them in that shop yesterday.\nA: I want to buy something like that too.\nB: Let’s go! There’s a bookshop behind the shop, and a supermarket in front of the bookshop.\nA: Let’s buy some dumplings at the supermarket.\nB: OK, I’d like steamed buns and noodles too."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-shops-match",
+              "topic": "shopping",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "书店 — книжный магазин; 超市 — супермаркет; 饺子 — пельмени; 包子 — паровой пирожок.",
+                "kk": "书店 — кітап дүкені; 超市 — супермаркет; 饺子 — тұшпара; 包子 — буға піскен бәліш.",
+                "en": "书店 — bookshop; 超市 — supermarket; 饺子 — dumplings; 包子 — steamed bun."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "书店",
+                    "kk": "书店",
+                    "en": "书店"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "超市",
+                    "kk": "超市",
+                    "en": "超市"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "饺子",
+                    "kk": "饺子",
+                    "en": "饺子"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "包子",
+                    "kk": "包子",
+                    "en": "包子"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "супермаркет",
+                    "kk": "супермаркет",
+                    "en": "supermarket"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "пельмени",
+                    "kk": "тұшпара",
+                    "en": "dumplings"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "паровой пирожок",
+                    "kk": "буға піскен бәліш",
+                    "en": "steamed bun"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "книжный магазин",
+                    "kk": "кітап дүкені",
+                    "en": "bookshop"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-shops-grammar",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Одна вещь (одежда)»: 一___衣服。 Какое слово нужно?",
+                "kk": "«Бір киім»: 一___衣服。 Қай сөз керек?",
+                "en": "“One item of clothing”: 一___衣服。 Which word fits?"
+              },
+              "explanation": {
+                "ru": "Одежду считают словом 件.",
+                "kk": "Киімді 件 сөзімен санайды.",
+                "en": "Clothes take 件."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "件",
+                    "kk": "件",
+                    "en": "件"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "口",
+                    "kk": "口",
+                    "en": "口"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "只",
+                    "kk": "只",
+                    "en": "只"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "hsk30-shops-order",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я хочу купить новый телефон».",
+                "kk": "«Менің жаңа телефон сатып алғым келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “I want to buy a new phone”."
+              },
+              "explanation": {
+                "ru": "Признак 新 стоит перед предметом: 新手机.",
+                "kk": "新 сапасы заттың алдында тұрады: 新手机.",
+                "en": "新 goes before the noun: 新手机."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "新手机",
+                    "kk": "新手机",
+                    "en": "新手机"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "买",
+                    "kk": "买",
+                    "en": "买"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "想",
+                    "kk": "想",
+                    "en": "想"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-shops-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сегодня правда холодно!»: 今天___冷！",
+                "kk": "«Бүгін шынымен суық!»: 今天___冷！",
+                "en": "“It’s really cold today!”: 今天___冷！"
+              },
+              "explanation": {
+                "ru": "真 + признак выражает чувство: 真冷！",
+                "kk": "真 + сапа сезімді білдіреді: 真冷！",
+                "en": "真 + adjective shows feeling: 真冷！"
+              },
+              "kind": "gap",
+              "accepted": [
+                "真",
+                "很",
+                "太"
+              ]
+            },
+            {
+              "id": "hsk30-shops-input",
+              "topic": "shopping",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «новый».",
+                "kk": "Иероглифпен жазыңыз: «жаңа».",
+                "en": "Write in Chinese characters: “new”."
+              },
+              "explanation": {
+                "ru": "新 (xīn) — новый.",
+                "kk": "新 (xīn) — жаңа.",
+                "en": "新 (xīn) — new."
+              },
+              "kind": "input",
+              "accepted": [
+                "新"
+              ]
+            },
+            {
+              "id": "hsk30-shops-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 书店在超市后面。 Что находится перед книжным?",
+                "kk": "A: 书店在超市后面。 Кітап дүкенінің алдында не бар?",
+                "en": "A: 书店在超市后面。 What is in front of the bookshop?"
+              },
+              "explanation": {
+                "ru": "Книжный за супермаркетом, значит, супермаркет перед ним.",
+                "kk": "Кітап дүкені супермаркеттің артында, демек супермаркет оның алдында.",
+                "en": "The bookshop is behind the supermarket, so the supermarket is in front of it."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Школа",
+                    "kk": "Мектеп",
+                    "en": "A school"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Супермаркет",
+                    "kk": "Супермаркет",
+                    "en": "A supermarket"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Больница",
+                    "kk": "Аурухана",
+                    "en": "A hospital"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-not-well",
+      "draft": {
+        "title": {
+          "ru": "Я заболел",
+          "kk": "Мен ауырып қалдым",
+          "en": "I am ill"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: сказать, что вам нехорошо, и рассказать о погоде.",
+                "kk": "Мақсат: өзіңізді жайсыз сезінетініңізді айту және ауа райы туралы сөйлеу.",
+                "en": "Goal: say that you feel unwell and talk about the weather."
+              },
+              "hanzi": "我觉得有点儿冷。",
+              "pinyin": "Wǒ juéde yǒudiǎnr lěng.",
+              "translation": {
+                "ru": "Мне немного холодно.",
+                "kk": "Маған сәл суық.",
+                "en": "I feel a bit cold."
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "病",
+                  "pinyin": "bìng",
+                  "translation": {
+                    "ru": "болезнь; болеть",
+                    "kk": "ауру; ауыру",
+                    "en": "illness; to be ill"
+                  }
+                },
+                {
+                  "hanzi": "生病",
+                  "pinyin": "shēng bìng",
+                  "translation": {
+                    "ru": "заболеть",
+                    "kk": "ауырып қалу",
+                    "en": "to fall ill"
+                  }
+                },
+                {
+                  "hanzi": "看病",
+                  "pinyin": "kàn bìng",
+                  "translation": {
+                    "ru": "идти к врачу",
+                    "kk": "дәрігерге көріну",
+                    "en": "to see a doctor"
+                  }
+                },
+                {
+                  "hanzi": "觉得",
+                  "pinyin": "juéde",
+                  "translation": {
+                    "ru": "считать, думать",
+                    "kk": "деп ойлау, санау",
+                    "en": "to think, to feel"
+                  }
+                },
+                {
+                  "hanzi": "有点儿",
+                  "pinyin": "yǒudiǎnr",
+                  "translation": {
+                    "ru": "немного (неприятно)",
+                    "kk": "сәл, аздап (жағымсыз)",
+                    "en": "a bit (unpleasantly)"
+                  }
+                },
+                {
+                  "hanzi": "非常",
+                  "pinyin": "fēicháng",
+                  "translation": {
+                    "ru": "очень, чрезвычайно",
+                    "kk": "өте, аса",
+                    "en": "very, extremely"
+                  }
+                },
+                {
+                  "hanzi": "还",
+                  "pinyin": "hái",
+                  "translation": {
+                    "ru": "ещё, всё ещё",
+                    "kk": "әлі, тағы",
+                    "en": "still, also"
+                  }
+                },
+                {
+                  "hanzi": "雨",
+                  "pinyin": "yǔ",
+                  "translation": {
+                    "ru": "дождь",
+                    "kk": "жаңбыр",
+                    "en": "rain"
+                  }
+                },
+                {
+                  "hanzi": "雪",
+                  "pinyin": "xuě",
+                  "translation": {
+                    "ru": "снег",
+                    "kk": "қар",
+                    "en": "snow"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "有点儿 и 一点儿",
+                "kk": "有点儿 мен 一点儿",
+                "en": "有点儿 and 一点儿"
+              },
+              "text": {
+                "ru": "有点儿 стоит перед признаком и говорит о неприятном: 有点儿冷 — холодновато, 有点儿贵 — дороговато. 一点儿 стоит после: 便宜一点儿 — подешевле. 觉得 вводит мнение или ощущение: 我觉得他生病了. 还 показывает, что ничего не изменилось: 他还在睡觉 — он всё ещё спит.",
+                "kk": "有点儿 сапаның алдында тұрып, жағымсыз нәрсе туралы айтады: 有点儿冷 — сәл суық, 有点儿贵 — сәл қымбат. 一点儿 кейін тұрады: 便宜一点儿 — арзандау. 觉得 пікір не сезімді білдіреді: 我觉得他生病了. 还 ештеңе өзгермегенін көрсетеді: 他还在睡觉 — ол әлі ұйықтап жатыр.",
+                "en": "有点儿 goes before an adjective and is about something unpleasant: 有点儿冷, a bit cold, 有点儿贵, a bit expensive. 一点儿 goes after: 便宜一点儿, a bit cheaper. 觉得 introduces an opinion or a feeling: 我觉得他生病了. 还 shows that nothing has changed: 他还在睡觉, he is still asleep."
+              },
+              "hanzi": "今天非常冷，外边还在下雪。",
+              "pinyin": "Jīntiān fēicháng lěng, wàibian hái zài xià xuě.",
+              "translation": {
+                "ru": "Сегодня очень холодно, на улице всё ещё идёт снег.",
+                "kk": "Бүгін өте суық, далада әлі қар жауып тұр.",
+                "en": "It is very cold today and it is still snowing outside."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你怎么了？\nB：我觉得有点儿冷，不想吃饭。\nA：你生病了！去医院看病吧。\nB：外边雨非常大。\nA：昨天下雪，今天下雨，天气真不好。你在家休息，我请医生来。\nB：谢谢！\nA：你还冷吗？\nB：还有点儿冷。",
+              "pinyin": "A: Nǐ zěnme le?\nB: Wǒ juéde yǒudiǎnr lěng, bù xiǎng chī fàn.\nA: Nǐ shēng bìng le! Qù yīyuàn kàn bìng ba.\nB: Wàibian yǔ fēicháng dà.\nA: Zuótiān xià xuě, jīntiān xià yǔ, tiānqì zhēn bù hǎo. Nǐ zài jiā xiūxi, wǒ qǐng yīshēng lái.\nB: Xièxie!\nA: Nǐ hái lěng ma?\nB: Hái yǒudiǎnr lěng.",
+              "translation": {
+                "ru": "A: Что с тобой?\nB: Мне холодновато, и есть не хочется.\nA: Ты заболел! Сходи в больницу к врачу.\nB: На улице очень сильный дождь.\nA: Вчера снег, сегодня дождь, погода и правда плохая. Отдыхай дома, я вызову врача.\nB: Спасибо!\nA: Тебе всё ещё холодно?\nB: Да, немного.",
+                "kk": "A: Саған не болды?\nB: Сәл тоңып тұрмын, тамаққа тәбетім жоқ.\nA: Ауырып қалыпсың! Ауруханаға барып, дәрігерге көрін.\nB: Далада жаңбыр өте қатты.\nA: Кеше қар, бүгін жаңбыр, ауа райы шынымен жаман. Үйде демал, дәрігер шақырамын.\nB: Рақмет!\nA: Әлі тоңып тұрсың ба?\nB: Иә, әлі сәл суық.",
+                "en": "A: What’s wrong?\nB: I feel a bit cold and don’t want to eat.\nA: You’re ill! Go to the hospital and see a doctor.\nB: It’s raining very hard outside.\nA: Snow yesterday, rain today, the weather is really bad. Rest at home and I’ll ask a doctor to come.\nB: Thank you!\nA: Are you still cold?\nB: Still a bit cold."
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-not-well-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "生病 — заболеть; 看病 — идти к врачу; 雨 — дождь; 雪 — снег.",
+                "kk": "生病 — ауырып қалу; 看病 — дәрігерге көріну; 雨 — жаңбыр; 雪 — қар.",
+                "en": "生病 — to fall ill; 看病 — to see a doctor; 雨 — rain; 雪 — snow."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "生病",
+                    "kk": "生病",
+                    "en": "生病"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "看病",
+                    "kk": "看病",
+                    "en": "看病"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "雨",
+                    "kk": "雨",
+                    "en": "雨"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "雪",
+                    "kk": "雪",
+                    "en": "雪"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "идти к врачу",
+                    "kk": "дәрігерге көріну",
+                    "en": "to see a doctor"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дождь",
+                    "kk": "жаңбыр",
+                    "en": "rain"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "снег",
+                    "kk": "қар",
+                    "en": "snow"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "заболеть",
+                    "kk": "ауырып қалу",
+                    "en": "to fall ill"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-not-well-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Эта одежда дороговата»?",
+                "kk": "«Мына киім сәл қымбат» қалай айтылады?",
+                "en": "How do you say “These clothes are a bit expensive”?"
+              },
+              "explanation": {
+                "ru": "有点儿 стоит перед признаком.",
+                "kk": "有点儿 сапаның алдында тұрады.",
+                "en": "有点儿 goes before the adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "这件衣服一点儿贵。",
+                    "kk": "这件衣服一点儿贵。",
+                    "en": "这件衣服一点儿贵。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "这件衣服有点儿贵。",
+                    "kk": "这件衣服有点儿贵。",
+                    "en": "这件衣服有点儿贵。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这件衣服贵有点儿。",
+                    "kk": "这件衣服贵有点儿。",
+                    "en": "这件衣服贵有点儿。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-not-well-order",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Я думаю, китайский очень красивый».",
+                "kk": "«Менің ойымша, қытай тілі өте әдемі» сөйлемін құрастырыңыз.",
+                "en": "Build “I think Chinese is very beautiful”."
+              },
+              "explanation": {
+                "ru": "После 觉得 идёт само мнение.",
+                "kk": "觉得 сөзінен кейін пікірдің өзі тұрады.",
+                "en": "The opinion itself follows 觉得."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w4",
+                  "text": {
+                    "ru": "漂亮",
+                    "kk": "漂亮",
+                    "en": "漂亮"
+                  }
+                },
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "非常",
+                    "kk": "非常",
+                    "en": "非常"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "汉语",
+                    "kk": "汉语",
+                    "en": "汉语"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "觉得",
+                    "kk": "觉得",
+                    "en": "觉得"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "我",
+                    "kk": "我",
+                    "en": "我"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            {
+              "id": "hsk30-not-well-gap",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Он всё ещё в больнице»: 他___在医院。",
+                "kk": "«Ол әлі ауруханада»: 他___在医院。",
+                "en": "“He is still in hospital”: 他___在医院。"
+              },
+              "explanation": {
+                "ru": "还 — всё ещё, стоит перед глаголом.",
+                "kk": "还 — әлі, етістіктің алдында тұрады.",
+                "en": "还 means still and goes before the verb."
+              },
+              "kind": "gap",
+              "accepted": [
+                "还"
+              ]
+            },
+            {
+              "id": "hsk30-not-well-input",
+              "topic": "health",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «считать, думать».",
+                "kk": "Иероглифпен жазыңыз: «деп ойлау, санау».",
+                "en": "Write in Chinese characters: “to think, to feel”."
+              },
+              "explanation": {
+                "ru": "觉得 (juéde) — считать, думать.",
+                "kk": "觉得 (juéde) — деп ойлау, санау.",
+                "en": "觉得 (juéde) — to think, to feel."
+              },
+              "kind": "input",
+              "accepted": [
+                "觉得"
+              ]
+            },
+            {
+              "id": "hsk30-not-well-reading",
+              "topic": "health",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 外边下雪了，非常冷。 Какая погода?",
+                "kk": "A: 外边下雪了，非常冷。 Ауа райы қандай?",
+                "en": "A: 外边下雪了，非常冷。 What is the weather like?"
+              },
+              "explanation": {
+                "ru": "下雪 — идёт снег, 非常冷 — очень холодно.",
+                "kk": "下雪 — қар жауып тұр, 非常冷 — өте суық.",
+                "en": "下雪 means it is snowing, 非常冷 very cold."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Дождь, но тепло",
+                    "kk": "Жаңбыр, бірақ жылы",
+                    "en": "Rainy but warm"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Жарко",
+                    "kk": "Ыстық",
+                    "en": "Hot"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Снег и очень холодно",
+                    "kk": "Қар жауып, өте суық",
+                    "en": "Snowy and very cold"
+                  }
+                }
+              ],
+              "correct": "o2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-free-time",
+      "draft": {
+        "title": {
+          "ru": "Песни, книги, игры",
+          "kk": "Ән, кітап, ойын",
+          "en": "Songs, books, fun"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: рассказать, чем вы занимаетесь в свободное время, и оценить песню или фильм.",
+                "kk": "Мақсат: бос уақытта не істейтініңізді айту, ән немесе фильмге баға беру.",
+                "en": "Goal: say what you do in your free time and give an opinion on a song or film."
+              },
+              "hanzi": "真好听！",
+              "pinyin": "Zhēn hǎotīng!",
+              "translation": {
+                "ru": "Как красиво звучит!",
+                "kk": "Қандай әуезді!",
+                "en": "That sounds lovely!"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "唱",
+                  "pinyin": "chàng",
+                  "translation": {
+                    "ru": "петь",
+                    "kk": "ән айту",
+                    "en": "to sing"
+                  }
+                },
+                {
+                  "hanzi": "歌",
+                  "pinyin": "gē",
+                  "translation": {
+                    "ru": "песня",
+                    "kk": "ән",
+                    "en": "song"
+                  }
+                },
+                {
+                  "hanzi": "好听",
+                  "pinyin": "hǎotīng",
+                  "translation": {
+                    "ru": "красиво звучащий",
+                    "kk": "әуезді, құлаққа жағымды",
+                    "en": "nice to hear"
+                  }
+                },
+                {
+                  "hanzi": "好看",
+                  "pinyin": "hǎokàn",
+                  "translation": {
+                    "ru": "красивый; интересный (о фильме, книге)",
+                    "kk": "әдемі; қызық (фильм, кітап туралы)",
+                    "en": "good-looking; good (of a film or book)"
+                  }
+                },
+                {
+                  "hanzi": "好玩儿",
+                  "pinyin": "hǎowánr",
+                  "translation": {
+                    "ru": "интересный, весёлый",
+                    "kk": "қызық, көңілді",
+                    "en": "fun"
+                  }
+                },
+                {
+                  "hanzi": "玩",
+                  "pinyin": "wán",
+                  "translation": {
+                    "ru": "играть, развлекаться",
+                    "kk": "ойнау, көңіл көтеру",
+                    "en": "to play, to have fun"
+                  }
+                },
+                {
+                  "hanzi": "听见",
+                  "pinyin": "tīngjiàn",
+                  "translation": {
+                    "ru": "услышать",
+                    "kk": "есту",
+                    "en": "to hear"
+                  }
+                },
+                {
+                  "hanzi": "读书",
+                  "pinyin": "dú shū",
+                  "translation": {
+                    "ru": "читать; учиться",
+                    "kk": "кітап оқу; оқу",
+                    "en": "to read; to study"
+                  }
+                },
+                {
+                  "hanzi": "字",
+                  "pinyin": "zì",
+                  "translation": {
+                    "ru": "иероглиф, знак",
+                    "kk": "иероглиф, таңба",
+                    "en": "character"
+                  }
+                },
+                {
+                  "hanzi": "汉字",
+                  "pinyin": "Hànzì",
+                  "translation": {
+                    "ru": "китайский иероглиф",
+                    "kk": "қытай иероглифі",
+                    "en": "Chinese character"
+                  }
+                },
+                {
+                  "hanzi": "中文",
+                  "pinyin": "zhōngwén",
+                  "translation": {
+                    "ru": "китайский язык",
+                    "kk": "қытай тілі",
+                    "en": "Chinese (language)"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "好 + глагол, 听 и 听见",
+                "kk": "好 + етістік, 听 және 听见",
+                "en": "好 + verb, 听 and 听见"
+              },
+              "text": {
+                "ru": "好 перед глаголом значит «приятно это делать»: 好听 — приятно слушать, 好看 — приятно смотреть, 好玩儿 — весело. 听 — слушать, 听见 — услышать, то есть получить результат; так же 看 и 看见. Отрицание результата в прошлом — 没: 我没听见 — я не услышал. «Уметь петь» — 会唱歌.",
+                "kk": "Етістік алдындағы 好 «соны істеу жағымды» дегенді білдіреді: 好听 — тыңдауға жағымды, 好看 — көруге жағымды, 好玩儿 — көңілді. 听 — тыңдау, 听见 — есту, яғни нәтиже; 看 мен 看见 де солай. Өткендегі нәтижені 没 жоққа шығарады: 我没听见 — естімедім. «Ән айта білу» — 会唱歌.",
+                "en": "好 before a verb means that doing it is pleasant: 好听 is nice to hear, 好看 nice to look at, 好玩儿 fun. 听 is to listen, 听见 to hear, that is, the result; 看 and 看见 work the same way. A result in the past is denied with 没: 我没听见, I didn’t hear. To be able to sing is 会唱歌."
+              },
+              "hanzi": "中文歌真好听，你会唱吗？",
+              "pinyin": "Zhōngwén gē zhēn hǎotīng, nǐ huì chàng ma?",
+              "translation": {
+                "ru": "Китайские песни такие красивые, ты умеешь их петь?",
+                "kk": "Қытай әндері шынымен әуезді, сен айта аласың ба?",
+                "en": "Chinese songs sound lovely. Can you sing them?"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：你听见了吗？谁在唱歌？\nB：是我的同学，她在唱中文歌。\nA：真好听！你也会唱吗？\nB：会一点儿。你星期天做什么？\nA：我在家读书，写汉字。\nB：和我们去玩吧！那里很好看，也非常好玩儿。\nA：好！",
+              "pinyin": "A: Nǐ tīngjiàn le ma? Shéi zài chàng gē?\nB: Shì wǒ de tóngxué, tā zài chàng zhōngwén gē.\nA: Zhēn hǎotīng! Nǐ yě huì chàng ma?\nB: Huì yìdiǎnr. Nǐ xīngqītiān zuò shénme?\nA: Wǒ zài jiā dú shū, xiě Hànzì.\nB: Hé wǒmen qù wán ba! Nàlǐ hěn hǎokàn, yě fēicháng hǎowánr.\nA: Hǎo!",
+              "translation": {
+                "ru": "A: Слышишь? Кто это поёт?\nB: Моя одноклассница, она поёт китайскую песню.\nA: Как красиво! Ты тоже умеешь петь?\nB: Немного. Что ты делаешь в воскресенье?\nA: Дома читаю и пишу иероглифы.\nB: Пойдём гулять с нами! Там красиво и очень весело.\nA: Давай!",
+                "kk": "A: Естідің бе? Кім ән айтып жатыр?\nB: Менің сыныптасым, ол қытайша ән айтып жатыр.\nA: Қандай әуезді! Сен де ән айта аласың ба?\nB: Аздап. Жексенбіде не істейсің?\nA: Үйде кітап оқып, иероглиф жазамын.\nB: Бізбен бірге серуенге бар! Ол жер әдемі әрі өте көңілді.\nA: Жарайды!",
+                "en": "A: Do you hear that? Who is singing?\nB: It’s my classmate, she’s singing a Chinese song.\nA: Lovely! Can you sing too?\nB: A little. What are you doing on Sunday?\nA: I’ll be at home reading and writing characters.\nB: Come out with us! It’s beautiful there and a lot of fun.\nA: OK!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-free-time-match",
+              "topic": "hobbies",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "唱 — петь; 玩 — играть, развлекаться; 听见 — услышать; 读书 — читать; учиться.",
+                "kk": "唱 — ән айту; 玩 — ойнау, көңіл көтеру; 听见 — есту; 读书 — кітап оқу; оқу.",
+                "en": "唱 — to sing; 玩 — to play, to have fun; 听见 — to hear; 读书 — to read; to study."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "唱",
+                    "kk": "唱",
+                    "en": "唱"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "玩",
+                    "kk": "玩",
+                    "en": "玩"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "听见",
+                    "kk": "听见",
+                    "en": "听见"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "读书",
+                    "kk": "读书",
+                    "en": "读书"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "играть, развлекаться",
+                    "kk": "ойнау, көңіл көтеру",
+                    "en": "to play, to have fun"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "услышать",
+                    "kk": "есту",
+                    "en": "to hear"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "читать; учиться",
+                    "kk": "кітап оқу; оқу",
+                    "en": "to read; to study"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "петь",
+                    "kk": "ән айту",
+                    "en": "to sing"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-free-time-grammar",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Что сказать о приятных песнях?",
+                "kk": "Әуезді әндер туралы не айтасыз?",
+                "en": "What do you say about nice songs?"
+              },
+              "explanation": {
+                "ru": "Песни слушают, поэтому 好听.",
+                "kk": "Әндер тыңдалады, сондықтан 好听.",
+                "en": "You listen to songs, so 好听."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "这些歌很好吃。",
+                    "kk": "这些歌很好吃。",
+                    "en": "这些歌很好吃。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "这些歌很好听。",
+                    "kk": "这些歌很好听。",
+                    "en": "这些歌很好听。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这些歌很好看。",
+                    "kk": "这些歌很好看。",
+                    "en": "这些歌很好看。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-free-time-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дети играют на улице».",
+                "kk": "«Балалар далада ойнап жүр» сөйлемін құрастырыңыз.",
+                "en": "Build “The children are playing outside”."
+              },
+              "explanation": {
+                "ru": "Место с 在 стоит перед глаголом.",
+                "kk": "在 бар орын етістіктің алдында тұрады.",
+                "en": "The place with 在 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "玩",
+                    "kk": "玩",
+                    "en": "玩"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "外边",
+                    "kk": "外边",
+                    "en": "外边"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "孩子们",
+                    "kk": "孩子们",
+                    "en": "孩子们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-free-time-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не услышал»: 我没听___。",
+                "kk": "«Мен естімедім»: 我没听___。",
+                "en": "“I didn’t hear”: 我没听___。"
+              },
+              "explanation": {
+                "ru": "见 показывает результат: 听见, 看见.",
+                "kk": "见 нәтижені көрсетеді: 听见, 看见.",
+                "en": "见 shows the result: 听见, 看见."
+              },
+              "kind": "gap",
+              "accepted": [
+                "见"
+              ]
+            },
+            {
+              "id": "hsk30-free-time-input",
+              "topic": "hobbies",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «китайский иероглиф».",
+                "kk": "Иероглифпен жазыңыз: «қытай иероглифі».",
+                "en": "Write in Chinese characters: “Chinese character”."
+              },
+              "explanation": {
+                "ru": "汉字 (Hànzì) — китайский иероглиф.",
+                "kk": "汉字 (Hànzì) — қытай иероглифі.",
+                "en": "汉字 (Hànzì) — Chinese character."
+              },
+              "kind": "input",
+              "accepted": [
+                "汉字"
+              ]
+            },
+            {
+              "id": "hsk30-free-time-reading",
+              "topic": "hobbies",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 这本书很好看，我今天看了三个小时。 Что A думает о книге?",
+                "kk": "A: 这本书很好看，我今天看了三个小时。 A кітап туралы не ойлайды?",
+                "en": "A: 这本书很好看，我今天看了三个小时。 What does A think of the book?"
+              },
+              "explanation": {
+                "ru": "О книге и фильме 好看 значит «интересный».",
+                "kk": "Кітап пен фильм туралы 好看 «қызық» дегенді білдіреді.",
+                "en": "Of a book or film, 好看 means good, interesting."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Она интересная",
+                    "kk": "Кітап қызық",
+                    "en": "It is good"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Она дорогая",
+                    "kk": "Кітап қымбат",
+                    "en": "It is expensive"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Она скучная",
+                    "kk": "Кітап қызықсыз",
+                    "en": "It is boring"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-meet-up",
+      "draft": {
+        "title": {
+          "ru": "Едем и встречаемся",
+          "kk": "Барамыз және кездесеміз",
+          "en": "Getting there and meeting up"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Цель и порядок работы",
+                "kk": "Мақсат және жұмыс реті",
+                "en": "Goal and sequence"
+              },
+              "text": {
+                "ru": "Цель: договориться о времени и месте встречи и решить, на чём ехать.",
+                "kk": "Мақсат: кездесу уақыты мен орнын келісу және немен баратынын шешу.",
+                "en": "Goal: agree when and where to meet and decide how to get there."
+              },
+              "hanzi": "我们几点见？",
+              "pinyin": "Wǒmen jǐ diǎn jiàn?",
+              "translation": {
+                "ru": "Во сколько встречаемся?",
+                "kk": "Сағат нешеде кездесеміз?",
+                "en": "What time shall we meet?"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Новые слова",
+                "kk": "Жаңа сөздер",
+                "en": "New words"
+              },
+              "words": [
+                {
+                  "hanzi": "车",
+                  "pinyin": "chē",
+                  "translation": {
+                    "ru": "машина, транспорт",
+                    "kk": "көлік",
+                    "en": "car, vehicle"
+                  }
+                },
+                {
+                  "hanzi": "火车",
+                  "pinyin": "huǒchē",
+                  "translation": {
+                    "ru": "поезд",
+                    "kk": "пойыз",
+                    "en": "train"
+                  }
+                },
+                {
+                  "hanzi": "开车",
+                  "pinyin": "kāi chē",
+                  "translation": {
+                    "ru": "вести машину",
+                    "kk": "көлік жүргізу",
+                    "en": "to drive"
+                  }
+                },
+                {
+                  "hanzi": "到",
+                  "pinyin": "dào",
+                  "translation": {
+                    "ru": "до; прибывать",
+                    "kk": "-ға/-ге дейін; жету",
+                    "en": "to, until; to arrive"
+                  }
+                },
+                {
+                  "hanzi": "见",
+                  "pinyin": "jiàn",
+                  "translation": {
+                    "ru": "видеться, встречаться",
+                    "kk": "көрісу, кездесу",
+                    "en": "to see, to meet"
+                  }
+                },
+                {
+                  "hanzi": "时间",
+                  "pinyin": "shíjiān",
+                  "translation": {
+                    "ru": "время",
+                    "kk": "уақыт",
+                    "en": "time"
+                  }
+                },
+                {
+                  "hanzi": "电影院",
+                  "pinyin": "diànyǐngyuàn",
+                  "translation": {
+                    "ru": "кинотеатр",
+                    "kk": "кинотеатр",
+                    "en": "cinema"
+                  }
+                },
+                {
+                  "hanzi": "再",
+                  "pinyin": "zài",
+                  "translation": {
+                    "ru": "ещё раз, снова",
+                    "kk": "тағы, қайтадан",
+                    "en": "again, one more"
+                  }
+                },
+                {
+                  "hanzi": "不要",
+                  "pinyin": "búyào",
+                  "translation": {
+                    "ru": "не надо, не нужно",
+                    "kk": "керек емес, істеме",
+                    "en": "don’t; not to want"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "到, 再 и 不要",
+                "kk": "到, 再 және 不要",
+                "en": "到, 再 and 不要"
+              },
+              "text": {
+                "ru": "到 — прибыть: 火车六点到. С двумя точками времени — «с… до…»: 八点到十点. 再 — ещё раз в будущем: 明天再来 — приходи ещё завтра. 先……再…… — сначала… потом…: 先吃饭，再看电影. 不要 + глагол — просьба не делать: 不要说话 — не разговаривайте.",
+                "kk": "到 — жету: 火车六点到. Екі уақыт арасында — «-дан… -ға дейін»: 八点到十点. 再 — болашақта тағы бір рет: 明天再来 — ертең тағы кел. 先……再…… — алдымен… содан кейін…: 先吃饭，再看电影. 不要 + етістік — істемеуді өтіну: 不要说话 — сөйлемеңіз.",
+                "en": "到 is to arrive: 火车六点到. Between two times it means from… to…: 八点到十点. 再 is again, in the future: 明天再来, come again tomorrow. 先……再…… is first… then…: 先吃饭，再看电影. 不要 + verb asks someone not to do something: 不要说话, don’t talk."
+              },
+              "hanzi": "我们几点见？　六点在电影院前面见。",
+              "pinyin": "Wǒmen jǐ diǎn jiàn?　Liù diǎn zài diànyǐngyuàn qiánmiàn jiàn.",
+              "translation": {
+                "ru": "Во сколько встречаемся?　В шесть перед кинотеатром.",
+                "kk": "Нешеде кездесеміз?　Алтыда кинотеатрдың алдында.",
+                "en": "What time shall we meet?　At six in front of the cinema."
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Диалог",
+                "kk": "Диалог",
+                "en": "Dialogue"
+              },
+              "text": {
+                "ru": "Прочитайте диалог по ролям вслух, затем замените слова своими.",
+                "kk": "Диалогты рөлге бөліп дауыстап оқыңыз, содан кейін сөздерді өзіңізше ауыстырыңыз.",
+                "en": "Read the dialogue aloud in roles, then swap in your own words."
+              },
+              "hanzi": "A：今天晚上你有时间吗？我们去看电影吧。\nB：有。我坐火车，六点到北京。我们在哪儿见？\nA：在电影院前面见。我开车去。\nB：不要开车，那里车太多。你坐出租车吧。\nA：好。我们先吃饭，再看电影。\nB：好，晚上见！",
+              "pinyin": "A: Jīntiān wǎnshang nǐ yǒu shíjiān ma? Wǒmen qù kàn diànyǐng ba.\nB: Yǒu. Wǒ zuò huǒchē, liù diǎn dào Běijīng. Wǒmen zài nǎr jiàn?\nA: Zài diànyǐngyuàn qiánmiàn jiàn. Wǒ kāi chē qù.\nB: Búyào kāi chē, nàlǐ chē tài duō. Nǐ zuò chūzūchē ba.\nA: Hǎo. Wǒmen xiān chī fàn, zài kàn diànyǐng.\nB: Hǎo, wǎnshang jiàn!",
+              "translation": {
+                "ru": "A: У тебя есть время сегодня вечером? Пойдём в кино.\nB: Есть. Я еду поездом, буду в Пекине в шесть. Где встретимся?\nA: Перед кинотеатром. Я приеду на машине.\nB: Не надо на машине, там слишком много машин. Возьми такси.\nA: Хорошо. Сначала поедим, потом посмотрим фильм.\nB: Хорошо, до вечера!",
+                "kk": "A: Бүгін кешке уақытың бар ма? Киноға барайық.\nB: Бар. Пойызбен келемін, Бейжіңге алтыда жетемін. Қайда кездесеміз?\nA: Кинотеатрдың алдында. Мен көлікпен барамын.\nB: Көлікпен барма, ол жерде көлік тым көп. Таксиге отыр.\nA: Жарайды. Алдымен тамақтанып, содан кейін кино көреміз.\nB: Жақсы, кешке көріскенше!",
+                "en": "A: Do you have time this evening? Let’s go to the cinema.\nB: Yes. I’m taking the train and get to Beijing at six. Where shall we meet?\nA: In front of the cinema. I’ll drive there.\nB: Don’t drive, there are too many cars there. Take a taxi.\nA: OK. First we’ll eat, then watch the film.\nB: OK, see you this evening!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-meet-up-match",
+              "topic": "transport",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "火车 — поезд; 开车 — вести машину; 时间 — время; 电影院 — кинотеатр.",
+                "kk": "火车 — пойыз; 开车 — көлік жүргізу; 时间 — уақыт; 电影院 — кинотеатр.",
+                "en": "火车 — train; 开车 — to drive; 时间 — time; 电影院 — cinema."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "火车",
+                    "kk": "火车",
+                    "en": "火车"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "开车",
+                    "kk": "开车",
+                    "en": "开车"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "时间",
+                    "kk": "时间",
+                    "en": "时间"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "电影院",
+                    "kk": "电影院",
+                    "en": "电影院"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вести машину",
+                    "kk": "көлік жүргізу",
+                    "en": "to drive"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "время",
+                    "kk": "уақыт",
+                    "en": "time"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "кинотеатр",
+                    "kk": "кинотеатр",
+                    "en": "cinema"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "поезд",
+                    "kk": "пойыз",
+                    "en": "train"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-meet-up-grammar",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как попросить «Не разговаривайте»?",
+                "kk": "«Сөйлемеңіз» деп қалай айтасыз?",
+                "en": "How do you ask someone not to talk?"
+              },
+              "explanation": {
+                "ru": "不要 стоит перед глаголом: 不要说话.",
+                "kk": "不要 етістіктің алдында тұрады: 不要说话.",
+                "en": "不要 goes before the verb: 不要说话."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "没有说话。",
+                    "kk": "没有说话。",
+                    "en": "没有说话。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "说话不要。",
+                    "kk": "说话不要。",
+                    "en": "说话不要。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "不要说话。",
+                    "kk": "不要说话。",
+                    "en": "不要说话。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-meet-up-order",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Поезд прибывает в девять часов утра».",
+                "kk": "«Пойыз таңғы тоғызда келеді» сөйлемін құрастырыңыз.",
+                "en": "Build “The train arrives at nine in the morning”."
+              },
+              "explanation": {
+                "ru": "Время стоит перед глаголом 到.",
+                "kk": "Уақыт 到 етістігінің алдында тұрады.",
+                "en": "The time goes before the verb 到."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "到",
+                    "kk": "到",
+                    "en": "到"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "九点",
+                    "kk": "九点",
+                    "en": "九点"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "早上",
+                    "kk": "早上",
+                    "en": "早上"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "火车",
+                    "kk": "火车",
+                    "en": "火车"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-meet-up-gap",
+              "topic": "transport",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сначала пьём чай, потом едим»: 我们先喝茶，___吃饭。",
+                "kk": "«Алдымен шай ішеміз, содан кейін тамақ жейміз»: 我们先喝茶，___吃饭。",
+                "en": "“First we drink tea, then we eat”: 我们先喝茶，___吃饭。"
+              },
+              "explanation": {
+                "ru": "先……再…… — сначала… потом….",
+                "kk": "先……再…… — алдымен… содан кейін….",
+                "en": "先……再…… means first… then…."
+              },
+              "kind": "gap",
+              "accepted": [
+                "再"
+              ]
+            },
+            {
+              "id": "hsk30-meet-up-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «поезд».",
+                "kk": "Иероглифпен жазыңыз: «пойыз».",
+                "en": "Write in Chinese characters: “train”."
+              },
+              "explanation": {
+                "ru": "火车 (huǒchē) — поезд.",
+                "kk": "火车 (huǒchē) — пойыз.",
+                "en": "火车 (huǒchē) — train."
+              },
+              "kind": "input",
+              "accepted": [
+                "火车"
+              ]
+            },
+            {
+              "id": "hsk30-meet-up-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我今天没有时间，我们明天再去吧。 Когда предлагает пойти A?",
+                "kk": "A: 我今天没有时间，我们明天再去吧。 A қашан баруды ұсынады?",
+                "en": "A: 我今天没有时间，我们明天再去吧。 When does A suggest going?"
+              },
+              "explanation": {
+                "ru": "今天没有时间 — сегодня нет времени; 明天再去 — пойдём завтра.",
+                "kk": "今天没有时间 — бүгін уақыт жоқ; 明天再去 — ертең барайық.",
+                "en": "今天没有时间 means no time today; 明天再去, let’s go tomorrow."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сегодня",
+                    "kk": "Бүгін",
+                    "en": "Today"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Завтра",
+                    "kk": "Ертең",
+                    "en": "Tomorrow"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вчера",
+                    "kk": "Кеше",
+                    "en": "Yesterday"
+                  }
+                }
+              ],
+              "correct": "o1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hsk30-module3-test",
+      "draft": {
+        "title": {
+          "ru": "Итоговый тест: HSK 3.0, модуль 3",
+          "kk": "Қорытынды тест: HSK 3.0, 3-модуль",
+          "en": "Final quiz: HSK 3.0, module 3"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий по урокам 11–15 раздела HSK 3.0: еда, магазины, самочувствие, отдых и встречи. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK 3.0.",
+                "kk": "Тестте HSK 3.0 бөлімінің 11–15 сабақтары бойынша 10 тапсырма бар: тамақ, дүкендер, көңіл күй, демалыс және кездесу. Өту үшін 8 дұрыс жауап (80%) қажет. Бұл HSK 3.0 емтиханы емес, оқу модулінің тесті.",
+                "en": "The quiz has 10 questions on lessons 11–15 of the HSK 3.0 section: food, shops, health, free time and meeting up. You need 8 correct answers (80%) to pass. This is a module quiz, not an HSK 3.0 exam."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "hsk30-meals-grammar",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как попросить «Мне хлеб»?",
+                "kk": "«Маған нан керек» деп қалай сұрайсыз?",
+                "en": "How do you ask for bread?"
+              },
+              "explanation": {
+                "ru": "要 + предмет: 我要面包.",
+                "kk": "要 + зат: 我要面包.",
+                "en": "要 + noun: 我要面包."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "我好吃面包。",
+                    "kk": "我好吃面包。",
+                    "en": "我好吃面包。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "我面包要。",
+                    "kk": "我面包要。",
+                    "en": "我面包要。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "我要面包。",
+                    "kk": "我要面包。",
+                    "en": "我要面包。"
+                  }
+                }
+              ],
+              "correct": "o2"
+            },
+            {
+              "id": "hsk30-meals-order",
+              "topic": "food",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Мама готовит дома ужин».",
+                "kk": "«Анам үйде кешкі ас пісіреді» сөйлемін құрастырыңыз.",
+                "en": "Build “Mum cooks dinner at home”."
+              },
+              "explanation": {
+                "ru": "Место с 在 стоит перед глаголом 做.",
+                "kk": "在 бар орын 做 етістігінің алдында тұрады.",
+                "en": "The place with 在 goes before the verb 做."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "晚饭",
+                    "kk": "晚饭",
+                    "en": "晚饭"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "做",
+                    "kk": "做",
+                    "en": "做"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在家",
+                    "kk": "在家",
+                    "en": "在家"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "妈妈",
+                    "kk": "妈妈",
+                    "en": "妈妈"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-shops-gap",
+              "topic": "shopping",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Сегодня правда холодно!»: 今天___冷！",
+                "kk": "«Бүгін шынымен суық!»: 今天___冷！",
+                "en": "“It’s really cold today!”: 今天___冷！"
+              },
+              "explanation": {
+                "ru": "真 + признак выражает чувство: 真冷！",
+                "kk": "真 + сапа сезімді білдіреді: 真冷！",
+                "en": "真 + adjective shows feeling: 真冷！"
+              },
+              "kind": "gap",
+              "accepted": [
+                "真",
+                "很",
+                "太"
+              ]
+            },
+            {
+              "id": "hsk30-shops-reading",
+              "topic": "shopping",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 书店在超市后面。 Что находится перед книжным?",
+                "kk": "A: 书店在超市后面。 Кітап дүкенінің алдында не бар?",
+                "en": "A: 书店在超市后面。 What is in front of the bookshop?"
+              },
+              "explanation": {
+                "ru": "Книжный за супермаркетом, значит, супермаркет перед ним.",
+                "kk": "Кітап дүкені супермаркеттің артында, демек супермаркет оның алдында.",
+                "en": "The bookshop is behind the supermarket, so the supermarket is in front of it."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Школа",
+                    "kk": "Мектеп",
+                    "en": "A school"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Супермаркет",
+                    "kk": "Супермаркет",
+                    "en": "A supermarket"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Больница",
+                    "kk": "Аурухана",
+                    "en": "A hospital"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-not-well-match",
+              "topic": "health",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте слова и переводы.",
+                "kk": "Сөздер мен аудармаларды сәйкестендіріңіз.",
+                "en": "Match the words and translations."
+              },
+              "explanation": {
+                "ru": "生病 — заболеть; 看病 — идти к врачу; 雨 — дождь; 雪 — снег.",
+                "kk": "生病 — ауырып қалу; 看病 — дәрігерге көріну; 雨 — жаңбыр; 雪 — қар.",
+                "en": "生病 — to fall ill; 看病 — to see a doctor; 雨 — rain; 雪 — snow."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "生病",
+                    "kk": "生病",
+                    "en": "生病"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "看病",
+                    "kk": "看病",
+                    "en": "看病"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "雨",
+                    "kk": "雨",
+                    "en": "雨"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "雪",
+                    "kk": "雪",
+                    "en": "雪"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "идти к врачу",
+                    "kk": "дәрігерге көріну",
+                    "en": "to see a doctor"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "дождь",
+                    "kk": "жаңбыр",
+                    "en": "rain"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "снег",
+                    "kk": "қар",
+                    "en": "snow"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "заболеть",
+                    "kk": "ауырып қалу",
+                    "en": "to fall ill"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "hsk30-not-well-grammar",
+              "topic": "health",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Как сказать «Эта одежда дороговата»?",
+                "kk": "«Мына киім сәл қымбат» қалай айтылады?",
+                "en": "How do you say “These clothes are a bit expensive”?"
+              },
+              "explanation": {
+                "ru": "有点儿 стоит перед признаком.",
+                "kk": "有点儿 сапаның алдында тұрады.",
+                "en": "有点儿 goes before the adjective."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "这件衣服一点儿贵。",
+                    "kk": "这件衣服一点儿贵。",
+                    "en": "这件衣服一点儿贵。"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "这件衣服有点儿贵。",
+                    "kk": "这件衣服有点儿贵。",
+                    "en": "这件衣服有点儿贵。"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "这件衣服贵有点儿。",
+                    "kk": "这件衣服贵有点儿。",
+                    "en": "这件衣服贵有点儿。"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-free-time-order",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "Соберите «Дети играют на улице».",
+                "kk": "«Балалар далада ойнап жүр» сөйлемін құрастырыңыз.",
+                "en": "Build “The children are playing outside”."
+              },
+              "explanation": {
+                "ru": "Место с 在 стоит перед глаголом.",
+                "kk": "在 бар орын етістіктің алдында тұрады.",
+                "en": "The place with 在 goes before the verb."
+              },
+              "kind": "order",
+              "options": [
+                {
+                  "id": "w3",
+                  "text": {
+                    "ru": "玩",
+                    "kk": "玩",
+                    "en": "玩"
+                  }
+                },
+                {
+                  "id": "w2",
+                  "text": {
+                    "ru": "外边",
+                    "kk": "外边",
+                    "en": "外边"
+                  }
+                },
+                {
+                  "id": "w1",
+                  "text": {
+                    "ru": "在",
+                    "kk": "在",
+                    "en": "在"
+                  }
+                },
+                {
+                  "id": "w0",
+                  "text": {
+                    "ru": "孩子们",
+                    "kk": "孩子们",
+                    "en": "孩子们"
+                  }
+                }
+              ],
+              "correct": [
+                "w0",
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            {
+              "id": "hsk30-free-time-gap",
+              "topic": "hobbies",
+              "skill": "grammar",
+              "prompt": {
+                "ru": "«Я не услышал»: 我没听___。",
+                "kk": "«Мен естімедім»: 我没听___。",
+                "en": "“I didn’t hear”: 我没听___。"
+              },
+              "explanation": {
+                "ru": "见 показывает результат: 听见, 看见.",
+                "kk": "见 нәтижені көрсетеді: 听见, 看见.",
+                "en": "见 shows the result: 听见, 看见."
+              },
+              "kind": "gap",
+              "accepted": [
+                "见"
+              ]
+            },
+            {
+              "id": "hsk30-meet-up-reading",
+              "topic": "transport",
+              "skill": "reading",
+              "prompt": {
+                "ru": "A: 我今天没有时间，我们明天再去吧。 Когда предлагает пойти A?",
+                "kk": "A: 我今天没有时间，我们明天再去吧。 A қашан баруды ұсынады?",
+                "en": "A: 我今天没有时间，我们明天再去吧。 When does A suggest going?"
+              },
+              "explanation": {
+                "ru": "今天没有时间 — сегодня нет времени; 明天再去 — пойдём завтра.",
+                "kk": "今天没有时间 — бүгін уақыт жоқ; 明天再去 — ертең барайық.",
+                "en": "今天没有时间 means no time today; 明天再去, let’s go tomorrow."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Сегодня",
+                    "kk": "Бүгін",
+                    "en": "Today"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Завтра",
+                    "kk": "Ертең",
+                    "en": "Tomorrow"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Вчера",
+                    "kk": "Кеше",
+                    "en": "Yesterday"
+                  }
+                }
+              ],
+              "correct": "o1"
+            },
+            {
+              "id": "hsk30-meet-up-input",
+              "topic": "transport",
+              "skill": "writing",
+              "prompt": {
+                "ru": "Напишите иероглифами: «поезд».",
+                "kk": "Иероглифпен жазыңыз: «пойыз».",
+                "en": "Write in Chinese characters: “train”."
+              },
+              "explanation": {
+                "ru": "火车 (huǒchē) — поезд.",
+                "kk": "火车 (huǒchē) — пойыз.",
+                "en": "火车 (huǒchē) — train."
+              },
+              "kind": "input",
+              "accepted": [
+                "火车"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

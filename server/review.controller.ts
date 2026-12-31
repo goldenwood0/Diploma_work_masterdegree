@@ -8,10 +8,11 @@ import { SessionGuard, type AuthRequest } from './security.js';
 import { parse } from './validation.js';
 import { digest } from './passwords.js';
 import { collectWords, canRate, nextIntervals, ratingSchema, schedule, publishedWords, isKnown, wordSchema } from './review.service.js';
-import { toCourseLanguage } from './course-language.js';
+import { toCourseLanguage, toHskProgram } from './course-language.js';
 
 // Cards, dictionary and the daily limit of new cards are separate for every course language.
 const learning = (req: AuthRequest) => toCourseLanguage(req.session!.user.settings?.learningLanguage);
+const program = (req: AuthRequest) => toHskProgram(req.session!.user.settings?.hskProgram);
 
 @Controller('reviews')
 @UseGuards(SessionGuard)
@@ -28,7 +29,7 @@ export class ReviewController {
     const userId = req.session!.user.id;
     // A new test supersedes old unfinished tests for this account.
     for (const [id, test] of this.tests) if (test.userId === userId && !test.pending) this.tests.delete(id);
-    const words = await publishedWords(this.db, learning(req));
+    const words = await publishedWords(this.db, learning(req), program(req));
     const { questions, tested } = makeVocabularyQuestions(words, [...new Set(input.keys)], input.language);
     if (!questions.length) throw new BadRequestException('Недостаточно данных для теста.');
     const id = randomUUID(); const expires = now + 20 * 60_000;
@@ -65,7 +66,7 @@ export class ReviewController {
   @Get('vocabulary')
   async vocabulary(@Req() req: AuthRequest) {
     const language = learning(req);
-    const words = await publishedWords(this.db, language);
+    const words = await publishedWords(this.db, language, program(req));
     const cards = await this.db.reviewCard.findMany({ where: { userId: req.session!.user.id, language } });
     const byKey = new Map(cards.map(card => [card.wordKey, card]));
     for (const card of cards) {
@@ -86,7 +87,7 @@ export class ReviewController {
     try {
       return await this.db.$transaction(async db => {
         const card = await db.reviewCard.findUnique({ where: { userId_wordKey: { userId, wordKey: input.key } } });
-        const word = card ? wordSchema.parse(card.content) : (await publishedWords(db, learning(req))).get(input.key);
+        const word = card ? wordSchema.parse(card.content) : (await publishedWords(db, learning(req), program(req))).get(input.key);
         if (!word) throw new NotFoundException('Слово недоступно.');
         // Personal metadata in the existing JSON document; no schema migration or fabricated review event.
         const content = { ...(card?.content as Record<string, Prisma.JsonValue> ?? word), knowledge: { status: input.known ? 'known' : 'learning', source: 'manual' } };

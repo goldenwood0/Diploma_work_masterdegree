@@ -230,6 +230,18 @@ try {
         update: {},
         create: { id: `hsk${number}-main`, levelId: `hsk-${number}`, position: 0, title },
       })
+    // HSK 3.0 only: the level 1 words that the 2015 lessons do not teach (docs/hsk30-content).
+    await tx.courseUnit.upsert({
+      where: { id: "hsk30-level1" },
+      update: {},
+      create: {
+        id: "hsk30-level1",
+        levelId: "hsk-1",
+        position: 1,
+        program: "hsk3",
+        title: l("Новые слова HSK 3.0", "HSK 3.0 жаңа сөздері", "New words of HSK 3.0"),
+      },
+    })
     let prerequisiteId: string | null = null
     for (const [position, lesson] of lessons.entries()) {
       const stored: { id: string } = await tx.lesson.upsert({

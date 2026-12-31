@@ -1169,6 +1169,36 @@ test('course languages keep the catalog, dictionary, cards and daily limit apart
   } finally { await db.curriculum.deleteMany({ where: { id: ja } }); }
 });
 
+test('the HSK program picks the lessons, the dictionary and the word count, and keeps the progress', async () => {
+  const added = `${fixture}-hsk3`;
+  const choose = (body: object, cookie = session) => api.patch('/api/profile/hsk-program').set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
+  const units = async (cookie = session) => (await get('catalog', cookie).expect(200)).body.curricula.find((c: any) => c.id === fixture).levels[0].units.map((u: any) => u.id);
+  const keys = async () => (await api.get('/api/reviews/vocabulary').set('Cookie', session).expect(200)).body.words.map((w: any) => w.key);
+  const words = async () => (await get('card').expect(200)).body.courses.find((c: any) => c.id === fixture).totalWords;
+  try {
+    const base = await db.courseUnit.findFirstOrThrow({ where: { level: { curriculumId: fixture } }, select: { id: true, levelId: true } });
+    await db.lessonBlock.update({ where: { id: blocks[0] }, data: { kind: 'vocabulary', content: { words: [{ hanzi: '龘', pinyin: 'dá', translation: title }] } } });
+    await db.courseUnit.create({ data: { id: added, levelId: base.levelId, position: 90, title, program: 'hsk3' } });
+    const lesson = await db.lesson.create({ data: { slug: added, unitId: added, position: 0, title, published: true, blocks: { create: { position: 0, kind: 'vocabulary', content: { title, words: [{ hanzi: '龖', pinyin: 'dá', translation: title }] } } } }, include: { blocks: true } });
+    // HSK 3.0 is the default, also for an account without saved settings.
+    assert.deepEqual(await units(), [base.id, added]); assert.deepEqual(await units(other), [base.id, added]);
+    assert.ok((await keys()).includes('龖|dá')); assert.equal(await words(), 2);
+
+    await choose({ hskProgram: 'hsk4' }).expect(400);
+    assert.equal((await choose({ hskProgram: 'hsk2015' }).expect(200)).body.user.settings.hskProgram, 'hsk2015');
+    assert.deepEqual(await units(), [base.id]); assert.deepEqual(await units(other), [base.id, added]);
+    assert.ok((await keys()).includes('龘|dá')); assert.ok(!(await keys()).includes('龖|dá')); assert.equal(await words(), 1);
+
+    await choose({ hskProgram: 'hsk3' }).expect(200);
+    await put(added, { blockId: lesson.blocks[0].id, revision: 1 }).expect(200);
+    await choose({ hskProgram: 'hsk2015' }).expect(200);
+    assert.deepEqual(await units(), [base.id]);
+    await choose({ hskProgram: 'hsk3' }).expect(200);
+    const back = (await get('catalog').expect(200)).body.curricula.find((c: any) => c.id === fixture).levels[0].units.find((u: any) => u.id === added);
+    assert.ok(back.lessons[0].progress.completedAt);
+  } finally { await db.courseUnit.deleteMany({ where: { id: added } }); }
+});
+
 test('a card link is opt-in, hides the account and makes friends only by consent', async () => {
   const call = (method: 'post' | 'put' | 'delete', path: string, body?: object, cookie = session) => api[method](`/api/learning/card${path}`).set('Cookie', cookie).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').send(body);
   const nick = (nickname: string, cookie: string) => call('put', '', { nickname, avatar: 'fox', photo: null }, cookie).expect(200);

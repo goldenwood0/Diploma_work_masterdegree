@@ -71,10 +71,11 @@ export function lesson({ slug, topic, title, goal: [goalText, goalPhrase], words
 
 // Module test: two exercises from each of the module's five lessons, all kinds covered.
 const testPicks = [['grammar', 'order'], ['gap', 'reading'], ['match', 'grammar'], ['order', 'gap'], ['reading', 'input']];
-export function moduleTest(level, number, range, topics, lessons) {
+// `slug` is the start of the test's address; HSK 3.0 lessons pass their own to stay apart from the 2015 modules.
+export function moduleTest(level, number, range, topics, lessons, slug = `hsk${level}`) {
   if (lessons.length !== testPicks.length) throw new Error('A module has five lessons');
   const questions = lessons.flatMap((x, i) => testPicks[i].map(name => structuredClone(x.draft.quiz.questions.find(q => q.id.endsWith(`-${name}`)))));
-  return { slug: `hsk${level}-module${number}-test`, draft: {
+  return { slug: `${slug}-module${number}-test`, draft: {
     title: l(`Итоговый тест: HSK ${level}, модуль ${number}`, `Қорытынды тест: HSK ${level}, ${number}-модуль`, `Final quiz: HSK ${level}, module ${number}`), minutes: 15,
     blocks: [reading(l('Перед тестом', 'Тест алдында', 'Before the quiz'),
       l(`В тесте 10 заданий по урокам ${range} раздела HSK ${level}: ${topics[0]}. Для зачёта нужно 8 верных ответов (80%). Это тест учебного модуля, не экзамен HSK ${level}.`,

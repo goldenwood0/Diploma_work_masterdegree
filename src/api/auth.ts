@@ -11,6 +11,7 @@ const userSchema = z.object({
   settings: z.object({
     uiLanguage: z.enum(['ru', 'kk', 'en']), explanationLanguage: z.enum(['ru', 'kk', 'en']),
     learningLanguage: z.enum(['zh', 'ja', 'ko']).default('zh'),
+    hskProgram: z.enum(['hsk3', 'hsk2015']).default('hsk3'),
     timezone: z.string(), dailyGoalMinutes: z.number(), startLevel: z.number(),
     experience: z.enum(['beginner', 'some', 'experienced']),
     goal: z.enum(['communication', 'study', 'work', 'exam']),
@@ -29,6 +30,11 @@ export async function saveProfile(body: ProfileInput) {
 export async function saveLearningLanguage(learningLanguage: Settings['learningLanguage']) {
   return z.object({ user: userSchema }).parse(await request('/profile/learning-language', {
     method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ learningLanguage }),
+  })).user;
+}
+export async function saveHskProgram(hskProgram: Settings['hskProgram']) {
+  return z.object({ user: userSchema }).parse(await request('/profile/hsk-program', {
+    method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ hskProgram }),
   })).user;
 }
 export async function saveName(name: string) {
