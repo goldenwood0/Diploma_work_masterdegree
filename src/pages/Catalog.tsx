@@ -31,6 +31,12 @@ const searchHint: Record<CourseLanguage, string> = {
   ja: "Ищите по кандзи, кане или переводу.",
   ko: "Ищите по хангылю, чтению латиницей или переводу.",
 }
+// The words open after the tests on the letters (server/alphabet.ts).
+const alphabetTexts: Record<CourseLanguage, { title: string; text: string; locked: string }> = {
+  zh: { title: "Сначала — пиньинь и тоны", text: "Уроки со словами откроются, когда вы сдадите тест по пиньиню. Уже умеете читать пиньинь? Сдайте тест сразу, без уроков.", locked: "Откроется после теста по пиньиню." },
+  ja: { title: "Сначала — кана", text: "Уроки со словами откроются, когда вы сдадите тесты по хирагане и катакане. Уже читаете кану? Сдайте тесты сразу, без уроков.", locked: "Откроется после тестов по хирагане и катакане." },
+  ko: { title: "Сначала — хангыль", text: "Уроки со словами откроются, когда вы сдадите тест по хангылю. Уже читаете хангыль? Сдайте тест сразу, без уроков.", locked: "Откроется после теста по хангылю." },
+}
 // Each course language keeps its own view: level numbers mean different exams.
 const viewKey = (language: CourseLanguage) => language === "zh" ? "zhpath:catalog-view" : `zhpath:catalog-view:${language}`
 type View = { query: string; levels: number[]; status: Status; sort: Sort }
@@ -104,7 +110,8 @@ export default function Catalog({
   const levelNumbers = [...new Set(data?.curricula.flatMap((c) => c.levels.map((l) => l.number)) ?? [])].sort((a, b) => a - b)
   const emptyLevels = levelNumbers.filter((n) => !all.some((item) => item.level.number === n))
   const completed = all.filter((item) => item.lesson.progress.completedAt).length
-  const next = all.find((item) => isOpen(item.lesson))?.lesson
+  const next = all.find((item) => isOpen(item.lesson) && !item.lesson.optional)?.lesson
+  const tests = data?.curricula.flatMap((curriculum) => curriculum.alphabetTests ?? []) ?? []
 
   const terms = simple ? [] : normalize(query).split(" ").filter(Boolean)
   const filterCount = levels.length + (status !== "all" ? 1 : 0) + (terms.length ? 1 : 0)
@@ -248,6 +255,21 @@ export default function Catalog({
               </label>
             </div>}
 
+            {tests.length > 0 && (
+              <section aria-labelledby="alphabet-title" className="space-y-3 rounded-2xl border border-primary bg-card p-5 tablet:p-6">
+                <h2 id="alphabet-title" className="text-xl font-bold text-dark-green">{t(alphabetTexts[course.language].title)}</h2>
+                <p>{t(alphabetTexts[course.language].text)}</p>
+                <div className="flex flex-wrap gap-3">
+                  {tests.map((test) => (
+                    <button key={test.slug} type="button" onClick={() => onNavigate("lesson", test.slug)}
+                      className="min-h-12 rounded-xl border border-primary px-4 py-2 font-bold text-primary hover:bg-secondary">
+                      {test.title[language]}
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
             <p role="status" className={filterCount && !simple ? "font-semibold" : "sr-only"}>
               {t("Найдено уроков")}: {matches.length}
             </p>
@@ -270,7 +292,7 @@ export default function Catalog({
                       const hiddenOnPhone = !showAll && shown > MOBILE_PAGE
                       return (
                         <li key={lesson.id} className={hiddenOnPhone ? "hidden tablet:block" : undefined}>
-                          <LessonCard lesson={lesson} level={level.number} number={lessonNumber(lesson)} isNext={lesson === next}
+                          <LessonCard lesson={lesson} level={level.number} number={lessonNumber(lesson)} isNext={lesson === next} needsAlphabet={tests.length > 0 && level.number > 0}
                             onOpen={() => onNavigate("lesson", lesson.slug)} />
                         </li>
                       )
@@ -324,11 +346,12 @@ function Chip({ label, onRemove }: { label: string; onRemove: () => void }) {
   )
 }
 
-function LessonCard({ lesson, level, number, isNext, onOpen }: {
+function LessonCard({ lesson, level, number, isNext, needsAlphabet, onOpen }: {
   lesson: Lesson
   level: number
   number: number
   isNext: boolean
+  needsAlphabet: boolean
   onOpen: () => void
 }) {
   const { t, language } = useLanguage()
@@ -350,7 +373,7 @@ function LessonCard({ lesson, level, number, isNext, onOpen }: {
         )}
       </div>
       <h3 className="text-xl font-bold text-dark-green">{lesson.title[language]}</h3>
-      {lesson.locked && <p className="text-sm text-muted-foreground">{t("Сначала завершите предыдущий урок.")}</p>}
+      {lesson.locked && <p className="text-sm text-muted-foreground">{t(needsAlphabet ? alphabetTexts[course.language].locked : "Сначала завершите предыдущий урок.")}</p>}
       <p className="text-muted-foreground">{lesson.minutes} {t("мин")} · {lesson.progress.nextBlock}/{lesson.blockCount} {t("блоков")}</p>
       <div className="mt-auto pt-2">
         {lesson.locked ? (

@@ -8,7 +8,7 @@ import { ApiError } from "../api/client"
 import type { Screen } from "../app/routes"
 import { useLanguage } from "../i18n/LanguageProvider"
 import { canCheck, type SpeechLang } from "../app/pronunciation"
-import { CourseProvider, courses, readingLang } from "../app/course"
+import { CourseProvider, courses, readingLang, isPinyinSign } from "../app/course"
 import Cognate from "../components/Cognate"
 import WordPicture from "../components/study/WordPicture"
 import ListenButton from "../components/study/ListenButton"
@@ -21,6 +21,7 @@ import SignTableButton from "../components/SignTableButton"
 import HangulTable from "../components/HangulTable"
 import { hangulRows, playHangul } from "../app/hangulTable"
 import { soundNote } from "../app/hangul"
+import { play } from "../app/speech"
 import { isSyllable, kanaRows, playSyllable } from "../app/kanaTable"
 import QuizPanel from '../components/QuizPanel'
 import PhrasePractice from "../components/PhrasePractice"
@@ -29,6 +30,10 @@ import SpeechNotice from "../components/SpeechNotice"
 import CharacterPractice from "../components/CharacterPractice"
 import StudyTimeTracker from "../components/StudyTimeTracker"
 import LessonWarmup from "../components/LessonWarmup"
+
+/** Pinyin syllables written as they are read ("tāng táng") are shown as buttons with a sound. */
+const pinyinRows = (text: string, reading: string): [string, string][][] | null =>
+  text === reading && !/\p{Script=Han}/u.test(text) ? text.split("\n").map((row) => row.split(" ").map((sign) => [sign, sign])) : null
 
 export default function Lesson({
   slug,
@@ -68,7 +73,7 @@ export default function Lesson({
         if (controller.signal.aborted) return
         const ordered = catalog.curricula.flatMap((c) => c.levels.flatMap((l) => l.units.flatMap((u) => u.lessons)))
         const position = ordered.findIndex((item) => item.slug === slug)
-        const next = position === -1 ? undefined : ordered.slice(position + 1).find((item) => !item.progress.completedAt)
+        const next = position === -1 ? undefined : ordered.slice(position + 1).find((item) => !item.progress.completedAt && !item.optional)
         if (next && !next.locked) setNextLesson({ slug: next.slug, title: next.title })
       })
       .catch(() => { /* The catalog button below stays available. */ })
@@ -133,7 +138,7 @@ export default function Lesson({
     }
   }
   const block = lesson?.blocks[index]
-  const rowsOf = { zh: () => null, ja: kanaRows, ko: hangulRows }[lesson?.language ?? "zh"]
+  const rowsOf = { zh: pinyinRows, ja: kanaRows, ko: hangulRows }[lesson?.language ?? "zh"]
   const signs = block?.kind === "reading" ? rowsOf(block.content.hanzi, block.content.pinyin) : null
   const words = block?.kind === "vocabulary" ? block.content.words : []
   const word = step.block === index ? Math.min(step.word, Math.max(0, words.length - 1)) : 0
@@ -247,7 +252,7 @@ export default function Lesson({
                     <div><p lang={courses[lesson.language].lang} className="text-4xl sc-text">
                       {word.hanzi}
                     </p>
-                    <HskBadge word={word.hanzi} /><p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}{lesson.language === "ko" && soundNote(word.hanzi) && <span lang="ko-KR" className="ml-2 text-base text-muted-foreground"><span className="sr-only">{t("Звучит как")} </span>{soundNote(word.hanzi)}</span>}</p>
+                    {!isPinyinSign(lesson.language, word.hanzi) && <HskBadge word={word.hanzi} />}<p lang={readingLang(lesson.language, word.pinyin)} className="text-primary text-lg my-2">{word.pinyin}{lesson.language === "ko" && soundNote(word.hanzi) && <span lang="ko-KR" className="ml-2 text-base text-muted-foreground"><span className="sr-only">{t("Звучит как")} </span>{soundNote(word.hanzi)}</span>}</p>
                     <p><CourseText text={word.translation[explanationLanguage]} /></p>
                     {memories[word.hanzi]?.hint && <p className="mt-2 text-sm text-muted-foreground"><CourseText text={memories[word.hanzi].hint?.[explanationLanguage] ?? ""} /></p>}
                     {lesson.language === "ja" && isSyllable(word.hanzi) ? <button type="button" onClick={() => playSyllable(word.hanzi)}
@@ -267,7 +272,7 @@ export default function Lesson({
                 <div className="bg-secondary rounded-xl p-5 space-y-3">
                   {signs ? <>
                     <p className="text-sm">{t("Каждый знак читается отдельно. Нажмите на него, чтобы услышать.")}</p>
-                    <KanaGrid rows={signs} {...(lesson.language === "ko" ? { lang: "ko-KR", play: playHangul } : {})} />
+                    <KanaGrid rows={signs} {...(lesson.language === "ko" ? { lang: "ko-KR", play: playHangul } : lesson.language === "zh" ? { lang: "zh-Latn", play: (sign: string) => play(sign, "zh", recordingOf({ hanzi: sign, pinyin: sign })) } : {})} />
                   </> : <><p
                     lang={courses[lesson.language].lang}
                     className="text-3xl sc-text whitespace-pre-line leading-relaxed"

@@ -12,6 +12,7 @@ import {
 import { z } from "zod"
 import { Database } from "./database.js"
 import { SessionGuard, type AuthRequest } from "./security.js"
+import { isAlphabetTest, wordsClosed } from './alphabet.js'
 import { parse } from "./validation.js"
 import { uncovered } from "./study-time.js"
 
@@ -81,11 +82,12 @@ export class StudyTimeController {
       if (input.source === "lesson") {
         const lesson = await db.lesson.findUnique({
           where: { slug: input.lessonSlug! },
-          include: { prerequisite: true, _count: { select: { blocks: true } } },
+          include: { prerequisite: true, _count: { select: { blocks: true } }, unit: { select: { level: { select: { number: true, curriculumId: true } } } } },
         })
         if (!lesson?.published || !lesson._count.blocks)
           throw new NotFoundException()
-        if (lesson.prerequisiteId) {
+        if (await wordsClosed(db, userId, lesson.unit.level)) throw new NotFoundException()
+        if (lesson.prerequisiteId && !isAlphabetTest(lesson.slug)) {
           const progress = await db.lessonProgress.findUnique({
             where: {
               userId_lessonId: { userId, lessonId: lesson.prerequisiteId },

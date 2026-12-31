@@ -32,6 +32,7 @@
     "test:theme": "node scripts/test-theme.cjs",
     "test:accessibility": "node scripts/test-accessibility.cjs",
     "test:pinyin": "node scripts/test-pinyin-helper.cjs",
+    "test:pinyin-lessons": "node scripts/test-pinyin-lessons.cjs",
     "test:study": "node scripts/test-study-session.cjs",
     "test:japanese": "node scripts/test-japanese.cjs",
     "test:korean": "node scripts/test-korean.cjs"

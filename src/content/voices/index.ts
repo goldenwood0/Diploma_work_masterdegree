@@ -14,6 +14,10 @@ function load(language: string) {
   }
   return words;
 }
+const isHan = /\p{Script=Han}/u;
+/** A pinyin letter or syllable (b, tāng) sounds like a one-character word with the same reading. */
+export const syllableKey = (words: Record<string, string>, syllable: string) =>
+  Object.keys(words).find(key => { const [written, reading] = key.split('|'); return reading === syllable && [...written].length === 1; });
 const none: Record<string, string> = {};
 export function useRecordings(language: string): (word: Word) => string | undefined {
   const [state, setState] = useState({ language, words: none });
@@ -24,7 +28,7 @@ export function useRecordings(language: string): (word: Word) => string | undefi
   }, [language]);
   const words = state.language === language ? state.words : none;
   return word => {
-    const name = words[`${word.hanzi}|${word.pinyin}`];
+    const name = words[`${word.hanzi}|${word.pinyin}`] ?? (language === 'zh' && !isHan.test(word.hanzi) ? words[syllableKey(words, word.pinyin) ?? ''] : undefined);
     return name && `${import.meta.env.BASE_URL}audio/words/${language}/${name}.mp3`;
   };
 }

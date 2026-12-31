@@ -200,12 +200,18 @@ try {
         title: l("Китайский язык · HSK", "Қытай тілі · HSK", "Chinese · HSK"),
       },
     })
-    for (let number = 1; number <= 6; number++)
+    // Level 0 is pinyin and tones: its lessons are loaded from docs/zh-content.
+    for (let number = 0; number <= 6; number++)
       await tx.courseLevel.upsert({
         where: { id: `hsk-${number}` },
         update: {},
         create: { id: `hsk-${number}`, curriculumId: "hsk-pilot", number },
       })
+    await tx.courseUnit.upsert({
+      where: { id: "zh-pinyin" },
+      update: {},
+      create: { id: "zh-pinyin", levelId: "hsk-0", position: 0, title: l("Пиньинь и тоны", "Пиньинь және тондар", "Pinyin and tones") },
+    })
     await tx.courseUnit.upsert({
       where: { id: "hsk1-meeting" },
       update: {},

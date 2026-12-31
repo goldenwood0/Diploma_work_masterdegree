@@ -1,0 +1,2507 @@
+{
+  "status": "DRAFT_REQUIRES_HUMAN_REVIEW",
+  "publish": false,
+  "unitId": "zh-pinyin",
+  "lessons": [
+    {
+      "slug": "zh-pinyin-tones",
+      "draft": {
+        "title": {
+          "ru": "Четыре тона",
+          "kk": "Төрт тон",
+          "en": "The four tones"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Один слог — четыре мелодии",
+                "kk": "Бір буын — төрт әуен",
+                "en": "One syllable, four melodies"
+              },
+              "text": {
+                "ru": "В китайском нет алфавита: слова пишут иероглифами. Чтобы знать, как они звучат, звуки записывают латинскими буквами. Эта запись называется пиньинь, с неё мы и начнём.\n\nУ каждого слога есть тон — мелодия голоса. Значок над гласной показывает, куда движется голос. Нажмите на слоги и послушайте.",
+                "kk": "Қытай тілінде әліпби жоқ: сөздер иероглифпен жазылады. Олардың қалай айтылатынын білу үшін дыбыстарды латын әріптерімен жазады. Бұл жазу пиньинь деп аталады, біз содан бастаймыз.\n\nӘр буынның тоны — дауыс әуені бар. Дауысты үстіндегі белгі дауыстың қайда қозғалатынын көрсетеді. Буындарды басып, тыңдаңыз.",
+                "en": "Chinese has no alphabet: words are written in characters. To show how they sound, people write the sounds in Latin letters. This is called pinyin, and we start with it.\n\nEvery syllable has a tone, a melody of the voice. The mark above the vowel shows how the voice moves. Tap the syllables and listen."
+              },
+              "hanzi": "tāng táng tǎng tàng",
+              "pinyin": "tāng táng tǎng tàng",
+              "translation": {
+                "ru": "tāng — суп, táng — сахар, tǎng — лежать, tàng — раз (о поездке)",
+                "kk": "tāng — сорпа, táng — қант, tǎng — жату, tàng — рет (сапар туралы)",
+                "en": "tāng is soup, táng is sugar, tǎng is to lie down, tàng is a trip"
+              }
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Значки тонов",
+                "kk": "Тон белгілері",
+                "en": "Tone marks"
+              },
+              "words": [
+                {
+                  "hanzi": "ā",
+                  "pinyin": "tāng",
+                  "translation": {
+                    "ru": "1-й тон: высокий и ровный",
+                    "kk": "1-тон: жоғары әрі бірқалыпты",
+                    "en": "tone 1: high and level"
+                  }
+                },
+                {
+                  "hanzi": "á",
+                  "pinyin": "táng",
+                  "translation": {
+                    "ru": "2-й тон: вверх, как в вопросе «да?»",
+                    "kk": "2-тон: жоғары көтеріледі, «иә?» деп сұрағандай",
+                    "en": "tone 2: rising, as in “what?”"
+                  }
+                },
+                {
+                  "hanzi": "ǎ",
+                  "pinyin": "tǎng",
+                  "translation": {
+                    "ru": "3-й тон: низко, вниз и чуть вверх",
+                    "kk": "3-тон: төмен, түсіп, сәл көтеріледі",
+                    "en": "tone 3: low, dips and rises a little"
+                  }
+                },
+                {
+                  "hanzi": "à",
+                  "pinyin": "tàng",
+                  "translation": {
+                    "ru": "4-й тон: резко вниз, как приказ",
+                    "kk": "4-тон: бұйрықтай күрт төмендейді",
+                    "en": "tone 4: falls sharply, like a command"
+                  }
+                },
+                {
+                  "hanzi": "a",
+                  "pinyin": "ma",
+                  "translation": {
+                    "ru": "лёгкий тон: коротко и слабо, без значка",
+                    "kk": "бейтарап тон: қысқа әрі әлсіз, белгісіз",
+                    "en": "neutral tone: short and weak, no mark"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Сравните на слух",
+                "kk": "Тыңдап салыстырыңыз",
+                "en": "Compare by ear"
+              },
+              "text": {
+                "ru": "В каждой строке слог один и тот же, меняется только тон. Повторяйте вслух за диктором.",
+                "kk": "Әр жолда буын бірдей, тек тоны өзгереді. Дикторға еріп дауыстап қайталаңыз.",
+                "en": "In each row the syllable is the same and only the tone changes. Repeat aloud after the speaker."
+              },
+              "hanzi": "mǎi mài\njiē jié\nhǎo hào\nshí shì",
+              "pinyin": "mǎi mài\njiē jié\nhǎo hào\nshí shì",
+              "translation": {
+                "ru": "пары слогов",
+                "kk": "буын жұптары",
+                "en": "pairs of syllables"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zh-pinyin-tones-1",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте значок и мелодию.",
+                "kk": "Белгі мен әуенді сәйкестендіріңіз.",
+                "en": "Match the mark and the melody."
+              },
+              "explanation": {
+                "ru": "Значок рисует движение голоса.",
+                "kk": "Белгі дауыс қозғалысын бейнелейді.",
+                "en": "The mark draws the movement of the voice."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "ā",
+                    "kk": "ā",
+                    "en": "ā"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "á",
+                    "kk": "á",
+                    "en": "á"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ǎ",
+                    "kk": "ǎ",
+                    "en": "ǎ"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "à",
+                    "kk": "à",
+                    "en": "à"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "вверх",
+                    "kk": "жоғары",
+                    "en": "rising"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "вниз и чуть вверх",
+                    "kk": "төмен түсіп, сәл жоғары",
+                    "en": "down and a little up"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "резко вниз",
+                    "kk": "күрт төмен",
+                    "en": "sharply down"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "ровно",
+                    "kk": "бірқалыпты",
+                    "en": "level"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            },
+            {
+              "id": "zh-pinyin-tones-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "tāng",
+                "kk": "tāng",
+                "en": "tāng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/1318c2c05925.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "táng",
+                    "kk": "táng",
+                    "en": "táng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "tǎng",
+                    "kk": "tǎng",
+                    "en": "tǎng"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "tàng",
+                    "kk": "tàng",
+                    "en": "tàng"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "tāng",
+                    "kk": "tāng",
+                    "en": "tāng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-tones-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "tàng",
+                "kk": "tàng",
+                "en": "tàng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/fd16274f39b8.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "tàng",
+                    "kk": "tàng",
+                    "en": "tàng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "tāng",
+                    "kk": "tāng",
+                    "en": "tāng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "táng",
+                    "kk": "táng",
+                    "en": "táng"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "tǎng",
+                    "kk": "tǎng",
+                    "en": "tǎng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-tones-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "táng",
+                "kk": "táng",
+                "en": "táng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/6e67593f44df.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "tàng",
+                    "kk": "tàng",
+                    "en": "tàng"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "táng",
+                    "kk": "táng",
+                    "en": "táng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "tāng",
+                    "kk": "tāng",
+                    "en": "tāng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "tǎng",
+                    "kk": "tǎng",
+                    "en": "tǎng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-tones-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "mǎi",
+                "kk": "mǎi",
+                "en": "mǎi"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/f210f267f27a.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "mǎi",
+                    "kk": "mǎi",
+                    "en": "mǎi"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "mài",
+                    "kk": "mài",
+                    "en": "mài"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-tones-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Что меняется, если сказать слог другим тоном?",
+                "kk": "Буынды басқа тонмен айтса, не өзгереді?",
+                "en": "What changes if you say a syllable in another tone?"
+              },
+              "explanation": {
+                "ru": "tāng — суп, táng — сахар.",
+                "kk": "tāng — сорпа, táng — қант.",
+                "en": "tāng is soup, táng is sugar."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Значение слова",
+                    "kk": "Сөздің мағынасы",
+                    "en": "The meaning of the word"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Только громкость",
+                    "kk": "Тек дауыс қаттылығы",
+                    "en": "Only the volume"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Ничего",
+                    "kk": "Ештеңе",
+                    "en": "Nothing"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "zh-pinyin-simple",
+      "draft": {
+        "title": {
+          "ru": "Гласные и простые согласные",
+          "kk": "Дауыстылар және қарапайым дауыссыздар",
+          "en": "Vowels and simple consonants"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Гласные",
+                "kk": "Дауыстылар",
+                "en": "Vowels"
+              },
+              "words": [
+                {
+                  "hanzi": "a",
+                  "pinyin": "bā",
+                  "translation": {
+                    "ru": "а",
+                    "kk": "а",
+                    "en": "a in father"
+                  }
+                },
+                {
+                  "hanzi": "o",
+                  "pinyin": "pò",
+                  "translation": {
+                    "ru": "о, перед ним слышно короткое «у»: «пуо»",
+                    "kk": "о, алдында қысқа «у» естіледі: «пуо»",
+                    "en": "o with a short w before it: “pwo”"
+                  }
+                },
+                {
+                  "hanzi": "e",
+                  "pinyin": "hē",
+                  "translation": {
+                    "ru": "между «э» и «ы», губы не округлены",
+                    "kk": "«э» мен «ы» арасында, ерін дөңгеленбейді",
+                    "en": "like uh, lips not rounded"
+                  }
+                },
+                {
+                  "hanzi": "i",
+                  "pinyin": "nǐ",
+                  "translation": {
+                    "ru": "и",
+                    "kk": "и",
+                    "en": "ee"
+                  }
+                },
+                {
+                  "hanzi": "u",
+                  "pinyin": "bù",
+                  "translation": {
+                    "ru": "у",
+                    "kk": "у",
+                    "en": "oo"
+                  }
+                },
+                {
+                  "hanzi": "ü",
+                  "pinyin": "nǚ",
+                  "translation": {
+                    "ru": "губы как для «у», а говорим «и»; похоже на казахское «ү»",
+                    "kk": "ерін «у» айтқандай, ал дыбыс «и»; қазақша «ү»-ге ұқсайды",
+                    "en": "say ee with lips rounded for oo"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Без голоса и с выдохом",
+                "kk": "Үнсіз және демді",
+                "en": "Plain and with a puff of air"
+              },
+              "words": [
+                {
+                  "hanzi": "b",
+                  "pinyin": "bā",
+                  "translation": {
+                    "ru": "слабое «п», без выдоха",
+                    "kk": "әлсіз «п», демсіз",
+                    "en": "like p in spin, no puff of air"
+                  }
+                },
+                {
+                  "hanzi": "p",
+                  "pinyin": "pàng",
+                  "translation": {
+                    "ru": "«п» с сильным выдохом",
+                    "kk": "күшті демді «п»",
+                    "en": "p with a strong puff of air"
+                  }
+                },
+                {
+                  "hanzi": "d",
+                  "pinyin": "dà",
+                  "translation": {
+                    "ru": "слабое «т», без выдоха",
+                    "kk": "әлсіз «т», демсіз",
+                    "en": "like t in stop, no puff of air"
+                  }
+                },
+                {
+                  "hanzi": "t",
+                  "pinyin": "tā",
+                  "translation": {
+                    "ru": "«т» с сильным выдохом",
+                    "kk": "күшті демді «т»",
+                    "en": "t with a strong puff of air"
+                  }
+                },
+                {
+                  "hanzi": "g",
+                  "pinyin": "gāo",
+                  "translation": {
+                    "ru": "слабое «к», без выдоха",
+                    "kk": "әлсіз «к», демсіз",
+                    "en": "like k in sky, no puff of air"
+                  }
+                },
+                {
+                  "hanzi": "k",
+                  "pinyin": "kàn",
+                  "translation": {
+                    "ru": "«к» с сильным выдохом",
+                    "kk": "күшті демді «к»",
+                    "en": "k with a strong puff of air"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Знакомые звуки",
+                "kk": "Таныс дыбыстар",
+                "en": "Familiar sounds"
+              },
+              "words": [
+                {
+                  "hanzi": "m",
+                  "pinyin": "māo",
+                  "translation": {
+                    "ru": "м",
+                    "kk": "м",
+                    "en": "m"
+                  }
+                },
+                {
+                  "hanzi": "f",
+                  "pinyin": "fēn",
+                  "translation": {
+                    "ru": "ф",
+                    "kk": "ф",
+                    "en": "f"
+                  }
+                },
+                {
+                  "hanzi": "n",
+                  "pinyin": "nǐ",
+                  "translation": {
+                    "ru": "н",
+                    "kk": "н",
+                    "en": "n"
+                  }
+                },
+                {
+                  "hanzi": "l",
+                  "pinyin": "lái",
+                  "translation": {
+                    "ru": "л",
+                    "kk": "л",
+                    "en": "l"
+                  }
+                },
+                {
+                  "hanzi": "h",
+                  "pinyin": "hǎo",
+                  "translation": {
+                    "ru": "х",
+                    "kk": "х",
+                    "en": "h, a little rougher than in English"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Читаем слоги",
+                "kk": "Буындарды оқимыз",
+                "en": "Reading syllables"
+              },
+              "text": {
+                "ru": "Слог складывается из согласной и гласной, как в обычной азбуке. Поднесите ладонь к губам: на p, t, k должен чувствоваться выдох, на b, d, g — нет.",
+                "kk": "Буын кәдімгі әліпбидегідей дауыссыз бен дауыстыдан құралады. Алақаныңызды ерінге жақындатыңыз: p, t, k дегенде дем сезілуі керек, b, d, g дегенде — жоқ.",
+                "en": "A syllable is a consonant plus a vowel, as in any alphabet. Hold your palm to your lips: you should feel air on p, t, k and none on b, d, g."
+              },
+              "hanzi": "bā bù bǐ\ndà dī dú\ntā tí tái\nkè kǔ kàn\nmǐ mǎ máo\nhē hé hěn",
+              "pinyin": "bā bù bǐ\ndà dī dú\ntā tí tái\nkè kǔ kàn\nmǐ mǎ máo\nhē hé hěn",
+              "translation": {
+                "ru": "слоги с простыми согласными",
+                "kk": "қарапайым дауыссыздары бар буындар",
+                "en": "syllables with simple consonants"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zh-pinyin-simple-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "bā",
+                "kk": "bā",
+                "en": "bā"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/7130b5cadc1c.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "lā",
+                    "kk": "lā",
+                    "en": "lā"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "bā",
+                    "kk": "bā",
+                    "en": "bā"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "fā",
+                    "kk": "fā",
+                    "en": "fā"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "mā",
+                    "kk": "mā",
+                    "en": "mā"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-simple-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "nǚ",
+                "kk": "nǚ",
+                "en": "nǚ"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/2e74d8629b77.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "nǚ",
+                    "kk": "nǚ",
+                    "en": "nǚ"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "nǔ",
+                    "kk": "nǔ",
+                    "en": "nǔ"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "nǐ",
+                    "kk": "nǐ",
+                    "en": "nǐ"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-simple-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "kàn",
+                "kk": "kàn",
+                "en": "kàn"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/be099ef5f458.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "gàn",
+                    "kk": "gàn",
+                    "en": "gàn"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "hàn",
+                    "kk": "hàn",
+                    "en": "hàn"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "màn",
+                    "kk": "màn",
+                    "en": "màn"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "kàn",
+                    "kk": "kàn",
+                    "en": "kàn"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-simple-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "tā",
+                "kk": "tā",
+                "en": "tā"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/e6f740824be0.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "tā",
+                    "kk": "tā",
+                    "en": "tā"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "dā",
+                    "kk": "dā",
+                    "en": "dā"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "lā",
+                    "kk": "lā",
+                    "en": "lā"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "nā",
+                    "kk": "nā",
+                    "en": "nā"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-simple-5",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "В какой паре есть сильный выдох?",
+                "kk": "Қай қатарда күшті дем бар?",
+                "en": "Which group has a strong puff of air?"
+              },
+              "explanation": {
+                "ru": "p, t, k произносят с выдохом, b, d, g — без него.",
+                "kk": "p, t, k демді айтылады, b, d, g — демсіз.",
+                "en": "p, t, k have a puff of air; b, d, g do not."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "p, t, k",
+                    "kk": "p, t, k",
+                    "en": "p, t, k"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "b, d, g",
+                    "kk": "b, d, g",
+                    "en": "b, d, g"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "m, n, l",
+                    "kk": "m, n, l",
+                    "en": "m, n, l"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-simple-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произнести ü?",
+                "kk": "ü қалай айтылады?",
+                "en": "How do you say ü?"
+              },
+              "explanation": {
+                "ru": "nǚ — женщина; похоже на казахское «ү».",
+                "kk": "nǚ — әйел; қазақша «ү»-ге ұқсайды.",
+                "en": "nǚ means woman."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Как обычное «у»",
+                    "kk": "Кәдімгі «у» сияқты",
+                    "en": "Like plain oo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Как «о»",
+                    "kk": "«о» сияқты",
+                    "en": "Like o"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Губы как для «у», а звук «и»",
+                    "kk": "Ерін «у» айтқандай, ал дыбыс «и»",
+                    "en": "Lips as for oo, sound as in ee"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "zh-pinyin-hard",
+      "draft": {
+        "title": {
+          "ru": "Особые согласные: j, q, x, zh, ch, sh",
+          "kk": "Ерекше дауыссыздар: j, q, x, zh, ch, sh",
+          "en": "Special consonants: j, q, x, zh, ch, sh"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Мягкие: язык у нижних зубов",
+                "kk": "Жұмсақ: тіл төменгі тісте",
+                "en": "Soft: tongue behind the lower teeth"
+              },
+              "words": [
+                {
+                  "hanzi": "j",
+                  "pinyin": "jiā",
+                  "translation": {
+                    "ru": "мягкое «ц» с призвуком «ч», без выдоха",
+                    "kk": "«ц» мен «ч» арасындағы жұмсақ дыбыс, демсіз",
+                    "en": "like j in jeep, softer, no puff of air"
+                  }
+                },
+                {
+                  "hanzi": "q",
+                  "pinyin": "qī",
+                  "translation": {
+                    "ru": "мягкое «ч» с выдохом",
+                    "kk": "жұмсақ демді «ч»",
+                    "en": "like ch in cheap, with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "x",
+                  "pinyin": "xiǎo",
+                  "translation": {
+                    "ru": "мягкое «с», похоже на «щ»",
+                    "kk": "жұмсақ «с», «щ»-ға ұқсайды",
+                    "en": "like sh in sheep, softer"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Твёрдые: кончик языка загнут вверх",
+                "kk": "Қатаң: тіл ұшы жоғары иіледі",
+                "en": "Hard: tongue tip curled up"
+              },
+              "words": [
+                {
+                  "hanzi": "zh",
+                  "pinyin": "zhàn",
+                  "translation": {
+                    "ru": "твёрдое «чж», без выдоха",
+                    "kk": "қатаң «чж», демсіз",
+                    "en": "like j in jar, tongue curled up"
+                  }
+                },
+                {
+                  "hanzi": "ch",
+                  "pinyin": "chá",
+                  "translation": {
+                    "ru": "твёрдое «ч» с выдохом",
+                    "kk": "қатаң демді «ч»",
+                    "en": "like ch in chart, tongue curled up"
+                  }
+                },
+                {
+                  "hanzi": "sh",
+                  "pinyin": "shū",
+                  "translation": {
+                    "ru": "ш",
+                    "kk": "ш",
+                    "en": "sh, tongue curled up"
+                  }
+                },
+                {
+                  "hanzi": "r",
+                  "pinyin": "rén",
+                  "translation": {
+                    "ru": "между «ж» и английским r",
+                    "kk": "«ж» мен ағылшын r арасында",
+                    "en": "between r and the s in measure"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Свистящие: язык у зубов",
+                "kk": "Ысқырық: тіл тісте",
+                "en": "Hissing: tongue at the teeth"
+              },
+              "words": [
+                {
+                  "hanzi": "z",
+                  "pinyin": "zài",
+                  "translation": {
+                    "ru": "слабое «ц», без выдоха",
+                    "kk": "әлсіз «ц», демсіз",
+                    "en": "like ds in beds"
+                  }
+                },
+                {
+                  "hanzi": "c",
+                  "pinyin": "cài",
+                  "translation": {
+                    "ru": "«ц» с выдохом",
+                    "kk": "демді «ц»",
+                    "en": "like ts in cats, with a puff of air"
+                  }
+                },
+                {
+                  "hanzi": "s",
+                  "pinyin": "sān",
+                  "translation": {
+                    "ru": "с",
+                    "kk": "с",
+                    "en": "s"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Сравните ряды",
+                "kk": "Қатарларды салыстырыңыз",
+                "en": "Compare the rows"
+              },
+              "text": {
+                "ru": "После zh, ch, sh, r, z, c, s буква i читается не «и», а почти как «ы»: shí, sì. После j, q, x это обычное «и»: qī.",
+                "kk": "zh, ch, sh, r, z, c, s дыбыстарынан кейін i «и» емес, «ы» сияқты оқылады: shí, sì. j, q, x дыбыстарынан кейін — кәдімгі «и»: qī.",
+                "en": "After zh, ch, sh, r, z, c, s the letter i is not ee but a short buzzing sound: shí, sì. After j, q, x it is a plain ee: qī."
+              },
+              "hanzi": "jǐ qī xī\nzhǐ chī shí\nzài cài sān\nrì cì sì",
+              "pinyin": "jǐ qī xī\nzhǐ chī shí\nzài cài sān\nrì cì sì",
+              "translation": {
+                "ru": "мягкие, твёрдые и свистящие",
+                "kk": "жұмсақ, қатаң және ысқырық",
+                "en": "soft, hard and hissing"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zh-pinyin-hard-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "chī",
+                "kk": "chī",
+                "en": "chī"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/aeea5db8ed83.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "qī",
+                    "kk": "qī",
+                    "en": "qī"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "shī",
+                    "kk": "shī",
+                    "en": "shī"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "xī",
+                    "kk": "xī",
+                    "en": "xī"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "chī",
+                    "kk": "chī",
+                    "en": "chī"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-hard-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "xī",
+                "kk": "xī",
+                "en": "xī"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/28a49bfbf4fa.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "xī",
+                    "kk": "xī",
+                    "en": "xī"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "shī",
+                    "kk": "shī",
+                    "en": "shī"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "sī",
+                    "kk": "sī",
+                    "en": "sī"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "qī",
+                    "kk": "qī",
+                    "en": "qī"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-hard-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "cài",
+                "kk": "cài",
+                "en": "cài"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/2bcde3cb2472.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "chài",
+                    "kk": "chài",
+                    "en": "chài"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "cài",
+                    "kk": "cài",
+                    "en": "cài"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "zài",
+                    "kk": "zài",
+                    "en": "zài"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "sài",
+                    "kk": "sài",
+                    "en": "sài"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-hard-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "zhàn",
+                "kk": "zhàn",
+                "en": "zhàn"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/308b386e08ec.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "chàn",
+                    "kk": "chàn",
+                    "en": "chàn"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "zàn",
+                    "kk": "zàn",
+                    "en": "zàn"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "zhàn",
+                    "kk": "zhàn",
+                    "en": "zhàn"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "jiàn",
+                    "kk": "jiàn",
+                    "en": "jiàn"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-hard-5",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Где буква i читается почти как «ы»?",
+                "kk": "Қай буында i «ы» сияқты оқылады?",
+                "en": "Where is i a short buzzing sound, not ee?"
+              },
+              "explanation": {
+                "ru": "После zh, ch, sh, r, z, c, s буква i звучит почти как «ы».",
+                "kk": "zh, ch, sh, r, z, c, s дыбыстарынан кейін i «ы» сияқты естіледі.",
+                "en": "After zh, ch, sh, r, z, c, s the letter i is a buzzing sound."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "qī",
+                    "kk": "qī",
+                    "en": "qī"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "nǐ",
+                    "kk": "nǐ",
+                    "en": "nǐ"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "xī",
+                    "kk": "xī",
+                    "en": "xī"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "shí",
+                    "kk": "shí",
+                    "en": "shí"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-hard-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Какая буква звучит похоже на «ц» с выдохом?",
+                "kk": "Қай әріп демді «ц» сияқты естіледі?",
+                "en": "Which letter sounds like ts with a puff of air?"
+              },
+              "explanation": {
+                "ru": "c — это «ц» с выдохом, а не «к»: cài.",
+                "kk": "c — «к» емес, демді «ц»: cài.",
+                "en": "c is ts with a puff of air, never k: cài."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "c",
+                    "kk": "c",
+                    "en": "c"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "k",
+                    "kk": "k",
+                    "en": "k"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "q",
+                    "kk": "q",
+                    "en": "q"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "s",
+                    "kk": "s",
+                    "en": "s"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "zh-pinyin-rules",
+      "draft": {
+        "title": {
+          "ru": "Сложные гласные и правила записи",
+          "kk": "Күрделі дауыстылар және жазу ережелері",
+          "en": "Compound vowels and spelling rules"
+        },
+        "minutes": 15,
+        "blocks": [
+          {
+            "kind": "vocabulary",
+            "content": {
+              "title": {
+                "ru": "Сложные гласные",
+                "kk": "Күрделі дауыстылар",
+                "en": "Compound vowels"
+              },
+              "words": [
+                {
+                  "hanzi": "ai",
+                  "pinyin": "lái",
+                  "translation": {
+                    "ru": "ай",
+                    "kk": "ай",
+                    "en": "like eye"
+                  }
+                },
+                {
+                  "hanzi": "ei",
+                  "pinyin": "hēi",
+                  "translation": {
+                    "ru": "эй",
+                    "kk": "эй",
+                    "en": "like ay in day"
+                  }
+                },
+                {
+                  "hanzi": "ao",
+                  "pinyin": "hǎo",
+                  "translation": {
+                    "ru": "ао",
+                    "kk": "ао",
+                    "en": "like ow in how"
+                  }
+                },
+                {
+                  "hanzi": "ou",
+                  "pinyin": "dōu",
+                  "translation": {
+                    "ru": "оу",
+                    "kk": "оу",
+                    "en": "like o in go"
+                  }
+                },
+                {
+                  "hanzi": "ie",
+                  "pinyin": "xiě",
+                  "translation": {
+                    "ru": "ие",
+                    "kk": "ие",
+                    "en": "like ye in yes"
+                  }
+                },
+                {
+                  "hanzi": "uo",
+                  "pinyin": "duō",
+                  "translation": {
+                    "ru": "уо",
+                    "kk": "уо",
+                    "en": "like wo in war"
+                  }
+                },
+                {
+                  "hanzi": "iu",
+                  "pinyin": "liù",
+                  "translation": {
+                    "ru": "пишется iu, читается «иоу»",
+                    "kk": "iu деп жазылады, «иоу» деп оқылады",
+                    "en": "written iu, read “yo” as in yo-yo"
+                  }
+                },
+                {
+                  "hanzi": "ui",
+                  "pinyin": "shuǐ",
+                  "translation": {
+                    "ru": "пишется ui, читается «уэй»",
+                    "kk": "ui деп жазылады, «уэй» деп оқылады",
+                    "en": "written ui, read “way”"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "-n и -ng",
+                "kk": "-n және -ng",
+                "en": "-n and -ng"
+              },
+              "text": {
+                "ru": "В конце слога бывают только n и ng. Звук ng — как «ң» в казахском «таң»: язык не касается зубов.",
+                "kk": "Буын соңында тек n мен ng болады. ng — «таң» сөзіндегі «ң»: тіл тіске тимейді.",
+                "en": "Only n and ng can end a syllable. ng is the sound in song: the tongue does not touch the teeth."
+              },
+              "hanzi": "fēn fàng\nmén mèng\nxīn xìng\nnán máng",
+              "pinyin": "fēn fàng\nmén mèng\nxīn xìng\nnán máng",
+              "translation": {
+                "ru": "слева -n, справа -ng",
+                "kk": "сол жақта -n, оң жақта -ng",
+                "en": "-n on the left, -ng on the right"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "y, w и спрятанная ü",
+                "kk": "y, w және жасырын ü",
+                "en": "y, w and the hidden ü"
+              },
+              "text": {
+                "ru": "Если слога без согласной не хватает буквы в начале, пишут y или w: i → yi, u → wu, ü → yu.\n\nПосле j, q, x и y точки над ü не ставят, но читают всё равно ü: qù, yú, xuě.",
+                "kk": "Буын дауыссыздан басталмаса, алдына y немесе w жазылады: i → yi, u → wu, ü → yu.\n\nj, q, x және y әріптерінен кейін ü үстіндегі нүктелер қойылмайды, бірақ бәрібір ü оқылады: qù, yú, xuě.",
+                "en": "When a syllable has no consonant at the start, y or w is written: i → yi, u → wu, ü → yu.\n\nAfter j, q, x and y the dots of ü are dropped, but it is still read ü: qù, yú, xuě."
+              },
+              "hanzi": "yī wǔ yú\nqù jǔ xuě",
+              "pinyin": "yī wǔ yú\nqù jǔ xuě",
+              "translation": {
+                "ru": "послушайте спрятанную ü",
+                "kk": "жасырын ü дыбысын тыңдаңыз",
+                "en": "listen for the hidden ü"
+              }
+            }
+          },
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Два третьих тона рядом",
+                "kk": "Қатар тұрған екі үшінші тон",
+                "en": "Two third tones together"
+              },
+              "text": {
+                "ru": "Если подряд стоят два третьих тона, первый читают как второй: пишем nǐ hǎo, а говорим ní hǎo. Это первое слово, которое вы встретите в следующем разделе.",
+                "kk": "Екі үшінші тон қатар келсе, біріншісі екінші тон сияқты оқылады: nǐ hǎo деп жазып, ní hǎo дейміз. Бұл — келесі бөлімдегі алғашқы сөз.",
+                "en": "When two third tones stand together, the first is read as the second tone: we write nǐ hǎo and say ní hǎo. This is the first word of the next section."
+              },
+              "hanzi": "你好",
+              "pinyin": "nǐ hǎo",
+              "translation": {
+                "ru": "здравствуйте",
+                "kk": "сәлеметсіз бе",
+                "en": "hello"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "lesson",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zh-pinyin-rules-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "liù",
+                "kk": "liù",
+                "en": "liù"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/36f05dad7649.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "lù",
+                    "kk": "lù",
+                    "en": "lù"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "lüè",
+                    "kk": "lüè",
+                    "en": "lüè"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "liù",
+                    "kk": "liù",
+                    "en": "liù"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "lòu",
+                    "kk": "lòu",
+                    "en": "lòu"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-rules-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "shuǐ",
+                "kk": "shuǐ",
+                "en": "shuǐ"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/0fba720c0b49.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "shuǒ",
+                    "kk": "shuǒ",
+                    "en": "shuǒ"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "shǎi",
+                    "kk": "shǎi",
+                    "en": "shǎi"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "shǔ",
+                    "kk": "shǔ",
+                    "en": "shǔ"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "shuǐ",
+                    "kk": "shuǐ",
+                    "en": "shuǐ"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-rules-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "fàng",
+                "kk": "fàng",
+                "en": "fàng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/95180b0b3600.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "fàng",
+                    "kk": "fàng",
+                    "en": "fàng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "fàn",
+                    "kk": "fàn",
+                    "en": "fàn"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "fèn",
+                    "kk": "fèn",
+                    "en": "fèn"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "fèng",
+                    "kk": "fèng",
+                    "en": "fèng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-rules-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "mén",
+                "kk": "mén",
+                "en": "mén"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/6b3055c320e1.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "máng",
+                    "kk": "máng",
+                    "en": "máng"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "mén",
+                    "kk": "mén",
+                    "en": "mén"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "méng",
+                    "kk": "méng",
+                    "en": "méng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "mán",
+                    "kk": "mán",
+                    "en": "mán"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-rules-5",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как читается u в слоге qù?",
+                "kk": "qù буынында u қалай оқылады?",
+                "en": "How is u read in qù?"
+              },
+              "explanation": {
+                "ru": "После j, q, x, y буква u — это ü.",
+                "kk": "j, q, x, y әріптерінен кейін u — бұл ü.",
+                "en": "After j, q, x, y the letter u is ü."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "Не читается",
+                    "kk": "Оқылмайды",
+                    "en": "It is silent"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "Как ü",
+                    "kk": "ü сияқты",
+                    "en": "As ü"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "Как обычное «у»",
+                    "kk": "Кәдімгі «у» сияқты",
+                    "en": "As plain oo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-rules-6",
+              "topic": "study",
+              "skill": "reading",
+              "prompt": {
+                "ru": "Как произносят nǐ hǎo?",
+                "kk": "nǐ hǎo қалай айтылады?",
+                "en": "How is nǐ hǎo pronounced?"
+              },
+              "explanation": {
+                "ru": "Первый из двух третьих тонов становится вторым.",
+                "kk": "Екі үшінші тонның біріншісі екінші тонға айналады.",
+                "en": "The first of two third tones becomes the second tone."
+              },
+              "kind": "choice",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "ní hǎo",
+                    "kk": "ní hǎo",
+                    "en": "ní hǎo"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "nì hǎo",
+                    "kk": "nì hǎo",
+                    "en": "nì hǎo"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "nǐ háo",
+                    "kk": "nǐ háo",
+                    "en": "nǐ háo"
+                  }
+                }
+              ],
+              "correct": "o0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "slug": "zh-pinyin-test",
+      "draft": {
+        "title": {
+          "ru": "Тест: пиньинь и тоны",
+          "kk": "Тест: пиньинь және тондар",
+          "en": "Test: pinyin and tones"
+        },
+        "minutes": 10,
+        "blocks": [
+          {
+            "kind": "reading",
+            "content": {
+              "title": {
+                "ru": "Перед тестом",
+                "kk": "Тест алдында",
+                "en": "Before the quiz"
+              },
+              "text": {
+                "ru": "В тесте 10 заданий на тоны и чтение пиньиня. Для зачёта нужно 8 верных ответов (80%). После зачёта откроются уроки со словами. Пробовать можно сколько угодно раз.",
+                "kk": "Тестте тондар мен пиньиньді оқуға арналған 10 тапсырма бар. Өту үшін 8 дұрыс жауап (80%) керек. Тесттен өткен соң сөздер бар сабақтар ашылады. Қанша рет болса да тапсыруға болады.",
+                "en": "The quiz has 10 questions on tones and reading pinyin. You need 8 correct answers (80%). Passing it opens the lessons with words. You can try as many times as you like."
+              },
+              "hanzi": "加油！",
+              "pinyin": "Jiāyóu!",
+              "translation": {
+                "ru": "Удачи!",
+                "kk": "Сәттілік!",
+                "en": "Good luck!"
+              }
+            }
+          }
+        ],
+        "quiz": {
+          "kind": "module",
+          "passPercent": 80,
+          "questions": [
+            {
+              "id": "zh-pinyin-test-1",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "tǎng",
+                "kk": "tǎng",
+                "en": "tǎng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/bd32b1ac6c43.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "tāng",
+                    "kk": "tāng",
+                    "en": "tāng"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "táng",
+                    "kk": "táng",
+                    "en": "táng"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "tàng",
+                    "kk": "tàng",
+                    "en": "tàng"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "tǎng",
+                    "kk": "tǎng",
+                    "en": "tǎng"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-2",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "mài",
+                "kk": "mài",
+                "en": "mài"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/67d2bb2f312d.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "mài",
+                    "kk": "mài",
+                    "en": "mài"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "mǎi",
+                    "kk": "mǎi",
+                    "en": "mǎi"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "māi",
+                    "kk": "māi",
+                    "en": "māi"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "mái",
+                    "kk": "mái",
+                    "en": "mái"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-3",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "jiē",
+                "kk": "jiē",
+                "en": "jiē"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/8cdad4f0375e.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "jiè",
+                    "kk": "jiè",
+                    "en": "jiè"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "jiē",
+                    "kk": "jiē",
+                    "en": "jiē"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "jié",
+                    "kk": "jié",
+                    "en": "jié"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "jiě",
+                    "kk": "jiě",
+                    "en": "jiě"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-4",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "kàn",
+                "kk": "kàn",
+                "en": "kàn"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/be099ef5f458.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "hàn",
+                    "kk": "hàn",
+                    "en": "hàn"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "tàn",
+                    "kk": "tàn",
+                    "en": "tàn"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "kàn",
+                    "kk": "kàn",
+                    "en": "kàn"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "gàn",
+                    "kk": "gàn",
+                    "en": "gàn"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-5",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "qī",
+                "kk": "qī",
+                "en": "qī"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/3b80a1a84a92.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "chī",
+                    "kk": "chī",
+                    "en": "chī"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "jī",
+                    "kk": "jī",
+                    "en": "jī"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "xī",
+                    "kk": "xī",
+                    "en": "xī"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "qī",
+                    "kk": "qī",
+                    "en": "qī"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-6",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "shū",
+                "kk": "shū",
+                "en": "shū"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/eb30c2b3893e.mp3",
+              "options": [
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "shū",
+                    "kk": "shū",
+                    "en": "shū"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "xū",
+                    "kk": "xū",
+                    "en": "xū"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "sū",
+                    "kk": "sū",
+                    "en": "sū"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "chū",
+                    "kk": "chū",
+                    "en": "chū"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-7",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "cì",
+                "kk": "cì",
+                "en": "cì"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/3cd95d01b02b.mp3",
+              "options": [
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "chì",
+                    "kk": "chì",
+                    "en": "chì"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "cì",
+                    "kk": "cì",
+                    "en": "cì"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "zì",
+                    "kk": "zì",
+                    "en": "zì"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "sì",
+                    "kk": "sì",
+                    "en": "sì"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-8",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "mèng",
+                "kk": "mèng",
+                "en": "mèng"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/ef1fb2dd3b9b.mp3",
+              "options": [
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "màng",
+                    "kk": "màng",
+                    "en": "màng"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "màn",
+                    "kk": "màn",
+                    "en": "màn"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "mèng",
+                    "kk": "mèng",
+                    "en": "mèng"
+                  }
+                },
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "mèn",
+                    "kk": "mèn",
+                    "en": "mèn"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-9",
+              "topic": "study",
+              "skill": "listening",
+              "prompt": {
+                "ru": "Что вы услышали?",
+                "kk": "Не естідіңіз?",
+                "en": "What did you hear?"
+              },
+              "explanation": {
+                "ru": "yú",
+                "kk": "yú",
+                "en": "yú"
+              },
+              "kind": "choice",
+              "audioUrl": "/audio/words/zh/9bafcc3cff6e.mp3",
+              "options": [
+                {
+                  "id": "o1",
+                  "text": {
+                    "ru": "wú",
+                    "kk": "wú",
+                    "en": "wú"
+                  }
+                },
+                {
+                  "id": "o2",
+                  "text": {
+                    "ru": "yí",
+                    "kk": "yí",
+                    "en": "yí"
+                  }
+                },
+                {
+                  "id": "o3",
+                  "text": {
+                    "ru": "yóu",
+                    "kk": "yóu",
+                    "en": "yóu"
+                  }
+                },
+                {
+                  "id": "o0",
+                  "text": {
+                    "ru": "yú",
+                    "kk": "yú",
+                    "en": "yú"
+                  }
+                }
+              ],
+              "correct": "o0"
+            },
+            {
+              "id": "zh-pinyin-test-10",
+              "topic": "study",
+              "skill": "vocabulary",
+              "prompt": {
+                "ru": "Сопоставьте запись и чтение.",
+                "kk": "Жазылуы мен оқылуын сәйкестендіріңіз.",
+                "en": "Match the spelling and the sound."
+              },
+              "explanation": {
+                "ru": "iu читается «иоу», ui — «уэй».",
+                "kk": "iu «иоу», ui «уэй» деп оқылады.",
+                "en": "iu is read “yo”, ui is read “way”."
+              },
+              "kind": "match",
+              "left": [
+                {
+                  "id": "l0",
+                  "text": {
+                    "ru": "iu",
+                    "kk": "iu",
+                    "en": "iu"
+                  }
+                },
+                {
+                  "id": "l1",
+                  "text": {
+                    "ru": "ui",
+                    "kk": "ui",
+                    "en": "ui"
+                  }
+                },
+                {
+                  "id": "l2",
+                  "text": {
+                    "ru": "ao",
+                    "kk": "ao",
+                    "en": "ao"
+                  }
+                },
+                {
+                  "id": "l3",
+                  "text": {
+                    "ru": "ie",
+                    "kk": "ie",
+                    "en": "ie"
+                  }
+                }
+              ],
+              "right": [
+                {
+                  "id": "r1",
+                  "text": {
+                    "ru": "уэй",
+                    "kk": "уэй",
+                    "en": "way"
+                  }
+                },
+                {
+                  "id": "r2",
+                  "text": {
+                    "ru": "ао",
+                    "kk": "ао",
+                    "en": "ow"
+                  }
+                },
+                {
+                  "id": "r3",
+                  "text": {
+                    "ru": "ие",
+                    "kk": "ие",
+                    "en": "ye"
+                  }
+                },
+                {
+                  "id": "r0",
+                  "text": {
+                    "ru": "иоу",
+                    "kk": "иоу",
+                    "en": "yo"
+                  }
+                }
+              ],
+              "correct": [
+                "r0",
+                "r1",
+                "r2",
+                "r3"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

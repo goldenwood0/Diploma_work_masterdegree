@@ -109,13 +109,15 @@ export const makeTasks = (slug, topic, tasks, words = []) => tasks.map(([kind, .
 
 export const lessonOf = {}; // rule id → lesson slug, for links from the rules page
 /** example: [Korean, ru, kk, en]; words: "a, b" from the list or word objects; dialogue lines: [speaker, Korean, ru, kk, en]. */
-export function lesson(slug, topic, title, { goal, example, words, rules = [], blocks = [], dialogue, text, minutes = 20 }, tasks) {
+export function lesson(slug, topic, title, { goal, example, letters, words, rules = [], blocks = [], dialogue, text, minutes = 20 }, tasks) {
   for (const id of rules) lessonOf[id] ??= slug;
   const list = typeof words === 'string' ? pick(words) : words ?? [];
   return { slug, draft: { title: l(...title), minutes, blocks: [
-    start(l(...goal), example[0], romanize(example[0]), l(...example.slice(1))),
-    ...(list.length ? [vocabulary(list)] : []),
+    start(l(...goal), example[0], letters ?? romanize(example[0]), l(...example.slice(1))),
+    // A lesson on letters (`letters` is their reading) shows the words only after everything needed to read them.
+    ...(list.length && !letters ? [vocabulary(list)] : []),
     ...blocks, ...rules.map(ruleBlock),
+    ...(list.length && letters ? [vocabulary(list)] : []),
     ...(dialogue ? [spoken(dialogueTitle, dialogue)] : []),
     ...(text ? [reading(readingTitle, readingText, text[0], romanize(text[0]), l(...text.slice(1)))] : []),
   ], quiz: quiz(makeTasks(slug, topic, tasks, list)) } };

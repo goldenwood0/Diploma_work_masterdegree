@@ -22,12 +22,15 @@ export const courses: Record<CourseLanguage, Course> = {
 };
 export const courseLanguages = Object.keys(courses) as CourseLanguage[];
 
-/** Level name to pass through t(): zh 1–6 are HSK 1–6; ja 0 is kana, 1–5 are JLPT N5–N1; ko 0 is Hangul, 1–6 are TOPIK 1–6. */
+/** Level name to pass through t(): zh 0 is pinyin, 1–6 are HSK 1–6; ja 0 is kana, 1–5 are JLPT N5–N1; ko 0 is Hangul, 1–6 are TOPIK 1–6. */
 export function levelLabel(language: CourseLanguage, number: number) {
-  if (language === 'zh') return `HSK ${number}`;
+  if (language === 'zh') return number === 0 ? 'Пиньинь' : `HSK ${number}`;
   if (language === 'ko') return number === 0 ? 'Хангыль' : `TOPIK ${number}`;
   return number === 0 ? 'Кана' : `JLPT N${6 - number}`;
 }
+
+/** Pinyin lessons teach letters and syllables: they have no HSK level. */
+export const isPinyinSign = (language: string, written: string) => language === 'zh' && !/\p{Script=Han}/u.test(written);
 
 /** `lang` of a reading: kana is Japanese text, pinyin, romaji and Korean romanization are Latin transcription. */
 export const readingLang = (language: string, reading: string) =>

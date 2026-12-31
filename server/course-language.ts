@@ -10,7 +10,8 @@ export const toCourseLanguage = (value: unknown): CourseLanguage => courseLangua
 // ko: level 0 is Hangul, levels 1–6 are TOPIK 1–6.
 // Keep in step with levelLabel in src/app/course.tsx.
 export function levelName(language: CourseLanguage, number: number) {
-  if (language === 'zh') return `HSK ${number}`;
+  // Level 0 of Chinese is pinyin and tones.
+  if (language === 'zh') return number === 0 ? 'Pinyin' : `HSK ${number}`;
   if (language === 'ko') return number === 0 ? 'Hangul' : `TOPIK ${number}`;
   return number === 0 ? 'Kana' : `JLPT N${6 - number}`;
 }

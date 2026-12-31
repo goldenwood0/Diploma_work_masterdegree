@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSimple } from '../../app/appearance';
-import { readingLang } from '../../app/course';
+import { readingLang, isPinyinSign } from '../../app/course';
 import { choicesFor, type Front } from '../../app/studySession';
 import { languageTag, play, stopSound } from '../../app/speech';
 import type { Card, Rating } from '../../api/reviews';
@@ -82,7 +82,7 @@ export default function StudyCard({ card, cards, front, memory, recording, busy,
     </div> : <div ref={answer} tabIndex={-1} className="study-answer space-y-5">
       {chosen !== null && <p role="status" className={`font-semibold ${chosen === card.id ? 'text-primary' : 'text-danger'}`}>{chosen === card.id ? `✓ ${t('Верно')}` : `✕ ${t('Вы выбрали')}: ${cards.find(option => option.id === chosen)?.content.translation[lang]}`}</p>}
       <div className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-8"><WordPicture memory={memory} size="medium" /><div className="flex flex-col items-center gap-2">{word}<p lang={reading} className="text-xl text-primary">{pinyin}</p><p className="text-xl"><CourseText text={translation[lang]} /></p>
-        <div className="flex flex-wrap items-center justify-center gap-3"><HskBadge word={hanzi} /><ListenButton text={hanzi} language={card.language} recording={recording} /></div></div></div>
+        <div className="flex flex-wrap items-center justify-center gap-3">{!isPinyinSign(card.language, hanzi) && <HskBadge word={hanzi} />}<ListenButton text={hanzi} language={card.language} recording={recording} /></div></div></div>
       {!simple && <><Cognate word={card.content} />
       <MemoryHint card={card} memory={memory} onNote={onNote} />
       <NativeVideos word={hanzi} reading={pinyin} meaning={translation[lang]} language={card.language} />
