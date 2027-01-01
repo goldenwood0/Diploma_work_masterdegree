@@ -24,7 +24,7 @@ export function cardContent(card: LevelCardData, profile: CardProfile, t: (key: 
       totalLabel: `${t('Слов в курсе')}: ${course.totalWords}`,
     })),
     footer: [
-      { label: t('Дней подряд'), value: String(card.streak) },
+      { label: t('Дней в серии'), value: String(card.streak) },
       { label: t('Пройдено уроков'), value: String(completedLessons(card)) },
     ],
     // Digits read the same in all three languages.

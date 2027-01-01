@@ -1,5 +1,12 @@
 export type StudyMode = 'mixed' | 'word' | 'meaning' | 'reading' | 'audio' | 'choice';
 export type Front = Exclude<StudyMode, 'mixed'>;
+// Cards in a short session opened from the home page, about five minutes.
+export const shortSession = 10;
+// #/reviews?start=game | short; anything else opens the usual full queue.
+export function startOf(hash: string): 'game' | 'short' | null {
+  const match = /\?start=(game|short)$/.exec(hash);
+  return match ? match[1] as 'game' | 'short' : null;
+}
 type Word = { hanzi: string; pinyin: string; translation: Record<string, string> };
 type StudyCard = { id: string; language: string; repetitions: number; content: Word };
 

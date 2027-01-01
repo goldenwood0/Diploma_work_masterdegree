@@ -38,6 +38,7 @@ export default function App() {
   const [currentScreen, setCurrentScreen, lessonSlug] = useRoute();
   const [isAiTutorOpen, setIsAiTutorOpen] = useState(false);
   const [reviewMistakes, setReviewMistakes] = useState(false);
+  const [talk, setTalk] = useState(false);
   const [reviewQuestion, setReviewQuestion] = useState<string | undefined>();
   const { account, loading, error, refresh, accept } = useAccount();
 
@@ -93,7 +94,7 @@ export default function App() {
       <SkipLink />
       <AppHeader ref={header} name={account.name} avatar={avatar} current={currentScreen} aiOpen={isAiTutorOpen}
         onNavigate={setCurrentScreen}
-        onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
+        onSwitched={user => { accept(user); if (currentScreen === 'lesson') setCurrentScreen('catalog'); }} onOpenAi={() => { setTalk(false); setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />
 
       {/* Main Content Area */}
       {/* Every page reloads its data for the newly chosen course. */}
@@ -111,10 +112,10 @@ export default function App() {
         {currentScreen === 'media' && <MediaLibrary role={account.role} />}
         {currentScreen === 'users' && <UsersAdmin role={account.role} currentUserId={account.id} />}
         {currentScreen === 'content' && <ContentAdmin role={account.role} />}
-        {currentScreen === 'dashboard' && <Dashboard name={account.name} dailyGoalMinutes={account.settings?.dailyGoalMinutes} onNavigate={setCurrentScreen} />}
+        {currentScreen === 'dashboard' && <Dashboard name={account.name} dailyGoalMinutes={account.settings?.dailyGoalMinutes} onNavigate={setCurrentScreen} onTalk={() => { setTalk(true); setReviewMistakes(false); setReviewQuestion(undefined); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'catalog' && <Catalog onNavigate={setCurrentScreen} />}
         {currentScreen === 'intro' && <LanguageIntro onNavigate={setCurrentScreen} />}
-        {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
+        {currentScreen === 'lesson' && <Lesson key={`${account.id}:${lessonSlug}`} userId={account.id} slug={lessonSlug} onNavigate={setCurrentScreen} onReviewMistakes={(questionId?: string) => { setTalk(false); setReviewMistakes(true); setReviewQuestion(questionId); setIsAiTutorOpen(true); }} />}
         {currentScreen === 'profile' && <Profile account={account} card={card} onSignedOut={refresh} onSaved={accept} />}
         {currentScreen === 'card' && <SharedCard token={lessonSlug} signedIn onNavigate={setCurrentScreen} />}
         {currentScreen === 'reviews' && <Reviews />}
@@ -128,7 +129,7 @@ export default function App() {
 
       {/* AI Tutor Sidebar */}
       {isAiTutorOpen && (
-        <AiTutorPanel key={`${account.id}:${learningLanguage}:${currentScreen}:${lessonSlug}:${reviewMistakes}:${reviewQuestion ?? ''}`} initialMode={reviewMistakes ? 'mistakes' : 'chat'} autoSend={reviewMistakes} questionId={reviewMistakes ? reviewQuestion : undefined} lessonSlug={currentScreen === 'lesson' ? lessonSlug : undefined} onClose={() => setIsAiTutorOpen(false)} />
+        <AiTutorPanel key={`${account.id}:${learningLanguage}:${currentScreen}:${lessonSlug}:${reviewMistakes}:${reviewQuestion ?? ''}`} initialMode={reviewMistakes ? 'mistakes' : 'chat'} autoSend={reviewMistakes} talk={talk} questionId={reviewMistakes ? reviewQuestion : undefined} lessonSlug={currentScreen === 'lesson' ? lessonSlug : undefined} onClose={() => setIsAiTutorOpen(false)} />
       )}
 
       {/* Mobile Bottom Nav */}

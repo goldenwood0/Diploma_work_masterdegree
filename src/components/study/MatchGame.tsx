@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { recordPractice } from '../../api/stats';
 import { languageTag } from '../../app/speech';
 import { pairsFor } from '../../app/studySession';
 import type { Card } from '../../api/reviews';
@@ -17,6 +18,14 @@ export default function MatchGame({ preferred, cards, memories, onClose }: { pre
   const [found, setFound] = useState<string[]>([]);
   const [mistakes, setMistakes] = useState(0);
   const done = found.length === round.words.length;
+  const [counted, setCounted] = useState(false);
+  // A finished game is a study day even without rated cards.
+  useEffect(() => {
+    if (!done || counted || !round.words.length) return;
+    let current = true;
+    recordPractice().then(() => { if (current) setCounted(true); }).catch(() => {});
+    return () => { current = false; };
+  }, [done]);
   function pick(nextWord: string | null, nextMeaning: string | null) {
     setWrong(false);
     if (!nextWord || !nextMeaning) { setWord(nextWord); setMeaning(nextMeaning); return; }
@@ -34,6 +43,7 @@ export default function MatchGame({ preferred, cards, memories, onClose }: { pre
       <div className="space-y-3">{round.meanings.map(card => <button type="button" key={card.id} disabled={found.includes(card.id)} aria-pressed={meaning === card.id} onClick={() => pick(word, meaning === card.id ? null : card.id)} className={`${tile(meaning === card.id, found.includes(card.id))}`}><WordPicture memory={memories[card.content.hanzi]} size="small" credit={false} /><span className="min-w-0 line-clamp-4 text-sm leading-tight wrap-anywhere">{card.content.translation[lang]}</span></button>)}</div>
     </div>
     <p role="status" className={wrong ? 'font-semibold text-danger' : 'font-semibold'}>{done ? `${t('Все пары найдены!')} ${t('Ошибок')}: ${mistakes}` : wrong ? t('Не та пара. Попробуйте ещё.') : `${found.length} / ${round.words.length}`}</p>
+    {done && counted && <p role="status">{t('Сегодня занятие засчитано.')}</p>}
     {done && <button type="button" onClick={restart} className="min-h-11 rounded-xl bg-primary px-5 font-bold text-primary-foreground">{t('Сыграть ещё раз')}</button>}
     <PictureCredits />
   </section>;

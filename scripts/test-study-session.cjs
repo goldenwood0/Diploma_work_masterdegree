@@ -7,7 +7,7 @@ function load(file, deps = {}) {
   vm.runInNewContext(ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText, scope);
   return scope.exports;
 }
-const { advance, frontOf, choicesFor, pairsFor } = load('src/app/studySession.ts');
+const { advance, frontOf, choicesFor, pairsFor, startOf } = load('src/app/studySession.ts');
 const { pickVoice } = load('src/app/speech.ts', { react: {} });
 const plain = value => JSON.parse(JSON.stringify(value));
 
@@ -16,6 +16,9 @@ assert.deepEqual(plain(advance(['a', 'b', 'c', 'd', 'e'], 'a', true)), ['b', 'c'
 assert.deepEqual(plain(advance(['a', 'b'], 'a', true)), ['b', 'a']);
 assert.deepEqual(plain(advance(['a'], 'a', true)), ['a']);
 assert.deepEqual(plain(advance(['a', 'b'], 'a', false)), ['b']);
+
+// Links from the home page open a game or a short session; any other address opens the usual queue.
+assert.deepEqual(['#/reviews?start=game', '#/reviews?start=short', '#/reviews', '#/reviews?start=other', ''].map(startOf), ['game', 'short', null, null, null]);
 
 const make = (id, hanzi, ru, extra = {}) => ({ id, language: 'zh', repetitions: 0, content: { hanzi, pinyin: '', translation: { ru } }, ...extra });
 const all = { choice: true, audio: true }; const nothing = { choice: false, audio: false };

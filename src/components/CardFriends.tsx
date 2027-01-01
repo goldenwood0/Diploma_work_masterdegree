@@ -8,7 +8,7 @@ import CardAvatar from './CardAvatar';
 const measures = {
   points: { label: 'Очки', value: (card: LevelCardData) => card.points.xp },
   words: { label: 'Выученные слова', value: knownWords },
-  streak: { label: 'Дней подряд', value: (card: LevelCardData) => card.streak },
+  streak: { label: 'Дней в серии', value: (card: LevelCardData) => card.streak },
 };
 type Measure = keyof typeof measures;
 

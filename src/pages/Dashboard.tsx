@@ -5,16 +5,20 @@ import studyRecommendation from "../app/studyRecommendation"
 import { useLanguage } from "../i18n/LanguageProvider"
 import { useSimple } from "../app/appearance"
 import { useCourse } from "../app/course"
+import QuickSession from "../components/QuickSession"
+import StreakNote from "../components/StreakNote"
 import LanguageIntroLink from "../components/LanguageIntroLink"
 
 export default function Dashboard({
   name,
   dailyGoalMinutes = 10,
   onNavigate,
+  onTalk,
 }: {
   name: string
   dailyGoalMinutes?: number
   onNavigate: (screen: Screen, slug?: string) => void
+  onTalk: () => void
 }) {
   const { t, language } = useLanguage()
   const course = useCourse()
@@ -30,6 +34,8 @@ export default function Dashboard({
     data?.reviews.ready ?? 0,
     data?.stats.mistakeLessonIds ?? [],
   )
+  // The next lesson even while reviews or mistakes are the main action.
+  const nextLesson = studyRecommendation(lessons, 0, []).lesson
   const todayMinutes = Math.floor((data?.stats.studyTime.todayMs ?? 0) / 60000)
   const actionText = {
     reviews: t("Начните с повторения слов."),
@@ -134,6 +140,7 @@ export default function Dashboard({
             <div aria-hidden="true" className="h-2 rounded-full bg-secondary">
               <div className="h-2 rounded-full bg-primary" style={{ width: `${Math.min(100, Math.round((todayMinutes / Math.max(1, dailyGoalMinutes)) * 100))}%` }} />
             </div>
+            <StreakNote stats={data.stats} />
             {data?.stats.points && <div className="space-y-2 border-t border-border pt-3">
               <p className="flex items-baseline justify-between gap-2"><span className="text-lg font-bold text-dark-green">{t("Уровень")} {data.stats.points.level}</span>
                 <span className="tabular-nums text-muted-foreground">{t("Очки")}: {data.stats.points.xp}</span></p>
@@ -145,6 +152,7 @@ export default function Dashboard({
           </section>}
           </div>
           {!simple && <>
+          <QuickSession ready={data.reviews.ready} totalCards={data.reviews.totalCards} lesson={nextLesson && { slug: nextLesson.slug, title: nextLesson.title[language] }} onTalk={onTalk} />
           {completed === 0 && <LanguageIntroLink />}
           <section aria-labelledby="next-step-title" className="space-y-4">
             <h2 id="next-step-title" className="text-2xl font-bold text-dark-green">{t("Выберите следующий шаг")}</h2>
