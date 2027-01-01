@@ -73,7 +73,7 @@ function Comparison({ mine, theirs }: { mine: LevelCardData; theirs: LevelCardDa
     { label: t('Очки'), mine: mine.points.xp, theirs: theirs.points.xp },
     ...courses.map(course => ({ label: `${t('Выученные слова')}: ${course.title[language].split(' · ')[0]}`, mine: mine.courses.find(own => own.id === course.id)?.knownWords ?? 0, theirs: course.knownWords })),
     { label: t('Пройдено уроков'), mine: completedLessons(mine), theirs: completedLessons(theirs) },
-    { label: t('Дней подряд'), mine: mine.streak, theirs: theirs.streak },
+    { label: t('Дней в серии'), mine: mine.streak, theirs: theirs.streak },
   ];
   const cell = (own: number, rival: number) => `py-3 pl-3 text-right text-lg tabular-nums ${own > rival ? 'font-bold text-dark-green' : 'text-muted-foreground'}`;
   return <table className="w-full">

@@ -366,6 +366,20 @@ test('statistics require a session, isolate learners and record only new committ
   }
 });
 
+test('practice without answers counts as one study day for its learner only', async () => {
+  await api.post('/api/learning/practice').set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1').expect(401);
+  const practise = () => api.post('/api/learning/practice').set('Cookie', session).set('Origin', process.env.APP_ORIGIN!).set('X-ZhPath-Request', '1');
+  await practise().expect(200); await practise().expect(200);
+  assert.equal(await db.studyActivity.count({ where: { userId: users[0] } }), 1);
+  const stats = (await get('stats').expect(200)).body;
+  assert.equal(stats.activeToday, true); assert.equal(stats.streak, 1); assert.equal(stats.points.xp, 0);
+  assert.equal((await get('stats', other).expect(200)).body.activeToday, false);
+  await db.studyActivity.updateMany({ where: { userId: users[0] }, data: { createdAt: new Date(Date.now() - 2 * 86400000) } });
+  await practise().expect(200);
+  const spared = (await get('stats').expect(200)).body;
+  assert.equal(spared.streak, 2); assert.equal(spared.spareDay, false); assert.equal(spared.week.at(-2).spared, true);
+});
+
 test('weak areas use latest attempts, exclude old versions and archived lessons, and never reveal answers', async () => {
   const quiz = await prepareQuiz();
   for (const blockId of blocks) await put(first, { blockId, revision: 1 }).expect(200);

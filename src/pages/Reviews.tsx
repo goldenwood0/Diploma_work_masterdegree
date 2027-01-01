@@ -12,7 +12,7 @@ import PictureCredits from '../components/study/PictureCredits';
 import VoiceCredits from '../components/study/VoiceCredits';
 import WordPicture from '../components/study/WordPicture';
 import { ratingLabels } from '../components/study/ratings';
-import { advance } from '../app/studySession';
+import { advance, shortSession, startOf } from '../app/studySession';
 import { languageTag } from '../app/speech';
 import { useMemory, type Memory } from '../content/memory';
 function ReviewWriting({ text }: { text: string }) {
@@ -46,6 +46,8 @@ export default function Reviews() {
   const { t, language } = useLanguage();
   const [data, setData] = useState<ReviewData | null>(null);
   const [answers, setAnswers] = useState<{ cardId: string; rating: Rating }[]>([]);
+  const [start] = useState(() => startOf(window.location.hash));
+  const [rest, setRest] = useState(0);
   const [tab, setTab] = useState<'study' | 'cards'>('study');
   const [reload, setReload] = useState(0);
   const [error, setError] = useState('');
@@ -58,7 +60,7 @@ export default function Reviews() {
   const memories = useMemory(useCourse().language);
   useEffect(() => {
     const controller = new AbortController(); lifecycle.current = controller; setError(''); setData(null); setAnswers([]); setBusy(false); pending.current = false;
-    loadReviews(controller.signal).then(value => { if (!controller.signal.aborted) setData(value); }).catch(err => { if (!controller.signal.aborted) setError(err instanceof ApiError ? err.message : 'Не удалось загрузить карточки.'); });
+    loadReviews(controller.signal).then(value => { if (controller.signal.aborted) return; const queue = start === 'short' ? value.queue.slice(0, shortSession) : value.queue; setRest(value.queue.length - queue.length); setData({ ...value, queue }); }).catch(err => { if (!controller.signal.aborted) setError(err instanceof ApiError ? err.message : 'Не удалось загрузить карточки.'); });
     return () => controller.abort();
   }, [reload]);
   const card = data?.cards.find(c => c.id === data.queue[0]);
@@ -91,7 +93,7 @@ export default function Reviews() {
     {error && <div role="alert"><p>{t(error)}</p><button disabled={busy} className="underline" onClick={() => setReload(n => n + 1)}>{t('Обновить карточки')}</button></div>}
     {!data && !error && <p role="status">{t('Загрузка…')}</p>}
     {data && tab === 'study' && <><p className="text-muted-foreground">{t('Повторений сегодня')}: {data.reviewedToday} · {t('Новых осталось')}: {data.remainingNew}/{data.newLimit}</p>
-      <StudySession data={data} answers={answers} busy={busy} date={date} onRate={rating => void rate(rating)} onNote={(id, note) => update(id, { note })} onReload={() => setReload(n => n + 1)} /></>}
+      <StudySession data={data} rest={rest} startWithGame={start === 'game'} answers={answers} busy={busy} date={date} onRate={rating => void rate(rating)} onNote={(id, note) => update(id, { note })} onReload={() => setReload(n => n + 1)} /></>}
     {data && tab === 'cards' && <><label className="block">{t('Поиск слова')}<input type="search" value={search} onChange={e => setSearch(e.target.value)} className="block w-full border border-border rounded-xl p-3 mt-2" /></label><label className="flex min-h-11 cursor-pointer items-center gap-2"><input type="checkbox" className="size-5 accent-primary" checked={favorites} onChange={e => setFavorites(e.target.checked)} />{t('Только избранное')}</label>
       {filtered.length === 0 && <p>{t('Слова не найдены.')}</p>}<div className="grid sm:grid-cols-2 gap-4">{filtered.map(c => <DictionaryCard key={c.id} card={c} memory={memories[c.content.hanzi]} onChange={value => update(value.id, { note: value.note, favorite: value.favorite })} />)}</div>
       <details className="border border-border rounded-xl p-4"><summary className="cursor-pointer py-2.5">{t('Последние 30 повторений')}</summary><ul className="space-y-2 mt-4">{data.history.map(e => <li key={e.id}>{data.cards.find(c => c.id === e.cardId)?.content.hanzi} · {label(e.rating)} · {date(e.createdAt)} → {date(e.result.dueAt)}</li>)}</ul></details><PictureCredits /><VoiceCredits />

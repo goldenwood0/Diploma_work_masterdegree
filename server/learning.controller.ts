@@ -24,6 +24,7 @@ import { digest } from './passwords.js'
 import { collectWords } from './review.service.js'
 import { searchableContent } from './content-search.js'
 import { toCourseLanguage } from './course-language.js'
+import { localDay } from './analytics.js'
 
 const checkpoint = z
   .object({
@@ -111,6 +112,19 @@ export class LearningController {
         })),
       }}),
     }
+  }
+
+  // Practice that stores no answers (the pairs game, a short talk with the assistant) still counts as a study day.
+  // It gives no points, and one record a day is enough.
+  @Post("practice")
+  @HttpCode(200)
+  async practice(@Req() req: AuthRequest) {
+    const userId = req.session!.user.id
+    const timezone = req.session!.user.settings?.timezone ?? "UTC"
+    const last = await this.db.studyActivity.findFirst({ where: { userId }, orderBy: { createdAt: "desc" } })
+    if (!last || localDay(last.createdAt, timezone) !== localDay(new Date(), timezone))
+      await this.db.studyActivity.create({ data: { userId } })
+    return { ok: true }
   }
 
   private async accessible(

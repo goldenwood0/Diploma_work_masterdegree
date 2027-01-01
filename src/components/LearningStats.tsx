@@ -1,4 +1,4 @@
-import { Flame, CheckCircle2, Circle } from "lucide-react"
+import { Flame, CheckCircle2, Circle, Shield } from "lucide-react"
 import { type LearningStats as Stats } from "../api/stats"
 import { useLanguage } from "../i18n/LanguageProvider"
 import AccuracyStats from "./AccuracyStats"
@@ -50,7 +50,7 @@ export default function LearningStats({ data }: { data: Stats }) {
           {t("Серия учебных дней")}
         </h2>
         <p>
-          {t("Дней подряд")}: <strong className="text-3xl">{data.streak}</strong>
+          {t("Дней в серии")}: <strong className="text-3xl">{data.streak}</strong>
         </p>
         <p>
           {t(
@@ -70,6 +70,11 @@ export default function LearningStats({ data }: { data: Stats }) {
                   aria-hidden="true"
                   className="mx-auto mb-2 text-primary"
                 />
+              ) : day.spared ? (
+                <Shield
+                  aria-hidden="true"
+                  className="mx-auto mb-2 text-primary"
+                />
               ) : (
                 <Circle
                   aria-hidden="true"
@@ -79,13 +84,13 @@ export default function LearningStats({ data }: { data: Stats }) {
               <time dateTime={day.date}>{dateLabel(day.date)}</time>
               <span className="sr-only">
                 {" "}
-                · {t(day.active ? "Было занятие" : "Без занятия")}
+                · {t(day.active ? "Было занятие" : day.spared ? "Пропуск, серия сохранена" : "Без занятия")}
               </span>
             </li>
           ))}
         </ul>
         <p className="text-sm text-muted-foreground">
-          {t("Серия сохраняется до конца дня, если вы занимались вчера.")}
+          {t("Один пропуск за семь дней не обнуляет серию: такой день отмечен щитом и в счёт не входит. Два пропуска подряд начинают серию заново.")}
         </p>
         <p className="text-sm text-muted-foreground">
           {t(

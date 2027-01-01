@@ -59,20 +59,43 @@ export function shiftDay(day: string, offset: number) {
   return date.toISOString().slice(0, 10)
 }
 
+// A missed day is forgiven when the day before it was studied and no other miss was forgiven less than this many days ago.
+export const spareDayEvery = 7
+
+// Days are read from the oldest to the newest, so a forgiven day never changes its status later.
+// A forgiven day keeps the streak but does not add to it.
 export function activitySummary(days: string[], today: string) {
-  const active = new Set(days.filter((day) => day <= today))
-  let cursor = active.has(today) ? today : shiftDay(today, -1)
+  const sorted = [...new Set(days.filter((day) => day <= today))].sort()
+  const active = new Set(sorted)
+  const spared = new Set<string>()
+  let lastSpared = ""
   let streak = 0
-  while (active.has(cursor)) {
-    streak++
-    cursor = shiftDay(cursor, -1)
+  let previous = ""
+  const canSpare = (day: string) => !lastSpared || shiftDay(lastSpared, spareDayEvery) <= day
+  // Moves to `day`; returns whether the streak is still alive there.
+  const reach = (day: string) => {
+    if (!previous) return false
+    const missed = shiftDay(previous, 1)
+    if (day <= missed) return true
+    if (day !== shiftDay(missed, 1) || !canSpare(missed)) return false
+    lastSpared = missed
+    spared.add(missed)
+    return true
   }
+  for (const day of sorted) {
+    streak = reach(day) ? streak + 1 : 1
+    previous = day
+  }
+  // Today is not missed until it ends.
+  if (!reach(today)) streak = 0
+  const activeToday = active.has(today)
   return {
     streak,
-    activeToday: active.has(today),
+    activeToday,
+    spareDay: streak > 0 && canSpare(activeToday ? shiftDay(today, 1) : today),
     week: Array.from({ length: 7 }, (_, i) => {
       const date = shiftDay(today, i - 6)
-      return { date, active: active.has(date) }
+      return { date, active: active.has(date), spared: spared.has(date) }
     }),
   }
 }

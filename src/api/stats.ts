@@ -9,8 +9,10 @@ const statsSchema = z.object({
   since: z.iso.datetime(),
   streak: count,
   activeToday: z.boolean(),
+  // One missed day can still be forgiven.
+  spareDay: z.boolean(),
   week: z
-    .array(z.object({ date: z.iso.date(), active: z.boolean() }))
+    .array(z.object({ date: z.iso.date(), active: z.boolean(), spared: z.boolean() }))
     .length(7),
   assessedQuestions: count,
   topicAccuracy: z.array(accuracy),
@@ -31,6 +33,10 @@ const statsSchema = z.object({
   ),
 })
 export type LearningStats = z.infer<typeof statsSchema>
+// Counts today as a study day after practice that stores no answers.
+export async function recordPractice() {
+  await request("/learning/practice", { method: "POST" })
+}
 export async function getStats(signal: AbortSignal) {
   return statsSchema.parse(await request("/learning/stats", { signal }))
 }

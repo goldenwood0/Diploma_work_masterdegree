@@ -15,6 +15,25 @@ test("streak handles duplicates, yesterday grace, gaps, future dates and year bo
   assert.equal(summary.week.at(-1)?.date, "2026-01-01")
 })
 
+test("one missed day in seven keeps the streak without adding to it", () => {
+  const on = (...numbers: number[]) => numbers.map((day) => `2026-03-${String(day).padStart(2, "0")}`)
+  const at = (days: string[], day: number) => activitySummary(days, on(day)[0])
+  // Yesterday was missed: the streak waits for today and the spare day is used.
+  const waiting = at(on(1, 2, 3), 5)
+  assert.equal(waiting.streak, 3); assert.equal(waiting.activeToday, false); assert.equal(waiting.spareDay, false)
+  assert.deepEqual(waiting.week.filter((day) => day.spared).map((day) => day.date), on(4))
+  assert.equal(at(on(1, 2, 3), 4).spareDay, true)
+  // Two missed days in a row end it.
+  assert.equal(at(on(1, 2, 3), 6).streak, 0); assert.equal(at(on(1, 2, 3, 6), 6).streak, 1)
+  assert.equal(at(on(1, 2, 3, 5), 5).streak, 4)
+  // A second miss is forgiven only seven days after the first one.
+  assert.equal(at(on(1, 2, 3, 5, 6, 7, 8, 9, 11), 11).streak, 1)
+  assert.equal(at(on(1, 2, 3, 5, 6, 7, 8, 9, 10, 12), 12).streak, 10)
+  assert.equal(at(on(1, 2, 3, 5, 6, 7, 8, 9), 9).spareDay, false)
+  assert.equal(at(on(1, 2, 3, 5, 6, 7, 8, 9, 10), 10).spareDay, true)
+  assert.equal(activitySummary([], "2026-03-01").spareDay, false)
+})
+
 test("local study dates respect midnight, leap days and both DST transitions", () => {
   assert.equal(
     localDay(new Date("2026-09-14T19:01:00Z"), "Asia/Qyzylorda"),

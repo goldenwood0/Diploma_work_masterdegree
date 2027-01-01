@@ -2,20 +2,23 @@ import { useEffect, useRef, useState } from 'react';
 import { X, Sparkles } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageProvider';
 import { useCourse } from '../app/course';
+import { recordPractice } from '../api/stats';
 import { askTutor, tutorError, tutorStatus, type TutorMode, type TutorTurn } from '../api/tutor';
 
 const modes: Array<[TutorMode, string]> = [['chat', 'Свободный чат'], ['explain', 'Объясни правило'], ['check', 'Проверь мою фразу'], ['dialogue', 'Начать диалог'], ['practice', 'Тренировочные вопросы'], ['mistakes', 'Разбор ошибок теста']];
 // autoSend: opened from a quiz result, so the first request goes out without extra clicks.
+// talk: a short conversation from the home page; the first message is ready to send.
 // questionId: opened under one instantly checked wrong answer; mistakes mode explains only it.
-export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat', autoSend = false, questionId }: { onClose: () => void; lessonSlug?: string; initialMode?: TutorMode; autoSend?: boolean; questionId?: string }) {
-  const { t, explanationLanguage } = useLanguage();
+export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat', autoSend = false, talk = false, questionId }: { onClose: () => void; lessonSlug?: string; initialMode?: TutorMode; autoSend?: boolean; talk?: boolean; questionId?: string }) {
+  const { t, explain, explanationLanguage } = useLanguage();
   const course = useCourse();
   const [provider, setProvider] = useState<'unconfigured' | 'test' | 'live' | null>(null);
   // Outside a lesson only the free chat about the course language is available.
   const available = lessonSlug ? modes : modes.filter(([value]) => value === 'chat');
   const [mode, setMode] = useState<TutorMode>(lessonSlug ? initialMode : 'chat');
   const needsText = mode === 'check' || mode === 'chat';
-  const [text, setText] = useState('');
+  const [text, setText] = useState(() => talk ? explain(course.language === 'zh' ? 'Давай поговорим по-китайски. Задай мне один простой вопрос и жди мой ответ.' : course.language === 'ja' ? 'Давай поговорим по-японски. Задай мне один простой вопрос и жди мой ответ.' : 'Давай поговорим по-корейски. Задай мне один простой вопрос и жди мой ответ.') : '');
+  const answered = useRef(0);
   const [turns, setTurns] = useState<TutorTurn[]>([]);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
@@ -45,6 +48,8 @@ export default function AiTutorPanel({ onClose, lessonSlug, initialMode = 'chat'
       const result = await askTutor({ ...(mode === 'chat' ? {} : { lessonSlug }), mode, text, history: mode === 'dialogue' || mode === 'chat' ? turns.slice(-6).map(m => ({ ...m, text: m.text.slice(0, 2000) })) : [], ...(mode === 'mistakes' && questionId ? { questionId } : {}) }, controller.signal);
       if (!controller.signal.aborted) {
         setProvider(result.provider);
+        // The opening request and three replies of the learner make a study day.
+        if (talk && result.provider === 'live' && ++answered.current === 4) recordPractice().then(() => { if (!controller.signal.aborted) setNotice('Сегодня занятие засчитано.'); }).catch(() => { answered.current--; });
         setTurns(old => [...old, { role: 'user', text: text || t(mode === 'mistakes' && questionId ? 'Объясни ошибку' : modes.find(m => m[0] === mode)![1]) }, { role: 'assistant', text: result.text }].slice(-20) as TutorTurn[]);
         setText('');
       }
